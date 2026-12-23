@@ -13,9 +13,7 @@ git add "$DIR" content/index.json content/INDEX.md PROGRESS.md
 git commit -q -m "Story $ID: $TITLE" -m "Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_01XJ9br5wADxYaxm3MeMwjU2" -- "$DIR" content/index.json content/INDEX.md PROGRESS.md || { echo "nothing new to commit"; exit 0; }
 BRANCH="$(git rev-parse --abbrev-ref HEAD)"
-for wait in 0 2 4 8 16; do
-  sleep "$wait"
-  if git push -q -u origin "$BRANCH" 2>/tmp/double-life-push.log; then echo "pushed $ID"; exit 0; fi
-done
-echo "committed $ID, but the push did not go through yet (the next story will push it too): $(tail -1 /tmp/double-life-push.log)"
+# One normal attempt. If GitHub refuses, the commit stays here and the next story carries it along.
+if timeout 60 git push -q -u origin "$BRANCH" 2>/tmp/double-life-push.log; then echo "pushed $ID"
+else echo "committed $ID locally (push refused, see BLOCKERS.md). That is expected, carry on with the next story."; fi
 exit 0
