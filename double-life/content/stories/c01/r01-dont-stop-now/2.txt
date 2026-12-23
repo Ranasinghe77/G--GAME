@@ -1,0 +1,169 @@
+== 2 | The Name in the Book | hotel-lobby | nives calm
+
+:: c2_lobby
+The lobby is all marble and potted palms, and nobody is in it except the night porter, who is peeling an orange in one long ribbon with a very small knife.
+
+{went_early ? You are an hour early and barefoot, with your shoes in your hand, because marble in a heatwave is the best thing the Hotel Bora has to offer. | You are wearing the red. You have decided not to think about how many people now have an opinion on the red.}
+
+The guest book lies on its stand under a brass lamp. This time you read it the right way up.
+
+Ninth of August, last year. Vera Lindt, 412. The next column is for departures, and it is a tidy ladder of dates all the way down the page, until it comes to her. There it has a clean white square.
+
+!clue register
+
+nives (calm): People think it's for decoration.
+She has not looked up from the orange. Her name badge says NIVES. She smells of lemon soap.
+
+? The square is very white.
+* "I never told anyone here my real name. It's {name}." [truth_name, reputation+3]
+    She stops peeling. For the first time she gives you her whole face, which is a clever one, and tired.
+    nives (soft): No. I know who you're not. I was at the desk when she arrived.
+    nives: Keep that name in your pocket, {name}. You may want to take it out later, in front of the right people.
+* "Did you put a card under my door?" [asked_card, leverage+4]
+    nives (smile): I'm a porter. I put a lot of things under a lot of doors.
+    nives: If I had put a card there, I would only have wanted to see what sort of person comes downstairs. The sort who packs, or the sort who asks.
+    She cuts the orange in half and gives you one of the halves. You seem to have passed something.
+* Pick up the pen and write today's date in the empty square. [thrill+8, exposure+6, signed_out]
+    You write it neatly, in the same slanting hand as the rest. There. Vera Lindt has finally left the building.
+    Nives looks at the page for quite some time.
+    nives (shocked): Do you know that nobody has touched that square in a year? He walks past it every night. He walks *around* it.
+* "What happened to her?" [asked_vera]
+    nives (sad): She stayed four nights. She liked music. She thought nobody could see her window.
+    nives: On the fifth morning somebody had put a price on that. She paid it. Then she paid it again. And then one day she stopped answering to the name.
+
+She wipes the little knife and folds it away.
+
+nives: Bar's on six. Take the lift. And count.
+
+-> c2_lift
+
+:: c2_lift
+!sound lift
+!bg lift
+You count, because she told you to, and because there is nothing else to do in a lift except look at yourself in the brass.
+
+One. Two. Three. Four. Six.
+
+You press your thumb to the panel between the four and the six. Under the polish there is a circle, filled in, the size of a button.
+
+!clue no_five
+
+-> c2_bar
+
+:: c2_bar
+!bg bar
+!show matteo calm, ilse smile
+!sound crowd
+The bar has its windows open to a sky with no wind in it. {went_early ? It is still early enough for the waiter to be bored. | It is midnight, and every head that turns does so very politely.}
+
+At the counter sits the man from 408, with a glass of tap water and his phone face down beside it. At the best table, in the exact middle of the room, a pale woman in a silver dress is playing patience. In the far corner, where the lamp has been switched off, somebody is only a shirt front and a cigar he hasn't lit.
+
+You take the stool next to the tap water.
+
+matteo (calm): You came.
+{if asked_reason}
+matteo: You asked me for one good reason. I've been sitting here trying to think of a better one than the truth.
+{elif kept_dancing}
+matteo: Thank you for the second song. I know it wasn't for me.
+{elif made_him_show}
+matteo: You made me put a light on. I'd gone nineteen days without anybody in this place knowing my face.
+{/if}
+{waved ? You raise your hand a few inches and swear his oath back at him. He goes slightly red above the collar. | You look at his hands. They are resting on the counter, scratched across the knuckles, with pencil lead in the skin.}
+
+~ guest
+!buzz
+< He is very handsome and he is going to be very boring about it. Come and sit with me instead.
+
+{noticed_hands ? His phone has not moved. You almost say so out loud. | You glance at his phone. It lies there, face down, as innocent as a stone.}
+
+? He is looking at your phone, and at the bright little key on it.
+* "Did you just write to me?" [noticed_hands]
+    matteo (worried): No. I wrote to you when you were at the window. Four or five times. I don't use...
+    He turns your phone round with one finger and reads it, and something goes hard along his jaw.
+    matteo: I don't use full stops.
+    !clue two_styles
+* "Do you always watch women from balconies?" [thrill+4]
+    matteo (sad): I wasn't watching you.
+    He hears how that sounds. He closes his eyes for a moment.
+    matteo: That is not a compliment and it's not an insult. I'll explain it if you let me. It takes a window.
+* Say nothing, take his glass, and drink his water. [thrill+7, stole_glass]
+    You drink all of it, looking at him over the rim. It is very cold and he lets you.
+    matteo (smile): I was told this place had thieves.
+    There it is again, that corner of his mouth. It appears to operate without his permission.
+
+A hand lands on the counter between you. Long fingers, one plain ring, a playing card held out like an invitation. The queen of hearts.
+
+-> c2_ilse
+
+:: c2_ilse
+!show ilse smirk, matteo worried
+ilse (smile): Forgive me, I'm stealing her. You had her for a whole song.
+
+She takes you by the elbow as though you had been friends for years. Her perfume is cold and expensive. At the table she sweeps the cards together without looking at them.
+
+ilse: Ilse Brandt. I'm in 414, on the other side of your wall. We share a balcony with a bit of iron in the middle.
+ilse (smirk): And you're Vera Lindt. I knew one of those once. People say she was taller.
+
+{dared_back ? "And you've got nerve," she adds. "I have it in writing." | She looks at your red dress the way other people look at a passport.}
+
+She pours you something colourless.
+
+ilse: Does the left pane still stick? You have to lift it as you pull. I had that room, a while ago, when I was still a person who opened windows.
+
+? She says it lightly. It lands heavily.
+* "You write beautiful messages, Ilse." [leverage+6, noticed_hands, named_ilse]
+    Her eyebrows go up. Then she applauds, two fingers against her palm.
+    ilse (smile): Forty minutes. The last one took three days.
+    ilse: The hotel gives us all the same name. Guest. Isn't it perfect? In this building anyone can be anyone.
+    !clue two_styles
+* "Tell me about the Vera you knew." [ilse_soft+1]
+    She lays down a card. It is the wrong card for the row and she doesn't seem to see it.
+    ilse (sad): She was fun. That was the whole trouble with her. She thought being looked at was a thing she did, and it turned out to be a thing that was done.
+    ilse (cold): Drink up.
+* "And what is it you want from me?" [thrill+4]
+    ilse: Entertainment. It's two hundred years since anything happened here.
+    ilse (smirk): I want to see what you do when somebody tells you that you wouldn't dare.
+* Turn over the top card of her deck. [thrill+5]
+    Queen of hearts. You turn the next one. Queen of hearts.
+    ilse (smile): Oh, I like you.
+    ilse: All of them are, darling. It saves so much time.
+
+Dario Valli comes through the room like a man walking on a carpet that only he can feel. He is silver at the temples and beautifully shaved. He bows to Ilse, and he bows, a little lower, to you.
+
+dario (smile): Signora Lindt. {played_vera ? As you remember it, I hope. | {told_dario_no ? For your very first visit, you've found the best table. | Welcome to the bar.}} The gentleman in the corner would like to offer you both a drink. He has seen you dance.
+
+The tip of the cigar in the corner glows once. {has_picture ? You think of a red point in a black window. | It is the only red light in the room.}
+
+? The gentleman in the corner. The fifth floor that isn't there. A card that says welcome back.
+* "How has he seen me dance, Signor Valli? His table faces the sea." [leverage+7, caught_dario]
+    Nothing moves in Dario's face. It is the most suspicious nothing you have ever seen.
+    dario (cold): The signora has a gift for geography.
+* Raise your glass to the corner and drink. [thrill+6, exposure+5, toasted]
+    The shirt front inclines itself. A voice like good gravel says, across the whole room:
+    tibor (smile): Better than last year.
+    Beside you Ilse's hand closes around her glass until the knuckles turn white.
+* "Tell him I'm not thirsty." [reputation+5, refused_drink]
+    dario: He will be desolate.
+    tibor (smile): He'll live.
+    It comes out of the dark in a voice like good gravel. Two or three people laugh. Ilse does not.
+
+-> c2_three
+
+:: c2_three
+!show matteo calm, ilse smirk, nives calm
+You leave at half past twelve with three invitations. You did not ask for any of them.
+
+Matteo's is a key card, slid under your palm on the counter. On the sleeve he has drawn your window. It's a good drawing. It has measurements.
+
+matteo (soft): Come and see it from my side. Bring the phone. Leave the door open if you like, I would.
+
+Ilse's is written on the queen of hearts. *One o'clock, your balcony. This time I choose the music. Unless you wouldn't dare.*
+
+And Nives, holding the lift with her foot, puts something small and cold in your hand without looking at you at all. It is a flat steel key with no number on it.
+
+nives (calm): I'm on my break until two. I'm not suggesting anything.
+
+? One night. No wind. Three doors.
+* Go to 408 and look at yourself through his window. [thrill+4] -> a3_room
+* Take the queen of hearts out onto the balcony at one. [thrill+8] -> b3_music
+* Take the key, and go and find the floor that isn't there. [leverage+6] -> l3_stairs

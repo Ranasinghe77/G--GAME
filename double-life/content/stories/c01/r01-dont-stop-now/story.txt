@@ -1,0 +1,44 @@
+title: Don't Stop Now
+tagline: Forty dark windows. You counted. You counted wrong.
+themes: exhibitionism, blackmail
+mood: seductive, playful, dangerous
+setting: the Hotel Bora in Trieste, a courtyard hotel in a heatwave, one night until the wind comes
+premise: She dances at an open hotel window under a borrowed name and gets a message from inside the building. Three people are watching her window for three different reasons, and the name she borrowed belongs to a woman who was ruined in that same room.
+opening: A song with eleven seconds left and a phone lighting up on the bed: "don't stop now".
+meters: thrill 25, exposure 15, reputation 60, leverage 5
+
+[cast]
+guest | Guest | 30 | - | - | the anonymous sender of the hotel's room-to-room messages | to be heard | is not one person
+matteo | Matteo Kosic | 34 | m01 | open | the man at the window of 408 | wants to find and destroy a hidden camera | he built the system it belongs to
+ilse | Ilse Brandt | 35 | w28 | evening | the pale woman in 414 who likes to win | wants to know who sent a woman under that name | she is the real Vera Lindt
+dario | Dario Valli | 47 | m12 | suit | night manager, courteous to the bone | sells other people's private evenings to five buyers | he owes the buyers a film he no longer has
+nives | Nives Abate | 29 | w07 | uniform | night porter with every key but one | wants somebody to open the fifth floor | she gave you 412 on purpose
+tibor | Tibor Halasz | 52 | m06 | evening | a collector who never sits near the light | wants the first film of the summer | he has never paid with his own money
+
+[routes]
+admirer | The View from 408 | The man across the courtyard asks you to see your window from his side.
+rival | Two Veras | The pale woman next door dares you, and you dare her back.
+lens | The Fifth Floor | The lift has no button for five. You go there anyway.
+
+[clues]
+register | The borrowed name | You signed as Vera Lindt. The last Vera Lindt in room 412 never checked out.
+above_you | He looks above you | The man in 408 is not looking at you. He is looking at the top of your window.
+hands | Both hands on the rail | A message came while the man in 408 had both hands in plain sight.
+two_styles | Guest writes two ways | One Guest never uses a capital letter. The other never forgets a full stop.
+card | Welcome back | A card under your door greets a woman you have never been.
+no_five | One, two, three, four, six | The lift has no button for the fifth floor.
+
+[twists]
+l3_console | "Guest" is two people: Matteo in 408 and Ilse in 414 share one anonymous name | planted: ch1_light, c2_bar
+a4_sticker | "Don't stop now" was never flirting. Matteo needed the hidden camera to keep looking at her so that he could find it, and he installed it himself | planted: ch1_pane, a3_room
+b4_true | Ilse is the real Vera Lindt | planted: c2_ilse, b3_music
+
+[endings]
+both_hands | Both Hands | romance | Someone has to confess before he is caught.
+sticker | The Technician | bittersweet | Read the small print on the machine, and do not forgive it.
+two_veras | The Second Vera | triumph | Let the audience be the show.
+sold | Sold | ruin | Hesitate in front of the wrong five chairs.
+house_lights | House Lights | triumph | Forty windows, one switch.
+management | Under New Management | power | Take the offer nobody should take.
+vacant | Room 412, Vacant | escape | Leave before the wind does, and take something with you.
+*welcome_back | Welcome Back, Vera | freedom | Three people want the same wall opened. Someone has to introduce them, and someone has to use her real name.

@@ -1,0 +1,398 @@
+== 3 | Ilse's Music | balcony | ilse smirk
+
+:: b3_music @rival
+At one o'clock you step out onto your balcony in the red, and she is already on hers, with a tiny gramophone that must be older than both of you put together.
+
+{named_ilse ? "No more little keys," she says. "You've caught me at my letters. Now I have to be interesting in person." | She holds up her phone, and lets you see her press the button. Yours buzzes in your hand. *Good evening, neighbour.* So that's one Guest accounted for.}
+
+There's a wrought iron screen between the two halves. It comes up to your ribs. She has hung a silver shoe on it by the heel.
+
+ilse (smirk): Rules. I dare you, you dare me. Whoever says no goes home. And no asking why until the end, because *why* is how people get out of things.
+
+She lowers the needle. It is a slow old tango with a scratch in it. For a moment, she looks as if she'd like to lift the needle off again.
+
+ilse: You first. To the end of the record. And do it properly. Not for them.
+She nods at the forty dark windows.
+ilse (soft): Do it as if you still thought you were alone.
+
+? The scratch goes round. Tick. Tick.
+* Dance as if you were alone. [thrill+9, exposure+5, ilse_soft+1]
+    It's much harder than dancing for forty windows. You have to go and find the woman you were at eleven o'clock, with bare feet and no idea, and borrow her for three minutes. When you open your eyes, Ilse isn't smirking. She looks like somebody listening at a door.
+* Dance straight at her. [thrill+10, exposure+6]
+    You decide who the audience is. You put both hands on the iron, and you don't take your eyes off her once, and by the second verse she has stopped tapping her finger.
+    ilse (smile): That's cheating. It's very good, but it's cheating.
+* Hold out your hand across the iron. "Properly takes two." [thrill+8, ilse_soft+1]
+    She looks at the hand. She takes one step towards it, and stops dead, with the toe of her shoe exactly on the edge of the third tile.
+    ilse (cold): I don't dance on this side.
+
+You notice her feet, then. All night they've been doing something odd. There are nine tiles on her balcony, and she uses six. She turns at the third one from the rail each time, without looking down, the way people turn at the edge of a pool they once fell into.
+
+Over the roofs, for one second, something red opens and closes in the glass of your window.
+
+ilse (cold): My turn, I think. Dare me. Go on. Something with teeth.
+
+? You have been handed a very sharp instrument.
+* "Go down to the lobby in my red shoes, and sign the book as {name}." [thrill+6, truth_name]
+    ilse (shocked): Is that you? {name}?
+    She says it twice, trying it for size. Then she puts on your shoes, which are too small for her, and goes. From the balcony you hear her heels cross the marble, stop, and come back slower than they went.
+    ilse (soft): There's a date in my square.
+    She doesn't seem to notice what she's said. {signed_out ? You wrote that date. You say nothing, and you feel the hair stand up on your arms. | You say nothing. You put it away with the tiles.}
+    !set her_square
+* "Come and stand where I'm standing. One minute." [leverage+7]
+    You watch her want to. She gets as far as the third tile. In the lamplight you see the pulse in her throat.
+    ilse (worried): Ask me for something else.
+    "You said whoever says no goes home."
+    ilse (sad): I've been trying to go home for a year, darling. Ask me for something else.
+* "Steal the cigar out of the gentleman's mouth." [thrill+7, stole_cigar]
+    She's gone for six minutes. When she comes back there's a cigar between her fingers, bitten at one end, and two red spots on her cheekbones.
+    ilse (smirk): He said thank you.
+    ilse (cold): He looked straight at me, and he said thank you, and he had no idea in the world who I was.
+
+!sound thunder
+Far out over the water something grumbles in its sleep.
+
+ilse (intense): Now yours. The man in the corner thinks he bought a woman called Vera. Go down there and be her. Find out what it was he paid for.
+
+? She isn't playing any more. She's just forgotten to change her voice.
+* "What will he see that I should know about?" [leverage+5, briefed]
+    ilse: He'll test you. He'll ask what was playing the last night.
+    She lifts the needle off the record, very gently, and hands you the disc. It is still warm.
+    ilse: It was this.
+* "I wouldn't dream of saying no." [thrill+8]
+    ilse (soft): No. That's what frightens me about you.
+* "And if I say no to this one?" [reputation+4]
+    ilse (cold): Then I go down there as myself, and I don't know what I'll do.
+    That isn't a threat. It's just the most honest sentence she's come out with all evening. You put your shoes back on.
+
+-> b4_table
+
+== 4 | The Man Who Paid | bar | tibor smile
+
+:: b4_table @rival
+!sound glass
+His table faces the sea, but he has turned his chair to face the mirror. In it you can see the whole bar, and the lift, and yourself, arriving.
+
+tibor (smile): Forgive me for not getting up. My knees are older than the rest of me.
+He is silver all over, like a good spoon. {stole_cigar ? There's a fresh cigar in front of him, and he's laid his hand beside it as if it might be taken too. | The cigar in front of him has still not been lit.}
+
+{if toasted}
+tibor: You drank to me. I was touched. People don't, as a rule.
+{elif refused_drink}
+tibor: You weren't thirsty, I'm told. I've been sitting here being desolate.
+{/if}
+
+tibor: Vera. You're taller than you are on the wall.
+
+? On the wall.
+* "Everybody's smaller when somebody else is holding them." [thrill+6, leverage+6]
+    His eyebrows acknowledge it. He makes a small note in the air with one finger, like a man at an auction.
+* "And you're older than you are in the dark." [thrill+8]
+    There is a dreadful pause and then he laughs so hard that he has to put down his glass.
+    tibor (smile): Oh, he told me you had gone quiet. He told me there was nothing left of you.
+* Sit down, and don't speak, and let him fill it. [leverage+8]
+    He fills it. They always do. In two minutes you've learned that there are five of them, and that they don't use names, and that it is *all quite tasteful*.
+
+tibor: Humour me. What was playing, the last night?
+
+? {briefed ? The record is still warm under your arm. | You think of a gramophone and a scratch.}
+* "A tango. It had a scratch in it." [leverage+10]
+    tibor (soft): It had a scratch in it.
+    He says it reverently, like a man who thinks he was there. You would like very much to push him into the sea.
+* "You paid for the pictures. The music's extra." [leverage+8, thrill+5]
+    He's delighted. He pats his breast pocket, as if there were a purse in there that he might actually open.
+* "I don't remember. I was busy being looked at." [ilse_soft+1]
+    tibor (cold): Hm.
+    The hand by the cigar draws back an inch. He does go on talking. But he is talking to you now, and not to her, and he's choosing his words.
+
+tibor: He promised us that night, and he never delivered. *The last evening of Vera Lindt.* He says the file was damaged. A year of excuses! And now here you are, and he tells us half past two, in the card room, and live.
+tibor (smile): I told the others, one shouldn't gamble with other people's money, and then I went and did it again.
+
+? He said that last part to his glass.
+* "Whose money?" [leverage+12, knows_money]
+    It is amazing how fast a silver man can go grey.
+    tibor (worried): A figure of speech.
+    "Is it?" you say. "I'd have thought a foundation would call it something else." You are guessing. You're guessing from a small enamel pin on his lapel, a white lamb on a blue ground, and you see it hit him like a stone.
+* "Five of you. How sweet. Do you hold hands?" [thrill+5, exposure+3]
+    tibor (cold): We don't look at one another at all. That is the arrangement.
+    You keep that. An audience whose members can't bear to be seen. It's practically a handle.
+* "Half past two. Do I need an invitation to my own evening?" [leverage+6, has_chip]
+    He finds this charming. He puts a black gaming chip on the table and pushes it across with one finger.
+    tibor (smile): Fifth chair. The dentist has cancelled.
+
+-> b4_true
+
+:: b4_true @rival
+!bg hotel-corridor
+!show ilse worried
+She is waiting by the lift with her arms wrapped around herself, in a corridor that's as hot as a mouth.
+
+ilse (intense): Well? What did he say? Did he say I was taller?
+
+It takes her a second to hear it. It takes you no time at all. Nine tiles and she uses six. The left pane, you have to lift it as you pull. {her_square ? *There's a date in my square.* | *I had that room, when I was still a person who opened windows.*}
+
+!heart
+? You're standing in a corridor with a woman who has just stopped being Ilse Brandt.
+* "He said you were smaller, Vera. He's an idiot." [ilse_soft+2]
+    Her mouth goes out of shape. She laughs, and it's wet, and she wipes it off with the back of her wrist as though it were lipstick.
+    ilse (sad): Nobody's called me that out loud in a year.
+* "You sent me in there wearing your name." [angry_ilse, leverage+4]
+    ilse (cold): You were wearing it when you came.
+    ilse (sad): I saw it on a room list, and I thought he had found somebody and hired her to be me. To make me come out. I've been trying all night to hate you. You won't stand still for it.
+* Say nothing. Take off the red scarf, and put it round her shoulders. [ilse_soft+1, thrill+3]
+    She holds the ends of it, tight, like somebody on a boat.
+    ilse (soft): It used to be mine, that colour.
+
+ilse: I paid him. Twice. Then I had nothing left to pay with, so I died a bit, on paper. New name. New everything. And I came back for the film, because as long as it's in this building, so am I.
+
+~ guest
+!buzz
+< Signora Lindt. Half past two. The usual window, if you please. Your gentlemen are so looking forward to it. D.V.
+
+? She reads it over your arm.
+* "He thinks I'll be up there. Dancing." [leverage+5]
+    ilse (smile): And where will you be?
+* "Do you want to burn it down, or do you want to be seen doing it?" [thrill+9, ilse_soft+1, wants_show]
+    She thinks about it properly, with her head on one side.
+    ilse (smirk): Can I have both?
+* "You could still go home. I'd do this for you." [reputation+5]
+    ilse (angry): No.
+    ilse (soft): No. But thank you. You're the first person who's offered to leave me out of it.
+
+-> b5_plan
+
+== 5 | Five Chairs | card-room | ilse intense, tibor calm
+
+:: b5_plan @rival
+!bg hotel-corridor
+!show ilse intense
+{has_chip ? You have a black chip and a chair. | You have no chip and no chair, but you do have the lock-picking skills of a woman who owns hairpins.} The card room is at the end of the first floor, behind a door that pretends to be a panel. Through it comes the sound of five people carefully not talking to each other.
+
+{asked_vera ? *She thought nobody could see her window*, Nives had told you. She's standing beside you now, and she's picking wax off a candlestick. | She's picking the wax off a candlestick, in tiny pieces.}
+
+ilse: They put the chairs in a row, facing the wall. The light's behind them. They never turn round. That's the etiquette.
+
+? Two women in a dark corridor. One minute to half past two.
+* "Then we walk in through the light." [thrill+10, plan_light]
+    ilse (smile): In front of the screen?
+    "In front of the screen. As a double bill."
+* "I'll take the fifth chair. You wait for the dark." [leverage+9, plan_chair]
+    ilse: And what happens in the dark?
+    "Somebody says a name," you tell her. "I just want to see which one of them jumps."
+* "Give me your phone. It has a flash, hasn't it?" [leverage+10]
+    She looks at the phone. She looks at the door. Then slowly, all the way up to the eyes, she begins to look like the woman who used to have that room.
+
+-> b5_room
+
+:: b5_room @rival
+!bg card-room
+!show tibor calm, dario smile
+!sound door
+Five chairs. {has_chip ? One of them is empty. | One of them's empty: the dentist, it appears, has a conscience or a cold.} On the far wall, as big as a barn door, is your room. The lamp, the bed, the tall window. It's a peculiar feeling. It looks so much prettier than it is, and so much smaller.
+
+dario (smile): A moment's patience, gentlemen. She's always a little late. It's part of the charm.
+
+The empty room goes on being empty on the wall. Somebody coughs. In the row of chairs four people look rigidly to the front, like passengers.
+
+{if plan_light}
+You take Vera's hand and you walk into the beam.
+Your two shadows go up the wall, enormous, right in the middle of your own bed. Somebody gasps. You had wondered what it would be like, standing on the wrong side of the picture with the light in your eyes. It's like the window. It is exactly like the window. You just have to know that they're there.
+{elif plan_chair}
+You sit down in the fifth chair and cross your legs. The man beside you goes stiff. He doesn't turn his head. He's not allowed to.
+"I do hope she comes," you whisper to him. "I've heard she's much taller this year."
+You feel it go down the row, from shoulder to shoulder, like a cold draught.
+{else}
+You kneel down behind the last chair and hold up two phones, yours and hers. Your hands are quite steady. You would've expected something else from them.
+"Gentlemen," you say. "And madam. Eyes to the back, please."
+They all turn round. It's a reflex. Nobody can help it. The flash goes off like a slap.
+!sound camera
+!set has_faces
+{/if}
+
+!show dario shocked, tibor worried
+dario (cold): Signora Lindt. You're in the wrong room.
+
+? {name}, says the sensible part of you, there are six of them. It has a point. The rest of you is having the night of its life.
+* "Which one of us are you talking to?" [thrill+10, leverage+8]
+    Behind you, Vera steps out of the dark and into the beam, and lets the silver dress catch it. Nobody in the row says a word. But one after another, they look. They look at her, and then at the wall, and then at her, and you see them discover that the woman on the wall has a face that can look back.
+    -> b5_names
+* Say the name of the foundation, loudly. [leverage+14] {if knows_money}
+    You say it, and then you say "white lamb, blue ground" and point.
+    tibor (shocked): I have never been here. I'm not here now.
+    The other three move their chairs away from him. It's a tiny movement. It's the most disgraceful thing you've ever seen, and you have to bite your lip.
+    -> b5_names
+* "Play it. Go on. Show them the last evening of Vera Lindt." [leverage+6, thrill+6]
+    dario (worried): It's not... the file is damaged.
+    ilse (cold): It isn't damaged. You never had one. I saw your little red light that night. I closed the curtains and I packed, and you've been selling them an empty room for a year.
+    There's a silence. Then, from the third chair, a dry judge's voice says: "I should like my money back."
+    -> b5_names
+* Stay polite. Ask them all to leave, and promise that you'll say nothing. [reputation+3, exposure+10]
+    It is what a reasonable person would do. You hear yourself being reasonable. You see Dario hear it too, and you see him begin to smile.
+    dario (smile): You see, gentlemen? They always are, in the end.
+    -> b5_slip
+
+:: b5_slip @rival
+!show dario smile, ilse worried
+He hasn't raised his voice. He walks round the projector and stands between you and the door, so courteously that it takes you a second to see that it *is* between you and the door.
+
+dario: She'll say nothing. And do you know why? She signed a false name in my book, and she danced for a camera she had seen. She looked straight at it. I've got four minutes of it, and I can make it look like anything I like.
+
+? On the wall your own empty room is waiting for you.
+* "Then make it look like this." Turn the projector round, on them. [thrill+9, leverage+10]
+    It's hotter than you expected and it screams on its stand. The beam goes over the chairs like a lighthouse. Four people throw up their hands in front of their faces, and Vera, bless her, has got her phone out before the second scream.
+    !sound camera
+    !set has_faces
+    -> b5_names
+* "What do you want for it?" [exposure+12, reputation-10]
+    ilse (shocked): Don't. {truth_name ? {name}, don't. | Don't ask him that.} That's how it starts. That is *exactly* how it starts.
+    -> end_sold
+* Walk past him. Just walk. [thrill+5, exposure+8]
+    He lets you. That's the dreadful part. He even holds the door.
+    -> end_sold
+
+:: b5_names @rival
+!show ilse intense, dario cold
+!sound thunder
+The lamp in the projector flickers. Somewhere above you the entire building takes a breath.
+
+ilse (intense): That's the bora. Oh, he's forgotten. He's left all the windows open.
+
+-> b6_wind
+
+== 6 | House Full | windows | ilse smile, dario worried
+
+:: b6_wind @rival
+!sound glass
+You both run for the courtyard, and you get there as the wind does.
+
+It comes over the roof like water over the side of a bath. Forty windows bang inwards. Forty pairs of curtains stream out into the dark, and behind them, all at once, is everybody. People in towels. People in the wrong rooms. A card school. A bishop, or someone dressed as one. Nobody has had time to arrange a face.
+
+High above, in a black window on a floor that isn't there, one red eye swings left and right and doesn't know where to look first.
+
+ilse (smile): Look at them. Oh, look. It isn't just us. It never was.
+
+Four people with their collars turned up are trying to cross the courtyard without being recognised by anyone, including one another. Dario Valli is coming after them with his arms out, like a man trying to herd cats in a gale.
+
+? {has_faces ? You've got their faces on two phones. | You've got no pictures. You do have an audience.} You've got about half a minute.
+* Climb on the rim of the fountain, take a bow, and introduce Vera Lindt. [thrill+12, exposure+6]
+    -> b6_bow
+* "Signor Valli! Your guests are leaving without paying!" [thrill+7, leverage+7]
+    You have a good loud voice when you want one. It goes up the four walls and comes back with interest. All around the courtyard, heads come out.
+    -> b6_bow
+* Let them run. Go up with her, and find the machine. [leverage+8]
+    -> b6_five
+* Take her hand, and ask her what she wants. [ilse_soft+1, reputation+4]
+    ilse (soft): What I want?
+    She turns the question over. You get the impression that it's been in storage for some time.
+    ilse (intense): I want to close that window. Myself.
+    -> b6_five
+
+:: b6_bow @rival
+{wants_show ? *Burn it down, or be seen doing it?* She did ask for both. | There are people who are born knowing how to stand on a fountain.} It's a good fountain for the purpose. You get up on the rim with the wind trying to undress a palm tree beside you, and you hold out your hand, and she looks at it. There are tiles here as well. She looks down at them. Then she steps over every single one.
+
+ilse (smile): Good evening. My name's Vera Lindt. I stayed in 412. I believe that some of you have already seen me dance.
+
+Up on the third floor a woman puts down her cake and begins to clap. It isn't much of a sound at first, in that wind.
+
+? The four collars have almost got to the door.
+* "Those four have too. Do say hello to them." [leverage+10, thrill+6]
+    Every head in the courtyard turns. It's very quick. You can actually see it happen to them, one, two, three, four. The oldest feeling in the world, and they had never had it before.
+    -> end_two
+* Say nothing, and just point at the red eye on the fifth floor. [leverage+7, exposure+3]
+    Forty windows look up. The eye looks down. For once it's outnumbered.
+    -> end_two
+* Ask the third floor for some music. [thrill+9]
+    Somebody up there has a trumpet. Of course they do. It takes him a moment to find the tango, and he puts in the scratch by accident.
+    -> end_two
+
+:: b6_five @rival
+You go up through the staff door with your skirts in your fists. Nives is sitting on the bottom step with a bag of oranges, guarding nothing in particular, and she moves her knees aside to let you by.
+
+nives (calm): Fifth floor's closed for renovations, ladies. Mind the paint. There isn't any.
+
+508 isn't locked. The machine stands at the open window with the curtains streaming past it on both sides. {her_square ? It has a little silver sticker on it, and somebody's name. | It's smaller than you'd both imagined.} When Vera walks in, it hears her. It turns round, and opens its eye, and looks.
+
+She stands still. You watch her not step back.
+
+? She is on the wrong side of the third tile.
+* Hand her the silver shoe. [thrill+7, ilse_soft+1]
+    She weighs it. It has a steel tip on the heel, that shoe. You'd wondered why she had hung it up so carefully.
+    !sound glass
+    It takes her three swings. She says a word with each of them, and you'll never tell anyone which words.
+    -> b6_after
+* Turn it to the wall, and let her pull out the plug. [reputation+5]
+    You do it together. The motor sighs. The red goes out, and it's odd how much bigger the dark is without it.
+    -> b6_after
+* Stand next to her and look straight into it. [thrill+9, exposure+4]
+    "Smile," you say. She does. It's the last thing it ever records, two women in a gale, absolutely unafraid of it. You've still got the still.
+    -> b6_after
+
+:: b6_after @rival
+On the shelf behind the machine there are boxes, with a room and a date on each. She finds hers without having to look. She opens it.
+
+It's empty.
+
+ilse (shocked): He never had it.
+ilse: A year. I've been hiding for a year from an empty box.
+
+? She starts to laugh, and it might go either way.
+* Laugh with her. [thrill+6, ilse_soft+1]
+    It goes the good way. You end up on the floor, both of you, with your backs against forty other people's evenings, wiping your eyes on the curtains.
+    -> b6_choice
+* "Then sign out, Vera. The square's still there." [reputation+6]
+    {signed_out ? "Somebody has beaten me to it," she says. "In dreadful handwriting." "I'll have you know that's my best slant," you say. | She looks at you, and gets up, and holds out her hand for you like a woman who has a train to catch.}
+    -> b6_choice
+* Hold her until it decides. [ilse_soft+1, reputation+3]
+    She is shaking, and then she isn't. The wind goes on for both of you.
+    -> b6_choice
+
+:: b6_choice @rival
+There are ten other boxes that aren't empty.
+
+? They're light. You could carry them all.
+* Take them down to the courtyard, and read out nothing but the room numbers. [leverage+8, thrill+5]
+    "Three-oh-seven, eleventh of June," calls Vera Lindt from the rim of the fountain. "If this is yours, come and get it. Nobody's seen it. Nobody's going to."
+    -> end_two
+* Leave with them, now, the two of you, before anybody thinks of stopping you. [thrill+6, exposure-5]
+    -> end_vacant
+* "I know a man in 408 who's been looking for these. And I haven't told you my name." [reputation+8] {if noticed_hands and truth_name}
+    -> end_welcome
+* Give them to Nives. She's been waiting longer than either of you. [reputation+6]
+    nives (shocked): All of them?
+    Nives sits down on the stairs with ten boxes in her lap and an orange on top. She says she knows every one of those rooms. She made the beds.
+    -> end_two
+
+:: end_two @rival
+In the morning there are two women at the best table in the breakfast room, one in red and one in silver, both of them in last night's dresses, and nobody has the nerve to bring them the bill.
+
+{has_faces ? Your phones lie side by side next to the butter. Four faces, caught with their mouths open. You haven't decided what to do with them. It's such a pleasant thing, not to have decided. | You haven't a single photograph of the four of them. It doesn't matter. They'll be seeing themselves for years.}
+
+{angry_ilse ? "I'm still a little cross with you," you tell her. "I know," she says, and butters your toast for you. | She has cut your toast into soldiers. Neither of you mentions it.}
+
+{ilse_soft>=3 ? She's sitting with her back to the wall and her face to the window, and for once she hasn't checked how many tiles there are. | She has counted the tiles. You saw her do it. Then she put her chair on the ninth.}
+
+ilse (smile): You could keep the name, if you like. I've got used to the other one.
+"We could share it," you say. "I'll have it for weekends."
+
+Dario Valli's desk is empty. Someone has left the guest book open on it. Next to the ninth of August, in the clean white square, there are two signatures, one on top of the other, so that you can't quite tell where the first one stops.
+
+Vera reaches up behind her, without looking, and pulls the curtain wide open.
+
+ilse (soft): There. Let them look.
+
+!end two_veras
+
+:: end_sold @rival
+You get as far as your own door. There's a card under it.
+
+It's the same cream card, with the same little wind blowing on the crest. *With the compliments of the management*, it says, and there is a number, and it isn't a telephone number. It's a price. It's very reasonable. They always are, the first time.
+
+You hear Vera go past along the corridor, slowly, carrying her shoes. She stops outside. You can see the shadow of her feet.
+
+ilse (sad): I waited for a week to be angry. Don't do that. Be angry today.
+ilse: I'm in 414 until noon. After that I'm nobody at all again.
+
+You sit on the bed in the red dress. The curtains are closed. You didn't close them.
+
+{thrill>=60 ? It's a quarter past three. Noon is a long way off, and you've got a pen, and the back of that card's completely blank. | It is a quarter past three in the morning, and the wind's banging on the glass like somebody who wants to be let in.}
+
+!end sold

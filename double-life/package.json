@@ -1,0 +1,33 @@
+{
+  "name": "double-life",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Offline interactive fiction for Android.",
+  "scripts": {
+    "check": "node tools/validate.ts",
+    "check:all": "node tools/validate.ts --all",
+    "similar": "node tools/similarity.ts",
+    "pack": "node tools/pack.ts",
+    "dev": "vite",
+    "build": "node tools/pack.ts && vite build",
+    "typecheck": "tsc --noEmit",
+    "apk": "bash tools/android/build-apk.sh"
+  },
+  "dependencies": {
+    "@capacitor/android": "9.2.1",
+    "@capacitor/core": "9.2.1",
+    "fflate": "0.8.4",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "9.2.1",
+    "@types/node": "22.20.8",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "typescript": "7.1.2",
+    "vite": "8.4.5"
+  }
+}

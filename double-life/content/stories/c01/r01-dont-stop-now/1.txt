@@ -1,0 +1,169 @@
+== 1 | Don't Stop Now | hotel-room | matteo calm
+
+:: start
+The song has eleven seconds left when your phone lights up on the bed.
+
+You have danced through the rest of it with the curtains wide open. It is thirty-four degrees in Trieste, the window is taller than you are, and across the courtyard there is nobody to mind. You checked. Forty dark windows, a dry fountain, one sleeping cat.
+
+~ guest
+!buzz
+< don't stop now
+
+There is no number above it. Only the word Guest and a tiny brass key, the sign the Hotel Bora puts on messages sent from one room to another.
+
+So he is not in your past or in your contacts. He is in the building, he is awake, and he can see that you have stopped.
+
+? {~The next song starts without asking you.|The playlist, that traitor, goes straight into something slower.|A new song. Of course it is this one.}
+* Keep dancing. Slower. [thrill+10, exposure+6, kept_dancing]
+    You turn your back to the glass first. If somebody is going to look, he can learn some patience.
+    You take the slow song at half its speed, one hand in your hair, and you count to thirty before you face the courtyard again. Every window over there is exactly as dark as before. It is the nicest lie you have been told all day.
+    < thank you
+    Two words. No capital letter, no wink. He writes like a man passing you a tool.
+* Close the curtains. [reputation+4, exposure-5, closed_curtains]
+    The curtains are heavy old things and they close with a sound like a held breath let go. You stand in the brown dark behind them and discover that your face is warm and that you are smiling.
+    < no
+    < sorry. that sounded like an order
+    < i need the curtains open. i can't explain it in writing
+    You read that three times. It gets worse and better each time. Then you open the left one by the width of your own shoulders.
+* > Who is this? [asked_who]
+    < someone with a good view and very little time
+    > That's not a name.
+    < neither is the one you gave at the desk
+    You look at the door. It is locked. You look at the key card on the table, and at the paper sleeve it came in, and at the name on the sleeve, which is indeed not yours.
+* > Give me one good reason. [thrill+5, asked_reason]
+    < you dance like you've checked that nobody's there
+    < you missed one
+    That is either the best line anybody has ever used on you or a piece of information. You find that you want very much to know which.
+
+-> ch1_pane
+
+:: ch1_pane
+The room keeps its heat like a secret. You walk to the window with the phone in your hand. The glass is old and slightly wavy, two tall panes that open inward, and the reflection it gives back is a woman in a red dress with bare feet and a very straight back.
+
+~ guest
+< left pane. open it a little. a hand's width
+< then don't move for ten seconds
+
+? He wants you to stand still, lit from behind, in an open window.
+* Do it. Hold his ten seconds. [thrill+8, exposure+5, opened_pane]
+    You open the left pane a hand's width and stand there. One. Two. The night air smells of salt and hot stone. Five. Six. It is ridiculous how long a second is when you give it to somebody.
+    At nine, the pane shivers a little in its hinge, and for an instant a red spark slides across the old glass, high up, above your head. Then it is gone.
+    < got you
+    It takes you a moment to feel that this was not said to you.
+* Do it, but count out loud, and take twenty. [thrill+12, exposure+7, opened_pane, cheeky]
+    You open the pane, lean your shoulder on the frame, and count at him across the courtyard. Not loudly. Just enough to make it his problem. At fourteen you wink at forty dark windows on the principle that one of them deserves it.
+    At nineteen a red spark slides across the old glass above your head, as if someone had struck a match inside the reflection.
+    < ten would have been plenty
+    < but thank you for the wink
+* > You first. Turn a light on. [leverage+6, made_him_show]
+    Nothing, for the length of a held note.
+    < that's fair
+    < it's also a bad idea
+    < all right
+* > What happens in ten seconds? [asked_reason]
+    < i find out something i've wanted to know for a year
+    < and you'll have had some air
+    > That is not how you flirt.
+    < no. i'm told i'm bad at it
+    You open the pane anyway. You tell yourself it is for the air. You are not a very convincing liar when you are the only audience.
+    !set opened_pane
+
+-> ch1_light
+
+:: ch1_light
+!sound click
+Across the courtyard, on your floor, a lamp goes on.
+
+!show matteo calm
+He is standing at the balcony of 408 with both hands on the iron rail. White shirt, sleeves turned back, collar open to the heat. Dark hair pushed off his face as if it had annoyed him. {closed_curtains ? He looks relieved to see the curtain open, and a little ashamed of being relieved. | He looks like a man who has not slept and does not expect to.}
+
+He does not wave. He does not smile. And he is not, you slowly notice, looking at you. His eyes are fixed on a point above your head, at the top of your window, where there is nothing but old glass.
+
+!clue above_you
+
+~ guest
+!buzz
+< You have a wonderful sense of rhythm. Shall we find out whether you also have nerve?
+
+You look from the phone to the man. Both his hands are still on the rail. {asked_who ? A minute ago he had no name and no capital letters. Now he has excellent manners. | Something about the sentence bothers you, the way a picture bothers you when it hangs a finger's width from straight.}
+
+!clue hands
+
+?
+* Lift your hand and wave at him, slowly. [thrill+6, exposure+3, waved]
+    He sees it. It seems to bring him back from somewhere. He takes one hand off the rail and holds it up, flat, as if he were swearing an oath, and then a corner of his mouth gives up its dignity.
+    It is a good mouth. You file that away under Irrelevant and do not believe yourself for a second.
+* Hold the phone up, tap it, and point at him: you? [leverage+5, noticed_hands]
+    You hold up the screen. You point at it, then at him, and raise your eyebrows as far as they go.
+    He shakes his head. Then he does something odd. He lifts both empty hands, turns them over like a conjurer, and points to his own phone, which is lying face down on the sill behind him.
+    So one of these messages was his. And one of them was not.
+* Take a picture of him. Fair is fair. [leverage+8, exposure+2, has_picture]
+    You lift the phone and take it before he can decide how he feels about it. A man at a rail, a lamp behind him, a wall of dark windows above.
+    When you zoom in to look at his face, which is a perfectly normal thing to do, you see that the wall is not entirely dark. One floor higher, in the black window right over his head, there is a red point the size of a lit cigarette.
+    Nobody holds a cigarette that still.
+* Answer the message instead: "I've got nerve. What have you got?" [thrill+8, dared_back]
+    You type it with your eyes on him.
+    > I've got nerve. What have you got?
+    < A very good memory. And the best table in the bar.
+    The man in 408 has not moved. He has not touched a phone. He scratches his jaw, with a hand that would have to be extremely talented to be writing to you at the same time.
+
+-> ch1_call
+
+:: ch1_call
+!sound ring
+The telephone beside the bed rings. An actual telephone, cream coloured, with a cord. You did not know they still made that sound.
+
+!call dario
+dario (smile): Signora Lindt. Dario Valli, the night manager. Forgive the hour. A guest mentions music.
+
+It is the first time tonight that anybody has said it aloud, the name you signed at the desk six hours ago. It had seemed like a harmless little crime. There was an old guest book lying open for decoration, and you read a name in it upside down, and you liked the shape of it. Vera Lindt.
+
+dario: You are comfortable in 412? You have everything as you remember it?
+
+? As you remember it.
+* "I've never stayed here before." [reputation+3, told_dario_no]
+    A pause, exactly as long as a man needs to put down a pen.
+    dario (cold): Of course. My mistake. We have so many returning guests, and one hopes.
+    dario: Good night, signora. Do keep the curtains as you like them.
+    You had not mentioned the curtains.
+* "Exactly as I remember it." [leverage+10, thrill+5, played_vera]
+    You say it for the pleasure of saying it. A line in a play whose title you have not been told.
+    The pause that follows is so long that you can hear a clock at his end.
+    dario (cold): Then the signora has more courage than I was led to believe.
+    dario: We should talk, you and I. Not on this telephone.
+* "Which guest complained?" [leverage+5]
+    dario: The gentleman across the courtyard, I believe.
+    Across the courtyard the gentleman in question is sitting on his balcony floor with his back against the wall, doing something complicated with a pencil and a ruler. He does not look like a man who objects to music.
+    dario: Good night, signora. Do keep the curtains as you like them.
+    You had not mentioned the curtains.
+
+!hangup
+You put the receiver down. For a moment there is only the fan, turning the same hot air over and over like a person who cannot sleep.
+
+!sound paper
+Then something slides under your door.
+
+It is a cream card with the hotel's crest on it, the little wind with puffed cheeks. By the time you have the door open, the corridor is empty in both directions. {~There is a smell of lemon soap.|A service door is just finishing its swing.|Far off, a lift bell rings once.}
+
+Three words, in blue ink.
+
+Welcome back, Vera.
+
+!clue card
+
+~ guest
+!buzz
+< Midnight. The bar. Wear the red, since we have all grown so fond of it.
+
+? {name}, says the sensible part of you, and it is the only one in the building who uses that name. Lock the door.
+* Go down now, an hour early, and ask who Vera is. [leverage+4, went_early] -> c2_lobby
+* Go at midnight, in the red, like a woman who was invited. [thrill+8, exposure+4] -> c2_lobby
+* Text back first: "Which one of you is this?" [leverage+6, noticed_hands]
+    It is a shot in the dark. You watch it land.
+    The three little dots appear. They stop. They appear again.
+    < Clever.
+    And then, a moment later:
+    < what do you mean which one
+    You lie back on the bed and laugh at the ceiling until it stops being funny, which takes about four seconds.
+    -> c2_lobby
+

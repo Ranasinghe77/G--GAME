@@ -1,0 +1,71 @@
+:: hook
+The key card comes in an envelope with no stamp. It's for a hotel you've never heard of, in a city you've never been to, and it expires at noon tomorrow. There's nothing else in there but a strip of film with one single frame on it. You hold it up to the light. A tall window, two panes, a lamp. An empty room. On the back someone has written, in pencil: *This is the best seat in the house. Wear red.*
+
+So you go. Naturally you go. On the train you think up a name for yourself, and by the time you're standing at the desk you have forgotten it, and you read another one, upside down, out of an old book.
+
+? The porter's waiting with her pen.
+* Sign it with a flourish. [thrill+3]
+    She blots the ink as if it might run away.
+* Hesitate, just long enough for her to notice. [reputation+2]
+    She notices. She gives you the key to 412.
+* "What happens in this hotel at night?" [leverage+2]
+    "Nothing," she says. "People look out of the window."
+
+:: echo_matteo {if end=both_hands or end=sticker or end=welcome_back}
+~ matteo
+< i'm fixing a window in {~Graz|Split|Verona}
+< the left pane sticks
+* > You have to lift it as you pull. [thrill+2]
+    < i know
+    < i just wanted to hear you say it
+* > Is anyone standing behind it? [exposure-3]
+    < no. i checked upstairs first
+    < i always check upstairs now
+* > Is that a real message or are you looking for something? [leverage+3]
+    < both
+    < somebody asked me about you. a man with very good shoes. i told him i never found out your name
+
+:: echo_ilse {if end=two_veras or end=welcome_back or end=sold or end=vacant}
+~ ilse
+< I danced last night. On a balcony. All nine tiles.
+< {end=sold ? And you? Have you written back to that card yet? | I thought that you would like to be the first to know.}
+* > Who was watching? [thrill+3]
+    < Everyone, darling. I sent out invitations.
+* > Dare you to do it at noon. [thrill+4]
+    < Noon! You've got worse.
+    < Give me until Thursday.
+* > I need the kind of help you give. [leverage+4]
+    < Say the name of the hotel. I shall bring the shoe.
+
+:: echo_nives {if end=house_lights or end=welcome_back or end=vacant or end=sticker or end=two_veras}
+~ nives
+< There's a button for five now. The guests press it for no reason, just to see the light go on.
+* > Do you press it? [reputation+2]
+    < Every night. On my way down.
+* > Has anyone asked for me? [leverage+3]
+    < Twice. A gentleman, by your real name. I said we've never had anyone of that description, and I gave him an orange.
+* > And 412? [thrill+2]
+    < Booked. A woman on her own. I told her about the pane, and I told her why.
+    < She asked for it anyway!
+
+:: echo_dario {if end=management or end=sold or end=house_lights or end=both_hands}
+~ dario
+< {end=management ? Signora. The lady in 412 has asked who used to have the room. What do I say? | Signora Lindt. I'm permitted one message a week. I find I've nobody else to write to.}
+* > Tell the truth. It'll be a new experience. [reputation+3]
+    < I'm trying it in small amounts. It gives me a headache.
+* > What do you want, Dario? [leverage+3]
+    < To warn you, if you'll believe it. One of my five kept a copy of the bill. Your name's on it. The one you were using.
+* Leave him on read. [exposure-2]
+    The dots come up, and go away. They come up again. In the end he writes only this:
+    < I'd have done the same.
+
+:: echo_tibor
+~ tibor
+< Madam. I'm told that you have an excellent memory. I should like to know what you'd charge to lose it.
+* > More than a foundation can afford. [leverage+5]
+    < I was afraid you'd say that. I have resigned, by the way. For reasons of health.
+* > What was playing, Tibor? [thrill+3]
+    A whole day goes by.
+    < I don't remember. I've thought about it a good deal. I don't believe I ever listened.
+* > It isn't for sale. It never was. [reputation+4]
+    < No. That's what I keep telling the other four.

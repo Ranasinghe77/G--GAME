@@ -1,0 +1,425 @@
+== 3 | One, Two, Three, Four, Six | stairwell | nives calm
+
+:: l3_stairs @lens
+The steel key fits a door behind the ice machine that you'd have sworn was a cupboard.
+
+Nives is on the other side of it, on her break, sitting on a stair with her shoes off. She moves over to make room. The service stairs go up into the dark, and it's even hotter in here than it is outside.
+
+nives (calm): I've got every key in this house but one. He wears that one round his neck. A man who runs a hotel shouldn't have a key that he has to wear.
+
+? Above you the building ticks as it cools.
+* "Why me?" [nives_soft+1]
+    nives (sad): Because you read her name out loud. Six o'clock in the evening, no luggage to speak of, and you put your finger on *that* line. I thought it was a sign.
+    nives (smile): And then I thought, no, it's just a woman who does as she likes. That's better than a sign. So I gave you her room.
+* "You put me in that room on purpose." [angry_nives, leverage+5]
+    nives (worried): Yes.
+    nives: I should've told you there was something in there that bites. I thought, if I tell her, she'll be careful, and careful people never find anything. That was wrong of me, and I'd do it again.
+* "What do you want up there?" [nives_soft+1]
+    nives: I made the bed in 412 every day for four days. On the fifth I found a letter under the pillow. It didn't say who it was for. It said *please, somebody look up.*
+    She pushes one bare foot against the wall.
+    nives (sad): I'm the porter. I looked up. There's no button. I went back down and did the towels.
+
+{asked_card ? "And yes," she says, "it was me with the card." | She smells of lemon soap. So did the corridor, after the card. You look at her, and she looks at the ceiling.}
+
+She gives you a torch and half an orange. You're beginning to think she doesn't trust anyone who can't hold an orange.
+
+nives: Skip the seventh step and the twelfth. If I drop a tray, get out.
+
+~ guest
+!buzz
+< where are you. your window's empty
+!buzz
+< Your balcony is dull without you. Did he bore you to sleep?
+
+They come one after the other, not two seconds apart, under the same small brass key. {noticed_hands ? You knew it already. It's still strange to see it happen. | You stop on the sixth step. Nobody types that fast. Nobody changes manners that fast.}
+
+!clue two_styles
+
+? You could answer. You're nobody in particular, on a stair that isn't there.
+* > Look up. [thrill+4]
+    There is a long pause, and then both of them write at once.
+    < i can't. that's the whole problem
+    < At what, darling?
+* > I'm washing my hair. [leverage+4]
+    < at half past twelve
+    < In this heat? How wise.
+* Turn the phone off. [reputation+2, exposure-4]
+    The dark gets a good deal darker, and quieter, and it seems to you that it leans in.
+
+-> l3_console
+
+:: l3_console @lens
+!bg hotel-corridor
+!hide
+Up here there's a whole corridor under dust sheets, blue with moon. Somebody in good shoes has worn a path along the middle of the carpet. It goes to 508. You follow it, and put your bare feet exactly where his feet have been, and it makes you feel like a glove.
+
+The door isn't locked. Who'd lock a floor that isn't there?
+
+!heart
+It stands at the window on three legs. A black box and a long lens and a motor that purrs. It hears you, or it feels the draught, and it turns round and opens one red eye, and it has a good look at you.
+
+? You have never been looked at by something that didn't want anything.
+* Look back. All the way down. [thrill+8, exposure+4, stared_back]
+    In the lens there's a tiny woman in red, upside down. You wait until she looks as though she's enjoying herself. Then you step to one side.
+* Drop your scarf over its head like a parrot's cage. [thrill+5, leverage+4, covered_it]
+    It purrs for a bit, under the silk, and then it goes to sleep.
+* Walk round behind it, slowly, the way you would with a horse. [leverage+5]
+    It follows you as far as its neck will go. Then it gives up, and looks out of the window, a little hurt.
+
+Behind it there's a desk, and on the desk are two screens.
+
+The first shows your room, four-twelve, from slightly above. The bed, the lamp, the red shoes by the chair. It's a nice shot. Someone has thought about the composition.
+
+The second is the concierge desk's own message board, and it shows everything. Every little brass key. Every Guest to every Guest, all over the building, with the room number in grey beside it.
+
+*408: don't stop now*
+*408: i need the curtains open*
+*414: You have a wonderful sense of rhythm.*
+*414: Midnight. The bar.*
+
+!buzz
+Two rooms. Two people. One man who can't find his shift key, and one woman who's never lost hers. You've been carrying on with a crowd.
+
+And at the bottom of the screen there's a box with a cursor in it, blinking. *Send as: Guest. From: any.*
+
+{campaign ? You think of everyone who has ever hidden behind a number. | It takes you a moment to see what it is you're looking at.} It's a mouth. It's a mouth for the whole hotel, and there's nobody in it.
+
+? You sit down. The chair's still warm.
+* Write to 408, as the hotel: "Your view is right above your head." [leverage+5, told_matteo]
+    The answer comes up in grey. *408: who is this*
+    And then, *408: above my HEAD*
+    It's his first capital letter. You feel oddly proud.
+* Write to 414, as the hotel: "He never had the film of Vera Lindt." It's a guess. [leverage+8, told_ilse]
+    You couldn't say where the guess comes from. There is just something about a man who smiles that much at an empty square.
+    Nothing happens in 414 for a whole minute. And then through the floor you hear a gramophone stop in the middle of a bar.
+* Write to the gentleman in 601: "Your four friends are discussing you." [thrill+7, leverage+7]
+    *601: Who says so?*
+    *601: What are they saying?*
+    *601: Whoever you are, I'd like it noted that I've never given anybody my name.*
+    You have it noted.
+* Scroll back to last August. [leverage+4, read_log]
+    Four nights of *412*, and she never once writes first. *412: Who are you?* *412: What do you want?* *412: Please.* The last one's sent to every room in the building, at five in the morning. *412: Is anyone else awake?*
+    Not one little key in reply. You sit there and look at that for some time.
+
+!sound glass
+Down in the stairwell somebody drops a tray.
+
+-> l4_hide
+
+== 4 | A Man Alone with His Machine | control-room | dario calm
+
+:: l4_hide @lens
+You have as long as it takes good shoes to climb one floor.
+
+? Dust sheets, a desk, a curtain, a wardrobe.
+* Behind the curtain, on the windowsill, over a four-floor drop. [thrill+9, exposure+4, hid_curtain]
+    You stand on the sill with your toes over nothing. The curtain hangs an inch from your nose. If there were any wind at all tonight you'd be finished. {~There hasn't been any for nine days.|It's the first time you've been grateful for the heat.}
+* In the wardrobe, with the boxes. [leverage+7]
+    It's full of flat grey boxes, and each of them has a room and a date. No names. You've got forty-one evenings sticking into your back. You ease one out and hold it up to the crack of light. *412. 13 August. V.L.*
+    It doesn't weigh anything. You shake it. It's empty.
+    !set empty_box
+* Under the dust sheet, in the shape of an armchair. [thrill+7]
+    You arrange your arms like arms. It's amazing what comes back to you from party games.
+
+!sound door
+Dario Valli comes in, closes the door, and takes off his smile. He actually does take it off. Without it he looks like the man who comes to mend the lift.
+
+dario (sad): Good evening, my beauty.
+
+He's talking to the camera.
+
+He wipes its lens with his own pocket handkerchief. {covered_it ? He finds the scarf. He holds it for a moment, and then he folds it, and puts it on the desk, very straight. He doesn't look round. | He squares up the keyboard on the desk, a quarter of an inch to the left.} Then he sits down, and picks up the telephone.
+
+dario (worried): No, sir. Tonight, sir. She's here. Yes, the same room. No, there is no difficulty with last year's, it's only damaged.
+He listens. He has taken a thin steel key out of his collar, and he's running it along its chain, up and down, up and down.
+dario: No. They don't know that. If they knew that, they'd want their money back, and it isn't here any longer. It's in the roof. It's in the *boiler*. Do you know what it costs to keep forty windows clean?
+
+!clue card
+? He puts the receiver down, and rubs his eyes, and says to the empty room, "You can come out, signora. You've got my perfume of orange all over the stairs."
+* Come out as if you'd been about to anyway. [thrill+6, leverage+4]
+    You take your time. There's a cobweb on your shoulder, and you wear it like a decoration.
+* Stay exactly where you are, and answer him. [thrill+7, leverage+7]
+    "I can hear you perfectly well from here," you say.
+    He turns round slowly, twice. He's got no idea which piece of furniture he is talking to. You leave it like that for as long as it's funny.
+* Come out with your phone held up in front of you, recording. [leverage+10, has_voice]
+    "Say the bit about the boiler again," you say.
+    dario (shocked): How long have you had that on?
+    You haven't. But you press the button now.
+
+-> l5_offer
+
+== 5 | The Offer | control-room | dario smile
+
+:: l5_offer @lens
+He doesn't shout, and he doesn't lock the door. He pulls the second chair out for you, and dusts it. It's the good manners that make the back of your neck go cold.
+
+dario (calm): You aren't Vera Lindt.
+"No."
+{caught_dario ? "And yet you knew which way his table faced," he says. "I should have gone home then." | He nods, as if a sum had come out.}
+dario: And he didn't send you. And the police don't go barefoot. So you're simply... what? You saw a name, and you put it on?
+
+? He really wants to know.
+* "It was the nicest thing in the lobby." [thrill+5]
+    It gets a laugh out of him, a real one, with a bit of rust on it.
+* "I wanted one night as somebody nobody could look up." [reputation+3]
+    dario (soft): Ah.
+    dario: And you got the one name in Trieste that I look up every night of my life.
+* "I'm somebody who counts floors." [leverage+6]
+    dario (smile): It took me the best part of a week to notice, you know. When I first came to work here. I was twenty-six. I was the lift boy.
+
+dario: Look at it. Go on. Everybody does it, signora. Everybody in a hotel is listening at the wall. I only asked who'd pay for a chair.
+
+He turns the screen towards you. {read_log ? You think of five in the morning, and *is anyone else awake*. | It's your room. It's still so pretty.}
+
+dario (intense): Eleven women have stood in that window. They all looked at the courtyard. They looked at the sky. They looked at themselves. You know what you did? You opened the pane, and you looked *up*. You're the first one who ever looked back.
+dario: I don't need another window. I've got forty windows. I need somebody who sits here, and knows which one to watch.
+
+!heart
+? And there it is. It isn't even an indecent proposal. It's a job.
+* "What does it pay?" [leverage+6, thrill+5, tempted]
+    He tells you. You'd rather he hadn't. For a second you can see it all from up here, the lamps going on and off across the courtyard like a piano being played, and nobody ever looking up. You'd be so good at it. That's what is awful about it.
+* "You told her it was finished. You told her she could buy it back." [reputation+6]
+    dario (cold): I told her a price.
+    "For an empty box."
+    {empty_box ? You put it down on the desk in front of him. It makes a small, hollow sound. | It's a guess. He looks at the wardrobe. It's a good guess.}
+    dario (worried): ...She closed the curtains. That night. She just closed the curtains. I'd already sold it.
+    !set knows_empty
+* "I'll think about it. Show me how it works." [leverage+10, tempted]
+    He's so pleased that it's nearly touching. He shows you the pan and the tilt and the follow. He shows you the board. He shows you, because he can't help himself, the big brown switch that's marked HOUSE.
+    dario (smile): The whole building. Every lamp. My predecessor used it for fires.
+    !set knows_switch
+* "And what if I say no?" [reputation+4]
+    dario (calm): Then I have four minutes of you in a red dress, and you signed a false name. I wouldn't like to do anything with it. I never like to. That's how you can tell I'm a gentleman.
+
+~ guest
+!buzz
+< {told_matteo ? i'm on the service stairs. which floor are you | still nothing at your window. i'm coming up to knock}
+!buzz
+< {told_ilse ? WHAT DO YOU MEAN HE NEVER HAD IT | Darling, it's twenty past two. Have you been eaten?}
+
+It's come up on both screens at once, in grey, beside his elbow. He reads it, and you see him begin to do sums.
+
+? Ten minutes until the five chairs. A key on a chain. A man who's better with doors than with people.
+* Ask to see the key. Nicely. Hold out your palm. [thrill+7, leverage+7]
+    He laughs. He really does lift it out from his collar to show you. A lonely man will show you anything, if you sound as if you'd like to see it.
+    You close your hand on it, and you don't pull. You just don't let go, either, and you look at him.
+    dario (worried): Signora. Please.
+    "She said please," you tell him.
+    He takes it off over his head himself.
+    !set has_key
+    -> l6_wind
+* "All right. I'm in. Go down and keep them warm for me." [leverage+9, accepted]
+    dario (soft): You mean it?
+    He holds out his hand. It's dry and warm. You wonder how many people have shaken it and then gone home and scrubbed. He leaves you there, alone, with everything.
+    -> l6_wind
+* Type to every room at once: "Go to your window." [thrill+9, exposure+5]
+    You've hit the key before he gets there. All over the building you can hear it, a tiny chime, forty of them, like a tray of glasses.
+    dario (shocked): What have you done?
+    "I've sold some more chairs," you say.
+    -> l6_wind
+
+== 6 | House Lights | control-room | dario worried, nives intense
+
+:: l6_wind @lens
+!sound thunder
+It begins with the dust sheets. They lift, all down the corridor, as if everybody under them had sat up.
+
+Then the bora hits the Hotel Bora, and it goes through it like a shout. Every window in the courtyard flies open. All the curtains stream out. The black glass of 508 smashes back against the wall, and there you are, on a floor that isn't there, with the whole house in front of you, and nothing in between.
+
+{hid_curtain ? You think of the windowsill, and your toes, and an hour ago. You sit down for a second. | You can taste salt.}
+
+!show nives intense
+Nives is at the door with her hair coming down and the broken handle of a tray in her fist.
+
+nives (intense): I don't know what I was going to do with this. Is he...?
+
+{if accepted}
+"Downstairs," you say. "He thinks I'm working for him."
+nives (worried): And are you?
+It's a fair question. You're in his chair.
+{elif has_key}
+You show her the key. She puts her hand over her mouth.
+Dario's sitting on the end of a dust-sheeted bed with his collar undone. He looks like a guest.
+{else}
+"There," you say, and she looks past you, and out. In thirty windows there are thirty people in their nightclothes holding their phones, looking about them for whoever it was who called.
+Dario has sat down on the floor with his back to the wardrobe. {knows_empty ? He's got the empty box in his lap. | He's looking at the boxes as if he'd never counted them.}
+{/if}
+
+? The board's under your hands. You could do practically anything. {knows_switch ? The big brown switch says HOUSE. | There's a big brown switch at the end of the desk, marked HOUSE.}
+* Throw the switch. [thrill+10, exposure+5]
+    -> l6_light
+* Stay in the chair a little longer. [thrill+5, tempted]
+    -> l6_chair
+* Type to 408 and to 414: "Fifth floor. Come and meet each other. Signed, {name}." [reputation+8] {if truth_name}
+    You type your own name, the real one. It looks very plain, beside all those little brass keys. It looks like somebody.
+    {if noticed_hands or told_ilse}
+    -> end_welcome
+    {/if}
+    You wait. *408: on my way.* But there's nothing from 414. She doesn't know who 408 is, and you didn't tell her, because you never quite worked out that she wasn't him. You hear one pair of feet on the stairs, instead of two.
+    -> l6_light
+* Fill a pillowcase with the grey boxes. [leverage+7, exposure-3, took_boxes]
+    nives (shocked): What are you doing?
+    "Checking out," you say.
+    -> l6_boxes
+
+:: l6_light @lens
+!sound click
+It takes both hands.
+
+Every lamp in the Hotel Bora comes on. Bedside lamps, and bathroom lamps, and the chandeliers on the stairs, and forty windows full of gold in the middle of the storm, and the people in them, blinking. The fifth floor comes on. It has been dark for so long that some of the bulbs burst for joy. There it is, a whole row of windows that nobody has ever counted, lit up like a birthday, with a camera in one of them, and a woman in a red dress standing right beside it.
+
+!show dario shocked
+They all look up. Every single person in that house looks up.
+
+? You're lit from head to foot in front of everybody, and for once in your life it isn't for fun. Though it is quite fun.
+* Point at the camera. Then point at the best table in the bar. [leverage+9, thrill+6]
+    It takes them a moment. Then in the top-floor window you see a silver head go down behind the back of a chair, and forty people see it with you.
+    -> end_lights
+* Use the public address. "Good evening. This is room 412." [thrill+9, exposure+4]
+    Your voice comes out of the ceiling of every room in the building. It's a very good voice. You tell them what the machine is, and where the button used to be. You tell them about five in the morning. It takes less than a minute. *Is anyone else awake?* you say, at the end, and you let go of the key.
+    And then somebody down on the second floor calls out, into the wind, "Yes!"
+    -> end_lights
+* Hand the microphone to Nives. [nives_soft+1, reputation+6]
+    She holds it like something that might go off.
+    nives (worried): This is the night porter. I've... There's been a letter for you all. I'm sorry that it's a year late.
+    She doesn't cry until she gets to the word *please*. By then there are lights going on in the houses across the street.
+    -> end_lights
+
+:: l6_chair @lens
+You look out over the courtyard, from above, with one hand on the stick. You try it. The lens slides along the third floor like a finger along a shelf. A man looking for his glasses. A woman who's writing something on her own arm. Two people laughing so hard that they have to hold on to the bed.
+
+They're so lovely when they don't know.
+
+nives (worried): {truth_name ? {name}. | Signora.} Come away from it now. {angry_nives ? You told me I should've warned you. I'm warning you. | It looks comfortable, that chair. It looked comfortable to him.}
+
+? {accepted ? You've already shaken hands. | You haven't said yes to anything. You haven't got up, either.}
+* Stay. Send Nives down for a pot of coffee. [leverage+12, reputation-15] {if tempted}
+    She looks at you for a long moment. Then she puts down the tray handle, and she goes, and you hear her count the stairs. You don't hear her come back.
+    -> end_manage
+* Get up as if the chair were on fire, and throw the switch. [reputation+6]
+    -> l6_light
+* Turn the camera round to face the chair. Then look at the screen. [thrill+6]
+    There she is. A woman in the dark with a blue light on her face, watching. {stared_back ? You had liked her so much better upside down. | It's funny. You came all this way to see who was in here.}
+    -> l6_light
+* "Show me which boxes you want kept, and which you want burned." [leverage+5]
+    nives (cold): That isn't mine to say. It isn't yours either.
+    You take your hand off the stick. It's a surprise to you how much you have to think about it.
+    -> l6_boxes
+
+:: l6_boxes @lens
+There are ten that weigh something, and one that doesn't. {empty_box ? You know that one already. | You shake it. *412. 13 August. V.L.* There's nothing in it at all, there never was, and you think that somewhere there's a woman who has paid twice for this.}
+
+nives (worried): There'll be police by breakfast. There'll be questions. You signed a false name.
+
+? The pillowcase isn't heavy. The service stairs come out behind the kitchens.
+* Take them all and go. Every box finds its owner, or the sea does. [thrill+8, exposure-8]
+    -> end_vacant
+* Put them on the front desk with the guest book, and light everything up. [reputation+7]
+    -> l6_light
+* Leave a note in the empty one, for whoever comes to look. [reputation+4]
+    *Somebody looked up*, you write.
+    -> end_vacant
+
+:: end_lights @lens
+It takes the wind until dawn to blow itself out, and by that time there's no one in the Hotel Bora who hasn't seen everybody else in their pyjamas. Breakfast is extraordinarily friendly.
+
+The man from 408 has turned up with a screwdriver. The woman from 414 has turned up with a silver shoe. They have been arguing on the fifth floor for an hour about who gets to go first. You leave them to it.
+
+nives (smile): He's in the kitchen. Dario. He asked if he might wait for them there. He's fixing the lift.
+
+She takes you down in it, to show you. One, two, three, four. And between the four and the six there's a clean round hole, with a wire sticking out, and under it, on a piece of tape, in the handwriting of a man who used to be the lift boy, *5*.
+
+She presses the wire with her thumb. The light comes on.
+
+{nives_soft>=1 ? She has peeled you a whole orange, this time, and kept none of it. | She's humming.}
+
+{has_voice ? "He keeps asking whether you'll play them the bit about the boiler," she says. "I think he's hoping that you will." | "He says he's sorry about the boiler," she says. "I don't think it's really the boiler."}
+
+nives (soft): {truth_name ? Sign out under your own name, {name}. Would you? I'd like to have one in the book that's right. | You never did tell me what you're really called.}
+
+{truth_name ? You do it in capitals. | You tell her. You find that you'd been saving it up.}
+
+!end house_lights
+
+:: end_manage @lens
+The season's a good one. The papers say it is the wind.
+
+You have had the fifth floor painted. You've had a proper chair brought in. Nobody pays to sit in the dark any more. You put a stop to that on the very first night, you were quite firm about it, and you were pleased with yourself for a week. You don't sell anything to anybody. You only look.
+
+It's just that somebody ought to know. Who's crying in 307. Who's packed a bag, and unpacked it. You've sent flowers. You have, twice, sent a doctor. You're the best thing that ever happened to this building, and there's nobody you can tell.
+
+Dario brings the coffee up himself. He knocks.
+
+dario (calm): There's a lady in 412, signora. She's just put some music on.
+
+You weren't going to. You've got letters to do.
+
+You put your hand on the stick. The lens turns round, purring, like something that's pleased to see you. Over there in the lit window she's kicked off her shoes, and she is dancing as if there were no one else alive.
+
+Then she stops. She opens the left pane, a hand's width.
+
+She looks up.
+
+!end management
+
+:: end_vacant
+You are on the first train out, at ten past six, in a red dress and a man's raincoat from the lost property box.
+
+{took_boxes ? The pillowcase is on the seat beside you with the hotel's crest on it. Everyone assumes that it's laundry. | The thing you took is on the seat beside you, under the raincoat. Everyone assumes that it's lunch.} The sea keeps pace with the window for a long time, and it's white all the way out. There's a list to be made. Rooms and dates. It'll take some finding out, and you've always been good at finding things out.
+
+~ guest
+!buzz
+You're twenty kilometres outside the building. It shouldn't be possible.
+
+< {~your window's empty|there's nobody at your window|the curtains are open and you're not there}
+< that's all right
+< the porter says to tell you she wrote the date in the square
+
+You look at the little brass key until the signal goes. You wonder which of them it is. Then you decide that you like it better this way round.
+
+In 412 the wind is going through everything you left behind, which is one pair of red shoes and a name.
+
+!end vacant
+
+:: end_welcome
+!bg hotel-corridor
+!show matteo worried, ilse worried, nives intense
+!heart
+They come up from opposite ends of the fifth floor, with the dust sheets flying about them like a bad dream of a wedding, and they stop, with the open door of 508 between them. A man with a screwdriver, and a woman with a silver shoe.
+
+They've been writing to you all night long under the same name. They've never met.
+
+"Matteo Kosic," you say, "this is Ilse Brandt. That isn't her name. And it isn't mine. I'm {name}. I only borrowed the other one, and I would like to give it back."
+
+You watch him understand. It goes down through him slowly, floor by floor.
+
+matteo (shocked): You wrote me a letter.
+ilse (cold): You're the *technician*.
+matteo (sad): I read it. I was afraid. I put it in a drawer.
+
+There's only the wind, for quite a while.
+
+ilse (soft): I thought it had got lost. All this time I've thought it must have got lost in the post. It was so much worse, thinking that nobody had even...
+She doesn't finish. She holds out the shoe to him, by the toe.
+ilse (intense): Hold this. I want to do it myself, and I'm going to need both hands.
+
+It isn't quick, and it isn't tidy. When it's over there's a black box in pieces on the carpet, and forty-one empty covers, and nobody in the doorway has said one word about forgiveness. He has offered to go to the police. She has said that she'll drive.
+
+!show ilse smile, nives smile
+Nives has brought up the guest book under her arm. She lays it on the windowsill, open at the ninth of August, and gives Vera the pen.
+
+{if signed_out}
+ilse (smile): Someone's already checked me out.
+{else}
+ilse (sad): I've dreamed about that stupid square.
+{/if}
+
+nives (smile): You'll want a new line. For arriving.
+
+So she writes it. The date, and the hour, and *Vera Lindt*, in a slanting hand, so hard that it goes through to the next page. Underneath it, because she's holding out the pen and because it's true, you write *{name}*.
+
+Down in the courtyard the wind has got the fountain going again, all by itself. Forty windows are open. Somebody has put on a tango with a scratch in it. Not one person on the fifth floor closes the curtains.
+
+nives (soft): Welcome back, Vera.
+
+!end welcome_back
