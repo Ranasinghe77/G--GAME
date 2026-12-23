@@ -1,0 +1,59 @@
+# Progress
+
+Written by `tools/finish.sh` after every story. A new session can resume from here.
+
+- Finished stories: **1** (goal 1,000, then 2,000)
+- Words in finished stories: **16,784** (counted by `tools/validate.ts`, player-visible text only)
+- Shortest story: 16,784 words. Longest: 16,784 words.
+
+## How to resume
+
+1. Read `docs/WRITING_GUIDE.md`. Premises that are not written yet are in `content/seeds/`.
+2. The next story is the lowest round that is missing in the table below.
+3. Write it, then run `bash tools/finish.sh content/stories/cNN/rNN-slug`. It validates, compares, indexes, commits and pushes.
+4. After every 20 stories run `npm run apk` and commit `release/`.
+
+## Stories per category
+
+| # | Category | Theme | Stories | Words | Rounds done |
+|---|---|---|---|---|---|
+| 1 | Open curtains | exhibitionism | 1 | 16,784 | 01 |
+| 2 | Hotel balconies | exhibitionism | 0 | 0 | - |
+| 3 | Rooftop nights | exhibitionism | 0 | 0 | - |
+| 4 | Daring dresses | exhibitionism | 0 | 0 | - |
+| 5 | Glass elevators | exhibitionism | 0 | 0 | - |
+| 6 | The watcher across the street | exhibitionism | 0 | 0 | - |
+| 7 | Midnight swims | exhibitionism | 0 | 0 | - |
+| 8 | Modelling for an artist | exhibitionism | 0 | 0 | - |
+| 9 | Private photo shoots | exhibitionism | 0 | 0 | - |
+| 10 | Burlesque nights | exhibitionism | 0 | 0 | - |
+| 11 | Masked balls | exhibitionism | 0 | 0 | - |
+| 12 | A secret online persona | exhibitionism | 0 | 0 | - |
+| 13 | A private show for one | exhibitionism | 0 | 0 | - |
+| 14 | Anonymous dares by text | dares | 0 | 0 | - |
+| 15 | Secret dare clubs | dares | 0 | 0 | - |
+| 16 | Truth or dare | dares | 0 | 0 | - |
+| 17 | A stranger's challenge at a bar | dares | 0 | 0 | - |
+| 18 | Dares between rivals | dares | 0 | 0 | - |
+| 19 | Lost bets | dares | 0 | 0 | - |
+| 20 | Casino forfeits | dares | 0 | 0 | - |
+| 21 | Dares against the clock | dares | 0 | 0 | - |
+| 22 | Party dares | dares | 0 | 0 | - |
+| 23 | Swapped identities | dares | 0 | 0 | - |
+| 24 | Sneaking in where she shouldn't be | dares | 0 | 0 | - |
+| 25 | Couples' dares | dares | 0 | 0 | - |
+| 26 | Double or nothing | dares | 0 | 0 | - |
+| 27 | "I know what you did" | blackmail | 0 | 0 | - |
+| 28 | Someone saw her | blackmail | 0 | 0 | - |
+| 29 | The lost phone | blackmail | 0 | 0 | - |
+| 30 | Her secret persona discovered | blackmail | 0 | 0 | - |
+| 31 | A blackmailer she trusts | blackmail | 0 | 0 | - |
+| 32 | A blackmailer she wants | blackmail | 0 | 0 | - |
+| 33 | A rival with a secret | blackmail | 0 | 0 | - |
+| 34 | The perfect bluff | blackmail | 0 | 0 | - |
+| 35 | Turning the tables | blackmail | 0 | 0 | - |
+| 36 | Two blackmailers | blackmail | 0 | 0 | - |
+| 37 | Blackmailing the blackmailer | blackmail | 0 | 0 | - |
+| 38 | Setting a trap | blackmail | 0 | 0 | - |
+| 39 | The secret deal | blackmail | 0 | 0 | - |
+| 40 | The unmasking | blackmail | 0 | 0 | - |
