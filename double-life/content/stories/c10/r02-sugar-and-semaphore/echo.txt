@@ -1,0 +1,60 @@
+:: hook
+"Higher," says the voice from the bed. "Do you want him to get it *wrong*?"
+
+You've got two bath towels in your hands, one in each. It's your first day. She's seventy-one, she's got feathers on every wall, and she's teaching you a dance with two fingers of her left hand.
+
+"That's the Gull. That's the Fig. No, my mouth. *There* you've got to hide it. Not because of the people. It means something else otherwise."
+
+"What does it mean?"
+
+"It means that you've got a hip," says Caridad Fuentes. She's shut her eyes. She's smiling.
+
+From below there's somebody tuning a trumpet. It's raining into a washing-up bowl. You throw up both of your arms, and there on the other side of the street, on the fourth floor, somebody's just opened a window.
+
+? You're standing in front of the skylight, in the full sun, in not very much. You could draw the curtain. There isn't one.
+* "Once *more*. From the Fig." [thrill+7]
+    "She's got it in the hips," says the old woman to the ceiling. "God help him."
+* Turn round. Who's *that*, over there? [leverage+6]
+    A sleeve. A glass of water. The window's shut again.
+* Put the towels round yourself. [reputation+5]
+    "That's *also* a word," says Caridad. "But I shan't tell you which."
+
+:: echo_reinaldo {if end=pilot or end=semaphore or end=boat or end=roof}
+~ reinaldo
+< Cruz, pilot station. There's a ship lying in the roads that isn't on my list. It's been signalling since six. It's doing your dance
+* > The letter? [leverage+7]
+    < The one from the roof. With the towels. Including the smack on the behind
+* > What's it called? [thrill+7]
+    < It's got no name on it. I asked by lamp. It answered "HIGHER"
+* > Send it away. [reputation+6]
+    < I went out there. There's one man on board. He'd laid the table for two. He said that he's got the wind for it, he'll wait
+
+:: echo_omara {if end=moult or end=dictionary or end=ownwords or end=semaphore}
+~ omara
+< Linares. I found another box in the cellar. It isn't Rojas's. Somebody else has been sitting in the Gaviota. At a table that we haven't GOT
+* > What did he write? [leverage+7]
+    < It isn't "nothing to report". It's "everything to report". Then there are eleven weeks of blank pages. He says that he can't find the words
+* > Which table? [thrill+6]
+    < Number forty-one. There are forty
+* > Burn it. [reputation+6]
+    < I tried to. It was wet. It had only just been written
+
+:: echo_caridad {if end=dictionary or end=boat or end=pilot or end=ownwords}
+~ caridad
+< My mouth, it's Caridad, somebody's typing this for me. There was a gentleman here. He wanted to buy the last verse. The one that I never taught anybody
+* > You didn't SELL it to him? [reputation+6]
+    < He knew it. By heart. He only wanted to ask if I'd mind him saying it to you
+* > What did he look like? [leverage+7]
+    < He stood against the light. He does that on purpose, that one. I know a professional when I see one
+* > How does it go? [thrill+7]
+    < Oh no. That would be cheating. He's been practising for so long
+
+:: echo_eusebio {if end=letter or end=roof or end=moult}
+~ eusebio
+< Rojas, table six. Forgive the disturbance, señorita. A small beer was paid for me tonight. By somebody who sat in MY place while I was washing my hands
+* > Did he leave anything? [leverage+7]
+    < A page. Seven little men. They're better drawn than mine. It says "I read you, too"
+* > Did you see where he went? [thrill+6]
+    < The chair was warm. The waiter swears that he was talking to me the whole time
+* > Don't write it down. [reputation+6]
+    < No. For the first time I'd have something to report, and I'd rather not
