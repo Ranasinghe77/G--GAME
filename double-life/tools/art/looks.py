@@ -8,7 +8,7 @@ STYLE = {  # mesh, bend, drawn strands, painted scalp, short fur
     'slick': ('short04',), 'swept': ('short04', 'swept'), 'eyepatch': ('short04', 'swept'), 'receding': ('short04', 'receding'), 'sidepart': ('short01',), 'quiff': ('short01', 'quiff'),
     'wavy': ('short01', 'wavy'), 'tousled': ('short02',), 'undercut': ('short02', '', '', .55), 'curtain': ('short03', 'curtain'), 'long': ('long01', 'longm'), 'fade': (None, '', '', .85, .055), 'buzz': (None, '', '', .7, .05),
     'locs': (None, '', 'locs', .8), 'twists': (None, '', 'twists', .8), 'bald': (None,), 'curlsm': (None, '', 'curlsm', .8), 'manbun': ('cap', '', 'manbun', .5),
-    'bob': ('bob01', 'bob'), 'fringe': ('bob02',), 'fingerwaves': ('bob01', 'fingerwaves'), 'waves': ('long01', 'waves'), 'straight': ('long01', 'straight'), 'braid': ('braid01', 'braid'), 'pixie': ('short03', 'pixie'), 'ponytail': ('ponytail01',),
+    'bob': ('bob01', 'bob'), 'fringe': ('bob02', 'fringe'), 'fingerwaves': ('bob01', 'fingerwaves'), 'waves': ('long01', 'waves'), 'straight': ('long01', 'straight'), 'braid': ('braid01', 'braid'), 'pixie': ('short03', 'pixie'), 'ponytail': ('ponytail01',),
     'afro': (None, '', 'afro', .8), 'shaved': (None, '', '', .7, .035), 'chignon': ('cap', '', 'chignon', .5), 'bun': ('cap', '', 'bun', .5), 'boxbraids': (None, '', 'boxbraids', .8), 'curls': (None, '', 'curls', .8), 'headwrap': (None,),
 }
 

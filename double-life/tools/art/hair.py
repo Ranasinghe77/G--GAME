@@ -118,17 +118,20 @@ def strands(fig, style, r):
         s = paths.shape; return curves(name, fig.head(paths.reshape(-1, 3)).reshape(s), radius, m, (.65 + .7 * r.random(s[0])) if var is None else var)
     if style in ('curls', 'curlsm'):
         short = style == 'curlsm'
-        n = 1500 if not short else 1300
-        R = Roots(v, S, n, r); L = (.62 if short else 1.75) * (.75 + .5 * r.random(n))
-        g = grow(R.at(v), R.normal(v), L, r, 30 if not short else 18, lift=1.1, fall=.55 if not short else .22, out=.05 + (.30 if not short else .2) * r.random(n))
-        put(curl(g, (.075 if not short else .06) * (.7 + .6 * r.random(n)), (5 if not short else 2.6) * (.8 + .4 * r.random(n)), r), .026 if not short else .024)
-        R = Roots(v, S, 2200, r); put(grow(R.at(v), R.normal(v), .28 + .2 * r.random(2200), r, 6, lift=.5, fall=.4, out=.03), .022)
+        n = 1500 if not short else 1300; R = Roots(v, S, n, r); L = (.40 if short else 1.55) * (.75 + .5 * r.random(n)); q0, nn = R.at(v), R.normal(v)
+        fr = np.clip((q0[:, 2] - CEN[2]) / .5, 0, 1); side = np.where(q0[:, 0] >= .10, 1, -1); nn = nn + np.stack([side * .9 * fr, .45 * fr, -.8 * fr], 1)
+        g = grow(q0, nn, L, r, 30 if not short else 14, lift=1.0, fall=.5 if not short else .3, out=.05 + (.24 if not short else .14) * r.random(n))
+        if not short:  # the face stays free and in the light
+            low = C.smooth((CEN[1] + .62 - g[..., 1]) / .35); g[..., 2] -= np.clip(g[..., 2] - (CEN[2] + .22), 0, None) * low; g[..., 0] += np.sign(g[..., 0]) * .10 * low
+        put(curl(g, (.062 if not short else .05) * (.7 + .6 * r.random(n)), (5 if not short else 2.2) * (.8 + .4 * r.random(n)), r), .026 if not short else .024)
+        n = 1800; R = Roots(v, S * C.smooth((v[:, 1] - CEN[1] + .2) / .3), n, r); q0, nn = R.at(v), R.normal(v); fr = np.clip((q0[:, 2] - CEN[2]) / .5, 0, 1)
+        put(grow(q0, nn + np.stack([0 * fr, .4 * fr, -.8 * fr], 1), .24 + .14 * r.random(n), r, 6, lift=.5, fall=.4, out=.03), .022)
     elif style == 'afro':
         n = 5200; R = Roots(v, S, n, r); d = R.at(v) - (CEN + np.array([0, -.1, -.05])); d /= np.linalg.norm(d, axis=1)[:, None]
         L = .62 * (.82 + .2 * r.random(n)); t = np.linspace(0, 1, 14)[None, :, None]; q = R.at(v)[:, None] + d[:, None] * t * L[:, None, None]
         put(curl(q, .035, 4.5, r), .019)
     elif style == 'twists':
-        n = 210; R = Roots(v, S, n, r); put(curl(grow(R.at(v), R.normal(v), .42 * (.8 + .4 * r.random(n)), r, 12, lift=1.2, fall=.25, out=.1), .018, 3, r), .046 * np.linspace(1, .6, 12))
+        n = 210; R = Roots(v, S, n, r); put(curl(grow(R.at(v), R.normal(v), .34 * (.8 + .4 * r.random(n)), r, 12, lift=.7, fall=.62, out=.06), .016, 3, r), .046 * np.linspace(1, .6, 12))
         fig.scalp = np.maximum(fig.scalp, S * .9)
     elif style in ('locs', 'boxbraids'):
         lo = style == 'locs'; n = 150 if lo else 230; k = 44; R = Roots(v, S, n, r); L = (1.75 if lo else 2.7) * (.85 + .25 * r.random(n))
@@ -146,7 +149,10 @@ def strands(fig, style, r):
 def deform(style, p):
     """bends the ready made hair meshes into other cuts (neutral head space)"""
     p = p.copy()
-    if style in ('fingerwaves', 'braid', 'pixie', 'bob', 'curtain'): p[:, 0] *= -1  # the parting lies on the side that faces the viewer
+    if style in ('fingerwaves', 'braid', 'pixie', 'bob', 'curtain', 'fringe'): p[:, 0] *= -1  # the parting lies on the side that faces the viewer
+    side = {'bob': .60, 'fringe': .56, 'pixie': .50, 'curtain': .50, 'fingerwaves': .40, 'braid': .45}.get(style)
+    if side:  # the long front strands move aside, so that both eyes can be seen
+        f = C.smooth((p[:, 2] - CEN[2] - .25) / .45) * C.smooth((CEN[1] + .46 - p[:, 1]) / .35); s = np.where(p[:, 0] > -.42, 1, -1); p[:, 0] += s * np.clip(side - p[:, 0] * s, 0, None) * f
     x, y, z = p[:, 0].copy(), p[:, 1].copy(), p[:, 2].copy(); c = CEN
     if style == 'waves':
         d = np.clip((7.5 - y) / 1.6, 0, 1); s = np.sign(x) * np.clip(np.abs(x) / .5, 0, 1); y2 = np.where(y < 6.2, 6.2 - (6.2 - y) * .52, y)
