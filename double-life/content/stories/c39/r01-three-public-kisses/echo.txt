@@ -1,0 +1,88 @@
+:: hook
+There's a flea market behind the station, and at table eleven, next to the lamps, there's a book. It's old and bound in red, and it's lying open. Nobody else seems to be able to see it.
+
+Somebody has written on the first page. The ink is still wet. *They say you're good at being looked at,* it says. *Can you do it back? Four thousand hats, a parade ring, Saint-Aubin-les-Étangs. You'll sit in the enclosure for eleven weeks, and nobody will suspect you of a thing. Be wicked. Be accurate. Sign with the name on the cover.*
+
+And at the very bottom, in smaller letters: *Someone will want to kiss you for it. Read the back.*
+
+The man behind the table hasn't looked up from his newspaper.
+
+"Eight euros," he says.
+
+? The name on the cover is stamped in gold, and half rubbed off. *La Crav*, you read.
+* "Five," you say. [leverage+4]
+    "She told me you'd say that," he says, and he wraps it up.
+* "The back of what?" [reputation+3]
+    He turns over a page of his newspaper. There's a photograph in it. It's of a parade ring. There's an empty space in the middle, about your size.
+* Dip a finger in the ink, and draw a hat on her full stop. [thrill+4]
+    You've signed something. You're nearly certain of it.
+
+:: echo_juvenal {if end=breach or end=corrections or end=mare or end=author or end=scooter or end=gallery}
+!buzz
+~ juvenal
+< Madame. Somebody else has begun to write to me on Sundays. The style is excellent. There isn't one mistake in it.
+< I find that I don't trust it at all.
+* > What does she write about? [leverage+4]
+    < You. She knows what you do with your feet.
+    < Everything's in the right place, even the semicolons. It's like getting a letter from a mirror.
+* > Are you jealous, Juvenal? [thrill+5]
+    < I'm a man of the law. I am *concerned*.
+    < Very well. I have corrected her twice, and she was right both times. It was horrible.
+* > Send her a comma from me. [reputation+3]
+    He sends it. A minute later your own phone buzzes, from a number that you've never seen. There's nothing in the message at all, except for a comma.
+
+:: echo_groom {if end=breach or end=mare or end=gallery or end=scooter or end=agency or end=author}
+!buzz
+~ groom
+< {end=agency ? Partner. A client was here, while you were out. I didn't care for her shoes. | My dear. No, don't delete this. It's professional.}
+< She wanted a scandal made to measure. For *you*. She brought your sizes.
+* > What did you tell her? [leverage+4]
+    < That I was full until October. And that it'd never work, because you would enjoy it.
+* > What kind of scandal? [thrill+5]
+    < A good one, I'm afraid. I had to sit down. I wish I'd thought of it.
+    < She paid with a very old silver coin.
+* > Did you look on the back? [leverage+5]
+    She's typing for a long time.
+    < You know, I didn't. I must be getting happy.
+
+:: echo_barnabe {if end=gallery or end=scooter or end=agency or end=breach or end=mare}
+~ barnabe
+< hi. 4 things. no 3. one costs extra
+< i saw a heron
+< somebody's following you. i know because i was. for the picture. and there was already someone kneeling there
+* > What did they look like? [leverage+4]
+    < like me but expensive
+    < she had a lens as long as my leg. she wasn't taking pictures of the front of you. she was waiting till you'd turned round
+* > And what's the one that costs extra? [thrill+4]
+    < {end=gallery or end=scooter ? i miss you | i kept one of you. nobody ordered it}
+    < free on sundays
+* > How was the heron? [reputation+3]
+    < did nothing for 9 days
+    < then it looked straight at me and LEFT. best model i ever had after you
+
+:: echo_sidonie {if end=cravache or end=corrections or end=breach or end=gallery or end=scooter}
+A parcel. There are cherries in it, and a red pencil, worn down to the length of a thumb. The note has been written with the last of it.
+
+*{end=cravache ? You'll have unscrewed the knob by now. I did it on the first night too. Don't try to answer the question. I tried for forty years. | My dear. I hear that you've stopped being kind. I'm so pleased.} I've had a visitor. She sat in my box and she knew my cook's name. I haven't got a cook. I haven't had one since the war of the soufflés. Look out for a woman who knows things that are out of date.*
+* Write back. *What did she want?* [leverage+4]
+    *A reference,* she answers. *For you. I gave you a dreadful one. It seemed to be just what she was after.*
+* Write back. *Were you frightened?* [reputation+4]
+    *At my age? I was enchanted. I looked at her through the wrong end, and do you know, she didn't get any smaller.*
+* Eat the cherries. Keep the pencil. [thrill+4]
+    There are nine cherry stones on your plate, when you've finished. You're sure that you ate ten.
+
+:: echo_maiwenn {if end=mare or end=breach or end=author or end=gallery or end=agency}
+!buzz
+~ maiwenn
+< its maiwenn. kerbrat. with the horse
+< {end=author ? i shouldnt be writing to you. i know it wasnt you. i knew it in the yard. animals and me can always tell | {end=mare ? she wore NO HAT to the baker today. the baker had to sit down | shes learning to muck out. you should see it. she does it in pearls}}
+* > Is the mare well? [reputation+3]
+    < shes fat and rude
+    < she wont let anyone near your old glove. you left it on the podium. somebody came and asked for it. i said its the horses now
+* > What do you want, Maïwenn? [leverage+3]
+    < nothing. thats why im writing. thought youd like one of those
+    < oh and theres a woman at the rail every morning at 5. shes got a stopwatch. shes not timing the horses
+* > Give her my love. Both of them. [thrill+3]
+    < which both
+    < oh
+    < 😳 ok

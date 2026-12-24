@@ -2,8 +2,8 @@
 
 Written by `tools/finish.sh` after every story. A new session can resume from here.
 
-- Finished stories: **11** (goal 1,000, then 2,000)
-- Words in finished stories: **205,497** (counted by `tools/validate.ts`, player-visible text only)
+- Finished stories: **12** (goal 1,000, then 2,000)
+- Words in finished stories: **223,249** (counted by `tools/validate.ts`, player-visible text only)
 - Shortest story: 16,784 words. Longest: 20,878 words.
 
 ## How to resume
@@ -55,5 +55,5 @@ Written by `tools/finish.sh` after every story. A new session can resume from he
 | 36 | Two blackmailers | blackmail | 0 | 0 | - |
 | 37 | Blackmailing the blackmailer | blackmail | 0 | 0 | - |
 | 38 | Setting a trap | blackmail | 0 | 0 | - |
-| 39 | The secret deal | blackmail | 0 | 0 | - |
+| 39 | The secret deal | blackmail | 1 | 17,752 | 01 |
 | 40 | The unmasking | blackmail | 0 | 0 | - |
