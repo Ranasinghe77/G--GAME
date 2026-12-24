@@ -1,0 +1,56 @@
+:: hook
+"Mull?" says the ferryman. "Aye. That's Mull."
+
+It isn't. You'll only find that out later. It's a grey lump with a house on it, and the rain's coming in from the side. You're standing on a wet pier in a summer dress, and somebody's thrown your sandal after you. One of them. Your handbag's on the bench. You've got both hands full of hem.
+
+The ferry's hooted. It's getting smaller. There are eleven passengers on deck, leaning on the rail, looking back at you. You can see it from here, how they're nudging one another. The dress has gone see-through. You wave, because one's got to do something with one's arms.
+
+Up there, in the house, eight black figures have come to the window.
+
+? There's only one path. It goes up. The eight of them are watching you, how you're holding down your skirt with one hand and your hair with the other.
+* Let go of the skirt. You need that hand for the climb. [thrill+6]
+    Up there somebody's raised a lorgnette.
+* Go back for the bag. It isn't there any more. [leverage+5]
+    There's a man sitting on the sea wall. He's got lovely teeth. He's looking at the sky.
+* Run. Hammer on the door. [exposure+5]
+    You hear them whispering, behind the wood. "*It's her*," says somebody. "*It must be.*"
+
+:: echo_hector {if end=hector or end=reading or end=common or end=relict}
+~ hector
+< Strachan here. A certificate's arrived for registration. It's in perfect order. That's what worries me. It's got your name on it, as the bride
+* > Who's the groom? [leverage+7]
+    < There's a line there. It's empty. There's a note clipped to it: "She'll fill that in herself"
+* > What's the date? [thrill+6]
+    < It's a Friday. It says "raining". The forecast agrees
+* > Tear it up. [reputation+5]
+    < I did. It's in triplicate
+
+:: echo_innes {if end=reading or end=common or end=ferry or end=laird}
+~ innes
+< Gillespie, the late. I stopped up all the holes, lass, I swear. But I found one that I never made. It's in the room where you sleep when you come
+* > What can one see through it? [thrill+6]
+    < The pillow. And there's a wee cushion in front of it, on the other side. For the knees. It's quite worn
+* > Whose is it? [leverage+7]
+    < It's got a monogram. It's yours
+* > Put a sock in it. [reputation+6]
+    < There was one in it already. Ironed
+
+:: echo_ewan {if end=laird or end=ferry or end=hector or end=coat}
+~ ewan
+< It's Ewan. I've had an offer for that photo of you in the paddling pool. I haven't got it any more, that's what's so odd. He described it to me. He knew the hat
+* > What was he offering? [leverage+7]
+    < He wanted to know who was HOLDING the camera. He said that it ought to have been him
+* > Did he say anything else? [thrill+6]
+    < He knew what's on the back. He said it in his sleep, I mean, as one says a prayer
+* > Tell him that I burnt it. [reputation+5]
+    < He smiled. He said, "Then there's just mine left"
+
+:: echo_isle {if end=coat or end=tide or end=relict or end=common}
+~ isle
+< Postmistress, Skerra. There's a gentleman come off the ferry. He's asked for nobody. He's just walked up and hung his coat on your hook
+* > What did he say? [leverage+7]
+    < "I'm Mr {name}." We were all standing at the door. It was raining. One doesn't like to ask
+* > There IS no Mr {name}! [thrill+7]
+    < That's what we thought. So we asked him which side you sleep on
+* > Send him back. [reputation+6]
+    < The ferry's gone, dear. And he was RIGHT, you see
