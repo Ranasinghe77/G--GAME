@@ -1,0 +1,58 @@
+:: hook
+"Look," says Liene. "There's a queen missing."
+
+It's three in the morning. You're standing in the snow, arm in arm, with a bottle between you. You've won the semi-final. In front of you, in among the pines, there's a chessboard as big as a dance floor, with pieces as tall as men. They've all got white caps on. And between the king and the bishop there's a gap.
+
+"Since October," says she. "It looks so *sad*."
+
+You look round. There are trees, there's a moon. There isn't a footprint in the whole park but yours. Your cheeks are glowing. You're twenty-four, you've just beaten a grandmaster, and there's *nobody* here.
+
+"I dare you," says Liene Kalna.
+
+? You've got a coat on, a dress, a pair of fur boots. In your pocket there's the programme. One could make a crown out of it.
+* Fold the crown first. One's got to do it *properly*. [thrill+6]
+    It's got the name of your opponent across the front. It fits.
+* "What do I get if I do it?" [leverage+5]
+    "A birthday present," says she. She's fishing something out of her bag. It's for the owls, she says.
+* Out of the coat. Run, before you think about it. [exposure+6]
+    There's a shriek, that was you. On the black side a lump of snow's fallen off the king's head. As if he'd *looked up*.
+
+:: echo_kristaps {if end=draw or end=park or end=mate or end=window}
+~ kristaps
+< Ozols. Birgit's gone. The duck with the spectacles. Someone's put a chess problem in her place, on a white card
+* > What's the position? [leverage+7]
+    < One white queen. Nothing else. The caption says "Black to move. He's been thinking about it for three years"
+* > Is there a solution? [thrill+7]
+    < On the back. "Don't disturb her"
+* > Report it to the police. [reputation+5]
+    < I did. They found the duck at your place. On the window sill. She was looking OUT
+
+:: echo_austra {if end=sealed or end=pieces or end=queen or end=zugzwang}
+~ rihards
+< Vanags, arbiter. An envelope was handed in for you at the palace. It's neither white nor black. It's made of glass paper. One can read it from the outside
+* > What does it say? [leverage+7]
+    < "You may win. You may lose. I shall be there in either case." The regulations have got no paragraph for that
+* > Who handed it in? [thrill+6]
+    < A gentleman in the last row. I've been counting the seats for twenty years. There IS no last row. It's the wall
+* > Send it back. [reputation+6]
+    < He'd reckoned with that. There's a stamp on it already. It's been licked
+
+:: echo_liene {if end=mate or end=pieces or end=window or end=zugzwang}
+~ liene
+< Liene. I've been listening to the tape of that evening. There's somebody whispering underneath me. The whole time. It's only on YOUR channel
+* > I had no earphones on! [thrill+7]
+    < I know. He's saying it all the same. "Straighten up. That's it. They're not laughing at you. It's only the egg"
+* > Do you know the voice? [leverage+7]
+    < It sounds like somebody who's got something in his mouth so as not to be recognised. Or who's smiling
+* > Erase it. [reputation+6]
+    < I've tried. It says "Never mind, I know it by heart"
+
+:: echo_imants {if end=draw or end=park or end=sealed or end=queen}
+~ imants
+< Zars, kettledrum. The thing started up last night. By itself, in the store room. It was a pulse. It wasn't yours, miss, I know yours
+* > Whose, then? [leverage+7]
+    < A man's. Very slow. He must be sitting still somewhere and waiting. Then all of a sudden it ran away with him
+* > When was that? [thrill+7]
+    < 11:14 p.m. You must've turned on your light
+* > Take the skin off it. [reputation+6]
+    < I've done that. It's still beating. It's quite a big drum
