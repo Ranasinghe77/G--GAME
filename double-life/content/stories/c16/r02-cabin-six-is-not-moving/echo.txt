@@ -1,0 +1,70 @@
+:: hook
+"Eve," says the woman in the fancy-dress shop. "I've got a lobster, too, but that's just gone."
+
+It's the last day of carnival. There's a hanger on the counter with something knitted on it. It's the colour of nobody in particular. There are seven felt leaves in a paper bag.
+
+"It covers everything," says the woman. "In theory."
+
+You hold it up against yourself, in front of the mirror. There's an astronaut standing behind you, waiting to pay. He's got his helmet on already. He's got it on *indoors*. He's looking at the leaves, or he's asleep, one can't tell.
+
+"Are you going up the mountain with that?" says the woman. "To the ball? It's going to snow. You'll want something to go over it."
+
+? The astronaut's helmet's shaking slightly. He's taken a small notebook out of his glove, and has written something down.
+* "It's only seven minutes in the cable car." [thrill+5]
+    "Yes," says the astronaut out of his bucket. It sounds sad. "Normally."
+* "Have you got a coat as well?" [reputation+4]
+    "They've all been hired," says the woman. "By one gentleman. This morning. It was very odd."
+* "What are you writing there?" [leverage+5]
+    He's shut the book. "Your *size*," says he. He's left without his change.
+
+:: echo_plank {if end=seven or end=static or end=forfeit or end=station}
+~ plank
+< There's somebody on my frequency. He comes on at three when I've signed off. He doesn't say anything
+< But I know the room he's sitting in. I know the echo. It's your stairwell
+* > Can you see me now? [thrill+6]
+    < No
+    < There's a draught on the left though
+* > What does he do? [leverage+6]
+    < He breathes. When your light goes off he stops
+* > Play him something. [reputation+4, leverage+2]
+    < I played him the lobster
+    < He laughed. It was quite a nice laugh. That's what I don't like about it
+
+:: echo_nun {if end=sister or end=eve or end=morning or end=forfeit}
+~ nun
+< Dear one, Notburga here. I'm not allowed to tell you anything. So I'll tell you what I did NOT hear on Thursday
+< I did not hear a man say that he has your spare key
+* > Thank you for not telling me. [leverage+7]
+    < He did not say where he got it either
+    < It was not from the woman on the second floor
+* > Truth or dare, Sister? [thrill+6]
+    < Oh, dare
+    < I've put the pistol back in my sleeve
+* > Pray for me. [reputation+5]
+    < I've been doing that since the leaves
+
+:: echo_valley {if end=morning or end=station or end=eve or end=ropeway}
+~ valley
+< From Schwaz: is that THE Eve? This is the baker's wife. I've still got your number from the list
+< There's a man going from door to door here. He's got a drawing of you. He wants to know if it's a good likeness
+* > Is it? [leverage+6]
+    < It's terribly good
+    < You've got the blanket on. But nobody was ever that CLOSE
+* > What did you tell him? [reputation+4, leverage+2]
+    < We all said something different. Tall. Small. Red hair
+    < He's got eleven of you now
+* > Dare: keep him talking. [thrill+6]
+    < He's been here for four hours. He's on his ninth coffee
+
+:: echo_kilian {if end=ropeway or end=static or end=seven}
+~ kilian
+< It's Kilian. I grease the ropes now. I do it properly
+< Somebody's been up on pylon four. There's a seat bolted to it. It's facing your street
+* > Can you see my window from there? [leverage+7]
+    < With good binoculars. He'd left them
+    < He's carved seven leaves into the wood
+* > Unscrew it. [reputation+4, thrill+2]
+    < Done. It's still warm
+* > Leave it there. Put some grease on it. [thrill+7]
+    < Ha
+    < I used the good stuff
