@@ -1,4 +1,4 @@
-// Small building blocks: icons, portraits, the stage with its people, sheets and switches.
+// Small building blocks: icons, initials, pictures, sheets and switches.
 import { memo } from 'react';
 import type { ReactNode } from 'react';
 
@@ -24,6 +24,10 @@ export const Avatar = memo(function Avatar({ name, size = 44, ring }: { name: st
   );
 });
 
+/** existing public domain illustrations (docs/PICTURES.md), dealt out so that neighbours differ */
+const PICS = '154051 164563 165566 168158 173757 181606 235679 235682 263886 283151 283152 283813 284132 286624 323873 324903 328707 328709 329589 329764 335113 335160 336954 89635'.split(' ');
+export const picOf = (id: string, step = 0) => { const m = id.match(/c(\d+)r(\d+)/); return PICS[(m ? Number(m[1]) * 7 + Number(m[2]) * 5 + step * 11 : step) % PICS.length]; };
+export const Pic = ({ id, step = 0, cls = '' }: { id: string; step?: number; cls?: string }) => <span className={`pic ${cls}`} aria-hidden="true"><img src={`pics/${picOf(id, step)}.webp`} alt="" loading="lazy" decoding="async" /></span>;
 
 export function Sheet({ title, onClose, children, tall = false }: { title: string; onClose: () => void; children: ReactNode; tall?: boolean }) {
   return (

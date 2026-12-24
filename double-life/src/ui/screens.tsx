@@ -6,7 +6,7 @@ import { THEMES } from '../engine/types.ts';
 import { nav } from './nav.ts';
 import { card, CATEGORIES, library, THEME_NAME, themeOfCat } from './packs.ts';
 import type { Card } from './packs.ts';
-import { Avatar, Icon, Sheet, Switch } from './parts.tsx';
+import { Avatar, Icon, Pic, Sheet, Switch } from './parts.tsx';
 import type { Session } from './session.ts';
 import { leaveApp, secure, vibrate } from './shell.ts';
 import * as sound from './sound.ts';
@@ -89,6 +89,7 @@ export function Home() {
   return (
     <div className="page home">
       <header className="htop"><button className="ib" onClick={leaveApp} aria-label="Exit"><Icon n="close" /></button><button className="ib" onClick={() => setSlots(true)} aria-label="Saves"><Icon n="save" /></button></header>
+      <Pic id="" step={new Date().getDate()} cls="home-pic" />
       <div className="hbody">
         <small className="hello">{h < 5 ? 'Still awake' : h < 12 ? 'Good morning' : h < 18 ? 'Good afternoon' : 'Good evening'}, {d.name}</small>
         <h1>Double Life</h1>
@@ -153,6 +154,7 @@ function Row({ s, d }: { s: Card; d: Data }) {
   const p = d.prog[s.id], n = p ? Object.keys(p.ends).length : 0, open = !!d.saves[`s:${s.id}`];
   return (
     <button className="story" onClick={() => nav.go({ at: 'story', id: s.id })} style={{ '--c': THEME_COLOR[s.themes[0]] } as CSSProperties}>
+      <Pic id={s.id} cls="thumb" />
       <div className="stext"><small style={{ color: THEME_COLOR[s.themes[0]] }}>{CATEGORIES[s.cat]}</small><b>{s.title}</b><p>{s.tagline}</p><em>{open ? 'Reading now' : n ? `${n} of ${s.endings.length} endings` : `${nf(Math.round(s.words / 1000))}k words`}{p?.fav && <Icon n="heart" s={13} fill />}</em></div>
     </button>
   );
@@ -167,6 +169,7 @@ export function StoryPage({ id }: { id: string }) {
     <div className="page story-page">
       <header className="htop"><button className="ib" onClick={() => nav.go({ at: 'library' })} aria-label="Back"><Icon n="back" /></button><button className={`ib${p.fav ? ' fav' : ''}`} onClick={() => progress(id, x => ({ ...x, fav: !x.fav }))} aria-label="Favourite" aria-pressed={p.fav}><Icon n="heart" fill={p.fav} /></button></header>
       <div className="sbody">
+        <Pic id={s.id} cls="cover-pic" />
         <small style={{ color: THEME_COLOR[s.themes[0]] }}>{CATEGORIES[s.cat]}</small>
         <h1>{s.title}</h1>
         <p className="tagline">{s.tagline}</p>

@@ -3,7 +3,7 @@ import { calm } from './motion.ts';
 import { memo, useEffect, useLayoutEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
 import type { MeterId } from '../engine/types.ts';
 import { METERS } from '../engine/types.ts';
-import { Avatar, Icon, Rich, Sheet } from './parts.tsx';
+import { Avatar, Icon, Pic, Rich, Sheet } from './parts.tsx';
 import { PhoneView } from './PhoneView.tsx';
 import { SaveList, SettingsBody } from './screens.tsx';
 import { awake } from './shell.ts';
@@ -154,7 +154,7 @@ export function PlayerView({ s, onExit, onAgain }: { s: Session; onExit: () => v
       </footer>
 
       {s.phase === 'card' && (
-        <div className="card" onClick={s.tap} key={s.card.n + s.card.title}><small>{s.card.n}</small><h2>{s.card.title}</h2>{s.card.sub && <p>{s.card.sub}</p>}<i /></div>
+        <div className="card" onClick={s.tap} key={s.card.n + s.card.title}><Pic id={s.story.id} step={Number(/\d+/.exec(String(s.card.n))?.[0] ?? 0)} /><small>{s.card.n}</small><h2>{s.card.title}</h2>{s.card.sub && <p>{s.card.sub}</p>}<i /></div>
       )}
       {s.phase === 'call' && (
         <div className="calling">
@@ -196,6 +196,7 @@ function Ending({ s, onExit, onAgain }: { s: Session; onExit: () => void; onAgai
   const e = s.end!, secret = !!s.camp;
   return (
     <div className={`ending ${e.kind}`}>
+      <Pic id={s.story.id} step={e.title.length} cls="end-pic" />
       <div className="end-body">
         <small>{e.hidden ? 'Hidden ending' : 'Ending'} · {KIND[e.kind] ?? e.kind}</small>
         <h2>{e.title}</h2>

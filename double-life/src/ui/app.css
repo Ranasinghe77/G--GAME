@@ -166,3 +166,14 @@ h5 { font: 600 12px var(--ui); letter-spacing: .09em; text-transform: uppercase;
 
 /* the clue is already pinned into the text; a second notice would cover the words */
 .toast.clue { display: none; }
+
+/* illustrations: a warm lit panel, so that dark dresses stay visible */
+.pic { display: block; position: relative; overflow: hidden; flex: none; border-radius: 22px; background: radial-gradient(circle at 50% 30%, #f3dcc3 0, #c98b84 48%, #5b3350 100%); }
+.pic img { position: absolute; left: 0; top: 0; width: 100%; height: 100%; padding: 12px 12px 0; object-fit: contain; object-position: 50% 100%; }
+.pic.thumb { width: 86px; border-radius: 0; } .pic.thumb img { padding: 7px 5px 0; }
+.pic.cover-pic { width: 100%; height: 36vh; min-height: 210px; margin-bottom: 18px; }
+.pic.home-pic { position: absolute; right: 18px; top: calc(var(--top) + 62px); width: 118px; height: 104px; }
+.card .pic { width: 62%; max-width: 280px; height: 38vh; margin-bottom: 26px; animation: fade .8s both; }
+.pic.end-pic { position: absolute; left: 50%; margin-left: -120px; width: 240px; top: calc(var(--top) + 6vh); height: 38vh; }
+.end-body { bottom: 3vh; }
+@media (max-width: 385px) { .pic.home-pic { width: 92px; height: 88px; } }
