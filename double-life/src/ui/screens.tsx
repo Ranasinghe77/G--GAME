@@ -57,7 +57,7 @@ export function Welcome() {
         {step === 2 && (
           <>
             <h2>What may happen tonight?</h2>
-            <div className="themes">{THEMES.map(t => <button key={t} className={d.settings.themes[t] ? 'on' : ''} style={{ '--c': THEME_COLOR[t] } as CSSProperties} onClick={() => toggleTheme(d, t)}><Icon n={THEME_ICON[t]} /><b>{THEME_NAME[t]}</b><small>{{ exhibitionism: 'The thrill of being noticed', dares: 'Somebody says: you would not', blackmail: 'Secrets, and what they cost' }[t]}</small></button>)}</div>
+            <div className="themes">{THEMES.map(t => <button key={t} className={d.settings.themes[t] ? 'on' : ''} style={{ '--c': THEME_COLOR[t] } as CSSProperties} onClick={() => toggleTheme(d, t)}><span><Icon n={THEME_ICON[t]} /><b>{THEME_NAME[t]}</b><small>{{ exhibitionism: 'The thrill of being noticed', dares: 'Somebody says: you would not', blackmail: 'Secrets, and what they cost' }[t]}</small></span></button>)}</div>
             <button className={`check${age ? ' on' : ''}`} role="checkbox" aria-checked={age} onClick={() => setAge(!age)}><i>{age && <Icon n="check" s={16} />}</i><span>I am an adult. These stories are for adults: seductive, tense, never explicit. You can leave any scene with one tap.</span></button>
             <button className="btn main" disabled={!age} onClick={done}>Open the door</button>
             <button className="btn quiet" onClick={() => setStep(1)}>Back</button>
