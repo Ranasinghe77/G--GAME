@@ -1,0 +1,65 @@
+:: hook
+The envelope's lying on your plate. You're the only one who's got a key to your flat.
+
+It's good paper. There's a menu inside. Seven courses, and beside each of them there's a small number, like a footnote. You look for the footnotes. They're on the back, in brown ink, in a hand that's so small that one's got to go to the window.
+
+*1. The soup shall be eaten hot. 2. The Guest knows why she's been invited. 3. The Guest doesn't need to be afraid of anybody at the table. 4. This does not apply to number 3.*
+
+You turn it over again. The third course is fish.
+
+? Eight o'clock, it says. It's ten to.
+* Put on the red shoes. [thrill+5]
+    If one's going to be blackmailed one ought to be dressed for it.
+* Take a pen, and cross out number 4. [leverage+5]
+    Below it there's a space for your initials. Somebody had reckoned with that.
+* Hold it up to your nose first. [leverage+4, reputation+2]
+    Almonds. You put it down again very carefully.
+
+:: echo_hynek {if end=void or end=own_hand or end=never_leave or end=bearer or end=minutes}
+~ hynek
+< someone has asked me to write a letter
+< in your handwriting
+< i said that i dont do that any more. he said that he has got somebody else who does. not as good
+* > What's supposed to be in it? [leverage+7]
+    < an apology. to somebody you havent met yet
+* > How do I tell which are mine? [leverage+4, reputation+3]
+    < yours press on the up strokes
+    < his never laughs
+* > Write me one yourself. In yours. [thrill+6]
+    < it says § 1
+    < then theres a long gap
+
+:: echo_havranek {if end=one_favour or end=bearer or end=minutes or end=void}
+~ bearer
+< {end=one_favour ? Good evening, my dear. The lady from the opera sends you her regards. She has a very fine hand with the folder herself by now | Good evening. I have had dinner alone. I left one course out, to see what it would be like}
+* > {end=one_favour ? That was one favour. ONE. | And?} [leverage+5]
+    < {end=one_favour ? Of course. This is only a piece of news. They are watching your street | One waits. It is quite interesting. Somebody across the road was waiting, too. He was looking at your windows}
+* > No. [thrill+5, reputation+3]
+    < {end=one_favour ? I had not asked anything yet | I had not asked anything yet}
+    < What a refreshing word it is
+* > What does he eat? [leverage+4, thrill+3]
+    < Nothing. That is what worries me
+
+:: echo_bohumil {if end=marzipan or end=never_leave or end=one_favour or end=own_hand}
+~ bohumil
+< Madam. There was a gentleman here who wanted to know at which table you sit
+< I told him that we have got only one
+* > What did he look like? [leverage+6]
+    < I saw half of him
+    < The half with the gun, or it was an umbrella
+* > {end=marzipan ? Have you got any fingers left? | Is there any soup left?} [reputation+4]
+    < {end=marzipan ? One. I made it with more orange peel | Always}
+* > If he comes again, give him the third step. [thrill+6]
+    < I have already taken it out
+
+:: echo_kralova {if end=minutes or end=void or end=marzipan or end=one_favour}
+~ kralova
+< May I use something that happened to you last night? I would change the names
+< I wasn't there. I only heard it through the wall. You said "over my dead body" and then there was a long pause
+* > What do you need to know? [reputation+5]
+    < Who was with you
+    < There were two people breathing
+* > How does it go on? [thrill+5, leverage+3]
+    < In mine she looks behind the curtain
+* > Please leave out the pause. [leverage+4]
+    < But the pause is the best thing about it

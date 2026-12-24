@@ -2,9 +2,9 @@
 
 Written by `tools/finish.sh` after every story. A new session can resume from here.
 
-- Finished stories: **36** (goal 1,000, then 2,000)
-- Words in finished stories: **573,632** (counted by `tools/validate.ts`, player-visible text only)
-- Shortest story: 12,550 words. Longest: 20,896 words.
+- Finished stories: **37** (goal 1,000, then 2,000)
+- Words in finished stories: **585,730** (counted by `tools/validate.ts`, player-visible text only)
+- Shortest story: 12,098 words. Longest: 20,896 words.
 
 ## How to resume
 
@@ -48,7 +48,7 @@ Written by `tools/finish.sh` after every story. A new session can resume from he
 | 29 | The lost phone | blackmail | 1 | 13,935 | 01 |
 | 30 | Her secret persona discovered | blackmail | 1 | 15,146 | 01 |
 | 31 | A blackmailer she trusts | blackmail | 1 | 12,774 | 01 |
-| 32 | A blackmailer she wants | blackmail | 0 | 0 | - |
+| 32 | A blackmailer she wants | blackmail | 1 | 12,098 | 01 |
 | 33 | A rival with a secret | blackmail | 1 | 20,054 | 01 |
 | 34 | The perfect bluff | blackmail | 0 | 0 | - |
 | 35 | Turning the tables | blackmail | 1 | 18,098 | 01 |
