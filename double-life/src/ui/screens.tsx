@@ -32,7 +32,7 @@ export function Welcome() {
   const d = useData(), [step, setStep] = useState(0), [name, setName] = useState(''), [age, setAge] = useState(false);
   const done = () => { update('name', () => name.trim()); };
   return (
-    <div className="welcome">
+    <div className={`welcome step${step}`}>
       <Scene bg={['windows', 'dressing-room', 'rooftop'][step]} actors={[{ key: 'me', art: d.settings.look, outfit: 'evening', mood: step === 2 ? 'smirk' : 'calm' }]} seed="welcome" />
       <div className="veil deep" />
       <div className="wbody" key={step}>
