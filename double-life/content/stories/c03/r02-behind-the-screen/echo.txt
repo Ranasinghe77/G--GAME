@@ -1,0 +1,69 @@
+:: hook
+There's no water below the ninth floor.
+
+It's a quarter to eleven, and thirty-four degrees. You turn the tap. It coughs, it gives you a teaspoon of rust, and then nothing.
+
+There's a notice in the lift. The lift's been out of order since spring, so you've got plenty of time to read it. *FAREWELL SHOWING TONIGHT, next roof. Sword of the Ninth Night (1986). Bring your own stool. Please do NOT hang washing on the big sheet.* Somebody's torn off the last line.
+
+"There's a tap next to the tank," says Auntie Fung on the stairs. She's got a pot of fish balls under each arm. "Fourteenth floor, and then up the ladder. There's never anybody there."
+
+She looks at your towel. She opens her mouth, and shuts it again.
+
+"There's a sheet hanging there," says she. "It's as good as a wall."
+
+? It's five more floors. Your dress is sticking to your back. Somewhere above you they're tuning up a loudspeaker.
+* "What's that music?" [leverage+4]
+    "Neighbours," says Auntie Fung. She's in rather a hurry.
+* Take the steps two at a time. Water! [thrill+5]
+    You're already undoing your top button on the thirteenth.
+* "Would you like a hand with the pots?" [reputation+5]
+    "You're a good soul," she says. She's gone quite red. "Take your *time* up there."
+
+:: echo_yat {if end=mirror or end=daylight or end=bow or end=reelnine}
+~ yat
+< I was sent a film to subtitle. Eleven minutes. No title, no sender. There's a window in it
+< It's your window. It's from outside
+* > What did you write underneath? [leverage+6]
+    < Nothing. I've put the lens cap on
+    < At minute nine somebody walks past the camera, and he's wearing gloves. In AUGUST
+* > Is it well lit? [thrill+6]
+    < ...
+    < Beautifully. That's what worries me. That's someone who's got TIME
+* > Send it back with subtitles. HE'S BEEN SEEN. [reputation+4, thrill+3]
+    < Done. With a full stop
+
+:: echo_mui {if end=bow or end=wirework or end=daylight or end=author}
+~ mui
+< This is stool number one. There was a gentleman beside me yesterday who didn't look at the film.
+< He was looking at the hands of everybody who came in. He was looking for yours.
+* > How do you know? [leverage+6]
+    < He asked me in sign language. Badly. He's learned it from my film
+* > What did you answer? [thrill+5]
+    < Something that isn't in any sword manual
+* > Thank you, Choi-ha. [reputation+5]
+    < Keep them in your pockets for a while, my dear
+
+:: echo_fung {if end=ninth or end=loop or end=author or end=wirework}
+~ fung
+< Somebody's rented two hundred stools from me. For ONE evening. For one man
+< He wants them all in a row facing your house
+* > Did he pay? [leverage+6]
+    < In advance. The notes smell of petrol
+* > Rent them to him. And then go and sit on them, all of you. [thrill+7]
+    < Oh that's GOOD
+    < Mrs Poon's bringing the lamp
+* > Is there still water on your floor? [reputation+5]
+    < Only on the roof
+    < Nobody's hung a sheet since you
+
+:: echo_cheuk {if end=ninth or end=mirror or end=reelnine or end=loop}
+~ cheuk
+< You won't have expected to hear from me. One gets one call a week.
+< Someone has been to see me. He wanted to know how one makes a woman stand still for eleven hours.
+* > What did you tell him? [leverage+7]
+    < That it never looks real.
+    < It took me forty years. I gave it to him for nothing.
+* > What did he look like? [leverage+4, thrill+2]
+    < I didn't notice. I noticed that I was fidgeting.
+* > Learn to do something with your hands. [thrill+6]
+    < I'm peeling potatoes
