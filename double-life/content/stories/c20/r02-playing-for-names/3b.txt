@@ -1,0 +1,219 @@
+== 4 | The Grey Car | street | lamara intense
+
+:: l4_car @list
+You come out by the north door like a cork. There's rain, there's a black coat, there's a hand that's got you by the wrist.
+!show lamara intense
+lamara: *Run*, says Lamara Tsereteli.
+You run. You're running along the boulevard in the blue dress, with your knees up, there's a seam that gives, and behind you two hundred people are pouring out on to the steps to see which way. They've got their torches with them. Your shadow's running ahead of you, naked as a frog.
+~ glass
+< She's OUT. She's running along the front. South!
+< This is better than the tank
+!clue same
+lamara: They'll have written you down, says Lamara. It doesn't matter that you didn't say it. *Woman, blue dress, everybody's seen her.* You'll be on the list before midnight. The car stands behind the opera. It's always the same one. She stops. She's got a stitch. In a whole year I've never thought of *getting in*, says she.
+!heart
+? It's standing there. It's grey. The engine's running, there's a little lamp on inside. There's a man at the wheel, and he's peeling an egg.
+* Pull open the door. Sit down next to him. "Good evening. I believe I'm on your list." [thrill+22, exposure+11, bold, gotin]
+    gocha: You're early, says the man. He's taken aback. He's got a grey moustache, he's got a napkin on his knees. He's looking at how you're dripping on his upholstery, at the dress, at the bare knee with the graze. He looks away, he's well brought up. He holds out half the egg to you. "Beridze, Gocha," he says. "I'd have come to fetch you at one. (He's turning over the pages of a notebook.) {invented ? You're after the watchmaker. | You're after the seamstress.} It's a heavy night." You take the egg. You're so hungry. "*Who reads them out to you?*" you ask.
+* Into the boot. Both of you. See where it goes. [leverage+20, inboot]
+    It smells of rubber and paper. You're lying in there, back to back, with your knees under your chins. It's as narrow as a grave. You can feel Lamara's heart through two layers of wet cloth. "I used to be in the prompter's box," she's whispering.
+    "It's the same thing. One lies there, and hears the others perform." The car's moving. It stops. There's a voice, it's quite friendly. {helplie ? "*Are you Medea? Do you cook?*" There's a silence. "*There's no one here called that*," says some old man, puzzled. "*There's only a lighthouse.*" | "*Are you Nino? Do you sew?*" There's a silence. "*She's asleep*," says some old man. You can hear that he's holding on to the door. "*I'll wake her.*"}
+* The notebook. It's lying on the roof while he's wiping his hands. Take it. [leverage+22, thrill+14, tooknotebook]
+    It's an ordinary squared notebook. It's soft with use. You're crouching behind the opera, under the fire escape, the two of you, with a match. There are hundreds. There's a name, there's a trade, there's a place. And there's a tick behind it, and one word: *Son. Debts. Letters. Loves somebody.*
+    You turn over. There's page after page of it, it's the whole of Batumi, with what one can hold it by. *Loves somebody*, it says there, again and again. It's the commonest one. Lamara's put her thumb on a line. It's her mother.
+!heart off
+-> l4_gocha
+
+:: l4_gocha @list
+!show gocha worried, lamara cold
+{gotin ? You've still got some egg in your cheek. | You're bare-legged and frozen, and the crowd's torches are coming round the corner.}
+gocha: You mustn't, says somebody. It's Gocha Beridze. {tooknotebook ? He's standing there in the rain with his hands hanging. He's holding an egg. | {inboot ? He's opened the boot. He's got an umbrella. He's holding it over you, out of habit. | He's stopped at the harbour. He's got the notebook on his knees, and he's looking at the last line.}}
+He's forty-four. He'd had a bookshop once. He's driving that car because he'd been a name himself, on a wet night, eight years ago. Somebody'd said, *he reads poems to his customers*.
+gocha: They told me, it's only asking, says he. You go there and ask if they've got a minute. I'm always polite. He's looking at you. You're standing in the headlights, the rain's running off you, and there's nothing on you by now that hides anything. Was that *you*? The one with the coffee?
+!heart
+? {named ? It was. | It might as well have been.} You feel how it's coming up in you, slow and red. There's a lit window over the way. There are two faces in it.
+* "Yes. I said that he puts cardamom in it. I thought it was *kind*." [reputation+19, exposure+12, ownedup]
+    He's nodding, for a long time. "I noticed that," says Gocha Beridze. "I thought, well, there's somebody who likes him." He's taken off his hat. The two of you are standing there in the light of his headlamps, like two people at a graveside, bareheaded, and both of you've got wet faces.
+    "One gets so used to it," he says. "One thinks, I'm only the car. She thinks, I'm only the voice. You thought that you were only a *lamp*, I suppose." You've got your arms round your bare shoulders. "I thought I was only playing," you say.
+* "How many of them have you got in there, Gocha? And who's *that*, on the last line?" [leverage+21, lastline]
+    {saidnothing ? You'd kept your mouth shut once tonight already. You weren't going to do it twice. | It just came out.} You'd turned the page for him. There's tomorrow's date on it, there's one single name. It's in a different hand, it's round and pretty, it's got a flourish. *Beridze, Gocha. Driver. Knows too much. Reads poems.* It's a long time before he says anything.
+    You hear the wipers. "She's always been so nice to me," says he. "At New Year there was a *ham*." He's closed the book. He's holding it flat against his chest. "Who comes to fetch me, then?" he asks. "I'm the only one with a car."
+    !clue house
+* Get up on the bonnet. In the headlights. "Do you all SEE me?" [thrill+19, exposure+18, bold, bonnet]
+    {shoutbalcony ? They'd turned out their lights the last time you shouted. There aren't any switches down here. | They'd followed you, of course.} They're standing there, a hundred of them by now, with umbrellas over their evening dress, at a decent distance. You're up on the car, barefoot on the warm tin, lit from below. The dress is torn as far as the hip, and it's sticking to you like a stamp.
+    "You were all *there*!" you shout. "You had your noses against the glass! You heard it! *He puts cardamom in!*" Nobody says anything. You've got your fists clenched, you're burning like a torch, they're looking at you, and they're looking at their shoes. There's a wife who's pulled her hand out of her husband's arm.
+!heart off
+-> l5_names
+
+== 5 | The List | warehouse | lamara intense, gocha sad
+
+:: l5_names @list
+There's a place behind the station where he keeps his files. There's a stove, there are books up to the ceiling, unsold. It's poetry for the most part.
+{ownedup ? He's made some tea. He's given you a jersey, it's got a reindeer on it. | {lastline ? He's locked the door. He's locked it three times, and has laughed at himself. | He's given you a blanket. Somebody'd thrown it to you, out there, out of the crowd.}}
+!show lamara intense, gocha sad
+You're ashamed of how you're sitting there, in what's left of a dress, with bare thighs, while she's reading out four hundred people whom somebody's undressed far more thoroughly.
+Lamara's got the notebook. She's reading it out, under her breath, name after name, like someone telling beads.
+~ nestan
+< Darling, you've left your shoes here. Size thirty-seven. I've had them put on the table, under the lamps. Everybody's looking at them
+~ nestan
+< I'll find you before breakfast. Someone always says something
+!heart
+"She's right," says Lamara. "There's always one who says something." It's half past eleven. There's tomorrow's page. It's white, apart from one line.
+? There's a pencil lying next to it.
+* "It's done the same night, isn't it? Whatever's in there?" Take the pencil. [leverage+23, bold, tookpencil]
+    gocha: To the letter, says Gocha. It's my only virtue. You look at the page. You've got your bare feet on the fender, there's steam coming off you. It's a machine, you think. It's got a slot at the top and a car at the bottom. For years they've been shoving coffee sellers in. Nobody's ever asked what'd happen if one put in *her*. Lamara's stopped reading. She's looking at your mouth, and you haven't even said it yet, and she's gone quite white, and is beginning to smile.
+* "What happens if there's too *many* of them?" [leverage+17, thrill+15, toomany]
+    You make them up. You all three make them up. There's Medea, who cooks, there's a tightrope walker with asthma. There's a man who collects doors. By midnight you've filled eleven pages. You're lying on your stomachs in front of the stove, and he's laughing so much that he's got to take his teeth out.
+    "*Two hundred years old!*" says Gocha. "*Lives in the telephone box!*" "They'd have to go to all of them," says Lamara. She's wiping her eyes. "They'd have to ask the whole city if there's somebody who *isn't there*."
+* "I could just tell them. My name. All of them. Before *she* does." [reputation+22, exposure+10, tellfirst]
+    There's a silence. There's a log that falls over. "Then she's got nothing to sell," says Lamara slowly. "If everybody's got it." You feel how your heart begins to go. You'd come here so that nobody should know who you are.
+    You'd have been looked at by two hundred people like something behind glass, it's got no address, one can't *ring* at it. And now you're thinking of saying it, out there, in the light, with your street and your number. It's a good deal more naked than that dress was.
+!heart off
+-> l5_choose
+
+:: l5_choose @list
+{tookpencil ? You've got the pencil behind your ear. | {toomany ? There are eleven pages of people drying by the stove. | You've said your own name twice, under your breath, to see if it holds.}}
+There's a car door, outside. There are voices, there are torches. They've come on foot, right through the rain. Of course they have. They want to see how it ends.
+~ glass
+< There's a light on behind the station. I can see her shoulder
+< Everyone stay quiet. I want to SEE her when she comes out
+~ dealer
+< It is not permitted. They have asked me for your description. I said: blue. I said that I had only ever seen the cards. It's the first lie I have told. It is a remarkable feeling
+!show lamara worried, gocha intense
+!heart
+The notebook's lying open. Gocha's got his hat on. "I've got to go now," he says. "It's a list. I've got to do *something* with it."
+? He's looking at you like someone who's been asked for the time, for eight years, and now wants to know it himself.
+* Write one line in it. In capitals. "*DADIANI, NESTAN. OWNER. LOVES NOBODY.*" [leverage+28, thrill+19, bold] -> z_machine
+    gocha: Address? asks Gocha. His hand's quite steady.
+* Open the door. Go out to them. "Good evening. My name is {name}." [reputation+26, exposure+18, bold] -> l6_loud
+    They've still got their torches up. You go to the first. You hold out your hand.
+* "Is there enough petrol in it to get to the border?" [thrill+19, leverage+13] -> l6_border
+    "There's enough for *Sarpi*," says Gocha. "After that you'd have to walk."
+* {if invented} "What about that watchmaker, Gocha? You said *I* came after him. Did you go there?" [leverage+22, thrill+15] -> x_clock
+    He's looked away. "Yes," says he. "Second floor. He's got a limp." You're waiting. "On the left," says Gocha.
+
+== 6 | One O'Clock | street | lamara smile
+
+:: l6_loud @list
+!pause
+"{name}," you said. "I'm a stranger here. I live over there, I'll write it down for you. I sat down at a table last night, and took part in something dreadful. I'd like to say that I'm sorry. What's your name?"
+!heart
+It was a man with opera glasses. He looked at your hand. You were standing there, soaked, in a torn dress and a reindeer, under forty torches, and you were blushing so that it steamed. You weren't in a tank. There wasn't any glass. It was a dreadful feeling.
+"I," said the man. "I only *watched*."
+? He'd still got your hand. He couldn't very well let go of it. They'd all come nearer.
+* "Yes. And I liked it. That's *my* part of it. What's yours?" [thrill+24, exposure+17, reputation+18, bold]
+    You could hear the rain on the umbrellas. It was his wife who said it. "Irakli," she said. "He's called Irakli. And I'm Manana. We've been coming since *March*." She'd begun to cry. You shook her hand as well. "I bet on three lamps," said Manana. "I'd have lost. You'd have got to eleven." "Probably," you said.
+* Go on. To the next one, and the next. The whole row. [reputation+28, exposure+13]
+    "Good evening, {name}. Good evening." You did all of them. It took until two. At the beginning they were ashamed, they mumbled, they looked at your bare feet. By the thirtieth they'd begun to put away the torches. By the sixtieth they were coming up of their own accord. You'd got a hoarse voice, you'd got a name that a hundred people had said. It was getting smoother and smoother. It'd got a shine on it, like a door handle.
+* Climb up on the steps of the opera. Say it so that they hear it at the *Medea*. [thrill+25, exposure+19]
+    There's an echo there. "**{name}!**" you shouted. All five storeys lit up. "**THAT'S ME! IT'S WRITTEN ON MY LETTER BOX! IF ANYBODY WANTS TO SELL IT TO YOU, YOU'VE ALREADY GOT IT!**" It rolled away over the sea. There was a dog that answered. And then there was somebody on the third floor, in a nightcap, leaning over his balcony. "**TARIEL!**" he bellowed. "**I SNORE!**"
+!heart off
+!pause
+!hide
+!bg promenade
+She found you in time for breakfast. She'd got her blanket over her knees. She'd got a chair with wheels, there was nobody left who'd push her.
+"I've got your name," said Nestan Dadiani.
+"So has the baker," you said.
+She looked at you for quite a while. She'd got very tired eyes. She drank her coffee. It'd got cardamom in it, somebody'd drawn her a small sun.
+You're still here. You'd only wanted to stay for one night.
+You go along the boulevard in the evenings, in a perfectly ordinary dress. It takes you an hour and a half to do six hundred metres. "*{name}!*" "*Good evening, {name}!*" "*{name}, you've got something on your chin!*"
+There's a place, by the old dolphinarium, where there's still some glass. You always stop there. You look at yourself. There's a woman standing in it, a bit red, a bit windblown. There's nobody pressing his forehead against her.
+You breathe on it. You write it with your finger.
+Then you wipe it off with your sleeve. You don't need it there. It's all over the town.
+!end loud
+
+:: l6_border @list
+!pause
+There are nineteen kilometres. He drove without lights. Lamara was in the back, with four hundred names on her knees.
+!heart
+At every bend there was a pair of headlamps behind you. They'd followed you. They'd got hampers with them.
+You stopped at the last street lamp. There's a wall there, there's a gate in it, there's a white line on the asphalt. There's the sea on the right, as black as a boot. It said *GOODBYE* over the gate, in three languages.
+"They'll ask you for a passport," said Gocha. They'd got out as well, back there. There were forty of them, in evening dress, on a coast road in the rain.
+? They were holding up their torches, so as to see you leave.
+* Turn round once more. Give them a curtsy. [thrill+23, exposure+16, bold]
+    It was a deep one. The dress had no knees left. There was a smattering of applause, and it stopped again, as if they'd noticed something. You were standing on the white line in the light of forty torches, wet, scratched and barefoot, and you were smiling, and it wasn't for them. "*She's going*," said somebody. It sounded quite lost. "She's really *going*. What do we look at *now*?"
+* "Lamara. Give me yours. I'll take them all with me." [reputation+25, leverage+16]
+    She hung her coat round you. The notebook was in the pocket. "There's my mother in there," she said. "I know. There's the mayor. They'll be across the border by the morning, all four hundred of them. Let her try and find them *there*." Lamara Tsereteli had opened her mouth, and nothing came out. She was a prompter, she'd got everybody's words but her own. So she said it without any sound. You read it off her lips.
+* "What do I say to them, if they ask for my name?" [reputation+20, thrill+15]
+    "What you like," said Gocha Beridze. "That's the good thing about a border." You thought about it. You'd had a borrowed one, it had been heavy, it'd got diamonds on. You'd had your own, it had been under your tongue for two days like a stone. You took it out. You said it, just to yourself, in the wind. It'd got no lamp on it. It tasted of salt.
+!heart off
+!pause
+!hide
+!bg road
+The man at the barrier had got a stamp in his hand and a rug round his shoulders. He looked at your passport. He looked at you. He was thirty or so, he'd been asleep.
+"{name}," he read. He got it slightly wrong.
+"Yes," you said.
+"Anything to declare?"
+You looked back. There were forty torches, small as glow-worms. One of them had gone out. There was a second.
+"No," you said.
+He stamped it. It was a dull small thud. On the other side it was exactly the same road. It was raining there, too.
+You walked. There was no one behind you, there was no one in front. You could hear your bare feet on the asphalt. After a few hundred metres you noticed that you were walking badly. You were slouching, you'd got your stomach out, you were swinging one arm more than the other.
+You kept it up all the way to Hopa.
+!end border
+
+:: z_machine
+!pause
+!hide
+!show gocha calm
+It took them two hours and forty minutes. It's a very well-run business.
+They went up in the lift, all three of them, with their hats in their hands. *Are you Nestan Dadiani? Have you got a minute?*
+!heart
+There's a glass box over the north door. It'd always been dark. They'd turned the lamps round, all eleven, you'd helped them with it, it's just a matter of rope. And there she was: forty-nine, in a chair with wheels, with a blanket over her knees and a pair of opera glasses on it. Two hundred people had turned round. They'd put their foreheads against the pane.
+"But that's *me*," said Nestan Dadiani.
+"Yes," said Gocha. "It's got a tick."
+You were standing at the bottom of the tank, in that dress. You were wet through, you were shaking. You'd never seen her before. She was looking down at you. She'd got her hand up in front of her eyes, on account of the light, and she'd gone red.
+? You saw it right from down there.
+* "A name, madame. Or a lamp?" [leverage+28, thrill+20, bold]
+    It was very quiet. She knew the rules. She'd written them. She'd opened her mouth, you could see that she'd got one, she'd got *hundreds*, and she looked along the faces, and there wasn't one there that she hadn't sold already. "I haven't got anybody," said Nestan Dadiani. It came through the loudspeaker. She'd forgotten to switch it off. "Then it'll have to be a lamp," you said. They were all on already.
+* Go up there. Sit down in the fifth chair, the dusted one, opposite her. "What do they have on *you*?" [reputation+24, leverage+19]
+    Gocha was looking at his notebook. "*Loves nobody*," he read. "There's nothing one can hold her by." It'd got such a dreadful sound, in that small room. She was looking at the glasses in her lap. "I had a daughter," she said to them. "She sat at table eleven. She said *mine*." You hadn't expected that. You'd got your bare knees together, you were dripping on her carpet. You didn't forgive her. But you got up, and turned one of the lamps to the side.
+* Clap. Twice. Turn round to the glass. "The show's *over*. Go home and ring somebody up!" [thrill+24, reputation+21, exposure+13]
+    No one moved. Then you'd picked up your chair, and you walked towards them with it, in that torn dress, over the laughing dolphins, and they saw your face. You'd never seen two hundred people take a step back all at once. It was only glass. It's five centimetres thick. It'd held back three tons of dolphin. It didn't break. But it'd got a star in it, right in the middle, from top to bottom, and nobody's ever managed to look through it properly since.
+!heart off
+!pause
+!bg quay
+They brought her back in the morning. They always do. She sits by the window in the Hotel Medea. She belongs to somebody now, nobody knows to whom, it isn't written down anywhere. She's very nice to people. She's afraid.
+Gocha burned the notebook. It took him all night, he'd wanted to read each one of them first. He's got his bookshop again, there's a car standing in front of it, there are geraniums in the boot.
+Tamaz has got a new kiosk. He looks at you when he gives you the cup. It took until March.
+You've got the queen of spades stuck to your mirror. You're leaving by the night train. You've got your own name on your ticket. You look at it for quite some time.
+There's something lying on the floor of the compartment, next to your shoe. It's an envelope. It's cream, it's thick, it's lying the right way up.
+You put your foot on it.
+You look out of the window, till it's gone past, all of it: the front, and the Medea, and five storeys of lights.
+Somebody up there's holding up a hand. It's only somebody drawing a curtain.
+!end machine
+
+:: x_clock @list
+!pause
+!hide
+!show gocha worried
+"There's nobody *there*," you say. "I made him up. There isn't a number nine. I looked at a tram ticket."
+Gocha Beridze's got his hat in his hands. "There's a number nine," he says.
+!heart
+You go there. It's just before two. It's stopped raining. Gorgiladze Street's a steep little lane behind the synagogue, and it stops at seven. And next to the seven there's a house, as narrow as a book. It looks as though it had pushed in. There's a light on the second floor.
+There's a clock in the window. It's seven minutes fast.
+You're standing on the stairs in a torn blue dress. You've got gooseflesh down to your ankles. There's a cat sitting on the top step.
+!clue clock
+? It's looking at you as if you were *late*.
+* Knock. [thrill+23, exposure+11, bold]
+    There's an uneven step. There's a chain. There's a man standing there of about sixty, with a glass screwed into his eye. He looks at you with it. It's enormous, it goes from your wet hair down to your bare toes, and back again. It doesn't stop anywhere. It isn't that sort of look. "*Oh*," says Zurab Kldiashvili. He's got to hold on to the door frame. "It's *you*. I've been wondering what you'd look like."
+* "Does it hurt?" It's the first thing that comes out of you. "The leg?" [reputation+23, exposure+8]
+    "Only when it rains," says the watchmaker. He's thinking about it. "It's a good leg. It's got something. If you'd said the right one, I'd have trouble with the pedal." He's looking at you. There's no reproach in it. "I'd have liked it if you'd left me my wife," says he. "But I can see that you were in a hurry." You could sink through the floor. You'd given him that quite casually. It'd *sounded* good.
+* Look past him. How many clocks are there in there? [leverage+22, thrill+14]
+    There must be a hundred. And there are people. There's a room full of them. They're sitting on boxes and on the bed, with tea glasses in their hands. There's a woman with a wooden leg. There's a tightrope walker, he's wheezing. There's a dreadfully old man, he seems to have come from a telephone box. They've all turned round to you. They're looking at you as one looks at a door that one had come in by once. "Well, come *in*," says Medea. "There's a draught."
+!heart off
+Gocha's taken off his hat. "I had the car outside every evening," he says. "I rang. There was always someone. I asked them, have you got a minute, and they were always so *pleased*. No one had ever come before. I didn't tick them off. I didn't know what one could hold them by."
+"There isn't anything," says the watchmaker. "She'd only got as far as the cat."
+You sit down on a box. Somebody pushes a glass of tea over to you. They want to know everything. *Why seven minutes? Why a cat?* They ask it very politely, all at once. You're blushing, you've never been so ashamed, and never so proud. You'd thrown them on to that table like coins.
+"There's half a town of us," says Zurab. "Everyone who couldn't bring himself to say a real one. It's been going on for years. It's got a *cinema*."
+!pause
+!bg casino
+It's nine o'clock. Table eleven. There are two hundred people behind the glass, and in the box over the door there's a blanket.
+It's your turn. You've lost. You've got the blue dress on. It's been mended, by somebody with a very fine needle.
+"A name, madame," says the dealer. "Or a lamp."
+You lean back. You're burning, just as always, they're all looking at your throat. You take your time.
+"There's a man," you say. "He's forty-two. He's got white gloves, but he takes them off when it's raining. He's got a passport. He lives, wait a moment, he lives over a bakery. He's got a brother who writes to him. His name begins with an *M*."
+The pen's stopped.
+"*Go on*," says the dealer. There's scarcely any sound to it.
+You shut your eyes, so as to see it better. You mustn't get this one wrong.
+"He laughs," you say. "He laughs quite easily."
+Behind the glass there's a man with a limp, he's looking at his watch. He's nodding to you. *Go on, go on.* It's seven minutes fast. There's still time for all of it.
+!end watchmaker

@@ -1,0 +1,58 @@
+:: hook
+There's an envelope on the floor of the compartment, next to your shoe.
+
+It's three in the morning. The night train's running along the sea. You've been asleep, your neck hurts, there's a hole in your stocking. There was somebody else in here when you dropped off, by the window, in the dark. You remember a blanket. There's nobody now.
+
+You pick it up. It's thick, it's cream, it's lying the right way up. *Table Eleven*, it says. *Mme Nestan Dadiani. We look forward to seeing you.*
+
+You say it aloud, just to see. It's got four corners, that name. It's got a fur collar.
+
+There's your own face in the black window. It's looking at you as though it had been waiting for something.
+
+? You've got a blue dress in your case. You've never worn it. There's never been anyone to wear it for.
+* Say it again. Louder. Sit up straighter. [thrill+6]
+    It fits better, the second time.
+* Put it back where it was. Wait to see if somebody comes. [reputation+4]
+    Nobody comes. By dawn you've got it in your bag.
+* Smell it. [leverage+5]
+    There's perfume, and dust, and something like a hot lamp.
+
+:: echo_dealer {if end=merab or end=swap or end=loud or end=watchmaker}
+~ dealer
+< This is Merab. I still like to write that. There was a guest at a table yesterday who staked a name. It was yours. I said it was not accepted
+* > Who was it? [leverage+7]
+    < He gave his as well, quite freely. He wrote it down for me. I have been looking at the card for an hour and it's blank. I saw him write
+* > What did he want to win? [thrill+7]
+    < Nothing. He wanted to know what the others would say about it
+* > And what did YOU say? [reputation+6]
+    < That it's not for sale. He said "I know. I've had it for years"
+
+:: echo_lamara {if end=loud or end=border or end=machine or end=dadiani}
+~ lamara
+< Lamara here. I was reading lips on the tram, I can't help it. There was a man at the window, talking to himself. He was saying your name
+* > What else was he saying? [leverage+7]
+    < Everything you said yesterday. Word for word. With the pauses
+* > Did he see you? [thrill+6]
+    < He stopped and then he said, quite clearly, without any sound: "Good evening, Lamara"
+* > Don't take that tram again. [reputation+5]
+    < I got off. He'd got off before me
+
+:: echo_gocha {if end=machine or end=loud or end=border or end=watchmaker}
+~ gocha
+< Gocha Beridze, second-hand books. I found a notebook in a box that I'd bought. It's got squares. There's only one name in it. It's on every page
+* > Mine? [thrill+6]
+    < With a tick. And always the same word behind it: "Nothing to hold her by. Yet"
+* > What's the last date? [leverage+7]
+    < There's one for each day. They go on after today
+* > Burn it. You're good at that. [reputation+6]
+    < I've lit the stove. It isn't catching
+
+:: echo_nestan {if end=blank or end=dadiani or end=swap or end=merab}
+~ nestan
+< I still get post for the lady of the house. An invitation. It isn't one of mine. It's better paper
+* > What does it say? [leverage+7]
+    < "Table One." I didn't know that there was a table one, darling
+* > Who's it for? [thrill+7]
+    < It's for you. He's written it as if he'd said it a thousand times
+* > I'm not going. [reputation+6]
+    < That's on it as well. In small print. "She will say that she isn't going"
