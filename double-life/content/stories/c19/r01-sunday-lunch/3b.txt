@@ -1,0 +1,220 @@
+== 4 | The Lemon Trees | garden | gennaro calm
+
+:: l4_start @lion
+Nobody comes back from the lemon trees. You'd thought that it was a joke. It's very quiet back here. The path goes between two walls, the light's green, and there's nothing to be heard except his stick, and your heels, and thirty people a long way off who've stopped laughing in order to listen.
+gennaro: I'll make you a bet, he says. (He's walking slowly. He's got his hand on your arm, and it looks as if he was leading you.) That you can't tell me what they're doing. All thirty. Without turning round.
+? There's a root across the path. It's as thick as an arm. He's going straight towards it.
+* Press his arm, and take a longer step. [reputation+6, le+1]
+    He takes a longer step as well, without a word. After a while he says, "The other four let me fall over it."
+* "They're betting." [thrill+5, le+1]
+    gennaro: On what? "On whether I'll cry," you say. (He makes a sound. It might be a laugh. It's been a long time in the cellar.) And will you?
+* Stop. "There's a root, Don Gennaro." [leverage+6]
+    gennaro: I planted that tree, he says. (He's stopped as well.) I know where my roots are. (But he's put out his stick, and he's feeling for it.)
+He knows every tree by name. This one's called Sofia Loren, because of the curves. That one's the Bishop. He pulls down a branch for you, and it's only when you're smelling it that you notice he's talking to a tree which is one further on.
+-> l4_letter
+
+:: l4_letter @lion
+There's a bench at the very back, where the wall's fallen in, and through the hole you can see the whole gulf, as blue as a scream. He lets himself down on it. He takes an envelope out of his inside pocket, and he holds it out to you.
+gennaro: I've left my glasses on the table, he says.
+? He hasn't got any glasses. You've been looking at him since one o'clock.
+* {if saw_glass or saw_steps or noticed} "You haven't left any glasses anywhere." [leverage+8, reputation+4, le+2]
+    {saw_glass ? "Titina puts yours down at the tip of your knife," you say. "Every single time." | {saw_steps ? "You knew that Peppe had a hat on," you say. "Before he'd come round the corner." | "You asked me what was written on the wall," you say. "You wanted to know whether *I* could see it."}} He's quiet. A lemon falls. He turns his head to it, much too quickly.
+* Take the letter. Don't open it. "How long have you been blind?" [reputation+7, le+2]
+    You'd meant it to be quite soft. It's still like a slap. He sits there with his big hands on his stick.
+* Open it. Say, "It's rather small print." [reputation+5, le+1]
+    He's shut his eyes. "That's kind," says Don Gennaro. "But I didn't bring you out here to be *kind* to me."
+* "I dare you to tell me what colour my dress is." [thrill+8, leverage+6, le+1]
+    He takes his time. "It's a dress that makes a noise like leaves," he says. "The colour's the same to me as the notary's soul."
+gennaro: It's as if it was raining on a window. And since Easter somebody's been drawing the curtain. (He says it in the same voice as he'd named the trees in.) Another month. Perhaps two.
+"And nobody knows?"
+gennaro: *They'd be nice to me!* (It breaks out of him, so that the leaves shake.) All thirty of them! Do you know what a lion is that people are nice to? A *carpet*. (He gets his breath back.) So I've been looking for somebody. I needed a pair of eyes. With a mouth that's not afraid of me. And that'll be gone again on Monday.
+{if titina_knows}
+*A year*, Titina had said, with her back to you. You think that you'd better keep that to yourself.
+{/if}
+? Four fiancées. And you'd thought that he was *testing* them.
+* "And why did Pina go?" [leverage+5]
+    gennaro: She read it out to me as "*love*". I knew then that she'd sooner lie than look.
+* "What do I get for it?" [leverage+8]
+    gennaro: Ha! he says, and slaps the bench. (He's got the first real smile on his face that you've seen today.) The others all said, *oh, for nothing*. What do you *want*?
+* "Hold still. You've got a leaf in your moustache." [thrill+4, reputation+5, le+2]
+    He does hold still. He's got his eyes on you, two pale brown ones, and they're looking at something behind you, and you'd like to turn round, to see what it is.
+You tear open the envelope. It's a good, heavy one. There's a crest on it, blue and gold.
+-> l5_start
+
+== 5 | Somebody's Sweating | terrace | gennaro angry
+
+:: l5_start @lion
+!bg garden
+"*Dear Signor Cafiero*," you read. "*We are happy to confirm the purchase of the house, the terrace, and the lemon garden, by your signature of the fourteenth of April. The keys will be collected tomorrow at nine. We only still need page two, the consent of your sister, by six o'clock today. The Grand Hotel Partenope is looking forward to a wonderful view.*"
+He doesn't say anything. You turn over the page. It's there. It's his name, big, and crooked, and running downhill.
+gennaro: That's the gas bill, says Don Gennaro. (It's hardly a voice.) In April. It was the *gas bill*. He held my hand to the place.
+-> l5_gas
+
+:: l5_gas @lion
+{saw_gas ? *The gas bill*, Raffaele had said, laughing. And there'd been Titina, in the kitchen door, putting on another log. | You think of the smoke, coming out of that kitchen. You think of Titina, with a log in each arm.}
+"Don Gennaro," you say. "Have you *got* gas?"
+You can see it reach him. It goes slowly, down all those years, down into the foundations. They've always cooked with wood up here. There's never been a pipe.
+{if saw_pen}
+"He's got their pen," you say. "Raffaele has. He signed for the ice with it."
+{else}
+"Who holds your hand to the place?" you ask. He only has to breathe out for it. "*Raffaele*," he says.
+{/if}
+? He's getting up. He's huge. He's got a stick in his hand, and he can't see where he's going, and he's going to kill somebody.
+* "Sit down. You're the Lion. You don't *run*." [leverage+9, le+1]
+    He stops. He stands there breathing like a horse. And then he does sit down, and you can hear the bench complain.
+* "It's half past four. They need page two by six. We've got time for dessert." [thrill+7, leverage+7]
+    There's a pause. "*Dessert*," says Don Gennaro. And his moustache spreads out, quite slowly, like something that's waking up.
+* "Leave it to me. I'll have a word with him first." [reputation-2, leverage+3, trust_raf]
+    gennaro: You? (He's turned his face to you.) What for? "Perhaps there's an explanation," you say. (He's silent.) Pina would've said that, too, he says at last.
+gennaro: Listen. (He's found your hand. He's got it between his two.) I'll make you a bet. I'll sit there and ask them things. And you'll sit next to me, and hold my hand, like a good girl who's a bit in love with the whole family. One squeeze for the truth. Two for a lie. And if somebody's sweating, you tell me *who*. I'll bet you my chair that we'll find him before the coffee.
+-> l5_table
+
+:: l5_table @lion
+!bg terrace
+!show gennaro smile, titina calm
+There's a *cheer* when you come round the corner. Fifty euros go from one end of the table to the other.
+~ cugini
+< SHE'S COME BACK FROM THE LEMON TREES
+< on his ARM
+< she isn't even crying
+< he's SMILING
+< who had smiling
+< nobody had smiling. it wasn't on the list
+{if in_group}
+> What do I get for smiling?
+< THE HOUSE TAKES IT
+{/if}
+gennaro: Family! (He's sat down. He's still got your hand.) I've got a bet for you. One of you has lost something. I say that I'll find it before the coffee.
+It gets so quiet that you can hear the babà soaking.
+? They're all sitting there with their spoons. You've got thirty faces, and one hand. Where do you look?
+* At the hands. [leverage+8, watch=hands]
+    It's always the hands. There are thirty pairs, and twenty-nine of them are doing something. There's one that's lying quite flat next to a plate, as if somebody had told it to.
+* At the ones who're looking at *each other*. [leverage+8, watch=eyes]
+    There. It's only for a moment. There's a pair of glasses, and it's looking down the table, to a man with a camera.
+* At their upper lips. [thrill+5, leverage+6, watch=lip]
+    It's May, and they've all been eating for three hours. But there's only one moustache with *beads* on it.
+{watch=hands ? You keep an eye on that one flat hand. | {watch=eyes ? You keep an eye on those glasses. | You keep an eye on that moustache.}}
+gennaro: Peppe! What did you do with my fishing rod?
+"Nothing!" cries Peppe. You squeeze twice.
+gennaro: You've broken it. (Peppe's mouth falls open.) Titina! Are you putting less sugar in my coffee?
+titina: *Me*? says Titina. (She's looking at your hand. She's looking at how it's lying in his. She's known him for forty-eight years. {ti>=2 ? She's known *you* for four hours, and she's got you in her soup already.) | She doesn't need to be told a thing.)} Never in my life.
+? She's put down her spoon. You could squeeze once, or twice. She's asking you for something, without moving a muscle.
+* Once. [reputation+8, ti+2]
+    "Good," says Don Gennaro, very gently. He's known it for a year as well. He only wanted to hear what *you'd* do.
+* Twice. [leverage+6]
+    gennaro: I *knew* it! he roars. The whole table's laughing. Titina's gone red. But she's looking at you as though you'd changed sides.
+* Tickle him in the palm of his hand. [thrill+6, reputation+5, le+1]
+    He makes a noise that you wouldn't have expected from a lion. "There's a *draught*," he tells the table, with great dignity.
+gennaro: And you, Raffaele? (It's quite casual. He's spooning up his babà.) What did we pay for gas, in April?
+!show raffaele worried
+There's the smallest gap in the world. Then the cousin laughs, and pushes his glasses up his nose. "I'd have to look that up, Uncle," he says. "I think it was sixty."
+? You've got his big, warm hand in yours. It's waiting.
+* Squeeze twice. [leverage+10, thrill+6] -> l6_start
+    Don Gennaro puts down his spoon. He does it very carefully, right next to the plate. It's the most frightening sound you've ever heard.
+* Three times. It isn't in the rules. It means *wait*. [leverage+8, reputation+4] -> l6_start
+    He understands at once. "Sixty," he repeats. "That's not much, for a whole house."
+* {if trust_raf} Let go of his hand. Get up, and ask Raffaele for a word. [reputation-6] -> l6_gas
+    You mean it well. You really do. There's bound to be an explanation, he's the only one in this family who's got his papers in order.
+* Don't squeeze. Say it out loud: "You haven't *got* any gas." [thrill+10, reputation+6] -> l6_start
+    A spoon falls. Titina's the first to understand it. You can tell from the way that she takes off her apron.
+
+== 6 | The Head of the Table | terrace | gennaro intense, raffaele worried
+
+:: l6_start @lion
+gennaro: I've found it, says the Lion. (He's laid the letter on the tablecloth, next to the lemons.) Somebody's lost his *shame*. {name}, read it out to them.
+You read it out. You get as far as *wonderful view*. By then half of them are on their feet. There's shouting in every register, there's a babà flying, and in the middle of it all there's Raffaele, with his briefcase in his arms, and he's gone quite white, and quite sharp.
+raffaele: He *signed* it! (He's shouting, he's got a much higher voice than one would have thought.) It's all legal! And do you know *why* he signed it? Ask him what's written on that wall! Go on, *ask* him! He can't *see* it! He can't see his own *hand*!
+It stops. It's as if somebody had switched off the sea.
+The Lion's standing there. He's got hold of the edge of the table with both hands. All at once he looks like a very big old man, in a waistcoat that somebody else has buttoned up.
+? Thirty people are staring at him. He can't see it. But he can hear that nobody's laughing.
+* Stand next to him. Put his hand back on your arm. [reputation+8, le+2] -> l6_eyes
+    You can feel him breathing. It's quite uneven. "What are they *doing*?" he says, without moving his lips.
+* "He sees more than you do," you say. "He's bet me his chair that he'd find you." [thrill+7, leverage+7] -> l6_eyes
+    There's a tiny snort, from somewhere on the aunts' side. "He *won*," says somebody.
+* Take the carving knife out of the ham, and put it down in front of Raffaele. "Sign it back." [leverage+12, thrill+8] -> l6_head
+    It's only a ham knife. You put it down with its handle towards him. But it's got a certain *effect*.
+
+:: l6_eyes @lion
+titina: We *know*, says Titina.
+It's quite a small sentence. She's got her apron over her arm.
+titina: We know, Genna'. We've known since last summer. All of us.
+He's turned his head to her. You've never seen such a naked face.
+There's a movement along the table. They're getting out their phones. It's Peppe who starts, he's holding it out to you, he's got tears on his cheeks. "Read it to him," he says. It's a group. It isn't the one that you're in. It's called *OCCHI*. Eyes.
+!buzz
+~ cugini
+< he's coming down. somebody move the stool
+< moved
+< he's got the grey jacket on with the blue trousers. TITINA
+< got it
+< new root next to sofia loren. who's got a saw
+< leave it. he'd notice
+< peppe wear a different hat every sunday. he likes guessing
+? There are four hundred of them. You read them to him, one after another, and your voice isn't doing what it ought to.
+* Go on reading. [reputation+9]
+    *he asked me what the sunset was like. i said red. is red right. | red's good. | say it was like the inside of a watermelon. he'd like that.* The Lion's put his hand over his mouth.
+* Give Titina the phone. It's hers. [reputation+7, ti+1]
+    She reads it as one says a rosary. She doesn't even have to look.
+* "They've been betting on how long you'd keep it up," you say. [thrill+6, le+1]
+    There's an awful silence. And then, deep down in that waistcoat, something starts to shake. "*Who won?*" asks Don Gennaro.
+He laughs until he has to sit down. Thirty people are sitting on top of him. {~You can only see his stick.|Somewhere underneath it a voice is shouting, "Mind my *moustache*!"} And Raffaele's standing there with his briefcase, and nobody's even angry with him any more, and it's the worst thing that could have happened to him.
+gennaro: Come here, says a voice out of the heap. (It takes a while until he's dug himself out.) You'll eat that, he tells him. (There's a pepper on the plate.) And then we'll sit down, you and I, and Titina's going to read us what you're signing. *Every word.*
+Page two went up the kitchen chimney. It smelt of lemons.
+You did stay until Monday. And then until the Monday after that. There's a hook on the beam now, with a fifth fork on it, and it's got your name on. It isn't up there because you've gone. It's so that nobody else can use it.
+gennaro: So? he asks you every Sunday, when it gets red over there. (He's got his face turned to it.) What's it like today?
+"Like the inside of a watermelon," you say.
+{le>=6 ? He can always tell. He's got his thumb on your pulse. | He's thinking about it.}
+gennaro: *Mh*, says the Lion. (He's squeezing your hand. Twice.) Liar.
+!end eyes
+
+:: l6_head @lion
+He looks at the knife. He looks at the thirty people behind it. He opens the briefcase.
+"The original," you say. "And both copies. And the pen."
+raffaele: You're not even *family*, he says, between his teeth. (He's writing. The gold nib's scratching.) You're a *bet*. I asked Ciro. You're a forfeit off the Procida ferry!
+There's a murmur. You can feel it running down both sides. The green ring's quite heavy.
+? The Lion's turned his face to you. He's waiting, too.
+* "That's right. I lost by a nose. And what's *your* excuse?" [reputation+9, thrill+6]
+    It's Nunzia who starts to clap. She does it slowly, with a peach in her other hand.
+* "Then I bet you that nobody at this table wants to swap me for you." [leverage+9, thrill+7]
+    Not one hand goes up. You didn't think that you'd *mind* so much, while you were waiting.
+* Say nothing. Pick up the knife, and start carving the ham. [leverage+10]
+    Very thin. You hold the first slice up to the light. The aunts are nodding.
+gennaro: Sit down, says Don Gennaro. (He doesn't mean Raffaele. Raffaele's already on the steps.) No. Not there. *Here.*
+He's standing next to his chair. It's the big one, with the arms. He's patting the back of it.
+{if in_group}
+"*WHO HAD THE CHAIR*," it says, on thirty telephones.
+{else}
+There's an intake of breath, thirty times over.
+{/if}
+gennaro: I bet it. I said, we'll find him before the coffee. It was *you* that found him. I only sat there and held hands. (He's smiling, a bit crooked.) I've been carving for that lot for thirty years. I've been cutting it by ear since Easter. It's a miracle that they've all still got their thumbs. I'm tired. I'd like to sit where there's a bit of shade, and be *rude* to people.
+It's a very good chair. You can see everything from here. You can see who's sweating, and who's holding hands under the cloth, and who's hungry and too proud to say so.
+They come to you, after a while. It starts with small things. There's a wall between two gardens. There's a brother who won't lend his brother the van. *Ask her. The one with the knife. She lost a bet, once. She'll know what it's like.*
+In October somebody brings a fiancé. He's thirty, he's got very white teeth, and he's called something like Gianluca. He's talking and talking.
+You put down your fork. It gets quiet.
+"You see that wall there?" you say. "Behind me?"
+!end head
+
+:: l6_gas @lion
+!bg balcony
+!show raffaele calm
+You go to the end of the terrace with him, where there's a breeze. He listens to you with his head bent. He takes off his glasses, and wipes them, and he's got quite tired eyes.
+raffaele: You've no idea what a relief this is, says Raffaele. (He puts his dry hand on your arm.) Somebody that one can *talk* to.
+It's all quite different from what you'd thought. It's the debts. It's the roof. The hotel's going to let them all stay, it's only a formality, it's there in the small print. The old man's proud, he'd never have understood it. If it isn't signed by six, then the bank's coming *tomorrow*. He's got it all in his briefcase, he's got it in folders.
+? It sounds so reasonable. He's got the pen in his hand. He's holding out page two to you.
+* "He trusts my voice. I'll read it to him." [reputation-8, leverage+3]
+    raffaele: You're an angel, says Raffaele. "Just say that it's for the lemons," he says.
+* "And that's all really in there? That they can stay?" [reputation-4]
+    raffaele: Page nine, he says at once. (You haven't got page nine. He'll send it to you.)
+* Look back at the table. He's sitting there with his hand open. [reputation-3]
+    It's lying on the tablecloth, palm up, where yours was. "It'll only take a minute," says Raffaele.
+It does only take a minute. Titina signs because he does. He signs because it's you who's reading. "*For the lemons*," you say. He nods. He squeezes your hand, once.
+There's nothing on page nine. There isn't a page nine.
+On Monday, at nine o'clock, there are two men in blue and gold on the steps. They've got a tape measure. You only hear about it later, from a group that nobody's thought to throw you out of.
+~ cugini
+< where's everybody eating on sunday
+< peppe's got a balcony
+< it's for four
+< we could take turns
+It says 32 at the top for another week. Then 30, then 24. The last message is from a number without a name, and it must have taken him hours to find the letters.
+< What is it like today
+You type *red*. You delete it. There's a wall in your room, and there's nothing on it, either.
+!end gas_bill

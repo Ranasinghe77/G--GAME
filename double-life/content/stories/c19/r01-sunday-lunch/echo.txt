@@ -1,0 +1,70 @@
+:: hook
+You're hungry. That's the whole reason. You're hungry, and it's Sunday, and you're standing on a quay with your shoes in your hand, and somewhere up there on the hill somebody's frying garlic.
+
+There's a boat. There's a hat, and there's a man underneath it. "I'd go up there if I were you," says the hat. "They always lay one too many."
+
+"One too many what?"
+
+"I bet you," says the man, and he pushes back the brim with one finger, "that you won't last until coffee."
+
+? You've never in your life been able to let that sentence go by.
+* "What do you bet?" [thrill+5]
+    He grins. Then he stops grinning, and he looks quite worried. "Everything," he says.
+* "Who's *they*?" [leverage+4]
+    "The Lion," says the man, as other people say *the weather*. "And thirty others."
+* Put on your shoes. [thrill+3, reputation+3]
+    There are two hundred and twelve steps. You can hear forks.
+
+:: echo_ciro {if end=nose or end=half_boat or end=eyes or end=ferry or end=encore}
+~ ciro
+< I've gone three weeks without a bet. Nunzia's keeping a list
+< {end=ferry ? I lost her, you know. The boat. Nunzia lets me wash her on Saturdays. It's the best thing that's ever happened to me | The Santa Pazienza sends her love. She's still pulling to the left}
+* > What do you do with your hands now? [thrill+4]
+    < I hold on to things
+    < Ropes. Peaches. You ought to come and see
+* > I need a fast boat, and no questions. [leverage+6]
+    < When
+    < That wasn't a question. That was a noise
+* > I bet you can't sit still for a whole minute. [thrill+6]
+    < ...
+    < ...
+    < {name} that's CRUEL
+
+:: echo_cugini {if end=eyes or end=head or end=encore or end=ferry or end=thirty_first or end=nose or end=half_boat}
+~ cugini
+< WHO'S ONLINE
+< she is. the one with the pepper
+< ask her if she's EATING
+* > I've had a sandwich. [reputation+4]
+    < A SANDWICH
+    < titina's sitting down. somebody fetch titina some water
+* > I need a bet. Something that I can't lose. [leverage+6]
+    < bet that peppe cries
+    < i do NOT
+    < see
+* > What are the odds on me? [thrill+5]
+    < on what
+    < doesn't matter. nobody bets against you any more. it's no fun
+
+:: echo_lello {if end=encore or end=ferry or end=thirty_first or end=gas_bill}
+~ lello
+< {end=gas_bill ? They paid me. I've bought back the watch. It's always six o'clock on it | I've got a proper job. I point lamps at people. They get prettier}
+< {end=gas_bill ? I've burnt the film. I thought you'd like to know. It was too late, but it burns very well | I still know that bit where you look straight in}
+* > Somebody's got a film of me again. [leverage+6]
+    < What sort of film
+    < Tell me what the light's like. I'll tell you where he was standing
+* > {end=gas_bill ? What time is it really? | Did you ever film the encore?} [thrill+4]
+    < {end=gas_bill ? Late. You could still ring him, you know. He knows voices | No. I just looked}
+* > How do you know when a blackmailer's bluffing? [leverage+5, reputation+2]
+    < He tells you how many copies he has got
+
+:: echo_titina {if end=eyes or end=encore or end=head or end=thirty_first or end=gas_bill}
+~ titina
+< Have you eaten.
+< {end=gas_bill ? I cook for four now. I always make it for thirty. The neighbours are getting fat. | He says today it was like the inside of a peach. I said who told you that. He said nobody, he smelt it.}
+* > Yes, Titina. [reputation+3]
+    < I did not ask you if you are polite.
+* > {end=gas_bill ? I'm so sorry, Titina. | How are your lungs?} [reputation+5]
+    < {end=gas_bill ? I know. Come on Sunday. There is a stool. | Terrible. I have two shows on Saturday.}
+* > I have to face somebody dangerous tonight. [thrill+4, leverage+4]
+    < Eat first. Then look at his glass, and who is moving it.

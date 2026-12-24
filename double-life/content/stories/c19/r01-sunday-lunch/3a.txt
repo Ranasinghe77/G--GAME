@@ -1,0 +1,217 @@
+== 4 | Two Hundred and Twelve Steps | harbour | ciro worried
+
+:: b4_start @boat
+She's lying there, bobbing up and down, blue and white, with a scratch on her nose. *Santa Pazienza*, it says on the stern. He's wading out to her up to his knees, in his Sunday trousers, and he's stroking her side.
+ciro: Good girl, he says. Then he turns round. (He's got both hands in his hair.) All right. I'm standing in water.
+? He looks like a man who's going to be shot, and would like to have it over with. You're sitting on the quay with your feet in the sea.
+* "Where's your key, Ciro?" [leverage+8, ci+1] -> b4_key
+    {saw_key ? You'd seen the red cork on Nunzia's finger, between the fish and the bells. | He's done that a hundred times today, you realise.} He puts his hand to his belt. It's a very empty hook.
+* Say nothing. Let him sweat. [thrill+5, leverage+5] -> b4_key
+    He holds out for eleven seconds. "*I lost her*," it bursts out of him.
+* "You've been shaking since the artichokes." [reputation+6, ci+2] -> b4_key
+    ciro: I'm always like that, when I've bet too much. (He tries to grin.) It's usually over by the fish.
+
+:: b4_key @boat
+ciro: On Friday Nunzia says to me: *You couldn't bring a woman home if your life depended on it.* And I say, I bet you I could. And she says, *What do you bet?* (He's looking at the boat, he can't look at you.) And I'd had a glass. It was a big one.
+So that was it. If he didn't turn up on Sunday with a fiancée, a real one, with a ring, and get her past the Lion as far as coffee, then the *Santa Pazienza* belonged to Nunzia Esposito.
+ciro: And I'd *lost* it. I'd lost it by Saturday night. I'd asked everybody. I'd asked the *pharmacist*. So she says, all right, one last chance, double or nothing. You take the first one who loses a bet to you. A complete stranger. If that one lasts till coffee, you get your boat back. And if she doesn't, I get the boat, and you go to the Lion, and tell him everything.
+A gull laughs. It's got every right to.
+{stake=sunday ? *Your whole Sunday?* he'd asked you, this morning, with his hat in his hand. | {stake=any ? *Whatever I like*, he'd said, and he'd gone quite thoughtful. | *Funny that you should say that*, he'd said, this morning.}}
+? So you weren't the winner's prize. You were the loser's fine.
+* "I'm a *forfeit*?" [thrill+8, leverage+6]
+    ciro: The most beautiful one that I ever had to pay, says Ciro. (Then he ducks. It was only a small mussel.)
+* Start laughing. You can't stop. [reputation+7, ci+2]
+    You've got to hold on to a bollard. He's looking at you, quite anxiously, and then he starts, too. There's an old man mending nets who shifts a bit further away from you both.
+* Stand up, and pick up your shoes. [leverage+8, reputation-1]
+    ciro: Don't. (He's out of the water in two strides.) I mean, do. You've got every right. I just wanted... (He's dripping.) I had *fun*. This morning. That's not part of the bet. I only wanted to say that.
+* "And if you'd lost? To me? By that nose?" [leverage+7, thrill+4]
+    He opens his mouth. He hadn't thought about that. "Then I'd have had to *think* of something," says Ciro, appalled.
+-> b4_offer
+
+:: b4_offer @boat
+!show nunzia smirk, ciro worried
+nunzia: That's very touching, says somebody above you. (She's sitting on the harbour wall, with her red dress tucked up, eating a peach.) He's told you, then. That's a pity. I'd given him till five.
+She's twirling the key. The juice is running down to her elbow.
+nunzia: It'll be off, of course, if you go. You've not been to coffee. (She spits out the stone. It goes a very long way.) So? What does it cost, to make you stay?
+? The two of them are looking at you, one from above, and one from below. For the first time today you've got something that everybody wants.
+* "A race. Now. You against me." [thrill+11, leverage+5, race]
+    nunzia: *You*? (She's stopped chewing.) In *that*? She pulls to the left!
+    "I know," you say. "You told me."
+* "The boat. If I last till coffee, she's half *mine*." [leverage+10, half]
+    ciro: *Half?* he says. "The front half," you say. He goes as white as the front half.
+* "The truth. Do you still want him, or do you only want him to lose?" [reputation+7, leverage+5, nu+2, asked_nunzia]
+    It gets quite quiet up there. She licks her wrist. "Nobody's ever put it as clearly as that," says Nunzia.
+* {nu>=2} "Nothing. I'm staying because I like your fish." [reputation+9, nu+1]
+    She jumps down from the wall. She lands beside you like a cat. "I'd have let him off long ago, you know," she says into your ear. "But look at his *face*."
+~ cugini
+< she's STILL down there
+< i can see them from the roof
+< nunzia's got a peach
+< what does that MEAN
+< who's running the book on the peach
+-> b5_start
+
+== 5 | Double or Nothing | harbour | nunzia intense, ciro worried
+
+:: b5_start @boat
+There's a race in the end, of course there is. There's *always* a race in the end. {race ? You've asked for it yourself. | It's Nunzia who suggests it. "I can't drink coffee yet," she says, "I'm still full."} Out round the red buoy, and back to the mole. She takes her uncle's boat, it's black, and it looks as if it had a criminal record. You get the *Santa Pazienza*.
+And you're steering.
+ciro: She'll want to go left, he says. (He's sitting behind you, he's got his arms round you, to show you the throttle. It's strictly technical.) You've got to talk to her. She's shy.
+? You can feel his heart against your shoulder blades. It's going *double or nothing, double or nothing.*
+* "What do *I* get if we win?" [leverage+6, thrill+5]
+    ciro: Everything, he says into your neck. He'd say that to anybody. But he usually says it louder.
+* Lean back. It's strictly technical. [thrill+9, ci+2]
+    He's stopped explaining. The throttle's shaking, or he is.
+* "Hold on tight. I've never done this before." [thrill+8, reputation+3]
+    ciro: *Never*? he says. "You didn't ask," you say, and push it all the way forward.
+!sound engine
+The bow comes up like a horse. The whole gulf's one great slap in the face. There are thirty people on a terrace up there, leaning over the wall, and waving napkins. You can hear them from here. They're betting.
+-> b5_buoy
+
+:: b5_buoy @boat
+!heart
+At the buoy she's a length ahead of you. You can see her red dress, and her hair, she's standing up in that black thing as if it was a tram.
+?8 There's a gap between the buoy and the rock. It's as wide as a table for thirty. Nunzia goes round it on the outside.
+* "She pulls to the *left*," you yell. And let her. [thrill+12, leverage+6, gap_run]
+    You take your hands off. The *Santa Pazienza*'s been waiting for that for eleven years. She goes through that gap like a cat through a kitchen door. There's a scratch on the other side of her nose now, too. It suits her.
+* Go round the outside, right in Nunzia's wake, and jump it. [thrill+10, exposure+5]
+    For one second you're flying, all three of you, him, and you, and the *Santa Pazienza*. He's shouting something. It's either a prayer, or it's your name.
+* Look over your shoulder, at him. [thrill+7, ci+2]
+    He isn't looking at the buoy. He isn't looking at the rock. He's a man who's got his boat at stake, and he's looking at *you*, with his mouth open, and it costs you three lengths.
+!heart off
+You come in side by side, in a wall of spray. The old man with the nets has stood up. He lifts his hand. He looks at one bow, and he looks at the other.
+? "By a nose," he calls. "But *whose*?" he adds. "I haven't got my glasses on."
+* "Ours!" yells Ciro. Hit him on the arm. "*Hers*," you say. [reputation+9, nu+1, gave_it]
+    She'd been ahead. It was only a hand's breadth. You'd seen it. She's looking at you, across the water, with her wet hair in her face, and she isn't smiling any more. It's much better than that.
+* "Mine," you say. [leverage+8, thrill+5, claimed]
+    Nobody contradicts you. The gull does, but nobody asks it.
+* "Again," you say. [thrill+9]
+    There's a silence. Then they both start grinning, at the same moment, in exactly the same way. You understand quite a lot, all of a sudden, about two engagements.
+-> b5_truth
+
+:: b5_truth @boat
+You're sitting on the mole, all three of you in a row, dripping. {gave_it ? "You *saw* that," says Nunzia. "You saw it, and you *said* so." | {gap_run ? "Through the *gap*," Nunzia keeps saying. "She went through the *gap*." | Nobody can say who's won, and nobody seems to want to know.}} She's wringing out her dress. She's got the key on her finger. She doesn't twirl it now, she just looks at it.
+{if asked_nunzia}
+nunzia: I only want him to lose, she says. (It's as if you'd asked her that a minute ago.) I've been thinking about it since the buoy. I don't want him. I want him to lose *once*, and to say, *all right, I've lost*, and not to say *double or nothing*. I'd like to see what he looks like underneath.
+{else}
+nunzia: Do you know why I gave him back the ring? (She's asking you, she isn't asking him.) It wasn't the cake. He'd never once been in one place without betting that he'd be somewhere else tomorrow. You can't marry that. It's like marrying a *coin*.
+{/if}
+Ciro's looking at his feet in the water. He doesn't say it. You can see that he'd like to.
+? It's twenty to six. Up there somebody's ringing a bell. It's the one for coffee.
+* "Ciro. What wouldn't you bet?" [thrill+8, ci+1, asked_bet]
+    He's quiet for such a long time that the old man with the nets looks round.
+* Take the key off Nunzia's finger, and put it on *yours*. [leverage+9, thrill+5]
+    She lets you. It fits rather well, next to the green one.
+* "Let's go up. I'd hate to lose over a cup of coffee." [reputation+6]
+    They pull you up, one on each side. You leave three wet trails on two hundred and twelve steps.
+-> b6_start
+
+== 6 | Coffee | terrace | gennaro calm, titina smile
+
+:: b6_start @boat
+~ cugini
+< THEY'RE COMING
+< she's WET
+< they're ALL wet
+< what does the book say about WET
+< it says nothing about wet
+There's a pot on the table as big as a church bell. All thirty of them are sitting there, as though they'd never left their chairs, with their binoculars under their napkins. The Lion's waiting. He's got a tiny cup in front of him, at the tip of his spoon.
+gennaro: You smell of petrol, he says. (He's turned his face to you, to the drip, drip, drip.) The other four smelt of *hairspray*. (He pushes a cup across the table, he pushes it a bit too far to the left.) Sit down. Drink. And then tell me the truth. What's this?
+? It's as black as a hat. You've got it in your hand. If you drink, he's won. If you talk, he's lost. Ciro's looking at you, and he shakes his head, very slightly. He doesn't mean *don't tell*. He means *don't mind me*.
+* Drink it. All of it. Then put the cup down upside down. "Now I'll tell you." [reputation+8, thrill+6] -> b6_drunk
+    There's a yell. Fifty hands are paying fifty others. Nunzia throws the key into the air.
+* Don't drink. "I'm a forfeit, Don Gennaro." [reputation+9, leverage+4] -> b6_told
+    You could hear a lemon drop. One does.
+* {half or claimed} "First I'd like to talk about the boat." [leverage+10, thrill+5] -> b6_half
+    ciro: Oh God, says Ciro. He puts his head down on the tablecloth.
+
+:: b6_told @boat
+You tell him all of it. The hat, the ferry, the nose. The pharmacist. You don't leave anything out, and you do the voices. By the end the aunts are lying on each other's shoulders. {story=church ? "So it *wasn't* in church," says the one who'd crossed herself, deeply disappointed. | {story=bet ? "She *told* us," somebody keeps saying. "She told us over the *artichokes*! *I lost a bet*, she said!" | "And the *horse*?" somebody wants to know.}}
+The Lion hasn't laughed. He's turned to where Ciro's breathing.
+gennaro: You've bet a *woman*.
+ciro: I've lost, says Ciro. (He's got to his feet. He's as white as the cloth.) I've lost. The boat, and the bet, and, that's all. I've lost. (He looks at you.) I'm not going to say the other thing.
+!show nunzia soft, ciro soft
+nunzia: Well, there you *are*, says Nunzia, quite softly.
+She puts the key down in front of him. He doesn't touch it.
+? They're all looking at the key. He's looking at you.
+* Pick it up. "Take me back to Procida. I've missed my ferry." [thrill+9, ci+2] -> e_nose
+    ciro: I can't be there before it, he says. "I know," you say. "Go slowly."
+* Give it to Nunzia. "You won. By a hand." [reputation+8, nu+1] -> e_half
+    She looks at it. She looks at the two of you. And then she takes a fish knife, and starts to saw at the cork. "I'm not *greedy*," says Nunzia.
+* Throw it over the wall, into the sea. "Whoever finds it first." [thrill+9, leverage+5] -> e_half
+    They're gone, both of them, down two hundred and twelve steps, in their good clothes. They come up at the same time. They've each got hold of one end of it.
+
+:: b6_drunk @boat
+You tell him all of it, afterwards, with the taste of coffee in your mouth. It doesn't count any more, he's won, he's got his boat. He could simply grin. All the others are grinning.
+He's got the key in his hand. He's looking at it as if it was somebody else's.
+{if asked_bet}
+ciro: This, he says to you. (You'd asked him on the mole what he wouldn't bet.) What I had this morning. In the middle of the gulf. You were screaming like a seagull. I wouldn't bet that. (He swallows.) I'd be *afraid* to.
+{else}
+ciro: It's a funny thing, he says to you. (He really does look surprised.) I've won. I always thought that it'd feel like this morning.
+{/if}
+? The sun's going down behind the island. The table's got very noisy, they've started on the fruit.
+* "Bet me that I'll come back next Sunday." [thrill+9, ci+1] -> e_nose
+    ciro: No, he says at once. (And then a smile starts, right down at the bottom.) No. I'll just *ask* you.
+* "I want a rematch. As your partner." [leverage+8, nu+1] -> e_half
+    nunzia: Oh, *now* we're talking, says Nunzia, and pulls up a chair.
+* Take off the green ring, and drop it into his coffee. [thrill+7, reputation+3, ci+1] -> e_nose
+    It fizzes. "That's the bet over," you say. "Now you may take me home." He's never got up from a table so fast.
+
+:: b6_half @boat
+{if half}
+"We've got a deal about the front half," you tell them.
+{elif claimed}
+"I won that race," you tell them. "I think."
+{/if}
+"She pulls to the left," you say. "She's got two scratches on her nose, and she's never been serviced. And he bets her every other week. I've been thinking. That boat needs a second owner."
+gennaro: *Mh*, says the Lion.
+"And whoever owns half of something can't have it bet away from under him. Not without a signature."
+It gets quiet. You can see it sinking in, all the way down the table, like oil.
+nunzia: Oh, that's *evil*, says Nunzia, full of admiration.
+ciro: But I'd never be able to... (He's working it out on his fingers.) I'd have to ask her every *time*!
+? He's looking at you as if you'd put a collar on him. And then, very slowly, as if somebody had taken one off.
+* Hold out your hand. "Front half." [leverage+8, thrill+5] -> e_half
+    He looks at it for a long time. He spits in his own, it's the custom.
+* "Or the three of us. A third each." [reputation+8, nu+2] -> e_half
+    Nunzia's fist comes down on the table so hard that the sugar bowl jumps. "The *engine's* mine!" she shouts.
+* "And the scratch on the left's mine as well." [thrill+7, ci+1] -> e_half
+    ciro: I'd never have let anybody else have that one, he says. He's got something in his eye.
+
+:: e_nose @boat
+!bg harbour
+!hide
+!show ciro soft
+He doesn't hurry. It takes three hours to Procida, if you do it properly. You have to stop twice, once because of a dolphin, and once because of nothing at all.
+The ring's come off in the water. It's down there now, with the first one. "I'll dive for it," he says. "You'll come up with a different one," you say. He thinks about that.
+{ci>=7 ? He's told you things tonight that nobody's ever offered him odds on. The bow light's swinging. You've got his jumper on, and he's got your feet in his lap. | The bow light's swinging. You've got his jumper on.}
+"There's the ferry," you say. It's coming up behind you, all lit up, with music. She'll have overtaken you in a minute.
+"I see it," says Ciro.
+? There's an old lady standing at the rail. She's got quite a nose.
+* "Shall we?" [thrill+8]
+    You can see it, in his hands, in his neck, everything in him wants to. He looks at the ferry. He looks at you. He switches off the engine.
+* Say nothing. Watch his hands. [reputation+5, ci+1]
+    They're lying on the throttle. They're quite still. After a while one of them comes over, and gets hold of yours.
+* Wave to her. [thrill+4, reputation+3]
+    She's waving back, with both arms. "*Who won?*" she calls. "I don't *know*!" shouts Ciro, and he sounds as if it was the best news of his life.
+You lose by an hour and forty minutes. It's a family record.
+!end nose
+
+:: e_half @boat
+!bg harbour
+!hide
+!show nunzia smile, ciro smile
+There's a saw cut in the key now, right down the middle. You need both halves to start her. It was Nunzia's idea, she says it's a question of *principle*.
+People come from as far away as Salerno to see it. There's a blue and white boat, with a scratch on either side of her nose, and she's won every race since June. There's a woman at the wheel who's not from here, and she's got her eyes shut, and she's talking to the engine. There's one at the throttle, in a red dress. And right at the back there's a man, lying flat on his back with his hat over his eyes. He's ballast, he says. He's never been so happy.
+He's stopped betting. It isn't quite true. There's a book lying in the box with the flares, and he's allowed one a week, and all three of you have got to sign it.
+~ cugini
+< ten on the girl
+< WHICH girl
+< does it matter
+? There's a sunburnt type in a white speedboat drawing up next to you. He's got mirrored glasses. "Never in your life, sweetheart," he says.
+* "What do you bet?" you ask. [thrill+9]
+    Behind you, somebody's lifting his hat, just a little.
+* Look at Nunzia. [leverage+5, thrill+5]
+    She takes out her half of the key, and polishes it on her dress.
+* "His Sunday," says Ciro from the back. [reputation+5]
+    "Oh, *yes*," says Nunzia. "Titina's doing the big artichokes."
+!end half_boat
