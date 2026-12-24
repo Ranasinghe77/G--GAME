@@ -76,7 +76,7 @@ Generated. Check it before planning a story.
 
 ## 19. Lost bets
 
-**c19r01 Sunday Lunch with the Lion** (13463 words). She lost a bet to a boatman, and the stake was her Sunday. For one lunch she is his fiancée. There are thirty people at the table, there's an uncle at the head of it who has frightened off four fiancées already, and all of them bet on everything. *Opens:* "And how did you two meet?" asks the Lion, and thirty people stop chewing. *Twists:* The boatman lost a bet too, and the forfeit was to bring a stranger to lunch / The Lion is going blind. He tests fiancées because he needs a pair of eyes that'll be gone on Monday / He signed the house away himself, and he was told that it was the gas bill *Endings:* By a Nose, Half a Boat, The Lion's Eyes, The Head of the Table, The Gas Bill, Stella, Encore, The Ten Past Six, The Thirty-First Plate.
+**c19r01 Sunday Lunch with the Lion** (13472 words). She lost a bet to a boatman, and the stake was her Sunday. For one lunch she is his fiancée. There are thirty people at the table, there's an uncle at the head of it who has frightened off four fiancées already, and all of them bet on everything. *Opens:* "And how did you two meet?" asks the Lion, and thirty people stop chewing. *Twists:* The boatman lost a bet too, and the forfeit was to bring a stranger to lunch / The Lion is going blind. He tests fiancées because he needs a pair of eyes that'll be gone on Monday / He signed the house away himself, and he was told that it was the gas bill *Endings:* By a Nose, Half a Boat, The Lion's Eyes, The Head of the Table, The Gas Bill, Stella, Encore, The Ten Past Six, The Thirty-First Plate.
 
 ## 20. Casino forfeits
 

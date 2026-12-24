@@ -113,8 +113,8 @@ Titina's sitting at the piano, somebody's wheeled it out, there's a snail on the
 ? There's a table in front of you. It's eleven metres long.
 * Climb up on the table. [thrill+12, exposure+10, reputation+5] -> s6_song
     Between the cups, barefoot. The first spoon catches the light. And then all of them.
-* {if ferry_talk or lel>=3} Look over to Lello. He's got the car keys in his hand. [thrill+7, leverage+4] -> s6_ferry
-    There's a red car down there. There's a ferry at ten past six. He's lifted one eyebrow, and it's a question.
+* Look over to Lello. He's got his car keys in his hand. [thrill+7, leverage+4] -> s6_ferry
+    {ferry_talk ? *I've got a car*, he'd said. *It's red.* | {lel>=3 ? He's been holding them ever since you'd sat down next to him in the cellar. | He seems to have forgotten that he's holding them.}} There's a red car down there. There's a ferry at ten past six. He's lifted one eyebrow, and it's a question.
 * "*Buonasera*," you say. Only that. Into the dark. [thrill+9, reputation+6] -> s6_song
     You say it as you'd said it then, deep down, with a little smile at the end. And at the head of the table the Lion's cup has stopped in mid-air.
 * {if saw_plates and zi>=1} Go to the thirty-first chair. Put your hand on it. [leverage+6, reputation+6] -> x_salt
