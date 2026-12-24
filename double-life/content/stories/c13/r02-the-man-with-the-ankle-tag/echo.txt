@@ -1,0 +1,60 @@
+:: hook
+"Forty have applied already," says the voice on the telephone. "What makes you think that you're the right one?"
+
+It's a week ago. You're standing in a phone box on the Alameda, it's raining. You need the money, it's as simple as that. There's a slip in your hand, it was hanging in a laundry: *Dancer wanted. One spectator.*
+
+"I can keep still," you say. "I can also *not* keep still."
+
+"Do you blush?"
+
+You've got to laugh. You hadn't expected that. And while you're still laughing you feel it coming, from the collarbones up, in a phone box, in front of nobody.
+
+There's somebody waiting outside for the telephone. You can only see him through the wet glass: an umbrella, a pair of shoulders. He's been standing there for quite some time. He's holding the umbrella out, over the *box*, where it's dripping in on you.
+
+? "Hello?" says the voice. "I asked you something."
+* "*Yes*. Rather a lot." [exposure+6]
+    "Good," says she. "I'll want to see that." It's stopped dripping down your neck. You look up, surprised.
+* "Is he a *nice* one? The spectator?" [reputation+5]
+    There's a pause that's got something in it. "He's very quiet," says the voice. Outside somebody's cleared his throat, and then hasn't said anything after all.
+* "I've only got one more *coin*. Yes or no?" [leverage+6]
+    It's clicking already. And there's a hundred-peso piece lying on the shelf, next to the directory, quite wet. You could *swear* that it hadn't been there.
+
+:: echo_domingo {if end=twenty or end=senator or end=statement or end=silence}
+~ domingo
+< vera. I've got a nine-letter one. "someone who stands in the rain and says nothing." it isn't GUARDSMAN, I tried it
+* > Where did you get that one? [leverage+7]
+    < it was in the paper this morning. in pencil. somebody had added it at the bottom, 41 across. it goes with none of the others
+* > Try GENTLEMAN. [thrill+7]
+    < it fits. {name}, it FITS. the senator's just looked up
+* > Leave it blank. [reputation+6]
+    < I did. when I looked again someone had put a very small question mark in the first box
+
+:: echo_rosario {if end=sale or end=silence or end=dark or end=minute}
+~ rosario
+< Rosario. One of the brides has got something on that I didn't make. A muffler
+* > What colour? [thrill+7]
+    < Grey. Hand-knitted. Badly. There are eleven dropped stitches and he's picked up every one of them. It took somebody all winter
+* > Which bride? [leverage+7]
+    < The one who's standing in YOUR place. There's a label in it. "For number six. It was so cold"
+* > Take it off her. [reputation+6]
+    < I'd got hold of the end already. It's still warm. I've put it back
+
+:: echo_bastian {if end=twenty or end=sale or end=statement or end=senator}
+~ bastian
+< It's Bastian. I've been going through my notes from the window. There's a man in every one of them whom I've crossed out
+* > Why crossed out? [leverage+7]
+    < Because he never did anything. "22.10. Man at machine. Pays. Light goes OUT." I thought I'd made a mistake. I made it 44 times
+* > What was on his LIPS? [thrill+7]
+    < I've got that here. I couldn't make it out at the time. I think it was "excuse me"
+* > Burn the notes. [reputation+6]
+    < I've tried to. That page won't. It's too damp
+
+:: echo_leonor {if end=paid or end=dark or end=minute or end=silence}
+~ leonor
+< Quiroga. I've had a letter. It's a confession. No name, no address, eleven pages. I've never read anything so terrible
+* > What's he confessing to? [thrill+7]
+    < That he was there every night and didn't break the glass. He's asking for the maximum penalty. He's enclosed the postage for the sentence
+* > And what did you give him? [leverage+7]
+    < I wrote "acquitted" on it and put it on the window sill. This morning it was lying on my desk again. "Are you quite sure?" it says
+* > He ought to have broken it. [reputation+6]
+    < That's on page four. And five. And six
