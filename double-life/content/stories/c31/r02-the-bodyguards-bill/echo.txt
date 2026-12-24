@@ -1,0 +1,59 @@
+:: hook
+"Just open and close your mouth, my treasure," says the woman with the two telephones.
+
+It's a year ago. You're standing behind a curtain in somebody else's dress. It's too tight at the ribs. They've sewn you into it. There's a star lying in the hospital with a fever, and there are four thousand people out there, and they're stamping their feet.
+
+"I can sing," you say. "I *can*. I know all the songs. I always stand on the left."
+
+"Of course you can," says the woman. She's putting something into your ear. It's cold. "But not today."
+
+It crackles. "*Hello*," says somebody, quite close. It's a kind voice. "*I'm Fadi. I'll be with you the whole time. Don't be scared. I can hear you.*"
+
+? The curtain's going up. There's a light, as white as a slap.
+* Breathe in. [thrill+5]
+    Somebody else is breathing in as well. She's a breath too early.
+* "Whose voice is that?" [leverage+5]
+    "Yours," says the woman with the telephones. "From now on."
+* Hum along. Quite softly. Nobody'll notice. [reputation+4]
+    "*Oh*," says the voice in your ear.
+
+:: echo_ghassan {if end=guard or end=nine or end=cedars or end=dead}
+~ ghassan
+< It's Ghassan. I looked at your street last night. Eleven doors. One of them was held open for four hours. By a shoe
+* > What sort of a shoe? [leverage+7]
+    < A man's. Good leather. It had never been worn outdoors. No dirt at all. I've never seen anything so clean
+* > Were you scared? [reputation+5]
+    < Yes. I stayed
+* > Take the shoe away. [thrill+7]
+    < I put a loaf in it. He'll think about that for a while
+
+:: echo_fadi {if end=throat or end=booth or end=second or end=cedars or end=dead}
+~ fadi
+< This is Fadi. I asked your permission so I hope this is all right. I've still got an old recording of your stairwell. There's somebody on it who isn't breathing
+* > How can you hear that? [leverage+7]
+    < Everybody makes a small hole in the noise. He makes one too. But there's no breath in it. He holds it. For as long as you're passing
+* > For how long? [thrill+6]
+    < Forty-one seconds. You'd stopped to look for your keys
+* > Play it to me. No. Don't. [reputation+5]
+    < I've already deleted it. I'm getting better
+
+:: echo_walid {if end=playback or end=booth or end=nine or end=throat}
+~ walid
+< My darling, Walid here. I've been offered an interview. A gentleman who claims that he knows you better than anybody. He'd like to be filmed from behind
+* > What did he offer you? [leverage+7]
+    < Nothing! He asked me what it costs to have you sitting in the audience without your knowing
+* > And what did you say? [thrill+6]
+    < That I'm a serious journalist
+    < I said forty thousand
+* > Film him from the FRONT, Walid. [reputation+4, leverage+4]
+    < We tried. There's a flaw in every single picture. Just where the face ought to be
+
+:: echo_widad {if end=second or end=throat or end=cedars or end=playback}
+~ widad
+< THIS IS WIDAD. LAYLA ATE THE FIRST TELEPHONE. A MAN WAS HERE. HE WANTED TO KNOW WHETHER YOU EAT PROPERLY
+* > What did you say to him? [reputation+6]
+    < THAT IT IS NONE OF HIS BUSINESS. HE WROTE IT DOWN
+* > What sort of a voice did he have? [leverage+7]
+    < NONE. HE OPENED AND SHUT HIS MOUTH. IT CAME OUT OF HIS POCKET
+* > Did you give him cheese? [thrill+5]
+    < THE OLD ONE
