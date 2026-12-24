@@ -1,0 +1,365 @@
+== 3 | No Appeal | harbour | tosan intense
+
+:: b3_jetty @water
+!sound lift
+You go down in the goods lift with nine crates of malt and a porter who has decided that you are the tenth.
+
+The water door opens on a wooden jetty, warm air and the smell of diesel, mud and somebody's grilled fish. The boat is long, narrow and painted like a birthday. On the bow, in letters a foot high, it says NO APPEAL.
+
+me: Who named her?
+tosan (calm): My father. He'd just lost a case.
+
+Twenty-four floors above you there is a terrace full of people with glasses in their hands. If one of them leans over the rail for any reason at all, he will see a small gold flame on a black jetty.
+
+? Tosan is already holding out an oilskin the colour of a wet street.
+* Let him wrap you up in it. [exposure-8, reputation+3, covered]
+    {took_jacket ? "You know how this goes," he says, and does up the top button himself. | He does up the top button himself, with two fingers, looking hard at the button.} The gold goes out. You are now a very glamorous sack.
+* "If I'm being smuggled, I want to be seen being smuggled." [thrill+9, exposure+9]
+    You step into the bow as you are and stay on your feet. A long way up somebody whistles. Tosan shuts his eyes for a moment, like a man adding up a bill.
+    tosan (cold): She was easier.
+* "What does a passage cost?" [leverage+5, asked_price]
+    tosan (calm): Nine thousand to Apapa. Twenty to Badagry. For you, one true answer.
+    me: To which question?
+    tosan (calm): I haven't got it yet. I'll tell you when it comes.
+
+!sound engine
+
+-> b3_log
+
+:: b3_log @water
+!bg ferry
+!show tosan calm
+He does not say a word for the first kilometre. The city slides by with all its lamps on. Hyacinths knock against the hull. Overhead the great bridge goes on and on, full of red tail lights, like a street that has decided not to come down.
+
+Then he reaches under the seat and hands you something in a plastic bag. It is a school exercise book. Every crossing he has made in eleven years is in there, in pencil, in capitals.
+
+He does not tell you which page. It falls open there by itself.
+
+*0105. KINGFISHER JETTY TO PORTO-NOVO. 1 PASSENGER. PAID. RETURN: NONE.*
+
+!clue log
+
+tosan (calm): {asked_her ? You asked if I watched her go down. I swore not to say it. | I swore not to say it.} I never swore not to write it down.
+
+tosan (calm): She came through that same door, with no shoes on. There was a paper she wouldn't sign. So he showed her a file. Forty brides, forty deposits, gone, and all of it with her name on. Sign, or be a thief by breakfast.
+me: So she did neither.
+tosan (soft): She did neither. Halfway over she tied a lead weight into that dress and put it over the side herself. *Let him look for that,* she said.
+
+? The pencil hangs from the book on a bit of string. He keeps his eyes on the water, and his ears on you.
+* "And you've let them call you a heartbreaker for fourteen months." [reputation+5]
+    tosan (calm): I gave my word.
+    me: For how long?
+    He opens his mouth and shuts it again.
+    tosan (worried): We never said.
+* "{asked_heart ? And the great romance? | So there was no romance?}" [thrill+5]
+    tosan (cold): She paid in advance and she was sick over the side as far as Badagry.
+    me: The column left that out.
+    tosan (calm): I noticed that, yes.
+* Take the pencil and write a line of your own. [thrill+6, leverage+3, wrote_log]
+    *2355. SAME JETTY. 1 PASSENGER. DRY.*
+    He reads it upside down. It takes a while to reach his face, but when it gets there it stays for some time.
+
+-> b3_launch
+
+:: b3_launch @water
+~ gbolahan
+!buzz
+< Madam. You appear to have left my building with my house on.
+< I have sent a boat, so that you need not trouble the captain any further.
+
+You hear it before you see it. Two engines, both rude. A white launch comes round the bridge pillar with a lamp on its roof like a second moon, and the beam starts walking towards you over the hyacinths.
+
+tosan (cold): That's not for talking.
+
+?8 The light is thirty metres away, then twenty.
+* Stand up and let it find you. [thrill+10, exposure+9, stood_up]
+    You rise in the bow with your arms out {covered ? and drop the oilskin | and your chin up}. The beam hits four yards of gold silk at full power, and gold silk gives it all back.
+    Somebody on the launch howls and claps both hands over his eyes. There is a crunch, a shout, and then the long wet sigh of a very expensive boat driving up onto a sandbank.
+    tosan (shocked): In eleven years nobody has ever done that.
+* Take the tiller out of his hand and steer into the weeds. [leverage+7, thrill+5, steered]
+    You have never steered anything longer than a conversation. You go straight into the hyacinths. They close behind you like a theatre curtain, and the two rude engines behind you swallow a mouthful of flowers and stop.
+    tosan (calm): That will cost me an hour with a knife.
+    me: You're welcome.
+* Down. Flat on the boards, under the tarpaulin. [exposure-8, hid_launch]
+    He cuts the engine and comes down beside you. It is black in there, and it smells of rope. You are lying nose to nose with the most talked-about heartbreaker in Lagos, and he is holding his breath like a professional.
+    The light goes over the canvas once, slowly, and shows you his eyes. Then it is gone.
+    tosan (soft): You're lying on my hand.
+    me: Is that a complaint?
+    tosan (soft): It's a report.
+
+-> b4_pier
+
+== 4 | Thursday | bridge | tosan calm
+
+:: b4_pier @water
+Under the bridge, between two pillars as thick as houses, he ties up in the dark. Lorries roll across the sky. He opens a locker, takes out a lump of lead with a ring in it, and puts it down on the seat between you.
+
+tosan (calm): It has to go down again.
+me: There's somebody in it.
+tosan (calm): I've got a shirt.
+
+? He means it kindly. He holds up the shirt, so that you can see how clean it is.
+* "Turn round, then, Captain." Reach for the zip. [thrill+9]
+    He turns so fast that the boat rocks. You reach behind you and find the little metal tongue, and you would love to call this a bluff, if only you were quite sure of it yourself.
+    It comes down six teeth, and there it stops.
+* "You want to drown the only witness." [leverage+8]
+    tosan (worried): I want nobody to come and ask you for it with a file in his hand.
+    me: He's already asked. He used a card. It was very well bred.
+* "What exactly are you afraid of?" [reputation+4, asked_fear]
+    He turns the lead over in his hands for a while.
+    tosan (soft): At one o'clock last time, she was laughing. There's a picture of it on that pillar. At five past she was running. I'm afraid of five past.
+
+me: Besides, it sticks. At the seventh tooth.
+tosan (calm): I know. I had to cut her out of it.
+
+A lorry goes over, and another one. You let them pass.
+
+me: You had to do what?
+tosan (calm): With the fish knife. From the seventh tooth down. She was swearing at me in Portuguese. It was a terrible thing to do to a dress.
+me: Tosan. Look at my back.
+
+!sound click
+He puts on his headlamp. You feel the light first, and after it, for the first time since you met him, his hand. {danced_tosan ? The one that would not come down when you danced. | It is rough, warm and very careful.} One finger travels down your spine from tooth to tooth.
+
+There is no cut. There is no mend. There never was one.
+
+tosan (shocked): This isn't the dress.
+
+-> b4_new
+
+:: b4_new @water
+You turn out the waist together, with your heads almost touching. There is a cross in tailor's chalk, still fresh enough to smear. No one leaves chalk in a dress that has been worn.
+
+!clue chalk
+
+And under the facing, forgotten there or not forgotten there, sits a strip of newspaper. In this city tailors cut their patterns out of old newspaper. This one isn't old. It is Thursday's.
+
+There are eleven numbers on it in violet pencil, leaning over backwards. You know your own measurements when you see them. Beside the last one there is a note. *Walks as if somebody had sold tickets.*
+
+me: On Tuesday a woman in the market took eleven measurements to shorten my hem.
+{if clue_thimble}
+me: She had a brass thimble. So did the hand that zipped me up tonight.
+tosan (intense): With a dent in the side? That was her grandmother's. It went overboard that night, and she nearly went in after it.
+{else}
+tosan (intense): What did she look like?
+me: Like a curtain with pins in it. She smelled of starch. And there's been somebody behind me tonight who smelled of starch.
+tosan (soft): She used to starch my sails. I told her that one doesn't starch sails.
+{/if}
+
+So much for the far end of the lagoon. Ireti Pedreira came back. She cut a second gold dress in four days, filed the seventh tooth so that it would stick like the first one, and hung it on a rail in the one building in Lagos where she cannot show her face. She did not dress you by accident. She had a look at half the city, and then she chose you.
+
+{barefoot ? "It was too long when I took my shoes off," you say slowly. "It would have been right for her. She cut mine for the heels." | You think of the photograph on the pillar, and of her bare feet, and of your own heels on the same hem.}
+
+? His lamp is still on. It lights your hands, the strip of paper, and about half of his face.
+* Be furious. "She took my own dress apart in a lift. In front of *nine people*." [thrill+5, furious]
+    tosan (smile): Did you ride on, or did you get out?
+    me: I rode on. What sort of person gets out?
+    tosan (soft): I expect that's why.
+* Be flattered. Shamelessly. [thrill+7, exposure+3, flattered]
+    me: Half of Lagos came to that market, and she picked me.
+    tosan (calm): I'd have picked you.
+    He says it as he might say that the tide has turned. Then he hears it. He takes a sudden interest in a rope.
+* "What does she want me to do with it?" [leverage+6]
+    You tell him what the violet light wrote round your feet. He says it over twice, under his breath.
+    tosan (intense): She wants somebody in that room who can't be frightened with a file.
+
+me: You're still holding my zip, by the way.
+tosan (calm): I'm holding the boat steady.
+
+-> b4_threat
+
+:: b4_threat @water
+~ gbolahan
+!buzz
+< Madam. The captain once carried a wanted woman across a border, at night. He keeps a book. Honest men are such a help.
+< The harbour police are standing on my jetty. If I have forty-one by one o'clock, nobody needs to read what he wrote.
+
+Tosan reads it over your shoulder. He does not swear. He puts his hand flat on the exercise book, as one puts a hand on a dog.
+
+tosan (cold): That's my licence. That's the boat.
+
+You are not listening. You are scrolling. Fourteen months back in the column, past forty dinners and one divorce, there it is.
+
+~ hemline
+< MY PEOPLE!!! SHE SIGNED!!! NINE O'CLOCK THIS MORNING, WITH A STEADY HAND, AND BY TEN SHE WAS GONE!!!
+
+me: Where was she that morning? At nine?
+tosan (calm): Asleep on a mat. In my aunt's front room in Porto-Novo. My aunt has never got over it.
+
+It is very quiet for a place with forty lorries in it. You look at the line in the book. He looks at it as well. *0105. Return: none.* The most dangerous thing he owns is not evidence against him. It is an alibi for her.
+
+? The cursor is blinking. Somewhere above the bridge, Mr Sowande is waiting for you to be sensible.
+* > Do keep them there. I'd like them to read it aloud. [leverage+9, dared_police]
+    < Madam?
+    It is the first time that he has sent you a single word. You find that you prefer him brief.
+* > What a pity. It's fallen in the water. [thrill+4, leverage+6, bluffed_book]
+    The answer takes much longer than it should.
+    < That is regrettable.
+    You can practically hear him smile. Good. Let him stand on his jetty and smile.
+* Hand the phone to Tosan. [thrill+3, tosan_wrote]
+    He types with one finger, like a man testing a hot plate.
+    > this is dore. she signed nothing. i was there. the fish were there
+    He gives it back to you. He is breathing as if he had been running, and he looks ten years younger.
+
+-> b5_choice
+
+== 5 | Two Directions | ferry | tosan soft
+
+:: b5_choice @water
+Twenty-five past twelve. He takes her out from under the bridge into the open, and there he lets the engine die.
+
+On your left there is nothing, only black water, a few fires, and a warm wind that has been to Badagry already. On your right stands Kingfisher House with every light burning, like a rich aunt waiting up.
+
+tosan (calm): I can do either. I'll say once what I'd like, and then it's your boat.
+me: What would you like?
+tosan (soft): I'd like to go on.
+
+He looks at the water while he says it. {asked_price ? "That's my question," he adds. "The one for the fare. Would you?" | He has the hands of a man who has just put something down that he had been carrying for a very long time.}
+
+? The boat turns a little, on its own, one way, and then a little the other way.
+* "Then write it down, Captain. Two passengers." [thrill+9] -> b6_dawn
+* "Turn her round. I left a sentence hanging." [leverage+7] -> b5_stairs
+* "Take me back. And afterwards, ask me that again." [thrill+6, reputation+4, promised] -> b5_stairs
+
+:: b5_stairs @water
+!bg stairwell
+!show tosan intense
+{if stood_up}
+On the jetty sits the pilot of the white launch, with a wet cloth over his eyes. He still sees gold, he says, wherever he looks.
+{/if}
+The harbour police turn out to be one sergeant with sore feet. {dared_police ? "I hear that somebody wants this read aloud," he says, and puts on his glasses. | He puts on his glasses, because nobody has offered him a chair.} He reads the page you hold out to him with moving lips.
+
+He reads it a second time. Then he looks at the date in the old column on your phone.
+
+"One passenger," says the sergeant. "Paid. Return, none." He takes off his glasses. "This is very good handwriting. Which floor?"
+
+The lifts have been switched off. So you climb. Twenty-four floors, in gold, with your shoes in your hand, a captain behind you with his life in a plastic bag, and a sergeant behind him, who counts the landings aloud and curses each of them by name. The first time tonight you came up here falling apart. You much prefer it this way.
+
+? On the landing of nineteen you stop. Six minutes to one. One can already feel the bass in the rail.
+* "Tosan. Find the fuse box. At one o'clock I want it dark." [leverage+7, role=fuse] -> b6_light
+* "Stay right behind me. I'd like to know that somebody is." [reputation+5, role=behind] -> b6_light
+* Take him by the jacket and kiss him. [thrill+10, role=kiss] -> b5_kiss
+* "One floor higher first. Somebody up there smells of starch." [leverage+8] {if clue_thimble and clue_one_thread} -> s7_start
+
+:: b5_kiss @water
+You do it because it is floor nineteen, and because on floor nineteen, three hours ago, the whole evening began to come undone.
+
+He tastes of limes. His hand comes up behind your back, a hand's width away, as always. This time it goes on, and it arrives.
+
+"I am looking at the wall," says the sergeant. "It is a very nice wall."
+
+tosan (soft): That wasn't in the plan.
+me: Write it down.
+
+-> b6_light
+
+== 6 | In a Different Light | ballroom | gbolahan smile, tosan intense
+
+:: b6_light @water
+You come down the white staircase at one minute to one. {entry=stair ? You have done this once already tonight. The first time you did it to be looked at. | You passed it up the first time. Now it is the only door that will do.} This time you know what you have on.
+
+Below you the forty boxes stand in a row on the stage, and Mr Sowande stands beside them with a lady in grey, a leather folder and a plain pen. When he sees the gold, all the kindness comes back into his face.
+
+gbolahan (smile): Madam. You came home.
+me: I came back. That's a different sentence.
+
+Four hundred phones light up.
+
+~ hemline
+< Eyes on the stairs, please.
+
+!sound click
+{if role=fuse}
+And it goes dark, to the second. Somewhere behind the wall you hear a captain laugh out loud.
+{elif role=kiss}
+And it goes dark. You had not asked anybody for that. On the floor above, someone has just plugged in a second iron.
+{else}
+And it goes dark. Not one lamp out of place, not a second late. Right behind you, close enough to feel, somebody says, "I'm here."
+{/if}
+
+The violet tube hums. The hem of your dress takes a breath and starts to talk.
+
+? The whole room is reading your feet. You have never in your life been looked at like this, and they are not even looking at you.
+* Stay where you are. Make them walk round you. [thrill+10, exposure+9]
+    You stand still on the lowest step with your arms at your sides. The words go round the back, so the people have to. It starts with three or four. Then the entire party is moving round you in a slow wide circle, ministers, models, waiters with trays, four hundred people reading aloud, like pilgrims at something much older than fashion.
+* Turn, very slowly, one step down with every word. [thrill+8, exposure+8]
+    HE. The heel, the step. OWNS. You give each word its own stair. By the time you say goodbye to the last NOTHING you are standing on the floor, and the front row has stepped back, as if the sentence needed the space.
+* Walk up to him, and spread the hem over his shoes. [leverage+10, exposure+6]
+    It lies across his polished toecaps and glows. HE OWNS, it says there, and the rest runs away round your ankles. He tries to step back. A box is standing behind him.
+
+gbolahan (cold): A trick with a lamp. She signed. At nine o'clock in the morning, before a witness.
+me: Say that again, please. The time.
+
+He is a clever man. He sees it the moment it has left his mouth.
+
+{if bluffed_book}
+gbolahan (smile): And there is no book. The book is in the lagoon. I have that in writing.
+me: So was the dress.
+{/if}
+Tosan walks forward out of the dark with a school exercise book. He has kept his mouth shut in this town for fourteen months, and his voice cracks on the first word. The sergeant holds the torch for him. One-oh-five. Kingfisher jetty. One passenger. Return, none.
+
+tosan (intense): At nine that morning she was on my aunt's floor. In another country. {tosan_wrote ? The fish were there. | Ask my aunt.}
+
+The generator catches. In the sudden light there is a woman in a green headwrap, with her hand over her mouth, and beside her a young man in a white jacket who says, loudly and with enormous relief, "She never signed it. I was the witness, and I never saw her sign." The lady in grey puts the cap back on her pen. She observes to nobody in particular that she happens to have the bank slips for those deposits too, and that they lead to a cement works.
+
+And at the top of the white stairs, in a staff uniform, with an iron in her hand that she has forgotten to put down, stands somebody whom everybody in the room has been mourning for more than a year.
+
+Nobody looks at you at all. It is wonderful. You would not have believed it.
+
+{if asked_fear}
+tosan (soft): What time is it?
+You look. It is five past one. Nobody is running.
+{/if}
+
+!bg harbour
+!show tosan soft
+Toward morning you are sitting in the bow of the *No Appeal*, and he is dealing with your zip by the light of his headlamp. It stops at the seventh tooth.
+
+tosan (calm): I've still got the knife.
+me: You will not.
+{promised ? He lifts, he pulls, and it gives. "You told me to ask again," he says to the back of your neck. "I'm asking." | He lifts, he pulls, and it gives. For a while neither of you says anything about it.}
+
+!end black_light
+
+:: b6_dawn @water
+!bg ferry
+!show tosan smile
+He does not say anything for a moment. Then he takes the pencil, licks it, and writes by the light of the engine lamp. {wrote_log ? It goes under your own line, the one that says DRY. | It is a very careful piece of writing.}
+
+*0031. MID-LAGOON. 2 PASSENGERS. RETURN:*
+
+There he stops, and looks at you.
+
+? The rest of the line is empty. It is a good deal of paper.
+* "Put *none*." [thrill+8]
+    He presses so hard that it comes through on the other side.
+* "Put *not before breakfast*." [reputation+5]
+    tosan (calm): Whose breakfast?
+    me: We'll see who cooks.
+    He writes the whole of it down, in capitals.
+* Leave it empty. "I like it better like that." [thrill+6, leverage+4]
+    He thinks it over, and shuts the book on the pencil, so that it will open there again.
+
+You do one more thing for the woman with the starch. You photograph the page with 0105 on it, put the old column next to it, NINE O'CLOCK THIS MORNING, and send both of them to The Hemline.
+
+~ hemline
+< Received. Forty boxes, one coin, and now this. He will not enjoy his one o'clock.
+< Thank you, {name}. You were meant to walk down a staircase. I see that you prefer water.
+< Now put that thing away and look at the captain.
+
+You put it away. Behind you the tower gets smaller, and all at once, on the hour, every light in it goes out. You both watch for a while. One floor stays violet.
+
+The lagoon is so flat out here that there are stars in it. He gives you the tiller, stands behind you, and teaches you to steer by a single fire on the far shore. He needs both arms for that. You steer very badly for as long as you can.
+
+When the sky goes grey over Lagos, a long way behind you, you turn your back to him.
+
+me: It sticks.
+tosan (soft): I know where.
+
+The knife stays in the locker. He lifts, he pulls, and the gold slides down onto the boards of the *No Appeal*, where it lies and shines all by itself, with no one in it at all.
+
+{hid_launch ? "You're lying on my hand," says the captain, some time after that. It is still only a report. | The boat turns a little on its rope, one way and then the other.}
+
+Much later you find the line he wrote, in his best capitals. *0622. WIND NIL. PASSENGERS WELL.*
+
+!end no_return

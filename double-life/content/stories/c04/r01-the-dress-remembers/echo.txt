@@ -1,0 +1,81 @@
+:: hook
+It arrives in a dress bag. There is nothing in the bag except the hanger, and on the hanger, on a loop of blue thread, there is a card. *The last guest has cancelled. The lift will come undone between nineteen and twenty. Do not hold on to it. Get out one floor late.*
+
+You read it twice. The lift will come undone? You own a blue dress. You had it altered this very week, by a woman whose face you never saw. You look at the seams. They look perfectly innocent.
+
+On the back is an address in Lagos, a tower on the water, tonight, ten o'clock. And in violet pencil, leaning over backwards, two more words. *Stand straight.*
+
+? The car is already waiting downstairs. You never ordered one.
+* Wear the blue. If it's a trap, it has good taste. [thrill+4]
+    You feel one single stitch tick against your ribs, all the way there, like a clock.
+* Pull gently at the hem, to see what happens. [leverage+3]
+    Nothing happens. But it happens in a way that you don't like at all.
+* Cut the thread off the hanger and put it in your bag. [reputation+3]
+    You have no idea why. It is as long as a street.
+
+:: echo_kelechi {if end=he_owns_nothing or end=house_voice or end=off_her_back}
+~ kelechi
+< hello, it's Kelechi. from the bus. they've taken me off the bus
+< {end=off_her_back ? I sew buttons in an arcade now, behind a curtain. sorry, that sounds sad. I sing at work | she put me in charge of collars. ALL the collars. I cried in the lift}
+< {on_the_block ? I still have the thread | I still have my drawing of you}
+* > {on_the_block ? The one you bit off? | The potato?} [thrill+3]
+    < {drew_him ? both potatoes. we had them framed. sorry | it's over the ironing board}
+    < may I ask you something. in person. it isn't about a sleeve
+* > Has anybody been bothering you? [leverage+3]
+    < fruit came. no card. eleven mangoes
+    < I counted twice. he used to do that every month. I thought you ought to know
+* > Stop saying sorry. [reputation+2]
+    < sorry
+    < no. wait. NOT sorry
+    < that felt wonderful, thank you, sorry
+
+:: echo_tosan {if end=no_return or end=black_light or end=seventh_tooth}
+~ tosan
+< 0610. wind sw. found something in the locker
+< {steered ? still picking your flowers out of my propeller as well | your oilskin. it still smells of you}
+* > What did you find? [thrill+3]
+    < lead weight. second one. not mine. somebody's tied a phone to it, and it rings
+    < it asks for you
+* > Is there an empty line in that book? [thrill+4]
+    < {flattered ? there is. i'd still have picked you | there is. i leave one every night}
+    < jetty. 2355. wear what you like. wear shoes
+* Let him wait for an hour. [reputation+2]
+    He writes nothing in between. After sixty-one minutes there is one more line.
+    < tide's patient. i'm learning
+
+:: echo_obi {if end=whole_tower or end=front_page or end=seventh_tooth}
+~ obi
+< MY DEAR. Are you ALONE
+< {end=front_page ? I haven't slept since that night. I print recipes now. RECIPES. {looked_at_obi ? You LOOKED at me. | I see your face on every cake.} | Ireti has cut my exclamation marks. I'm allowed one a week. This is it!}
+< someone has offered me an envelope again. it's about you
+* > Is it sealed? [leverage+5]
+    < it's in my handbag with a peg on it. I'm not opening it. come and be in the ROOM
+* > What's the figure on it? [thrill+3]
+    < that's what frightens me. there isn't one. it says "whatever she's worth"
+* > Print it. I dare you. [exposure+4]
+    < {end=front_page ? never again. I'd sooner eat my headwrap | verbs first, she says. then the dare. all right. THURSDAY}
+    < {held_obi ? and if you tell anyone about the cold store I shall say that you cried | wear something with a good hem}
+
+:: echo_gbolahan {if end=front_page or end=house_voice or end=he_owns_nothing or end=off_her_back or end=whole_tower}
+~ gbolahan
+< Madam. I trust that you are well dressed.
+< {saw_figure ? You are the only person who ever read one of my cards and went on breathing. | You once held a card of mine. You never asked me what was on it.} I should like to write you another.
+* > Say it aloud this time. [leverage+5]
+    There is a voice message, two seconds long. It is a throat being cleared. Then he writes instead.
+    < I am practising.
+* > What do you want? [reputation+3]
+    < A small thing. There is a second tower, and a second rail, and I am told that it is not empty.
+    < {end=front_page ? You may have your name back for it. | I would go myself. I am no longer let in anywhere.}
+* Block the number. [exposure-3]
+    A minute later a fruit basket is standing outside your door. There is nobody in the corridor. The lift is going down.
+
+:: echo_ottoline
+~ ottoline
+< Good morning. Antwerp, 7.05.
+< {dared_him ? I bought the print. You, the lift, two elbows. It hangs in my office. Visitors straighten their backs. | I have the picture from the lift. It was offered to me. I paid too much, so I know that it is worth something.}
+* > I'd like it back. [reputation+3]
+    < Naturally. You will have to come and take it off the wall. There will be people watching. I have counted on it.
+* > Who sold it to you? [leverage+4]
+    < A sensible question. No name. The envelope smelled of starch, which is a joke, or a warning. I do not make jokes.
+* > How do I look? [thrill+4]
+    < Expensive, and not for sale. I have looked for that for thirty years, mostly in cloth.

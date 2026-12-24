@@ -1,0 +1,146 @@
+== 1 | Zip Up | dressing-room | kelechi calm
+
+:: start
+!hide
+"Hold still," says a voice behind you. "It sticks at the seventh tooth."
+
+You hold still. This is mostly surprise. A minute ago the dressing room was empty, and so, to be frank about it, was the dress.
+
+It is gold. It was hanging alone on a rail long enough for sixty, under one good lamp, with no number and no name. You needed a dress the way other people need a lawyer. So you took it down, you stepped in, and you were reaching for the zip when a hand got there first.
+
+The zip climbs your back one tooth at a time. At seven it stops, exactly as advertised.
+
+? In the mirror there is your face, there are your bare shoulders, and behind them somebody is standing just where the lamp gives up.
+* Look past yourself. Find the hands. [leverage+3]
+    A white staff cuff. Long, steady fingers. On the middle one sits a brass thimble with a dent in its side, worn bright by a great many years of pushing.
+    The face stays out of the light on purpose. People who hide by accident do it much worse.
+    !clue thimble
+* "Is it yours?" [reputation+3, asked_owner]
+    "Tonight it's yours," says the voice, in the tone of somebody reading out a committee decision.
+    "And tomorrow?"
+    "Tomorrow we shall all know a good deal more."
+* "You two have met before, you and this zip." [leverage+2, asked_tooth]
+    "We have a history. The seventh has opinions. You lift first, then you pull. Tell him that."
+    "Tell whom?"
+    "Whoever you allow to open it."
+* Hold still and enjoy it. [thrill+7, enjoyed]
+    You are good at being looked at, and it turns out you are not bad at being dressed either. You lift your chin. You give the mirror the profile. Behind you somebody makes a small sound that would like to be a cough and is almost certainly a laugh.
+
+The hand lifts the little tongue of metal, pulls, and the seventh tooth gives in. The rest go up like applause. The dress closes round you as if it had been told all about you.
+
+"There," says the voice. "And mind the hem. It looks its best in bad light."
+
+-> ch1_rail
+
+:: ch1_rail
+!sound door
+When you turn round there is nobody. A door at the back is still swinging, and the air smells of steam and starch.
+
+For the benefit of readers who have only just joined us: at four minutes to ten you walked into a lift at the foot of Kingfisher House in a blue dress, with an invitation, nine strangers and your head high. By the nineteenth floor you were holding the blue dress up. By the twenty-third you were holding it together, with both elbows and a clutch bag, while nine of the best-dressed people in Lagos studied the ceiling.
+
+The party was on twenty-four. You rode on to twenty-five, because it was there. One corridor, one open door, one rail.
+
+Now the mirror has news. It fits. It fits the way a rumour fits, much too well to have happened by accident. Only the hem is odd. It hangs heavier than a hem should, an even weight all the way round. You put it down to expense.
+
+? One floor below your feet the bass is walking up and down. You have time for one thing before you join it.
+* Pick up the blue dress and look at the damage. [leverage+4]
+    There is no damage. Nothing tore. The side seams, the shoulders, the waist, every one of them is simply open from end to end, and what is left of them is a single blue thread as long as a street.
+    One thread for an entire dress. Whoever finds the end of it can undo the whole evening. In that lift, between floor nineteen and floor twenty, somebody did.
+    !clue one_thread
+* Look inside the gold one. A woman should know who she is wearing. [leverage+4]
+    There is no size and no price. There is a label, sewn in by hand: PEDREIRA, LAGOS. And a thumb's width below it, inside the waist, there is a small cross in tailor's chalk, so fresh that it comes off on your finger.
+    !clue chalk
+* Leave a note on the empty hanger. [reputation+6, left_note]
+    You have manners. *Borrowed, not stolen. Back by dawn. {name}.* You add your number and hang it on the hook. This is either very honest or very stupid, and the people who will decide that are one floor down, drinking.
+* Turn once, all the way, for the empty room. [thrill+8, turned]
+    The skirt opens, thinks about it, and comes to rest a full second after you do. Somewhere behind that swinging door a floorboard creaks. So the room was not quite empty, and you have just curtsied to it.
+
+-> ch1_tailor
+
+:: ch1_tailor
+!bg stairwell
+On the way down you try to be angry with your tailor and cannot manage it.
+
+On Tuesday you took the blue dress to an arcade behind Balogun Market, to a woman who worked behind a curtain of hanging wax prints with her mouth full of pins. You wanted the hem up by two fingers. She took eleven measurements. She had you walk to the end of the arcade and back, twice, while the whole row of button sellers looked on and one of them clapped.
+
+"For the hem," she said, round the pins.
+
+One tells tailors everything. You told her you had come for fashion week and got into exactly nothing. When you unwrapped the parcel this morning, an invitation was folded into the sleeve. *A customer cannot use it. Somebody should.*
+
+{if clue_thimble}
+You stop on the stairs with one hand on the rail. She wore a thimble as well, that woman behind the wax prints. You would like to swear it was brass. You would like even more to swear that it wasn't.
+{elif clue_one_thread}
+You stop on the stairs. She had also offered to strengthen the seams, for nothing, overnight. You had thought that was so kind.
+{else}
+How very kind, you had thought. You still think so. You merely think it a little more slowly now.
+{/if}
+
+The stairs end at a small steel door. Behind it are four hundred people, two of whom are said to be ministers and none of whom has ever heard of you.
+
+? There are several ways into a room like this one, and every one of them is a statement.
+* The white staircase in the middle, one step at a time. [thrill+9, exposure+8, entry=stair]
+    You go back up, along the gallery, and out onto the staircase that somebody built for this one purpose. You take it slowly. You keep your hand off the rail, because a rail is for people who need help.
+* Through the kitchen, like a woman who knows the cook. [reputation+4, entry=kitchen]
+    You walk between the steam and the shouting with your skirt in one hand and a hot puff-puff in the other. The head cook opens her mouth to throw you out, sees the gold, and shuts it again. She makes a small quick sign with her spoon, as if you were a funeral going by.
+* Wait for the gap between two songs, and then the door. [leverage+4, entry=gap]
+    The DJ lets the last bar die. You count one, two, and you push the steel door open into the only silent second of the night. If you are going to be late, you may as well be punctuation.
+
+-> ch1_column
+
+:: ch1_column
+!bg ballroom
+!sound crowd
+It takes about as long as a dropped tray. Heads turn at the front, then behind them, then in rows, all the way back to the terrace.
+
+You like being looked at. You have never seen the point of pretending otherwise. But you know the taste of it, and this is a different bottle. They look at the dress. They look at your face. Then they look as if they had just remembered where they left something.
+
+Three of them take it badly. A broad man with a heavy ring puts his glass down on a table that is not there. By the terrace doors a tall man in a captain's jacket takes one step towards you and half a step back. And a woman in a green silk headwrap stops talking, which, from the faces round her, has not happened since the eighties.
+
+Then four hundred phones light up at the same moment. One of them is yours.
+
+~ hemline
+!buzz
+< Good evening. Gold silk faille, bias cut, hem rolled by hand, now showing on the twenty-fourth floor.
+< The last woman to wear that gold in this building did not come home.
+{if left_note}
+< This one is called {name}. She leaves notes. We like her already.
+{else}
+< This one has not given her name. We shall enjoy finding out.
+{/if}
+< The zip sticks. Be patient with it.
+
+You have followed The Hemline since Monday, like half of Lagos. All week the column has been written in capitals. All week every single thing on every single runway was SILK, MY PEOPLE, SILK. Tonight it has learned to spell faille.
+
+!show kelechi shocked
+The first person to reach you is somebody you know from the side of a bus. Kelechi Onu, twenty-nine, the genius of the House of Pedreira. White stage jacket, one gold earring, a smile that has been left on by mistake.
+
+kelechi (shocked): Where did you get that?
+
+? Four hundred people would also like to know, and the nearest forty are not even hiding it.
+* "Off a rail. It looked lonely." [thrill+5, reputation+3]
+    kelechi (worried): There isn't a rail. Not for that one. There hasn't been a rail for that one for more than a year.
+    He says it the way people say there is no thirteenth floor.
+* "You tell me. You're the genius." [leverage+5, teased_genius]
+    The smile stays where it is. Everything behind it leaves the building.
+    kelechi (sad): Everybody says that. Usually they say it more kindly.
+* > Who is this? [exposure+4, texted_column]
+    You send it straight to The Hemline, under his nose. Everybody knows that the column never answers. Your phone shakes before you have lowered it.
+    < Somebody who would like you to stand up straight.
+    You stand up straight. You are annoyed about that for quite some time.
+* "One compliment first. Then you may ask questions." [thrill+7, wanted_compliment]
+    He looks at you then, properly, from the shoulders to the floor, and the professional in him wins against the frightened man by a nose.
+    kelechi (soft): It hangs on you as if she'd had you in the room.
+    kelechi (worried): That's not a compliment. That's what's wrong with it.
+
+He has taken hold of your elbow, very lightly, as one holds a full glass.
+
+kelechi (intense): Ireti Pedreira founded this house. Fourteen months ago she left this party, from this floor, in that dress. She has not been seen since. The dress has.
+me: By whom?
+
+He tips his head towards the terrace doors, and the tall man in the captain's jacket.
+
+kelechi (worried): By him. He watched it go to the bottom of the lagoon.
+
+You look down at the gold. It looks back, warm, dry and extremely expensive. When you look up again, the man with the ring is crossing the floor towards you, and he is smiling like somebody who has just found his wallet.
+
+-> ch2_start

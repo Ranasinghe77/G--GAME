@@ -1,0 +1,109 @@
+== 7 | The Seventh Tooth | laundry | ireti worried
+
+:: s7_start
+{if clue_log}
+You leave the sergeant on the landing with his feet up. There is a cable on twenty-five. It runs along the skirting board, past the room with the empty rail, and under a door that hisses.
+
+The woman at the ironing board has long braids, a brass thimble and her back to you. When she turns round, her eyes go to the gold first, to see how it has worn. Then they go past you, to the man in the captain's jacket.
+
+ireti (soft): You wrote it down.
+tosan (soft): I wrote it down.
+ireti (soft): Good.
+
+me: You picked my dress to pieces in a lift. {furious ? In front of nine people. | I found the thread.}
+ireti (calm): Ten. I was standing behind you.
+{else}
+You have thought of it all at once, the way one finds the end of a thread. A hand in a mirror. A dress that came undone on cue. A tailor who measures a walk. She has planned everything tonight except the one thing she wants.
+{/if}
+
+me: Come down with me.
+ireti (cold): No.
+me: By the white stairs. In the light.
+ireti (worried): I've measured those stairs. There are nineteen steps, and at the bottom he has a file with my name on it. I made *you* so that I wouldn't have to.
+
+? She has the iron in her left hand, and she is holding on to it like a rail.
+* "They'll look at me first. They always do. You'll have all nineteen steps to yourself." [thrill+9, exposure+8]
+    ireti (soft): You would do that? Just be looked at?
+    me: It's my best thing. You put it in the notes.
+* "Everyone who ever frightened you is in one room tonight. When will you get them together again?" [leverage+9]
+    She thinks it over the way she must think over a sleeve. From the inside.
+    ireti (calm): That's either very wise or very badly brought up.
+* Take the iron out of her hand, set it on its heel, and give her your arm. [reputation+9]
+    Without the iron she is smaller. Then she looks at your arm, picks a thread off it, out of habit, and takes it.
+
+me: What will you wear?
+ireti (calm): What I have on. I'd like them to see who zipped you up.
+
+She props the phone against the starch one last time.
+
+~ hemline
+< Coming down now. Both of us. I. P.
+
+-> s7_stairs
+
+:: s7_stairs
+!bg ballroom
+!show ireti calm, gbolahan shocked
+Two men in dark suits are guarding the head of the white staircase. They look at the gold, then at the woman beside it. One of them takes off his cap, and the other one steps aside.
+
+Nobody has put out a light. There are four hundred people and every lamp in the house, and there is nothing in your hem but thread.
+
+They look at the gold. You give them everything you have, the shoulder, the chin, the long slow swing of the skirt, because you are carrying something and it is heavy. Step seven. Step eight. Beside you a hand with a thimble on it has gone round your wrist like a cuff. And at step eleven you feel it happen. It goes through the room from front to back. One after another they stop looking at you.
+
+A tray goes down. This time nobody turns round for it.
+
+Kelechi Onu is the first to move. He walks across that whole enormous floor in his famous white jacket, gets down on one knee, takes a pin from his own lapel, and fixes the hem of her apron, where it has come loose.
+
+gbolahan (smile): Miss Pedreira. What a brave evening. You remember the file.
+me: {asked_ireti ? You told me she got exactly what she signed for. She'd like to see it. | She hears that she signed something. She'd like to see it.}
+
+Ireti reads the contract standing up. She takes her time. Then she holds out her left hand for Mrs Graaf's plain pen, and on the white lid of box number forty-one she writes her name.
+
+It leans over backwards. An inch away, on the good cream paper, the other one is running for its bus.
+
+The ring stops turning. He puts his hand out for the grey file.
+
+? He has always been quicker than people expect. You are nearer.
+* Step between them, and turn. [thrill+10, exposure+9]
+    You turn the way you did it for nobody, up in that room, only this time you mean it. The skirt opens. For two seconds the front half of Lagos sees gold and nothing but gold. When it comes to rest, a presser of collars is standing on the other side of you with a grey file under his arm, saying "sorry".
+* "Go on, open it. Read them the figure aloud." [leverage+10]
+    He opens it. He looks down at the figure, then up at four hundred faces. His mouth is ready. You all wait for him, very politely, and it does not come. He has never needed to say one before. He closes the file again himself.
+* Look round. "Would anybody else like to say something?" [reputation+10]
+    {clue_log ? A captain puts a school exercise book on the lid of box forty-one. A sergeant with sore feet puts his cap beside it. | A woman in a green headwrap puts a long brown envelope on the lid of box forty-one, sealed, with a figure on it in his own hand.} Nobody says anything at all. It is a very loud lid.
+
+ottoline (calm): I have some bank slips that go with that file. Forty deposits. They went into cement. I shall want to discuss them with the owner of the house.
+
+And for the first time that evening she turns to the right person, a woman in an apron, with a pin between her teeth.
+
+-> s7_down
+
+:: s7_down
+!bg dressing-room
+!show ireti smile
+"Hold still," says the voice behind you. It is half past six. She is standing in the light this time, with the whole of the lagoon going pink over her shoulder.
+
+"It sticks at the seventh," you say.
+ireti (calm): The first one did that by itself. On this one I filed for half an hour.
+me: Why, for heaven's sake?
+ireti (soft): Nobody copies a fault unless she loves the thing.
+
+She lifts, and she pulls. The gold comes down like the end of a long party.
+
+On the rail behind you, all by itself under the good lamp, hangs a blue dress. The seams have been sewn twice. The hem is up by two fingers, exactly as ordered.
+
+ireti (smile): On the house.
+
+She hears what she has said. She has one again. She has to sit down for a moment.
+
+me: And the gold?
+ireti (calm): It won't fit anybody else.
+
+She puts out the lamp and takes a small violet one out of her apron pocket. Then she turns out the label for you. PEDREIRA, LAGOS. Underneath, where all the others say I. P., there is something else, in stitches as fine as handwriting, leaning over backwards.
+
+*{name}.*
+
+You go down in the lift in blue. Nothing falls off. Out in the street, in broad daylight, you walk past the gate with four yards of gold over your arm, and a man who is just setting out his tray of buttons looks up.
+
+He looks again. Then he puts down the tray, so as to have both hands free, and starts to clap.
+
+!end seventh_tooth
