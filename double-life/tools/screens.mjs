@@ -38,7 +38,7 @@ let seed = 7; const rnd = k => (seed = (seed * 1103515245 + 12345) % 2147483648)
 async function playUntil(cond, max = 700) {
   for (let i = 0; i < max; i++) {
     if (await page.evaluate(cond)) return true;
-    const st = await page.evaluate(() => document.querySelector('.ending') ? 'end' : document.querySelector('.calling') ? 'call' : document.querySelector('.choices') ? 'choice' : document.querySelector('.broken') ? 'broken' : 'text');
+    const st = await page.evaluate(() => document.querySelector('.ending') ? 'end' : document.querySelector('.calling') ? 'call' : document.querySelector('.choices') ? 'choice' : document.querySelector('.broken small') ? 'broken' : 'text');
     if (st === 'end' || st === 'broken') return st === 'broken' ? (errors.push('story broke'), false) : false;
     if (st === 'call') await page.locator('.calling button').click();
     else if (st === 'choice') { const o = page.locator('.choices .opt'); await o.nth(rnd(await o.count())).click().catch(() => undefined); }

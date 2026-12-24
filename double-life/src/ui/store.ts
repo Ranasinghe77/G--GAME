@@ -112,7 +112,7 @@ export function putSave(slot: string, save: Save | null) {
   if (save) saves[slot] = save; else delete saves[slot];
   data = { ...data, saves };
   dirtySaves.add(slot);
-  if (!timer) timer = window.setTimeout(flush, 250);
+  if (!timer) timer = window.setTimeout(flush, 60);
   subs.forEach(s => s());
 }
 
@@ -120,7 +120,7 @@ export function putSave(slot: string, save: Save | null) {
 export function update<K extends Key>(key: K, f: (old: Data[K]) => Data[K]) {
   data = { ...data, [key]: f(data[key]) };
   dirty.add(key);
-  if (!timer) timer = window.setTimeout(flush, 250);
+  if (!timer) timer = window.setTimeout(flush, 60);
   subs.forEach(s => s());
 }
 export const current = () => data;
