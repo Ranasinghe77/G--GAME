@@ -1,0 +1,64 @@
+:: hook
+You've been sitting at this window for three years now, and it's always the ninth of November.
+
+It's a good pub. They call out your name when your gin's ready. And across the street, on the first floor, above the boarded-up music hall, the candles are being lit. Seven people in evening dress. They come one by one, they eat, they don't laugh. They leave at eleven, at intervals, like people coming out of a surgery.
+
+You've counted the chairs once. There are eight.
+
+You've got a black dress on tonight, it's got no back. In your bag there's an envelope, and it cost forty pence.
+
+? The third gin's standing in front of you. It's ten past eight. Up there someone has just looked down at you, and drawn the curtain a hand's breadth further open.
+* Lick the envelope shut. Think of a sentence. [thrill+5]
+    It ought to be one that can mean anything. People are so good at filling in the rest.
+* Write something on it first. Only a number. "8". [leverage+5]
+    You've no idea why. It seemed to be missing.
+* Look for the one who drew the curtain. [leverage+3, reputation+2]
+    You go through them twice. You count seven, and you can't for the life of you remember what the seventh one looked like.
+
+:: echo_barnaby {if end=piano or end=curtain or end=card or end=opened}
+~ forty
+< {end=opened ? im so sorry about the chair | theres somebody buying ONE envelope at the newsagents}
+< {end=opened ? theres somebody at the newsagents. shes buying one envelope. shes looking up at us | he held it up to the light. hes just written YOUR name on it}
+* > What does his back look like? [thrill+5]
+    < expensive
+    < hes got somebody waiting in a car
+* > Stand behind him. Buy cough drops. [leverage+6]
+    < on it
+    < he licked it. like someone sealing a tomb
+* > Then stop her on the stairs. [reputation+4, leverage+2]
+    < i tried. she said ONE OF YOU KNOWS WHY IM HERE and i forgot my line
+
+:: echo_beatrix {if end=eighth or end=card or end=curtain or end=opened}
+~ eighth
+< I saw a face today. In the second row of the balcony. It was looking at you
+< I have drawn it from memory. I think that you had better see it before he remembers himself
+* > Guilty? [leverage+6]
+    < Not yet.
+* > What was he looking at? [thrill+4, leverage+3]
+    < Your hands. People who want something look at the hands
+* > Keep it. I want to see it for myself. [thrill+6]
+    < They always say that.
+    < He is sitting two rows behind you now. Do not look at the edges of things
+
+:: echo_alaric {if end=port or end=tide or end=nothing}
+~ alaric
+< Port.
+< Behind you. On the left. He has been there since the corner
+* > How many words have you got left today? [thrill+5]
+    < Four
+    < Take the next door
+* > Do you know him? [leverage+6]
+    < From inside. He was in for letters
+* > Stay on the line. [reputation+4]
+    < Yes
+
+:: echo_araminta {if end=eighth or end=nothing or end=port or end=piano}
+~ araminta
+< Darling, a man has just asked me whether you were ever married
+< I said four times. I hope that was all right. It seemed to calm him
+* > What did he want to know that for? [leverage+6]
+    < He is making a list. You are number three on it. I am so jealous
+* > Which of them did I bury? [thrill+6]
+    < All of them. I gave you my best ones
+* > Keep him there. Pour him something. [reputation+4, leverage+3]
+    < I have opened the cellar door
