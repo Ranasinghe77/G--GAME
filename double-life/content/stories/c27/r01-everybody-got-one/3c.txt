@@ -1,0 +1,410 @@
+== 3 | Turbot | dining-room | lionel smile
+
+:: d3_turbot @doctor
+Flat 3 was the Honeymoon Suite. It has the only bath in the building with feet, and a long window that looks straight down over the terrace on to the bathing steps. Dr. Carrick cooks in a striped apron, with his cuffs turned back exactly twice.
+
+There's a white tablecloth. There are candles. There's a whole turbot, about the size of a steering wheel. Nobody in this flat has been eating the evidence.
+
+lionel (smile): I suggest a small game. With every course, each of us puts a secret on the table. It needn't be large. It's only that I've had nine years of marmalade.
+
+With the soup he tells you that he used to be a very bad doctor. He could always see what was the matter with people, he says. It simply never bothered him.
+
+Then it's your turn, and before you can open your mouth he has laid down his spoon.
+
+lionel (calm): {sin=dress ? You danced very well on Tuesday. I thought the bow at the end, to the sea, was a charming touch. | {sin=boat ? It was the left heel that let you down, on the harbour wall. I'd had you as a stronger finisher. | {sin=post ? You write a delightful letter, Rosalind. The one about the seal had me quite damp. | You've been busy. A ball on the Tuesday; a shipwreck; and now somebody's poor widower. I don't know when I've had a better February.}}}
+lionel (smile): I wouldn't dream of mentioning it.
+
+He says it very nicely. It's how you'd let somebody see that there was a gun in the drawer, while you were looking for the corkscrew. So that's how blackmail is done by professionals. There are napkins.
+
+? The soup's delicious. He'd like to know what you make of it.
+* "And what do I owe you, for not mentioning it?" [leverage+5, asked_price]
+    lionel (smile): There. Do you know that nobody else in this building would have put it as a sum?
+* Raise your glass. "I was very good, though, wasn't I?" [thrill+7, exposure+4, proud]
+    He laughs. It's a real one, and it seems to take him by surprise. He touches his glass against yours and looks at you over the rim for a second longer than the toast was worth.
+* "You do see a lot from that window, Doctor." [leverage+7, noticed_view]
+    lionel (calm): It's more what one hears. The cliff throws everything back. On a still night I can tell you what they're having for supper on the fourth floor, and what she really thinks of it.
+
+He goes to see to his sauce.
+
+-> d3_record
+
+:: d3_record @doctor
+You do what anybody does when they're left alone in a room. You read the shelves.
+
+He's got four hundred records, all in alphabetical order, and there's one gap in them. It's about as wide as a finger. It comes between Dvořák and Fauré.
+
+By the door there's a row of brass pegs, with an umbrella, a white silk scarf and a hat. The last peg has a hanger on it, a good wooden one, broad in the shoulder. There's nothing on that.
+
+? You can hear him whisking. You've got about a minute.
+* "What used to live in here?" [leverage+7, asked_gap]
+    He comes to the door with the whisk in his hand, and sees where you've got your finger.
+    lionel (calm): Something that I'd rather played to death.
+    He goes away again. After a moment you hear him give a small, appreciative "Hm", as if he'd tasted something.
+* Choose a slow one, put it on, and hold out your hand to him. [thrill+8, exposure+2, danced_doctor]
+    He takes the apron off for it. He dances the way that he cooks, without seeming to look. His hand on your back is dry and light and perfectly cool, and whenever he turns you, he turns you away from the window.
+* Open the window. It's very warm, what with the candles. [leverage+6, opened_window]
+    All at once there's the sea, as loud as a station. Then he's next to you, and the window's shut. You never heard him cross the room. You wouldn't have thought that he could hurry.
+    lionel (smile): The damp. It's death to vinyl.
+
+-> d3_offer
+
+:: d3_offer @doctor
+With the fish, he tells you that he's buying the hotel.
+
+lionel (calm): Headland Holdings. It sounds like a lot of people, and it's me. Poor Silas never got round to a will, so it's being sold. Monday, at noon. The bank's very happy to lend on an hotel. It isn't happy to lend on Miss Hext.
+
+So he needs the house empty. That's eight front doors, not counting yours and his. (Eleven and Twelve have had nobody in them since the roof.) If they put their heads together, they could hold him up for years. But first they'd have to talk to one another, says Dr. Carrick, and what on earth would they say?
+
+lionel (smile): And now some genius has frightened them half off their hinges. They only want a push. From a nice face.
+
+He lays a sheet of thick paper next to your plate. There are eight names on it. After each of them there's a line in small, neat, legible writing, which isn't natural in a doctor. *Hext: out of a jar.* *Bellweather: hats.* *Pascoe: no husband.*
+
+You ask him how he knows. He points at the floor with his fork. Silas's kitchen was straight down below, he says, and Silas never could be got to shut a window. They went down there one after another, for that tea. He's had every secret in the building, from the marmalade to the medals, and never had to ask anyone a thing. He keeps a file.
+
+lionel (calm): Nobody has to pay me a penny. They only have to go. And I'll give *you* ten thousand pounds a door, in an envelope. I'd put it by for the lawyers, and you're so much better company.
+
+? It really is the best fish that you've ever eaten. That's what's so unfair about it.
+* "And when it's empty? What becomes of me?" [thrill+5, asked_future]
+    lionel (smile): One can't have a ballroom with nobody in it. And there's a very good flat that goes with the position. It has a bath with feet.
+    You look at the bath, through the half-open door. You take care that he sees you look.
+* Fold up the list, and tuck it into your sleeve. "I'll want a receipt." [thrill+7, leverage+6]
+    lionel (soft): Oh, I *do* wish you'd come to live here sooner.
+* "I don't push old ladies, Doctor." [reputation+6, refused_first]
+    lionel (calm): Nobody's asking you to push. You need only knock, and look as if you knew.
+    He slides the list under your handbag, where you can't say that you've taken it.
+
+It's arctic on the stairs. He looks along the pegs for something to put round your shoulders.
+
+lionel (calm): I did have a good grey one. I lent it to somebody.
+"And he never brought it back?"
+
+Dr. Carrick considers that. He seems to find it a fair way of putting it.
+
+lionel (calm): No. No, he wasn't able to.
+
+-> d4_hext
+
+== 4 | Eight Front Doors | hotel-corridor | morwenna worried
+
+:: d4_hext @doctor
+~ lionel
+!buzz
+< Good morning; I do hope that the fish agreed with you.
+< I should begin with the marmalade. It's the weakest point in the whole position. L.C.
+
+Miss Hext's kitchen has forty jars in it with handwritten labels, nine rosettes and a silver cup. There's no pan. There isn't an orange in the place. {refused_first ? You don't push old ladies. You've only come to knock. | }
+
+{hid_card ? "It was only the gas bill, you know," she says, before you've even sat down. | "I knew that somebody would come," she says. "I'm so glad that it's only you."}
+
+She has put her handbag ready on the table, with both hands on the clasp.
+
+? The list is in your pocket. *Hext: out of a jar.*
+* Lay it on the table, with your finger on her name. "There's somebody who'd like you to be gone by Monday. If I were you, I'd go." [leverage+9, reputation-6, pushed_hext]
+    She reads it. She doesn't argue. She opens the bag, and then her purse, and looks up at you.
+    morwenna (worried): How much is it usually, dear? I've never been blackmailed.
+    There's eleven pounds in there, and a library card. You'd thought that you would feel clever. You take a biscuit, to give your face something to do.
+* "He wants you all out, and he's sent me to see to it. I thought that you ought to hear it from me." [reputation+8]
+    You tell her who. She takes it very quietly. She looks up at the nine rosettes.
+    morwenna (sad): He was a judge, you know, the last three years. He always said that he could taste the *patience*.
+* Say nothing at all, and ask if there's any toast. [thrill+3, leverage+4]
+    She watches you eat it. It's delicious. You've got the very same jar upstairs, from the same shelf of the same shop.
+    morwenna (sad): You know, don't you.
+    "I'd have given it the cup," you tell her, with your mouth full.
+
+-> d4_heard
+
+:: d4_heard @doctor
+morwenna (sad): I don't mind about the marmalade. I'd tell anyone about the marmalade. It's the other thing that I can't say.
+
+{asked_heard ? "You asked us if nobody had heard him," she says, to the lid of the jar in front of her. "I've been listening to that ever since." | And then she does, to the lid of the jar in front of her.}
+
+It was a year ago last Wednesday, about half past ten. She'd gone to see if the waves were coming over. And someone was calling, down there on the steps. *I'm so sorry to trouble you*, he was calling, *but I don't seem to be able to get up.* You'd have thought that he was ringing down for towels.
+
+morwenna (sad): I had my hand on the latch. And I thought of all the others, right up through the house, with *their* hands on the latch. I could feel them, dear. And I waited for one of them to do it.
+"And nobody did."
+morwenna (soft): Oh, somebody did. A window went, just below me. It went *shut*. And then there was music. That sad thing of Elgar's, for the cello. And I thought, well, if it was anything, a person couldn't. So I went to bed.
+
+She puts the label straight. It was quite straight before.
+
+!clue elgar
+
+And you see a shelf with four hundred records on it, A, and B, and C, and Dvořák. You've never in your life been so sorry that you knew the alphabet.
+
+? Miss Hext is looking at you as if you were about to send her a bill.
+* "Which window was it, Miss Hext? Just below you?" [leverage+9, asked_floor]
+    She looks down at her carpet. She goes on looking at it, and you see her begin to listen.
+    morwenna (shocked): But he was so *kind*, about the sandwiches.
+* "They were all awake. Every one of them. Ask them." [reputation+8, rallied]
+    morwenna (shocked): What, out *loud*?
+    But at four that afternoon you see her cross the landing in her hat, with a jar in her hand, and knock at the Major's door. She isn't out again until supper.
+* "If you could live anywhere, with anyone, and no more jars. What would there be?" [leverage+5, thrill+3, asked_dream]
+    She doesn't have to think. The old coastguard station, she says, straight across the bay. It has been empty for years. It's got a kitchen with a range. She'd always thought that one might actually try and *make* some.
+
+-> d4_doors
+
+:: d4_doors @doctor
+!hide
+!sound knock
+Then you do the other doors.
+
+At Flat 2 the Major shows you his campaign map, which is the timetable of the coach to Reading. {saw_major ? He doesn't mention the postcard. He gives you a look, as one comrade gives another who has seen him eat stationery. | He's packed. It's all hats.} {rallied ? There's a pot of marmalade on his table, with two spoons in it, and he looks as if he'd been crying, and as if it had done him good. | }
+
+At Flat 10 the Reverend already has the key in an envelope, with a small apology. At Flat 7 you knock twice. "We're out!" calls the treasurer. "We've *gone*!" calls his wife.
+
+{saw_bags ? The yoga teacher has already put up her tent, in the hall, so as to get used to it. | The novelist is under his desk.} Mrs. Pascoe asks you to keep your voice down, on account of Gerald. She fetches a pen, and signs for both of them.
+
+It takes you eleven minutes a door. You never even have to say what's on the list. The doctor's right, you only have to stand there, and look as if you knew. {has_photos ? The photographs stay in your pocket. You'd thought that you might need them. | }
+
+By five o'clock you've got eight signatures on eight sheets of thick paper, and hands that you'd rather like to wash.
+
+On the last landing somebody is standing on a stepladder.
+
+!show kit worried
+kit (worried): Is it true? Are they going? *All* of them?
+"All of them."
+kit (shocked): But that's not (sorry). That's not what it was *for*.
+
+He sits down on the top step of the ladder. He looks at the bulb he's holding.
+
+kit (sad): There was a coat under his head. Did you know that? They never said so, at the sandwiches. It's in the report. Somebody had folded it for him, a grey one, a good one. And then they'd gone away again.
+
+!clue pillow
+
+*No. He wasn't able to.*
+
+You find that you've sat down, too.
+
+? There's a hanger on a brass peg, two floors below you. It's broad in the shoulder.
+* "Tomorrow night, keep your window open. All night. Tell the others." [reputation+6, leverage+5, told_windows]
+    kit (worried): It's going to blow a gale.
+    "Tell them that it's about the coat."
+    He doesn't ask you anything else. He's stopped apologising. It makes him sound like somebody's son.
+* "How do you know what's in the report, Kit?" [leverage+7, asked_kit]
+    He goes red right up into his copper hair. There's a photograph of Silas Coad next to the fuse box, squinting, in a kitchen door, and what's left of *his* hair is copper as well. You look from one to the other. Kit puts his finger on his lips.
+* Say nothing. Show him the eight signatures. [thrill+4, leverage+4]
+    He goes through them, one at a time. "But they're so *nice*," says Kit.
+    "Yes," you say. "That's how it's done."
+
+~ lionel
+!buzz
+< I hear nothing but suitcases; you are a marvel.
+< Turbot again tomorrow, I think? One should always do a thing twice, to find out if one meant it. L.C.
+
+-> d5_dinner
+
+== 5 | Side Two | apartment | lionel smile
+
+:: d5_dinner @doctor
+Sunday, nine o'clock. The wind has been getting up since noon. {danced_doctor ? He's cleared a space between the table and the window, about the size of a slow waltz. | He's lit even more candles than last time, and all of them are leaning the same way.}
+
+You put the eight sheets on the tablecloth. You keep your hand on top of them.
+
+lionel (soft): In one afternoon. I'd been at it for six years.
+
+He carves. He pours. Behind the glass you can hear the sea getting its shoulder under the steps. And you think about eight people with their coats on, sitting on their suitcases, each of them hiding the wrong thing.
+
+? He'd like the truth with his fish. You've got one for him.
+* Go to the window, open it, and say it to the dark. *I'm so sorry to trouble you.* [thrill+10, leverage+6, said_words]
+    You only do the first half. Behind you there's a small clear sound. It's a fish slice, being laid down very exactly on a dish.
+* {asked_gap ? "Did you ever find it? The one you'd played to death?" | "You've got something missing, Doctor. After Dvořák."} [leverage+9, named_elgar]
+    He doesn't look over at the shelf. That's how you know. He looks at you, with his head on one side, as if you'd turned out to be a much better year than it said on the label.
+* "That grey coat. Who was it that you lent it to?" [leverage+9, asked_coat]
+    He finishes boning his fish. The skeleton comes away in one piece, and he lays it along the edge of the plate.
+    lionel (calm): I believe you know.
+
+-> d5_steps
+
+:: d5_steps @doctor
+lionel (calm): Do sit. It isn't in the least dramatic. I'd so much sooner that you had it from me.
+
+And he tells you, in the voice in which he'd told you about the sauce.
+
+lionel (calm): He'd broken his hip. He was quite lucid, and extremely wet, and so pleased with himself. *It's all right, Lionel*, he said, *I've been to the box, it's posted.* I've waited a whole year for that letter to turn up. One very nearly starts to believe in Providence.
+!clue letter
+lionel (calm): I took off my coat and I put it under his head. One isn't a savage. He thanked me. I said that I would go in and ring for somebody. And I did go in.
+
+"And you didn't ring."
+
+lionel (calm): I was at this window. {noticed_view ? You remarked on it yourself; one does see a lot. | } I thought, *six years*. He'd only ever had to say yes. And do you know, nobody had come? I looked up, and there they all were. There was somebody standing at every single window, with the light off. I can't tell you how restful it was. I thought, but it isn't even me. It's *everybody*.
+
+He turns the stem of his glass, a quarter of the way round. There's no proof of it, he says. He only mentions that so you needn't trouble to look.
+
+lionel (soft): And there was such a draught.
+
+You can hear the tide. It was in by half past four, that night. He'd have had time to play the record through more than once.
+
+He puts his hand over yours, on top of the eight signatures.
+
+lionel (smile): So. I know something about you, and you know something about me. I've always thought it the only sound basis for a partnership. Will you have a little more?
+
+? He's holding out the dish. It's perfectly cooked.
+* Hold out your plate. [reputation-9, leverage+6]
+    -> d6_turbot
+* "Noon tomorrow, empty, as ordered. That's eighty thousand pounds, please. I'd like it now." [leverage+10, thrill+6]
+    -> d6_vacant
+* Kiss him first, lightly, to find out if he shuts his eyes. He doesn't. Then wish him good night, take back the papers, and go downstairs. [thrill+9, exposure+4, kissed_doctor]
+    -> d6_window
+* "I think I'd like some air," you say, and pick up the papers. [exposure+4, reputation+6]
+    -> d6_window
+
+== 6 | High Water | beach | lionel calm
+
+:: d6_window @doctor
+!hide
+!sound rain
+Half past two in the morning. You're on the bathing steps, in your bare feet, counting. The seventh one moves under your heel. So it was here.
+
+You sit down on it, and then you lie down. It's as cold as a font, and there's weed on it. And from there you can see what he saw.
+
+There's the entire front of the Grand Atlantic going up into the rain, with every window black, and there's somebody behind each of them. {told_windows ? You told them to leave them open. You can't see from here if they have. | You can feel them there. Miss Hext was right about that.} {said_words ? You've already said the half of it tonight, to the dark, for one man. This time it's for the rest of them. | }
+
+You're not hurt. You're only wet, and about to do something extremely silly in front of everyone you know.
+
+? A wave gets as far as the eighth step. It'll be back.
+* Shout it, all of it, at the top of your voice, and politely. [exposure+9, thrill+8]
+    *I'M SO SORRY TO TROUBLE YOU*, you bawl at the Grand Atlantic Hotel, *BUT I DON'T SEEM TO BE ABLE TO GET UP.*
+* Say it quite quietly, as he must have by the end. [thrill+9, reputation+4]
+    The cliff does the rest. It takes the words off you, turns them over, and says them again, slowly, along the whole front of the house. It doesn't sound like you at all by then.
+* Type it to the house chat, first. Then call out. [leverage+6, exposure+7]
+    ~ residents
+    > I'M SO SORRY TO TROUBLE YOU.
+    Eight little ticks go blue, one after another. So nobody's asleep. You put the phone on your chest, and you say the rest of it out loud.
+
+-> end_window
+
+:: end_window @doctor
+There's only the sea. You count to ten. You count to twenty. You think, so *that's* what it was like.
+
+And then a window goes up.
+
+!sound door
+!show morwenna intense
+morwenna (intense): I'm COMING, dear!
+{if pushed_hext}
+Yesterday you laid a list on her kitchen table, and she got out her purse. And she's coming down a cliff for you in her slippers.
+{/if}
+
+Then they all go. They go up one after the other, all along the front, right to the roof, and the lights come on behind them, and the front door hits the wall, and out of it, in his nightshirt and his boots, at a dead run, comes the Major.
+
+They come down those steps on their bottoms, hanging on to each other's dressing gown cords. Mrs. Pascoe's got her scarf round the treasurer. The Reverend has brought the wheelbarrow. They take hold of you by whatever they can reach, and they're all talking, and most of them are crying. "We've got you," the Major's saying, "we've got you, old man," and nobody puts him right.
+
+And then, quite clearly, up on the first floor, somebody shuts a window. {opened_window ? You know that sound. You've stood next to it. | }
+
+{named_elgar ? No one says a word. So he has found it, you think. And then, over the wind, there comes the cello. | No one says a word. After a little while, over the wind, there comes a cello.}
+
+They stand there in their nightclothes, up to their knees in the Atlantic Ocean, and listen to it. You see it go from face to face. {asked_floor ? Miss Hext only nods. | Miss Hext has put her hand over her mouth.}
+
+!show jago shocked
+"He told him that he'd *posted* it," you say, when you've got your teeth to stop. "Silas. He'd been to the box." And next to you the postman says, "Oh, no," in a very small voice. You've never seen a man lose his tan before. He goes up the steps three at a time, and comes back with a sack and a long cream envelope that seems to have been ironed.
+
+They read it out by torchlight, on the terrace, in blankets. It's one sheet, in capitals. In twelve equal parts, it says, *to the people in it. They won't have anywhere else to go. That is why I picked them.* {asked_kit ? And there's a P.S., about a lad on a train. You look at Kit, and he takes his finger off his lips. | You tear up eight signatures, and the wind takes them.}
+
+!pause 1
+!bg stairwell
+!show lionel calm
+At eleven he comes down in the good suit, for his appointment. They're sitting on the stairs. There's one on every step, from the top to the bottom, with a cup of tea, and he has to come down in between them. Nobody says anything. {kissed_doctor ? He looks at you when he gets to you. You keep your eyes open. | He says "Excuse me" eleven times.} It takes him a very long while.
+
+At the bottom there's a constable. He has something grey over his arm, with an evidence tag on it.
+
+"There's a tailor's label in it, sir," says the constable, "with a name. We never thought of looking. We'd always taken it for the old gentleman's own."
+{if asked_coat}
+Well, he did tell you that he'd lent it to somebody.
+{/if}
+!end window
+
+:: d6_vacant @doctor
+!bg street
+!show lionel smile
+{asked_price ? "You always did put it as a sum," he says fondly, and he counts the money out for you between the candles. | He counts the money out for you between the candles.} Eighty thousand pounds turns out to be roughly the size of a turbot.
+
+And at half past eleven on Monday there's a coach outside the Grand Atlantic, and they come down the front steps, one after another, as ordered. The Major has a hat box. Miss Hext has the cup. Mrs. Pascoe is carrying a pair of slippers, side by side, on a tray. The postman has insisted on bringing his wardrobe, and won't say why.
+
+The doctor watches them from the top step, with his appointment in his buttonhole.
+
+It's one coach. They're all getting into the same one. He doesn't notice, he's looking at the cornice.
+
+? You're the last. He holds out his hand for the keys.
+* Give them to him, all nine, and wish him joy of it. [leverage+6, thrill+4]
+    lionel (soft): You're quite sure that you won't stay? It's going to be so quiet.
+    "I know," you say.
+* "You did have somebody look at the roof?" [leverage+7, thrill+6, mentioned_roof]
+    lionel (smile): The treasurer has shown me every one of the receipts.
+    In the third row of the coach, the treasurer and his wife slide down behind their two overcoats.
+* "Kit. Go and say goodbye to the boiler." [thrill+7, leverage+4, said_goodbye]
+    He's down there for five minutes. He comes back very pale.
+    kit (worried): I told it that it could do whatever it liked. I've never (sorry) I've never said that to it before.
+
+-> end_vacant
+
+:: end_vacant @doctor
+!bg cabin
+!hide
+You can get a good deal for that sort of money, if you all put your envelopes on one table. You can get the old coastguard station on the far side of the bay, on a long lease, with nine bedrooms, a dry roof and a range. {asked_dream ? Miss Hext has bought eleven pounds of oranges. It smells unbelievable in here. So far nothing's set. | You took them round it on Sunday morning, one at a time, and then you took them round all together, and that was when they started to talk.}
+
+By six the wind has gone right round. You've all got chairs in the front window, and toast. The Grand Atlantic is straight across the water, all by itself, with one light on.
+
+{said_goodbye ? At ten past seven the boiler does whatever it likes. | At ten past seven the boiler says what it has been wanting to say since 1911.} You hear it from there. At twenty to nine the roof comes down, as far as the second floor. {mentioned_roof ? You did ask him about it. | It's no surprise to the treasurer.} That roof has been a horse since last April.
+
+He isn't hurt. You can see him, through the Major's field glasses, in the ballroom, under an umbrella. He's got four hundred records and a bath with feet. He's got exactly what he paid for.
+
+And then the rain stops, and there's only the wind, and the wind, on that side of the bay, does begin to sound very like somebody.
+
+At three in the morning your phone rings.
+
+!call lionel
+lionel (worried): I'm so sorry to trouble you, {name}. I don't suppose that you can hear anything? Over there? It's only that somebody seems to be calling.
+
+You hold it away from your ear. All the others are awake, of course. They're standing round you in their dressing gowns, ten of them, and not one of them breathes.
+
+? It's a perfectly civil question.
+* "Not a thing, Doctor. I'm afraid I sleep through the whole of it. One does, with that wind." [leverage+8, thrill+5]
+    You can hear him swallow. He says that he quite understands.
+* "Yes," you say. "We can all hear him. Why don't you go down?" [reputation+7, exposure+3]
+    There's a very long pause. You hear his feet go along a floor, and you hear them stop. You think that he may have got as far as the door.
+* Pass the phone to Miss Hext. [reputation+5, thrill+4]
+    morwenna (calm): It's probably nothing, dear. I should put a record on.
+!hangup
+
+And Miss Hext reaches over the back of the sofa, quite gently, and shuts the window. There's a draught.
+!end vacant
+
+:: d6_turbot @doctor
+!bg ballroom
+!show lionel smile
+He's right, one should do a thing twice.
+
+You don't see them go. He has advised you to sleep in, on the Monday. By the time you come down there are eight keys on eight hooks and a lighter patch on the wall where Mrs. Pascoe had her notices. In June the awnings go up. They're striped. He's had them copied from a postcard.
+
+You've got the ballroom. You've got the bath. Every Saturday at midnight you dance in a long silver dress, with all the curtains open, and people drive down from London for it. {proud ? You take the bow at the end, too. | Nobody has ever asked you where you learned.}
+
+He never forgets your birthday. He's never raised his voice. He's the best company in the whole of Cornwall, and he has never once told you a lie.
+
+You know that, because he always tells you. You've each got the other's secret, and you keep them together, in the drawer with the good silver. {asked_future ? You had asked him what would become of you. It's this. | }
+
+? It's November now, and there's fish. The wind has got up. And under the wind, down by the steps, something's calling.
+* Go over to the window. [exposure+3]
+    There's nothing to be seen. There's rain, and a rail with a new coat of paint. Your hand's already on the latch, and you notice that it isn't there to open it.
+* Look at Lionel, to see if he's heard it too. [leverage+4]
+    He has. He's looking at you, with great interest and a good deal of affection, to see what you'll do.
+* Ask him to pass the salt. [reputation-5]
+    He passes it. It isn't until you've put it down that you notice how loudly you both had begun to talk.
+
+-> end_turbot
+
+:: end_turbot @doctor
+lionel (soft): It'll be a gull, I should think.
+
+"Of course it will," you say.
+
+You're standing at the shelf. You've gone straight to it, you didn't have to look. He bought a new copy, when you moved in. There isn't a gap any more, between Dvořák and Fauré.
+
+You've got very good at this. You hold it by the edges. You let the needle down so softly that you can't hear it touch. And the cello begins, and he pulls out your chair for you, and it really is a most beautiful piece of music. You can't think why people only ever have it on when somebody's died.
+
+~ morwenna
+!buzz
+< Dear {name}, my cousin's shown me how to do these! Slough is very flat. I only wanted to ask if you sleep all right there now. M. Hext
+
+You haven't sent an answer. You will. You've got a guest list to see to, and a menu, and it's nearly Christmas.
+
+And you're really very happy. You simply never go down by the bathing steps. And if you do, you wear flat shoes.
+!end turbot

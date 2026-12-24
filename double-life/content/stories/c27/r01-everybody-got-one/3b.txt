@@ -1,0 +1,435 @@
+== 3 | A Friend in the Basement | cellar | kit worried
+
+:: b3_boiler @boiler
+Under the Grand Atlantic there are nineteen stone steps, a smell of wet dog and hot iron, and a boiler as big as a hearse. The caretaker is kneeling in front of it with a spanner. He's saying sorry to it.
+
+There's a camp bed. There's a shelf with nine cakes on it, all of them different, all with one slice gone. And under the shelf there's an old cardboard box, and it says on the side, GRAND ATLANTIC SOUVENIRS, 1962, ONE GROSS.
+
+One gross is a hundred and forty-four. You're quite good at sums, and it isn't full.
+
+? He hasn't heard you yet. You've got a postcard in your hand.
+* Lay it on top of the notice that's hanging over the boiler, so that one K sits next to the other. [leverage+8]
+    He looks round. He looks at the two Ks, side by side, with their back legs out. He puts down the spanner, very gently, as if it might also have something to say.
+* Take one out of the box, sit down on the camp bed and start to write. "How do you spell *caretaker*?" [thrill+7, wrote_one]
+    kit (worried): With a (sorry). With a K?
+    You both look at what you've written. I KNOW WHAT YOU DID. You haven't got his K, but it's early days.
+* Turn off the light at the switch, and wait. [thrill+6, exposure-2]
+    kit (shocked): I know that I (sorry), who is it? I haven't any money. There's cake.
+    You put it on again. You're holding the postcard under your chin, like somebody who's having her photograph taken for the police.
+
+-> b3_writer
+
+:: b3_writer @boiler
+kit (shocked): I don't know anything!
+
+It comes out of him like a cork.
+
+kit (worried): I don't. I haven't the faintest idea. What any of you did. I just wrote it. I just wrote the same thing to everybody, and now the Major has *eaten* his, and the Reverend's got a wheelbarrow, and Miss Hext's been crying in the laundry room, and I only (sorry). I only wanted to see who'd run.
+
+"And who ran?"
+kit (sad): *All* of them.
+
+You sit there, the two of you, and listen to the boiler. Eleven upright people have been burning things for two days because of a man who has to apologise to a spanner.
+
+{showed_card ? "You held yours up, on the landing," he says miserably. "You asked me straight out. I nearly came off the ladder." | "You were so calm, on the landing," he says miserably. "I thought, there, *she's* got nothing to hide."}
+
+"I've been here three weeks," you say. "What on earth did you think that *I'd* done?"
+kit (worried): {asked_why_me ? You asked us that at the meeting. I nearly put my hand up. | Oh. Nothing.} Yours was a courtesy.
+kit (worried): It would have looked odd, you see. If you'd been the only one who hadn't.
+
+? A courtesy.
+* "I've been awake for two nights, you maniac." [thrill+4, reputation+2, cross_kit]
+    kit (shocked): Why? What did you *do*?
+    You open your mouth. {sin=boat ? A small plastic lifeboat goes down before your eyes with all hands. | {sin=post ? You think of a widower in Fowey, who hasn't lost heart. | You think of a silver dress, and of forty minutes, and of the sea.}} "Never you mind," you say.
+* Start to laugh, and find that you can't stop. [thrill+5, kit_trust+1]
+    He watches you anxiously. Then his mouth begins to go. He's got a hiccup of a laugh, it sounds as if it hadn't been out for a year, and he has to sit down on the bed next to you, and the bed folds up.
+* "Who did you *want* to run?" [leverage+6, kit_trust+1]
+    He turns the spanner over. All the sorry has gone out of him. It's surprising what's underneath.
+
+-> b3_silas
+
+:: b3_silas @boiler
+kit (sad): I had a letter, last January. I'd never heard of him. *Come and have a cup of tea. I've something to tell you about yourself. S. Coad.* There was a train ticket in it. And I dithered. I'm a ditherer. I dithered for two weeks, and when I came there were people in black eating sandwiches.
+
+He reaches behind the cakes and brings out a photograph. It shows an old man in a kitchen doorway, squinting. He's got copper in what's left of his hair. He's got every single one of the freckles.
+
+"Oh, *Kit*," you say.
+
+kit (sad): I got hold of the coroner's report. I had to say that I was a student. Do you know what it says? It says that he'd broken his hip. It says that there was a coat under his head.
+kit (intense): Folded. With the buttons on the inside.
+
+It takes a moment for that to walk all the way round the room.
+
+You don't fold your own coat under your own head, with a broken hip, in the dark. Somebody had come down those steps. Somebody had found him, and made him comfortable. And then they'd gone back up again, and not told anyone.
+
+!clue pillow
+
+So he had taken the job, in October, under his mother's name. He'd thought that he would know when he saw them. But they were *nice*. They bring him cakes. It has been four months, and he's put on a stone, and he can't sit down in that ring of gilt chairs and ask which of them it was.
+
+? He has a notebook on his knee. Every page is ruled in columns. {pressed_kit ? There's your name, and beside it, *Asked a good question. Tick.* | There's your name, and beside it a very small tick.}
+* "Then we'll do it properly. Who writes these for you? They're dreadful." [leverage+7]
+    kit (worried): I thought that it was quite menacing.
+    "It's *vague*. It could be anybody's. That's the whole trouble, it was everybody's."
+* "You have to stop. Miss Hext was crying in the laundry room." [reputation+6, kit_trust+1]
+    kit (sad): I know. I went in and held the peg bag. But one of them left him there, {name}. One of them's still bringing me cake.
+    You look at the nine cakes. You put down your fork.
+* Take his hand, oil and all, and say nothing for a bit. [thrill+4, kit_trust+2]
+    It's a large, warm, scraped sort of hand. He looks at it in yours with real interest, like a man who has found something under the floorboards that might turn out to be worth having.
+
+There are a hundred and thirty-two cards left in the box. You find that you've picked up a pen.
+
+-> b4_edit
+
+== 4 | Round Two | cellar | kit smile
+
+:: b4_edit @boiler
+"The first one asked them what they did," you say. "They all know that. We want them to tell *us*. Give them a time and a place."
+
+kit (worried): You're awfully good at this.
+You'd noticed that, too.
+
+kit (worried): It isn't really blackmail, is it? If we don't want anything?
+"It's *worse*," you say. "They can't pay."
+{if cross_kit}
+kit (worried): You did say that I was a maniac.
+"I say it now," you tell him. "Write."
+{/if}
+
+A threat ought to be short, you tell him, like a toast. And it has to look like the last one. So he does the letters, because of the K, and you walk up and down between the boiler and the bed, and dictate.
+
+? Ten neighbours, one line. What does it say?
+* "THE SHELTER ON THE PROMENADE. SUNDAY, MIDNIGHT. COME ALONE." [thrill+7, round=alone]
+    kit (shocked): All of them?
+    "All of them. Each one of them alone."
+    He starts to see it. He has to stop writing until his shoulders have finished.
+* "YOU LEFT YOUR COAT. THE SHELTER, SUNDAY, MIDNIGHT." [leverage+9, round=coat, kit_trust+1]
+    He writes the first four words, and then he puts down the pen, and looks at them. To nine people it'll make no sense at all. To the tenth it'll be the only thing in the world.
+    kit (soft): That's (sorry). That's really horrible. That's very good.
+* "FIFTY POUNDS. THE SHELTER, SUNDAY, MIDNIGHT." [leverage+7, reputation-4, round=money]
+    kit (worried): I don't want their *money*.
+    "No. But everybody understands fifty pounds."
+    You had said it as a joke. You do notice that he writes it down, and that you don't tell him not to.
+
+-> b4_landing
+
+:: b4_landing @boiler
+!bg hotel-corridor
+!hide
+Two in the morning, Saturday. You go barefoot, he's in his socks, and you've got ten postcards and one torch between you. Flat 10. Flat 9. Under every door there's a line of light. Nobody in the Grand Atlantic sleeps any more. They're all lying in there with a secret, and listening to the stairs.
+
+You've just done Flat 2 when there are footsteps, and a clink of china.
+
+?8 There's an airing cupboard behind you. It was built for towels.
+* Pull him in after you, and shut the door. [thrill+9, kit_trust+1]
+    There's just enough room, provided that nobody needs their arms. It's pitch black, it's beautifully warm, and there's a boiler pipe on one side of you and a caretaker on the other. He's whispering something. It's *sorry*. He's saying it to the towels.
+* Push him in, stay where you are, and yawn. [exposure+5, leverage+4, covered_kit]
+    Mrs. Pascoe comes round the corner with a tray. She sees you, in your bare feet, on her landing. "Sleepwalking," you tell her, in a slow voice, looking just past her ear. "Ah," says Mrs. Pascoe. She walks round you. You go in backwards after him.
+* Kiss him. In the open doorway, before he can say sorry. [thrill+11, kissed_kit, kit_trust+2]
+    He says it afterwards. He says it twice, and then he does something that he isn't sorry for in the least, and the airing cupboard door closes behind the pair of you as if it had been waiting for that since 1911.
+
+Through the slats you can see a stripe of corridor, and a stripe of Mrs. Pascoe, going into Flat 1 with her tray. She hasn't quite shut the door.
+
+loveday (soft): It's only kippers again, I'm afraid.
+
+There isn't any answer. There's a chair, and a newspaper propped up in front of it. There's a pair of slippers, side by side. She sets the tray down in front of nobody. Then she sits opposite, and tells him about her day. So that's Mrs. Pascoe's secret. It has a napkin ring.
+
+loveday (soft): You would have laughed, Gerald. The Major ate his.
+
+You don't look at each other in the airing cupboard. You couldn't, there's no light. But you feel him find your hand.
+
+? You've still got her postcard. It's the last one.
+* Put it back in your pocket. "Not her." [reputation+7, spared_loveday, kit_trust+1]
+    kit (soft): No. Not her.
+    He crosses off a line in his notebook, in the dark, by feel. In the morning it turns out that he has crossed off the shopping.
+* Slide it under. It's got to be all of them. [leverage+5]
+    You hear the paper go over the floorboards. You hear her stop, in the middle of a word. It's quite a long time before she goes on, and then it's in a much brighter voice, as if there might be somebody listening.
+* Write something else on it first. [reputation+5, thrill+3, wrote_loveday]
+    You do it against his back, by the light of a torch held in your teeth. *THE MAJOR LIKES KIPPERS.* You've no idea whether it's true. It just seems a pity, with him downstairs, and her with two plates.
+
+By breakfast the house chat is going like a kettle, and there isn't a word of truth in it.
+
+~ residents
+!buzz
+< loveday: ITEM. {covered_kit ? Flat 5 walks in her sleep. Nobody is to wake her. Also, I take it that nobody has had a SECOND one. | I take it that nobody has had a SECOND one.}
+< hugh: Negative. Over.
+< morwenna: No, dear! Lovely day!
+< lionel: What an exciting building this is; I'm really quite jealous.
+< hugh: {round=coat ? Has anyone got a coat. I mean, is anyone short of a coat. No reason. Over. | {round=money ? Hypothetically. Is the cash machine at the harbour working. Over. | Does anyone know if the shelter is lit at night. No reason. Over.}}
+
+-> b5_shelter
+
+== 5 | Come Alone | beach | morwenna worried, hugh worried, loveday cold
+
+:: b5_shelter @boiler
+The shelter on the promenade is a long green bench with a roof over it. Behind it stands an ice cream kiosk, shut until Easter, with a shutter that doesn't quite meet the counter. You've been inside it since half past eleven, on a crate of wafers, with Kit.
+
+At four minutes to twelve somebody comes along the front in a very large hat, looking neither to the right nor to the left. It's the Reverend. He sits down on the far end of the bench, and opens a newspaper, in the dark.
+
+At three minutes to, the Major arrives from the other side. He's wearing a false beard over his moustache.
+
+By midnight there are nine of them. The treasurer and his wife have arrived from opposite ends, and are pretending not to be acquainted. They came along the sea wall and round by the car park, and one of them came up from the beach. They all came alone, exactly as it said, and they've sat down in a row, on one bench, staring straight ahead of them.
+
+Every so often someone else walks up, sees them, considers going home, and sighs, and they all move along. Nobody says a word. They're waiting for a blackmailer, and each of them is wondering which of the others it is.
+
+hugh (worried): I'd sooner just pay. (He says it to the kiosk.) Name your price, sir.
+
+{if spared_loveday}
+Mrs. Pascoe never had a card. She has come without one. She hasn't been left off a list in her life, and she isn't going to begin now.
+{/if}
+
+{round=money ? Each of them has got an envelope. You learn afterwards that the Major had put in nine hundred, in case of inflation. | {round=coat ? None of them is wearing a coat. It's two degrees. They have all come out without one, in case it should be the wrong one. | "Lovely night," says Miss Hext at last. "Isn't it," say eight people.}}
+
+? Kit has got his fist in his mouth. You're no better.
+* Rattle the shutter. Once. [thrill+7, exposure+3]
+    The entire bench rises four inches into the air, all together, and comes down.
+* Hold on to Kit, and wait. [thrill+4, kit_trust+1]
+    You can feel him laughing right through two jerseys. And then you feel it stop, because somebody out there has started to talk.
+* Pass him the notebook. [leverage+5]
+    He opens it. He wets his pencil. He's got it ready over the first of all those neat little columns, and he never does write anything in them.
+
+-> b5_heard
+
+:: b5_heard @boiler
+morwenna (sad): It's about the shouting, isn't it.
+
+Nobody asks her what she means.
+
+morwenna (sad): I always say I thought that it was the wind. It's what I told the inquest. I've said it so often. But the wind doesn't say *I'm so sorry to trouble you.*
+
+The sea goes in and out.
+
+morwenna (sad): *I'm so sorry to trouble you, but I don't seem to be able to get up.* That's what he said. For ever so long. And I stood there at the window in my nightdress, and I thought, somebody will have gone down. There are eleven other flats. Somebody's bound to have gone.
+
+hugh (sad): I had my boots on. I want you to know that. I got as far as the front door. I had my hand on it. I've got as far as that door every night since.
+loveday (sad): I told Gerald that it was the wireless.
+
+It goes along the bench. All of them. Every single one had heard him, and every one of them had thought that he was the only one who hadn't gone. Only the postman hadn't been there. He was in Padstow, says Jago, and then he puts his face in his hands, and nobody asks him why.
+
+morwenna (soft): And then somebody shut a window, and put on a record. That lovely sad thing, for the cello. And I thought, there, you see. If it was anything, they'd never be playing Elgar.
+
+!clue elgar
+
+You look at Kit. There's a strip of moonlight across his face, from the gap in the shutter. It's the truth, all of it, and he's waited a year for it, and it hasn't got anybody's name on.
+
+? He came here to find one. He's just been given all of them.
+* Put your arms round him, and hold on, whatever he does. [kit_trust+2, reputation+3]
+    He doesn't make a sound. He holds on to the counter. By and by the counter stops shaking.
+    kit (soft): He said *sorry*. He was lying there, and he said sorry.
+    You've known him for two days, and you'd wondered where he got it.
+* "One of them put a record on, Kit. Only one. Listen to what she's saying." [leverage+8, heard_record]
+    It takes him a moment, and then it reaches his eyes. All of them had lain awake. One had shut the window, and gone over to a shelf, and chosen something.
+* Put the pen in his hand. "Go on, then. Now write them a real one." [thrill+6, leverage+7, reputation-6, egged_on]
+    He looks at the pen. He looks along that bench, at nine bent backs. You see that he could do it. You see how very easily he could.
+
+Then there are footsteps on the promenade, in no hurry at all.
+
+!show lionel smile
+lionel (smile): Good evening. I couldn't sleep. What a *lot* of you there are.
+
+He's got an umbrella and a white silk scarf. He doesn't sit down. {round=coat ? He looks them over, all nine, shivering in their cardigans. "I shouldn't worry about the coat," he says pleasantly. "It was only an old grey one." | He looks them over, from one end to the other. "I'd go home," he says pleasantly. "You'll catch your deaths. He did."} And he turns his head, and he looks straight at the gap in the shutter, and lifts his hat. {heard_record ? You find that you're looking at his hands. They're very clean. They'd hold a record by its edges. | His gloves are pale grey, and quite dry.}
+
+-> b5_letter
+
+:: b5_letter @boiler
+!bg cellar
+!show kit shocked
+There's a letter on the camp bed when you get back. It's thick paper. It has been put exactly in the middle of the pillow, and the cellar door's still locked.
+
+*Dear Mr. Coad,*
+*You have your father's hair; I ought to have seen it sooner. You have now written more than twenty threatening letters, which is, I believe, prison. I shall own this house at noon on Monday. I'd like you to be out of it by eleven, and to sign the enclosed. It says that you are nobody.*
+*L.C.*
+
+You know a blackmail letter when you see one. You've been writing them all weekend. The enclosed is one page. *I make no claim, and have no claim, to be the son of.*
+
+kit (worried): Why would he mind whose son I am?
+
+You read it again. There isn't a will. Everybody says so. And if there isn't a will, and there *is* a son...
+
+"Kit," you say, "I think you might own the boiler."
+
+? Twenty past one on Monday morning. The good news and the bad news have come in the same envelope.
+* "Don't sign it. There's a meeting at eleven. I'm going to call it." [leverage+6, reputation+4]
+    kit (worried): What's on the agenda?
+    "Any other business," you say.
+* "How did he get in? The door was locked." [leverage+8, asked_key]
+    There was only ever one other key to the cellar, says Kit. It was on Silas's ring. The police never found the ring. They thought that the sea had it.
+    You look at the pillow. Whoever took the keys out of an old man's pocket had needed to bend down to do it.
+* Take the pen, and sign it. "K. Nobody." In square capitals. With a leg out. [thrill+8, signed_nobody]
+    It cheers him up more than you'd expected. He folds it back into its envelope. "He'll have to read it out," he says. "He'll have to read it out in *front* of people."
+
+~ residents
+> ITEM. Extraordinary meeting. Ballroom, Monday, 11. Everybody. Bring the other sherry.
+< loveday: Who is this?
+> Flat 5. It's about the postcards. I know who did it.
+
+There's a pause. You can hear it right up through the house, floor by floor.
+
+< morwenna: Did what, dear?
+
+-> b6_first
+
+== 6 | Any Other Business, Continued | ballroom | loveday calm, lionel cold, kit intense
+
+:: b6_first @boiler
+Eleven o'clock. There are twelve gilt chairs, and there's one hour until the house is sold.
+
+lionel (calm): I do hope that this won't take long. I've an appointment at the solicitor's.
+
+They're all looking at you. They've got the faces of people in a dentist's waiting room, and most of them have brought money. You can see the envelopes.
+
+{spared_loveday ? Mrs. Pascoe is the only one who's sitting up straight. She hasn't had a second card, and she can't think why. | {wrote_loveday ? Mrs. Pascoe has put on lipstick. The Major, next to her, smells very slightly of kippers. | Mrs. Pascoe has got the minute book open, and there's nothing in it.}}
+
+And all of a sudden you see how blackmail works. It only works on one person at a time. Each of them has a secret, and each of them thinks that he's the only one in the room.
+
+? Somebody has got to go first.
+* Stand up on your chair, and tell them what you did. [reputation+7, exposure+7, went_first]
+    {sin=dress ? "There's a silver dress in that trunk," you say. "On Tuesday I danced in it for forty minutes with all the curtains open. I'd do it again. I was *wonderful*." | {sin=boat ? "I sank the lifeboat," you say. "In heels. There was two hundred and twelve pounds in it, and I've been crossing the road to avoid the coastguard." | {sin=post ? "I'm Rosalind," you say. "I'm not, but there's a man in Fowey who thinks so, and I've been opening her letters, and I've grown really fond of him." | "I've sunk the lifeboat," you say, "I've danced in a dead woman's dress with the curtains open, and I'm corresponding with a widower under a false name. I've been here three *weeks*."}}}
+    You can hear the chandelier.
+    hugh (shocked): Good Lord. Is that *all*?
+* Give Kit a push. He's the one with something to say. [leverage+5, kit_trust+1, kit_first]
+    kit (worried): It was me. I wrote them. I'm (sorry), I'm not sorry, actually. I'm Silas's son. I don't know what any of you did. I never knew. I only wanted to see who'd run.
+    There's a silence that you could stand a spoon up in.
+    morwenna (shocked): But then I've poured it all down the rock pool for *nothing*.
+* Say nothing. Open the notebook on your knee. Look at them, one after another, and smile. [leverage+12, thrill+7, held_book]
+    You've got the whole of that bench in there, word for word. You hadn't expected it to be so quiet, or so warm. It goes through you like the sherry.
+    It's the Major who breaks.
+
+-> b6_all
+
+:: b6_all @boiler
+hugh (intense): I was never in the army. I bought hats. For a department store, in Reading. I was very good at it.
+
+He turns to the chandelier, as if it had been sending him postcards.
+
+hugh (intense): Publish that, sir, and be damned.
+
+And he sits down, and nobody has been struck by lightning.
+
+After that you couldn't have stopped it with a hose. The marmalade comes out of a jar, says Miss Hext, it's always come out of a jar, nine years, and there was a man from the *television*. The treasurer and his wife have spent the roof money on a horse. The horse is called Loophole. It has never been seen to run.
+
+The Reverend lost his faith in 2009, between Truro and Redruth, and has been hoping that somebody would hand it in. The novelist's last four books were written by the yoga teacher, who was paid in tins, and can't touch her toes.
+
+loveday (sad): Gerald isn't resting.
+
+She's got her pen in her hand. She writes it down as she says it.
+
+loveday (sad): He's in Torquay. With a chiropodist. It has been a lie, in the minutes, since 2019.
+hugh (soft): My dear lady. We know.
+loveday (shocked): You *know*?
+hugh (soft): We could all see that it was the same newspaper.
+
+And somewhere in the middle of that, while Mrs. Pascoe's laughing, or something quite like it, the ballroom door opens, and in comes the postman from Flat 6, who'd slipped out. He's got a sack over his shoulder. He's as white as a stamp.
+
+!show jago worried
+jago (sad): I've got sixty-one letters in here from last February. I had them in my wardrobe. I ironed them. And one of them (oh, God) one of them's from Silas.
+
+It's long, and cream, and it's addressed to a solicitor. It gets very quiet indeed.
+
+Dr. Carrick has got to his feet. He looks at his watch. He appears to have remembered his appointment.
+
+? Eleven thirty-four. Everybody's looking at the envelope. You're looking at the doctor.
+* "Open it, Jago. Now. Out loud." [reputation+5]
+    lionel (cold): I really must be going.
+    You've never heard him say anything before that wasn't perfectly in tune.
+* "Not yet. Sit down, Doctor. We haven't had yours." [leverage+9, waited]
+    He sits. It isn't because he wants to. It's because the Major, late of Ladies' Hats, has gone and stood in front of the door, and has put his hand on it.
+* Hand it to the chairwoman. "Put it in the minutes." [reputation+5, leverage+3]
+    Mrs. Pascoe slits it with a cake knife. She puts on her spectacles. It's nice to see her holding something that's really there.
+
+-> b6_doctor
+
+:: b6_doctor @boiler
+!show lionel calm, kit intense
+lionel (smile): I'm afraid that I shall disappoint you all. I've no secrets whatsoever to add. I wasn't even sent a postcard.
+
+? It's his house in twenty-five minutes. He folds his hands.
+* "Kit. How many did you post?" [leverage+12] {if counted and waited}
+    -> end_wish
+* "Then you're the only person here who can witness this for us. Do read it, Jago." [reputation+7]
+    -> end_business
+* {signed_nobody ? "You've got an enclosure from Kit there, Doctor. Would you read us the signature?" | "You're the only one who told us that you'd slept that night. Everybody else was awake."} [leverage+7, reputation+4]
+    It wipes the smile off, just at one corner.
+    -> end_business
+* Close the notebook. Put it in your bag. "No further questions," you say. [leverage+10, thrill+6]
+    -> end_friend
+
+:: end_business @boiler
+!show jago soft, loveday smile
+*I, SILAS COAD, BEING AS SOUND AS CAN BE EXPECTED, LEAVE THE WHOLE OF THE GRAND ATLANTIC, IN TWELVE EQUAL PARTS, TO THE PEOPLE IN IT. THEY WON'T HAVE ANYWHERE ELSE TO GO. THAT IS WHY I PICKED THEM.*
+
+And underneath, squeezed in at the bottom, where he'd nearly run out of paper:
+
+*P.S. THERE IS A LAD COMING ON THE TRAIN. HE DITHERS. GIVE HIM MY KITCHEN.*
+
+"Lad" is thirty-one. He's got his face in both his hands.
+
+lionel (cold): Charming. But I doubt that it would stand up.
+morwenna (calm): Then we'd better ask Mr. Stokes, dear. He's one of the two who signed it.
+
+He looks round the ring. No one has accused him of anything. There isn't any proof, and he knows it. It's only that there are eleven chairs, and they've all been moved, by about a foot, and there he sits, by himself, in the middle of a very large dance floor, with nothing on his conscience.
+
+He goes at five to twelve. {asked_key ? He puts a ring of keys on the seat of his chair, without a word, and there's rust on them. | He leaves his umbrella.} And nobody says goodbye. It's rather the loudest thing you've ever heard them do.
+
+loveday (calm): Any other business?
+
+{kissed_kit ? "Yes," says Kit, and he goes pink, and kisses you, in front of everybody, without a single bracket. | {kit_trust>=4 ? "Yes," says Kit, and he takes hold of your hand, where everybody can see it. "I'd like (sorry). No. I'd just like that to be written down." | "Yes," says Kit. "Is there (sorry). Is there any cake?"}}
+
+{went_first ? In the minutes it says that Flat 5 spoke first. It's been underlined. | {kit_first ? In the minutes it says that Mr. Coad spoke first, and that it did him credit. | In the minutes it says that the Major spoke first, and that he was heard with respect.}} Mrs. Pascoe looks up at the clock. It's noon. She writes it down.
+!end business
+
+:: end_friend @boiler
+!hide
+!bg apartment
+They do read out the will, in the end, and it's all very moving. They keep the house. The doctor goes away. The caretaker gets a kitchen. {held_book ? He doesn't ask you for the notebook. He's seen you smile, and he looks at you a bit differently after that, with fewer brackets. | {egged_on ? He asks you for the notebook. He hasn't forgotten who once put the pen in his hand. You tell him that you've burned it. | He asks you for the notebook, and you tell him that you've burned it.}}
+
+You meant to. You had the matches out.
+
+It's just that it's so well written. You sit in the bay window of Flat 5, in March, with a pot of Miss Hext's marmalade, and the box from the cellar on the seat beside you. There are still a hundred and twenty left, or as good as. And you think of all those front doors, going up the hill in steps, with a secret behind every letter box. There's the bank. There's the Operatic Society. There's the whole of Fowey.
+
+You don't want money. You never did. {round=money ? Though it's astonishing how much of it people will leave under a bench, without your so much as mentioning it. | It isn't about money, and it isn't even about knowing. You don't know a thing.} You'd simply like to see who'd run.
+
+You take one out. You square up the paper. {wrote_one ? You had a go at it once, on his camp bed, and the K was all wrong. It's coming along nicely now. | It takes a little practice, but it's quite easy, really, when you've got the knack of the K.}
+
+You put on a first-class stamp. One has one's standards.
+
+~ residents
+!buzz
+< loveday: ITEM. Has anybody's cousin in Fowey had anything unusual in the post?
+!end friend
+
+:: end_wish @boiler
+!show kit intense, lionel cold
+kit (calm): Twelve.
+
+He's found it in the notebook. He holds it up, with its neat small ticks. For once there isn't a bracket in him anywhere.
+
+kit (calm): One for everybody. I put the stamps on myself.
+jago (calm): And I delivered twelve. I remember, because I said so. One of them went through *your* door, Doctor.
+
+"It was such a small lie, Doctor," you say. "There were eleven hands. I counted. You see, everybody got one. They were all frightened to death, and they all put their hands up in the end, because they'd only done what people do."
+
+He has stopped looking at his watch.
+
+"You said that you'd had nothing. You said it before anyone else had even opened their mouth. Because you were the only person in the building for whom it could be about just *one* thing."
+
+There's a silence. Nobody moves in it. Then you see that Miss Hext has stood up. She's a small woman in a hand-knitted cardigan, and she's looking at him as if she'd found him in a jar.
+
+morwenna (intense): *I'm so sorry to trouble you.*
+The voice isn't hers. It's old, and a man's, and polite, with the wind in it.
+morwenna (intense): *But I don't seem to be able to get up.*
+
+lionel (cold): He was *perfectly comfortable*. I'd put my coat...
+
+He hears it. They've all heard it. Even the chandelier has.
+
+It's the Major who opens the door, the one he's had his hand on every night for a year. There's a constable behind it. He'd come about some letters. Mrs. Pascoe asks how to spell *comfortable*.
+
+!pause 1
+!bg terrace
+!show kit soft
+So that's how the Grand Atlantic came to belong to the people in it, by a will that had been ironed twice. They've done the bathing steps, with a rail. They've put a bell at the bottom.
+
+And on the first fine day in spring you sit on the terrace with a cup of truly terrible tea, one of eleven people of bad character, and you take one last card out of the box. Striped awnings. A sky that somebody has helped along with a paintbrush. You address it to a Dr. L. Carrick, care of His Majesty's Prison. You look at the front of it. And you find that there's really nothing to add.
+
+Kit licks the stamp. It's second class.
+!end wish
