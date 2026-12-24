@@ -1,0 +1,513 @@
+== 3 | Viewing by Appointment | auction | malherbe sad
+
+:: c3_viewing @saleroom
+!hide
+!sound crowd
+Friday, ten o'clock. Malherbe & Heirs is a white house with a staircase, and up the staircase, and all along the gallery, and three times round the hall, there's a queue. It's full of women in green.
+
+There are emerald ones and there are bottle green ones. There's a bridesmaid. There's a nun, with a green scarf. They've each got a story ready, and they're each looking at the rest as you'd look at somebody who had come in your hat. In the middle stands a glass case with a black ribbon round it. It's empty. People are having their pictures taken with it.
+
+You're the only woman in the building in grey. Nobody gives you a glance.
+
+? In front of the office there's a desk, and behind it a voice in mourning. "Are you *the* woman?" it asks. It's asked that ninety-three times.
+* "No. I've come about the piano." [leverage+6, thrill+3]
+    {rang ? The voice looks up. "You rang," it says. "He asked me about that. He asked me *twice*." | The voice looks for the piano on its list. While it's looking, the door opens from the inside.}
+* "I've come to be paid." [thrill+6, leverage+3]
+    "You'll have to join the queue."
+    "He'll want to join mine," you say.
+* Say nothing. Put one hand to your throat, and hold out a pair of evening shoes in the other. [thrill+9, exposure+7]
+    The voice stops. It's got the newspaper lying in front of it. It gets up without a word, and opens the door for you.
+
+!sound door
+!bg office
+!show malherbe sad
+He's standing at the window, in black. He's very good at it. Then he turns round, and sees who it is, and you watch the bereavement go out of him like a guest who has noticed the time.
+
+malherbe (smile): Oh, thank God. I was beginning to lose my faith in people. They've all been such *liars*.
+
+He pulls out a chair for you.
+
+malherbe: You've come for the one point eight.
+
+"No," you say. "I've come to send you a bill."
+
+You typed it last night, between two and three. You've got the form off by heart by now. You lay it in front of him, and smooth it out.
+
+*INVOICE No. 002. To: wearing of one (1) necklace, by request. To: return of same, by hand. To: subsequent inconvenience. Terms: strictly Saturday noon.*
+
+There's nothing yet in the column on the right.
+
+? He's reading it. He's got a small gold pencil in his fingers. The corner of his mouth has begun to enjoy itself.
+* "I've left the amount open. I thought that you'd know better than I what it's worth." [leverage+9, open_sum]
+    You can see that he'd like to call it elegant. He doesn't. He puts the pencil down, a little way off.
+* "It's exclusive of VAT." [thrill+6, leverage+3]
+    malherbe (smile): Of course it is. You're a serious person.
+* "You put it into your inside pocket. The left. Like a pair of spectacles." {if look_back} [leverage+11]
+    His hand has got halfway there before he stops it. It hangs in front of his waistcoat for a second, with nothing to do.
+* "There's a photograph." [exposure+5, leverage+6]
+    malherbe (soft): There always is. How do you come out?
+    "Laughing."
+    malherbe (calm): Yes. You did laugh. I noticed that. It nearly put me off.
+
+-> c3_chosen
+
+:: c3_chosen @saleroom
+"Put you off *what*?" you ask.
+
+He considers you. He's got all those women out there, and hasn't talked to a soul since Sunday.
+
+malherbe (calm): You came in at ten past ten. Four hundred people turned round. It was quite remarkable. So I took a waiter by the sleeve, a minute later, and I asked him what you looked like. Do you know what he said?
+
+You wait.
+
+malherbe (smile): *Green.*
+
+He opens his hands, like somebody showing you that there's no card in them.
+
+malherbe: I needed a person whom everyone would remember, and nobody could describe. I'd thought that I might have to hire someone. And then you walked in, and you weren't with anybody, and I said a sentence with *brave enough* in it. It wasn't personal. It was casting.
+
+Five steps away from you there's a door, and behind it a policeman's holding back the queue.
+
+So it wasn't your charm. It wasn't your eight seconds. He'd been standing there with a small key in his fingers, looking for a thief, and he'd picked you as you'd pick a frame. *You've been a great help.*
+
+? You'd thought that you were being looked at. You were being *measured*. What does your face do?
+* It smiles. "Then you ought to have paid me for it." [thrill+6, leverage+7]
+    malherbe (soft): You see? The others would've cried.
+* Nothing at all. Let him look. For once he can see how it is to get no answer. [reputation+6, leverage+5, stone]
+    He looks for a second too long. He straightens a paper that's already straight.
+* "I was brave enough, though," you say. "You only held a glass." [thrill+9, reputation+3]
+    That goes in somewhere. He'd put it down to you as vanity, and there it stands on its own two feet.
+
+malherbe (calm): You could open that door, and say your name to the constable. Nobody's stopping you. Then you'd be the woman who had it on. And I'd be so *moved*.
+malherbe (smile): Or you could have lunch with me.
+
+!sound thunder
+You count, out of habit. Twenty-four. It's still beyond Soweto. It's got all day.
+
+-> c4_lunch
+
+== 4 | Nothing in Writing | terrace | malherbe smile
+
+:: c4_lunch @saleroom
+He's had a table laid on the terrace, over the garden, with a white cloth. There's a very fine view of the weather. A tower's building up in the south, grey and white, with a flat top on it like an anvil.
+
+He's put a small bowl next to his plate. He drops his phone in it, and holds the bowl out to you. *Do you mind?*
+
+malherbe (calm): I never put anything in writing. I've been thirty years in this trade, and there's not one line of mine that I'd be sorry to hear read aloud.
+
+You drop your phone into the bowl. It isn't yours. It's an old one with a cracked screen, out of a drawer. Yours is under your napkin, and it's open at *Tender 001*.
+
+You've had an idea, on the way up the stairs. You know two people who've got a grudge against somebody with a necklace. You'd assumed that it was against you.
+
+~ accounts
+> Gentlemen. I'd like to retain you both. As consultants.
+< accounts: In what capacity?
+< whats retain
+> I'm having lunch with Constant Malherbe.
+
+Nothing. Then both of them at once.
+
+< accounts: Is he WITH you? At this moment?
+< is he eating
+< accounts: We were under the impression, madam, that you were his ASSOCIATE.
+< ja we thought you were his girlfriend
+> He used me to steal his own necklace.
+
+? The soup comes. You've got to look up from your napkin, and be delightful.
+* Be delightful about the soup. [reputation+5]
+    You say that you've never had anything like it. It's cold, and green. You've had enough of green to last you for some time.
+* Ask him if he often has lunch with criminals. [thrill+7]
+    malherbe (smile): I'm an auctioneer, my dear. I've *buried* some of my best clients.
+* Drop your spoon, and read what they've written while you're down there. [leverage+6]
+    < accounts: Kindly ask him WHO CLEANS IT.
+    < ask him about the 2 glasses. i was on the stairs that night. i was the guard hey
+    < accounts: You were the GUARD, Mr... sir?
+    < who are you then
+    < accounts: I kept the BOOKS.
+    You stay under the table for a moment longer than one needs for a spoon.
+
+malherbe (calm): Half a million. A seat to Lisbon, tomorrow evening at eight. The woman in green has fled the country, and I'm inconsolable. You'd have a sea view. You needn't sign for anything.
+
+It's a good offer. It has only one hole in it. Whoever's fled can't very well say anything afterwards.
+
+The napkin buzzes against your knee. *Ask him who cleans it.* *Ask him about the glasses.*
+
+? You've no idea what either of those means. He's buttering a roll.
+* "May I ask you something silly? Who cleans it?" [leverage+10, asked_cleaner]
+    His knife stops. It's only for as long as a breath. The butter stays where it is.
+    malherbe (cold): I beg your pardon?
+    "The Drought. It must be a beast. Ninety-one of them."
+    malherbe (calm): There's a man.
+    You wait for the rest of it. There isn't any.
+    !clue glass
+* "You came up with two glasses, at twenty to twelve. I only had the one." [leverage+9]
+    malherbe (calm): Did I? How greedy of me.
+    But he's looking at the stairs. He's going up them again, in his head, past a very big man by the door whom he'd never really seen.
+    !clue window
+* "It was so light," you say, and put your hand to your throat. "I'd thought that they'd be heavy." [leverage+8, exposure+3, asked_weight]
+    malherbe (smile): That's the setting. They knew how to do it, then.
+    It comes rather quickly.
+    He pours you some more water. He pours it till it runs over.
+    !clue glass
+
+malherbe (calm): I'll want an answer by the time that I go up on the rostrum. It's noon tomorrow.
+
+-> c4_basin
+
+:: c4_basin @saleroom
+!bg dressing-room
+!show nokwazi calm
+In the ladies' there's one other person. She's washing her hands. She's got very good shoes, and she's evidently been washing them for quite some time. The hands.
+
+nokwazi: Is the soup always cold? Do you work here? Have you known him long?
+
+"Do you always ask three at once?"
+
+nokwazi (smile): Does it bother you? Do you know what I do?
+
+There's a card on the edge of the basin. *Nokwazi Shezi. Claims.* So that's the eighteen million. It's standing next to you, and drying its fingers one at a time.
+
+nokwazi (calm): Why would a man have his necklace stolen on a Friday, when there's an expert booked from Geneva for the Monday? Would you call that bad luck?
+
+? She's looking at you in the mirror. She's looking at your *face*. It's the first time today.
+* "Ask him who cleans it." [leverage+7, nok+1]
+    She doesn't write it down. She tilts her head a little, as if you'd given her something to hold.
+    nokwazi (soft): Nobody's ever told me *that* one, have they?
+* "If you had the woman in green," you say, "what would you do with her?" [reputation+4, nok+1]
+    nokwazi: What if I bought her a coffee? What if I asked her how heavy it was?
+* "I'm only here about a piano." [reputation-3, thrill+4]
+    nokwazi (smile): Then why's there no ring on your finger, no dirt on your shoes and no catalogue in your bag? Do pianos make you nervous?
+
+She holds the door open for you with one foot.
+
+nokwazi: If you should ever *find* anything, would you do me a favour? Would you not touch it?
+
+-> c5_sundries
+
+== 5 | Sundries | archive | malherbe calm
+
+:: c5_sundries @saleroom
+!hide
+You take a catalogue with you. *Saturday, noon. General Sale: the contents of four houses.* You sit down on the steps outside, between two women in green who've been turned away, and get out your phone.
+
+~ accounts
+> If he's still got it, where would he put it?
+< accounts: He cannot throw anything away. He is an auctioneer. He will have CATALOGUED it.
+< accounts: Kindly read me the sundries.
+
+You read them to him. It takes half an hour. Lot 88, a wardrobe, with mirror. Lot 140, a stuffed pike. Mr Perumal says "No," and "No," and "I remember the pike."
+
+> 212. Box of sundries. Paste, beads, opera glasses, one fan. 400 to 600 rand. Not illustrated.
+
+There's a pause.
+
+< accounts: The PIKE is illustrated.
+< everything is
+< accounts: Read it to me again, please. Slowly.
+> *Paste*, Mr Perumal. What's paste?
+< accounts: That is what one calls it in the trade, madam. When it is glass.
+
+You look back at the white house. Eighteen million rand. It's in a cardboard box, between a fan and a pair of opera glasses, with a sticker on it. He'd sell it to himself for five hundred, and nobody in the world would ever look for it again.
+
+? They close the doors at five. You'd need to see it with your own eyes. "back door has a code," writes Nelis Brandt. "its 1995. its always 1995."
+* Go in by the back at midnight, with 1995. [thrill+7, leverage+4]
+    One, nine, nine, five. It clicks. Somebody ought to have told them.
+* Don't go out at all. At ten to five you get into Lot 88, with mirror, and pull the door shut. [thrill+10, exposure+3]
+    It smells of somebody's uncle. Twice in the course of the evening people come by and look at themselves in you.
+* Go in at the front, at one minute to five, as a cleaner. [reputation-2, leverage+7]
+    You've got a bucket. You find that there's no door in the world that a bucket won't open. You could've had the Drought out of here years ago, with a mop.
+
+And then it's dark, and there's rain on the skylight, and you're alone with the contents of four houses.
+
+!sound thunder
+Flash. *140*, says the pike, with all its teeth. Eleven seconds. It's got to be further back. Flash. *200*. *208*. You go forward one bolt at a time.
+
+It's a cardboard box. It's got a lid. There's a sticker on it.
+
+-> c5_glass
+
+:: c5_glass @saleroom
+There's the fan. There are the opera glasses. There's a tangle of beads such as you'd find at the back of anybody's grandmother. And under that, in a sheet of tissue, there's something that you know.
+
+Flash.
+
+It blazes up at you, all ninety-one of them, as though it were pleased to see you.
+
+You hold it up to the skylight. It weighs what it weighed. When you'd had it on, up there, you'd have sworn that you could feel the money. You breathe on it, as you've seen people do in films. It goes dull, and it stays dull. One. Two. Three. Diamonds don't do that, Mr Perumal has written. *They clear at once. They are cold-hearted.*
+
+It's glass. It's been glass for years. He'd sold the real one for himself, one at a time, probably, and paid the insurance on a string of window panes. And then somebody booked an expert from Geneva.
+
+!clue glass
+
+So nobody ever stole the Drought. There wasn't one.
+
+? *Would you not touch it?* she'd asked you. You're touching it. You've got till the next flash.
+* Put it on. Just once more. There's a mirror on Lot 88. [thrill+12, exposure+4, wore_glass]
+    It's still lovely. That's what's so silly. You lift up your arms, in the dark, and the whole sky does it again, just for you, for nothing. It never was the diamonds. You'd rather suspected it.
+* Photograph it, in its box, next to today's newspaper. [leverage+10, proof]
+    {asked=paper ? As proof of life. You know how it's done. You've had it done to you by professionals. | You put the catalogue next to it, open at page forty. It's a nice composition. It's got a pike in the corner.}
+* Put everything back just as it was. Beads, glasses, fan. [reputation+6, nok+1]
+    You're quite sorry for it. It's done its best for so long. Nobody's ever even told it.
+
+And then there's a light under the door.
+
+!sound steps
+!show malherbe calm
+You're in the wardrobe before you've thought of it. In the crack between the doors there's a strip of Constant Malherbe, with a candlestick, in a dressing gown. He goes straight to the box. He takes off the lid.
+
+He looks at it for a long time. He takes it out, and lays it over the back of his hand, and turns the hand to and fro in the light.
+
+malherbe (soft): One more day, old girl.
+
+You'd never thought of it like that. He's in love with it. He's sold it, and he's insured it, he's had it stolen, and he can't bring himself to drop it off a bridge.
+
+Then he holds still. He's looking at the floor.
+
+One of your shoes is standing in the middle of the room.
+
+!heart
+?9 He picks it up. He turns round. He's looking at the mirror on Lot 88. He's looking straight at you, and what he's seeing is himself.
+* Mew. [thrill+9]
+    It's not a good mew. It's the mew of somebody who's never been introduced to a cat.
+    malherbe (cold): Ninety-four women. They *leave* things.
+    He says it to the shoe. He puts it down on the pike.
+* Open the door. "It's my other one that I'm looking for," you say. [thrill+12, exposure+12, met_night]
+    He isn't startled. He looks at your one bare foot, and at the box, and closes the lid as you'd close somebody's eyes.
+    malherbe (calm): Then we needn't pretend. That's very restful. Tomorrow at noon you'll be in Lisbon, or else you'll be in the third row, and I shall know.
+    He holds the back door open for you. He even gives you his umbrella.
+* Don't breathe. [reputation+4, exposure-3]
+    He straightens his collar. He looks old for a moment, in there. He's got your shoe in his hand, like the wrong prince. Then he sets it down on Lot 212, and goes to bed, and you find out that you've been counting. It was eight.
+
+!heart off
+
+-> c6_lot
+
+== 6 | Lot 212 | auction | malherbe calm
+
+:: c6_lot @saleroom
+!hide
+!sound crowd
+Saturday, five to twelve. There isn't a seat left in the house. They've all come back, for the chairs, or for the scandal. You count thirty-eight women in green in the rows alone.
+
+You're the thirty-ninth. You fetched it at nine. "*Back by Monday!*" screamed a parrot, and a tall lady zipped you up without a word, and looked at you for rather a long time. She's put a ticket on the hanger. *Green, floor, soot.*
+
+It's a peculiar thing to walk into that room again. It's the same dress, and the same staircase. But this time it isn't four hundred people who turn round. It's one. He's standing on the rostrum in a grey morning coat with a hammer in his hand, and he picks you out of thirty-nine at the first look.
+
+~ oke
+< im at the back. i got a paddle. its number 4. thats my old number
+< accounts: Third row, aisle. I have never bid before. I feel quite unwell.
+< breathe mr perumal
+< accounts: You two have MET?
+< accounts: Excuse me. That was from me. We met at breakfast. It is a long story and it is mostly marmalade.
+
+You look along the wall. By the door stands somebody in very good shoes. {nok>=2 ? She nods to you. It's the first thing you've ever had from her that wasn't a question. | She raises one eyebrow. It's got a question mark on the end.}
+
+He leaves the rostrum. He's got four minutes. He comes down to you through the rows, with that small tired smile, and draws you in behind the curtain. {stone ? "You didn't cry, and you didn't answer," he says. "I've been thinking about it all night." | {met_night ? "The third row," he says. "So now I know." | "You're not on your way to the airport, then," he says.}}
+
+malherbe (soft): I've had a better idea. You *find* it. At noon, in front of all these people, in a box of old beads! I shall be speechless. I'll take back the claim, and you'll have the one point eight, as a heroine. Nobody's lost a thing.
+malherbe (smile): It'll have to be round your neck, for the photographers. I'll do it up for you. I know how it goes.
+
+He's got it with him. It's in the inside pocket.
+
+It's very nearly good. You can see him holding it out. You think of a waiter who'd been taken by the sleeve.
+
+? He's got the two ends between his fingers. He's waiting for you to turn round. In the room they've begun to clap for the hammer.
+* Turn round, and lift your chin. "Be quick, then." [thrill+9, exposure+12, reputation-6] -> end_green
+* "Put it back in its box, Constant. I'd like to bid on it." [leverage+12] -> c6_bid
+* "I won't say a word. Not today. You'll be hearing from me monthly." [leverage+15, reputation-10] -> end_third
+* Take the collar out of his hands, and put it back into Lot 212 yourself, under the fan. [thrill+12, exposure+8] -> c6_bid
+
+:: c6_bid @saleroom
+He does two hundred and eleven lots. He does them beautifully. He doesn't once look at the third row. The pike goes for nine hundred. Outside it's become so dark that somebody's got to put on the lights.
+
+Then the porter comes with a cardboard box.
+
+malherbe (calm): Two hundred and twelve. Is withdrawn.
+
+"Why?" you ask.
+
+You've said it quite loudly. Three hundred people turn their heads. It's a very simple question. He looks at it from every side.
+
+malherbe (calm): Sundries. Who'll start me at two hundred?
+
+He says it very fast. He's got the hammer up already. You raise your paddle, and at the same moment, from the back, there's a deep voice. "Two-fifty."
+
+malherbe (cold): Three hundred. To the book.
+
+There's no one in the book. Nobody can see that but he. He's bidding for himself.
+
+? Everybody's bored. They're looking at their catalogues. You've got a number on a stick.
+* Five hundred. Say it, and then look at him until he can't stand it. [leverage+9, bid=low]
+    You keep your paddle up. You don't blink. He could go on. But he'd have to say it out loud, *six hundred, against the lady*, and then somebody would ask himself what for. You see him do that sum. It comes out wrong each time.
+    -> end_hammer
+* Six hundred. And then a thousand. And then let Mr Perumal have a turn. [thrill+9, bid=high]
+    -> c6_war
+* Stand up, and turn once all the way round, in the green. Then bid. [thrill+12, exposure+12, bid=turn]
+    There's a rustle. Three hundred people look from the dress to the empty case, and back to the dress. No one's bored any more. "Five hundred," you say, to the whole room.
+    He opens his mouth. He shuts it again. You've been looked at a good deal in this house. This is the first time that it's been on your side.
+    -> end_hammer
+
+:: c6_war @saleroom
+"Two thousand," says a dry voice in the third row. It cracks in the middle. Mr Perumal's holding up his paddle with both hands, like a man stopping a train.
+
+malherbe (cold): Three. To the book.
+
+"Ten," says Nelis Brandt.
+
+There's a silence. Catalogues are going down, all over the room. *Box of sundries. 400 to 600.*
+
+malherbe (angry): Fifteen thousand.
+"Fifty," you say.
+malherbe: Sixty!
+
+!sound thunder
+? It's right overhead now. There's no more counting. He's bidding sixty thousand rand of his own money for one fan. He hasn't noticed yet that it's gone so quiet.
+* "One hundred thousand." [thrill+9, leverage+6]
+    malherbe (angry): Two!
+* "Exclusive of VAT," you add. [thrill+7, leverage+7]
+    malherbe (angry): *Inclusive!* Ninety! A hundred!
+* Put your paddle down. Fold your hands in your lap, and smile at him. [reputation+7, leverage+8]
+    He's left all by himself up there, with sixty thousand rand. You see him begin to hear it.
+
+nokwazi (calm): Why's it worth that to you?
+
+She hasn't raised her voice. She's come down the middle aisle, and she's standing in front of the rostrum in her very good shoes.
+
+nokwazi: Isn't it only beads?
+
+He's got the hammer in his hand. He looks at it as if it might say something. And then he does what an auctioneer does when he can't think what to do. He knocks it down to the last clear bid that wasn't his own.
+
+malherbe (soft): Sold. To the lady in green.
+
+-> end_hammer
+
+:: end_hammer @saleroom
+!show malherbe shocked, nokwazi smile
+"I'd like a receipt," you say.
+
+It gets written out for you. It takes the voice in mourning four minutes, and it's got the date on it, and the hour, a stamp, and VAT at fifteen per cent. You fold it up. Then you take the lid off your box. You take out the fan, and the opera glasses. You take out what's under them, and put it on.
+
+!sound thunder
+All the lights in Malherbe & Heirs go out at once. And in the big window over the stairs there's a bolt as thick as a street, and there you stand in front of it, in green.
+
+It's so quiet that you can hear the rain start.
+
+"That's the *Drought*," says somebody.
+
+"That's *her*!"
+
+nokwazi (calm): Mr Malherbe? Did you just sell this lady eighteen million rand's worth of stolen diamonds?
+
+You watch it reach him. It's a very pretty problem, and he's got about three seconds for it. If it's the Drought, then it's been lying in his box. And if it isn't...
+
+malherbe (shocked): It's *glass*! It's only glass! Look at it! Anybody can see that!
+
+nokwazi (smile): How long have you known?
+
+{proof ? You hold up your phone, with a picture on it. There's his box, there's the thing in its tissue, and next to it there's yesterday's newspaper. It's proof of life. | "It's in his own catalogue, madam," says a dry voice in the third row. "*Paste*. Page forty."}
+
+He shuts his mouth. There are three hundred witnesses, thirty-eight of them in green. The nun has written it down.
+
+? The lights come on again. He's still up there with the hammer. You've got a necklace, and a receipt for it.
+* "You've been a great help," you tell him. [leverage+10]
+    You can see that he remembers. He's got an ear for a good line. He even bows a little.
+* Give the box to Mr Perumal. "Would you have this cleaned?" [reputation+8]
+    His glasses have steamed up.
+    perumal (soft): One hundred and eighty rand. I shall see to it personally.
+    malherbe (sad): *Washing...*
+    Up on the rostrum, he's only just recognised him.
+* Turn round, slowly, so that everybody can see. [thrill+13, exposure+8]
+    You owe it to them. They've been looking for you for three weeks. And there's a very big man at the back, by the door, in a borrowed jacket, who's looking at you as if you were saying good evening.
+
+You keep it. It's yours. You've paid for it. {bid=low or bid=turn ? Five hundred rand, plus VAT. | It came to a good deal more than the pike. The insurance is glad to see to that, says Nokwazi Shezi. Would you call it a bargain?} You wear it to breakfast sometimes, in a boarding house in Kensington. There are four of you now. They've put your chair between the two of them, for the marmalade.
+
+{won=nelis ? He's been round about the gate. | {won=perumal ? You've paid Mr Perumal his three thousand, inclusive. He's had the slip framed. | You never did settle the tender. It's still open, strictly speaking.}} The real one's in ninety-one pieces, on ninety-one fingers, all over the world. They'll never find it. Nobody that you know of minds.
+
+They've put you in the paper again. You've cut it out. *The Woman in Green*, it says, and under that, for the first time, there's a name.
+
+They've even spelled it right.
+
+!end hammer
+
+:: end_third @saleroom
+!show malherbe calm
+He understands you at once. That's the worst of it. He takes it like a glass that he'd been expecting.
+
+malherbe (soft): And I'd thought that you were only brave.
+
+{open_sum ? You'd left that column on the right empty for him, on Friday. It's filled in now. | There'd been nothing in the column on the right, on Friday. You've thought of a number.}
+
+Lot 212 is withdrawn, for personal reasons. Nobody asks why. In the third row a gentleman in a waistcoat lowers his paddle again. He'd been holding it for a long time.
+
+You send the first one on the first of the month. *INVOICE No. 003. To: discretion. R42 000,00. VAT at 15%.* You've bought some proper paper. It's 285 gram. He pays on the day. He puts a line on the back of the transfer, always the same. *With compliments.*
+
+He'd got his eighteen million by the autumn. You put up your rates.
+
+You told *Tender 001* that you wouldn't be needing any more consultants. You sent them their fee. It came back by the next post, in two envelopes. {won=nelis or won=void ? In the one there was a hinge. | In the one there was a slip in green ink. *Returned with regret. We do not know this client.*}
+
+It's extraordinary, how easy it is. You've got a gift for tone. There's a dentist in Sandton by now, and two brothers with a vineyard. You never raise your voice. You always say *kindly*.
+
+? It's a Thursday, in the rains. There's a new photograph in front of you. It's a woman on a bridge, laughing. You don't know her at all.
+* Write the invoice. [leverage+12, reputation-8]
+    *Kindly do not pay any other party*, you write. You find that you're pressing rather hard.
+* Look at her for a while. It's a good picture. [reputation+3]
+    She's got no idea. You try to remember what it had been like. Somebody had held your glass.
+    Then you wet the tip of your pen.
+* Turn her over, and look for the time. [leverage+6]
+    There's nothing on the back. No one has written anything down for her. You could do that much, you think. You look for a pencil. You've only got green ink.
+
+!sound paper
+There's something under the door when you get up. You didn't hear anyone on the stairs.
+
+It's an envelope with no window. In it is a photograph of you, sitting at this table, by this lamp, writing. It's taken from the roof across the road. It's got a small square dent in the top edge.
+
+On the back it says, in pencil, *21:14:30*. And underneath, very neatly:
+
+*Nobody's paying me. I only thought that you'd want to see how you look now.*
+
+You count. You can't help it. You get as far as you like. There isn't any thunder.
+
+!end third_invoice
+
+:: end_green @saleroom
+!show malherbe smile
+He does it up very lightly, with two fingers. He's got warm hands. It doesn't weigh anything.
+
+malherbe (soft): There. Now go on out. They'll be so pleased with you.
+
+You go out through the curtain, up the two steps, and into the light. And three hundred people see a woman in a green dress, with the Drought round her neck.
+
+You've got your mouth open, to say that you've found it.
+
+malherbe (shocked): *That's her!*
+
+He's got a wonderful voice for it. It breaks just where it should.
+
+malherbe (sad): She must have had it on under her... she must have come back to *gloat*! Constable!
+
+You turn round to look at him. He's got one hand on his heart. With the other he's holding himself up by the rostrum. It's by far the best thing you've ever seen anybody do, and he's doing it with your neck.
+
+{asked_cleaner or asked_weight ? "It's glass," you say. "It's *glass*!" It gets a laugh. "Then you won't mind giving it back," says the constable. | "He put it on me!" you say. "Just now! Behind the curtain!" It sounds exactly like what somebody would say.}
+
+There are cameras this time. You can hear them going off, all over the room. {wore_glass ? You'd only wanted to have it on once more. Well. | You'd been so sure that you'd learned something on that roof.}
+
+? They've got you by both arms, quite gently. You go down the middle aisle. Nobody has ever been looked at so hard.
+* Keep your chin up, and walk as if it were your own idea. [thrill+8, exposure+8]
+    It's a good walk. It's on the front page of three newspapers. *BRAZEN*, says the first of them. You keep that one.
+* Look for someone in very good shoes. [leverage+5]
+    She's standing by the door. She isn't clapping. She's looking past you, at a man's two hands, and at how neatly they've just done up a clasp that they'd never touched before.
+    nokwazi (cold): Who fastened it for her?
+    Nobody hears that but you.
+* "It's hired!" you call out to the third row. "The dress! It's got to be back by Monday!" [reputation+5]
+    perumal (sad): I'll see to it, miss.
+    You think that he's crying. He's written it down.
+
+It takes them until the spring to find out what it's made of. They've locked it up in a safe, for that long, with two men in front of it. When the expert comes from Geneva he breathes on it. He waits. Then he asks if somebody could get him a chair.
+
+They're very sorry. You've got it in writing. Constant Malherbe's got it in cash.
+
+You get parcels, in the meantime. There's marmalade, every second Thursday. There's a letter with each of them, one half in green ink, and one half pressed so hard that you can read it from the back. They've had a disagreement about the commas.
+
+*Kindly keep your spirits up*, it says. *hes in portugal, we found him. Mr Brandt is learning to fly.*
+
+!end green_dress

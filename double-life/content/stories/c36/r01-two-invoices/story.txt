@@ -1,0 +1,52 @@
+title: Two Invoices
+tagline: Two blackmailers, one photograph, two prices. Only one of them charges VAT.
+themes: blackmail, exhibitionism
+mood: quick, cool, businesslike, thundery
+setting: Johannesburg in a summer of thunderstorms, a boarding house on the ridge in Kensington, a roof in Hillbrow, an auction house in Parktown
+premise: Two strangers blackmail her in one week with the same photograph of her on a roof in lightning, wearing a stolen diamond collar. She makes them bid against each other, downwards. They live in the same boarding house and have breakfast together without knowing it, the man who took the picture wants it back from both, and the bolt in the picture is a clock that proves who the real thief is.
+opening: Two envelopes on a kitchen counter in a thunderstorm, one typed and one written on the back of a takeaway menu, with the same photograph in both.
+meters: thrill 20, exposure 25, reputation 55, leverage 10
+
+[cast]
+perumal | Desmond Perumal | 46 | m18 | suit | lodger in room three, a bookkeeper | wants one invoice in his life to be paid, and an auctioneer to be sorry | he kept the auction house's books, and was dismissed for a correct sum
+nelis | Nelis Brandt | 39 | m10 | street | lodger in room four, a guard without a job | wants his good name back, or else sixty thousand | he once held up a scrum for a whole province, and he hides from thunder
+merle | Merle Abrahamse | 62 | w26 | knit | landlady; rooms, breakfast, evening wear for hire | wants two lodgers who pay their rent | ten per cent of everything that happens under her roof is hers
+tshepo | Tshepo Rantao | 34 | m13 | coat | takes photographs of lightning | wants both of his prints back | he has been looking for the woman on the roof for three weeks
+malherbe | Constant Malherbe | 50 | m34 | suit | auctioneer, bereaved of a necklace | wants a thief in a green dress | he rang the police seven minutes too early
+nokwazi | Nokwazi Shezi | 36 | w13 | suit | assessor for the insurance | wants not to pay eighteen million | she has known for a week that it stinks, and she cannot prove it
+accounts | Accounts | 30 | - | - | the first envelope | - | -
+oke | the other oke | 30 | - | - | the second envelope | - | -
+
+[routes]
+house | Breakfast Included | You went to where the gong was, and sat down between them.
+storm | The Man Who Counts | You went up onto a roof to meet the man who took the picture.
+saleroom | The Third Invoice | You sent a bill of your own, to the man who'd held your glass.
+
+[clues]
+pegs | Two small dents | There's a dent in the top edge of both prints. They've hung on a washing line.
+gong | A gong | It was rung while you were being zipped into a green dress. Now you've heard it in two voice notes.
+time | 23:52:08 | Somebody wrote it in pencil on the back of both pictures. It's very exact.
+window | The man at the window | On the photograph there's a lit window behind you, and in it a man with two glasses.
+thanks | You've been a great help | It's what Constant Malherbe said when you gave him back the collar. You'd thought it was manners.
+parrot | Back by Monday | The landlady's parrot knows your name, and the number of your flat.
+glass | Sundries | It weighed less than you'd expected. You'd put that down to happiness.
+
+[twists]
+c2_wall | The two blackmailers live in the same house. They share a wall and a breakfast table, and neither of them knows it | planted: c1_roof, c2_group
+c2_third | A third person took the picture. Both prints were stolen from his washing line, and he wants them back from both | planted: start, c2_group
+b4_clock | The bolt in the picture is a clock. It proves that the collar was on her neck seven minutes after the theft was reported | planted: c1_roof, c1_news
+c3_chosen | The auctioneer dared her onto the roof because he needed a thief in a green dress | planted: c1_roof, c1_news
+c5_glass | The collar is glass. He sold the real one years ago, and he has hidden the false one in a box of sundries in his own sale | planted: c3_viewing, c4_lunch
+a6_merle | The landlady gave both of them the address. She had planned the whole thing, down to the rent | planted: c1_roof, a3_gong
+
+[endings]
+firm | Perumal, Brandt and Partner | triumph | Give two bad blackmailers a better client.
+sold | Ten Per Cent | ruin | Sit at that table and make enemies on both sides of the marmalade.
+thunder | Room Four | romance | Find out what the big one is afraid of, and don't tell anybody.
+exposure | Three Metres High | triumph | Let everybody look.
+eight_seconds | Eight Seconds | romance | Stand still for him again, and know it this time.
+negative | The Negative | bittersweet | Ask him for the only thing that he'd hate to give you.
+hammer | Lot 212 | triumph | Buy eighteen million rand's worth of trouble for five hundred, plus VAT.
+third_invoice | Payable Monthly | power | Discover that you're better at it than they were.
+green_dress | The Woman in Green | ruin | Let him fasten it for you a second time.
+*landlady | Errors and Omissions Excepted | mystery | Two men had your address. Ask who has a book in the hall.

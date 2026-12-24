@@ -1,0 +1,563 @@
+== 3 | Breakfast Included | dining-room | merle calm
+
+:: a3_gong @house
+The house stands up on the ridge, with its red stoep polished like a shoe. There are three hadedas on the roof, complaining. On the gate it says ABRAHAMSE, ROOMS, BREAKFAST, EVENING WEAR, and under that NO VACANCIES, crossed out by hand. Twice.
+
+It's twenty-eight minutes past seven.
+
+The tall woman opens the door in an apron and pearls. She looks at your face for one second, and at your feet for three.
+
+merle (calm): The green. You brought it back with soot on the hem. I charged you for it. *Shoes.*
+
+You take off your shoes. In the passage, under a rail of evening dresses in plastic, there's a grey parrot on a hat stand. He puts his head on one side.
+
+"*{name}!*" he shrieks. "*Flat nine! Back by Monday!*"
+
+!clue parrot
+merle: That's the Minister. He repeats whatever he's heard most often. It's how he got the name.
+
+? You're in the house of both your blackmailers, in your socks. She'd like to know what you want.
+* "A room, until tomorrow. I'm told that it's very quiet here." [reputation+4]
+    merle: By whom?
+    "By two different people," you say.
+    merle (smile): Five's free. It's three hundred a night, and you don't put things down the basin.
+* "I've come about the gong. I can't get it out of my head." [thrill+6]
+    merle: Nobody can. It's from a hotel that went bankrupt. I got the gong, and the bank got the hotel.
+    merle (smile): I've never regretted it. Room five. Three hundred.
+* Ask the parrot what else he knows. [leverage+6, asked_parrot]
+    He looks at you out of one eye, and then he turns round and tries it with the other.
+    "*Room three!*" he says. "*Room four! RENT!*"
+    Merle throws a tea towel over him. She does it without looking, like somebody who's had practice.
+    merle (calm): Room five's free. Three hundred. He's not included.
+
+She takes a padded stick from its hook, and swings it. It goes right through the house, and through the soles of your feet.
+
+!hide
+Two doors open in the passage. They're next to each other.
+
+Out of the one comes a gentleman in a waistcoat, with a tie and a neat moustache, and a green pen in his breast pocket. Out of the other comes something that has to turn sideways first. It's got bare feet, a scar, and hands like two spades.
+
+"Good morning, Mr Brandt."
+
+"Morning, Mr Perumal."
+
+You can tell that they've said it every day for seven months. Then they come into the dining room, and see who's sitting in the chair between theirs.
+
+-> a3_table
+
+:: a3_table @house
+!show perumal shocked, nelis shocked
+It's very interesting to watch. The gentleman sits down where there isn't any chair. He finds it at the second try. The big one goes red, from the collar upwards, all the way to the top, like something being filled.
+
+And neither of them says a word. That's when you understand how good this is going to be. Each of them believes that he's the only one at this table who knows who you are.
+
+merle (calm): Mr Perumal. Mr Brandt. Miss {name}'s in five, till tomorrow. Phones in the basket, please. We don't have them at table.
+
+The two of them put their phones into the bread basket, among the rolls. You put in your purse. It's about the same size.
+
+perumal (shocked): Enchanted.
+
+He says it to the toast rack.
+
+nelis (worried): Ja. No. Hi.
+
+? There's a blackmailer on your left, and one on your right. The tea's getting cold.
+* "Could I have the marmalade, Mr Perumal? I thought I knew the smell." {if smelled} [leverage+7, thrill+5, des+1]
+    He passes it across with both hands. He looks at his own cuff. He turns it over, and very slowly begins to rub at it with a napkin.
+* "You look like a man who could mend a gate, Mr Brandt." [nel+1, thrill+5]
+    His knife goes down on the plate, with a noise like a small accident.
+    nelis (worried): I've, ja. I've got a hinge.
+* "What a beautiful tie. At half past seven!" [des+1, reputation+4]
+    perumal (soft): One never knows who'll call, miss.
+    He hears what he's said. He closes his eyes.
+* "May I ask the table something? I'm being blackmailed. What would you do?" [thrill+9, exposure+4, asked_table]
+    There's a pause, with a lot of chewing in it.
+    perumal: One should pay *promptly*. In my opinion.
+    nelis: No, don't pay! I mean, pay. Pay the one. The one of them.
+    merle (calm): Which one of them, Mr Brandt? Are there several?
+
+Something's pushed under the edge of your plate from the left. It's a bus ticket, folded in four. *Kindly not in front of Mr Brandt. He is a simple soul and thinks well of me.*
+
+At the same time somebody on your right is leaning over, until his shoulder blots out the window.
+
+nelis (soft): Please don't say anything in front of Mr Perumal, hey. He's got a heart.
+
+You have to look into your cup for some time.
+
+{set_task ? *Ask whoever's sitting on your left*, you'd told him last night. You see now that this was Mr Perumal, and that he'd advised charging you double. He's buttering your toast. | On the sideboard lies yesterday's paper, with a crossword. The top half's been filled in with green ink, and the bottom half in pencil, by somebody who presses hard.}
+
+Merle has gone out to see about the eggs.
+
+-> a3_basket
+
+:: a3_basket @house
+Your phone's on your knee, under the oilcloth. *Tender 001* is still open. {won=perumal ? It says SOLD. | {won=nelis ? It says that somebody's sorry, hey. | {won=nil ? The last bid was nought. | It says that somebody would like his point back.}}}
+
+? They're both looking at you with such entreaty. It would be kinder to tell them gently.
+* > Pass the marmalade, please. BOTH of you. [thrill+9]
+    You press send, and pick up your spoon.
+* > Good morning, gentlemen. Kindly look to your left, and then to your right. [leverage+8]
+    You've been wanting to write *kindly* since Monday.
+* > The first of you to look into the bread basket has lost. [thrill+7, leverage+3]
+    They both look into the bread basket.
+
+!buzz
+In among the rolls something buzzes. Then the thing next to it does. Two screens light up, side by side. It's the same picture on both, and the same name, and the same words.
+
+They lean forward. They read. You can hear a tap dripping in the yard.
+
+perumal (shocked): *You?*
+nelis (shocked): YOU'RE the other oke?
+
+perumal (angry): Thirty-nine, I said! In *confidence*! Through my own *wall*!
+nelis (angry): You said I can't spell! We do the *crossword* together!
+
+nelis (angry): {mothers ? And she nearly phoned your mother! I know your mother! She sends me chutney! | I *told* you I had a thing on the side, Mr Perumal! You said *well done*!}
+
+perumal (cold): You wrote to a lady on the back of a *menu*, Mr Brandt.
+
+It goes on like that for a while. It's got seven months of toast in it. And then, at the same moment, they remember that there's a third party.
+
+They turn round.
+
+perumal (calm): One point eight million rand, Mr Brandt.
+nelis (cold): Ja. I saw it.
+perumal: Divided by two.
+nelis: Nine hundred thousand.
+perumal: You're quicker than your correspondence would suggest.
+
+? It's gone rather quiet, on both sides of the marmalade. You've got about one slice of toast.
+* "And then you'd have to sit here every morning, and pass each other the butter." [reputation+6, nel+1, deal=butter]
+    They think about the butter. It's Nelis Brandt who looks away first.
+    nelis (sad): She said good evening to me, Mr Perumal. That night. Nobody says it to the door.
+    You don't know what he means by that. You write it down in your head.
+* "He's offering you two million, and he hasn't asked for one receipt. What does that tell you, Mr Perumal?" [leverage+8, des+1, deal=receipt]
+    You see it go in. It goes in behind the glasses and starts to add.
+    perumal (cold): It tells me that he's in a hurry.
+* "Then I'll tell him that I had two partners. One in room three. And one in room four." [leverage+10, exposure+5, deal=bluff]
+    perumal (shocked): That would be a *lie*, miss.
+    "Yes," you say. "It would be in a separate envelope."
+
+perumal (calm): Until breakfast tomorrow, then. It's a proper period of notice.
+nelis: Till breakfast. Then we see.
+
+Merle comes in with the eggs. She looks at two red faces, and at three phones where there ought to be two.
+
+merle (calm): Everybody's made friends. That's nice.
+
+She doesn't look in the least surprised.
+
+-> a4_wall
+
+== 4 | A Thin Wall | hotel-corridor | perumal calm
+
+:: a4_wall @house
+!hide
+All Friday they watch you, and you watch them, and they watch each other. Nobody rings anybody. At dinner there's fish. At eight o'clock every light on the ridge goes out at once. "*Stage four!*" shouts the Minister in the dark. Merle goes round with candles.
+
+!sound thunder
+Flash. You count to thirteen.
+
+!sound knock
+!show perumal calm
+He's standing at the door of number five with a candle in one hand and a sheet of paper in the other. He's put on his jacket for it.
+
+perumal: I should like to apologise. I've brought it in writing.
+
+It's got two paragraphs, and a schedule. *I regret (a) the tone, (b) the deadline, (c) the VAT.* {asked_table ? "You asked the table for its advice this morning," he says. "I'm afraid that mine was in my own interest." | He's blotted it twice.}
+
+perumal (calm): May I ask you something, miss, as between professionals? How long have you been his associate?
+
+"Whose?"
+
+perumal (cold): Mr Malherbe's.
+
+? He's quite serious. He's been thinking it for three weeks. It explains a good deal about his tone.
+* Laugh. You can't help it. You've got to sit down on the bed. [thrill+5, reputation+3]
+    He waits for it to stop, politely, with the candle. It's while he's waiting that he begins to look unsure.
+* "He held my glass, for eight seconds. That was the whole of our association." [leverage+4, des+1]
+    perumal (shocked): *Eight?*
+    He looks as if somebody had moved a decimal point.
+* "What did he do to you, Mr Perumal?" [reputation+5, des+1]
+    The candle dips.
+    perumal (sad): He agreed with me, miss. That's what he did.
+
+-> a4_books
+
+:: a4_books @house
+He sits down on the edge of the only chair. He puts his candle on the floor, so that it won't mark the wood.
+
+perumal (calm): Eleven years I kept the books of Malherbe & Heirs. In the last of them I found a sum which was correct. It's rarer than you'd think. One hundred and eighty rand. It's what they pay to have a piece of jewellery cleaned, before a sale. Every ring. Every hatpin.
+perumal: And one evening I noticed that in nine years nobody had ever paid to have the Drought cleaned. It was insured. It was photographed. It went to a dinner in Cape Town, with its own seat. It had never once been *washed*.
+
+He looks up at you.
+
+perumal (cold): One cleans diamonds, miss. One doesn't clean glass.
+
+!clue glass
+You put up your hand to your neck. There's nothing there. You remember exactly how much of nothing there'd been.
+
+"It weighed less than I'd expected," you say.
+
+He takes out the green pen, and writes that down.
+
+perumal (sad): I put it in a memorandum. I was thanked for it on the Thursday, and dismissed on the Friday. So when I went out to fetch my shirts, and saw his lady on the washing line, wearing it, and *laughing*... I would never have invoiced an honest person. I'd like that recorded.
+
+{asked_neck ? *We know exactly what it is, madam. To the carat.* You'd thought last night that he was angry about the money. | It's the first time that anyone's been angry with you for being happy. You find that you don't hold it against him.}
+
+!sound thunder
+Flash. Four. Three. It comes down on the roof like a load of planks. And in the passage, in the dark, somebody very big says something very small.
+
+perumal (soft): That will be the linen cupboard. We don't mention it.
+
+-> a4_cupboard
+
+:: a4_cupboard @house
+!show nelis worried
+There's a cupboard in the wall between three and four, as deep as your arm. The door's open by a finger. In there, between the sheets and the spare ball gowns, with his knees next to his ears and a torch in his teeth, sits Nelis Brandt.
+
+nelis (worried): There's no window in here.
+
+He explains it round the torch.
+
+? The next one's already on its way. You can feel it in your fillings.
+* Climb in next to him, pull the door shut, and count for him. [thrill+9, nel+1, counted]
+    It's a very small cupboard. It's you, and a hundred and ten kilos, and a lot of lavender. "One," you say. "Two." You can feel him holding his breath, all the way along your arm. At four it comes. He's got hold of your hand, and he hasn't noticed. "It's going away," you tell him. "It was three before."
+    nelis (soft): Nobody's ever counted *up*.
+* Pass him some toast and marmalade, in through the gap. [reputation+4, nel+1]
+    It goes in. There's a sound of chewing. It's impossible to be quite so frightened with your mouth full. You've found that yourself.
+* "What was it that you said this morning? About the door?" [leverage+6]
+    He takes the torch out of his teeth. It's something to hold on to, being asked.
+
+nelis (calm): I was on the stairs, that night. I was the guard. You came past in that green, and you said good evening. Six years I stood on that door. You were the third.
+nelis: And I let you up, because Mr Malherbe told me, let her up. And then he went up after you, with two glasses. Twenty to twelve, it was. I'd just had my pie.
+nelis (angry): I *told* them that. The police. Then on the Monday I'd got no job, and they say I was paid to look the other way. That's my name, hey. Brandt. It was a good name.
+
+{saw_window ? *A man in the window, in white, with a glass in each hand.* You'd looked at him through a magnifying glass, on Thursday, and thought that he was waiting for you. | So there was somebody else up there. You'd thought that he'd waited on the stairs, like a gentleman.}
+
+"He rang the police at a quarter to twelve," you say slowly. "It was in the paper."
+
+From the other side of the wall, quite clearly, comes a dry cough.
+
+perumal (calm): And the photograph says eight minutes to. He reported it stolen, Mr Brandt. And then he stood at a window for seven minutes, and watched her wear it.
+
+There's a silence, in the cupboard.
+
+nelis (shocked): How long have you been able to *hear* me, Mr Perumal?
+perumal: Since November. You sing. It's quite all right.
+perumal (cold): Three minutes, one might put down to a clock. Seven's a lie.
+
+So that's what you've got. You've got the books, and the door, and the picture. They've been lying next to each other for seven months, on both sides of a cupboard.
+
+!sound ring
+And then the bell goes. "*Shop!*" screams the Minister. You hear Merle's slippers, and the chain. And then a voice in the hall, a lovely one, tired, with a little rain on it.
+
+malherbe (sad): Good evening. I'm told that somebody here has a photograph.
+
+Nobody in the wall breathes.
+
+The wall whispers.
+
+perumal (shocked): I wrote to him. At six. Before the fish. I hadn't *asked* you yet.
+
+-> a5_rail
+
+== 5 | The Bereaved | dining-room | malherbe sad, perumal worried, nelis cold
+
+:: a5_rail @house
+He's come in black. He's hung up his umbrella where it won't drip on anything. He sits down at the head of the table, where nobody ever sits, and Merle puts a candle in front of him, and next to it a saucer.
+
+merle (calm): Ten per cent of whatever's sold in this room. It's a rule of the house.
+
+You've got as long as it takes two men to walk down a passage very slowly.
+
+? You'd like to hear this. Where are you?
+* In the front room, on the rail, between a purple taffeta and somebody's wedding. The door's open a hand's breadth. [thrill+6, hid=rail]
+    It smells of mothballs. There's a gap on the rail next to you, and a hanger with a ticket on it. *Green, floor, soot.* It's out on hire.
+* Under the table, between a pair of polished shoes and a pair of bare feet. [thrill+8, hid=table]
+    The oilcloth comes down to the floor. The polished shoes see you, and draw in their toes to make room.
+* In Merle's apron, with the teapot. He's a man who never looks at whoever's pouring. [thrill+11, exposure+8, hid=tea]
+    You put milk in his cup. You lean right across him to do it. He says "Thank you", to the cup. You've been stared at by four hundred people in that man's house, and now you've found out what it takes to be invisible. It takes an apron.
+
+malherbe (calm): I'll be brief. One point eight for her name. It's the insurance's money, I needn't be mean with it. And for the picture, with whatever it was made from, I'll give you four hundred thousand. Now.
+
+He puts a bag down on the oilcloth. It makes a soft, thick sound.
+
+malherbe (smile): I've had ninety-four women in green since yesterday. One was a nun. {rang ? One only rang up, about a piano. I've been thinking about that one. | I'd know her at once, you see. I've got an eye.}
+
+nelis (cold): And me, Mr Malherbe? Do you know me?
+
+He turns his head. He really does try.
+
+malherbe (calm): Should I?
+
+Six years. The big hands lie down flat on the oilcloth, one next to the other. You don't think that he's afraid of anything, just now.
+
+perumal (calm): And I, sir?
+malherbe: Ah. The bookkeeper. You had some sort of a bee in your bonnet. *Washing.*
+
+He pushes the bag a little way across the table, with one finger. {hid=tea ? You're standing behind him, with the pot. You could pour it down his neck. | There's a flash behind the curtain. You count it. It isn't worth counting.}
+
+malherbe (soft): It's really quite simple. Who is she?
+
+?12 They're both looking at the bag. They've both owed two months' rent since October.
+* Tell him yourself. "Good evening, Constant. It's {name}." [thrill+11, exposure+10, stood_up]
+    He doesn't jump. He's too good for that. But his hand goes, by itself, to his inside pocket.
+    malherbe (cold): Good Lord. You *would* be here.
+    "We're all here," you say. "It's bed and breakfast."
+    -> a5_out
+* > Tender 001 is reopened. The client wishes to improve her offer. [leverage+7]
+    The rolls buzz, in the basket. Two heads bend over it.
+    {if des>=2 or nel>=2}
+    -> a5_refuse
+    {else}
+    -> end_sold
+    {/if}
+* Not a sound. They've heard both sides of it now. Let them say it. [reputation+5]
+    {if des>=1 and nel>=1}
+    -> a5_refuse
+    {else}
+    -> end_sold
+    {/if}
+
+:: a5_refuse @house
+Mr Perumal's sitting very straight. He's got to clear his throat for it.
+
+perumal (calm): We regret, sir. There's no such photograph. We've been in touch with a client, but she's turned out to be... in order.
+
+malherbe (cold): In *order*.
+
+nelis (calm): There's a picture of a hadeda, if you want. It's quite a nice one.
+
+And Nelis Brandt puts one finger on the bag, and pushes it back. It goes the whole length of the table. It takes the candle with it.
+
+merle (calm): That's nothing sold, then.
+
+She picks up her empty saucer. She looks as if she'd like to have it out with somebody.
+
+-> a5_out
+
+:: a5_out @house
+!show malherbe cold
+He gets up. He does up one button. In the light of the last candle he's looking at the three of you, or at the two of them and an apron, as he'd look at a lot that has turned out to have worm.
+
+malherbe (calm): I've a sale tomorrow at noon. At five past I shall ring the police again, and tell them where to find a print, and two men who've been demanding money with it. That's what you are, you know. I'm only a widower.
+
+He takes his umbrella.
+
+malherbe (smile): I'd think it over at breakfast. I hear that it's included.
+
+!sound door
+Merle puts the chain back on. In the dark you can hear the four of you breathing.
+
+nelis (worried): {stood_up ? You just *stood up*. In front of him. I'd have been in the cupboard. | He's right, hey. We are that.}
+
+perumal (calm): Then somebody will have to be told before he does it.
+
+He's got out his own paper. It's 285 gram. He wets the tip of the green pen, and in his best hand he writes: *Dear Madam. Kindly come to breakfast.*
+
+Nelis takes it round himself, on foot, four kilometres through the rain. There's still thunder about. He goes anyway.
+
+-> a6_meeting
+
+== 6 | Any Other Business | dining-room | nokwazi calm, perumal calm
+
+:: a6_meeting @house
+Saturday, half past seven. The gong. Your shoes are in a row in the passage with everybody else's, and at the end of the row there's a new pair, black, very good, with yesterday's rain on them.
+
+Nokwazi Shezi works for the insurance. She's sitting in the visitor's chair with her coat on. She hasn't said one thing yet that didn't have a question mark on the end of it.
+
+nokwazi (calm): Which of you is the thief? Is that real butter?
+
+perumal: Item one.
+
+Mr Perumal opens the ledger.
+
+He's magnificent. He does the cleaning. He does nine years of it, with the hatpins. He calls Mr Brandt, who gets up, in a jacket, and tells the marmalade about the stairs, the pie, and the two glasses. And then it's your turn, and you put the picture down in the middle of the table, between the eggs.
+
+There you are again. You've got used to her. She's having such a nice time.
+
+nokwazi: Who's that in the window?
+
+"That's the man who'd rung the police seven minutes before," you say. You turn it over for her. *23:52:08.*
+
+She looks at it. She looks for so long that the toast has to be taken away and done again.
+
+nokwazi (soft): Do you know what they generally give me to look at? Burnt sofas.
+nokwazi (smile): If a claim like that were withdrawn before noon, do you know what we'd pay? Has anyone told you that it's ten per cent?
+
+Mr Perumal has stopped writing.
+
+? One point eight million. It's the same sum that Constant Malherbe had put on your name. Somebody's fork has gone into the marmalade.
+* Fish it out, and wipe it for him. [reputation+3]
+    nelis (shocked): Is that, like, in *rand*?
+* "That's exactly what he was offering for me." [leverage+5]
+    nokwazi (smile): Whose money did you think it was?
+* Look at Mr Perumal's cuff. He's working it out on there. [thrill+4]
+    perumal (soft): It's correct. It's a *correct* sum, miss.
+    He has to take off his glasses.
+* "One thing first. You'd *promised*, you wrote to me, Nelis. Who gave you my address?" {if asked_how and asked_parrot} [leverage+12] -> a6_merle
+
+nokwazi: To whom do I make it out?
+
+? One point eight million, and nobody's name on the wrong end of it. There's jam on the ledger. They're all looking at the chair.
+* "To the firm," you say. [leverage+10, share=firm] -> end_firm
+* "To the two of them. I'd like my photographs back, and the marmalade." [reputation+9, share=gift] -> end_firm
+* "Pay these two what he owed them. I'd like the rest of it to hurt *him*." [reputation+7, thrill+5, share=wages] -> end_firm
+* Look round at Nelis. The sky's gone black again, and he's looking at the cupboard. {if counted} [thrill+8] -> end_thunder
+
+:: end_firm @house
+!show perumal smile, nelis smile
+At eleven minutes to twelve Constant Malherbe withdraws a claim for eighteen million rand. He gives personal reasons. A police car's parked outside his door while he does it, and a woman in very good shoes is sitting on his desk, asking him who cleans his jewellery.
+
+{if share=firm}
+You split it three ways, less Merle's ten per cent, which was waiting for you in a saucer. Mr Perumal does the sum three times. He says that he's never before seen a number and been *in* it.
+{elif share=gift}
+They wouldn't have it. They'd talked it over in the cupboard. There were three envelopes at your plate the next morning, and all of them had the same thing in them.
+{else}
+Nokwazi Shezi thinks that over. "Do you always send back the change?" she asks. Then she writes three small cheques. One has *six years, wages* on it, one has *memorandum*, and yours just says *for the picture*.
+{/if}
+
+A week later there's a brass plate on the gate, under EVENING WEAR. PERUMAL, BRANDT & PARTNER. ENQUIRIES. The Partner is you. You come in on Thursdays.
+
+{won=perumal ? "You still owe me three thousand," Mr Perumal reminds you, on your first morning. "Inclusive. I shan't press for it." | {won=nelis ? Your gate's been mended. It took him a whole Sunday. It's the only gate in Johannesburg that you couldn't get open with a tank. | {won=nil ? Framed on the wall there's an invoice for nought rand, nought cents, inclusive. It's the only one that they never sent. | "So was there ever a winner?" asks Nelis. "Of the tender?" You tell him that it's under review.}}}
+
+It turns out that there's a market. It's full of people who've had an envelope. They sit in the visitor's chair, and can't say it, and turn their handbags round and round.
+
+? The first one's a widow from Observatory. She's got a photograph in her lap, face down. "They want forty thousand," she whispers.
+* "Including VAT?" [leverage+6]
+    She looks up. She'd been ready for a good deal, but not for that. After a moment, right at the corner of her mouth, something gives way.
+* "Good," you say. "Then we'll start by asking for a second quotation." [thrill+6]
+    perumal (soft): *Kindly*...
+    He's writing it down already.
+* Ask Nelis to bring her some toast. [reputation+6]
+    You've noticed that it's very hard to be quite so frightened with your mouth full.
+
+You've still got the picture. It hangs over the bread basket, with the other two. {fridge ? It's had practice. It was on a fridge before. | It's a pity, really, to keep her in an envelope.} People ask who it is.
+
+nelis (calm): That's our client. We were blackmailing her. She was lekker strict.
+
+He tells it to everybody. He's so proud of it.
+
+!end firm
+
+:: end_thunder @house
+!show nelis worried
+"Excuse us for a moment," you say to the insurance.
+
+He's gone already. The cupboard door's open by one finger. You knock. It seems only polite, by daylight.
+
+nelis (soft): Sorry. It's stupid. I'm thirty-nine.
+
+You get in. It's no bigger than it was. The lavender's the same, and the elbow. Somewhere beyond the wall Mr Perumal has started on the VAT.
+
+Flash, under the door. "One," you say.
+
+nelis: Can I tell you something? I didn't want sixty thousand. I didn't know what you *ask*. I just wanted to write to you.
+nelis (sad): I had the picture seven days before I sent it. I used to say good evening to it.
+
+"Two," you say. Your voice has gone a bit odd. "Three."
+
+? It's very dark. He's holding his breath. It's no longer about the thunder.
+* Kiss him on "four". [thrill+12]
+    It comes down right over the house. All the spoons jump on the table, next door. Neither of you could tell anybody afterwards how loud it was.
+    nelis (shocked): Was that it?
+    "That was it."
+    nelis (soft): Do that one again.
+* "Good evening, Nelis." [thrill+7, reputation+5]
+    He laughs. You feel it more than you hear it. It goes all through the cupboard, and the ball gowns rustle.
+    nelis (soft): Good evening, miss. You can go on up.
+* Lean your head against his shoulder, and go on counting. [thrill+5]
+    You get to nineteen. It isn't that there wasn't any thunder. There was. You'd both just carried on.
+
+The cheque gets divided by three. He buys a small house in Kensington with his part of it. It's got a tin roof. You ask him if he's quite sure.
+
+nelis (calm): Ja. I want to hear it when it's you that's counting.
+
+All summer long, whenever it goes black over the mine dumps, your phone buzzes. It's never got a capital letter in it, and never a comma.
+
+*8 km*, it says. *u coming*
+
+{won=nelis ? And the gate's been mended, at both ends. | You've written it on the fridge, under the picture. *Kindly do not pay any other party.*} You've been wanted for a number of things this year. This is the only one that you've turned yourself in for.
+
+!end thunder
+
+:: a6_merle @house
+!show merle calm, nelis worried
+It gets so quiet that you can hear the Minister shifting his feet, under his tea towel.
+
+Nelis Brandt looks at his plate. He's a man who keeps his promises. He keeps this one so hard that his ears turn red.
+
+"I hired a dress," you say. "I wrote my name in a book in the hall, with my address, and *back by Monday*. A parrot only says what he's heard most often. So who's been reading my page aloud in that passage, over and over? He's got it off by heart."
+
+You turn round. Merle Abrahamse is standing in the door with the coffee pot.
+
+merle (calm): It's a very good picture. It was hanging on my line. I'd have known my own green anywhere.
+
+perumal (shocked): You told me that you'd found the address in a *coat*, Mrs Abrahamse.
+nelis (shocked): You told me not to tell *him*.
+
+merle: You hadn't paid since October. Either of you. I thought to myself, there's two clever men, and neither of them's had an idea in his life. So I left the book open. In front of the one on the Sunday, and in front of the other on the Wednesday.
+
+She pours. She doesn't spill any.
+
+merle (smile): I put your rent up in the same week, and you both paid it. I thought, hello. Then I took ten per cent off the pair of you for the use of the laundry. What? I run a *house*.
+
+nokwazi (shocked): You blackmailed the blackmailers?
+
+merle (calm): I gave them breakfast.
+
+? Four people have turned round in their chairs, and are looking at a lady of sixty-two in pearls. It's the best piece of work that you've seen all week.
+* Get up, go round the table, and shake her hand. [reputation+6, leverage+6]
+    It's dry and strong, and it holds on to yours for a moment longer than it needs to.
+    merle (soft): You wore it well. I said so to the bird.
+* "You sent two men after one woman, Merle. What does that cost?" [leverage+12]
+    She thinks about it. She takes it as it's meant, as one firm to another.
+    merle: The green. For good. And I'll throw in the shoes.
+* "Why two?" [thrill+6]
+    merle (calm): If there's one, you'd have paid him.
+    merle (smile): I wanted to see what you'd do with *two*.
+
+It takes until lunch to straighten out the accounts. Mr Perumal does it on the back of the tablecloth. When everybody has paid back everybody, there's one point eight million on the one side, and on the other there's a jar of marmalade, and nobody can say whose it is.
+
+And you've got a picture, with something in the corner that you'd missed. You'd looked at the man in the window. You'd looked at the bolt. You'd never looked down at the street in front of the auction house. There's a small figure standing there, by a delivery van that says EVENING WEAR, at eight minutes to midnight, with her face turned up to the roof.
+
+You take it over to her, and put your finger on it.
+
+merle (soft): Well. I always go and see how they look on.
+
+!end landlady
+
+:: end_sold @house
+!show nelis sad, perumal sad
+{hid=tea ? You're standing there with the teapot. You can see the backs of both their necks. | You can see only their hands. They're lying on the oilcloth, two and two.}
+
+You've been thinking of them as funny. It's easily done. They're funny. But you've sat between them for a day and a half and made a good joke about each of them, and you never once asked a question and waited for the answer. {deal=bluff ? You'd threatened them with a cell apiece. They've remembered that. | They've got nothing against you. They've got nothing at all, that's the trouble.}
+
+nelis (sad): Flat nine.
+
+He says it to the bread.
+
+perumal (sad): On the third floor, sir, if you're writing it down.
+
+They come for you at ten to eleven, between two claps of thunder. They're very polite. They let you put on your shoes. In the passage the tea towel says your name.
+
+? You're shown the photograph at the station, by a tired sergeant. It's the third time this week. "Is this you?"
+* "It's my best side." [thrill+5]
+    He looks at it, and he looks at you. He's honest. He nods.
+* "Look at the window. Then look at the back." [leverage+6]
+    "We've got people for that," says the sergeant. They have. She's on leave till Monday week.
+* "How much did they get?" [reputation+3]
+    "Nothing," says the sergeant. "It's on conviction. They always forget to read that bit."
+
+Nine days later a woman in very good shoes turns the picture over, and starts to ask questions. There's somebody at last who *can* count up to seven. You get your handbag back, and a form.
+
+By then the box of ash that used to be the other print has been emptied, and Constant Malherbe's in a country with nice beaches and no treaty. {won=nil ? They'd once let you have it for nothing. | You'd had them down so low.} You could've got the pair of them for a kind word and a bit of butter.
+
+At home there's an envelope under the door. It's got a window. There's no invoice in it. It's a receipt, in green ink, for three hundred rand, *room five, one night, not used*, and four coins, sellotaped to a piece of card.
+
+On the back somebody else has written something, pressing hard.
+
+*sorry. i mended the gate*
+
+!end sold

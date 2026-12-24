@@ -1,0 +1,70 @@
+:: hook
+!sound paper
+There's a slip from the post office, and at the counter they give you a flat parcel, tied up with string. In it there's a green evening dress, freshly cleaned, on a wire hanger. It's got a ticket. *Hired out: one night. Deposit: paid.* You've never been in that shop in your life.
+
+There's something in the left-hand glove. It's a page from an auctioneer's catalogue, Johannesburg, with a ring round Lot 40, and a line in somebody's beautiful handwriting. *You'll be brave enough. I've told them to expect green.*
+
+You look up. Outside it's perfectly blue. Then, quite far off, something rolls over in the sky and you catch yourself counting.
+
+? The woman at the counter is still waiting for you to sign. "There's another one," she says. "It came this morning. It says that you mustn't open the first."
+* Ask for the second parcel. [leverage+3]
+    It's got the same dress in it. It's got the same ticket. The handwriting on this one presses very hard.
+* Sign, and hold the dress up against you, there and then. [thrill+3]
+    The whole queue looks up. There's a window behind you. You could swear that somebody across the road has just taken his hand off a lens.
+* "Who's paying for all this?" [reputation+2]
+    She turns the slip over. "It says, *client*," she says.
+
+:: echo_perumal {if end=firm or end=landlady or end=hammer or end=negative or end=third_invoice}
+~ perumal
+< Dear {name}. Kindly find below a matter which has come to our notice.
+< {end=third_invoice ? I do not write as a friend. I write as somebody who has seen your paper about. It was my paper. | Somebody has been to the desk and asked what you would be worth. He wanted it itemised.}
+* > What did you tell him? [leverage+4]
+    < That we could not quote without inspecting the goods.
+    < He laughed. I did not care for it. It had no decimal point.
+* > Did he leave a name? [reputation+3]
+    < He left a *blank*. It was in very good handwriting.
+    < I have filed it under Pending.
+* > How are you, Mr Perumal? [thrill+2]
+    It takes a while. He'll have looked for the correct form.
+    < Paid.
+
+:: echo_nelis {if end=thunder or end=firm or end=sold or end=hammer or end=green_dress}
+~ nelis
+< {end=sold ? hi. u dont have to write back. i drive past sometimes to see if the gate is ok | its going black over the dumps. where r u}
+< theres a oke outside your place. he has a camera. he doesnt look at the weather
+* > Is he still there? [exposure+3]
+    < no. i said good evening to him
+    < he ran
+* > Can you see what he's writing down? [leverage+4]
+    < your light. on. off. on
+    < he presses hard hey. harder than me
+* > Count for me. [thrill+4]
+    < 1
+    < 2
+    < its ok its only a truck
+
+:: echo_tshepo {if end=exposure or end=eight_seconds or end=negative}
+~ tshepo
+< 23:52. South-west. Nine seconds.
+< {end=negative ? I had the shutter open on that roof again. There was somebody on it. It wasn't you. She was standing the way you stand. | You're in this one too. It's from last night. You weren't in Johannesburg last night.}
+* > Send it to me. [leverage+3]
+    It comes up slowly. The bolt, the roofs, the windows. Someone in green's standing on a parapet with her arms out. There's a number pinned to her back.
+    < I didn't write that on, he says. It says 41.
+* > Did you ask her first? [thrill+4]
+    < I shouted. She held up one hand. It meant wait.
+    < She'd counted before I had.
+* > Come away from there, Tshepo. [reputation+3]
+    < I'm in the box with the door shut. It's very big, for one.
+
+:: echo_malherbe {if end=green_dress or end=third_invoice or end=sold or end=hammer}
+!call malherbe
+malherbe (smile): I've got no paper here, so I'm obliged to *ring*. How are you? How's the neck?
+malherbe: {end=third_invoice ? I've been asked for a reference. I said that you were always punctual. | I've had an enquiry. Somebody would like to buy the whole set. The dress, the glass, and what was in it.}
+* "Who's asking?" [leverage+4]
+    malherbe (calm): He didn't say. I only noticed that he'd brought his own hammer.
+* "I'm not in the catalogue, Constant." [thrill+4]
+    malherbe (soft): My dear. You're on the *cover*.
+* Hang up on "three". [reputation+3]
+    One. Two. He's got time to say one more thing, and he uses it well.
+    malherbe (smile): Green, please. They've asked for green.
+!hangup
