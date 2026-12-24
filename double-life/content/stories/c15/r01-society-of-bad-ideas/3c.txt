@@ -1,0 +1,278 @@
+== 4 | Lot 212, Umbrellas | cellar | murdo worried
+
+:: c4_start @chair
+You sit down on the table next to him. There are eleven candle stumps, one skull, and one president.
+He's still holding that bell. He's got it upside down in his lap, and he's looking into it, as if there was something written there.
+{if has_label}
+You take out your phone, and turn it round. There's the label. *Nice wee bell.* He looks at it for a long time.
+{elif said_price}
+murdo: Four pounds fifty. (He says it quite tenderly.) You said that very quietly. I noticed. You could have shouted it.
+{else}
+murdo: You saw it, didn't you? (He turns the bell to the light. *£4.50.*) And you gave it back to me without a word. {kept_quiet ? You even *smiled*. | } I haven't slept for two nights, for wondering what you want.
+{/if}
+? You've never seen a man look so relieved to be found out.
+* "How much was the skull?" [thrill+5, mu+1]
+    murdo: It's from a medical student. (He pats it.) I still owe him for the jaw.
+* "Every one of the presidents has got your nose." [leverage+6, mu+1]
+    murdo: I did ask him to vary it. (He touches it, a bit hurt.) He said that there was so *much* to work with.
+* "You sent me an envelope." [leverage+5, reputation-2]
+    murdo: No. (It comes at once. It's the first thing he's said without any gravel in it.) No. That I did *not* do.
+You've got the bell, he's got the chain. And you've got a whole night, and a candle.
+-> c4_game
+
+:: c4_game @chair
+"I'll ask you things," you say. "And every time that you lie, you take something off."
+He raises his eyebrows. He starts to smile. He's got a good deal on: the chain, the white gloves, the signet ring, a sash, a sporran, and four medals.
+murdo: That's a *terrible* idea. (He sits up straight.) I accept.
+? You turn the skull round, so that it can watch.
+* "How long has there been a Society?" [leverage+6]
+    murdo: Since seventeen hundred and ninety... (He stops. He takes off the chain, and hangs it round the skull's neck.) Three years. Since a wet Thursday in March.
+* "Where did you get the Book?" [leverage+7]
+    murdo: It was handed down to me by the last... (Off comes a glove. Then he thinks about it, and takes off the second one.) Lot 212. Thirty-four umbrellas, and one old book. I only wanted the umbrellas. I had a *tour*. It was *raining*.
+* "Have you ever done one yourself? A card?" [thrill+6, mu+1]
+    murdo: Dozens! (There goes the sash. There's a pause.) None. (There go the medals, all four, clink, clink.) I always held the lid.
+He was an actor. He'd played the third murderer in every town between here and Inverness. That Thursday he'd put on a chain, and rung a bell, and read out the first card from that hatbox to eleven wet tourists, for a joke. And they'd *gone*. They'd gone out into the rain and done it. And they'd come back with red cheeks, and one of them had said: *Same time next week?*
+murdo: {dared_him ? That man in the bow tie, on Thursday, he came to me afterwards. He was *glowing*. You've no idea what that's like. | You've no idea what that's like.} (He's looking at his bare hands.) I've been on the stage for twenty years. Nobody has ever come back with *red cheeks*.
+? There's only the signet ring left, and the shirt studs. You move the candle a bit closer.
+* "Do you like me?" [thrill+9, mu+1]
+    "Not in the least," says Murdo Kinnaird. Then he starts taking out his studs, one by one, without looking away from you, and lays them in a row on the table. There are five. It takes a while.
+* "Who put my name in your hatbox?" [leverage+7, asked_lorn]
+    murdo: *I* did, naturally. (He looks at the ring. He sighs. He puts it down in front of you.) I'd never seen it before in my life. It was Baird's writing. I thought, well, if the hatbox has started writing its own cards, who am I to argue? {asked_card ? And then you go and *ask* me who wrote it! | }
+* "Are you frightened?" [reputation+6, mu+1]
+    murdo: Of what? (He gives you the ring at once. He doesn't even wait to be asked.)
+-> c4_truth
+
+:: c4_truth @chair
+murdo: I've sold it. (He says it to the skull.) Last February. All of it. I owed eight months' rent, and he came down those stairs in his beautiful shoes, and he said a number. Nine hundred thousand, for the Book, on St Andrew's Night. *Full*. I had eleven pages. He wanted two hundred.
+So he'd needed people. He'd needed braver ones. The surgeon had got to signing for teaspoons.
+murdo: And then you came through that door on someone else's ticket. (He laughs, it doesn't sound good.) And in one night they'd all have followed you off a *roof*. He rubbed his hands. He's been photographing it all along. He's got no patience. He sends out his little cards, with *my crest* on. I drew that crest!
+{gap ? *It was suddenly three years ago, in a ballpoint pen.* | You're thinking of the old ones, the cow, the swimmer, and the new ones, on the last few pages, with telephone numbers.} Eleven people came down here because it was the only place where it was allowed. And there's a man with a letter opener, who's put a price on each of them.
+? He's sitting there in an open shirt, without any medals. He looks ten years younger, and as if he'd been run over.
+* "You've sold *me*, too. How much was I?" [leverage+7, thrill+5]
+    murdo: Forty. (He can't look at you.) He said, for a legible one. {false_sign ? He was beside himself about that loop. | He's got you down as a *highlight*.}
+* "Then un-sell it." [reputation+7, mu+1]
+    murdo: He's got copies. (He rubs his face with both hands.) I've lain awake. I'm not a clever man, {name}. I'm only a *convincing* one.
+* "What would you do, if you'd got the courage?" [thrill+6, mu+2]
+    He thinks about that for such a long time that a candle goes out. "I'd draw a card," he says.
+? So there's something to be got out of this. What do you want?
+* "I want to be vice-president." [leverage+9, thrill+6, vice]
+    murdo: There's never been a... (He stops. He takes the chain off the skull's neck, and hangs it round yours. It's quite warm.) There's never been a *vice*. It's a scandalous oversight.
+* "I want to see his house." [leverage+7, thrill+5]
+    murdo: He gives a dinner on Friday. For a few of his signatures. (He's buttoning up his shirt again. He's got it wrong by one.) He asked me to bring something *pretty*. I was going to bring a cheese.
+* "I want all of them to go on having red cheeks." [reputation+9, mu+1]
+    He looks at you, and then he looks away, up at the ceiling, at that motto. "Shut the gate behind you," he murmurs. "It's off a farm, you know. I just liked the *sound*."
+-> c5_start
+
+== 5 | Autographs | mansion | usher smile, murdo calm
+
+:: c5_start @chair
+!buzz
+~ notices
+< The Society is proud to announce a Vice-President.
+< She has got her own boots.
+~ murdo
+< I wrote that myself. Is it too much?
+> It's perfect. What do you wear to dinner with a blackmailer?
+< Gloves.
+< I'd leave nothing on a glass, my dear. He'd have it framed.
+It's a tall, silent house in the New Town, and you've never seen so many names. They're hanging from the floor to the ceiling, all the way up the stairs, every one in its own frame, with its own little lamp. Ministers, tenors. A hangman.
+usher: He thought that it was for a parcel. (He's stopped behind you. He's got a voice like a very expensive drawer.) People will sign for anything, if you hold the pen out nicely. {colq ? Isn't that so, Miss Colquhoun? | Isn't that so, {name}?}
+There are eight guests at the table, and they all laugh a second too late. {~You look at their hands.|They've all got the same envelope face.}
+? He's put you on his right. There's a pen lying next to your knife.
+* "Which one are you proudest of?" [leverage+6]
+    usher: Oh, the Bonaparte. (He doesn't have to think. It's on the end wall, on its own, under glass.) *A laundry list*, from Elba. Four museums have begged me for it. It made my name. (He straightens his fork.)
+* "And if somebody signed with a false name?" [leverage+5, thrill+4]
+    usher: Then it's just *ink*. (It really disgusts him.) A forgery's an insult. I'd sooner have a blank wall.
+* Pick up the pen. Put it behind your ear. [thrill+7]
+    He watches it go. For the whole of the soup he can't look at anything else.
+Murdo's sitting opposite, in a borrowed dinner jacket. He's telling the one about the third murderer. He's kicking you under the table. It's either a signal, or he can't reach the salt.
+-> c5_wall
+
+:: c5_wall @chair
+There's a space on the wall. It's between a tenor and a poisoner, it's freshly painted, and it's got its lamp on already.
+usher: I had a little idea. (The others put down their spoons.) I dare you. That's your word, isn't it? Your name. On my wall. Only that. (He holds out the pen, he's found another one.) Twenty thousand.
+It's quiet. He's quite pink. He isn't looking at your face, or your dress. He's looking at your *hand*.
+? You've got eight people watching you, who all said yes once.
+* Write very slowly: *Auberon Usher*. [thrill+10, leverage+8, his_name]
+    You can hear it, a small wet sound, like somebody swallowing the wrong way. "That's not..." he says. "*Take it off.*" It's quite a good likeness. You've been looking at his letters for a week.
+* Take off your glove. Lay your hand flat on the fresh paint. [thrill+8, exposure+4]
+    It leaves a beautiful white print. "It's more legible than my writing," you say. He'd love to be angry. But he's already looking for a frame.
+* "Double or nothing. You sign first. In *our* book." [leverage+9]
+    Somebody drops a fork. It isn't Murdo, he's holding on to his with both hands. "But I..." says Usher. And then he shuts his mouth, so fast that you can hear his teeth.
+* "My name's the only thing in this room that isn't for sale." [reputation+9, thrill+4]
+    There's a woman at the end of the table, sixty, in pearls. She lifts her head. She looks at her own frame, over the sideboard. She looks at it for the rest of the evening.
+In the general confusion Murdo knocks a decanter over his neighbour, and you've got about four minutes.
+-> c5_page
+
+:: c5_page @chair
+!bg gallery
+!show murdo calm
+You're standing in front of the Bonaparte. *Six shirts. One waistcoat, the green one.* It's brown, and brittle, and there's a big impatient N.
+{if gap}
+"What's on the first page?" you whisper. "Of the new part. In ballpoint. {asked_first ? I asked him. He stopped as if he'd cut himself. | You turned over so fast, on Tuesday.}"
+{else}
+"He couldn't sign," you whisper. "Did you see? You'd think he'd signed something once before."
+{/if}
+murdo: Ah. (He's still got a napkin in his collar.) That's *his*. I needed somebody to start. We'd had a good deal of my sherry. He said that he'd show me how it's done.
+? He's looking at the Bonaparte. He's looking a bit too hard.
+* "Murdo. What does it say?" [leverage+7, mu+1]
+    murdo: I promised him that I'd never read it. (He takes off his watch, and gives it to you. It's a very good reflex.) "*I made the Bonaparte myself.*"
+* Smell the glass. [leverage+8]
+    It smells of nothing. But at the bottom of the frame, where the paper's come up a bit, there's a stain with a corner in it, and a tiny string. "That's a *tea bag*," you say.
+* Count the shirts. [thrill+5, leverage+5]
+    There are six. "He'd have needed seven," you say. "For a week." Murdo's shoulders have started shaking. "*I made it myself*," he gets out. "That's what he wrote. *It took one afternoon.*"
+So that's what he's buying. It's nine hundred thousand, for one single page. The other two hundred he only wants so that nobody'll notice.
+There are steps. They're quite unhurried.
+? There's a curtain, and behind it there's a window seat for half a person.
+* Pull him in behind it. [thrill+10, mu+2]
+    You can hear his heart. Or it's yours. He's holding his breath, with his chin on the top of your head, and he smells of sherry and candle. The steps stop. There's a small dry sound: Auberon Usher's dusting Napoleon. {~It takes him four minutes.|"There we are," he tells it.} Neither of you would have minded five.
+* Stay where you are, and clap. "It's a *wonderful* piece." [leverage+8, thrill+6]
+    !show usher calm
+    usher: Isn't it? (He's looking from one to the other.) You've got a good eye. Do take care of it. (He breathes on the glass, and wipes away your nose.)
+* Out of the window, down the ivy, all three floors. [thrill+9, reputation-2]
+    Murdo recites on the way down. It helps him with heights. You're both hanging on a drainpipe in the New Town, in evening dress, and he's giving you the third murderer.
+!buzz
+~ murdo
+< What do we do now?
+> You're the president.
+< I was hoping you'd forgotten that.
+-> c6_start
+
+== 6 | Any Other Business | cellar | murdo calm
+
+:: c6_start @chair
+!bg alley
+!show effie calm
+On St Andrew's Night it isn't raining. It's only thinking about it. There's a light on in the booth.
+{if ef>=2}
+effie: There she is. (She's got your umbrella on her hook.) You never came back for it. I thought, I'll hold on to that. It's not every day.
+{else}
+effie: It'll be a long one tonight. (She doesn't look up from her wool.) It was always a long one, on St Andrew's.
+{/if}
+*Always*, she says. You'd nearly gone past.
+? You've got the chain round your neck. They're all down there already.
+* "Were you ever a member?" [leverage+6, ef+1]
+    The needles stop. "What makes you think that, hen?" says Effie. But she's got hold of her key.
+* "Would you like to come down? It's dry on the chairs." [reputation+8, ef+1]
+    She looks at you over the top of her glasses. She rolls up her knitting, very small, as if she were packing for a journey. "I'll think about it," she says.
+* Give her the cheese that Murdo didn't take to dinner. [thrill+4, ef+1]
+    effie: What's that for? "For keeping the key," you say. She smells it. She puts it next to the lamp, where she can see it.
+* Go down. It's five to eight. [leverage+3]
+    Forty steps. You know them by now, even in the dark.
+!bg cellar
+!hide effie
+!show murdo worried, usher smile
+Eleven people, eleven haggises. Usher's sitting next to your empty chair. There's a leather case beside him, as big as a paving stone, and next to it there's a small one, and that one's full.
+usher: Any other business? {his_name ? (He's had the wall repainted. It took three coats.) | (He's drying his fingers.)} No? Then I think we can come to the *settlement*.
+They're all looking at their plates. {vice ? There's a chair next to Murdo's with a sign on it. *VICE*. Somebody's drawn horns on it. | Somebody's pulled out a chair for you, next to Murdo's.} He's standing there with his bell. He's looking at you, like a man on a very high board.
+? You've got one page in your head, and it begins with *I made*.
+* "Yes. One item. The Vice-President would like to talk about laundry." [leverage+10, thrill+6] -> c6_madam
+    It's lovely, how slowly it gets to him. It starts at his ears.
+* "I dare you, Murdo," you say softly. "Draw a card." [thrill+9, mu+1] -> c6_umbrellas
+    He's never done one. He's always held the lid. He puts down the bell, and it doesn't make a sound.
+* {if ef>=2 and gap} "Wait. There's a card left over. From 1985." [reputation+6] -> x_late_gun
+    It just comes out of your mouth. There's that stump of a page, and a woman who said *always*. Everybody turns round. Because behind you, on the stairs, there are steps, small ones, one at a time.
+* "How much would you give for the bell?" [thrill+5, leverage+4] -> c6_umbrellas
+    usher: For the *bell*? (He laughs.) You see it out of the corner of your eye: Murdo's quietly closing the lid of the big case. There's a skull in it.
+
+:: c6_madam @chair
+"Six shirts," you say. "One waistcoat, the green one."
+It's very quiet. Only the two of you know what you're talking about. The others think it's a card.
+!show usher shocked
+usher: I don't believe I... (He takes a sip of water. It goes everywhere.)
+"It's such a pity," you say, "that there's only one tea bag of it in the world. Four museums. Can you *imagine*?" You've got the first page of the ballpoint years between two fingers, and you're fanning yourself with it.
+? He's worked out what it costs. He's a collector. He always knows what a thing costs.
+* "We thought: the rent. For life. And new candles." [leverage+9]
+    usher: The rent. (He's got a pen out already. For the first time in thirty years, it's him that's signing.)
+* "And eleven copies, eleven negatives, on this plate. I'm hungry." [reputation+8, leverage+6]
+    He puts them down one after another, between the turnips. The quiet man eats his at once.
+* "And you'll draw a card. Tonight. Like everybody." [thrill+9, reputation+5]
+    There's a howl from the barrels. He draws it with two fingers. He reads it. He goes red, and then white, and then he looks up, and he's got a completely different face. "*The fountain?*" he says. "In *November?*"
+He comes back at half past eleven, dripping, without a scarf. He's got red cheeks.
+murdo: He'll be here every Tuesday now, God help us. (You're sitting next to each other on the table, you've got the chain, he's got the bell.) Do you know what you've done? You've blackmailed a man into being *happy*.
+{if mu>=5}
+"It's a harmless vice," you say. He's put his hand down next to yours, on the wood, and it stays there. {~The skull's looking the other way.|You've turned the skull to the wall.}
+{else}
+"It's in the statutes," you say. "I've just put it in."
+{/if}
+There's a box of envelopes on your knees, cream-coloured, very thick. You've been carrying one of them about with you since this morning. There's a girl at the bar in Cockburn Street who laughed so loudly today that a waiter dropped a tray. She looked about thirty, and terribly bored.
+Her coat was dry. You'll have to do something about that.
+!end madam
+
+:: c6_umbrellas @chair
+Murdo puts his hand into the hatbox. It takes him for ever. There's a crackling in there, like mice.
+murdo: It says... (He holds it up to the candle. He's lost his voice, the big one. It's quite an ordinary one, underneath.) "*Give it back.*"
+{asked_lorn ? It's Baird's writing. You both know that by now. He's sitting on his barrel, and studying his boots. | You look at Greer. You look at the man on the barrel, who's studying his boots.}
+? Nobody's owning up to it. Murdo's still holding it to the candle.
+* "Well? You've drawn it." [thrill+7, mu+1]
+    murdo: So I have. (He starts to laugh.) Oh dear. So I *have*.
+* Start blowing out the candles. One after another. [leverage+6, thrill+7]
+    At the fourth Usher gets to his feet. At the ninth he's shouting. It's very hard to find a paving stone in the dark, when everybody's helping you.
+* Take his hand. "I'll carry the umbrellas." [reputation+5, mu+2]
+    It's a big, warm hand. It's stopped shaking.
+You run. Up the forty steps, with the hatbox, with the Book between you in a tablecloth, and behind you there's the most wonderful noise. Eleven people in wellington boots are blocking a staircase. "*After you!*" "No, after *you!*" "Do mind the *cow!*"
+!bg train
+!sound train
+The night train goes at ten to twelve. You've got a compartment, a hatbox, and thirty-four umbrellas.
+~ greer
+< He is still trying to get past the surgeon.
+< Somebody has eaten his copies. I couldn't say who.
+< I have moved that the President be impeached. It was carried by eleven votes. They are all in tears.
+> Tell them it's in the post.
+You tear them out, one by one, all the way to Inverness. Every page goes into its own envelope. *With the thanks of the Society. This belongs to you.* He's licking the stamps. He's got ink on his nose.
+? There's one left over at the end. It's yours.
+* Give it to him. "Now you've got something on me." [thrill+9, mu+1]
+    He reads it, by the light of the reading lamp. He folds it up. He puts it into his breast pocket, and buttons it. "I'll think of a price," says Murdo.
+* Make a hat out of it, for the skull. [thrill+6]
+    It suits it. It looks out of the window all night.
+* Open the window. [reputation+5]
+    It's gone at once. Somewhere north of Perth there's a sheep now that knows everything about you. You hope that somebody's shut the gate.
+There's a small station with one lamp. The rain's coming from the side. Eleven people are standing there on the platform, strangers, wet through, waiting for a bus that's been cancelled. They look as if nobody had asked them for anything in years.
+Murdo looks at the umbrellas. He looks at the hatbox. He looks at you.
+murdo: It would be such a *bad* idea.
+!end umbrellas
+
+:: x_late_gun @chair
+!show effie calm, murdo shocked
+!hide usher
+It takes her a while. Forty steps, at seventy. Nobody speaks. She's got your umbrella with her, as a stick.
+She looks at the bell, at the chain, at the skull in its hat. She looks up at the motto, and the corner of her mouth twitches.
+effie: Which of you's the president?
+murdo: I'm... (It's never been so quiet down here.) I'm an actor, madam. I bought your book. There were some umbrellas.
+effie: Aye. Those were ours too. (She's taken off the bootlace. The key's got a hollow shaft, and there's something rolled up in it, thin as a cigarette.) I drew this on St Andrew's Night, in nineteen eighty-five. And then the minister came. I never got to do it. It's the last one.
+She puts it on the table in front of you. The ink's gone brown.
+*The One O'Clock Gun. One minute late.*
+There isn't anybody in this town who doesn't know what that means. There's a gun up at the Castle. Every day it goes off at one, for the ships, since 1861. The whole of Edinburgh sets its watch by it, and jumps, and says "Oh!"
+? It's never been late. There's a war memorial for people who managed less.
+* "Who fires it?" [leverage+7]
+    greer: A sergeant. Some fellow from the Army. He'd have to be... (She stops. She's turning round, very slowly.)
+* "We'd need somebody who can't be hurried." [leverage+6, thrill+5]
+    There's a chuckle from the barrels. And then it breaks off.
+* "I dare us," you say. "All of us." [thrill+9, reputation+6]
+    It's a new grammar. You can see how they like it.
+{asked_motto ? "*Courage*," somebody had said, when you'd asked about the motto. It was him, over there by the door. | They're all looking to the door.} The quiet man's standing there. Large, patient, with cotton wool in his ears. He's never told anybody what he does for a living. He'd only ever signed for a teaspoon.
+!pause
+He looks at his watch. He looks at Effie Strachan. And then he takes the cotton wool out of his left ear.
+quiet: Say that again?
+!bg rooftop
+!hide murdo
+!show effie intense
+On Monday at five to one you're all standing on the Castle wall, among the tourists, in your good clothes. There are eleven people, one actor, and one old lady with a very big key. Down there lies the whole town, grey and shining. {coat_off ? You've left your coat at home. You'd like to feel it. | It's stopped raining, it's as if somebody had taken a hand away.}
+He comes marching out in his white gloves. He's quite magnificent. He salutes. He lays his hand on the lever, and lifts up his wrist, and you can see all along Princes Street how thousands of people stop, and lift up theirs.
+One o'clock.
+Nothing.
+!heart
+? It's so quiet. You didn't know that a city could do that.
+* Look at Effie. [reputation+7]
+    She's counting with her lips. There's rain on her glasses, or something else. She's thirty, and there are twelve of them.
+* Look at the town. [thrill+8]
+    Nobody's moving. They're all standing there with their arms in the air, a bus driver, a bride, two policemen. Half a million people, and for one minute not one of them knows what time it is.
+* Shut your eyes. Listen to it. [thrill+7, reputation+4]
+    Someone's laughing, a long way off. A dog. The flags. You can hear your own watch, it's saying *late, late, late*, and nothing happens. Nothing happens at all.
+!sound thunder
+!heart off
+*BOOM.*
+It's one minute past one, and everybody in Edinburgh jumps, and says "Oh!", and it's never been so loud.
+There's a new Book. It was four pounds, at the Hospice Shop. There are no names in it. It's only got one line so far, in eleven different hands, a word each: *We were all a little late, and nobody was hurt, except a cow.* And Usher? He bid for it. But there's nothing in there that you can sell. You can't even tell who it was.
+effie: Well? (She's got the hatbox on her knees. She's shaking it.) Who's next?
+!end late_gun

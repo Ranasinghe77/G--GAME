@@ -1,0 +1,225 @@
+== 4 | The Door in the Wall | cellar | lorn smirk
+
+:: b4_start @rat
+!hide lorn
+!sound door
+The stone swings back, and it's a door. It's been painted by somebody who knew his job, moss and all. You go through, and it shuts behind you with a sigh, and then there's nothing any more. It's as dark as the inside of a boot.
+"Don't touch anything," says Lorn's voice.
+? You keep perfectly still.
+* "I'm not touching anything." [thrill+6, lo+1]
+    "Then that's me," he says, after a while.
+* "What am I touching?" [thrill+7, lo+1]
+    "That's my collar," says the voice. "That's my ear. That's... (It clears its throat.) That's a very old wall."
+* "Haven't you got a light?" [leverage+3]
+    "I've got three matches." You can hear that he's grinning. "I was saving them for something."
+"Three matches," says Lorn. "Here's a dare for you. One question each time. As long as it's burning, you've got to tell the truth. When it's out, we can both lie again."
+-> b4_match
+
+:: b4_match @rat
+There's a scrape, and there he is, all at once, much closer than you'd thought. He's got gold in his eyelashes, and a cobweb in his hair.
+!show lorn soft
+lorn: Mine first. {gave_kiss ? That kiss in the doorway. Was that for the points? | {took_kiss ? When I had your wrist. Your heart was going like a drum. Was that the running? | What are you *really* doing down here?}}
+? The flame's halfway down already.
+* "I wanted to find out how far I'd go." [thrill+8, lo+1]
+    He forgets to blow it out. It's him that says "Ow."
+* "I took somebody else's place. I'm still waiting for her to come and fetch it." [reputation+6, lo+1]
+    lorn: Miss Colquhoun? (He looks as if it hurt him to say it.) She'll not come. Remind me to... (It goes out.)
+* "I don't know, and it's never bothered me less." [thrill+6]
+    You can still see him laughing when it's gone out. It takes a while to fade.
+The second one's yours. It hisses. It's damp.
+? One question. You can feel his breath on your fingers.
+* "Who sends the envelopes?" [leverage+7]
+    lorn: I thought it was Murdo. Then I saw his face tonight. (He frowns into the flame.) Did you ever see a man get blackmailed with his *own* stamp?
+* "Who put that invitation in the coat?" [leverage+8, knows_lorn, lo+1]
+    lorn: Me. {saw_back ? You saw my back, going out. I thought you'd shout. | It was me. I'd carried it about in my shirt all evening.} (He says it very fast, as if it could still go out.) I'd seen you on Sunday. On the Mound, in that storm. You'd climbed up on a statue to give it your umbrella. I thought, *there's* somebody. There isn't any Miss Colquhoun. That's the name of my dentist.
+* "What are you frightened of?" [reputation+5, lo+2]
+    lorn: Finding it. (It's quite a small voice.) There's a room. I've been looking for it for two years. If I find it, I'll have to know what he did.
+{if knows_lorn}
+And then he remembers something, and he starts laughing, in the dark. "You should have seen Murdo's *face*," he says. "He'd no idea where your card came from. I'd put it in his hatbox myself."
+{/if}
+There's one left. He gives it to you. "Not here," he says. "There's a step."
+-> b4_room
+
+:: b4_room @rat
+You feel your way along the wall behind him, with two fingers in the back of his belt. It goes down, and round, and down. Then there's no wall any more. The air's different. It smells of candles and old oranges.
+!bg dining-room
+You strike the last match.
+It's a table. It's a long one, it's laid for twelve, and nobody has cleared it. There are the glasses, with a brown ring in them. There are the napkins, thrown down. There's a haggis, or something that was one, once. The dust's lying on everything like snow, and there isn't one footprint in it.
+Eleven chairs have been pushed back. The twelfth's lying on the floor.
+On the wall there's a calendar. *30 November 1985.*
+lorn: They never left the building. (He's whispering.) They just got up.
+!sound glass
+{gap ? *1983. 1984. 1985.* That's where the ink had stopped. | And you think of the woman in the booth, with her key. *Since nineteen eighty-five.*}
+? The match is burning down to your fingers. There are candles on the table, they've been waiting for forty years.
+* Light one. [thrill+6]
+    It crackles and spits, and then it burns quite calmly, as if it had only been put out for a moment.
+* Pick up the chair. [reputation+7, ef+1]
+    It's got a name cut into the back. *MORAG.* You stand it upright, and dust it off with your sleeve, and it's as if somebody in the room had breathed out.
+* Look for the hatbox. [leverage+7]
+    It's there, on the sideboard, with a lid like a cake. It's quite empty, except for a smell of lavender. The last card's been drawn.
+lorn: So it was real. (He's put his hand on the back of the chair at the head.) *HECTOR BAIRD.* That's my grandfather. He never set foot in the old town again, he'd go round by Leith. I used to think it was his *knees*. (He looks at you across the candle, and he isn't grinning.) That circus out there. Murdo with his bell. It's as fake as my teeth. I've known since the first night. I was at the last president's funeral, {name}, I carried him.
+? And he'd come back every single Tuesday.
+* "Why didn't you say anything?" [reputation+4, lo+1]
+    lorn: Because it was the best fake that I'd ever been in. (He shrugs, with one shoulder.) They were so *happy*. The surgeon wore his boots to bed.
+* {both_lost ? "We've lost together already. Dare me something real." | "Then dare me something real."} [thrill+10, lo+2]
+    He thinks about it. He comes round the table. He stops in front of you, so close that the candle leans over. "Stay," says Lorn Baird, "until that's burnt down." It's a very thick candle.
+* Sit down on Morag's chair. "Then let's be members." [thrill+7, reputation+4]
+    He sits down on his grandfather's. There are eleven metres of dust between you, and he lifts one of those brown glasses to you, and he's got tears in his eyes.
+And then there's a key in a lock.
+-> b5_start
+
+== 5 | The Last Supper | dining-room | effie cold, lorn worried
+
+:: b5_start @rat
+There's a second door, a proper one, and she's standing in it, with the key in one hand and her knitting in the other.
+effie: That's Hector's chair.
+Lorn jumps up as if it had bitten him.
+{if ef>=2}
+effie: And that's the lassie with the umbrella. (She's looking at you for quite a while. She's still got it with her.) I might have known. It's always the kind ones who come through walls.
+{else}
+effie: And you're the one from the window. (She's looking at you through those thick glasses.) I had thirty folk that night who wanted their money back, after you. They said that *my* ghosts were rubbish.
+{/if}
+? She hasn't been in here for forty years. You can see that from the way she's holding on to the door.
+* "Who were they, Effie?" [reputation+5, ef+1]
+    effie: Friends of mine. (She says it as if it was the name of a street that's been pulled down.)
+* Pull out a chair for her. [reputation+7, ef+1]
+    She finds it herself. It's the third on the left. She strokes the dust off it with her knitting, and sits down, and for a moment she's thirty.
+* "What was on the page that somebody cut out?" [leverage+8, asked_page]
+    The needles stop. "You've got good eyes," says Effie.
+She tells it to her wool. Morag Innes was the minister's wife. In that last summer she'd danced on the roof of the kirk, at four in the morning, in her nightgown and her husband's hat. She'd signed for it, like everybody. And on St Andrew's Night, between the haggis and the oranges, the minister had stood in that doorway. He'd had the page in his hand.
+effie: One of us had sold it to him. {asked_page ? That's your page, hen. I cut out the stump myself. | (Click, go the needles.)} He never said who. She took her coat. And then we were eleven, and we looked at each other. And nobody could *stand* it. So we got up.
+-> b5_hector
+
+:: b5_hector @rat
+Lorn's gone very quiet. He's standing behind his grandfather's chair, and holding on to it.
+lorn: It was him. (He's taken something out of his wallet. It's been folded so often that it's coming apart.) It was in his Bible. I've had it for two years. "*I thought that if he knew, he'd let her go. I thought that she'd come to me. God forgive me, I took no money for it.*"
+You can hear the candle.
+? The old woman's hand is lying on the table, in all that dust. She's been sitting for forty years with eleven names, turning them over.
+* Put your hand on hers. Say nothing. [reputation+8, ef+1]
+    It's all bones. It turns round, and holds yours, much harder than you'd expected.
+* "He'd have had to carry that all the way round by Leith." [reputation+6, lo+1]
+    effie: Aye. (It takes her a long time.) Every day. In the rain. The *stupid* man.
+* "Then it's just the same now. Somebody's selling pages. Up there, on the other side of that wall." [leverage+8, told_effie]
+    Her head comes up. You tell her about the envelopes. You can watch forty years fall off her like dust.
+{if not told_effie}
+You tell her about the other side of the wall. The bell, the Book, the envelopes. Her head comes up, bit by bit.
+{/if}
+effie: Eleven, you say. All with their names in it. (She's rolled up her knitting.) And that long drink of water with the letter opener, he's the one who'll be buying. I've seen him. He always steps over my threshold with the right foot first. He's got salt in his pocket.
+lorn: He's *what*?
+effie: He's *superstitious*, son. (And now she smiles, and you understand at once what she must have been like, on a roof.) Do you know, hen, what I do for a living?
+-> b5_gown
+
+:: b5_gown @rat
+!bg dressing-room
+She's got three hundred ghosts in a wardrobe in the Canongate. You're to be Lady Grizel Hay, who founded the Society in 1791, for a bet, and had three husbands and buried four. It's a real gown. It's the colour of moonlight, it's cut to *here*, and there's a hole in it that she says is from a duel.
+effie: You'll need to practise. Nobody's a ghost straight off. (She's powdering your shoulders, with a brush like a horse's tail.) From the Castle down to the Tron. Don't look at anybody. I dare you.
+It's nine in the evening. It's stopped raining, for once. The whole of the High Street's full of people.
+? {coat_off ? You took off your coat for thirty of them, on Tuesday. This is about six hundred. | You've done thirty. This is about six hundred.}
+* Walk. Barefoot. Very slowly, down the middle. [thrill+10, exposure+8]
+    It gets quiet in front of you, and stays quiet behind you. It's like drawing a finger over a piano. A tram conductor takes off his cap.
+* Walk, and stop in front of a man with a camera. Look at him until he lowers it. [thrill+8, leverage+5]
+    He lowers it. He'll swear afterwards that he could see the lamp post through you.
+* Walk, and carry your head very high, and hum. [thrill+7, reputation+5]
+    It's something that Effie's taught you. An old man outside the Tron goes grey. "My mother used to sing that," he says.
+At the bottom Lorn's standing in a doorway, in a frock coat, with a wound. He's supposed to be your third husband. He's forgotten his line.
+? "You were supposed to say *boo*," you tell him.
+* Leave some of the powder on his cheek. [thrill+9, lo+2]
+    It's quite a clear print. He refuses to wash it off, for three days.
+* "How was I? As a widow?" [thrill+6, lo+1]
+    lorn: I'd have died for you again. {lo>=6 ? (He isn't grinning at all.) | (He clears his throat.)} That was the line, by the way. I've just remembered it.
+* Lean on him. Your feet are like ice. [reputation+4, lo+2]
+    He carries you up the Canongate, on his back. You've never seen six hundred people make way for a ghost with cold feet.
+!buzz
+~ notices
+< ST ANDREW'S NIGHT. EIGHT O'CLOCK.
+< Haggis. Speeches. Settlement of accounts.
+< The Society thanks you in advance for your silence.
+~ dougal
+< Is it true that there's a ghost on the High Street
+< My sister filmed it
+< She says it looked like somebody who hasn't signed anything
+> Come on Saturday. Sit with your back to the wall.
+-> b6_start
+
+== 6 | The Founders Come to Dinner | cellar | lorn intense, effie smile
+
+:: b6_start @rat
+You're standing behind the painted stone, all three of you, in the dark, and you can hear them eating.
+There's a gap, as wide as a thumb. There's Murdo with his chain. There's Greer, sitting as straight as a candle. {counted ? There are the nine who had been trembling. | There are eleven people who look at each other's hands.} And there's the man with the scarf, with a grey folder beside his plate, and he's running his thumb along the edge of the Book, just once, as if it was a cat.
+usher: To absent friends. (He raises his glass.) And to all your *lovely* handwriting.
+"There's somebody walking over his grave," whispers Effie. "Let's go and tread on it."
+? It smells of powder, and of Lorn. You can feel both their hands.
+* First the humming. Just the humming. [thrill+8, leverage+4]
+    It goes through the wall like damp. A fork stops. "Is that the *pipes*?" asks someone.
+* First you knock. Three times, from the inside. [thrill+7, leverage+5]
+    "That's a wall," says the surgeon. His voice has gone up. "There's nothing behind that. That's only a *wall*."
+* Blow. All three of you, through the gap. [thrill+9]
+    Seven candles go out. That's a lot of candles, for a draught.
+And then you put your hand on the stone.
+-> b6_wall
+
+:: b6_wall @rat
+!show usher shocked, murdo shocked
+!heart
+!sound thunder
+It swings back. You don't look at anybody.
+You walk along the whole length of that table, in moonlight silk, barefoot, through two inches of water, and it doesn't make a sound. You can hear eleven people not breathing. Behind you there's a man with a wound, and a small old woman in black with a key.
+Murdo's holding on to his bell. He looks at you. He knows perfectly well who you are. And you can see it come up in him, slowly, from his boots: it's *joy*. He's never had such an entrance in his life. He gets down on one knee, in the wet.
+murdo: *Lady Grizel*. (It's hoarse. It's magnificent.) We didn't expect you until midnight.
+Usher hasn't moved. All that blood that he'd had in his face, he hasn't got it any more. There's salt running out of his fist, onto the tablecloth.
+? You're standing opposite him. You've got him for as long as he believes it.
+* "You've got something of ours, sir. Read us the *first* page." [leverage+10, thrill+7] -> b6_page
+    {asked_first ? He'd known on Thursday that you'd ask that again. | He opens his mouth. It's a dry little click.}
+* Say nothing. Hold out your hand for the folder. [thrill+9, leverage+7] -> b6_page
+    You just hold it there, white, with the palm up. It drips.
+* Turn to the others. "There's a chair at my table for each of you. Bring the Book." [reputation+9] -> b6_room
+    You turn round, and you go back, into the wall. You don't look to see whether they're coming.
+* Take Lorn's hand, and take off the wig. "It's only us." [reputation+7, lo+1] -> b6_room
+    There's a sound like a tyre. Eleven people start breathing. "But there's something that you ought to *see*," you say.
+
+:: b6_page @rat
+!show usher worried
+He reads it. He really does. He's opened the Book at the ribbon, {drew ? past a little window with a figure in it, | past two hundred years of people who weren't afraid,} and leafed back to where the ballpoint starts, and you've never heard a voice get so thin.
+usher: "*I made the Bonaparte myself. It took one afternoon, and a tea bag. It's the centrepiece of my collection. Four museums have borrowed it.*" (He swallows.) "*I've wanted to tell somebody for twenty years.* Signed... signed, *Auberon Usher.*"
+Nobody laughs. It's quite the most terrible thing that anybody at this table has ever done.
+greer: So that's why you wanted *all* of it. (She's taken off her glasses. She's the only one who's looking at your feet, and she's seen the hem of your jeans.) You weren't buying our secrets. You were buying back your own.
+? The folder's lying there, with eleven tabs in it. He's pushed it away from him, with two fingers.
+* "Eat them," you say, in Lady Grizel's voice. [thrill+8]
+    He gets as far as the first corner. Then Murdo takes pity on him, and holds out a candle.
+* Hand them round. Everybody gets his own. [reputation+8]
+    It's like a school prize-giving. They come up one after the other, in their wellingtons, and curtsey.
+* Give them to Effie. [reputation+6, ef+1]
+    She doesn't look at any of them. She drops them into the soup, one by one. "There you go, Morag," she says.
+He's left without his umbrella. He took the first page with him. The next week the Bonaparte's been withdrawn from the exhibition, *for conservation*.
+And there's a thing that bothers you. You talk about it, later on, on the forty steps, with your feet in Lorn's lap. There were three of you, behind that wall. You, and Lorn, and Effie. So who'd been *humming*, after you'd stopped?
+"That'll have been the damp," says Effie, and she's got her hand round her key.
+!end founders
+
+:: b6_room @rat
+!bg dining-room
+!hide usher, murdo
+!show lorn soft, effie soft
+They come through the wall one after another, with their candles, with their boots, and then they stand still, and nobody says a word.
+There's the table. There are the glasses. There's the snow.
+effie: That's what it looks like. (She's sitting on the third chair on the left.) When somebody's sold one page. Have a good look at it. It took forty years, and it hasn't finished yet.
+You can hear it drip. Somebody takes off his paper hat. And then Greer Abernethy goes up to the Book, and she takes hold of her own page, near the top, and she looks at Usher's folder, and says, quite calmly, "Everyone in this room, please. *Now*. On three."
+It's a sound like a flock of birds going up. They put them into that cold black fireplace. It's Usher who's got no matches.
+? There's a stub of candle. They're all looking at you.
+* Give it to Lorn. It was his grandfather. [reputation+6, lo+2]
+    He holds the old letter into the flame first, the one from the Bible. Then he lights the rest with it.
+* Give it to Effie. [reputation+7, ef+1]
+    effie: Mind your eyebrows. (She's got a match behind her ear. She's had it there since 1985.)
+* Light it yourself, and hold up your skirts. [thrill+8]
+    That gown's two hundred years old. It would have gone up like a haystack. Lady Grizel would have liked that.
+It draws. After forty years it draws at the first go. They clear the table, all of them, up to their elbows in the dust, and Murdo finds an apron.
+And when they've gone, there's one candle left. It's the very thick one.
+{knows_lorn ? "You put my name in a hatbox," you say. | "There's still a dare," you say. "From the third match."}
+? He's sitting on the edge of the table. He's got soot on his nose.
+* "I dare you to clear up the last two glasses with me." [thrill+8, lo+1]
+    lorn: That'll take us all night. (He's put one of them behind his back.)
+* Turn Hector's chair round, and sit down on his knees. [thrill+10, lo+1]
+    You can hear it creak. It's held out for two hundred years. It'll manage.
+* Hold out your hand to him. "It's burnt down. You can go home now." [thrill+7, lo+1]
+    He looks at it. He leans over, and he blows it out. "It hasn't," says his voice. "I can still see you."
+Later on it says in the guidebooks that there's a vault under the High Street with a fire in it, and that on some Tuesdays you can hear two people laughing. There's a painted stone. Hardly anybody ever pushes it.
+!end nether

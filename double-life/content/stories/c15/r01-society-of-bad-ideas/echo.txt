@@ -1,0 +1,74 @@
+:: hook
+It's the wrong coat. You only notice it on the stairs outside the pub, because yours has never had a lining like that, and because it's running with water, and yours was dry.
+
+There's an envelope in the pocket. It's thick, it's got a seal on it, and there isn't one drop on it. *The Society of Bad Ideas requests the pleasure of the company of Miss I. Colquhoun. Evening dress. Stout boots.* Underneath, in pencil, somebody's written in a hurry: *Tonight. The wee door at the bottom of the close. They're running out of brave ones.*
+
+You ought to take it back in. The door's still swinging. There's a church clock somewhere, striking half past ten, and it's stopped raining, just for you.
+
+? Miss Colquhoun won't be needing it any more.
+* Go down the close. [thrill+5]
+    There's a pair of wellington boots standing at the bottom of the steps. They're your size.
+* Smell the paper first. [leverage+4]
+    It smells of wax, and tweed, and a very small lie.
+* Go back in, and look who's missing a coat. [leverage+3, exposure+2]
+    Everybody's got one. Only a man with copper hair is just going out by the other door, in his shirtsleeves, and he's whistling.
+
+:: echo_murdo {if end=madam or end=umbrellas or end=not_proven or end=late_gun}
+~ murdo
+< {end=umbrellas ? Eleven new ones. In Thurso. One of them has already sung to a lighthouse | The Society regrets your absence. That's not a form letter. I'm sitting on the table}
+< {end=madam ? Auberon wants to know if he may do the fountain again. I said once a month | I've bought a better bell. Six pounds. I feel like a king}
+* > Have you drawn one yourself yet? [thrill+5]
+    < Three!
+    < I had to be fetched down from the third
+* > I need a man who can look convincing for ten minutes. [leverage+6]
+    < My dear girl. I've been preparing for that role all my life
+* > How's the skull? [thrill+3, reputation+3]
+    < Asks after you. It's lost its jaw again. I think it was laughing
+
+:: echo_greer {if end=not_proven or end=page_eleven or end=signed or end=madam}
+~ greer
+< {end=signed ? I saw the photograph. Everybody has. You should have asked us. I would have stood up | I had a man in front of me today who had blackmailed his dentist. I gave him four years. It was not an umbrella}
+< {end=page_eleven ? I still count them. Every first of the month | I took off my shoes under the bench. Nobody knows. Except you, now}
+* > {end=signed ? Would you still? | Were your feet cold?} [reputation+4]
+    < {end=signed ? I'm putting on my wig | Freezing. It was heavenly}
+* > Somebody's holding a piece of paper over my head again. [leverage+7]
+    < Do not sign it. Do not pay it. Do not be funny
+    < Send me a copy
+* > I dare you to do it in open court. [thrill+6]
+    < {name}. I am a judge
+    < Which shoe first
+
+:: echo_lorn {if end=nether or end=founders or end=late_gun or end=not_proven or end=umbrellas}
+~ lorn
+< {end=nether ? the candle's nearly done. i've bought another one. it's thicker | i found another door}
+< there's a step
+* > {end=nether ? How thick? | Where does it go?} [thrill+6]
+    < {end=nether ? i had to carry it home on my shoulder | that's three matches' worth of question}
+* > Did you put something in my coat again? [leverage+5]
+    < no
+    < have you looked in the other pocket
+* > I met somebody who'd never been daft in her life. [reputation+4]
+    < send me her size in wellingtons
+
+:: echo_effie {if end=founders or end=nether or end=late_gun}
+~ effie
+< This is Euphemia Strachan. The laddie has put a telephone in my booth.
+< {end=late_gun ? The sergeant says that he would do it again. I said once is a joke, and twice is a habit. | They clear the table now, every Tuesday. I do the oranges.}
+* > Do you still have my umbrella? [reputation+4]
+    < I do. It has been to the Castle and it has been through a wall. You can have it back when I am finished with it.
+* > What did you do with the key? [leverage+4]
+    < It is round my neck. Some things you do not leave lying about.
+* > I'm scared of something, Effie. [thrill+4, leverage+3]
+    < Good. Then it is worth doing.
+    < Put on stout boots.
+
+:: echo_usher {if end=signed or end=page_eleven or end=madam}
+~ usher
+< {end=madam ? I have joined a swimming club. I hold you responsible. | I have hung you between a tenor and a poisoner. You have a lovely light.}
+< {end=madam ? Would you do me the kindness of never mentioning tea. | One does so miss the next page, however. You were just getting interesting.}
+* > {end=madam ? Six shirts, Auberon. | How's Napoleon?} [leverage+7]
+    < {end=madam ? I am turning off my telephone. | He sends his regards. (Why do you ask about him?)}
+* > I'm learning to write illegibly. [thrill+5]
+    < Please don't joke about such things.
+* > Somebody ought to dare you to do something. [thrill+4, reputation+3]
+    < {end=madam ? They do. Every Tuesday. I believe that it is good for my chest. | Nobody ever has, you know. They only ever ask what it costs.}

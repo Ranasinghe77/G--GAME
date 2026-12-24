@@ -1,0 +1,353 @@
+== 1 | Somebody Else's Invitation | cellar | murdo smile
+
+:: c1_start
+The card has got your name on it.
+It isn't the name on the invitation. That one belongs to a Miss I. Colquhoun, and you've been her for eleven minutes, and you'd thought that you were doing it rather well. The man with the bell holds the card a bit closer to his candle, and reads it out again, for the people at the back.
+murdo: *{name}.* (He looks up.) Do we have a {name}?
+Eleven people are standing in a vault under the High Street, in evening dress and wellington boots. Everyone's got a candle. The water comes up to the second eyelet. There's a skull on the table, and it's wearing a paper hat.
+Nobody says anything. Something drips.
+? You haven't told anyone what your name is.
+* "Never heard of her. I'm Miss Colquhoun." [leverage+4, colq]
+    murdo: Of course you are. (He puts the card down in front of you, very gently.) Then perhaps you'd be so kind as to pass this on, if you should run into her.
+* "That's me." Step forward. The water's cold. [thrill+6, reputation+4, own_name]
+    Eleven candles turn round. Somebody says "Oh, *good*," and it sounds as if it had been a long winter.
+* Say nothing. Look for the one who isn't surprised. [leverage+6, looked]
+    They're all staring at each other. Only two of them are looking at you: a tall woman with copper hair, in a dinner jacket, as if you were a witness. And a man right at the back who's leaning on a wall, and grinning at his boots.
+* Turn round and walk. [exposure+3]
+    There were stairs here. There's a man on them now, a large quiet one, with cotton wool in his ears. He shows you his watch, and shakes his head. It's too early.
+-> c1_back
+
+:: c1_back
+This is how it happened. There was a pub in Cockburn Street, and a hook with too many coats on it. Yours had fallen down. When you picked it up, there was another one lying on top of it, a man's, black, streaming with rain, and out of its pocket there stuck an envelope with a seal.
+You only wanted to put it back in. It said, *The Society of Bad Ideas requests the pleasure.*
+!clue dry
+You remember the paper between your fingers. It was heavy, cream-coloured, and dry as a biscuit. The coat was leaving a puddle.
+? It said, *Evening dress. Stout boots. Bring nothing that you'd miss.*
+* You'd already put it in your own pocket before you'd finished reading. [thrill+5]
+    You've never in your life requested a pleasure so quickly.
+* You'd looked round first. Someone had just gone out. [leverage+5, saw_back]
+    There'd been the door, still swinging. The back of a dinner jacket. In a pub, on a Tuesday.
+* You'd thought: whoever this is, she'll be sorry. [reputation+4]
+    You've had a bit of a bad conscience ever since, about Miss Colquhoun. You picture her with a hat.
+murdo: Ladies and gentlemen. We're a guest short, and a {name} long. The Society has known worse sums. (He's got a good voice, warm, with some gravel at the bottom of it. He rings his bell.) The rules!
+-> c1_rules
+
+:: c1_rules
+There are three rules. They say them all together, and their breath makes a cloud.
+*Draw a card. Do the deed. Sign the book.*
+murdo: Since seventeen hundred and ninety-one. We've had two bishops and a hangman. We've never had anybody who came in on somebody else's ticket. (He's walking round you with the candle. He smells of wax and very old tweed.) I find that I don't mind.
+He has a short grey beard, and he wears a chain, like a mayor. Over the door behind him there's something carved into the stone. *CLAUDE PORTAM POST TE.* When he raises his hand to it, everybody nods.
+!clue motto
+? "What does it mean?" you could ask. Or something more useful.
+* "What happens if I don't do the card?" [leverage+4]
+    murdo: Then you go home. (He lets that sink in.) It's the worst thing that we can do to anybody.
+* "What does it say up there?" [leverage+5, asked_motto]
+    There's a silence. They're all looking at the ceiling. "*Courage*," says somebody. "*Friendship*," says somebody else. murdo's smile gets a tiny bit wider.
+* "Has anyone ever been hurt?" [reputation+4]
+    murdo: In two centuries? A cow.
+* "Who wrote that card?" [leverage+5, asked_card]
+    murdo: The hatbox writes the cards, my dear. We only hold the lid. (But he takes a look at the lid.)
+He turns the card over. There's more on the back.
+murdo: *{name} will be seen at a window that is not her own. She will be applauded.* (He blows out his candle.) *Before midnight.*
+It's ten past eleven.
+-> c1_boots
+
+:: c1_boots
+They let you go up first. It's a custom, the last one in is the first one out. On the stairs there's a squeeze, eleven dinner jackets and forty spiral steps, and somebody puts his mouth quite close to your ear.
+!show lorn smirk
+lorn: You could still say that you've got a train.
+It's the one who was grinning at his boots. Copper hair, a leather jacket over his dress shirt, and he's got no candle.
+? He seems to know where the steps are.
+* "Do I look as if I had a train?" [thrill+6, lo+1]
+    lorn: You look as if you'd *missed* one. On purpose.
+* "Which window would you take?" [leverage+4, lo+1]
+    lorn: One where somebody's at home. The empty ones are for beginners.
+* "Are you daring me, or warning me?" [thrill+5, lo+1]
+    lorn: I've never been able to tell the difference. It's why I'm in the club.
+* Tread on his foot. [reputation+3, thrill+3]
+    He laughs so much that he has to hold on to the rope. It goes round and round, all the way down.
+-> c1_effie
+
+:: c1_effie
+!bg alley
+!hide lorn
+!sound rain
+Up here it's raining the way that it does in this town, from the side. The close is as narrow as a corridor, and at the top of it there's a booth, with a lamp in it and a striped blind. *GHOSTS, 9 & 11 PM. NO REFUNDS.*
+!show effie calm
+There's a woman sitting in there. She must be seventy, with a white bob and thick glasses, and she's knitting something without looking at it. There's a big black key hanging round her neck on a bootlace.
+effie: You're wet to the knee, hen. Where've you been?
+? "Down there," you say. You point at the little door.
+* "At a sort of a club." [reputation+3, ef+1]
+    She stops knitting.
+* "Would you like my umbrella? I'm going to be standing at a window." [reputation+6, ef+2]
+    She takes it. She looks at it from all sides, as if nobody had ever given her an umbrella before. "Are you, now," she says.
+* "I can't say. It's a secret." [leverage+3, ef+1]
+    effie: Och, they always were.
+effie: That's my vault, the one with the wee door. It's for my eleven o'clock tour. (She takes hold of the key on its lace, and holds it up to the lamp.) And that's the only key there is. I've had it since nineteen eighty-five. It's been locked all night.
+!clue key
+You look round. There's nobody behind you. There were eleven people on those stairs, in wellington boots, and the close is as empty as a sleeve.
+effie: Mind how you go.
+-> c2_start
+
+== 2 | A Window That Is Not Her Own | street | lorn smile
+
+:: c2_start
+It's twenty past eleven, and you're standing on the High Street in an evening dress and somebody's wellingtons, looking for a window.
+There are four hundred. They go up and up, six floors, eight, ten, all black and wet, and every one of them belongs to someone who's asleep. Your phone buzzes against your ribs.
+!buzz
+~ notices
+< THE SOCIETY OF BAD IDEAS. NOTICES.
+< Miss Colquhoun, or whoever you are, has 38 minutes.
+< The Society regrets the damp.
+You've never given anyone your number. {~You read it twice.|You turn the phone over, as if there were something written on the back.}
+~ dougal
+< Is this the new one
+< Listen. Did you sign anything yet
+? It's an unknown number. The other one was too, but this one's in a hurry.
+* > Sign what? [leverage+5]
+    < Oh thank God
+    < Don't
+* > Who are you? [leverage+4]
+    < Someone who used to have a house
+* > I'm looking for a window. Can it wait? [thrill+5]
+    < A window. They always start you with a window
+    < It's never the window that costs you
+* Put it away. Thirty-seven minutes. [thrill+4]
+    It buzzes twice more against your ribs. It's got the rhythm of somebody running after a bus.
+There are three windows with a light on. You can see them all from here.
+-> c2_window
+
+:: c2_window
+There's a kiltmaker's shop, with a big bright window full of headless gentlemen in tartan. There's a first floor over a whisky shop, with a lamp, and a brass plate on the door. And right up under the roof, on the seventh, there's somebody playing the trumpet, badly.
+? A window that is not your own. You'll have to be seen in it, and applauded.
+* The kiltmaker's. There's a cleaner in there. She looks bored. [thrill+8, exposure+8, win=shop]
+    You show her the card through the glass. She reads it. She reads it again. Then she looks at the clock, and at the door, and at the headless gentlemen, and you can see that she's been waiting for something like this for eleven years.
+    She takes one of them off his stand, and gives you the place.
+* The first floor. Ring the bell with the brass plate. [thrill+6, leverage+5, win=plate]
+    "I need your window for five minutes," you tell the intercom. There's a pause. "What for?" asks a woman's voice, very cool. "Applause," you say. The door hums.
+    It's the tall one from the vault. She's still wearing the dinner jacket, and she's taken off the boots. She steps aside for you, without a word, like someone holding a door for a mistake.
+* The seventh. It'll be the worst window of all, and the best view. [thrill+9, exposure+4, win=roof]
+    There are a hundred and twelve steps. It's a very sad man with a very sad trumpet. "Applause?" he says. "In this street?" He opens the window for you himself. He wants to see this.
+-> c2_seen
+
+:: c2_seen
+!bg windows
+!heart
+And now you're standing in it.
+{win=shop ? You've got a light above you and a light below, and a stag on either side. It's like being a cake. | {win=plate ? There's a lamp behind you, and a long red curtain. The glass goes right down to your boots. She's switched off all the other lights, without being asked. | The whole street's lying down there like a wet black ribbon. You've got the sky at your neck, and one boot on the gutter.}}
+There isn't anyone. A taxi goes past. Two men with a kebab stop, look up, and discuss it.
+Then, round the corner of the close, comes the eleven o'clock ghost tour. There are thirty people in plastic capes, very cold, who've been promised something all evening and haven't seen it yet.
+You've got one minute until they're underneath.
+?8 They're all looking at the pavement. Do something.
+* Take off your coat, slowly, and let it fall. The dress has got no back. [thrill+10, exposure+8, coat_off]
+    You turn round, and look at them over your shoulder. It gets quiet, thirty plastic capes stop rustling. Somebody says, "*There* she is." Somebody else crosses himself.
+* Lift your candle up to your face, and look straight through them. [thrill+8, reputation+5]
+    You haven't got a candle, you've got a phone. It does. There's a scream. It's a beautiful one, it's got a proper top note.
+* Bow. Deeply. As if you'd just finished. [thrill+6, reputation+8]
+    They don't know what they've missed. But they're a polite nation in the rain. One begins, and then they all do.
+* Stand there and don't move. [exposure+5, thrill+4]
+    One of them looks up. Then five. You don't breathe. You can feel every one of those thirty pairs of eyes arrive, like drops. "It's a dummy," says a man. You wink.
+It breaks out all at once. They clap, they whistle, they hold up their phones. In the middle of them, under *your* umbrella or somebody's, there's a small woman with a white bob, and she's the only one who isn't clapping. She's got her hand on the key.
+!heart off
+-> c2_book
+
+:: c2_book
+!bg cellar
+!show murdo smile, greer calm
+Four minutes to midnight. {win=plate ? You've gone back down with the tall woman beside you. She didn't say a word the whole way. | You've gone back down the forty steps on your own, dripping.} The little door was open. You didn't see anybody unlock it.
+They're banging on the table with their fists. The skull's jumping.
+murdo: *Seen!* And *applauded!* (He's got tears in his eyes. He really has.) Ladies and gentlemen, the Book!
+It takes two of them to carry it. It's as big as a paving stone, with brass corners. He opens it at the ribbon, and turns back a few pages for you, so that you can see what company you're in.
+*1793. Rode a cow into the High Kirk during the second psalm.* *1846. Told the Provost.* *1921. Swam it.* And underneath each one there's a name, a date, and a place, in ink.
+? You could look at it for a week. They're all watching you do it.
+* Leaf towards the end. When did it last happen? [leverage+7, gap]
+    !clue gap
+    *1983. 1984. 1985.* And then there's the stump of a page, cut out very close to the spine. And after that it's suddenly three years ago, in a ballpoint pen.
+    murdo: We had a quiet patch. (He turns back to the ribbon.)
+* Read out the nicest one, loudly. [reputation+6, thrill+4]
+    "*1888*," you read. "*Kissed the hangman. He cried.*" There's a cheer. Someone blows his nose.
+* Look at the tall woman's face. [leverage+5, gr+1]
+    She's not looking at the cow, or the hangman. She's looking at one page near the end, at its corner, the way that you'd look at a dog that's bitten you.
+* "And they all put their real *names*?" [leverage+5]
+    murdo: What's a deed worth, if nobody's done it?
+-> c2_sign
+
+:: c2_sign
+He dips the pen for you. It's a goose quill, it's quite ridiculous.
+murdo: What you did. Where, and when. And then your name, in full. (He's put his hand flat on the page to hold it for you. It's a big, warm, slightly shaky hand.) No abbreviations. We're not a golf club.
+? The ink's running down towards the point. Eleven people are holding their breath.
+* Write it all down, and sign it: *{name}*. In full. [reputation+7, exposure+8, thrill+5, real_sign]
+    It looks fantastic. It looks as if you'd been dead for two hundred years.
+* Sign it *I. Colquhoun*, with a big loop. [leverage+8, false_sign]
+    murdo looks at the loop. There's something in his face like a man who's found a coin in an old coat. "What a lovely name," he says.
+* Draw a window, and a little figure in it. [thrill+5, reputation+4, drew]
+    greer: That's not a signature. (It's the first thing that she's said. It's a voice for large rooms.)
+    murdo: It's a confession with illustrations. I'll allow it.
+* "What's it for?" [leverage+7, reputation-2, drew]
+    murdo: It's for *afterwards*. (He's very gentle.) When you're eighty, and nobody believes you.
+    That's such a good answer that you've drawn a little window on the page before you know it.
+He blots it. Then he blots it again.
+!clue blotter
+Just for a moment, when he lifts the corner, you see something underneath the page. It's a sheet of something thin, and black, and shiny. Then the book falls shut, and it sounds like a door.
+murdo: *Welcome to the Society.* (He rings his bell.) And now, which House?
+-> c2_house
+
+:: c2_house
+!show greer smirk, lorn smile
+There are two. The Upper House sits on the dry side, on chairs. The Nether House sits on the barrels, with its feet in the water. It's been like that since 1791, he says, and there's a cup.
+greer: The Upper House does it *well*. (She holds out her hand to you, palm down, as if you were going to kiss it.) We plan. We've never been caught.
+lorn: The Nether House does it *first*. (He doesn't hold out anything. He just moves up a bit on his barrel.) We've been caught eleven times. You wouldn't believe the people you meet.
+? They're both looking at you. It isn't unpleasant.
+* Take her hand. It's ice-cold. [house=owl, gr+1, reputation+5]
+    greer: You're warm. (She sounds as though she'd found a fault in a contract.) That'll be useful.
+* Sit down on the barrel. It's narrow, for two. [house=rat, lo+1, thrill+6]
+    lorn: Mind the nail. (You can feel him laughing, all the way down his arm.)
+* "Which of you two wants me more?" [thrill+7, leverage+4, bid]
+    "Two shillings," says Lorn. "Three," says Greer, without batting an eyelid. It goes up to a pound and four pence, and a pair of gloves. They're very good gloves. They're Greer's.
+    !set house=owl
+* Toss for it. [thrill+5, house=rat]
+    It lands in the water. All of them bend down with their candles, twelve heads in a circle. It's come down on the side of the Rats.
+When you come up again, it's one in the morning. The quiet man with the cotton wool holds the door for you. He looks at his watch, and nods, as if you were a train.
+!clue cotton
+!buzz
+~ dougal
+< Tell me you didn't sign
+-> c3_start
+
+== 3 | House Against House | cellar | greer smirk, lorn smirk
+
+:: c3_start
+Two nights later it's *war*.
+That's what it says in the notices.
+~ notices
+< THURSDAY. HOUSE AGAINST HOUSE.
+< One champion each. One hour. The Grassmarket.
+< Wanted: a stranger's shoe. A stranger's secret. A stranger's kiss. All freely given.
+< Umbrellas may be left at the usual place.
+{if house=owl}
+greer: You'll be ours. (She's doing up your glove for you, button by button, and she doesn't hurry.) I've only got one piece of advice. Never ask for what you want. Ask for something worse, and let them bargain.
+lorn: And I'm theirs. (He bows from his barrel.) I dare you to let me win.
+{else}
+lorn: You'll be ours. (He's looking you over, with his head on one side, like a man in front of a shop.) I've got no advice. You didn't need any on Tuesday.
+greer: And I shall be going for the Upper House. (She takes off her glasses and puts them in her breast pocket.) I dare you to keep up.
+{/if}
+? He's holding up the bell. The others are betting. It's mostly sherry.
+* "What does the loser have to do?" [leverage+4]
+    murdo: Carry the winner home. It's in the statutes.
+* Kiss your fingers to the other side. [thrill+6]
+    There's a howl from the barrels, and a very small clearing of the throat from the chairs.
+* Ask the man in the corner if he's betting too. [leverage+6, saw_usher]
+    There's somebody sitting there with no candle and no boots, only a pair of beautiful dry shoes on a beautiful dry box. "I never play," he says. "I'm honorary."
+He rings.
+-> c3_hunt
+
+:: c3_hunt
+!bg market
+!sound rain
+!hide
+The Grassmarket on a Thursday, at ten in the evening: nine pubs, three hen parties, one bagpiper with a cold.
+The shoe's easy. The shoe's a very tall Norwegian, who's only too glad. You leave him hopping.
+? A secret, freely given. There's a man sitting alone under the gas lamp, in a bow tie that he's tied himself.
+* "I dare you to tell me something that you've never told anybody." [thrill+7, dared_him]
+    He looks at his glass. "I hate the opera," he says. "I've been going for nineteen years." Then he puts his hand over his mouth, and he starts laughing, and he can't stop.
+* Tell him one of your own first. [reputation+6, thrill+4]
+    You bend down to him, and tell him about the coat. He thinks about it. Then he tells you what *he* found in one, in 1998. You'll never repeat it. You'll never look at a bow tie in the same way.
+* "What would it cost me?" [leverage+6]
+    "It's never the asking price," says the man. "I'm an accountant. If somebody's got a secret of yours, he won't want money, not for a year. He'll want to be *liked*." He goes quite pale. "That was it," he says. "That was mine."
+Eighteen minutes to go. You've got a shoe, size forty-seven, and a secret. You turn round, and somebody's standing in the doorway behind you, out of the rain.
+-> c3_kiss
+
+:: c3_kiss
+{if house=owl}
+!show lorn smirk
+lorn: I've got a shoe, and I've got a secret. (He's soaked. There's rain running out of his hair into his collar.) And it says *a stranger's kiss*. How well do you know me?
+{else}
+!show greer smirk
+greer: I have a shoe and I have a secret. (She hasn't got one drop on her. She's leaning in the doorway like an umbrella that belongs to somebody important.) A stranger's kiss. It occurs to me that we've hardly been introduced.
+{/if}
+It's a narrow doorway. If either of you gives it, the other one has won.
+? The bagpiper's stopped. Even he wants to know.
+* Give it. On the mouth, briefly, in the rain. [thrill+10, reputation-2, gave_kiss]
+    It's cold for about a second. Then it isn't. It's a good deal longer than *briefly*, and when you open your eyes you've lost, and you could shout with joy.
+    {if house=owl}
+    !set lo+1
+    {else}
+    !set gr+1
+    {/if}
+* Hold out your wrist. "Yours first." [leverage+8, thrill+7, took_kiss]
+    There's a very long look. And then there's a mouth, on the inside of your wrist, just where it beats. It takes its time. You've won. It doesn't feel like it, your knees have gone.
+    {if house=owl}
+    !set lo+1
+    {else}
+    !set gr+1
+    {/if}
+* Lean in, so close that you can feel the breath. And then run. [thrill+8, leverage+4]
+    You get your kiss at the bus stop, from the Norwegian. On the cheek. He'd like his shoe back.
+* "We could both lose." [reputation+7, both_lost]
+    There's a pause. "That's never been done," says the voice in the doorway. You walk back side by side, dripping, with two odd shoes, and you don't say a word, and you're both smiling at the same cobblestone.
+-> c3_sticker
+
+:: c3_sticker
+!bg cellar
+!show murdo smile
+They carry you round the vault on a door. It isn't clear who's won, there's sherry everywhere, and somebody's singing. Murdo's lost his bell in the crush. You find it. It's lying on its side, under the table, in two inches of water.
+You pick it up by the clapper. It's supposed to have been cast from a cannon.
+!clue sticker
+There's a little white label on the inside. *£4.50.* And underneath it, in biro: *Hospice Shop, Leith Walk. Nice wee bell.*
+? He's coming across to you, with his hand out.
+* Give it back, and say nothing at all. [leverage+7, kept_quiet, mu+1]
+    murdo: You're a treasure. (He looks at your eyes for a second too long. Then he looks into the bell.)
+* "It's got a lovely tone. For four pounds fifty." [thrill+7, leverage+6, said_price]
+    You say it quite softly. He doesn't stop smiling. He's really very good. "One has to keep replacing the *clapper*," he says.
+* Peel off the label, stick it on the back of your phone, and hand him the bell. [leverage+9, has_label]
+    He rings it. It's the same sound as before, and you can't stop hearing the four pounds fifty.
+-> c3_usher
+
+:: c3_usher
+!show usher smile, murdo calm
+The honorary member has got up from his box. He's fifty, slim, grey at the temples, with a scarf that's worth more than the vault. He's standing over the Book, and he's turning the pages with a silver letter opener, so as not to touch them.
+!clue fond
+usher: Auberon Usher. I collect. (He doesn't look up.) Signatures. It's a harmless vice. I've got a Bonaparte and two murderers. But they've only ever signed for the postman. *These* people... (He sighs.) These people have signed for the *truth*.
+He's stopped at yours.
+{if real_sign}
+usher: *{name}.* What a lovely hand. So legible. You'd be surprised what people will pay, for legible.
+{elif false_sign}
+usher: *I. Colquhoun.* (He smiles at the loop.) Now there's a problem. A false name's worth nothing at all. Do be a dear, and correct it.
+{else}
+usher: A drawing. (He smiles.) Charming. It's worth nothing, of course. You wouldn't like to add a name to it?
+{/if}
+? He says it so nicely. Behind him Murdo has become very busy with a candle.
+* "What are they worth, then? The ones with a name?" [leverage+7]
+    usher: It depends on what the name has got to lose.
+* "I'd sooner give you my shoe." [thrill+5, reputation+4]
+    usher: You haven't *got* a shoe. You've got someone else's. (He looks down.) You seem to make a habit of it.
+* "Whose is the first page? In the new part?" [leverage+8, asked_first]
+    It's only a very small thing. The letter opener stops. "I really couldn't say," says Auberon Usher.
+* Shut the Book. Mind his fingers. [thrill+7, leverage+3]
+    It makes the most wonderful noise.
+-> c3_envelopes
+
+:: c3_envelopes
+!hide usher
+At midnight Murdo reads the bell's final decision, and it's a draw. Everybody goes for their umbrellas. They're all in one big stand by the stairs, eleven black ones, and somebody's put an envelope into each.
+You can hear it go round. It's a sound like a page being turned, eleven times. Nobody says anything. One after another they read it by the light of their candles, and fold it up small, and put it away, and then they all start talking about the weather.
+You've got one too.
+It's a photograph of your page. {real_sign ? There's your name, quite sharp, and the street, and the hour. | {false_sign ? There's Miss Colquhoun, with her loop. Somebody's drawn a ring round it, and written next to it, in pencil: *{name}*. | There's your little window. Somebody's written underneath it, in pencil: *{name}*.}} And with it there's a card.
+*A copy of this will be going to everyone in your telephone. Or not. £5,000, on St Andrew's Night, in the umbrella stand. The Society thanks you for your confession.*
+It's blackmail. It's even got a crest.
+? You look round. There are eleven people talking about the rain.
+* "Well, *mine* is five thousand," you say, loudly. "What've you all got?" [thrill+7, reputation+8, spoke_up]
+    You've never heard a silence like it. A candle goes out, by itself.
+* Count the hands that are shaking. [leverage+7, counted]
+    It's nine. The quiet man's aren't, he's looking at his watch. And Murdo's aren't. He's gone completely white, and he's holding on to the bell with both of them, so that it won't ring.
+* Fold it up, and talk about the weather. [leverage+4]
+    "They say it'll turn to sleet," you say. "Oh, *sleet*," say nine voices.
+!show greer angry, lorn calm, murdo worried
+And then three things happen at once. Greer takes you by the elbow, with a hand like a cold tap, and says into your ear, "Upstairs. My house. *Now*." Lorn has put down his glass, and walked up to the back wall, and he looks round for you, just once. And he goes through it. And Murdo has sat down on the edge of the table, next to the skull, among all those candles, like a man at his own wake.
+? You've got one evening dress, one pair of boots, and one life.
+* Go up with Greer. If it's about the law, you want somebody who knows where it lives. -> a4_start
+    You take the forty steps two at a time. She's faster.
+* Go after Lorn. Nobody walks through a wall without wanting to be followed. -> b4_start
+    You put your hand on the stones. They're cold, and wet, and one of them's made of wood.
+* Stay. Let them all go. Then sit down next to the man with the bell. -> c4_start
+    It takes ten minutes, until the last boot has squelched up the stairs. He doesn't look up. "Mind the wax," he says.
