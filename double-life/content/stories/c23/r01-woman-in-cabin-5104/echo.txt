@@ -1,0 +1,81 @@
+:: hook
+There's a key card in your letter box, in a paper sleeve. *M/S Aallotar. Deck 5. 5104.* The sleeve has been used before. Somebody has written three names on it, one under the other, in three different hands, and crossed out each of them.
+
+Behind it there's a drinks menu from a ship's bar. On the back of it stand the rules of a game. They're numbered. Under number four a different pen has added a fifth, in capitals. *DO NOT FORGET TO GET OFF.*
+
+The ferry leaves at five. You look at your coat, on its hook by the door. It has never seemed to you a coat that anybody could want.
+
+? The phone rings, once, and stops. When you look there's no number. There's only a time. Seventeen hours.
+* Take the yellow coat. [thrill+3]
+    You've grown into it. It will be a pity if somebody else does.
+* Write your own name inside the collar first. [reputation+3]
+    You do it in ink. It's a precaution. You couldn't say against what.
+* "What do I win?" Ask the empty hallway. [leverage+2]
+    It's a hallway. But you've noticed before that people who set you a dare do like to be asked.
+
+:: echo_siv {if end=he_lives or end=own_book or end=breakfast or end=postcard or end=kind_lie or end=he_dies}
+~ siv
+< I'm on page 60; there's a woman in it with your walk.
+< {end=kind_lie or end=he_dies ? I haven't killed anyone since. I sit down to do it, and then I see your face with that light on it. | Nobody's dead yet. My publisher has rung twice to ask if I'm well.}
+* > What does she want? [thrill+3]
+    < To be looked at. She thinks that it's a weakness.
+    < I'm trying to tell her; she won't be told.
+* > Is somebody blackmailing her? [leverage+3]
+    < Of course. It's a novel.
+    < Funnily enough somebody rang me about you; he wanted to know what size you are.
+* > Has she got a yellow coat? [reputation+2]
+    < She's lost it to a stranger in a bar.
+    < She's quite cheerful about it. I had to go back and check.
+
+:: echo_eskil {if end=postcard or end=island or end=kind_lie}
+~ eskil
+< Wind SW 6. Ice gone. Passing 5104 at 04:40, starboard side.
+< {end=kind_lie ? You needn't answer. I've got used to the other kind of card. | There's a light on in there. It isn't you. I looked.}
+* > What did you want to ask? [thrill+3]
+    An hour goes by. It's how long he needs to come up a ladder.
+    < Whether you'd eaten.
+* > There's no window in 5104, Eskil. [leverage+3]
+    < No.
+    < I know that.
+    < I said I looked.
+* > Someone's been using my name. [exposure+2]
+    < Yes. A man on the quay at Långnäs. He had it on a card. He was holding it upside down.
+    < I told him nobody ever gets off there.
+
+:: echo_majbritt {if end=he_lives or end=own_book or end=breakfast or end=keep_it or end=he_dies}
+~ majbritt
+< Good evening. I have had to buy a telephone, as the sock was unravelling.
+< {end=he_dies ? I do not hold it against you. You read it very well. I have started on somebody else's detective. He drinks. | I have a question about page 88.}
+* > Please don't hurt anyone over it. [reputation+3]
+    < My dear. I only ever hurt people with *references*.
+* > What have you noticed now? [leverage+5]
+    < A letter came for you, care of the Friends. Unsigned. He thinks he is being very clever. He has used the same adjective three times.
+    < I have corrected it and sent it back.
+* > What size are you knitting? [thrill+2]
+    < Yours.
+    < I had a good look at your feet. You were not writing anything down.
+
+:: echo_henke {if end=he_lives or end=own_book or end=breakfast or end=wrong_name}
+~ henke
+< Darling!!! LEAR!!! Opening on the ninth!!! Do come, I'm marvellous and it's four hours!!!
+* > Do you wear a hat in it? [thrill+3]
+    < No hat!!! No moustache!!! I look in the mirror and there's someone there!!!
+    < He's a bit shy!!! We're getting on!!!
+* > Can you still find people, Inspector? [leverage+4]
+    < I never could!!! They used to tell me who it was!!!
+    < But I had a go with yours. He lives over a bank, he collects dares, and he knows what you had for breakfast. I *deduced* it. I was so frightened that I had to lie down.
+* Send him a picture of a dog. [reputation+2]
+    < Oh, that isn't fair, he writes. That isn't fair at all. What's he called?
+
+:: echo_cabin {if end=wrong_name or end=keep_it or end=island}
+~ mine
+< {end=keep_it ? Still in very good condition. I've had the heels done. | Volcano was closed; I've gone on to the elephants. I'm afraid that I've been promoted.}
+You look at the number for some time. It's yours.
+* > May I have it back? [reputation+3]
+    < I was going to ask if I could keep it till spring; you've no idea what people let you do with a name like that.
+* > What are they letting you do? [thrill+4]
+    < Everything. I just say good evening and then I listen.
+    < Somebody offered me a dare last night in your place. I took it. I hope that's all right; it may come back to you.
+* > Who's asking for me? [leverage+4]
+    < A gentleman, with a ledger. I told him that you were working.
+    < He didn't believe it. He wrote down the semicolon.

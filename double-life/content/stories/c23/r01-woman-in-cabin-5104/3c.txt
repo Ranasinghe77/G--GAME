@@ -1,0 +1,496 @@
+== 3 | Cabin 8630 | hotel-corridor | henke worried
+
+:: c3_own @yellow
+Your cabin's on deck eight, on the good side, with a window. You knock on your own door. It's a peculiar feeling. You half expect to be annoyed at being woken.
+
+Nobody.
+
+You've got the key to a room that you don't want, and somebody in a yellow coat has got the key to this one. There's a steward at the end of the corridor, with a trolley.
+
+? He sees the white coat. He stands up straighter.
+* "I'm the Secretary. I've got a page to deliver to the lady in 8630. Tonight." [reputation+4, wrote_well+1]
+    "Is it the *last* page?" whispers the steward.
+    You look at him till he's sorry that he asked. He opens the door, and doesn't look at your hands.
+* "It's my cabin. I'm {name}. I've locked myself out." [thrill+3, reputation-3]
+    He shakes his head, kindly.
+    "I've met her, madam," he says. "She did the crossword with me. She's nothing like you."
+    He lets you in all the same. He thinks that you must be a friend of hers. He says that she's got a great many.
+* Take the key card off his trolley, while he's bowing. [thrill+7, leverage+4]
+    He bows from the waist, and he does it with his eyes shut. You feel that somebody ought to talk to him about it.
+
+!bg hotel-room
+You hardly recognise it.
+
+You left that room this evening looking like your week. Now the bed's been made. Your clothes are hanging up in order of length. On the desk, under the lamp, are three sheets of ship's paper, in a row, in a small upright hand.
+
+The first one's to DO NOT ANSWER. *I've read all your messages in one go; it's a thing nobody should have to do. The answer to every one of them is on the back.* You turn it over. It's blank.
+
+The second is a list. *Things she's good at. 1. Coats. 2. Leaving; she should do it sooner. 3. Being looked at. She thinks that it's a weakness.*
+
+The third is the timetable. There's a ring round one line, in ink. *Långnäs. Arr. 04:10. Dep. 04:17.*
+
+You sit down on the bed. You've just had a thought, and you'd like to be sitting down for it. You pull out the drawer.
+
+Your passport's gone.
+
+So that's how it goes. At some time after two, a woman in a long white coat pushes a man over the rail. *S. is in the bar the whole time.* And at ten past four {name} gets off this ship, with papers and a very good crossword, at a place where nobody ever gets off. And at ten o'clock, in Stockholm, somebody will be standing on the quay to meet the coat.
+
+~ mine
+? It really is quite a good plan. You'd admire it, if you weren't in it.
+* > Where's my passport, Siv? [leverage+5]
+    < In my pocket; the photograph's terrible. You look as if you'd just been told the price.
+    < I'm having such a nice time. Don't spoil it.
+* Write her a fourth sheet, in her own handwriting. [thrill+5, wrote_well+1, fourth_sheet]
+    *4. Finding out; she does it much too late, but then thoroughly.* You prop it against the lamp. It really isn't a bad likeness. You've put the semicolon in without having to think.
+* Take the ring binder, the ink, and the timetable. You're going to want something in writing. [leverage+6]
+    It's what a secretary would do. You're slightly worried by how quickly it's coming.
+
+!sound door
+When you come out of your cabin there's a man in the corridor, under the lamp, in a hat.
+
+-> c3_henke
+
+:: c3_henke @yellow
+!bg hotel-corridor
+!show henke intense
+Everybody knows the hat. You've seen it on buses. And you know the moustache under it, and the coat collar, and the way that he looks both ways before he says a thing.
+
+henke (intense): Thank God. Miss Harmaja. I've been looking for you on every deck. Listen to me. *Kill* him. Tonight. I'm begging you, I don't care how it's done.
+
+You take a step back. It's your own door handle that you've got in your spine.
+
+henke (worried): I can't go on. Eleven years! He sits at my table, he drinks my coffee! My wife left me for a man with no moustache at all! If he isn't dead by the morning I shall go out of my *mind*!
+
+? He's got you by both sleeves. There are tears in his eyes. He's a big man.
+* "Who?" [reputation+3]
+    henke (shocked): *Who!* Don't do that. Everybody does that. Him! ME!
+    He strikes himself on the chest, and leaves his hand lying there. It seems to have got lost.
+* "At two o'clock, on deck ten. The rail's a hundred and ten centimetres." See what his face does. [leverage+8, tested_henke]
+    It lights up. It's the most horrible thing that you've seen all night. He looks like somebody who's been told that the biopsy was negative.
+    henke (smile): The *rail*! Oh, that's *good*! Oh, bless you!
+* "If you don't let go of the coat, I'll start with you." [thrill+8]
+    He lets go of it at once. He takes off the hat, and turns it round and round in his hands.
+    henke (sad): But that's what I'm *asking* for.
+
+"There's a plan," you say, very slowly. "I've seen it. Somebody's going to be pushed off this ship. I think it's real. And I believe that someone would like it to have been me."
+
+He looks at you. He looks at the coat. He puts his hat on again. And you see it happen: his eyes get narrower, his chin comes down, he feels in his pocket for a pipe that isn't there. The famous Inspector Kylmä is on the case.
+
+henke (intense): Nobody told me that there was going to be a *live* one.
+
+"A live what?"
+
+henke (smile): I say, are you even the real Secretary? No, no! Don't tell me! I'll *deduce* it!
+
+You look at him. He's forty-six. He thinks that it's a party game, he's extremely happy, and everyone on this entire ship does what the hat says.
+
+"All right," you say. "Find me a woman in a yellow coat."
+
+-> c4_trail
+
+== 4 | The Inspector Investigates | bar | henke smile
+
+:: c4_trail @yellow
+It turns out that everybody's met you.
+
+It turns out that you've had a marvellous evening. In the Sea Horse Bar you did the crossword, all of it, in Finnish. In the casino you put ten euros on seventeen, for a widower who didn't dare, and it came up. You sang. You sang "Fever", with a lorry driver, and the lorry driver has written down your name on his arm.
+
+"{name}?" says the barman, and his whole face goes soft. "Are you friends of hers?"
+
+henke (calm): We're asking the questions. What sort of woman would you say that she was?
+
+"She *listened*," says the barman.
+
+henke: Aha. A *listener*.
+
+He writes it down, and underlines it.
+
+? You've been {name} for twenty-four years. It never came up.
+* "And did she seem dangerous to you?" [leverage+4]
+    The barman thinks it over.
+    "Only if you'd been putting something off," he says.
+* "What else did she say about herself?" [thrill+4, asked_self]
+    "That she'd had a bad week. She said she'd got it in the drawer, and she'd have a look at it in the morning, when it was smaller."
+    You find that you've got to look at the bottles for a moment.
+* Order what she had. Sit where she sat. [reputation+4, wrote_well+1, sat_there]
+    It's a stool at the short end, back to the wall. You can see everybody who's got a phone in their hand. You can see all four doors, in the mirror. It isn't where a woman sits who's having a marvellous evening. It's where you'd sit if you were waiting for something to move.
+    !clue minute
+
+~ cornelia
+!buzz
+< Page count
+< Siv
+< Is he dead yet
+
+{if tested_henke}
+henke (intense): Another one who's asking! Who's Cornelia? She sounds ruthless.
+{else}
+henke (intense): Cornelia. A *ringleader*.
+{/if}
+
+? One minute. It doesn't matter what you say. Whoever Cornelia is, she's awake, and she's counting something.
+* > Nearly; he's putting on his coat. [wrote_well+1, thrill+4]
+    < Good
+    < Make it hurt a bit. The last one was soft
+    You show it to the Inspector. He takes his hat off, out of respect.
+* > Who wants to know? [leverage+5]
+    < Stockholm
+    < Four countries. And the paperback
+    You read it twice. It's the most cold-blooded thing that you've ever seen written down.
+* > Would it bother you, if he weren't? [reputation+4]
+    < It would bother the bank
+
+You find her everywhere, and always ten minutes ago. There's a chair that's still warm at the roulette table. There's a yellow thread on the door to the sauna. A bride-to-be in a paper crown says that you've saved her marriage, or possibly saved her from it. Wherever you've been, people are standing about looking as if they'd had the window opened.
+
+It's a strange kind of jealousy. You haven't got a name for it. That's more or less what it's about.
+
+{name} has never been in better hands, and she's got no intention of giving her back.
+
+henke (calm): It's ten to two. If your plan is right, then in ten minutes somebody is going to come out onto deck ten.
+
+He says it in the voice of the last page but one.
+
+-> c4_recon
+
+:: c4_recon @yellow
+!bg ferry
+!show henke intense
+Outside it's minus fourteen, and moving. Ice goes by, down along the side. There's the rail. You measure it against your ribs.
+
+henke (intense): You stand here. In the coat. I'll be the victim, I'm good at that. I'm full of drink. I'm glad of the company.
+
+He leans on it. He's *very* good at it. You can see how glad he is. He looks out at nothing, with the wind in his famous collar, and for a moment there's a lonely man standing there, and it isn't the Inspector.
+
+henke (sad): You know, I've never found anyone. In eleven years. They tell me who it was, and I point.
+
+? It's two o'clock. He's got his back to you. You're the one in white.
+* Put your hand on his shoulder. You only want to know if it could be done. [thrill+7, exposure+6]
+    It couldn't. You'd have to pick him up. But it would look exactly like this.
+* "Turn round, Henrik. Look at me. What do you *see*?" [reputation+5, taught_henke]
+    He turns round. He looks at the hem, and at the buttons. He looks at your face, and nobody does that here.
+    henke (soft): Somebody who's frightened. And who isn't Miss Harmaja. She's got a scar, just there.
+    henke (shocked): Oh! *Oh!* I found that out by *myself*!
+* Do what the plan says. Step up behind him, and raise your arms. [thrill+9, exposure+8]
+    It's odd how a coat like that wants to be looked at. It opens in the wind, all by itself.
+
+!sound camera
+And from above, from the balcony on deck nine, there's a flash. There's another one. There's a rustle, as though a flock of something had landed.
+
+You look up. There are forty people up there in black, leaning over the edge with notebooks.
+
+"It's her! It's a *reconstruction*!"
+
+"I *told* you it was the rail!"
+
+"Would you do the arms again, Miss Harmaja?"
+
+So now there are forty pictures. A dark night, a man at a rail, a woman in a long white coat with both hands out. They've got every button. *Witness (balcony, deck nine?)*, it had said in the notebook, with a question mark. You've just filled it in for her.
+
+~ reader
+!buzz
+< I saw that.
+< So it is to be the rail. I had so hoped that you would think of something better. P. 212.
+
+"Excuse me," calls a lady with a brooch, over the edge. "It's chapter nineteen, isn't it? We've none of us read it. How does it *end*?"
+
+You look at the lady. You look at the Inspector, who's bowing.
+
+*Chapter* nineteen.
+
+? You've had a feeling since the barman, and now it's sitting down beside you.
+* "Henrik. This man you'd like dead. What does he do for a living?" [leverage+6]
+    henke (calm): He's a detective. He's *the* detective. I told you. Him. Me. He's in eleven books.
+* Take his hat off him, and look inside it. [thrill+5]
+    There's a label in there, sewn on by a wardrobe department. INSP. KYLMÄ. SPARE.
+* Sit down on a lifebelt box, and laugh till it hurts. [reputation+2]
+    You've been hunting a murderess over eleven decks, with a television. "I say," says Henrik Palmlöf, "are you *quite* well?"
+
+!clue two_hims
+So nobody's being murdered. It's only a man in a book.
+
+But she's still got your passport. And there's still a ring round ten past four.
+
+-> c5_rail
+
+== 5 | A Hundred and Ten Centimetres | ferry | siv calm
+
+:: c5_rail @yellow
+You've sent the Inspector in to get warm. The forty have gone off to bed, to fight about it. You've stayed. You've got a feeling that a woman who has written *a hundred and ten* will want to make sure.
+
+It gets to be three o'clock, and then somebody inside turns back a clock, and it's two.
+
+!clue extra_hour
+
+And at five past two for the second time, the steel door opens. She comes out on deck ten in your coat, with a ruler.
+
+She doesn't see you. You're standing in white in front of a white wall. She goes to the rail, and lays the ruler against it, and writes something down.
+
+"A hundred and ten," you say.
+
+She doesn't drop anything. She does close her eyes.
+
+siv (calm): I always like to check. He never did; he got the wind wrong for thirty years.
+
+"He's a novelist," you say. "It's a plot. You're a secretary, and you check the rails."
+
+siv: Yes.
+
+"But *you* wrote it down. It's your writing. *He'll be glad of the company.*"
+
+siv: {fourth_sheet ? I've been past the cabin. I read number four. It's quite good; you've got my *r* wrong. | That one's mine. His looks like barbed wire. I can do that one, too.}
+
+She puts the ruler back in your pocket. She leans on the rail with both arms, and looks at the ice coming up out of the dark. When it comes, it's quite undramatic. She says it like the time.
+
+siv (sad): Runar's dead. He died two winters ago, on a Thursday. He made me promise not to say so until the book was finished. So I finished it. And then they'd sold it to four countries, and there was another one.
+
+You think about that. It's very cold, and the ship's making a noise as if it were being unpacked. {quick_coat ? It was very quiet, she'd said, about the funeral. It would have had to be. | {joked_late ? *Late, I expect*, you'd said, into the mirror. No wonder that she'd lost her smile for a second. | *He's always working. He doesn't come to the telephone.* No. He wouldn't.}}
+
+"So it's *you* that they're all in love with," you say. "Four hundred of them. It's you."
+
+siv (calm): It's a coat.
+
+? The lamp over the door swings. Yellow, white. Yellow, white. She's got your passport on her somewhere.
+* "And you needed another woman to stand in it." [leverage+7]
+    siv: Somebody knows. He's been writing to me for nine weeks, and he can always *see* me. I thought, if somebody else had the phone, and the coat, then I could sit in the crowd and look at who was typing.
+    siv (sad): I looked for two hours. Nobody was. There was only an old lady with a sock.
+* "And when you'd found him? What did you want to do?" [reputation+5]
+    siv (soft): I'd have asked him where he noticed.
+    She rubs at the ink on her finger.
+    siv: I'd have been so glad, you know. That someone had.
+* "The last page is blank, isn't it?" It's a guess. [wrote_well+1, leverage+5]
+    She looks at you for the length of a wave.
+    siv (shocked): How can you tell?
+    "Because you've come out here with a ruler," you say.
+
+siv: So it was a trap. And it didn't catch anything. At breakfast he'll stand up, whoever he is, and that'll be that; two years, four countries, fraud, I think they call it. I wasn't running away, when I sat down next to you at that bar. I should like you to know that.
+siv (sad): I'm only doing it now.
+
+She takes it out of the yellow pocket. It's your passport. She opens it, and looks at the terrible picture.
+
+siv (soft): I had such a nice evening. People asked me what I *thought*. I only wanted to borrow it a while longer, till I'd got my breath; I'd have sent it back. It's in such good condition. You've hardly used it.
+
+? It's a low blow. And it's the more annoying since she's got a point.
+* "One true answer," you say. "Rule five. Would you have sent it back?" {if rule=true} [leverage+10, true_asked]
+    It takes her a long time. She's a professional liar, she's the best there is, and she signed.
+    siv (calm): No.
+    It's odd. You like her better for it than for anything she's told you all night.
+* "You sang 'Fever'. With a lorry driver." [thrill+5]
+    siv (smile): I was terrible.
+    siv (soft): No. I wasn't. I was really quite good.
+* "It isn't in good condition. It's had a very bad week. I was going to look at it in the morning." [reputation+5]
+    siv (soft): I did look at it. I hung it up for you. It isn't as long as you think.
+* "Do you know what they said about you, in the bar? *She listened.*" [reputation+4, wrote_well+1]
+    She doesn't answer. She turns away from you, to the wind, and does something to her face with a yellow sleeve.
+
+~ reader
+!buzz
+< Three o'clock. This time I mean it. I am waiting for my page, Miss Harmaja.
+
+She sees you look at it. She doesn't hold out her hand.
+
+siv (calm): You answer him. You do it better than I do.
+
+? Within a minute. She's watching your thumb.
+* > Page 212; what was it that you saw? [wrote_well+1, leverage+6]
+    < A semicolon.
+    < He never used one in his life. I lit a candle for him.
+    You hold it out to her. She reads it. She goes on reading it, long after there can be anything left to read.
+* > He'll live. He's got a dog. [thrill+6, wrote_well+1]
+    It takes the whole minute.
+    < Which dog?
+    < Oh, that *would* be nice.
+* > You're the one with the sock. [leverage+9, found_sock]
+    Down there, on deck seven, somebody drops a stitch. You can't hear it. But you'd bet your coat on it. You'd bet hers.
+    < I see that I've underestimated somebody.
+    < Which of you is it?
+
+!sound engine
+The note of the engine changes. There are trees out there, all of a sudden, very black, and one lamp.
+
+-> c6_gangway
+
+== 6 | Passenger List | harbour | siv sad
+
+:: c6_gangway @yellow
+Långnäs, ten past four. The ship stops there for seven minutes. It's a point of tax law. There's a quay with new snow on it, and a road that goes up between the trees, and nobody ever gets off.
+
+The gangway's on deck three. There's a crewman with a list, and a torch, and a very cold nose. In front of him stand two women of the same size.
+
+"Someone's leaving us?" he asks. He's delighted. He's got a column for that.
+
+She's got a small grey suitcase. She's got your coat on. In the light of the torch she looks ten years younger than she did at the bar, and as if she hadn't been to sleep for the whole of them.
+
+siv (calm): Yes. One.
+
+"And the name?"
+
+She looks at you. She's holding your passport shut, with one finger in the page.
+
+You could take it out of her hand. You could let her go. You've got her phone, and her coat, and a dead man's last chapter with no end to it, and you can feel all of it lying on you, lightly, the way that snow does.
+
+{last_own ? *You don't notice what it's worth till somebody else has got it on*, she'd told you at the basins. | *Everything I am*, she'd said, *for everything you are*.} {wrote_well>=4 ? For two hours now you've been answering in her voice. You couldn't say when you stopped having to try. | It's a lovely coat. You'd be glad to get out of it.}
+
+? "The *name*, ladies," says the crewman. "I've got to write something."
+* "Let her go," you tell him. "She'll post it back to me." [reputation-5, thrill+4] -> end_wrong
+* "Go on, then," you say to her. "Say it to his face. Say mine." [leverage+10] -> end_breakfast
+* Take the pen out of his hand, and hold it out to her. "You sign it." [thrill+7, reputation+6, gave_pen]
+    "She's a writer," you tell the crewman. He looks impressed. He looks at his ballpoint.
+    -> end_breakfast
+* "Siv Harmaja's staying on board," you say. You do up the top button. "I've got a page to finish." {if wrote_well>=4} -> end_keep
+
+:: end_wrong @yellow
+!show siv soft
+siv (soft): You're very kind. Nobody ever has been, you know; it makes one careless.
+
+She kisses you on the cheek. She smells of your own soap. Then she goes down the gangway, and the crewman puts a tick in his column, and {name} walks up the road between the trees with a small grey suitcase. She doesn't look round. {true_asked ? *Would you have sent it back?* you'd asked her, and she'd signed for one true answer, and you'd got it. You can't say that you weren't told. | It's number two on the list. *Leaving; she should do it sooner.*}
+
+You wait for your post.
+
+In the meantime there's Stockholm. There's a quay, in the sun, with three men on it in good overcoats, and a tall woman with a silver bun who looks at the white coat and at nothing else.
+
+"Siv," says the woman, and she's very pleasant about it. "You're late with the answer."
+
+At breakfast an old lady had stood up between the herring and the eggs. She'd read them page 212.
+
+"I'm not Siv Harmaja," you say.
+
+"No," says one of the overcoats, in a tired voice, and writes that down. "They never are."
+
+? There are forty photographs of you at a rail. You haven't got one piece of paper with your face on it.
+* "Ring my number. She'll tell you herself." [leverage+4]
+    They do. It rings for a long time. Then a warm, clear, well-rested voice tells them, in three languages, that {name} is unable to come to the telephone. She's working.
+    You've got to admit that it's well put.
+* "Ask me something that only I would know." [thrill+4]
+    They think about it. They look at one another. What do you ask? "The size of your coat?" suggests one of them, at last.
+* Laugh. It really is a very good plan. [reputation+3, exposure+5]
+    You laugh so much that they give you a chair. The woman with the bun looks at you for the first time a little above the collar. "That's odd," she says. "She never laughs."
+
+It takes nine days until you've been proved. It's a humbling business. They send for your dentist. They send for DO NOT ANSWER, who says he couldn't swear to it, she'd been so different lately.
+
+Then they give you a temporary paper, and a coat from the lost property. It's beige.
+
+In March the first card comes. It's got a volcano on it. *Having a wonderful time; I've started to paint. {quick_coat ? You were right about the yellow. | Everyone here loves the coat.} I'll send it back soon.* It's signed, with a flourish, with your name. She does it better than you ever did.
+
+You keep the cards on the fridge. There are eleven by now. People stop in front of them, sometimes, and read them, and look at you with quite new eyes.
+
+"You never *said*," they say.
+
+!end wrong_name
+
+:: end_breakfast @yellow
+!show siv worried
+{gave_pen ? She takes it. It's a chewed ballpoint on a string, and she takes it as if it were made of glass. | She turns to the crewman. She's got it ready. She's been saying it all night, to barmen, to widowers and a bride, and she's done it so well.}
+
+{gave_pen ? He holds the list for her. There's the column. It has got a line in it, and it's empty. | "Good evening," she begins, brightly. "I'm..."}
+
+And then she stops.
+
+She looks at you over the torch. It goes on for so long that the crewman looks as well. There's snow coming down in the light. The engine's idling. And you see her standing at the edge of it, with one foot out, and nothing at all under the foot. She's been a coat, and a dead man, and tonight she's been you, and she goes back and back through the lot of them, looking for something to put on the line.
+
+? Five minutes gone. Two left.
+* Wait. [reputation+5]
+    You're good at it by now. It isn't a trap. You just hold the silence for her, as you'd hold a door.
+* "You could always tell him that you're working." [thrill+5]
+    There's a sound. It starts as a cough. It's really quite a silly laugh. You can tell why she's kept it in storage.
+* "She sang 'Fever'. She hung up my clothes. She checks the rails. I'd say that she's got a name." [reputation+7, wrote_well+1]
+    siv (sad): Don't. You'll make me put in a comma.
+
+siv (soft): Siv. Siv Harmaja. With a *j*.
+
+The crewman licks his pencil. "And you're getting off?"
+
+siv (shocked): No. I don't believe that I am. *Oh.*
+
+She puts her hand over her mouth. She's heard it too.
+
+"You've *lost*," you tell her.
+
+She gives you back your passport. The ship lets go of the quay, with its one lamp and its new snow, and the road goes up between the trees with nobody on it. The crewman looks at his column for a while. Then he writes something in it anyway.
+
+Loser buys breakfast. It's rule three.
+
+!bg dining-room
+!show siv smile, majbritt calm, henke smile
+She does it at a quarter to nine, between the herring and the eggs. An old lady has just pushed back her chair. She's got a sock in one hand, and in the other a book, with a marker in it.
+
+siv (calm): {found_sock ? Would you mind if I went first, Mrs Oksanen? I believe you've got page 212; I've got the other three hundred. | Oh, it's *you*. How nice. Would you mind if I went first?}
+
+And she stands up, in your yellow coat, in front of four hundred people with their mouths full, and says who she is.
+
+You eat your egg. You watch their faces. It's rather like the ice: first there's nothing, and next comes a long crack from one end to the other, and then it opens.
+
+{taught_henke ? "I *knew* it!" cries Henrik Palmlöf, on his feet, without the hat. "I looked at her face! I deduced it!" | Henrik Palmlöf has got up on a chair. He's taken off the hat. "I was HER?" he's shouting. "All this time I've been *HER*?" He seems to be terribly proud.}
+
+Mrs Oksanen addresses her coffee.
+
+majbritt (calm): He had such a nice way of putting things, these last two years. I did wonder where he'd got it from.
+
+It takes an hour. Some of them cry, and three of them ask for their money back, and two of those are asked to leave by the lady with the brooch. And when it's over somebody calls out from the back, in a trembling voice, "But does he *die*?"
+
+Siv looks at you.
+
+"He's got a dog," you say. "Think of the dog."
+
+{name}'s in the sun, on deck ten, at half past nine, in her own coat, with her own bad week. {asked_self ? You'd had it in the drawer, she'd told the barman, and you'd look at it in the morning, when it was smaller. It is. | It got smaller in the night. Somebody had hung it up for you.} DO NOT ANSWER has written to ask if there's somebody else. *Yes*, you write. *Me.* And you put a full stop after it, all by yourself.
+
+You won. She paid. It was a very good egg.
+
+!end breakfast
+
+:: end_keep @yellow
+!bg hotel-room
+!show siv shocked
+The crewman writes that down. It's nothing to him.
+
+She doesn't understand at first. She stands there with your passport in her hand and looks for the trick in it, as you'd look over a contract.
+
+siv (shocked): You don't mean until Stockholm.
+
+"No," you say. "I think I'd get bored there."
+
+? One lamp. New snow. It would be so easy to ask for something back.
+* Give her the key card to 5104 as a souvenir. [thrill+6]
+    She puts it back into your hand.
+    siv (soft): You'll need that. There are two bunks; take the lower one, the lamp's better.
+* "He goes to live with the dog," you say. "I've known since midnight. I just didn't know who'd write it." [wrote_well+1]
+    She closes her eyes, and you see her read it, from the top to the bottom. Her lips move.
+    siv (soft): Oh yes. *Yes.* Put the kettle in. He always comes home to the kettle.
+* "Is there anything that I should know?" [leverage+4]
+    siv (calm): Always answer within a minute. People get so worried.
+    siv (smile): And Mrs Oksanen takes a forty-four. You'll see what I mean.
+
+She takes your hand and shakes it. There's a little ink on it afterwards. It's on yours.
+
+And {name} goes down the gangway, in a coat that no one could possibly forget, and up the road between the trees. At the bend she does turn round. She lifts one arm, very straight, like somebody trying it out. She's so *light*. You'd never known that it could look like that from behind.
+
+You go down to deck five. The corridor hums. You hang the coat up, and then you think again.
+
+It's a portable, grey, from some time in the seventies. You take off the lid. There's a page in it still, and it's typed as far as the middle. *Glad of the company*, it says, and then it doesn't say anything.
+
+You look at the photograph of a window for a bit.
+
+It isn't hard. You'd thought that it would be. You only have to sit quite still, and be nobody in particular, and leave the door on the chain, and by and by somebody comes and stands behind you in the wind. He's got his collar up. He gets most things wrong. He's very glad of the company.
+
+*Not tonight, thank you, he said; I've got to get home and feed the dog.*
+
+You look at what you've written, and at the thing in the middle of it. You haven't even noticed yourself putting it in.
+
+~ reader
+!buzz
+< Good morning.
+< I've just read it. I don't know who you are. I shan't ask.
+< He sounds rested. P. 1.
+
+He comes out in October. They say he's never been better.
+
+You take the ferry twice a year. You like the bar. They're all there, in black, with their notebooks. They get up when they see the hem of you go round the corner, and it goes down your back every time, that rustle, and not one of them could tell you the colour of your eyes. You've been looked at in a good many coats. You never knew before that you could do it with your *sentences*.
+
+Sometimes there's a card. It's never signed. There's a volcano, or a harbour, or an elephant. *Still in very good condition*, it says.
+
+You'll do it for a few years. You've got ideas for him. There's no hurry, the lamp's good, the tea's terrible, he's so grateful for everything.
+
+But you've noticed lately that you sit at the short end of the bar, with your back to the wall. {sat_there ? It's the stool she had. | You didn't choose it. It was just free.} You order tea. And whenever somebody comes in out of the wind on her own, with a coat on her that has an opinion, and a bad week behind her, you look up. It's just a look. It doesn't take you a second any more.
+
+You can always tell the size.
+
+!end keep_it

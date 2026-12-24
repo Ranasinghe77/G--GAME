@@ -1,0 +1,179 @@
+== 2 | 5104 | hotel-corridor | eskil cold
+
+:: c2_corridor
+!hide
+Deck five is below the cars. The corridor is long and brown and hums. Every door looks like every other door, which must save a great deal of money.
+
+5104 is an inside cabin. Two bunks, one lamp, no window. On the wall, where the window would have been, there's a photograph of a window.
+
+For a woman with a coat like this, it's a surprisingly cheap room. It's the kind of room you'd take if you didn't want to be seen buying a good one.
+
+You hang the coat on the hook. You think again, and put it back on. That was the other thing she'd said, in the doorway, over her shoulder. *And do keep the coat on. I always do.*
+
+~ mine
+!buzz
+< I've found your cabin. You have a window; congratulations.
+< DO NOT ANSWER has written four times since Helsinki. I've answered him.
+
+It's your own number. It's your own little picture next to it. It's quite unpleasant, being texted by yourself in better grammar.
+
+? You could ask. Do you want to know?
+* > What did you SAY to him? [thrill+5, exposure+3, asked_dna]
+    < "No."
+    < He's written back to ask which question. I think we have him.
+* > Rule five says I can improve things. Your room has no window. {if rule=improve} [thrill+4, wrote_well+1]
+    < That's an excellent start. What will you do about it?
+    > I've drawn the curtains. It helps.
+    < You ought to write; I mean it.
+* > Who's the Faithful Reader, Siv? [leverage+5]
+    The three dots appear. They think. They go away again.
+    < A nuisance. Answer within a minute and he's quite happy.
+    You note the *he*. You note as well that she hadn't been certain about it.
+* Leave her your life, and put the phone face down. [reputation+3]
+    You last eleven seconds. By then there's another one.
+    < Your battery is at 9%; how do you live like this?
+
+!sound knock
+Then somebody knocks.
+
+He doesn't knock as a steward does. It's three knocks, evenly spaced. It's someone who's used to being let in through steel.
+
+-> c2_door
+
+:: c2_door
+!show eskil cold
+You open it as far as the coat.
+
+He's tall. Pale hair down over the collar of a navy pullover, wind still in it. A rope of some kind has gone through his hands today, or every day. He looks at you, and then he looks for perhaps one second longer.
+
+eskil (cold): You're late with the answer.
+
+It's a nice voice. It would be nicer if it had been going somewhere else.
+
+? You're Siv Harmaja. You're a secretary. You don't know the question.
+* "I'm late with everything. Come in." [thrill+6, let_in]
+    He doesn't move at once. Something about it seems to interest him.
+    eskil: That's new.
+* "Remind me how you put it." [leverage+6]
+    eskil: In ink. Nine weeks ago. One line. You can't have needed very long to read it.
+* "The answer's the same as last time." [thrill+4, reputation-3, bluffed]
+    eskil (calm): There was no last time.
+    A pause.
+    eskil: But go on. I'd like to hear it anyway.
+* Close the door, count to three, and open it again. [thrill+7, shut_door]
+    He's still there. He hasn't moved, except for one eyebrow.
+    eskil (calm): Did that help?
+    "A little," you say.
+
+He has to bend his head to get in under the lamp. There isn't room for two people in 5104 unless they've agreed on something. He stands with his back against the door. You stand against the photograph of a window.
+
+-> c2_cabin
+
+:: c2_cabin
+!bg hotel-room
+!show eskil calm
+eskil: Eskil. In case you'd forgotten that too.
+
+"I never forget a name," you say. This is true. You've only just been told it.
+
+He looks round. The bunk, the lamp, a small grey suitcase, a portable typewriter with its lid on. Then he looks at your right hand, which is holding the coat shut at the neck. He looks at it as you'd look at a gauge.
+
+eskil: How is he?
+
+*He's working*, she'd said, in the ladies' room. *He's always working. He doesn't come to the telephone.*
+
+? You have about a second before it turns into a pause.
+* "Working. He's always working." [reputation+4, said_working]
+    eskil (cold): Yes. That's what you write.
+    He takes something out of his back pocket, and looks at it, and puts it away again. It's a postcard. It's been read so often that it has gone soft.
+* "How do you think he is?" [leverage+5, asked_back]
+    eskil (sad): Kinder.
+    It's an odd thing to say in that tone. You'd have thought that he was telling you about a symptom.
+* "Would you like some tea?" [thrill+3, offered_tea]
+    There's no kettle. There's no cup. You both look for one.
+    eskil (smile): Thank you, no. But it's the first time I've been asked.
+
+eskil (calm): I asked you one thing. Yes or no. I've been polite about it for nine weeks, and I'm not a very polite person, it takes it out of me. I go off this ship at half past four.
+
+"We don't get to Stockholm until ten."
+
+eskil: No.
+
+He opens the door behind him, without turning round. {let_in ? He stops. "She'd have left the chain on," he remarks, to the corridor, or you think that's what he said. | He stops, half outside, as if he had to put something in order.}
+
+eskil: I'll be on deck ten, aft. In the wind. It's easier to say things there, nobody can hear if they were stupid. You might bring your answer.
+eskil: Or you might just come up.
+
+!sound door
+And he's gone. {shut_door ? You close the door, count to three, and open it. Now there's only the corridor. | The corridor hums.}
+
+You sit down on the bunk. There's something hard under the pillow.
+
+-> c2_notebook
+
+:: c2_notebook
+!hide
+It's a notebook. Black, squared paper, small upright handwriting. Ink. You shouldn't. She's reading your messages, though, so you do.
+
+It falls open at the last page she wrote on.
+
+*Deck ten, aft; no camera since the autumn. The rail is 110 centimetres.*
+
+*He'll have been drinking. He'll be glad of the company.*
+
+*One push, low, with the shoulder. Nobody hears; the wind's on that side after two.*
+
+*Witness (balcony, deck nine?) sees a woman in a long white coat. Swears to the coat.*
+
+*S. is in the bar the whole time. Two hundred people.*
+
+You read it through again, in case it had got better.
+
+!clue plan
+
+You look down at yourself. It really is very white.
+
+!heart
+Two hundred people, in a bar, in a yellow coat that no one could possibly forget. And you on deck five, on your own, in this one. She had *looked when you came in*. She'd been looking for the size.
+
+!buzz
+~ reader
+< I know that you've bought the ice for him.
+< He must not die, Miss Harmaja. I shall not say it again. If he does, so do you. P. 212.
+
+? Someone else knows, then. Someone thinks that you're the one who's going to do it. You've got one minute.
+* > What if I told you I wasn't going to? [reputation+4, denied_it]
+    < I'd say that you are a professional liar.
+    < Three o'clock. Show me the page.
+* > And if I can't help it? [thrill+6, wrote_well+1]
+    It takes him the whole minute. You feel, quite distinctly, that somebody somewhere has put down what they were doing.
+    < You made him. You can help it.
+* > You're watching the wrong woman. [leverage+4, exposure+5, told_reader]
+    < I never watch.
+    < I read.
+* > Who's going to believe you? [leverage+7]
+    < Four hundred people, at breakfast.
+    < I've made copies. P. 212, in the margin.
+
+!clue two_hims
+
+!sound click
+The loudspeaker over the bunk clears its throat, in Finnish. Then in Swedish. In English it says that it's twenty to twelve, ship's time. That the clocks will go back one hour during the night. That passengers wishing to disembark at Långnäs at ten past four should be so good as to be awake.
+
+And that the Secretary is reminded, with great respect, that four hundred people would love to see her.
+
+~ mine
+!buzz
+< I'm in the bar. It's full of people. I'm having a lovely time.
+< Is anyone being tiresome?
+
+*S. is in the bar.*
+
+You look at that message for a while. She's put a full stop after it, like a pin in a butterfly.
+
+{said_siv ? "Siv Harmaja," you say to the photograph of the window. It sounds a good deal worse than it did at the basin. | You stand up. The coat stands up with you.}
+
+? There's a man, a rail and a plan. There are twenty minutes till midnight. Where does the woman from 5104 go?
+* Deck ten, aft. A man's waiting there in the wind, and he's the only person tonight who has asked nicely. [thrill+6] -> a3_deck
+* The Club Atlantis. If it needs a witness who saw the white coat somewhere *else*, there are four hundred. [exposure+8] -> b3_club
+* Cabin 8630. Your own door. You've got some questions for the woman behind it. [leverage+6] -> c3_own

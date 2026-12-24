@@ -1,0 +1,177 @@
+== 1 | The Same Size | bar | siv calm
+
+:: start
+The woman on the next bar stool would like your coat, your cabin and your name. She'd like them until dawn.
+
+She has asked it politely, over the peanuts, somewhere south of Helsinki. She's drinking tea. She has a white coat, floor length, spotless, and a smile that has been up since Tuesday.
+
+siv (calm): What size are you? No, don't tell me. It's the same as mine. I looked when you came in. I'm sorry, that sounds worse than it is.
+
+"How bad is it?"
+
+siv (smile): It's a swap. Everything I am for everything you are. We get off in Stockholm as ourselves. Nobody's ever done me the favour, and I think you're the type.
+
+You're on the night ferry because of a cheap ticket and a bad week. It has eleven decks, four bars and one sauna, and it takes seventeen hours over a distance that you could fly in one. You had been planning to look at the sea.
+
+It's dark. It's February. The sea is mostly ice.
+
+? She turns her cup so that the handle points at you. She waits. People here are very good at it.
+* "And what are you, exactly?" [leverage+4, asked_what]
+    siv: A secretary.
+    She says it as others would say that they were out on bail.
+* "What does the type get out of it?" [thrill+4, asked_gain]
+    siv: A night in which nothing you do is your fault.
+    You've had worse offers this week. You have had them in writing.
+* Take off your coat, and lay it on the bar between you. [thrill+8, quick_coat]
+    It's yellow. It is very yellow. It was a dare, once, and you've grown into it.
+    She touches the sleeve with one finger.
+    siv (soft): Oh. I haven't worn a colour since the funeral.
+    "Whose funeral?"
+    siv (calm): It was very quiet.
+
+-> c1_bar
+
+:: c1_bar
+There's something odd about this bar. It takes you a moment, because it's all so orderly. Nearly everyone is in black. Nearly everyone has a notebook. A man with a pipe is looking at a woman's shoes and writing something down. The woman is looking at his.
+
+"What's wrong with them?"
+
+siv: They're on a cruise for people who like murders. Four hundred of them. It's a novelist. They do it every year, there and back, they eat the buffet and suspect each other.
+
+"Any good? The novelist?"
+
+siv (calm): He was better before, they say.
+
+The drinks menu lies in front of her. While she talks she has uncapped a pen, and she's correcting it. She strikes out a comma. She puts in a semicolon. She doesn't seem to know that she's doing it.
+
+!clue semicolon
+
+Up by the ceiling three languages request the attention of the passengers. In the Club Atlantis, at midnight, Inspector Kylmä will personally present the *very last* case. The Secretary has also been invited. The Secretary, as always, has not replied.
+
+Four hundred people laugh, fondly. Then all of them look round the room for her. It's quick, and it's done with the eyes only. It doesn't get as far as the two of you, because the woman beside you has just bent down to pick up a peanut.
+
+? She takes her time with that peanut.
+* "You're hiding from someone." [leverage+6, saw_hiding]
+    siv: Everyone on a ship is hiding from someone. It's what the cabins are for.
+    That's quite good. You have the feeling that she's used it before, and that she got paid for it.
+* "Which of them would you say did it?" [thrill+3]
+    She sits up and looks at them, table by table, without hurrying.
+    siv (calm): The one who isn't writing anything down.
+    There's nobody in here who isn't writing anything down. There's only an elderly lady in the corner, knitting.
+* Eat the peanut she's holding. [thrill+6, reputation-2, ate_peanut]
+    siv (shocked): That was on the *floor*.
+    "It's your floor. I'm on holiday."
+    She laughs. It sounds as if it's been in storage.
+
+-> c1_rules
+
+:: c1_rules
+siv: There are rules. It isn't any fun without.
+
+She writes them on the back of the menu. She numbers them.
+
+*1. Names, coats, cabins, phones. All four or nothing.*
+*2. Until Stockholm.*
+*3. Whoever says her own name first has lost; the loser buys breakfast.*
+
+She considers it. She adds a line.
+
+*4. My phone must be answered within one minute. It doesn't matter what you say.*
+
+!clue minute
+
+"That's an odd one," you say.
+
+siv: Is it? People get so worried.
+
+She says it very evenly. {asked_what ? So this is a secretary. | You've met people who looked less tired on stretchers.}
+
+? A dare is only as good as its small print. She holds out the pen.
+* Add a rule. *5. No questions afterwards.* [thrill+5, rule=noask]
+    siv (soft): That one's mostly for you.
+    She signs it.
+* Add a rule. *5. I'm allowed to improve things.* [thrill+6, leverage+3, rule=improve]
+    She reads that twice.
+    siv (smile): Then so am I.
+    You don't give that enough thought.
+* Add a rule. *5. One true answer, whenever I ask for it.* [leverage+8, rule=true]
+    She looks at it for a long time, like someone being shown a bill in a currency she used to know.
+    siv (calm): Once.
+    She underlines the *one*.
+* Sign it, and hold out your hand. [reputation+3, rule=none]
+    Her hand's cold and dry, and there's ink on the middle finger. You didn't know anyone still had ink.
+
+-> c1_swap
+
+:: c1_swap
+!bg dressing-room
+!show siv calm
+You do it in the ladies' room on deck seven, at two basins, in front of one long mirror. It takes ninety seconds. It's strange how little there is.
+
+Your yellow for her white. Your key card, 8630, for hers, 5104. She takes her hair down and does something to it, and there's a different woman standing there, ten years younger and up to no good. It appears to be you.
+
+You look at yourself. The coat falls straight down to the floor. You've never owned anything that didn't have an opinion. This one has none. You look like somebody that things have already happened to.
+
+siv (soft): There. Now nobody will look at your face. It isn't done here, looking at a face. They look at the coat.
+
+She holds out her phone on her flat hand. You lay yours next to it.
+
+"There's a number in there that's saved as DO NOT ANSWER," you tell her.
+
+siv (smile): Really? What does he want?
+
+"To be answered."
+
+She considers that professionally. Then she puts your phone in your pocket, which is hers.
+
+Then she turns to the mirror, to try it on.
+
+siv (smile): Good evening. I'm {name}.
+
+It gives you a small cold feeling at the back of the neck. She does it so well.
+
+? "And you are?" she asks. She means it. She wants to hear it.
+* "Siv Harmaja." Say it into the mirror until you believe it. [reputation+4, said_siv]
+    You've read it off the key card. The third time it comes out tired, and she nods.
+* "Late, I expect. Secretaries usually are." [thrill+4, joked_late]
+    For some reason that takes the smile off her face for a second. It comes back when she remembers where she left it.
+* "I'm {name}, until I'm out of this door." [reputation-2, leverage+3, last_own]
+    siv (soft): Enjoy it. You don't notice what it's worth till somebody else has got it on.
+
+At the door she turns round. The yellow suits her. That's annoying.
+
+siv (calm): If anybody asks, he's working. He's always working. He doesn't come to the telephone.
+
+"Who doesn't?"
+
+But the door is already swinging. It swings four times. Then it's just you, and a white coat, and the sea under the floor.
+
+!buzz
+The phone in your hand lights up.
+
+~ reader
+< White suits you.
+< You have until three. P. 1.
+
+There's no name. Only *A Faithful Reader*, and a number that has been scratching at this door for nine weeks, if you scroll up. You do scroll up. It's all one-sided. *I know what you've done, Miss Harmaja. I know when he stopped.* And a page. There's always a page.
+
+? Within one minute. It doesn't matter what you say.
+* > Until three? Finnish or Swedish? [leverage+7, asked_time]
+    There's a pause.
+    < Ship's time.
+    < You have never asked that before.
+* > White hides nothing. That's why I wear it. [thrill+5, wrote_well+1]
+    You're rather pleased with that. So, evidently, is somebody else.
+    < That's from *The Ice Keeps*. P. 60.
+    It isn't. You've just made it up.
+* > What happens at three? [reputation+2]
+    < You know what happens.
+    < If he dies, so do you. P. 212.
+* > Who is this? [exposure+3]
+    < Someone who can read.
+
+You look along the corridor. Black coats, notebooks, a man asleep with his mouth open. Any one of them could have a hand in a pocket.
+
+And whoever it is, is looking at the coat.
+
+-> c2_corridor

@@ -1,0 +1,550 @@
+== 3 | Deck Ten, Aft | ferry | eskil calm
+
+:: a3_deck @pilot
+You take the lift to ten, and then a steel door that needs a shoulder.
+
+Outside it's minus fourteen, and moving. The ship is pushing through plates of ice the size of tennis courts, and they go down along the side with a noise like furniture. There's a rail. You've read about it.
+
+You measure it against your ribs. A hundred and ten.
+
+eskil (calm): You came up.
+
+He's standing at the far end, bareheaded, with his forearms on the top bar and nothing at all behind him but the Baltic. He's as easy to push off a ship as any man you've ever seen.
+
+*He'll be glad of the company.*
+
+? You're the woman in the long white coat. He's leaning on the rail. Somebody may be looking down from deck nine.
+* "Come away from there. Please. Now." [reputation+5]
+    He looks at the rail, and at you, and comes away from it. He does it without asking why. You notice that. Most men would have wanted a reason, and then a discussion.
+* "Have you been drinking?" [leverage+4]
+    eskil: Coffee. Why, have you?
+    {offered_tea ? "Tea," you say. "We couldn't find a cup." | "Not nearly enough," you say.}
+* Take hold of his sleeve, and keep hold of it. [thrill+8, took_sleeve]
+    He looks at your hand, in its white cuff, round his arm.
+    eskil (smile): Are you holding me up, or is it the other way about?
+    "I'm still finding out," you say.
+* Give him the notebook, open at the last page. [leverage+3, exposure+4, gave_plan]
+    He turns his back to the wind to read it. He reads it as he would a chart, with one finger.
+
+{if gave_plan}
+eskil (calm): It wouldn't work.
+"I'm sorry?"
+{else}
+"I found something under the pillow," you say. "It's a plan. It's got this rail in it." You hold the page out to him, at the end of a straight arm.
+
+He turns his back to the wind, and reads it, with one finger, as he'd read a chart.
+
+eskil (calm): It wouldn't work.
+"I'm *sorry*?"
+{/if}
+
+eskil: You can't push a man over a hundred and ten centimetres. You'd have to lift him. And the wind's on the other side after two, once we turn at the lighthouse. He always gets the wind wrong. Eleven books, and he's never once rung me up to ask.
+
+You need a moment for that.
+
+"*Books*," you say.
+
+eskil: What did you think it was?
+
+You look at the page, at the witness, and at the two hundred people in a bar. You look at your coat. You think of four hundred people with notebooks, and of the very last case of Inspector Kylmä, and it all goes round once, slowly, like a key.
+
+"I thought that it was me," you say.
+
+He doesn't laugh. He goes very still instead, and looks out over the water, and you see that he's laughing after all, but a long way down, where it's warm.
+
+eskil (smile): You came up here to save my life.
+
+? The wind takes the tail of your coat, and lays it over his boots.
+* "I came up here for the view." [thrill+5]
+    eskil: There isn't one.
+    You both look at it. It's black, and it goes on for ever.
+    eskil (soft): You get used to it.
+* "Someone's threatening to kill me if *he* dies." Show him the messages. [leverage+6]
+    He holds the phone a long way from his face, like somebody who needs glasses and has decided not to.
+    eskil: That's not a killer. That's somebody who reads.
+    "Is there a difference?"
+    eskil: Not to my father.
+* "I'd have been very annoyed, if you'd gone over. I'd only just met you." [thrill+7, flirted]
+    eskil (calm): You've known me for six years, Miss Harmaja.
+    He says it quite pleasantly. You'd forgotten. You had, for as long as it takes to breathe in, completely forgotten who you were.
+
+"He's your father," you say. "The novelist."
+
+eskil (calm): Runar Sandels. Yes. You type his letters.
+
+He says that to the ice. And he takes the postcard out of his back pocket again.
+
+-> a3_ask
+
+:: a3_ask @pilot
+eskil: I'm no good at this, so I'll say it once. We didn't speak for six years, he and I. It was about a boat. It was always about something like a boat. He'd send a card, at New Year. Four words. *Weather fair. Working. R.*
+
+He turns the thing over in his fingers.
+
+eskil: And then, two years ago, he starts to write.
+
+It's got a view of a lighthouse on it. The back is covered from edge to edge, in typewriting, with a wavy R at the bottom.
+
+*Dear Eskil; the ice went out today, all in one night, and I thought of you, asleep on the pilot station with your boots on. I ought to have asked you about the wind; I never did. I expect that you'd have told me.*
+
+You read it. You read one part of it twice.
+
+!clue kinder
+
+There's a drinks menu on deck seven with one of those in it. {asked_dna ? There are several in your own phone. *Congratulations; no.* | There are several in your own phone by now.}
+
+{asked_back ? *Kinder*, he'd said, in the cabin, as if it were a symptom. | You remember how he'd asked you, in the cabin. *How is he?* As you'd ask about someone who's been moved to another ward.}
+
+eskil (sad): He's written me forty-one of those. I've never had a card like that from him in my life. I've read them till they fell to bits. And I'm not stupid, Miss Harmaja. My father hasn't got any nicer in his whole life, not once. Not even when it was cheap.
+
+He puts it back where it was. He does up the button over it.
+
+eskil (cold): So I wrote to you, and I asked. *Is he alive?* You've had nine weeks.
+
+So that's the question. It's got three words in it. It's been standing outside your door in a pullover.
+
+? You know a semicolon when you see one. You don't know anything else. He's waiting.
+* "I can't answer that. It isn't my answer to give." [reputation+5, trust+1]
+    It's the first thing you've said to him all night that you didn't have to make up. It seems that he can hear the difference. He nods.
+    eskil (soft): No. It wouldn't be.
+* "What would you do, if it were no?" [leverage+4, trust+1, asked_if_no]
+    eskil: Take my boots off, I suppose.
+    He thinks it over. He seems to find that it's a serious answer.
+    eskil (sad): And I'd want to know who's been thinking of me.
+* "Do you want an answer, or do you want another card?" [leverage+7, sharp]
+    That goes in. You see it go in. For a moment you think he'll turn round and leave.
+    eskil (cold): That's a good question. You ought to be ashamed of it.
+    eskil (sad): Both. I want both.
+
+Something cracks along the side of the ship, long and low. He lifts his head. It's a sound he knows by name.
+
+eskil (calm): We're at the ice edge. Come. You're blue, it's no colour for a secretary. I know somewhere warm, with a better view, where nobody is allowed.
+
+-> a4_bridge
+
+== 4 | The Hour That Isn't There | control-room | eskil calm
+
+:: a4_bridge @pilot
+He has a key. It's a sea pilot's key, he says, and it opens everything but the bar. For eleven years he's been bringing ships like this one in between the islands. At half past four, with this one, he'll go down a rope ladder on the outside, in the dark, onto a boat the size of a sofa, and go home.
+
+"In February?"
+
+eskil: It's my job. Yours is worse.
+
+The bridge is dark. It has to be. There's a row of windows right across the front of the world, and green light on the underside of things, and one woman at the wheel, who looks at his face, and at your coat, and then with great interest at the radar.
+
+In front, in the beam of the searchlight, the ice comes out of the night and opens.
+
+? It's very quiet. Your sleeve's touching his. Neither of the sleeves appears to have noticed.
+* Leave it there. [thrill+8]
+    It's only wool. You can feel exactly where it ends.
+* Go right up to the glass and put your forehead on it. [thrill+6, exposure+3]
+    In front of you, eleven decks of light are falling on the ice, and there's a small white figure in the middle of it, very high up. That's you. You lift one arm. A shadow a hundred metres long waves back.
+* "What am I looking at?" Let him tell you. [trust+1, asked_ice]
+    He tells you. He's got nine words for it. Grease ice, pancake, brash. He's a man who counts his words out like change, and here he's turning out his pockets. You've no idea what he's saying. You'd like him to go on.
+
+You couldn't say afterwards where the next two hours go. They're mostly about ice.
+
+At three o'clock the woman at the wheel clears her throat. She reaches up, and takes hold of the big brass clock, and turns the hand back, all the way round, until it's two again.
+
+!clue extra_hour
+
+eskil (soft): There. That's Sweden's.
+
+"What happens to the hour?"
+
+eskil: We have it twice. The log only takes one of them. {~Nobody writes down what you say in the other.|Whatever's said in the second, there's no line for it.}
+
+You think that it's a dangerous thing to tell a woman who's lying to you.
+
+~ reader
+!buzz
+< Three o'clock, Miss Harmaja. I am waiting for my page.
+
+? One minute. It doesn't matter what you say. On the wall, it's two.
+* > It's two o'clock. Look at your clock. [leverage+8, used_hour]
+    There's a long silence. You can feel somebody, somewhere on this ship, looking at a clock.
+    < That is a trick from *Nobody Swims in April*. P. 9.
+    < {asked_time ? "Ship's time." I told you so myself. | Very well.} One more hour.
+* > I'm busy. I'm being shown the ice. [thrill+5, wrote_well+1]
+    < By whom?
+    < He never lets anyone show him anything. You are not yourself tonight.
+* Let the minute go by. [reputation-3, exposure+3]
+    It's surprisingly hard. When it's over the phone goes black, and then, on another deck, somebody who's sitting in a crowd of people in a yellow coat must be looking up. You don't know why you think that.
+
+eskil: Who writes to you at this hour?
+
+"Someone who can read," you say.
+
+-> a4_knew
+
+:: a4_knew @pilot
+He nods. He's leaning on the sill with his back to the ice, so that all you can see is the outline of him, with green round the edge.
+
+eskil (calm): May I ask you something, while it isn't being logged?
+
+"Please."
+
+eskil: What's your name?
+
+It's not said unkindly. It's said as he'd ask for a depth.
+
+{said_siv ? You've practised this. You said it three times, at a basin. | You open your mouth.} "Siv Harmaja," you say.
+
+eskil (soft): No.
+
+He lets that lie there for a bit, on the sill between you.
+
+eskil: {flirted ? You told me, out there, that you'd only just met me. I did enjoy that. | Where shall I start?}
+eskil: Siv Harmaja's left-handed. I noticed at the cabin, you were holding the coat with the right. She opens the door on the chain. {offered_tea ? She has never in her life offered anyone tea. | She has never in her life asked a visitor in.} And I've met her. Twice. She's got a small scar on her chin, and she's scared of me.
+
+"So you knew..."
+
+eskil (smile): When the door opened. {bluffed ? "The answer's the same as last time." I nearly had to go for a walk. | You looked at me as if I might be interesting. She never has.}
+
+You go back, very fast, over everything that you've said to him since twenty to twelve. It takes a while. There's quite a lot of it.
+
+? He's known for three and a half hours. He's stood in the wind, and let you.
+* "Why on earth didn't you *say* something?" [trust+1]
+    He's got to look for that one. He looks for it in the ice, first.
+    eskil (sad): For nine weeks I've been asking a closed door. Then it opens, and it says, come in. I thought, I'll take that. I don't mind whose it is.
+* "You let me lie to you. You *asked* me things." [leverage+6]
+    eskil (calm): You were doing it so well. I wanted to see how it came out.
+    eskil (sad): And I'll tell you something. You're the second person who's written me a kind lie, and I'd like to meet one of them.
+* Take off the coat. Lay it on the chart table. "There. That's hers." [thrill+9, exposure+4, coat_off]
+    It's cold, without it, in one sweater. He looks. Nobody on this ship looks at a face. He does it for as long as a lighthouse needs to go round.
+    eskil (soft): Good evening.
+
+"I can't tell you my name," you say. "It's a game. The first one to say hers has lost."
+
+eskil: What does she lose?
+
+"Breakfast."
+
+He considers it.
+
+eskil (smile): Then I'll wait till you're not hungry.
+
+-> a5_ask
+
+== 5 | Is He Alive | control-room | eskil sad
+
+:: a5_ask @pilot
+So there you are, the two of you, in somebody else's hour, and there's one person on board who's got the answer. She's sitting in a bar in your coat.
+
+eskil (calm): You've got her telephone. She's got yours. You could simply ask her.
+
+You could. It hadn't struck you till now what a swap is. It's also a line.
+
+~ mine
+? He turns away, and looks at the radar, so as not to be reading over your shoulder.
+* > He's here. The son. He wants to know, Siv; I think he already does. [reputation+5, wrote_well+1, ask=kind]
+    You look at what you've written. There's a semicolon in it. It must be catching.
+* > Is Runar Sandels alive? Yes or no. [leverage+7, ask=blunt]
+    You've never written such a short thing in your life, and it's so heavy that you put the phone down on the chart table before it goes.
+* > One true answer. You signed for it. {if rule=true} [leverage+9, ask=rule]
+    > Is he alive?
+    You'd wondered, at the bar, what you would ever use that for.
+* > You told me that you hadn't worn a colour since the funeral. Whose? [leverage+6, ask=funeral]
+    You remember the way she'd touched the sleeve.
+
+The dots come up. They stop. They come up again. Ahead of the ship the ice opens, and closes, and opens.
+
+< {ask=rule ? I'd hoped that you would waste that on something. | {ask=funeral ? You kept that; I'd wondered if you would. | {ask=blunt ? You write like a telegram. | You've put in a semicolon.}}}
+< Is he standing next to you?
+> Yes.
+< Is he very angry?
+
+You look at him. He's got one hand on the back pocket, on the button. He doesn't know that he has.
+
+> No.
+
+Then for a long time nothing comes at all.
+
+!buzz
+< He died two winters ago, on a Thursday; it was his heart, he was at the desk. He'd made me promise that nobody would hear of it until the book was finished. So I finished it.
+< Then there was another one. They're waiting, you know. They're always waiting; four hundred of them.
+< The cards were mine. I'd found a drawer with every letter he'd never posted. They all began "Eskil" and they all stopped there. I thought that somebody ought to go on.
+< Please tell him that I got the wind wrong.
+
+You read it down to the end. The woman at the wheel is looking straight ahead. She's stopped blinking.
+
+eskil (worried): Well?
+
+? You've got his answer. It's in your hand, and it's lit up.
+* Give him the phone. Let her say it to him herself. [reputation+6, trust+1, told=phone]
+    He takes it. He holds it a long way off, and then he gives that up, and takes a pair of glasses out of his breast pocket, and puts them on. He looks ten years older and about six years old.
+    He reads it all the way through. He reads the part about the drawer again.
+    -> a5_after
+* Take his hand, and tell him yourself. "No, Eskil. He isn't." [thrill+5, trust+1, told=self]
+    He nods. He goes on nodding for a while, very slightly, like something at anchor.
+    "It was two winters ago," you say. "He was at his desk. She found a drawer full of letters to you. They all just said *Eskil*."
+    -> a5_after
+* "He's alive. He's working." Look him in the eye while you say it. [leverage+4, reputation-6, told=lie]
+    -> a5_lie
+
+:: a5_after @pilot
+{if asked_if_no}
+He'd told you what he would do, out there in the wind. He does it. He sits down on the pilot's stool, and unlaces his boots, and takes them off, and sets them down next to each other. He stays there in his socks, with his hands on his knees.
+{else}
+He stays where he is, with one hand on the sill. It's how you'd stand if you were waiting for a wave to go by.
+{/if}
+
+Outside, somebody has left a light on, very low, right along the edge of the ice. It's only the moon going down.
+
+eskil (sad): On a Thursday.
+
+"Yes."
+
+eskil: I brought a tanker in, that Thursday. I remember it. It was a beautiful day.
+
+He takes the card out, with the lighthouse on it, and looks at the back. You see him read it again as if it had come from another address. And you see something that you hadn't expected at all. He isn't getting colder. It's still doing what it did before.
+
+eskil (soft): *I expect that you'd have told me.* I would have, you know. About the wind. I'd have told anyone who asked.
+
+~ reader
+!buzz
+< {used_hour ? Three o'clock, again. You have had your hour. | Three o'clock, again. I am not unreasonable; I can read a clock.}
+< He lives, Miss Harmaja, or four hundred people find out by breakfast when he stopped writing. P. 212.
+
+You'd forgotten all about him. It's three for the second time. There aren't any more after this one.
+
+? Someone knows. Someone has known since page 212. Eskil's reading over your shoulder now, with his glasses on.
+* > He's dead. You know that he's dead. What is it you're really asking for? [leverage+7, reader_end=ask]
+    This time it takes the full minute. It takes two.
+    < That the other one should be allowed to stay.
+    < I have already buried one.
+* Give the phone to Eskil. "It's your father. You answer it." [trust+1, reader_end=eskil]
+    He types with one finger. He says the words under his breath.
+    > This is his son. I'm told he was a better man in the books. I'd let him live. E.S.
+    There's a pause that you could sail through.
+    < Thank you, Mr Sandels.
+    < I am so very sorry. P. 1.
+* > Tell them, then. Tell them who's been writing the good ones. [thrill+7, reader_end=dare]
+    < I could not do that. She would stop.
+    So it's a woman, you think. You don't know why. It's the *so*, it's the *could not*. It's somebody who's afraid that the light will be switched off.
+
+Then nobody writes any more. You stand next to each other at the sill, and he doesn't say much, and you don't either. The ice does the talking.
+
+eskil (calm): It's ten to four.
+
+He says it to the clock. He sounds as if he'd come up from somewhere.
+
+He looks at you. He takes his glasses off, and folds them up.
+
+-> a6_ten
+
+:: a5_lie @pilot
+He looks at you while you say it. You do it well. You've got the coat, and the voice, and even the tiredness has turned up by now and it's all your own.
+
+eskil (calm): Working.
+
+"He's always working."
+
+You wait. You'd thought that it would make him happy, or that it would make him furious. {sharp ? *Do you want an answer, or do you want another card?* you'd asked him. You've given him the card. | {said_working ? It's the second time tonight that you've told him so. It was easier when you didn't know. | It goes very quiet, behind the green lights.}} He does up the button on his back pocket.
+
+eskil (soft): Thank you. That's just how he'd have liked it put.
+
+He means it. That's the terrible part.
+
+He's known from the first second that you weren't Siv. Of course he knows now. He's standing in front of you, and he's thanking you for the trouble you took.
+
+? The hour's nearly up. You could still take it back. It's lit up, in your hand.
+* Hold out the phone to him. "I'm sorry. Read it." [reputation+6, took_back]
+    He looks at it for some time without taking it.
+    eskil (sad): That's the second time tonight that you've tried to save my life.
+    Then he puts on his glasses.
+    !set trust+1
+    -> a5_after
+* Say nothing. He knows. You know that he knows. [thrill-3]
+    -> end_kind
+* "Some people would rather have the card." [leverage+4]
+    eskil (cold): Some people would. You ought to be careful with that, you know. It's how it starts.
+    -> end_kind
+
+== 6 | Ten Past Four | harbour | eskil calm
+
+:: a6_ten @pilot
+!sound engine
+At ten past four the ferry stops for seven minutes at Långnäs. There isn't any reason to, except for a point of tax law. There's a quay with one lamp, and a shed, and a road that goes into the trees. No one gets off. No one ever gets off.
+
+You're standing at the gangway on deck three, in the white coat, next to a man with a kitbag.
+
+eskil (calm): I ought to go down the ladder at half past. It's my boat, they're waiting. But the house is here. It's twenty minutes, over the ice, there's a man with a hydrocopter who owes me a favour. I haven't been there in eight years.
+
+He looks at the quay. It's got new snow on it, and not one footprint.
+
+eskil (sad): I'd got it into my head that he'd come out onto the step.
+
+~ mine
+!buzz
+< Are you getting off?
+< I'd half thought of it myself, you know; ten past four, one lamp. It says in the timetable that someone might.
+
+? The crewman looks at his watch. He looks at you. There are four minutes left.
+* "Do you want company?" [thrill+7]
+    He doesn't answer at once. He's a man who reads the ice before he steps on it.
+    {if trust>=2}
+    eskil (soft): I'd like to say no.
+    He holds out his hand for you, over the gap.
+    -> end_island
+    {else}
+    eskil (sad): I'd like to say yes. But I don't know who I'd be taking.
+    It's a fair point. You've spent four hours making it for him. The crewman pulls in the gangway, and the quay slides away with its new snow, and nobody's walked on it.
+    -> a6_name
+    {/if}
+* "Go down your ladder. The house has waited two years. It'll wait until it's light." [reputation+5]
+    He thinks about that. You see it settle, like a ship coming round to her anchor.
+    eskil (calm): That's what he'd have said. No, it isn't. It's what *she* would have.
+    -> a6_name
+* Take his face in both hands and kiss him, in front of the crewman and a point of tax law. [thrill+11, kissed_eskil]
+    He's cold, and he tastes of coffee and salt. For a moment there's a man who weighs everything, and then there's a man who's stopped. The crewman studies the timetable. When you open your eyes there's snow in his hair, and nobody has moved, and the gangway's gone up without either of you.
+    eskil (smile): Well. I seem to have missed my father.
+    -> a6_name
+
+:: a6_name @pilot
+!bg ferry
+!sound rain
+At half past four they open a door in the side of the ship, just over the water. There's nothing on the other side of it but noise. A searchlight, a rope ladder, and a long way down a boat the size of a sofa, going at exactly the same speed as you.
+
+He's put on a red suit, with a light on the shoulder. He checks everything twice. {coat_off ? You're in your sweater. The coat's still lying on the chart table, being nobody. | He looks at your coat, and does up the top button for you, as if you were the one going over the side.}
+
+eskil (calm): You've still got a game to win.
+
+"Six hours," you say. "She's very good."
+
+eskil: Yes. I've got forty-one cards to prove it.
+
+{took_sleeve ? "You can let go now," he says. You look down. You've got him by the sleeve again. | He holds out his hand to you, bare, as if there were a paper to sign.}
+
+He swings one leg over the sill. The wind takes the rest of what he's saying, and he's got to lean in, right to your ear, to say it again.
+
+eskil (soft): I don't know what to call you, when I tell this.
+
+? The light on the boat is blinking. He's got one boot on the ladder.
+* Tell him your name. [thrill+9, reputation+5, said_name]
+    "{name}," you say.
+    You've lost. You've said it into a man's ear, on the outside of a ship, in the dark, and you've never lost anything with such pleasure in your life.
+    -> end_postcard
+* "Tell them it was the woman from 5104." [thrill+5, leverage+4]
+    eskil (smile): They won't believe me. She never lets anybody in.
+    -> end_postcard
+* Take the postcard out of his back pocket, and write your answer on the edge of it. [thrill+8, wrote_card]
+    There's hardly any room. You've got her pen, it was in the coat. You write it round the lighthouse, very small. He can't read it here, there isn't the light. You button it back in for him.
+    -> end_postcard
+
+:: end_postcard @pilot
+!bg terrace
+!show eskil soft
+You see him go down. He's quick, and he doesn't look at his feet. At the bottom he waits until the sea has come up to him, and simply steps across. The boat leans away. There's a red light on the {asked_ice ? brash, and you know the word for that now, | ice,} then there's a smaller one, and then it might be anything.
+
+At nine, in the buffet, with Stockholm going past in the sun, a woman in a yellow coat sits down across from you and orders for two. {ate_peanut ? "On *plates*," she tells the waiter, with a look at you. | She corrects the menu while she's waiting.}
+
+siv (calm): He's written to me. {took_back ? You lied to him first, he says. So did I; it took me two years to stop, and you did it in a minute. | {told=phone ? You just gave him the telephone, he says; I'd never have dared. | You told him yourself, he says, and held on to his hand; I'd never have dared.}}
+
+siv (calm): {said_name ? You've lost. It's written all over you. | I don't think that anybody won. I said mine at ten to four, to a lady with a sock; I'll tell you about it some time.}
+
+"What did you do with *him*?" you ask her. "The Inspector."
+
+siv (smile): He walks off the page. Somebody's son was of the opinion that he might. I'd like the wind checked, though.
+
+{reader_end=ask ? Two tables away an old lady with knitting in her lap lifts her cup to nobody in particular. She has already buried one, and it isn't going to be two. | You give her back her coat. She gives you your phone, at two per cent.}
+
+{wrote_card ? It takes him three weeks to find what you'd written round the edge. The answer has a lighthouse on it, too. | It's three weeks before it comes. It has a lighthouse on it.} The handwriting's dreadful. It slopes, it's got no commas, and he's obviously done it standing up.
+
+*{said_name ? {name} | To the woman from 5104}. Weather fair. Went to the house. There's a step and I sat on it. She's coming in April to do the drawer with me. She says you have to finish a letter if you've started. I have started. {kissed_eskil ? The man at the gangway asks after you. E. | E.}*
+
+? There's a lot of room left on the back. He's left it on purpose.
+* Write to him. In your own hand, with all your own mistakes. [thrill+8]
+    You start with *Eskil*. You look at that for a bit. It's a good way to begin, but you can see how somebody might get stuck there.
+    Then you go on.
+* Book the night ferry. [thrill+10]
+    An outside cabin, this time. With a real window. When the pilot comes on board at the lighthouse, at a quarter to five in the morning, there's a woman on deck ten, aft, in a coat that no one could possibly forget.
+    eskil (shocked): It's *yellow*.
+    "It was a dare," you say.
+* Send back four words. [leverage+4, reputation+3]
+    *Weather fair. Come here.*
+    It doesn't look like much. You get the impression that he comes from a family in which it would be considered a scene.
+
+!end postcard
+
+:: end_island @pilot
+!bg snow
+!show eskil sad
+You step off a ship in the middle of the night, onto an island that you'd never heard of, in somebody else's shoes. Behind you they pull up the gangway. It's the first time in years that the crewman's had to write anything in that column.
+
+The hydrocopter sounds like the end of the world, and takes twenty minutes. Then somebody switches it off, and the quiet comes down over your ears like a cap.
+
+It's a yellow house. It stands on its rock with its back to the wind. There's a step.
+
+He's got the key on the same ring as the ships. He doesn't use it straight away.
+
+Inside it's cold, and very tidy. There's a desk at the window with two chairs. One has a cushion that's been sat flat over thirty years. The other one's a kitchen chair. There's a lamp next to that, and a cardigan over the back, and a grey ring on the wood, where somebody's been putting down a cup.
+
+eskil (soft): She never took his chair.
+
+No. You can see that. She'd sat beside it, for two winters, and written to four hundred people and one son.
+
+He opens the drawer.
+
+It's just as she told you. They're on good paper. *Eskil*, it says. *Eskil*. *Eskil*, and a comma, once, in 1998. He lays them out on the desk one next to another, all in a row, and there are fifty-three of them. It's the longest letter that you've ever seen.
+
+You go out and stand on the step, because there are things that a person shouldn't be looked at doing.
+
+It gets light at about eight. It starts at the edge, and it comes across the ice, pink first, and then a colour you haven't got a name for. After a time there's somebody standing next to you with two cups.
+
+eskil (calm): There were cups.
+
+{offered_tea ? "You did promise me one," he says. "In a room without a window." | It's tea. It's terrible. You drink all of it.}
+
+? The next ship is at ten past four tomorrow morning. That's twenty hours. It isn't being logged.
+* "I'm not hungry any more," you say. "It's {name}." [thrill+8]
+    It takes him a moment. Then it takes the whole of his face.
+    He tries it out, once, quite quietly, towards the ice. He puts it on the end of a sentence about the wind. It stays on.
+* "Tell me about the wind." [thrill+4, trust+1]
+    So he tells you. It takes till noon. No one has ever asked him, and there's a very great deal of it. You put your feet on the rail of the step. It's about forty centimetres, and quite safe.
+* Say nothing. Drink your tea. [reputation+4]
+    You've had a whole night of being somebody. It's very restful, to be a person on a step.
+
+You take the ship back, in the end. You've got a cabin with a window, and a bad week to finish. He stands on the quay under that one lamp, in the snow, and puts up his hand, and doesn't wave it.
+
+There were two sets of footprints going out to the ship, and one going back. You look at them for as long as there's any light.
+
+He'll write. He's told you so. He comes from a family where it takes a while.
+
+!end island
+
+:: end_kind @pilot
+!bg ferry
+!show eskil calm
+He goes off at half past four, by a door in the side of the ship, down a ladder, in the dark. He shakes hands with you first. It's a very good handshake. It has a full stop at the end of it.
+
+eskil (calm): Give him my regards. I liked the last card best.
+
+And he does up the button over his back pocket, and goes down, and he doesn't look at you again.
+
+You stand there with the wind coming in. The phone's still in your hand. *Please tell him that I got the wind wrong.* You'd forgotten to tell him that. It might have been the one thing he could have used.
+
+At breakfast she's sitting at the window, in yellow, with an egg.
+
+siv (sad): What did you say to him?
+
+"That he's working."
+
+She doesn't say anything for a time. She's got your phone next to her plate, face down.
+
+siv (calm): Yes. That's what I'd have said. I've been saying it for two years; it gets very easy.
+
+She takes the top off the egg.
+
+siv: You were good. I knew that you would be. You had the exact type of face.
+
+It's a draw, then. Neither of you has said her own name, and Stockholm's lying there in the sun. She pays for your breakfast all the same. It tastes of nothing in particular.
+
+You get the coat back, and it's still yellow. {quick_coat ? You'd grown into it, you'd told her. | It was a dare, once.} You've hardly got it on when you find something in the pocket. It isn't yours. It's a drinks menu, with four rules on it. She's added another, at the bottom, in that small upright hand.
+
+*Next time somebody asks you a question, look at whether he's wearing gloves; the ones who've left their hands bare can take it.*
+
+You go out on deck, and look back the way you came. The ice has closed over already. You wouldn't know that anything had been through.
+
+!end kind_lie
