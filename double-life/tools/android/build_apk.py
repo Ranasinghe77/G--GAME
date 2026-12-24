@@ -26,7 +26,10 @@ ap = argparse.ArgumentParser()
 ap.add_argument('--out', default=os.path.join(ROOT, 'release', 'Folio.apk'))
 ap.add_argument('--version', default='1.0.0')
 ap.add_argument('--code', default='1')
+ap.add_argument('--debug', action='store_true', help='test build: the web view can be inspected over adb. Never goes into release/')
 args = ap.parse_args()
+if args.debug and os.path.abspath(args.out).startswith(os.path.join(ROOT, 'release')):
+    raise SystemExit('a debug build does not belong into release/')
 
 env = {k: v for k, v in os.environ.items() if k not in ('JAVA_TOOL_OPTIONS', '_JAVA_OPTIONS')}
 
@@ -119,7 +122,10 @@ run(['java', '-Xmx3g', '-cp', os.path.join(DEPS, 'r8.jar'), 'com.android.tools.r
 shutil.copytree(os.path.join(ROOT, 'dist'), os.path.join(W, 'assets', 'public'), dirs_exist_ok=True)
 for n in ('native-bridge.js', 'display-features.js'):
     shutil.copy(os.path.join(CAP, 'src', 'main', 'assets', n), os.path.join(W, 'assets', n))
-shutil.copy(os.path.join(ROOT, 'capacitor.config.json'), os.path.join(W, 'assets', 'capacitor.config.json'))
+config = open(os.path.join(ROOT, 'capacitor.config.json'), encoding='utf8').read()
+if args.debug:
+    config = config.replace('"webContentsDebuggingEnabled": false', '"webContentsDebuggingEnabled": true')
+open(os.path.join(W, 'assets', 'capacitor.config.json'), 'w', encoding='utf8').write(config)
 open(os.path.join(W, 'assets', 'capacitor.plugins.json'), 'w').write('[]\n')
 
 # 6. put it together, align, sign

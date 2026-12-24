@@ -1,4 +1,5 @@
 // The page she plays on: the scene on top, the text and the chats below, the replies under her thumb.
+import { calm } from './motion.ts';
 import { memo, useEffect, useLayoutEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
 import type { MeterId } from '../engine/types.ts';
 import { METERS } from '../engine/types.ts';
@@ -100,7 +101,7 @@ export function PlayerView({ s, onExit, onAgain }: { s: Session; onExit: () => v
   const blocks = useMemo(() => group(v.log, v.from), [ver, v]); // eslint-disable-line
   const tried = data.prog[s.story?.id ?? '']?.tried ?? [];
 
-  useLayoutEffect(() => { const el = log.current; if (el) el.scrollTo({ top: el.scrollHeight, behavior: 'smooth' }); }, [v.log.length, s.phase, s.typing]);
+  useLayoutEffect(() => { const el = log.current; if (el) el.scrollTo({ top: el.scrollHeight, behavior: calm() ? 'auto' : 'smooth' }); }, [v.log.length, s.phase, s.typing]);
   useEffect(() => { awake(true); return () => awake(false); }, []);
   useEffect(() => { if (over) s.hold(true); else s.resumeClock?.(); }, [over, s]);
   useEffect(() => {

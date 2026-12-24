@@ -9,5 +9,7 @@ import './ui/app.css';
 import './ui/old.css';
 import { createRoot } from 'react-dom/client';
 import { App } from './ui/App.tsx';
+import { watchFrames } from './ui/motion.ts';
 
 createRoot(document.getElementById('root')!).render(<App />);
+watchFrames();

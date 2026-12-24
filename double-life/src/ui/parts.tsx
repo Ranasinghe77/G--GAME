@@ -47,7 +47,12 @@ export const Figure = memo(function Figure({ art, outfit, seed, mood = 'calm', m
         g.globalCompositeOperation = 'copy'; g.globalAlpha = 1 - t;
         if (old && t < 1) g.drawImage(old, 0, 0); else g.clearRect(0, 0, w, h);
         g.globalCompositeOperation = old && t < 1 ? 'lighter' : 'source-over'; g.globalAlpha = t; g.drawImage(next, 0, 0);
-        g.globalAlpha = 1; g.globalCompositeOperation = 'source-over';
+        g.globalAlpha = 1;
+        if (!small) { // the arms end at the edge of the picture: let them fade out there
+          const f = g.createLinearGradient(0, 0, w, 0); f.addColorStop(0, 'transparent'); f.addColorStop(.07, '#000'); f.addColorStop(.93, '#000'); f.addColorStop(1, 'transparent');
+          g.globalCompositeOperation = 'destination-in'; g.fillStyle = f; g.fillRect(0, 0, w, h);
+        }
+        g.globalCompositeOperation = 'source-over';
         if (t < 1 && live) raf = requestAnimationFrame(draw);
       };
       draw(performance.now()); setOk(true);
