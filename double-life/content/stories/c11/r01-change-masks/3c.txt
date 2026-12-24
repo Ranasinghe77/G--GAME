@@ -1,0 +1,221 @@
+== 4 | The Bell and the Chair | snow | placidus worried
+
+:: j4_start @judge
+"Thank God," says the Judge, when you take his hands.
+Click. The horn. And the chalk-white face without a mouth comes off, and beneath it there's an old gentleman with a white moustache and very wet eyes.
+placidus: Derungs. Notary. (He's not supposed to say that. He says it like a man handing in his gun.) I've been sitting in that chair for an hour. Nobody came. They *skate round one*.
+He takes the Nightingale and puts it on, feathers and freckles and all. He sighs from the bottom of his heart.
+nightingale: Oh, that's better. Oh, it's so *light*.
+You tie on the Judge. It's cold as a plate inside. There's something in the lining. The hand's the same, the pencil's the same, but it's another sentence.
+*LOOK FOR THE ONE WHO KEEPS HIS FACE.*
+{looked_fox ? You think of a red back, behind a boathouse. | So the others are being accused. The Judge gets a hint.}
+There's a chair made of ice in the middle of the lake, with a fur on it, and there's a brass bell. You sit down. You feel sixty masks not looking at you.
+? You've got one hour, a bell, and a face that everybody's scared of.
+* Ring it. Hard. "The court is in session!" [thrill+7, exposure+6]
+    The orchestra stops in the middle of a bar. You hadn't known that you'd got a voice like that. It must be the acoustics.
+* Ring it once, softly, and crook your finger. [leverage+6, thrill+4]
+    It's awful how well that works. The first one to come is the General. He's walking on tiptoe.
+* Say nothing. Sit there and look, until they come of their own accord. [reputation+5, leverage+4]
+    It takes three minutes. Then somebody can't stand it any longer, and confesses to a pair of trousers.
+-> j4_cases
+
+:: j4_cases @judge
+Your telephone nearly jumps out of the muff.
+~ bench
+< Your honour, {won_stone ? a person in a waistcoat has taken four thousand francs off me with a stone. I should like to marry it. | somebody has broken my curling lane, my bar and my heart, in that order.}
+< Judge! The Surgeon. A blind horse. I demand justice. Or russets.
+< Judge, the Bishop took my trousers in 1998, metaphorically. The Gambler
+< Your honour, I have been the Bride for one hour and already three men have wept on me. Is that usual?
+< {~Can one be sentenced to dance? Asking for the Bear.|May a General cry? It is for a friend.}
+They've made a circle. You're bringing the hammer down with a frozen glove. You notice that you're good at this, and that you're enjoying it, and that it's rather the same thing as being looked at, only with the power switched on. {name} apologises to lamp posts. The Judge doesn't.
+? First case. The Surgeon against the Countess, on account of one horse.
+* "You'll walk him, every evening, along the shore." [reputation+6, thrill+3]
+    {horse_proud ? "He's proud, you know," you add. | "And he's not to be told that it's a sentence," you add.}
+    surgeon: That's the *punishment*? (He's had to turn away. He's got something in his beak.)
+* "The court wishes to see the horse." [thrill+6, exposure+4]
+    They actually fetch him. He walks across the lake, black, with a blanket on, and puts his forehead against your chalk-white one. You could hear a snowflake drop.
+* "Guilty, both of you. You'll dance it out. On one pair of skates." [thrill+7]
+    They've got four feet, two skates and no mercy. By the second round they've begun to hold each other by the waist.
+And then the General comes. He takes up his position. He says, quietly, in small letters, that he's had the sentence in his mask as well, and that he laughed. And that he's been thinking since then of something else that he once moved, in his life, and never owned up to.
+? He's shaking. It's no longer a parlour game, and everyone's noticed.
+* "What was it?" [leverage+7]
+    general: a border. (A whisper.) only on a map. only by a finger.
+* "I sentence you to speak like that for the rest of the night." [reputation+6, thrill+3]
+    general: ...thank you, your honour.
+* Take his hand, and send him home without a word. [reputation+7]
+    He salutes. It's the first time tonight that it doesn't look like a costume.
+-> j4_host
+
+:: j4_host @judge
+They keep coming now. They're queuing. It's the strangest thing: they'd skated round you all night, and now they're standing there with their masks in their hands, almost, because someone's listening at last.
+!buzz
+~ host
+< Your honour. I'm impressed. I had meant that chair for somebody who'd be ashamed to sit in it.
+< At midnight I'm putting out the lamps. Before that you will be asked for a name. Whoever moved the lanterns, nine winters ago.
+< A man drowned. You'll find that the guilty person's here.
+? You look round. There's nobody typing. There's only the waiter, putting down a glass, and picking it up again.
+* > And if I name the wrong one? [leverage+5, reputation+3]
+    < Then you'll be in good company. They did that at the time, as well.
+* > Who are you? [thrill+4]
+    < Someone who was brought up to finish what's on his plate.
+* > I don't do requests. [thrill+6, nerve_j]
+    < (Nothing. Then:) Good. The last one did.
+* > The one who keeps his face. Is it the Fox? [leverage+8, named_fox] {if looked_fox or fox_doubt or saw_laces}
+    < How long have you known that?
+    The waiter's dropped a spoon.
+You ring the bell. "I'm calling the Fox," you say.
+The circle opens. Everybody looks round. Red coat, clever muzzle, clove-scented, somebody saw him just now. The Fox doesn't come.
+-> j5_start
+
+== 5 | A Suite with a View | terrace | hortensia calm, placidus sad
+
+:: j5_start @judge
+!show hortensia calm
+But somebody else is coming. They push her across the ice in a sledge chair, three waiters, and the queue bows down like grass.
+The Widow has herself parked right next to your chair of ice, so close that the furs touch. She's looking straight ahead, at the people, like someone sitting next to you at a concert.
+widow: You're doing that very nicely. I'm told that you'll have to say a name at midnight.
+{sang ? "You sang for me just now, I believe. One hears it in the vowels." | "I don't know who you are. That's what I find so restful."}
+widow: On the top floor I have a suite. It has five windows. One lies in the bath and looks at the lake. It hasn't been let for nine years. (She's turning her ring.) I'd like somebody to live there. For good. Somebody who's able to say, clearly, in front of witnesses, *the driver was drunk.*
+? She smells of violets and camphor. It's a really beautiful hotel.
+* "For good? With breakfast?" [leverage+4, reputation-5, tempted]
+    widow: In bed. With an egg.
+    You notice that you've really thought about the egg.
+* "And why hasn't it been let, for nine years?" [leverage+7]
+    She doesn't answer straight away.
+    widow: One can see the place from up there.
+* "{asked_flowers ? White ones, wasn't it? You'd ordered them for the terrace. The day before. | Who paid for the flowers?}" [leverage+8, reputation+3, flowers_j]
+    The ring stops. Under the veil a small muscle has started to work.
+    widow: You don't have to be an enemy, you know. It's so cold, and it doesn't lead to anything.
+* Ring the bell in her ear. "Petition dismissed." [thrill+8, reputation+5]
+    All three waiters have found something very interesting in the snow.
+{took_money ? "You took my envelope," she says, very pleasantly, as they turn her round. "I only wanted to remind you what that felt like." | "Think about it," she says, as they turn her round. "You've got until midnight. It's the south side."}
+-> j5_notary
+
+:: j5_notary @judge
+!show placidus sad
+"Psst," says the Nightingale.
+He's been standing behind your chair for quite a time. He's got sequins on, he's sixty-one, and he's crying down into his feathers.
+nightingale: I'd like to report myself, your honour. But only if nobody's listening.
+You nod. It's a very good mask for nodding.
+placidus: I had the inquiry. I wrote it all down. At ten to twelve the hotel sent somebody over, whether I hadn't nearly finished, there was a cold buffet. And there was still a man there. He'd seen something through his telescope. (He's taken out his wallet.) I closed the book. I told him that he smelt of drink. That was *me*. I was the one who'd had a drink.
+He's unfolding a sheet of paper. It's in four pieces, held together by tape that's gone yellow.
+placidus: I wrote it down that night, at home. What he'd said. I've been carrying it about for nine years, next to my wife.
+? He's holding it out to you. *Barblan, T.: Lanterns walking east. One pair of legs. Young ones.*
+* "Does the man with the telescope know that you've got this?" [reputation+5, leverage+4, sent_notary]
+    placidus: I cross the street when I see him.
+    "The hut's over there," you say. "It's got a stove." He goes. He really goes, he trips over his own tail feathers.
+* {knows_walk ? "He's told me already. I believed him." | "Read it to me. Aloud."} [reputation+6]
+    He sits down in the snow, as if someone had cut a string. "Oh, thank God," he says. "Oh, thank God, there are two of us."
+* Take it, and fold it up very small. "This stays with the court." [leverage+9]
+    He looks at his empty wallet. He looks at the place where it was. You've rarely seen anybody get younger that quickly.
+Young ones. One pair of legs. You look over the lake, and think of someone who's light on his feet. You think of who doesn't carry things herself.
+-> j5_fox
+
+:: j5_fox @judge
+!show gaudenz sad
+Ten to twelve. The queue's gone. They're standing round in groups, they're putting on gloves. And then he's there. He's come from behind, in one clean line, and he's down on one knee beside your chair, on the side where nobody can see him.
+fox: You called for me.
+{named_fox ? "I had to give him a name," you say. "He'd worked it out already, I think." | "I only rang a bell," you say.}
+"You took your time."
+fox: I was half way to the station. (He's looking at his skates.) Then I met a horse. On the ice. He put his head on my shoulder. He can't have known who I was, could he, your honour? He's blind.
+He hasn't got any of his voices left. {kissed_fox ? You know the corner of his mouth. It's trembling. | He's just a man in a wool coat.}
+fox: You asked me something once. No. *I* asked *you*. What you'd do with somebody.
+? He's put something in your lap. It's a visiting card from the Grandhotel Vadret, yellowed, with three lines in ink. *Eleven lanterns. 40 m. east. For the opening. H.G.*
+* "I'd ask him whether he can carry lanterns. In the other direction." [reputation+7, fox_j]
+    fox: That's all?
+    "It's forty metres. And then you'll say it aloud. That's the longer way."
+* "I'd find out who doesn't carry things herself." [leverage+9, card_j]
+    He nods. He's kept that card for nine years. He'd thought it was for blackmailing her one day. He's never even managed to look at it.
+* "I'd dance with him. Three times. And notice nothing." [thrill+6, fox_j]
+    fox (soft): Four times. (He's nearly laughing.) You've forgotten the one with the Countess.
+!buzz
+~ host
+< {nerve_j ? I know that you don't do requests, your honour. It's time all the same. | It's time, your honour.}
+!sound knock
+-> j6_start
+
+== 6 | The Name | lake | risch intense, hortensia cold
+
+:: j6_start @judge
+!heart
+They're all standing round you in a ring. Someone's put lanterns down in front of your chair. In the front row there's the sledge chair. Behind it you see the man who rents out telescopes, and next to him there's a Nightingale, and he's got his arm round his shoulders. And over by the horn stands a big man who isn't expecting anything.
+The waiter's put down his tray. He hasn't let go of it. The horn hasn't blown. He's looking at you as if you were the last page.
+risch: Would the Judge care to say something, before we put out the lamps?
+{fox_j ? A red coat's kneeling at the edge of the ring. He's got his hand on the ribbon. | A red coat's standing at the edge of the ring. He's already got one foot in the direction of the station.}
+? It's so quiet that you can hear the candles. You've got a card in your muff, and five windows on the south side. {tempted ? You can practically smell the egg. | The bell's frozen to your glove.}
+* "One man carried the lanterns. But somebody else doesn't carry things." [leverage+8, reputation+7, exposure+5] -> j6_order
+* "The driver was drunk. That's all there is to it." [reputation-8, leverage+3] -> j6_suite
+* "Before I say a name I'd like to hear one. What's the man with the horn called?" {if knows_duri and knows_walk} [reputation+8, thrill+6] -> x_thirteen
+* Ring the bell. "I call Hortensia Gredig." [thrill+7, leverage+7] -> j6_order
+
+:: j6_order @judge
+!show hortensia shocked, gaudenz intense
+{card_j ? *Who doesn't carry things herself.* You've found out. | It's a small card for such a big thing.} You hold it up so that the light falls on it. You've got a mask on without a mouth, and it's never been so easy to speak.
+"Eleven lanterns. Forty metres east. For the opening." You turn it over. "It's signed. It's a very nice hand."
+!heart off
+Nobody breathes. The three waiters behind the sledge chair have taken their hands off it, all at the same time.
+widow: That's a forgery.
+"That's what I thought," you say. "But it smells of violets."
+? She's lifted her veil. She's not looking at you. She's looking over your head, up to the top floor, to five dark windows.
+* "You sent flowers. Did you ever send the bill to yourself?" [leverage+6]
+    {flowers_j ? "White ones," you add. "Ordered the day before." | It's a small question. It lands like a stone.}
+    widow: (It takes a long time.) Every night.
+* Hand the card on. Let it go round, from glove to glove. [reputation+6, exposure+4]
+    It goes round the whole ring. The Bear reads it twice. When it gets to the big man at the horn he can't hold it properly, with three fingers, and the General holds it for him.
+* "Take off the mask, Madame. The rest of us have done it all night." [thrill+6, leverage+4]
+    She does it herself. One bead catches in her hair. A very old woman is sitting there in the cold, in good posture.
+gaudenz: And I carried them. (He's standing up. He's got the Fox in his hand.) I'd have liked to say that nine years ago. I was asleep.
+Risch doesn't move. Then he does something that nobody'd have expected of the staff. He takes the lantern that's in front of your chair, and walks over to the eastern row, and starts to put it out.
+risch: Go west, please. All of you. (It's the voice of the host. They all know it at once, though they've never heard it.) The ice is thinner than I thought. I was so sure of myself. I'm sorry. Go west.
+{if sent_notary}
+The notary reads out the statement, at last, in feathers, in a firm voice, with the date. The man with the telescope is standing next to him, and corrects a comma.
+{else}
+You unfold the notary's sheet, all four pieces of it, and read it aloud. He's moving his lips along with you. He's known it by heart for nine years.
+{/if}
+Somebody's put a blanket round your shoulders. You're still sitting on the ice, in the chair that nobody wanted. The Bear bows to you. He's really a judge, he tells you, thirty years on the bench. He's never seen a better sitting.
+{bet_walk ? And Tumasch Barblan comes over and counts ten francs into your hand, and fifty more. "Five to one," he says. "I always pay." | And the horse is standing behind you, and he breathes on your neck.}
+!end order
+
+:: j6_suite @judge
+It isn't even hard. It's four words.
+"There," says the Widow, very softly, like somebody whose collar's been undone.
+Risch says nothing. He's looking at you, and you can see how a man takes something off a list. {fox_j ? The red coat's getting to his feet. He's looking at you through the holes in his mask, and shakes his head, and you'd like to know which of you he means. | The red coat isn't there any more.}
+? You could still take it back. It's still in the air, you can see it, it's freezing.
+* Look over to the horn. [reputation+2]
+    He isn't angry. That's the worst of it. He nods. He's heard it so often. {knows_duri ? "Duri," you say, but the mask hasn't got a mouth. | You don't know what he's called.}
+* Look at the five windows. [leverage+2, reputation-3]
+    The light's going on up there. One after the other. It really is the south side.
+* Ring the bell, so that something makes a noise. [thrill+2]
+    Everyone's flinched. Nobody comes.
+The horn blows, short. He's never blown it that short. The lamps go out, and they go home in silence, along the pretty row. The ice holds. It's only just, you hear it all the way to the shore, but it holds, for fifty-nine people, and it's as if it had been insulted.
+!sound lock
+You've got the key to number five. There's a brass plate on the door by the next morning. *{name}*, it says. It's been screwed on, with four screws. It's a wonderful bath. In the mornings there's an egg.
+One lies there and looks at the lake. In the second week you notice that there's a man who stands down there at the edge every night, next to something long and black. He's looking up. He doesn't do anything. He lifts his right hand, and holds it up against your light, and he counts the fingers.
+In the third week you ask for a room at the back. "I'm afraid not," says the porter. "It was the only condition."
+!end suite
+
+:: x_thirteen
+!show duri shocked, risch intense
+!heart off
+It's a simple question, and there's not a single person who's got the answer. You can see it going from mask to mask. *The horn. The big fellow. Him over there.* Sixty people have changed their lives three times tonight when he blew. Nobody's asked.
+duri: Me? (He looks behind him.) Cantieni. Duri Cantieni.
+"My brother," says the waiter. It just falls out of him.
+"And he's driven over this lake four hundred times," you say. "He says that the lanterns were wrong. There's a man over there with a telescope who saw them walking. So there are two already. {bet_walk ? I've got ten francs on it. | I make it three.}"
+You reach behind your head, and take off {~what you've been given|what they've put on you}, and drop it in the snow.
+"I'm {name}," you say. "I haven't got an invitation. I found it in a taxi. {told_truth ? I did mention that. | I've been wanting to say that all night.}"
+? It's very quiet. It's one minute past twelve, and nobody's put out the lamps.
+* "Your turn, Risch." [thrill+5, reputation+5]
+    risch: Risch Cantieni. (He's put the tray in the snow.) It's my party. The writing in the masks is mine. I put up the eastern lanterns wrong. I wanted to see who'd go west. (He's looking at his brother.) You told me that on Tuesday. That it won't hold.
+    duri: Yes.
+    risch: I'm sorry.
+* "Blow it, Duri. Once more. For no reason." [thrill+7]
+    duri: It's only got twelve in it.
+    "Try."
+    He lifts it. He's got tears in his moustache. It comes out quite different this time, it goes up at the end, like a question. Thirteen.
+* Turn to the red coat. Say nothing. Hold out your hand. [reputation+6, fox_n+1]
+    He's taken it. His is wet inside the glove. "Gaudenz," he says. "Gaudenz Tarnuzzer. It was me. I carried them."
+One after the other they come off. It isn't like the other times, nobody's looking the other way. The Surgeon's a dentist from Chur. The General sells umbrellas. The Bishop's a woman. The girl with the freckles is called Ladina, and she can sing, she's only ever been afraid of it. {knows_father ? "And the one on the right," says Duri, "was called Andri." And they all say it after him, sixty voices, very quietly, *Andri.* | "And my father was called Andri," says Duri. Somebody says it after him, and then all of them do.}
+In the sledge chair an old woman's holding a veil in her hand. Gaudenz has walked over to her. He's said something to her. She's shaken her head for a long time, and then no longer.
+The brothers are carrying lanterns. From the east to the west, one in each hand. Somebody joins in, and then you all do. It's a chain of lights, going very slowly the right way round.
+Nobody puts out the lamps that night. The clock on the terrace says ten past one, and somewhere round the other side somebody's teaching a blind horse to waltz.
+!end thirteen

@@ -1,0 +1,73 @@
+:: hook
+It's snowing on the platform, and there's a taxi waiting with its light on, although you didn't order one. There's a card on the back seat. It's thick and black, with a tiny silver horn on it. *One guest. Eight o'clock. The ice has been tested.* There's no name on it. There isn't even a line where one could go.
+
+"Somebody left that behind," says the driver, into his mirror. "The gentleman said that whoever finds it is the right person." He's got his hand on the gearstick. He's already pointing uphill.
+
+On the back, in pencil, in small neat capitals, it says: *YOU'LL BE SOMEBODY ELSE BY NINE.*
+
+? The mountains are up there somewhere, in the dark. You can feel them.
+* "Up," you say, and shut the door. [thrill+4]
+    He grins. He's put the snow chains on already.
+* "What did the gentleman look like?" [leverage+3]
+    "Like a waiter," says the driver. He thinks it over. "No. Like somebody who's practising."
+* Breathe on the window, and write your real name. [exposure+2, reputation+2]
+    It's frozen solid before you've finished it. By the time that you see the lake it's gone.
+
+:: echo_gaudenz {if end=red_laces or end=last_sleigh or end=long_live or end=order or end=waiter_dances}
+~ gaudenz
+< {end=red_laces ? they let us write one letter a week. this is it | i've bought white laces. it's a start}
+< are you wearing the coat
+* > The red side out. [thrill+4]
+    < good. there's a second pocket. on the brown side. have a look
+    There's a button in it, blue, one single sequin, and a clove.
+* > Which of you is asking? [thrill+3]
+    < the one without a voice
+    < the others say hello
+* > {end=long_live ? I still have the slip. | Do you sleep?} [leverage+4]
+    < {end=long_live ? i know. i'd just like to tell you that it doesn't get lighter in january | on tuesdays. it's getting better}
+
+:: echo_hortensia {if end=long_live or end=suite}
+~ widow
+< {end=suite ? One hears that you have asked for a room at the back again. | You did not come to tea.}
+< The snow is going. One can see the place quite clearly in the evenings.
+* > {end=suite ? I'd like to give the key back. | I'll come when you've stopped waiting for me.} [reputation+4]
+    < {end=suite ? So would I, my dear. So would I. | How cruel. One might have thought of it oneself.}
+* > What do you want, Hortensia? [leverage+4]
+    < Company, I believe. It is a very large hotel.
+* > Draw the curtains. [thrill+3]
+    < There are none. I had them taken down nine years ago. It seemed the least one could do.
+
+:: echo_risch {if end=waiter_dances or end=thirteen or end=red_laces or end=order or end=last_sleigh}
+~ risch
+< I've been asked to carry something at a wedding. A tray. Two hours.
+< I said that I've given it up.
+{end=waiter_dances ? You can see that he's typing. You can practically hear him looking for somewhere to put his hands. | You haven't heard from him since the lake.}
+* > And what do you do with your hands now? [thrill+5]
+    < I'm learning the accordion. It's dreadful. Duri has moved out for the time being.
+* > Are you having a nice time, Risch? [thrill+3, reputation+3]
+    < I had to go and look it up. Yes.
+* > I need somebody who knows how to be invisible. [leverage+5]
+    < When and where. I've still got the jacket. You left a clove in the pocket, or somebody did.
+
+:: echo_duri {if end=thirteen or end=order or end=no_rope or end=suite}
+~ duri
+< duri here
+< {end=no_rope ? the girl can use her hand again. she wanted you to know | i've got a letter from the canton. they've opened it again. it says, in it, that i drink milk}
+* > {end=suite ? I said that you were drunk. | Hang it on the wall.} [reputation+3]
+    < {end=suite ? yes. i was there | it hangs next to him. he always sat on the right}
+* > Do you still blow it? [thrill+3]
+    < on sundays. people wave now
+* > I've got to get across somewhere at night. Is there a way? [leverage+4, exposure-3]
+    < there's always a way in the west
+    < what time. i'll put a light out for you
+
+:: echo_surgeon
+~ surgeon
+< Madame! He has eaten a hat. It was a good hat.
+< I'm writing to everybody whom I met that night. You were the Countess, or you were the Gambler, or else I was talking to a tablecloth.
+* > I was all of them. How is he? [thrill+4]
+    < Proud! He's PROUD! I tell everyone that!
+* > Which hat? [reputation+3]
+    < The General's. There was a scene. They're now inseparable.
+* > Somebody's following me, Doctor. Have you still got that cape? [leverage+4, exposure-4]
+    < Where are you? I am a dentist, but I'm a very large one.

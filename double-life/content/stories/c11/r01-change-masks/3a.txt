@@ -1,0 +1,249 @@
+== 4 | The One Who Kept It On | cabin | gaudenz shocked
+
+:: f4_start @fox
+You've got your arms round a fox. Click, goes a tray, a long way off. And then the horn.
+He's trying to get out of it politely. He's trying to get out of it like an eel. All over the lake they're reaching for their ribbons, and you're standing in the middle of them, two people who seem to be wrestling for a coat.
+fox: Let go. Please. Madame. You don't know what you're doing.
+"I'm playing by the rules. I'd like my face."
+fox: I can't.
+And because he can't, and because people are beginning to look, he simply picks you up, and he skates off with you round the back of the boathouse like a man who's stealing a lamp.
+!sound door
+It smells of tar and rope inside. There are upside-down boats, a stove that's nearly out, and one window with the whole glittering lake in it. He puts you down on a keel. He stands with his back to the door, and his muzzle's gone crooked.
+? Three different men have danced with you tonight. Only one of them is breathing so fast.
+* Reach up, and undo the ribbon yourself. [thrill+7, fox_n+1]
+    He could step back. He puts his head down a little, so that you can reach the knot.
+* "Take it off, or I'll sing." [leverage+5, thrill+3]
+    fox: Anything but that.
+    It's the first voice again. So it is, you think.
+* "I don't need to see it. I know there's only one of you." [leverage+6, fox_doubt]
+    He laughs, and it goes wrong half way. "Since when?" {looked_fox ? "Since the telescope," you say. "You turn your coat inside out. It's lined in brown." | "Since you smelt of nobody else," you say.}
+* Sit there with your ankles crossed, and wait. [reputation+4]
+    It takes a full minute. You've never been so well entertained by somebody who's saying nothing.
+-> f4_lining
+
+:: f4_lining @fox
+!show gaudenz sad
+He's about thirty-five. He's got copper hair that's stuck to his forehead, freckles, and a mouth that's used to being amusing and has got nothing to say just now.
+gaudenz: Gaudenz Tarnuzzer. I give ski lessons. To widows, mostly.
+He holds out the mask to you, and turns away his head. You take it over to the window.
+Everyone laughed at that sentence and handed it on. In this lining there's hardly anything left of it. Somebody's been rubbing at it with a wet thumb, for hours, till the leather's gone grey and thin. You can still read it, all the same. *YOU MOVED THE LANTERNS.* He pressed hard, the man with the pencil.
+So that's the one. That mask has never changed hands. The one who dances like a rumour, the one from Vienna, the sleepy one with the lisp. {saw_laces ? The same red laces every time. You've seen them, right at the start, and you've been too pleased with yourself to count. | You look down. Red laces. They were probably red all evening.}
+{told_fox ? "You asked me what was in mine," you say. "I should have asked you twice." | "What did they write in yours," he'd asked you, out there in the dark, a little too nicely.}
+gaudenz: I put it on at eight. I read it at five past. And I thought, if I give this to somebody, I'll have to watch him laugh.
+? He's leaning on a boat. He looks as if he'd like to get in it, on dry land, and just stay there.
+* "{count_lines ? Eleven people | Half the lake} had that in their hats. You're the only one who tried to scrub it off." [leverage+6]
+    gaudenz: {count_lines ? Eleven? He wrote it eleven times? | Half the lake? He wrote it more than once?} (He's quite still.)
+    "The others were for company."
+* "Then don't tell me. Tell the stove." [reputation+5, fox_n+1]
+    That works. He gets down on his knees and puts a log on. He talks into the fire, with his back to you.
+* "Is that why you were so charming? For three hours?" [thrill+4]
+    gaudenz: No. That was you. (He rubs his face.) I'd meant to stay for one dance, and go home. I kept on coming back.
+{kissed_fox ? He's looking at your mouth, and then quickly at the stove. | He's looking at the stove.}
+gaudenz: Nine winters ago I was the lift boy at the Vadret. A big lift boy, twenty-six years old. She said, the lanterns, the whole eastern lot, forty metres nearer to the hotel. So that people coming over from Maloja should see the new terrace. (He shrugs, and it's a terrible shrug.) It's only forty metres. They weren't even heavy.
+-> f4_coat
+
+:: f4_coat @fox
+He went to bed after that. He slept wonderfully. In the morning there was a hole in the lake.
+You're cold. He puts his coat round you, the red side out, and your hand finds the pocket all on its own, as hands do. There's paper in it.
+!clue slip
+It's a bank slip, soft with folding. *9 x 1 Jan. G.H.V.* Nine payments, all on the same day of the year, and always the same sum. It's about what you'd pay for a fairly good pair of skis.
+gaudenz: The first one just came. I thought that it was a mistake. (He laughs a bit.) By the third one I'd got used to the mistake.
+!buzz
+The Fox's telephone is lying on the keel. It's crawling along in little circles, like a beetle.
+~ host
+< Good evening, Fox.
+< Everybody has changed faces three times. You have changed coats.
+< At midnight I shall put out the lamps, and we'll see each other home. I'm looking forward to finding out which way you go.
+? He's gone the colour of the ice. He's holding out his hand for the mask. "Give it here," he says. "It's mine. It always has been."
+* Put it on. "Rules are rules. I'm the Fox." [thrill+7]
+    You've got to pull the ribbon tighter. It's the warmest of them all. It smells of cloves, and of nine years.
+    gaudenz: You're mad.
+    "I'm a scoundrel. I've inherited it."
+* "First you tell me what you're going to do at midnight." [leverage+5, promised]
+    gaudenz: Go up to the bar. And say it. (He's listening to himself.) I've been going to do that since about ten past eight.
+    "Then you'll need your hands free," you say, and tie on the Fox.
+* > And which way would you go? [leverage+6, wrote_host]
+    It takes a while.
+    < That isn't your voice.
+    < Good God. Who's in there now?
+    You've already got the mask on. It seemed like the right moment.
+* "We could just go. There's a sleigh at the west shore." [thrill+5, sleigh]
+    He looks at you, and there's so much hope in it that you've got to look out of the window. "Later," you say. "Let me have a look round first. Nobody's looking for *me*." And you take the Fox out of his hands.
+He puts on the Nightingale. It's too small for him. The blue sequins and the freckles look sweet together, and utterly miserable.
+He's found the ticket, too, in the glove that you've left on the keel. *{name}*, he reads, and puts it back as carefully as if it could break.
+Outside, someone's shouting. And then more people are.
+-> f5_start
+
+== 5 | A Fox on the Ice | lake | risch cold
+
+:: f5_start @fox
+Every telephone on the lake has got the same message.
+~ host
+< Dear guests. One of you has not once changed his mask. That's against the only rule we have.
+< Would you be so kind as to bring me the Fox before midnight.
+< {~Unharmed, if possible.|He may be tickled.|Whoever brings him gets the horse.}
+You stand on the landing stage in a red muzzle and a red coat and read that. And when you look up, sixty masks have turned in your direction.
+It's rather beautiful, for a second.
+"VIEW HALLOO!" screams the General.
+? There are four ways to be a fox.
+* Skate. Right through the middle of them. [thrill+9, exposure+6]
+    They hadn't been prepared for that. You go through the Bear's legs. You take a hat with you. Behind you people crash into each other with great politeness, "Oh, I beg your pardon, Bishop," "Not at all, was that your knee?"
+* Go under the ice bar, and come out as a tablecloth. [exposure-6, thrill+5]
+    For three minutes you're the best-dressed table in the Engadine. Somebody puts his glass down on you. It's the General. He's telling somebody that foxes are vermin and that he admires them.
+* Find the Surgeon. {horse_back ? "You said russets." | "About that horse."} [reputation+5, thrill+4] -> f5_surgeon
+* Send them somewhere else. [leverage+7]
+    You've got the Fox's telephone. You've got all their numbers.
+    > HE'S IN THE KITCHEN OF THE VADRET. HE'S EATING THE SALMON.
+    It's the salmon that does it. There's a howl, and forty people in evening dress storm the terrace of the Grandhotel. The Widow has got to her feet for the first time tonight.
+-> f5_west
+
+:: f5_surgeon @fox
+surgeon: Fox! (He's got you by the scruff.) I've waited a whole evening to be allowed to catch somebody!
+{if horse_back}
+"Russets," you say.
+The beak sinks.
+surgeon: Countess? (He whispers it.) You *asked*. What he eats. I've told that to eleven people tonight. (He looks over both his shoulders.) Get under my cape. I'm a doctor. No one ever asks a doctor what he's got under there.
+{elif horse_proud}
+"He's proud," you say. "He just didn't care to look at you."
+surgeon: You! (A long pause.) I told him that. When I got changed, I went over to the stable and I told him. He put his head on my shoulder. (He's sniffing, in his beak.) Under the cape with you. Quick.
+{else}
+"You're too late," you say. "They caught him by the boathouse. I'm the decoy. There's a bonus in it."
+surgeon: There's always a bonus in it, except for me. (He sighs, and lifts up his cape.) Get in. At least let me be in on something.
+{/if}
+You travel over the lake beneath a surgeon. Around you there's barking. It's warm in there, and it smells of iodine and apple.
+-> f5_west
+
+:: f5_west @fox
+In the end you're alone. Behind you there's the light, the music, the barking. In front of you two rows of lanterns are running away over the ice, one to the west and one to the east.
+You're out of breath, and you've got to choose, and you don't think much about it. {asked_east ? *They're crooked there,* he said. *So I've heard.* | *Leave by the west,* he said. *It's the better view.*} You turn west.
+!sound steps
+"There," says somebody, quite quietly. "I knew it."
+-> f5_host
+
+:: f5_host @fox
+!show risch cold
+He's standing between two lanterns with nothing in his hands. That's what is so odd about him. You've never seen him without his tray.
+risch: Sixty people, Tarnuzzer. Fifty-nine of them would've taken the eastern row. It's nearer, it's prettier, it goes right up to the hotel. There's just one man in the valley who knows that you mustn't.
+He's got a very calm voice. It's the calm of somebody who's been practising for nine years.
+risch: They're standing exactly where you put them. I've got the drawing. I set them up again myself, one after the other. I wanted to feel how heavy they were.
+And then you understand it, all of it, both halves at once. It's his ball. The waiter's the host. And he's put out those lights in the east himself, over the thin ice, in that lovely even bend, like a man who opens a trap and sits down next to it. All for this one moment: to see who doesn't step in.
+!heart
+risch: My father was seventy-one. He always sat on the right.
+? He's still a good ten metres away. He thinks that he's got the right man.
+* Take off the mask. [reputation+6, exposure+4, bare+1]
+    You've never seen a face fall apart before. It goes in stages. First he sees that it's you. Then he sees that he's nearly...
+    risch (shocked): {wrote_host ? So that's who wrote back to me. But you went *west*. | You? But you went *west*.}
+    {told_wit ? "I asked if that was advice for the Countess, or for me," you say. "You never answered." | "You told me to," you say. "With the champagne."}
+* "They were forty metres out. And they weren't heavy." [leverage+8, spoke_for]
+    risch (intense): What did you say?
+    It's a woman's voice that's come out of the fox. He's holding on to the lantern.
+    "I'm only passing it on. It isn't mine. He said it to a stove."
+* "And the other fifty-nine, Risch? What about them?" [leverage+7, thrill+4, asked_59]
+    It goes right through him. He looks over at the light, at the people who are laughing there, at the pretty eastern row.
+    risch: There are ropes out. I've measured it. (He wets his lips.) I measured it on Tuesday.
+* Skate up to him, slowly, and hold out both your wrists. [thrill+8]
+    He takes them. He feels how thin they are, he turns them over, he looks at the holes in the mask, and his mouth opens.
+    risch: Oh no. (He says it like someone who has dropped something.) Oh no, no.
+!heart off
+From the light somebody's coming towards you, blue and glittering and too big for his mask. He's skating badly, for the first time tonight. He's got red laces.
+{~The clock on the terrace says eleven minutes to twelve.|It's ten to twelve by the terrace clock.}
+-> f6_start
+
+== 6 | Whoever Comes Forward | snow | gaudenz intense, risch intense
+
+:: f6_start @fox
+They're standing opposite each other, the Nightingale and the waiter, and you're in between, with a fox's head under your arm, or on your own.
+Nobody's saying it. You can hear that nobody's saying it. {spoke_for ? He's had half of it already, from you, in the third person. It doesn't count in the third person. | The ice ticks.}
+On the lake they've found your trail. The whole pack's coming, with torches, the Bear in front. They'll be here in two minutes. They want a fox. And from the terrace, in a sledge chair pushed by three waiters, comes the Widow.
+!show gaudenz worried, risch intense
+gaudenz (soft): {name}? Is that right? You told that to the stove, I think. I've got no idea what I'm supposed to do now.
+{promised ? "Yes, you have," you say. "You've been going to do it since ten past eight." | You've no idea either. But you've got the slip, you've got the mask, and you've got about ninety seconds.}
+{if asked_59}
+risch: I'm having the eastern row put out. Now. (He's already speaking into his sleeve.) Duri. Put them out. All of them. Don't ask.
+Over there the pretty bend goes dark, one light after the other, like someone who's thinking better of it.
+{/if}
+? Somebody's going to be the Fox in a moment. It's a question of who.
+* Put the mask on. Go to meet them. Let them open you. [thrill+9, exposure+7, reputation+5] -> f6_laces
+* "The western sleigh. Now. Both of us." Take Gaudenz by the hand. [thrill+7, exposure-4] -> f6_sleigh
+* Keep the mask, and the slip, and go and see the Widow. Alone. [leverage+9, reputation-5] -> f6_widow
+* "Give me your hand, Risch. And you, yours." Hold on to both of them. [reputation+6, leverage+3] -> f6_hands
+
+:: f6_hands @fox
+You're standing there like a customs officer between two countries. They've got very different hands. One's hot and the other's cold.
+risch: Did he sleep? That's the only thing I ever wanted to know. That night. Did he sleep?
+gaudenz: Like a log. (It's barely a whisper.) And never since.
+You can feel it in your left hand, how something lets go of something. It isn't forgiveness. It's only that he's stopped squeezing.
+The torches are very close. Somebody's barking for joy.
+? You've got their hands, and you've got half a minute.
+* Let go, put the Fox back on, and turn to face the pack. [thrill+8, exposure+6] -> f6_laces
+* "Then he's had his nine years. We're leaving." Pull Gaudenz west. [thrill+6, exposure-4] -> f6_sleigh
+* "And who told him to?" Nod towards the sledge chair. [leverage+8] -> f6_widow
+
+:: f6_laces @fox
+The torches make a ring. You're standing in the middle, red from head to foot, with your hands on your hips, and you've never been looked at so hard in your life.
+general: TAKE IT OFF, SIR!
+"The rule," you call, "says that nobody asks who's been in here! But if you like I'll tell you what he did. He carried eleven lanterns forty metres to the east. He was told to. And a man drowned."
+It gets so quiet that you can hear the wax dripping.
+You reach behind your head. You take your time. The ribbon falls, and there you are, a woman who's got a cold nose and who nobody knows. You see it on sixty mouths: she's far too young. It can't have been her.
+"I've only inherited it," you say. "Doesn't anybody miss it?"
+? Nobody moves. You could still say his name.
+* Say nothing. Wait. [reputation+7, thrill+3]
+    You've waited for him once tonight already, sitting on a keel. You're getting quite good at it.
+* Hold the mask out, into the dark. "It's still warm." [thrill+5]
+    Your arm's trembling. It's eighteen below. You don't lower it.
+* Look at the laces. Only at the laces. [leverage+5]
+    One after the other they all look down. Sixty pairs of white ones. And one that isn't.
+!show gaudenz sad
+Then the Nightingale takes a step forward, in his sequins. He undoes them himself. "That's mine," says Gaudenz Tarnuzzer. He takes the Fox out of your hand, and he doesn't put it on. He turns to face the waiter, and he says it, in one single voice, and he says it to the end.
+Afterwards nobody claps. The Bear takes off his head. He was on the inquiry, it turns out.
+They let him walk to the shore on his own.
+{if fox_n>=4}
+Half way there he turns round and comes back to you, in front of all of them.
+gaudenz: You'll be wanting the coat off me, I suppose? (He tries to smile.) Hold on to it for me. It'll be about two years, says the Bear. He's a judge.
+{else}
+He doesn't look round. But he's left you the coat.
+{/if}
+At seven in the morning you're still sitting on the landing stage. Somebody's tied something to the first of the western lanterns. It's a pair of red laces, in a bow.
+!end red_laces
+
+:: f6_sleigh @fox
+You run. You run west, with a lift boy in sequins, and behind you the whole of high society's barking.
+At the shore there's the sleigh for Maloja, with two horses and a coachman who's been paid to ask nothing. There are two rugs. {sleigh ? "Told you," you say. | "How did you know?" he pants. "I didn't," you say.}
+gaudenz: Go, go, *go!*
+The bells. The jerk. The snow gets in your mouth. Behind you the lake's getting smaller and smaller, a brooch, a coin, a spark. And at the western row a man in a white jacket is standing with his arms hanging down, and he isn't running. He knows how that is, when something gets away from you on the ice.
+You don't talk for a long time. Then Gaudenz pulls off the Nightingale and looks at her.
+gaudenz: He's got the drawing. He'll find me. He'll find me by Easter.
+? The rug's big enough. The night's got another six hours in it.
+* Put your head on his shoulder. It's a sleigh. [thrill+7, reputation-3]
+    {kissed_fox ? He still tastes of cloves. This time he keeps his eyes open. The coachman's looking at the horses' ears. | He smells of cloves, and of being afraid, and after an hour only of cloves.}
+* "By Easter you'll have written to him yourself." [reputation+6]
+    gaudenz: Will I?
+    "I'll dictate it."
+* Drop the bank slip out of the sleigh. Nine Januaries, into the snow. [leverage-4, thrill+4]
+    It flies for a surprisingly long time. He's looking after it as if he'd have liked to jump out.
+In Maloja the light's on in the station. There's a train to the south at 4:10. You've got two rugs, a red coat with two sides and no names, and on the platform he bows, and he asks you in a voice you've never heard before, a very quiet one without any Vienna in it, whether you've ever danced with him.
+!end last_sleigh
+
+:: f6_widow @fox
+!show hortensia cold
+You let the pack go past, and step out from behind a lantern when the sledge chair comes. You've got the mask on. The three waiters stop.
+widow: There you are. (She doesn't even look at you.) You'll get what you always get. In January.
+Then you hold the slip in front of her veil. Nine lines. And the Fox says, in a voice that she's never heard:
+"I've been thinking. About the word *always*."
+You can see her working it out behind all those beads. It's a woman. It's a woman who's got the coat, the mask and the paper. {asked_flowers ? "White lilac," you say, "I've looked it up in my heart. Ordered the day before, for the opening of the terrace. It came in handy afterwards." The ring's stopped again. | "Forty metres," you say. "For a view."}
+? She lifts her veil. She's got a small, clever, exhausted face, and she's looking for the price on you.
+* "The terrace. On the first of January. In my name." [leverage+9]
+    widow: You're out of your mind.
+    "No. I'm a scoundrel. It's in the family."
+* "Ten times what he got. And every year I choose the month." [leverage+8, thrill+4]
+    It's the last bit that gets her. You can see that. She'd have to think of you all year round.
+* "Nothing. Not a thing. I'll just come to tea now and then." [leverage+9, thrill+6]
+    Hortensia Gredig has been afraid of many things in her sixty years. She'd never have thought of that one. "To tea," she repeats.
+    {took_money ? You give her the envelope back as well. "I've already been paid once tonight. One doesn't like to be greedy." | You straighten her rug for her.}
+widow: And the man?
+"What man?" you say. "The Fox is standing in front of you."
+You see Gaudenz again once more, at the edge of the light. He's holding the Nightingale in his hands. He's worked out that he's free, and who's bought him, and he looks as if he'd rather have been arrested.
+Behind you a waiter goes from lantern to lantern and puts them out. He's stopped at the last one. He can't see your face, and he's never going to find out.
+Somewhere in a glove there's a ticket with *{name}* on it. You'd have to look for it.
+At midnight they shout, "Long live the Fox!" It's meant as a joke. You bow. It fits you like a glove by now, and you haven't the faintest idea when you're going to take it off.
+!end long_live
