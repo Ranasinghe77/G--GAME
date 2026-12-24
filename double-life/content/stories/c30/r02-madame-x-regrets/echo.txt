@@ -1,0 +1,62 @@
+:: hook
+It's half past three in the morning, and you're giggling.
+
+There's nobody there but you. There's the fan, there's a green lamp, there's typewriter number nine. You're biting your lip. *A voice like a door*, you type, *and arms like a cook.*
+
+It's wicked. It's so good. You look at it, and it looks back. You were at the premiere, last night, behind the palm. Nobody spoke to you. You'd got a new dress on, too.
+
+Every *e* is hanging a hair below the line. It gives the whole thing a slight limp. You've got quite fond of that.
+
+You pull out the sheet. You put it into a plain envelope, and lick it. In the morning half a million people are going to read it out to each other. They'll be horrified. They'll be looking at each other over their teacups: *who IS she?*
+
+? There's a creaking, somewhere at the back, by the broken fan. You turn round.
+* "Hello? Is somebody there?" [exposure+5]
+    There's nobody. There's a glass of sweets on a desk. It must have been the wood.
+* Turn off the lamp. Hold your breath. [leverage+5]
+    It's quite dark. You're standing there with your envelope. Someone's sucking on a sweet. No. That's the rain.
+* Bow. Deeply. To the empty room. [thrill+6]
+    You spread out your skirt. You blow kisses to the desks. You'd never do that if anybody could see you.
+
+:: echo_dorothy {if end=funeral or end=eleven or end=lastword or end=howrah}
+~ dorothy
+< Dorothy Pereira. I have received a clue by post. I did not set it. Eleven across: "She thinks that she is out of my reach." Four letters
+* > Which four? [leverage+7]
+    < The squares are already filled in. In pencil. It says HERS and then a street number
+    < It's yours, dear
+* > What does the handwriting tell you? [thrill+6]
+    < He rubs out. A great deal. He is a man who has never once been satisfied with the first word
+* > Send him one back. [reputation+5]
+    < I have. "Coward". He'll be looking for a six-letter word for days
+
+:: echo_ranajoy {if end=byline or end=signed or end=corrections or end=howrah}
+~ ranajoy
+< I've been in the picture archive. There's a man in the background of the pool photograph. He's also in the one from the tent. And he's on the tram, third face from the left
+< He's looking at the camera every time. Nobody else is
+* > What does he look like? [leverage+7]
+    < That's just it. I've looked at him for an hour. I couldn't describe him to you
+* > Print him. [thrill+7]
+    < On page one. "Do you know this man; does he know himself?"
+* > Come home. Bring the honey. [reputation+6]
+    < I've already got my hat on
+
+:: echo_deb {if end=house or end=lastword or end=funeral}
+~ deb
+< My dear. An old man has time. I had an inquiry. Somebody would like to buy the slip with your name on it. I told him that I no longer have a book
+* > And that was all? [leverage+7]
+    < He said that it didn't matter. He'd only wanted to know whether there HAD been one
+* > What did he offer? [thrill+5]
+    < Four thousand. Monthly. He knew the figure. That shook me
+* > Why are you warning me? [reputation+6]
+    < I corrected you for so long. One gets attached
+
+:: echo_supriya {if end=signed or end=funeral or end=byline or end=corrections or end=house}
+~ supriya
+< Darling. It's Supriya. I am TYPING this. By myself. It took an hour
+< There was a letter at the stage door. I read it. I READ it
+* > What did it say?? [thrill+7]
+    < "Tell her that I liked her best on the ten metre board"
+    < He has written board with an E. Even I know that that's wrong
+* > Did anyone see him? [leverage+7]
+    < The porter. He said it was a gentleman without a face. Porters drink
+* > I'm so proud of you. [reputation+7]
+    < I know. So is the whole street. I read it to them from the balcony
