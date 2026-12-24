@@ -1,0 +1,73 @@
+:: hook
+"Excuse me!" you're calling. "Excuse me! Your *wallet*!"
+
+She's fast, for somebody who's got so many bags. She's got a grey scarf on, and she's already across the road. There are four lanes. There are eleven, if one counts what's driving on them. You've got the wrong shoes on for this.
+
+You catch up with her after three streets. You've got a stitch. You're holding out the wallet to her, it's brown, it's got a lemon on it.
+
+She's looking at you. She isn't looking at the wallet.
+
+"You didn't open it," says the woman.
+
+"It isn't *mine*," you say.
+
+She's nodded, quite slowly, as if you'd told her what time it was.
+
+? "Is this your first time in Cairo?" she asks. She's got a pencil in her hand all of a sudden.
+* "I'm only here until Friday." [leverage+4]
+    "That's enough," says she. "Thursday would've done."
+* "Why are you looking at me like that?" [thrill+5]
+    "I'm wondering what size you take," says the woman with the grey scarf. She's laughed, and so you laugh, too.
+* "You ought to look after that better." [reputation+5]
+    "I look after it very well," she says. "How does one spell your name?"
+
+:: echo_shahin {if end=hangers or end=midnight or end=sherifa}
+~ shahin
+< It's Shahin. I'm in a wardrobe. It isn't mine
+< I followed a man who'd bought a ticket for YOUR street. He's standing in front of the mirror and practising saying your name
+* > How does he say it? [leverage+7]
+    < Very nicely. That's what frightens me
+    < He's got a list. It says 19.04 on it
+* > Get out of there. [reputation+5]
+    < I can't. He's hung up his coat
+    < I'm holding it
+* > Rattle. [thrill+7]
+    < ...
+    < He's gone. He ran. Oh that was WONDERFUL
+
+:: echo_nagwa {if end=zaffa or end=curator or end=encore}
+~ nagwa
+< This is Nagwa Sirry. I had a visitor. A gentleman. He wanted to know who had taught you to wait
+* > What did you tell him? [leverage+6]
+    < That one cannot teach that. One can only be stared at until one has got it
+    < He wrote it down
+* > Was he a good dancer? [thrill+6]
+    < He moved like somebody who has never been looked at. Not once. Everybody makes a little noise. He made NONE
+* > Keep your kitchen light on. [reputation+5]
+    < Always. The grandmothers would complain
+
+:: echo_gomaa {if end=breakfast or end=delta or end=sherifa or end=encore}
+~ gomaa
+< Peace be upon you madam it is Gomaa. Someone left something in my taxi again
+< It is a phone. It has no lemon. It rings and when I pick it up they ask for YOU
+* > Don't pick it up. [reputation+5]
+    < I have put it in the glove compartment with the sandwiches
+* > What does the voice say? [leverage+7]
+    < It says "Tell her that I have been standing on the left"
+    < There was no one on the left madam. There was the bus
+* > Drive it over the bridge. Eleven times. [thrill+7]
+    < With PLEASURE. I will sing to it
+
+:: echo_dalia {if end=breakfast or end=delta or end=zaffa or end=curator}
+~ dalia
+< Darling I've got something here. It came to the studio. It's a tape. No sender
+< It's got a number on it. It's not one of his. It's 1
+* > Have you looked at it? [leverage+6]
+    < It's a door. It's your door. For three hours
+    < At the end it opens and you come out and you've got odd socks on
+* > Send it on the breakfast show. [thrill+7]
+    < Oh. OH. With a phone-in?
+    < "Do you know this man's SHOES"
+* > Are you smiling, Dalia? [reputation+5]
+    < No!!
+    < I'm frowning. It's heavenly
