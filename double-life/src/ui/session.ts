@@ -349,8 +349,9 @@ export class Session {
         this.story = await loadFrame();
         this.run = new Run(this.story, { name: current().name, seed: c.seed, run: D.season(c) + 1, at: p.at, vars: { ...D.frameVars(c), ...D.startVars(c, this.story.meters, c.frame) } });
         v.from = v.log.length; v.show = []; v.chat = ''; v.heart = false;
-        this.take(); this.push({ k: 'chapter', t: 'The Ledger' });
-        this.show(`Chapter ${c.n}`, 'The Ledger', D.season(c) > 0 ? `Season ${D.season(c) + 1}` : '');
+        const title = this.story.routes.find(r => r.id === p.at)?.title ?? 'The Ledger';
+        this.take(); this.push({ k: 'chapter', t: title });
+        this.show(`Chapter ${c.n}`, title, 'The Ledger');
       } else if (p.k === 'hook') {
         this.story = await loadStory(p.id);
         this.run = new Run(this.story, { name: current().name, seed: hash32(`${c.seed}|${p.id}`), run: p.run, at: this.story.hook || 'hook', vars: D.startVars(c, this.story.meters, {}) });

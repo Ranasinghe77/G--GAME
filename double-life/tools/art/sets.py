@@ -30,7 +30,7 @@ def leaves(x, y, z, r, n, m, size=.12, sz=1.):
     p = R.normal(size=(n, 3)); p /= np.linalg.norm(p, axis=1)[:, None]; p *= r * R.random((n, 1)) ** .4; p[:, 2] *= sz; p += (x, y, z); a, b = R.normal(size=(n, 3)), R.normal(size=(n, 3)); a /= np.linalg.norm(a, axis=1)[:, None]; b -= (a * b).sum(1)[:, None] * a; b /= np.linalg.norm(b, axis=1)[:, None]; s = size * (.6 + .8 * R.random((n, 1)))
     v = np.stack([p - a * s, p - b * s * .45, p + a * s, p + b * s * .45], 1).reshape(-1, 3); add(m, v, [(4 * i, 4 * i + 1, 4 * i + 2, 4 * i + 3) for i in range(n)])
 def light(kind, x, y, z, power, col='#ffd9a8', to=None, size=.5, angle=50, blend=.4):
-    d = bpy.data.lights.new('l', kind.upper()); o = bpy.data.objects.new('l', d); bpy.context.collection.objects.link(o); o.location = (x, y, z); d.energy = power; d.color = hexl(col)
+    d = bpy.data.lights.new('l', kind.upper()); o = bpy.data.objects.new('l', d); bpy.context.collection.objects.link(o); o.location = (x, y, z); o.visible_glossy = False; d.energy = power; d.color = hexl(col)
     if kind == 'area': d.size = size
     else: d.shadow_soft_size = size * .3
     if kind == 'spot': d.spot_size = math.radians(angle); d.spot_blend = blend
@@ -50,20 +50,20 @@ def panels(w, d, h, col, n=5, y=None):
     for i in range(n): x = -w / 2 + (i + .5) * w / n; box(x, y - .03, .25, w / n * .8, .05, h * .27, M(col, .5)); box(x, y - .03, h * .38, w / n * .8, .05, h * .5, M(col, .5))
 def city(y=30, w=70, h=38, z=-6, sky=('#0b1030', '#5a2a5c', '#e0764a'), lit=.32, x=0, strength=1.1, seed=None, moon=False, water=False, dens=1.):
     """painted skyline on a large glowing card"""
-    r = np.random.default_rng(seed if seed is not None else int(R.integers(9999))); W, Hh = 1100, 640; t = np.linspace(1, 0, Hh)[:, None]; s = [np.array(hexl(c)) for c in sky]; im = np.where(t[..., None] > .45, s[1] + (s[0] - s[1]) * np.clip((t[..., None] - .45) / .4, 0, 1), s[2] + (s[1] - s[2]) * np.clip((t[..., None] - .2) / .25, 0, 1)) * np.ones((Hh, W, 3)) * .55
-    if moon: yy, xx = np.mgrid[0:Hh, 0:W]; d = np.hypot(xx - W * .68, yy - Hh * .2); im += np.exp(-(d / 60) ** 2)[..., None] * .25; im[d < 26] = (1.2, 1.15, 1.)
+    r = np.random.default_rng(seed if seed is not None else int(R.integers(9999))); W, Hh = 2200, 1280; t = np.linspace(1, 0, Hh)[:, None]; s = [np.array(hexl(c)) for c in sky]; im = np.where(t[..., None] > .45, s[1] + (s[0] - s[1]) * np.clip((t[..., None] - .45) / .4, 0, 1), s[2] + (s[1] - s[2]) * np.clip((t[..., None] - .2) / .25, 0, 1)) * np.ones((Hh, W, 3)) * .55
+    if moon: yy, xx = np.mgrid[0:Hh, 0:W]; d = np.hypot(xx - W * .68, yy - Hh * .2); im += np.exp(-(d / 120) ** 2)[..., None] * .25; im[d < 52] = (1.2, 1.15, 1.)
     base = int(Hh * (.62 if water else .97))
     for layer in range(3):
         px = 0; shade = np.array(hexl(sky[1])) * (.30 - .10 * layer) + .004
         while px < W:
-            bw = int(r.integers(24, 78) * (1 + .3 * layer)); bh = int(Hh * (.62 - .14 * layer) * (.35 + .65 * r.random()) * (.62 if water else 1)); x1 = min(W, px + bw)
+            bw = int(r.integers(48, 156) * (1 + .3 * layer)); bh = int(Hh * (.62 - .14 * layer) * (.35 + .65 * r.random()) * (.62 if water else 1)); x1 = min(W, px + bw)
             if r.random() < .93 * dens:
-                im[base - bh:base, px:x1] = shade; sx, sy = int(r.integers(6, 10)), int(r.integers(8, 13)); warm = r.random() < .7
-                for a in range(base - bh + 6, base - 4, sy):
-                    for b in range(px + 4, x1 - 5, sx):
+                im[base - bh:base, px:x1] = shade; sx, sy = int(r.integers(11, 20)), int(r.integers(15, 26)); warm = r.random() < .7
+                for a in range(base - bh + 12, base - 8, sy):
+                    for b in range(px + 8, x1 - 10, sx):
                         if r.random() < lit * (.5 + .5 * layer / 2 + .2): im[a:a + sy // 2, b:b + sx // 2] = np.array((1.5, .86, .34) if warm else (.62, .88, 1.3)) * (.35 + r.random())
-            px = x1 + int(r.integers(0, 7))
-    if water: m = im[2 * base - Hh:base][::-1]; k = Hh - base; m = m[:k]; q = np.stack([np.roll(m[i], int(5 * math.sin(i * .9) + r.integers(-3, 4)), 0) for i in range(len(m))]); im[base:base + len(q)] = q * .55
+            px = x1 + int(r.integers(0, 14))
+    if water: m = im[2 * base - Hh:base][::-1]; k = Hh - base; m = m[:k]; q = np.stack([np.roll(m[i], int(9 * math.sin(i * .45) + r.integers(-5, 6)), 0) for i in range(len(m))]); im[base:base + len(q)] = q * .55
     img = bpy.data.images.new('city', W, Hh, float_buffer=True); img.pixels.foreach_set(np.dstack([im, np.ones((Hh, W))])[::-1].astype(np.float32).ravel()); m = M('#ffffff', emit=strength, img=img.name); quad(m, (x - w / 2, y, z), (x + w / 2, y, z), (x + w / 2, y, z + h), (x - w / 2, y, z + h))
 def window(x, y, z, w, h, nx=2, nz=3, frame='#1c1720', side=0):
     m = M(frame, .4); t = .06
@@ -76,7 +76,7 @@ def wall_with_hole(y, w, h, x0, x1, z0, z1, m):
 def lamp(x, y, z=.0, h=.55, shade='#e8b878', on=1., s=1.):
     cyl(x, y, z, .09 * s, .03, GOLD); cyl(x, y, z, .015 * s, h, GOLD); cyl(x, y, z + h * .8, .19 * s, .24 * s, M(shade, emit=3.2 * on), .12 * s); light('point', x, y, z + h + .28 * s, 16 * on, '#ffc27d', size=.5)
 def floorlamp(x, y, h=1.55): cyl(x, y, 0, .16, .03, DARK); cyl(x, y, 0, .015, h, GOLD); cyl(x, y, h - .05, .24, .3, M('#f0c288', emit=3.4), .16); light('point', x, y, h + .35, 30, '#ffc27d', size=.6)
-def pendant(x, y, z, r=.2, col='#ffc98a', top=3.2, power=22): tube(BLACK, [(x, y, z), (x, y, top)], .008); cyl(x, y, z - .05, r, r * .9, M('#1a1418', .4), r * .25); sph(x, y, z - .03, r * .38, M(col, emit=16)); light('spot', x, y, z, power * 2.4, col, (x, y, 0), .4, 125)
+def pendant(x, y, z, r=.2, col='#ffc98a', top=3.2, power=22): tube(BLACK, [(x, y, z), (x, y, top)], .008); cyl(x, y, z - .05, r, r * .9, M('#1a1418', .4), r * .25); sph(x, y, z - .03, r * .38, M(col, emit=16)); light('spot', x, y, z - .05 - r * .42, power * 2.8, col, (x, y, 0), .25, 140)
 def sconce(x, y, z=1.9, col='#ffc27d', power=9): cyl(x, y, z, .06, .22, M(col, emit=8), .09); light('point', x, y - .16 if y > 0 else y, z + .3, power, col, size=.4)
 def chandelier(x, y, z, r=.6, n=12, top=5., power=120):
     tube(GOLD, [(x, y, z), (x, y, top)], .02)
@@ -119,7 +119,9 @@ def palm(x, y, h=1.2, m=M('#23503a', .5), pot=True, n=11, L=.8):
 def bulbs(p0, p1, n=12, sag=.35, col='#ffc98a', e=14):
     p0, p1 = np.array(p0, float), np.array(p1, float); t = np.linspace(0, 1, n * 2 + 1); q = p0 + (p1 - p0) * t[:, None]; q[:, 2] -= sag * 4 * t * (1 - t); tube(BLACK, q, .008, 5)
     for i in range(1, len(q), 2): sph(q[i, 0], q[i, 1], q[i, 2] - .06, .045, M(col, emit=e), n=8)
-def beam(x, y, z, tx, ty, r=.7, col='#ffe2b0', a=.10, z1=0): n = 20; b = np.linspace(0, 2 * np.pi, n, endpoint=False); v = np.concatenate([np.stack([x + .06 * np.cos(b), y + .06 * np.sin(b), np.full(n, z)], 1), np.stack([tx + r * np.cos(b), ty + r * np.sin(b), np.full(n, z1)], 1)]); add(M(col, emit=1.3, alpha=a), v, [(i, (i + 1) % n, n + (i + 1) % n, n + i) for i in range(n)])
+def beam(x, y, z, tx, ty, r=.7, col='#ffe2b0', a=.10, z1=0):
+    n = 28; b = np.linspace(0, 2 * np.pi, n, endpoint=False)
+    for q in (.35, .55, .72, .87, 1.): v = np.concatenate([np.stack([x + .06 * q * np.cos(b), y + .06 * q * np.sin(b), np.full(n, z)], 1), np.stack([tx + q * r * np.cos(b), ty + q * r * np.sin(b), np.full(n, z1)], 1)]); add(M(col, emit=1.3, alpha=round(a / 4, 4)), v, [(i, (i + 1) % n, n + (i + 1) % n, n + i) for i in range(n)])
 def door(x, y, w=.95, h=2.15, col='#4a2417', side=0, num=True):
     if not side: box(x, y, 0, w + .2, .1, h + .1, M('#2a1712', .5)); box(x, y - .05, 0, w, .06, h, M(col, .4)); box(x, y - .09, .3, w * .7, .02, .7, M(col, .3)); box(x, y - .09, 1.15, w * .7, .02, .8, M(col, .3)); sph(x + w * .4, y - .13, 1.02, .035, GOLD, n=8)
     else: box(x, y, 0, .1, w + .2, h + .1, M('#2a1712', .5)); box(x - .05 * side, y, 0, .06, w, h, M(col, .4)); box(x - .09 * side, y, .3, .02, w * .7, .7, M(col, .3)); box(x - .09 * side, y, 1.15, .02, w * .7, .8, M(col, .3)); sph(x - .13 * side, y - w * .4, 1.02, .035, GOLD, n=8); num and box(x - .1 * side, y, 1.62, .01, .16, .09, M('#f0c66e', .3, emit=.5))

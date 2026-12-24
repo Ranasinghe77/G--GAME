@@ -1,0 +1,1251 @@
+// The frame of Secret Mode. a1..a6 = seasons of the Ledger, p_ = scenes in between.
+
+:: a1_open
+!bg hotel-corridor
+!show raf smirk
+{if season>=7}
+There's a new parcel. Of course there is.
+{if fate=burned}
+You watched that book burn. You held the matches.
+{elif fate=kept}
+The book has been under your mattress for weeks. You check. The mattress is there.
+{elif fate=passed}
+You left that book on a train for a stranger. So the stranger's been reading.
+{elif fate=sunk}
+That book is lying at the bottom of the sea, under a lighthouse. The paper isn't even damp.
+{/if}
+raf: I know. I said the same thing. Out loud, in the van.
+{else}
+Quarter to midnight. Somebody knocks on a door that isn't supposed to be yours.
+You have eleven keys. Eleven doors in seven cities, and behind each of them you're somebody else: other shoes, other friends, another reason to be out late. Nobody knows about all eleven. That's the whole beauty of it.
+raf: Parcel. For, hang on. "The woman with eleven keys."
+{/if}
+He's in a leather jacket with rain on it, and he holds out a pen as if he'd be sorry if you took it too quickly.
+Inside there's one sheet, torn out of an account book. Four columns in purple ink. *Date. Place. What she did. Seen by.* Your last three nights are on it, down to the minute, and down to the song. And in the fourth column, three times, in the same tidy hand: *me.*
+!buzz
+~ led
+< Good evening. I keep your book.
+< The next page is blank. I should hate to have to write "stayed in".
+? The courier is pretending to read his own delivery list. It's upside down.
+* > Who is this? [exposure+3]
+    < You sign with eleven names and you ask me for one.
+* > Write this down: she laughed. [thrill+5, nerve+1]
+    < Written. 23:49. "She laughed." You see how it works.
+* "Who gave you this?" you ask the courier. [leverage+4, raf+1]
+    raf: A box. In a wall. In an office with nobody in it. I only looked for ten minutes, so I'm practically not involved.
+    raf: I'm Raf. In case you need to complain about me.
+* Tear the page in half, and give him one half back. [nerve+1, reputation+3]
+    raf (smile): "Return to sender." Nobody's ever done that to me with this much feeling.
+    raf: I'm Raf. I'll find out who the sender is.
+!sound paper
+Under the page, at the bottom of the box, there's something else. It isn't a threat. It's an invitation, and it starts tonight.
+
+:: a1_1
+!bg windows
+!show raf calm
+The new page has come under the door, while you were standing on the other side of it.
+You read it twice, because reading about yourself is worse than a mirror and better than a compliment. The place is right. The hour's right. What you said to him on the stairs is right, word for word.
+And then: *She wore blue.*
+!clue error
+You didn't. You've never worn less blue in your life.
+Raf is sitting on the window sill with a paper cup. He says he was in the area. It's a very large city, and he's always in the area.
+raf: So he wasn't there. Somebody tells him. And somebody's colour-blind, or in a hurry, or lying to him.
+!buzz
+~ led
+< I trust that the entry is accurate?
+* > Perfectly. Every word. [leverage+7, knows_error]
+    < I'm glad. Accuracy is the only courtesy I have.
+    You keep the mistake. It's the first thing in this whole affair that belongs to you.
+* > The dress was green, you amateur. [thrill+4, nerve+1]
+    There are three dots, for a very long time.
+    < I shall correct it in red.
+    < I shall also have a word with somebody.
+* > You missed the best part. After midnight. On the roof. [thrill+6, leverage+3]
+    There was no roof. You wait.
+    < I see. I was told that you went home.
+    raf (smile): Oh, that's nasty. Now he can't trust his own spy.
+
+:: a1_2
+!bg bar
+!show raf worried
+It isn't a page this time. It's a form, printed on heavy cream paper with room for your signature.
+*Policy of Silence. The undersigned undertakes that nothing contained in the book shall become known. Premium payable in kind. First instalment: tonight, 22:00, at the long bar of the Meridian. Stand under the big lamp. Raise your glass to the third man from the left. Say nothing. Leave at once.*
+Raf holds the paper up against the bar lights, because he does that with all paper, he can't help it.
+!clue watermark
+raf: Look. There's a lighthouse in it. "Quandt Mutual." My aunt had a policy with them. She insured her piano.
+It's 21:57. You're wearing the wrong dress for being looked at, so everybody's looking.
+? The third man from the left turns his head.
+* Raise the glass, hold his eyes, and leave. [thrill+7, exposure+4, paid+1]
+    The whole bar goes quiet, one stool after the other. You're on the street before you breathe out.
+    ~ led
+    < Premium received. You're covered until the end of the month.
+    < He's a judge, by the way. I thought it would amuse you.
+* Raise it to the fourth man. [nerve+1, thrill+5, leverage+3]
+    He's so surprised that he raises his own, and then his hat, and he isn't wearing a hat.
+    ~ led
+    < That was not the agreement.
+    > Write it down.
+* Sign the form with a name from door number six. [leverage+6]
+    ~ led
+    < This person doesn't exist.
+    > She's got a better reputation than I have.
+* Turn the lamp off. [exposure-5, nerve+1]
+    It has a little brass chain. You've always wanted to know. In the dark somebody applauds.
+
+:: a1_3
+!bg archive
+!show raf intense
+The office of Quandt Mutual has been closed for eleven years. The lock on the cellar door is eleven days old.
+You go first, because he said that he should.
+Shelves up to the ceiling. On every spine there's a surname and a sum. Behind this door lies everything that anybody in this city ever wanted to keep quiet, with the price of keeping it quiet, in purple ink.
+raf: There's a gap here. "Eleven keys." No dust.
+raf (cold): And there's this one. "Nazari, R."
+He takes it down, and puts it back unopened, and doesn't say anything else, and for once you don't either.
+!heart
+Two rows further on somebody is breathing. He's trying to do it quietly, and he's got a cold.
+?9 The light goes out.
+* "I have your mistake in my handbag," you say into the dark. [leverage+6, thrill+4] {if knows_error}
+    Something falls. It sounds like glasses.
+* Take Raf's sleeve and stand completely still. [raf+1, exposure-3]
+    He smells of rain and cardboard. The breathing goes past at arm's length, stops, and says "Good evening" to nobody.
+* Walk towards the breathing. [thrill+7, nerve+1]
+    A door bangs. On the floor, still warm from somebody's nose, there's a pair of reading glasses.
+* Sneeze. [thrill+3]
+    "Bless you," says the dark. And then: "Oh, dear."
+!heart off
+On the way out Raf is quiet. On the last stair he says that some people have a page in there because of something they did, and some because of something that they couldn't stop. He doesn't say which one he is.
+
+:: a1_close
+!bg clocktower
+!show tobias worried
+He's waiting under the big clock, where he has told you to come, with a hat in both hands. You'd been expecting a wolf. You've been given an uncle.
+tobias: Quandt. Tobias. I insured reputations for thirty years. I'm afraid that you're the worst risk I've ever seen, and I had a bishop.
+"You've been threatening me for weeks."
+tobias (sad): I sent warnings to my clients for thirty years. Nobody reads a warning, {name}. But people keep every single threat. They take it out at night and look at it.
+He's been trying to make you careful. Somebody has offered him money for your book, a great deal, and then a great deal more.
+tobias: I said no. I've brought it to you. It's in my...
+He looks at his empty hand. He looks at the bench. He looks like a man who's put down his umbrella on a train.
+!sound steps
+Far below on the stairs a woman's heels are walking away, not hurrying at all.
+? Your whole life so far has just left by the front door.
+* "You're going to help me get it back." [leverage+6, quandt=ally]
+    tobias: I'm fifty-eight. I have a hip. (He puts on his hat.) Yes. Very well. Yes!
+* "Go home, Tobias. And stop writing to women at night." [reputation+5, quandt=home]
+    tobias (soft): I shall miss it. You were such good reading.
+* Laugh until you have to sit down. [thrill+6, quandt=friend]
+    After a moment he sits down as well, and then he laughs too, with his mouth shut, like somebody who's out of practice.
+* "Who offered you the money?" [leverage+4, quandt=ally]
+    tobias: A lady with a hammer. She said, "Everything has its evening, Herr Quandt."
+!show raf calm
+Raf's at the bottom of the tower with the engine running. He saw her. He says she had the calmest walk he's ever seen on a thief.
+
+:: a2_open
+!bg auction
+!show ines smile, raf worried
+The invitation is as thick as a slice of cheese. *An Evening of Other People's Evenings.* Forty gilded chairs, forty people with numbers in their laps, and on the easel where the painting ought to be there's a sheet of paper in purple ink.
+It's yours. It's page four. You remember page four very well.
+ines: Lot number one. Anonymous, female, contemporary. A night on a hotel roof, with witnesses. Notice the line. Notice the nerve.
+She doesn't read it out. She only turns it a little towards the light, so that the front row sees that there's something to read. You have to admit that it's beautifully done.
+ines: Shall we say five hundred?
+Eleven numbers go up. Not one of these people knows that you're the woman in the third row with the bare back.
+? Inês Carvalhal knows. She's looking straight at you, and she lifts one eyebrow, like a glove thrown down.
+* Bid for yourself. [exposure+4, thrill+5, reputation-3]
+    You put your hand up. At nine hundred you're alone with a man behind the pillar. At two thousand you find out how much you think you're worth, and it's a little less than he does.
+* Stand up slowly, and read the page aloud, by heart. [thrill+9, exposure+8, nerve+1]
+    You give them the first six lines. Then you sit down, just before the good bit. The price doubles.
+    ines (smirk): The lady has a voice. Two thousand five hundred.
+* Send Raf up to carry it off the stage. [raf+1, leverage+3]
+    He goes up there in his leather jacket and says "Collection for lot one" in such a bored voice that two porters help him. He makes it as far as the door.
+* Look at the bidders instead of the page. [leverage+7]
+    You learn eleven faces. One of them blushes when the page is turned. One of them doesn't look at it at all, and that's the one who's buying.
+ines: Sold. To paddle nine.
+Behind the pillar there's nobody any more.
+
+:: a2_1
+!bg gallery
+!show ines calm
+"You may have page seventeen," says Inês Carvalhal, "for nothing."
+It's hanging in the middle of the long wall, in a gold frame, between two saints. The gallery's full. People are walking past with little glasses in their hands, and they take page seventeen for a joke, or for art.
+ines: I'll tell you what I do. I sell the thing that people didn't dare to do themselves. So dare something, my dear lot. Here. Now. If anyone in this room puts down his glass, the page is yours.
+She sits down on the bench and crosses her ankles. She's got all evening.
+? Sixty people. Two guards. One velvet rope.
+* Step over the rope and pose as part of the exhibition. [thrill+8, exposure+6, pages+1]
+    You stand between the saints with your chin up and your shoulders bare, and you don't blink. A critic walks round you twice. He puts down his glass, to write.
+* Go up to the best-looking stranger and whisper page seventeen in his ear. [thrill+7, pages+1]
+    By the fourth line he's stopped breathing through his nose. By the sixth he needs both hands. The glass is standing on a saint.
+* Take the frame off the wall and walk out with it. [exposure+6, leverage+4, pages+1, nerve+1]
+    "It's all right," you tell the guard. "It's about me." That happens to be true, and truth has a tone of voice. He holds the door open.
+* "No. You do it." [leverage+6]
+    For the first time she's got nothing to say. She looks at the rope as if it were very high.
+    ines (soft): Nobody would put down a glass for me.
+    You take note of that. You'll need it.
+!sound glass
+
+:: a2_2
+!bg garage
+!show raf shocked
+His van won't start, so you look for a torch in his bag, and there's no torch in his bag. There's a wooden paddle with a brass number on it.
+Nine.
+!clue paddle
+He stops with one hand on the bonnet. The oil lamp is hanging behind him, and you can't see his face.
+raf: All right. I was going to tell you that. In a better way. With a drink in it.
+"You've been buying me."
+raf: Four pages. It's all the money I ever had. It's quite a lot of the money I never had.
+? It's very quiet in the garage. Water's dripping, somewhere at the back.
+* "And? Were they good?" [thrill+5, raf+1]
+    raf (soft): I didn't read them. (He scratches his neck.) I read half of one. I stopped at the zip.
+* "What have you done with them?" [leverage+4, raf+1]
+    He takes a jam jar out of the glove compartment. It's full of ash, and the ash is purple.
+    !clue ashes
+* "Everyone wants a page. I thought you wanted to talk to me." [raf-1, reputation+3]
+    That one hits him somewhere under the jacket. He puts the paddle on the bonnet, between the two of you, like a gun in a film.
+    raf (sad): Paddle's yours. I'll drive you wherever you like. I'll shut up.
+* Take the paddle, and hit the engine with it. [thrill+4, nerve+1]
+    The van starts. You both look at it.
+    raf (smile): I've been doing that wrong for years.
+Later on, in the van, he says it to the windscreen. Somebody once bought *his* page and didn't burn it. He's been driving at night ever since.
+
+:: a2_3
+!bg art-studio
+!show ines soft
+No numbers tonight and no chairs. A studio under the roof, twelve easels, twelve sheets with cloths over them, and Inês barefoot with her shoes in her hand. She has sent everyone away.
+ines: A private viewing. I wanted you to see it once as I see it.
+She pulls off the first cloth. She's not hung up your scandals. She's hung up the lines in between. *She gave the doorman her umbrella. She stood in the rain and counted to ten. She laughed for no reason, 02:14.*
+ines: That's what they pay for, you know. They say it's the other thing. But they always read this bit twice.
+She pours two glasses. She offers you a half share: half of every page, and your name on none of them. In a year you'd never need any of your eleven doors again.
+? It's a real offer. That's what's so dangerous about it.
+* "Half? I'm the only one who's doing any work." [leverage+7, deal+1]
+    ines (smirk): Sixty.
+    "Seventy. And I choose the evenings."
+    She laughs. It's probably the first time that she's enjoyed being robbed.
+* "Close the book, Inês, and come out with me." [thrill+7, ines_out]
+    She looks down at her shoes. She looks at the window. You can see her wanting it, and you can see how old the fear is.
+    ines: Ask me again. Ask me when it's too late to be sensible.
+* Touch your glass to hers and set it down untouched. [reputation+5, nerve+1]
+    ines: You're quite right. I'd have thought less of you.
+    She takes the cloth and covers you up again, line by line, very gently.
+* "Who's looking after the rest of the book tonight?" [leverage+5]
+    She stops. The bottle's still in her hand.
+    ines (worried): It's in the safe. (Then) Why do you ask?
+
+:: a2_close
+!bg auction
+!show ines intense, raf intense
+The last lot is the whole book. It lies under a glass bell, wrapped in brown paper, and every chair's taken.
+Raf is standing behind the pillar with paddle nine. He's sold the van. You only found out ten minutes ago, and you're still not done being angry about it.
+ines: Ten thousand. Twelve. The gentleman at the back. Fourteen.
+? Raf's at the end of his money. You can see it, he's stopped swallowing.
+* Put your eleven keys into the bowl on the table. [thrill+8, raf+2, reputation+3]
+    They make a noise like a small accident. "Eleven doors," you say. "Someone work that out for me." Nobody goes higher. Nobody could.
+* "It's stolen!" you call. "And I'm the owner." [exposure+9, leverage+4, nerve+1]
+    You've never heard forty people turn round before. It sounds like birds. It's the best entrance you've ever made, and you've been in the room the whole time.
+* Walk up, lift the glass bell, and open the paper. [thrill+7, nerve+1]
+    A guard starts moving. Inês lifts one finger, and he stops.
+* Nod to Inês. She knows what you've got on her. [leverage+8]
+    She closes her eyes for a moment.
+    {if ines_out}
+    "Sold," she says, long before the end, "to the lady who asked me out."
+    {else}
+    "Sold," she says, far too early. She'll have to explain that to somebody.
+    {/if}
+!sound paper
+Then the paper's open, and there's a telephone directory in it.
+ines (shocked): I packed it myself. At six. I gave it to you.
+"To me?"
+ines: You came to the back door. You were in a hurry. You had your hair up. You *signed* for it, {name}.
+She turns the receipt round. It's your name. It's your handwriting. At six o'clock you were on the other side of town.
+
+:: a3_open
+!bg hotel-lobby
+!show anselm smile
+"Back so soon, Miss {name}?"
+Anselm Brede has been the night porter at door number four for longer than the door's been there. He's never once been wrong about a guest. He's holding out a key, and he already knows that something isn't right, because you're not taking it.
+anselm: You went up an hour ago, miss. You had your collar up. You wished me a good night.
+You turn the guest book round. There you are. One hour ago. Room, name, flourish.
+!clue signature
+It's perfect. It's so good that for a second you try to remember doing it. But there's a full stop after it, and you've never in your life put a full stop after your own name.
+!buzz
+~ dagny
+< hi. sorry. don't be angry
+< i just wanted to know what the bed's like
+? The lift is standing at the fourth floor.
+* > Stay there. I'm coming up. [thrill+6, nerve+1]
+    < oh i hoped you'd say that
+    < i've already gone though. i left by the kitchen like you do
+* > You forgot something. I never use a full stop. [leverage+6]
+    Nothing, for a whole minute.
+    < thank you
+    < really. nobody ever gives me notes
+* > What did you do up there, as me? [thrill+4, exposure+3]
+    < i ordered oysters. i was rude to a man in the corridor. i danced a bit
+    < it's exhausting being you. how do you do it every night
+* Ask Anselm to describe her. [leverage+4]
+    anselm: Like you, miss. (He thinks.) No. Like someone who's read about you.
+On your pillow there's a single oyster shell, washed clean, and a page from the book. She's added a line of her own.
+
+:: a3_1
+!bg dressing-room
+!show dagny smile
+It's written across the mirror in lipstick, and it isn't your shade.
+*YOU DIDN'T DARE. I DID.*
+And below it there's a list. She's gone back to four of your places. She's done what you left undone there: the toast that you swallowed, the door that you didn't open, the man you didn't kiss. She's put down the time next to each of them, like a receipt.
+There's a photograph stuck in the frame. A woman with her collar up, seen from behind, on a table, in front of a hundred people. You know the coat. You're wearing it.
+!buzz
+~ dagny
+< i'm better at you than you are
+< your turn. 40 minutes. do one that i left undone
+* > Name it. [thrill+7, exposure+5, nerve+1]
+    < the balustrade at the opera. shoes off. all the way along
+    You do it with thirty seconds to spare, and somebody on the second tier drops his programme, and it takes a very long time to land.
+    < oh my god
+    < ok. you're still you
+* Kiss the mirror. Take a photograph. Send it. [thrill+5]
+    Now there are two mouths on the glass, and hers looks a bit surprised.
+    < that's not fair
+    < i'm keeping that
+* > I don't have to. That's the difference between us. [reputation+6, leverage+3]
+    The dots come and go, come and go.
+    < ouch
+* > Keep the list. Just tell me who's paying you. [leverage+7]
+    < who says somebody's paying
+    < delete that
+    < you can't delete things in other people's phones can you
+
+:: a3_2
+!bg ballroom
+!show dagny intense
+You see yourself come in at the other end of the ballroom.
+It's the same dress. It's down to the clasp. She's got your walk, that half-second on the threshold that you always thought nobody noticed. People turn round for her as they turn round for you, and it's the strangest feeling you've ever had in high heels: jealousy, of yourself.
+Between the two of you there are two hundred people, and at least three of them know a {name}. Nobody's noticed yet that there are two.
+She lifts her glass to you over all their heads. It's shaking a little.
+? The orchestra's stopping. In a moment everybody's going to look round.
+* Cross the floor and ask her to dance. [thrill+9, exposure+7]
+    You lead. You count under your breath. By the second turn the floor's empty, and nobody in the room can say which of you is which, and she's laughing, and there are tears in her eyes.
+    dagny (soft): I've never been looked at by this many people. Is it always this warm?
+* Stand next to her, take her arm, say "My sister." [reputation+4, leverage+5]
+    "I didn't know that you had a sister," says somebody. "Neither did I," you say.
+    Her hand's ice cold. She holds on tighter than she has to.
+* Take off one glove, and drop it, and leave. [thrill+5, exposure-5]
+    Behind you there's a hush. Now they only see one, and they've got the feeling that they missed something. She has to explain the second glove.
+* Signal to the lights. [thrill+4, leverage+4]
+    It's dark for four seconds. When it's bright again, both of you have gone, and there are two glasses standing side by side on the piano.
+Out on the steps you find a hairpin that isn't yours. She's started to lose things. People who are frightened do.
+
+:: a3_3
+!bg car
+!show dagny sad
+She's sitting in the back of the taxi before you've shut the door. Close up she's not like you at all. She's got a bitten thumbnail, and the eyes of somebody who hasn't slept in weeks.
+dagny: Don't shout. Please. I've got the book on my knees, and I've got your editor and your landlord and a man called Benedikt on one text message. If I press this, you haven't got eleven lives any more. You haven't got one.
+Her thumb's over the button. It's not steady.
+dagny: They said, take the book, wear the coat, do something so stupid that everybody sees it. Then get caught. As you. That's all. That's the job. I get caught, and you're finished.
+dagny (angry): And then I *read* it. I read the whole bloody thing in the bath. And I thought, I'm not giving her to them. I want one night. One.
+? The taxi's driving in circles. The driver's turned the radio up.
+* Take her hand, the one with the phone. [thrill+4, dagny_saved, reputation+3]
+    You don't take the phone. You just hold the hand, until the thumb gets tired.
+* "Press it." [nerve+2, thrill+7, exposure+4]
+    She stares at you. She really looks at you, for the first time, and not at the coat.
+    dagny: You'd do it. You'd really let me.
+    "I'd have eleven new ones by Friday. What would you have?"
+    She takes her thumb away.
+* "Who are 'they', Dagny?" [leverage+8]
+    dagny: Two people. They don't talk to each other. They bet. One said you'd break and the other said you wouldn't, and I'm the, the... what do you call the thing that the horses jump over.
+* "Then let's have it. One night. You and me. Tonight." [thrill+8, dagny_saved]
+    You see it arrive. It takes a while to get all the way to her mouth.
+    dagny (smile): Can I be the one who's rude to the waiter?
+
+:: a3_close
+!bg rooftop
+!show dagny intense, raf worried
+The roof of door number seven, at four in the morning. One low wall, one book, two women in the same coat.
+There's a lamp swinging on the opposite roof. Somebody's watching how this ends. Somebody has got money on it.
+{if dagny_saved}
+dagny: I'm supposed to throw it down to them. Or you are. They don't care which. (She gives a small laugh.) I've grown rather fond of us.
+{else}
+dagny (cold): I throw it down, I get paid, I go home. You've got one minute to be interesting.
+{/if}
+raf: There's somebody on the stairs. There's somebody on *both* stairs.
+?10 She's holding the book out over the edge.
+* "Jump. With me. To the next roof." [thrill+10, nerve+1, dagny_fate=friend]
+    It's a metre and a half. It's six floors. You land in a heap of coats, and it takes you both a moment to work out whose arms are whose.
+* Take the book by the other cover, and pull. [leverage+5, dagny_fate=even]
+    You both hold on. Neither of you lets go. It's an old book, and it's had a hard year.
+* "Give it to them, and come and have breakfast." [reputation+5, dagny_fate=friend]
+    dagny (shocked): Just like that?
+    "It's only paper. We're the ones with the evening."
+* Let go. [thrill+5, dagny_fate=gone]
+    You let go of everything: the wall, the coat, the book, her sleeve. She's so surprised that she lets go as well.
+!sound paper
+The binding tears. It sounds like a scream in a very small theatre. Half the pages go down on the left side of the house, and half on the right, and down there, on both sides, somebody's already holding out his arms.
+!clue halves
+raf: I counted. The odd ones went left.
+raf (smirk): What? I'm a courier. I count.
+
+:: a4_open
+!bg fairground
+!show raf smile
+Two envelopes at the same minute. Raf's holding one in each hand, and he looks like a pair of scales.
+The first one says, in a big easy slanting hand: *You will.* The second says, in small capitals: *YOU WON'T.*
+Apart from that they're the same. *Tonight, at the top of the big wheel. Stand up in the gondola. Take a bow.* At the bottom there's a line in pencil: *5 to 2.*
+raf: So they've got half a book each, and they can't agree about what kind of person you are. (He looks up at the wheel.) I can. But nobody ever asks the courier.
+The gondolas are swinging. There's a wind up there. Below you there's the whole fairground, with all its lights and all its faces.
+? The man at the lever says it's the last ride.
+* Get in. Stand up. Take a bow. [thrill+9, exposure+6, bet_yes+1]
+    From up there the people look like a handful of rice. For one moment nobody makes a sound, and then they all do.
+    ~ lucan
+    < thank you champion. you've just bought me a boat
+* Get in, and stay sitting down with your ankles crossed. [thrill+3, reputation+4, bet_no+1]
+    ~ sybil
+    < As I said. Good night.
+* Get in, stand up, and take off your hat to them instead. [leverage+6, nerve+1]
+    It isn't a bow. It isn't "no" either. When you're down again there are two messages, and they're both furious, with each other.
+* Send Raf up. In your coat. [thrill+4, raf+1]
+    He bows like a king. He gets a round of applause and a phone number.
+    raf: I kept the number. For business reasons.
+
+:: a4_1
+!bg racetrack
+!show lucan smile
+Lucan Adeyemi has a box at the racetrack, a shirt with one button too few, and a sheet of paper on which it says how often you've said yes.
+lucan: Seventy-three per cent. That's better than any horse I've ever owned. Sit down, champion, you're making the jockeys nervous.
+He's got the odd pages in a sports bag between his feet. He doesn't hide that. He pours you a glass, and tells you how he began. Someone in a card room read out a page, page one, and asked who'd bet that she goes back there the next night. Everyone laughed. He put down his watch.
+lucan: I didn't know your name. I didn't know if you were real. I just thought, *she'll go back*. (He shrugs.) I've never been that sure about anyone. I'm divorced.
+? The horses are walking to the start. He holds out his binoculars, and doesn't let go of them.
+* "And if I say no to you, right now?" [thrill+5, leverage+3, bet_no+1]
+    lucan (smirk): Then I lose a hundred. And I'd pay two for the way you said it.
+* Take the binoculars, and bet on the outsider. [thrill+6, bet_yes+1]
+    It comes in last. It comes in after the ambulance. He laughs till he has to hold on to the rail.
+    lucan: You see? That's exactly what I mean!
+* "Give me one page back, and I'll tell you what I'm doing tomorrow." [leverage+8, pages+1]
+    He thinks it over for a whole race. Then he reaches into the bag, without looking, and draws a page like a lottery ticket.
+    lucan: Don't tell me. Just do it. I'd only get nervous.
+* Stay until the lights go out. [thrill+7, reputation-3, lucan+1]
+    He puts his jacket round your shoulders and doesn't make anything of it. It gets quiet. You find out that he's got a way of listening with his whole face.
+
+:: a4_2
+!bg opera
+!show sybil cold
+SHE'LL BE LATE, said the card. So you've come early, and you're sitting in her box when she arrives.
+Sybil Arkwright doesn't show that it annoys her. She's sixty-two, she's wearing emeralds as if they were buttons, and she takes the other chair.
+sybil: I bet against you. I always do. I've lost a house.
+"Why don't you stop?"
+sybil: Because one day you'll be sensible. Everybody is, one day. I should like to be there.
+She opens her evening bag. The even pages are in it, folded very small. She lets you see them, and shuts it again. On the stage a soprano's dying, and taking her time.
+sybil: I was asked something once. In this box. It was a very good question. (She looks at the stage.) I said that I'd think about it.
+? The whole house is looking at the stage. Nobody's looking at the two of you. Yet.
+* "Say yes to something now. I'm asking you." [thrill+7, sybil_yes, nerve+1]
+    She doesn't move for eight bars. Then she takes off one emerald, leans over the edge, and drops it into the lap of the critic of the *Morning Post*.
+    sybil (shocked): Goodness.
+* Stand up in the box, and sing the last line with her. [thrill+9, exposure+8, bet_yes+1]
+    You don't hit the note. You hit the one next to it. The soprano lives a whole bar longer, out of rage.
+    sybil: There goes the summer house.
+* Sit quite still, and be sensible for a whole act. [reputation+6, bet_no+1]
+    At the end of it she writes a number on her programme, and it's the first bet she's won in two years. She doesn't look happy.
+    sybil: Hm. I'd imagined that differently.
+* Lift one page out of the bag while the soprano falls. [leverage+7, pages+1, exposure+3]
+    sybil: That was page thirty, dear. It's a dull one. Take twenty-two.
+
+:: a4_3
+!bg control-room
+!show raf intense
+raf: You can win this. You know that, don't you? You're the horse.
+He's found the place where the bets are run: a cellar with fourteen screens, a rusty bicycle and a very old man who's asleep. On the middle screen are the odds for tomorrow night. *Will she open the red door? YES 1.4. NO 6.*
+Nobody down here knows you. They're all betting on you, and nobody recognises you. Three men in the corner are arguing about whether you're left-handed.
+!heart
+? The old man's stirring in his sleep.
+* Put everything you have on NO, and then don't open the door. [leverage+9, bet_no+1, rich]
+    You've never in your life earned so much by staying in. It feels like cheating. It is cheating. It's wonderful.
+* Tell Lucan "no", and tell Sybil "yes". [leverage+7, thrill+4]
+    For the first time in two years they both bet the wrong way round. At midnight you hear that a boat's for sale, and a house has been bought back.
+* Change the question on the screen. [thrill+7, nerve+1]
+    You type with two fingers. *Will she find you before you find her? YES. YES.* It's very quiet behind you. The three men in the corner have stopped arguing.
+* Tell the three men that you're left-handed. [thrill+5, exposure+5]
+    "And how would you know?" asks one. You sign his betting slip. With the left.
+!heart off
+raf: The two of them want to meet you. Together. It's never happened before. They want to play for the whole book.
+raf (worried): I don't like it. That's not a tip. I just don't like it.
+
+:: a4_close
+!bg card-room
+!show lucan intense, sybil cold
+One table, one lamp, two halves of a book. Lucan's put the odd pages down on the left. Sybil's put the even ones down on the right. They don't look at each other. They've been sending each other wine for two years.
+lucan: One question. One card. If she says yes, I get the lot.
+sybil: And if she's sensible at last, I do.
+"And if I win?" you say.
+They both look at you as if one of the horses had asked for a glass of water.
+? The question's lying face down in front of you.
+* Turn it over, and read it aloud. [thrill+6, bet_yes+1]
+    *Would you do it all again?* You look from him to her. "All of it," you say. "In the same shoes." And then you put your hand on both piles, because nobody ever said that the horse couldn't.
+* Don't turn it over. "I bet that neither of you knows what it says." [leverage+9, nerve+1]
+    A pause. Lucan looks at Sybil. Sybil looks at Lucan. Each of them thought that the other one had written it.
+    lucan (smile): Oh, she's good.
+* "I'm not playing. I'm the house." [thrill+8, leverage+6]
+    You take the lamp by the chain and pull it down a little, so that it only shines on you. "And the house takes a share. A hundred per cent."
+    {if sybil_yes}
+    "Yes," says Sybil Arkwright. She says it to nobody in particular. She's practising.
+    {else}
+    sybil: That's outrageous. (She pushes the pages across.) I'd have done it at your age. No. I wouldn't. That's rather the point.
+    {/if}
+* Ask them what they were betting on before you came. [reputation+5, leverage+4]
+    Nobody says anything. "The weather," says Lucan in the end. "Snooker," says Sybil. And it's so sad that they both start laughing.
+!sound paper
+And so the book belongs to you. You carry it home through the rain under your coat. You sit down on the floor and open it at the last page, to see where they'd got to.
+There's a new entry. It's dated this morning. It's about something that you said last night, quietly, in the dark, to one single person.
+
+:: a5_open
+!bg apartment
+!show raf worried
+*She said she was tired of being looked at by people who didn't see her.*
+The ink's still a little shiny. You said that on the stairs of door number two, last night, with your shoes in your hand. There was one person there. He'd brought you a sandwich.
+He's standing in your kitchen now with his jacket half off, and he's reading your face, because you've put your hand over the page.
+raf: What? What's it say?
+You've got the whole book back. You've had it under your pillow. Nobody can have written in it, unless it's somebody who comes and goes here, somebody you don't notice any more. Somebody who's always in the area.
+? He takes a step towards you.
+* Show him the page. [raf+2, exposure+3]
+    He reads it. The colour goes out of his face from the top downwards, like a blind.
+    raf: That was me. I mean, I was... You think it's me.
+    raf (sad): I'd think it was me.
+* "It's nothing. A recipe." [leverage+6, raf-1]
+    raf: In purple?
+    He puts his jacket on again, slowly, and gives you all the time in the world to say something else.
+* "Say it again. What I said to you last night." [thrill+4, leverage+4]
+    He says it. Word for word, and he doesn't take his eyes off you, and it doesn't sound like a line in a book. It sounds like something he's been carrying about all day.
+* Hold the page in the candle. [nerve+1, thrill+5]
+    It burns with a green edge. It's the first one that you've ever burnt yourself. In the morning it's back, copied out neatly, with a note in the margin: *smoke damage, see above.*
+
+:: a5_1
+!bg stairwell
+!show raf calm, tobias calm, anselm calm
+It's the oldest trick there is, and it's old because it works. You tell three people three secrets. You make sure that each of them is the only one who has it.
+To Tobias Quandt you say, over his terrible tea, that you're afraid of birds.
+To Raf you say, in the van, that once you nearly got married, in a yellow dress.
+To Anselm the porter you say, while he's sorting the post, that you've always wanted to see the sea in winter.
+And then you leave the book on the chair by the door, open, with a pen in it, and you go out. And wait.
+? You've got an evening to fill, and three people who might have sold you.
+* Spend it with Raf, and watch his hands. [raf+1, thrill+4]
+    There's no ink on them. There's a plaster, and a bit of rust, and when he notices that you're looking, he puts them in his pockets.
+* Spend it across the street, with binoculars. [leverage+6]
+    The light goes on in your flat at 22:10. It goes off at 22:14. You had your eyes on the door the whole time, and nobody went in.
+* Spend it dancing, on a table, somewhere loud. [thrill+8, exposure+6]
+    If somebody's writing it down, then he shall have something to write. Around two you forget for almost an hour that it's a trap.
+* Write a line of your own under the last entry: *I know.* [nerve+1, leverage+4]
+    At midnight you come back. Under your two words there's a third, in the same tidy purple. *Good.*
+In the morning you open the book. Your heart's beating as if you were the thief.
+
+:: a5_2
+!bg bridge
+!show raf shocked
+*She'd have worn yellow.*
+!clue canary
+You've been standing on the bridge for a quarter of an hour, because you can't do this in a kitchen. He comes across it with two coffees. He sees you, and he slows down.
+You told one person about the yellow dress. You made it up, there was never any dress. Nobody else in the world can have got it from anywhere.
+raf: You've got that face on. The one with the page.
+? The river's high. It's loud enough to say anything here.
+* "Yellow, Raf." [leverage+5, raf-1]
+    He doesn't understand. Then he does. You watch him go through it, every delivery and every night, and find nothing that he can put in front of you.
+    raf (angry): I told nobody. I told *nobody*. I bought a bloody lemon because of that dress, I was going to make some stupid joke.
+    He really has got a lemon in his pocket.
+* Say nothing. Take the coffee. Stand next to him. [raf+1, reputation+3]
+    You decide to know it for a while, on your own. The coffee's exactly how you like it, and that's evidence too, for either side.
+* "Somebody wants me to think that it was you." [leverage+7, raf+2]
+    raf: Why would you say that? (Quietly) Everything says it was me.
+    "Exactly," you say. "Everything."
+* Kiss him, and see whether that's in the book tomorrow. [thrill+9, raf+2, kissed_raf]
+    It's for purely scientific reasons. It takes rather longer than science needs. The coffees go into the river, both of them.
+    raf (soft): What if I *want* somebody to write that down?
+Behind you a tram goes over the bridge, and in the last window somebody's holding up a newspaper. It's the wrong way round.
+
+:: a5_3
+!bg attic
+!show raf intense
+He lives at the top of the house, under the roof, among parcels that nobody ever collected. He keeps them all. He says you never know.
+He's put a kettle on the table, and next to it there's an envelope, one of yours, the very first one, with the page about the eleven keys.
+raf: I've been thinking about it for three days. I don't talk about you to anyone. But I write it down. On the delivery slip. "Recipient happy." "Recipient tired." "Recipient nearly got married, yellow." It's just, it's for me. They go back with the post.
+He holds the envelope in the steam. The flap comes open as softly as an eyelid. There are two lines of glue under it, one white and one purple.
+!clue steam
+raf: They've all been opened. Every single one. *Before* I got them. And my slips on the way back.
+You look at it. All your post goes through one pair of hands. All of it, at all eleven doors. A pair of white gloves, to be exact.
+? You can both hear it, how quiet the house is.
+* "I thought it was you. For three days." [raf+2, reputation+3]
+    raf: I know. (He turns off the gas.) You drank the coffee anyway.
+* "So you've been keeping a book about me, too." [thrill+5, raf+1]
+    He goes red right up to his hair. It's the shortest book in the world, he says. It's mostly about your face.
+* Write him a slip. *Courier: cleared.* [thrill+4, raf+2]
+    He reads it. He folds it up, twice, and puts it in the pocket where the lemon was.
+* "Let's lay a trap. With white gloves." [leverage+8]
+    raf (smirk): There's my recipient.
+Downstairs somebody shuts the front door of the building with great consideration, so as not to disturb anyone.
+
+:: a5_close
+!bg hotel-lobby
+!show anselm sad
+He isn't surprised. He's got the lamp on, the guest book closed, and there's a second cup.
+anselm: I thought it would be tonight, Miss {name}. You came in without saying good evening.
+Eleven doors, and the same firm of night porters behind each of them, and the firm has got one employee who never takes a holiday. Your keys hang behind him in a row. They've always hung there. You only thought that you had them.
+"Why?"
+anselm: I have been sitting here for twenty-six years, miss. People go past me with rain in their hair. And they've been somewhere. (He straightens the pen.) I've never been anywhere. I live in the room behind the lift.
+anselm (soft): You went for me. I just wanted to know how it went on.
+? He's put the purple ink next to the bell, with the lid on.
+* "Get your coat, Anselm. You've got a night off." [thrill+7, reputation+5, anselm=friend]
+    He looks at the board with the keys as if somebody had to stay with them. Then he hangs up the sign. You've never seen it before. *BACK SOON.* The string's still white.
+* "You read my letters. You made me doubt the one person..." [nerve+1, leverage+5, anselm=sorry]
+    He takes it standing up. He nods at every sentence, as if you were dictating it. When you've finished he takes off his gloves, for the first time, and gives them to you.
+* "And did you like it? How it went on?" [thrill+5, anselm=friend]
+    anselm (smile): The night with the fountain, miss. I read it to the canary.
+* Take all eleven keys off the board. [leverage+7, exposure-6, anselm=sorry]
+    They're warm from the lamp. He helps you with the hook on number nine, it always sticks.
+anselm: There's one more thing. I only began at page forty, miss. I found it in the lost property, in the autumn. It was already half full.
+He opens the book at the very first page, and turns it round to you.
+
+:: a6_open
+!bg apartment
+!show raf shocked
+!clue hand
+It's your own handwriting.
+It's dated last winter, the week you bought the first of the keys. *Tonight I was somebody else, and nobody noticed. I'm writing it down, or I shan't believe it tomorrow.* The purple ink was yours. You can see the shop. You can see the bottle, it had a cork.
+You've got no memory at all of ever having written a book. But then you think of a night train, and a bag that you left on a seat, and how you'd laughed about it, because there was nothing in there. Only an umbrella, and some old notebook.
+raf: So it was... wait. All of them. Quandt, the auction, the wheel, Anselm. All that time they've been blackmailing you with your own...
+raf (smile): With your *diary*?
+!buzz
+~ led
+< You always did write beautifully.
+< But it isn't finished, and I have the last ten pages.
+? You'd thought that there was nobody left who could write to you from that number.
+* > Then you know how it ends. Tell me. [thrill+5, leverage+3]
+    < It ends with you coming to get them.
+* > That's my book. [nerve+1, reputation+4]
+    < Was it ever anybody else's?
+* > Who found my bag on the train? [leverage+7]
+    < Now that is the first sensible question in six seasons.
+* Pick up the pen, and go on writing where you'd stopped. [thrill+7, writes]
+    It's like riding a bicycle downhill at night. When you look up it's light outside, and Raf's asleep on the floor with his jacket on, and you've written eleven pages, and they're all true.
+
+:: a6_1
+!bg atelier
+!show fenna smirk
+"That's you," says Fenna Rooijakkers. She hasn't even sat down yet. "Every line. You dot your i's as if you were killing something."
+She used to forge wills. She's stopped, almost. She's got a magnifying glass round her neck, where other people have a crucifix, and she turns your pages with the back of her hand, tenderly, so as not to leave any grease.
+fenna: You press when you're lying. Did you know that? Here. "I didn't care at all." Look at that, you nearly went through the paper.
+Then she stops. She goes back a page. She holds it up against the lamp.
+fenna (intense): Not this one, though. It's your writing, it's your ink, it's even your bloody comma. But there's no pressure in it, none at all. Someone's drawn that. From love, or for a hell of a lot of money.
+!clue pressure
+It's the page about the night train.
+? She puts out her cigarette, without having smoked it.
+* "Could you have done it?" [leverage+6]
+    fenna: Better. (She grins.) No. Not better. That's what's worrying me.
+* "Teach me to write without pressure." [thrill+5, leverage+4, light_hand]
+    It takes all night. You have to hold the pen as if it might wake up. At dawn you write *I didn't care at all*, and there's nothing to be felt on the back.
+* "Then I never lost it. Somebody took it." [leverage+7, nerve+1]
+    fenna: And left you a page, so you'd think you were just a bit scatty. That's elegant. I'd like to meet them. I'd like to break their fingers, and then meet them.
+* "What does my handwriting say about me?" [thrill+4]
+    fenna: That you want to be found out. (She shrugs.) They all do. You're just the first one who's been so good at it.
+
+:: a6_2
+!bg windows
+!show raf worried
+The next page comes through the letterbox by itself, without an envelope. It's in your handwriting. It's dated tomorrow.
+*22:30. She goes up to the glass bridge between the two towers. She's alone. In the middle she stops, and takes off her coat, and there are four hundred lit windows, and she doesn't hide. She has never felt so awake. Somebody's waiting at the other end.*
+raf: You didn't write that.
+"No."
+raf: You wouldn't do it, either. (He looks at you.) Oh, come *on*.
+It's written so well, that's the trouble. It's exactly how you would do it. You can already feel the cold floor through your shoes.
+? It's 22:09.
+* Do it. Word for word. [thrill+10, exposure+8, obeyed]
+    Four hundred windows. A silk dress, a coat round your feet, and your breath on the glass. In one window after another the light goes *off*, so that they can see you better. At the other end there's a chair with nobody on it, and page two of ten.
+* Do it, but in the other direction. [thrill+7, leverage+6, nerve+1]
+    You start at the end. The chair's still warm. The person who was going to wait for you has run off down the emergency stairs, and lost page two of ten.
+* Stay in, and write a different tomorrow. [reputation+5, leverage+4, writes]
+    *22:30. She has an egg, and then a bath. Nobody knows where she is.* At 22:31 the phone rings, and somebody hangs up in a fury.
+* Send four hundred notes. *Please leave your lights on.* [thrill+6, exposure+5]
+    It takes Raf the whole evening and all of his friends. At half past ten both towers are lit up like Christmas, and in the middle, on the glass bridge, somebody's standing in the light who'd hoped for the dark. All you can see is a hat, and a hand that's trying to hide a face.
+
+:: a6_3
+!bg dining-room
+!show tobias smile, ines smirk, lucan smile
+You've invited them all. It seemed like the simplest way.
+Tobias Quandt has brought a cactus. Inês has brought the hammer. Lucan and Sybil arrive separately, in the same taxi. Dagny's wearing her own coat, it's red, it suits her. Anselm keeps getting up to take people's umbrellas, and has to be told to sit down. Everyone who's ever held your book is sitting at one table, and in the middle of it there's a bowl with nothing in it.
+"One of you has the last ten pages," you say. "Put them in there. I'll turn off the light for a minute. Nobody has to say anything."
+!sound click
+!heart
+? It's dark. Eight people are breathing. A chair creaks.
+* Count out loud, very slowly. [thrill+5, leverage+3]
+    At thirty-one there's a rustle. At forty somebody's hand touches yours over the bowl, quite by accident, and it's trembling.
+* Keep your foot on the switch and turn the light on too early. [leverage+9, nerve+1]
+    Nobody's moved. But all of them are looking at the same person, all of them, except for that one, who's looking at you.
+* Take off your shoes, and walk round the table behind them. [thrill+7]
+    You smell cigar, lavender, cold rain, printer's ink. Behind the sixth chair you stop. That's the smell of a night train.
+* Say in the dark: "I'm not angry. I'd just like to know how it ends." [reputation+7, raf+1]
+    It's quiet for a long time. Then somebody says, very softly, "So would I."
+!heart off
+!sound click
+There are nine pages in the bowl. Nine. And one more line, written on a napkin in a hand that nobody knows: *The tenth isn't written yet. It's yours. L.*
+tobias: L? (He looks round, delighted.) Who's L?
+lucan (shocked): Don't look at me! I can't even spell.
+
+:: a6_close
+!bg lighthouse
+!show raf soft
+You sit on the rocks underneath the lighthouse, with the whole book on your knees, for the first time since you lost it. Every few seconds the light passes over you, and you can read a line.
+You never found out who L was. Raf thinks it stands for *Ledger*. Fenna thinks it's somebody's idea of a signature. Your own idea is that some stranger once found a notebook on a train and read it from beginning to end. And they thought that she ought to go on, whoever she is, and that she'd only do it if somebody was watching.
+raf: So that's the last page. What are you going to put?
+? The pen's yours. The light comes round again.
+* Burn it. Every page. [fate=burned, thrill+6, exposure-10]
+    It takes four matches. The fire's green at the edges. You don't look away until the last line's gone, and then you start to laugh, because you still know it all by heart.
+* Close it, and keep it. "It isn't finished." [fate=kept, leverage+8]
+    You put it inside your coat, against your ribs. It's surprisingly warm. Raf doesn't ask whether he's in it. You tell him anyway.
+* Leave it on a seat, on the night train. [fate=passed, thrill+7]
+    You choose the carriage carefully. You write your name in the front, and cross it out again, and then you put, *Read this. Then go outside.* From the platform you see a woman sit down next to it. She looks round.
+* Throw it into the sea, and dance on the rocks. [fate=sunk, thrill+9, exposure+3]
+    The keeper's got a telescope. You bow to him. After all that's happened, it would feel strange to do it for nobody.
+{if kissed_raf or raf>=8}
+Raf puts his jacket round you. "Recipient happy," he says. He doesn't write it down.
+{/if}
+In your pocket the phone buzzes. It's an unknown number. It would be a shame if it stopped.
+!buzz
+~ led
+< Good evening.
+< I believe that you're free tonight.
+
+// ------------------------------------------------------------------ scenes in between
+
+:: p_lift
+!bg lift
+!show corin worried
+!set met_corin
+The lift stops between the third and the fourth floor, and the man next to you says, quite calmly, looking at the numbers:
+corin: You were somebody else on Tuesday.
+He's got a jumper on, and a camera under his arm. His ears are red.
+? Between floors nobody can hear you. Nobody can get out, either.
+* "And who were you on Tuesday?" [thrill+4]
+    corin: Nobody. I was on the roof opposite. (He swallows.) I'm always nobody.
+* Press the alarm, and keep your finger on it. [exposure-4, nerve+1]
+    The bell's ringing. He holds out his bag to you, open, and turns away his face, like someone at an airport. There are forty rolls of film in it. They've all got your name on, and none of them's been developed.
+* Turn up his collar, straighten it, and say, "You never saw me." [thrill+6, leverage+3]
+    corin (soft): No. (Then, when the doors open) Yes, I did, though.
+* "Do you want to know what I'm like on Fridays?" [thrill+7, exposure+4, corin+1]
+    The lift goes on, much too soon. He misses his floor. He misses yours as well.
+
+:: p_coat
+!bg opera
+!show anselm calm
+The cloakroom attendant holds out a coat to you, in white gloves. It's black, it's cashmere, and it isn't yours.
+You put your hand in the pocket, only to be able to say so. There's a photograph in it. It's you, from behind, taken two hours ago on the stairs of this very house. On the back it says: *If you take it, walk out by the middle door. Leave it open. Don't look down.*
+It's warm. It smells of somebody's expensive bad idea.
+* Put it on. Middle door. Coat open. Chin up. [thrill+8, exposure+6]
+    There are two hundred people on the steps, waiting for taxis. They make way for you without knowing why. In the last row a hat's lifted. When you turn round, it's only a lamp.
+* "This one isn't mine," you say, loudly. "It's *his*." [thrill+5, leverage+4]
+    You're pointing at random. The man goes white. You've hit something there, you've no idea what, and he presses his card into your hand as if it were ransom.
+* Put the photograph in somebody else's pocket. [leverage+5, exposure-3]
+    By the time you're on the pavement there's a scream from the foyer, followed by quite a lot of laughter.
+* Keep the picture. Go home in the rain without a coat. [reputation+3, nerve+1]
+    It isn't even a bad picture. That's the annoying thing about it.
+
+:: p_corin {if met_corin}
+!bg photo-studio
+!show corin soft
+He's hung them up on a string, across the whole room. Thirty-six pictures. You at a window. You in a doorway. You when you thought that you were alone, and you see that you're a little bit prettier then, and that he knows it too.
+corin: Someone's offered me money for these. A lot. So I thought you should have them. (He's holding the scissors out to you, handles first.) Or you cut them up. I'd get it.
+On the last one you're looking straight into the lens. You never knew that he was there.
+* Cut out one single picture, and give it to him. [thrill+5, corin+1]
+    He holds it by the edges. "That's my favourite," he says, "how did you..." You just picked the one with the most fingerprints.
+* "Take the thirty-seventh. Now. With the light on." [thrill+9, exposure+5, corin+1]
+    He needs three tries for the focus. You don't pose. You just look at him till his hands are steady.
+* "Who's offering you money?" [leverage+7]
+    corin: He wouldn't say. He's got a purple stain. Here. (He's showing you the inside of his middle finger.)
+* Cut the string. [nerve+1, exposure-6]
+    They all come down at once, thirty-six of you, face down on the floorboards. He doesn't pick up a single one until you've gone.
+
+:: p_ruin {if last=ruin}
+!bg bar
+!show raf soft
+It went wrong. It went about as wrong as things can go in evening dress, and now you're sitting at the end of a bar, in a city where nobody knows about it yet, and there's a page lying under your glass.
+*Lost,* it says in the column for what you did. And next to that, a little smaller: *Magnificently.*
+raf: I'm not saying anything.
+He isn't saying anything. He's pushing the peanuts over to you, one at a time.
+? Somebody at the other end of the bar has recognised you. He's nudging his friend.
+* Raise your glass to them. "Yes. That was me." [thrill+6, reputation+5, exposure+3]
+    There's a silence. And then the friend raises his too, and the barman, and an old lady with a dog. You've never been toasted for a disaster before. It suits you.
+* "Get me the next envelope, Raf. Now. Tonight." [thrill+8, nerve+1]
+    raf (smile): There's the woman I've been delivering to.
+* Put your head on his shoulder, for the length of one song. [raf+2, thrill-5]
+    He sits so still that the peanuts stop rolling.
+* Turn the page over, and write down who really did it. [leverage+8]
+    It takes you both sides. When you put the pen down you're not sad any more. You're armed.
+
+:: p_triumph {if last=triumph and season>=2}
+!bg rooftop-bar
+!show ines smirk
+"They're still talking about it," says the woman at the next table, without turning her head. "At the station, too. A man in the taxi queue did your exit for me. He wasn't bad."
+She puts a page on the table and keeps two fingers on it. There's just one word in the last column. *Bravo.*
+ines: That's what's dangerous about winning, you know. They want to see it again.
+On the opposite roof somebody turns on a spotlight. It wanders over the tables. It's looking for you.
+* Step into it. Bow. Once. [thrill+8, exposure+7]
+    You can't see anybody, just white. But you can hear it, from all the roofs around you, like rain starting.
+* Pull her into it, instead of you. [thrill+5, leverage+5]
+    She stands there with her hand over her eyes. Then slowly, very slowly, she takes the hand away.
+* Move the candle, and let it look. [exposure-6, reputation+4]
+    You're sitting in the dark, half a metre away from being famous. It's delicious.
+* Take the page, and put *Encore* under it. [thrill+6, nerve+1]
+    ines: I knew it. (She sighs, and gets out her purse to pay somebody.)
+
+:: p_romance {if last=romance}
+!bg station
+!show raf calm
+He's still standing at the other end of the platform. The one from last night. He doesn't know that you can see him in the glass of the timetable. He's looking at the door that you left by.
+You could go back. It would only take eleven steps. In none of your eleven lives has anybody ever looked at a door like that.
+!buzz
+~ led
+< Column four, last night: "seen by: him". For once I had nothing to add.
+< Your train goes in three minutes.
+* Go back. For one kiss, not a word, and run. [thrill+9, exposure+4]
+    You've lost a shoe. He's holding it. That's not fair, you've seen that film, but then the doors close, and you see that he's read it differently: he's putting it in his coat, like a deposit.
+* Write something on the misted window, back to front, so that he can read it. [thrill+5]
+    The train's moving by the time he's worked it out. He starts running. He's laughing.
+* > You were watching us? [leverage+5, nerve+1]
+    < I looked away. I'd like that to be on record.
+* Board, sit down, and don't turn round. [reputation+4, thrill-3]
+    raf: He's still there. (After a while) He's still there. (After the tunnel) I'll stop now.
+
+:: p_power {if last=power and season>=4}
+!bg tower-office
+!show sybil calm
+Now they get up when you come in. That's new. There's a lawyer who holds the door open, and at the end of the long carpet somebody's sitting in the dark with a page on her knees.
+sybil: You liked that. Last night. When he understood that you had him.
+It isn't a question. She holds the page out to you. In the last column it says: *She didn't let go at once. She waited for a moment. She enjoyed it.*
+sybil: I only came to have a look at you. One can see it in people the next day. It's in how they sit.
+? You notice how you're sitting.
+* "Yes. I enjoyed it. And?" [leverage+7, nerve+1]
+    sybil (smile): Nothing "and". I've been waiting for thirty years for somebody to say that without lowering her voice.
+* Tear up what you still have on him, there and then. [reputation+8, leverage-8]
+    She counts the pieces. "Expensive," she says. "It looks well on you."
+* Send him one line. *I've still got it. Sleep well.* [leverage+9, reputation-4, thrill+5]
+    He answers within four seconds. He's not sleeping well.
+* Give her your chair. "You try." [thrill+4, leverage+3]
+    She sits down in it. She puts her hands on the arms. After a moment something happens to her mouth.
+    sybil: Oh, dear. Oh, I see.
+
+:: p_freedom {if last=freedom}
+!bg crossroads
+!show raf smile
+No number tonight. No page. You've got a full tank, a map with a hole in it, and nobody knows where you are. You'd forgotten how that feels. It's like taking off a hat that you'd thought was your head.
+At the crossroads there's a van standing with its lights on, and somebody's leaning against it, eating an apple.
+raf: I've got a parcel for you. I haven't been here. You haven't been here. (He puts it down on the road between you.) You can also just leave it there.
+? The parcel's ticking. No. It's your watch.
+* Drive round it, wave, and disappear. [exposure-9, thrill+4]
+    In the mirror he takes off an imaginary hat. The parcel's still standing in the road. For forty kilometres you feel wonderful. Then you turn round.
+* Open it with your foot. [thrill+6]
+    In it there's a pair of dancing shoes in your size, and a card with nothing on it but a time.
+* "What would you do?" [raf+1, reputation+3]
+    raf: Me? I'd want to know. (He's chewing.) That's why I'm still a courier.
+* Toss a coin. Heads you open it. [thrill+5, nerve+1]
+    Tails. You both look at the coin. "Best of three," you say, at the same moment.
+
+:: p_escape {if last=escape}
+!bg alley
+!show raf intense
+Eleven seconds. That's how far ahead of them you were last night when the door shut behind you. Raf was standing round the corner with the engine running, he timed it.
+Now there's a page nailed to the wall in the alley behind door number three. Nobody can know about that door. *Got away,* it says. *This time I let her.*
+!heart
+At both ends of the alley somebody has switched off his engine.
+?9 Think.
+* Up the fire escape, in evening shoes. [thrill+8, exposure-4]
+    On the second landing you take them off. On the fourth you throw one down, on the left side. You hear six feet running to the left.
+* Walk straight towards the headlights. Slowly. [thrill+9, nerve+1]
+    They'd been expecting you to run. Nobody's told them what to do with a woman who's coming towards them, smiling. One of them actually opens the door for you.
+* Take Raf by the collar, and be a couple that nobody wants to disturb. [thrill+7, raf+2]
+    A torch goes over you, and stops, and says "Sorry", and goes on. It goes round the corner. Neither of you has quite noticed yet.
+* Bang on the nearest back door. "Delivery!" [raf+1, exposure-5]
+    It's the kitchen of a wedding. You go in with an empty box, and you come out at the front with two hundred guests and a slice of cake.
+!heart off
+
+:: p_bitter {if last=bittersweet and quandt}
+!bg bridge
+!show tobias soft
+{quandt=home ? He said that he'd given it up. But here he is on the bridge, with his hat, and a paper bag. | Tobias Quandt is standing on the bridge with his hat on, and a paper bag in his hand.}
+tobias: You left something behind last night. I don't mean the scarf.
+He gives you the bag all the same. The scarf's in it. It smells of somebody you're not going to see again, or not like that.
+tobias: In my trade we called that "wear and tear". It can't be insured. (He's looking at the water.) I always thought that was a mistake.
+? There's a light in a window on the other side of the river. It's that window.
+* Put on the scarf and wave it, once, at the light. [thrill+4, exposure+4]
+    It goes off. It goes on again. It isn't an answer. It's better than an answer.
+* "Write it down, Tobias. All of it. Exactly as it was." [reputation+4, leverage+3]
+    He gets out his pen. His hand's shaking a little. "With the end?" he asks. "With the end," you say.
+* Let the scarf go. [thrill+5]
+    It takes the wind, and for a moment it has got shoulders. Then it's just a scarf.
+* Ring the doorbell over there. Say, "I forgot my scarf." [thrill+8, exposure+3]
+    You've got it round your neck. You both see that. Nobody mentions it.
+
+:: p_mystery {if last=mystery}
+!bg library
+!show fenna intense
+"You stopped one question too early," says a voice behind the shelf. "I hate that. I couldn't sleep."
+A woman with purple hair is sitting on the floor between M and N, with a magnifying glass and a page. It's last night's. She's underlined four things in pencil, and put a ring round a fifth.
+fenna: Who had the key? Come on. You didn't ask. *He* noticed that you didn't ask. Everybody in that room knew something, and you put your gloves on and left.
+? She's right. That's what is so maddening.
+* "I didn't ask, because I already knew." [leverage+7]
+    fenna (smirk): Liar. (She holds out the pencil.) Write that down. I want to see how hard you press.
+* Sit down next to her on the floor. "Go on. The fifth." [leverage+5, thrill+4]
+    By closing time you've got a theory, a second theory, and a page full of arrows. The librarian has been listening for an hour. She's got a third.
+* Phone him. Now. Ask him about the key. [thrill+7, exposure+4]
+    It rings for a long time. Then somebody picks up who isn't him, and breathes, and hangs up. Fenna's grinning from ear to ear.
+* "Some doors are nicer when they're closed." [reputation+4, nerve+1]
+    fenna: That's the stupidest thing I've ever heard. (Then) Can I use it?
+
+:: p_hot {if thrill>=65}
+!bg courtyard
+!show corin shocked
+You can't sleep. There's too much current in you. It's two in the morning, you're still in the dress, and in the middle of the square there's the fountain, and it's lit from below.
+!buzz
+~ led
+< Don't.
+That's all it says. *Don't.* Whoever's got the book, he's got to know you very well by now.
+? There's one bench that's taken, one window that's open, and one policeman who's looking the other way.
+* Shoes off. In. Up to the knees, with the dress in one hand. [thrill+7, exposure+6]
+    It's so cold that you have to sing. Someone on the bench joins in, he's got the second verse.
+* > Say please. [thrill+4, leverage+3]
+    < Please.
+    < Oh, for heaven's sake. Please do.
+* Sit down on the edge, and wait for somebody to dare you properly. [thrill+5, corin+1]
+    It takes eleven minutes. He's got a jumper on and a camera, and he says it so quietly that you make him say it again.
+* Go right in. Under the main jet. In silk. [thrill+11, exposure+9, reputation-4]
+    The policeman turns round. He looks at you for quite a while. Then he takes out his notebook and puts it away again. "I'd never be able to spell that," he says.
+
+:: p_exposed {if exposure>=55}
+!bg street
+!show fan smile
+"Excuse me? Are you the one from the..."
+You've still got your sunglasses on. It's night. That may have been the mistake.
+The woman's got a phone in her hand, and on the phone there's a picture. It's blurred and it's taken from a long way off. But you'd know those shoulders anywhere, you've had them for years. Eight thousand people have seen it. While you're looking, it's eight thousand and forty.
+!buzz
+~ led
+< You are becoming public property. I don't care for it. I was here first.
+? She's holding out a pen. Two more people have stopped.
+* Sign. With the name from door number eight. [exposure+4, thrill+6]
+    "Oh," she says, disappointed. "I thought you were the other one."
+* "I get that all the time. She's much taller." [exposure-8, leverage+3]
+    You see it go out in their eyes, that light. You're surprised how much you miss it.
+* Give her your sunglasses. "Now you're her. Run." [thrill+7, exposure-5]
+    She runs. By God, she runs. Behind her there are five, eight, eleven people. She's laughing.
+* > Then do something about it. [leverage+6, deal+1]
+    < Look again.
+    The picture's gone. In its place there's a photograph of a heron. Eight thousand people have liked the heron.
+
+:: p_lowrep {if reputation<=45}
+!bg hotel-lobby
+!show anselm worried
+They've stopped talking because you came in. It's that special silence, you could hang up your coat on it.
+anselm: Miss {name}. (He lowers his voice.) The management has asked me to show you to the side entrance. In future. I'm to say that it's more discreet.
+On the big staircase stand the people who said it. They've all got pearls on, and they've all got a page in a book somewhere.
+? The front door's behind you. It's got four steps and a red carpet.
+* Go out. And come in again. Slower. [thrill+8, reputation+5, exposure+3]
+    Nobody says a word for the whole of the four steps. Then an old gentleman offers you his arm. "Finally," he says, "I thought nobody ever came here any more."
+* Tell the pearls one true sentence. Each of them. [leverage+9, reputation-3]
+    It takes a minute and a half. After that the staircase is free.
+* "Which side entrance? The one you use, madam, on Thursdays?" [leverage+6, reputation+3]
+    It was a shot in the dark. Three of them have gone red. You'd only been hoping for one.
+* Take the side entrance, with a wink to Anselm. [exposure-6, thrill+3]
+    It leads through the kitchen. The cook gives you a spoon. It's much nicer than the front.
+
+:: p_highrep {if reputation>=78}
+!bg ballroom
+!show mayor smile
+You've been asked to present the prize for Civic Virtue. You. They've sent a car.
+There are three hundred guests and a mayor. Your name's on the menu in gold letters. In your envelope there's supposed to be the name of the winner. There's a page in it instead, in purple.
+*Such a good name,* it says. *It would make such a noise if it fell. Read out something else tonight. Anything that's true.*
+? The microphone's on. The mayor's beaming.
+* "The prize goes to the lady who's hiding under table nine." [thrill+8, leverage+4]
+    It was a guess. It's always table nine. She comes out, scarlet, with her shoes in her hand, and she gets a standing ovation.
+* Say something true. About yourself. One sentence. [thrill+7, reputation-6, exposure+5]
+    "I've been eleven different women this year," you say, "and none of them deserves this." There's laughter. They think that you're being modest.
+* Make up a winner, and praise him for four minutes. [reputation+4, leverage+3]
+    He doesn't exist. By the end two people are crying, and a man at the back stands up and accepts the prize.
+* Eat the page. [nerve+1, thrill+5]
+    It tastes of violets. You ask for a glass of water, and then, very calmly, for the right envelope.
+
+:: p_lev {if leverage>=60}
+!bg office
+!show raf smirk
+You've got a drawer. It wasn't planned. In it there's a cufflink, two receipts, a voice message, and a photograph of a minister with a parrot. Any of it would cost somebody his sleep, and some of it would cost him his house.
+!buzz
+~ raf
+< heard you've got a drawer
+< heard it's full
+< i delivered half of that. what's it like on that side of the envelope
+And right after that, from another number:
+~ led
+< I could use someone like you. Think of the pages we could write.
+* > It's quiet. And everybody's terribly polite. [leverage+4, thrill+4]
+    < that's how it starts
+* Send everything back to its owners. With a bow. [reputation+10, leverage-10, thrill+3]
+    You get nine thank-you letters, two bunches of flowers and a parrot feather. One of them only writes: *Why?* That's the one that you ought to keep an eye on.
+* > I don't work for books. Books work for me. [leverage+6, nerve+1]
+    < I was afraid you would say that. I was rather hoping it, too.
+* Lock it, and throw the key into the lift shaft. [reputation+4, exposure-3]
+    Now nobody's got the key. You're the only one who knows that the drawer hasn't got a back.
+
+:: p_taxi
+!bg car
+!show driver calm
+The taxi driver doesn't ask where you want to go.
+"Harbour side," he says, "Theatre Lane, the tall house, the one with the blue door, or the one that I'm not supposed to know about?"
+He's got friendly eyes in the mirror. On the dashboard there's a photograph of a dog, and behind it, sticking out a little, something purple.
+? He's locked the doors. It's probably just a habit.
+* "The sixth. You don't know that one." [thrill+5, leverage+4]
+    He drives for a while in silence. "The one over the bakery," he says then. "I thought you'd given that up."
+* "How much does he pay you?" [leverage+7]
+    "He doesn't. He asked nicely." (He's blowing his nose.) "He asked if you'd got home all right. Every time. I've got two daughters, both older than you. I tell him."
+* Climb over into the front seat. "Move over. I'm driving." [thrill+8, nerve+1]
+    You drive him home. It's a nice street. His wife's still up. She's heard such a lot about you.
+* "Just drive. Somewhere I've never been." [thrill+4, exposure-5]
+    He thinks for so long that the lights change twice. Then he turns left, where you didn't know that there was a left.
+
+:: p_mirror {if season>=2}
+!bg atelier
+!show ines calm
+The mirror in the fitting room has got a depth to it that mirrors don't have. You put your fingertip against it. With a proper mirror there's a gap between the finger and its picture. Here there's none.
+Somebody's sitting on the other side.
+You're wearing a dress that costs as much as a small car and isn't done up at the back. The saleswoman's gone to look for a pin. She's been gone for a very long time.
+* Do up the dress, slowly, and look straight into the glass. [thrill+8, exposure+5]
+    You take your time over every hook. On the other side a chair falls over.
+* Breathe on it, and write: BUY IT FOR ME. [thrill+6, leverage+4]
+    When the saleswoman comes back she hasn't got a pin, but she does have a receipt. She can't explain it. It's paid for.
+* Turn off the light in here. [leverage+7, nerve+1]
+    Now it's the other way round. She's sitting in there on a gilded chair, with a page on her knees and a pencil in her mouth, and she hasn't noticed yet that you can see her.
+    ines (shocked): Oh.
+* Hang your coat over it, and whistle. [reputation+4, exposure-5]
+    From behind the glass, quite faintly, somebody whistles the second part.
+
+:: p_theatre
+!bg stage
+!hide
+An empty theatre. One spotlight, one microphone, and one card on the floor: *STAND HERE.*
+"Page nine," says a voice from the dark, up in the circle, "says that you never finish a song. You always go off before the last verse. Every time, in every life."
+It's true. You hadn't thought that anybody was counting.
+"So finish one. There's only me here."
+? You can hear that it isn't only him. Six hundred seats have got a way of breathing.
+* Sing. All the way to the end. [thrill+8, exposure+4]
+    You haven't sung the last verse for so long that you've got to make some of it up. When you've finished nobody claps. Then somebody blows his nose, and *then* they do.
+* Sing up to the last verse, and hold out the microphone to the dark. [thrill+6, leverage+4]
+    It's quiet for a long time. Then, very low and rather well, he sings it himself. He's got no idea how much a voice like that gives away.
+* "Turn up the house lights first." [leverage+6, nerve+1]
+    There are eleven people. They're sitting as far apart as they can. They all put their programmes in front of their faces, at the same time, like a chorus line.
+* Bow, and leave. Before the last verse. [reputation+3, thrill+4]
+    "You see!" cries the voice, delighted. "You *see*!"
+
+:: p_lamp
+!bg balcony
+!show corin smile
+On the balcony opposite somebody's holding a lamp. When you lift your arm, the lamp goes up. When you go to the left, it goes to the left. When you stop, it waits.
+It's been going on for five minutes, and neither of you has laughed yet.
+? Eighteen metres of air. The street's a long way down, and it's full.
+* Dance. Let him try to keep up. [thrill+8, exposure+5]
+    He's hopeless. The lamp describes something like a drunken bee. Down on the street people are stopping and looking up, first at him, and then, following his light, at you.
+* Turn your back, and let the strap slip a finger's breadth. [thrill+7, exposure+3]
+    The lamp goes out. There's a crash, a curse and a silence. The lamp goes on again, a bit crooked.
+* Blow it out. [thrill+4]
+    You purse your lips, over eighteen metres. It goes out. That's when you decide to find out his name.
+* Signal: WHO PAYS YOU [leverage+7]
+    He answers in the same code, slowly, with mistakes. N. O. B. O. D. Y. And then: I. J. U. S. T. L. I. V. E. H. E. R. E.
+
+:: p_umbrella
+!bg street
+!show brolly calm
+It's pouring, and suddenly it isn't, because somebody's holding an umbrella over you. He's a stranger, in a good coat, and he's looking straight ahead.
+"I'm being paid by the sentence," he says. "Keep walking, please. First sentence: *You were wonderful last night.*"
+"Second sentence: *You were a bit careless with the window.*"
+"Third sentence." He clears his throat. He's obviously embarrassed. "*Put your arm in mine, and look as if you'd known me for years, because the man on the other side has got a camera.*"
+* Put your arm in his, and laugh as if he'd said something wicked. [thrill+6, exposure-4]
+    He says something wicked, for form's sake. It isn't in the contract. He goes red up to the brim of his hat.
+* "How many sentences have you got left?" [leverage+5]
+    "Two," he says. "But they're sad. I'd rather you kept them." It's the first time that anybody's ever paid you in silence.
+* Take the umbrella, and leave him standing there. [thrill+5, exposure+3, nerve+1]
+    "That was sentence four!" he calls after you, dripping and beaming. "*She'll take the umbrella!*"
+* Pay him double to say it to the man with the camera. [leverage+7, thrill+3]
+    You see the two of them on the other side, under one lamp, arm in arm. The camera's hanging down at the side, forgotten.
+
+:: p_dice
+!bg speakeasy
+!show raf smirk
+raf: One throw. If I win, you go up to that piano, and do what's on this card. If you win, I answer one question. Honestly.
+He's never offered you that before. He's rolling the dice from one hand to the other, and he's looking at them, not at you.
+? The bar's full. The piano's got a drunk on it, and he's asleep.
+* Throw. [thrill+5]
+    {~Eleven to his four.|Nine to his six.|Two sixes to his nothing.} "Honestly," you say. "What's on *your* page, Raf?"
+    raf (sad): My brother. I drove. (He puts the dice into your hand, and closes your fingers over them.) That's the short version. You can have the long one when it's light.
+* Lose on purpose. [thrill+8, exposure+5, raf+1]
+    You palm one. He sees it. He doesn't say a word. The card says: *Sit on the piano. Say something nice about the courier. Loudly.*
+    The drunk wakes up for it, and cries.
+* "Keep the dice. Just tell me." [raf+2, reputation+3]
+    raf: It doesn't work like that. (He's quiet for a while.) It worked, though, didn't it. All right. When we're out of here.
+* "Double or nothing. We both do the card." [thrill+9, exposure+6, raf+1]
+    It's a duet. He knows all the words, and none of the notes. Somebody throws a rose, and somebody else throws a sausage.
+
+:: p_forger
+!bg houseboat
+!show fenna smirk
+fenna: One page. I'll write you one false page, for nothing. For the sport.
+She's got a houseboat full of paper, and a cat that's called Exhibit A. She's got the purple ink, the right paper and your handwriting. Anything that you say now, somebody will find in the book tomorrow, and believe.
+? It'll have happened. That's the odd thing about it. If it's written down, it'll have happened.
+* "Write that I was never there. On any of them." [exposure-10, leverage+3]
+    She writes. For a moment it's as if somebody had opened a window behind you. You could walk out of there, lighter than air. And nobody would know you at all.
+* "Write that he was there, too." [leverage+9, reputation-3]
+    You don't say who. You just give her the initials. She whistles through her teeth, and dips the pen.
+* "Write something so outrageous that nobody'll believe the rest." [thrill+7, exposure+4, reputation+3]
+    There's a zebra in it. There's a cardinal in it. Fenna has to put down the pen twice, for laughing. Next to that everything else looks like a shopping list.
+* "Leave it blank." [nerve+1, thrill+4]
+    fenna (soft): That's the most frightening page of all. He'll be staring at it for weeks. (She blows on it, as if it were wet.)
+
+:: p_ownnumber {if season>=3}
+!bg hotel-room
+!show dagny intense
+Seven missed calls. They're all from the same number, and the number's yours.
+You're holding the phone in your hand. It isn't calling anyone. And then it rings.
+!missed dagny
+? Your own name's on the display. It's pulsing.
+* Answer it. Say nothing. [leverage+5, thrill+4]
+    You hear breathing, and behind it a clock. You turn your head. It's the clock that's hanging here, on your wall. It's ticking in both of your ears.
+    !heart
+    You look behind the curtain. There's a second phone there, taped to the wall, and a page: *I only wanted to hear how you sound when you're alone.*
+    !heart off
+* Answer it. "Hello, me. What do you want this time?" [thrill+7, nerve+1]
+    There's a pause. "The same as always," says a voice that's almost yours. "A bit more than there is." And hangs up.
+* Let it ring, and call a different one of your numbers. [leverage+7]
+    It rings in the corridor. Then somebody out there runs, on stockinged feet, with your ringtone in her hand.
+* Turn it off, take out the battery, and put it in the ice bucket. [exposure-6]
+    It rings again. From the ice bucket. You sit on the bed and laugh, because what else can you do.
+
+:: p_twomen
+!bg bar
+!show orchid smile, locks calm
+The man on your left knows you as an expert on orchids. The man on your right was with you last month when you were a safe-cracker's niece.
+They've both ordered you a drink. They've just begun to talk to each other.
+"And how do *you* know..." says the left one, and turns to you, and opens his mouth to say your name. One of your names.
+?10 You've got about as long as it takes to swallow an olive.
+* Knock over both drinks. [exposure-3, thrill+4]
+    There are three cloths, two apologies and one minute's grace. By then you've introduced them to each other. Wrongly. They get on splendidly.
+* Kiss the left one on the cheek, and the right one on the mouth, and leave. [thrill+9, exposure+5, reputation-3]
+    Now they've got something to talk about that isn't your name.
+* "You're both right," you say. "I crack orchids." [thrill+6, leverage+3]
+    It's quiet. And then they laugh, both of them, and each thinks that the other one's been let in on the joke.
+* "Gentlemen, one of you has been followed." [leverage+7]
+    They both turn round. They *both* turn round. When they look back there's a warm chair between them, and an olive stone.
+
+:: p_dress
+!bg hotel-room
+!show raf shocked
+The box is as big as a bathtub, and there's a dress in it like a dare. It's dark red. It's in your size, exactly, even on the left side where nobody ever gets it right. The front's perfectly respectable. The back isn't there.
+*For tonight,* says the card. *Wear it where it isn't allowed.*
+Raf's carried it up four floors. He's looking at the ceiling with great determination.
+raf: They're holding a vigil at the Chapel of St Agatha. The Chess Federation's got its annual dinner. And the courthouse has late opening. I'm just saying what's on.
+* The courthouse. [thrill+8, exposure+6, reputation-3]
+    You sit down in the front row, and turn your back on the judge just once, to pick up your glove. There's a recess of ten minutes.
+* The Chess Federation. [thrill+7, leverage+3]
+    Forty-one boards. Nobody notices the front. Then you walk to the buffet, and behind you, one after the other, forty-one clocks run out.
+* Send it back with the scissors in it. *You left something out.* [nerve+1, leverage+5]
+    It comes back within the hour. Now there's a back. It's made of tulle. It's a good deal worse.
+* Wear it at home, by the window, with the light on. [thrill+6, exposure+4]
+    It *isn't* allowed, it's in the lease: no displays. Raf's standing guard at the door. He asks every ten minutes whether it's still on.
+
+:: p_porter
+!bg hotel-corridor
+!show anselm soft
+anselm: You have eleven keys, miss. But there are twelve doors on this floor.
+You've been living here for months, on and off. You've never counted. He's right. Between nine and ten there's a door without a number, painted the same colour as the wall.
+anselm: Nobody's ever asked. I'm not allowed to mention it. (He mentions it with his whole face.) The gentleman in there pays for it by the year. He has asked for only one thing. A room from which one can hear number nine.
+You sleep in number nine.
+? He's holding a key in his white glove. His hand's quite steady.
+* Take it. Open the door. [thrill+8, leverage+4]
+    There's a chair, a glass on the wall, and a vase with fresh flowers. And there's a page on the chair. *She sings in the bath. It has kept me alive.*
+* Go into number nine, and say goodnight to the wall. [thrill+6]
+    It's quiet for a long time. Then there are two knocks, very soft, like somebody who's hardly dared to.
+* "Then he's heard everything. What have *I* got on *him*?" [leverage+8]
+    anselm (smile): His name, miss. And his mother's telephone number. I took the liberty.
+* Move out within the hour. Leave the bath running. [exposure-7, nerve+1]
+    From the pavement you can see a light go on, between nine and ten, in a window that isn't there.
+
+:: p_reader
+!bg train
+!show reader calm
+There's one other passenger in the compartment. He's wearing a grey hat, he's got a book in his hand, and as soon as the train's moving he begins to read aloud, in a low, pleasant voice, as if you'd asked him to.
+"*She took off her gloves on the second landing. She knew that he was behind her. She let him be behind her for one more flight.*"
+You know that staircase. You know those gloves.
+"*And at the top,*" he reads, and turns the page, and stops. "Ah. They've cut that out."
+? The next station's in forty minutes. He's looking at you over the edge of the book, very politely.
+* Tell him what's missing. All of it. In the same tone. [thrill+9, exposure+4]
+    He's forgotten that he's got a ticket in his mouth. When the inspector comes he hands him the bookmark.
+* "Read on. What did he think, on the stairs?" [leverage+6]
+    He looks. "It says here that he was frightened," he says, surprised. "Of the top." You'd never thought of that.
+* Take the book, and turn to the last page. [leverage+7, nerve+1]
+    It's blank, apart from a pencil note. *If she takes the book away from you, let her. Then ask her to dinner.* He's looking out of the window. His ears are glowing.
+* Close your eyes. "Again. From the gloves." [thrill+6]
+    He reads it better the second time. By the third the whole corridor's standing outside the door.
+
+:: p_window {if season>=2}
+!bg street
+!show ines smirk
+There's a picture in the window of the little gallery in Theatre Lane, all alone, on a velvet stand. It's you. You're on a balcony, seen from below, with your head thrown back. You're laughing at somebody who isn't in the picture.
+There's a price tag. It isn't a small one. And while you're standing there, a hand comes from inside, and adds a nought.
+? There's a man standing next to you. "I wouldn't sell that," he says, to nobody in particular.
+* Go in. "I'm the model. I'd like my share." [leverage+7, thrill+3]
+    ines: I was wondering when you'd come. (She's already counting it out.) It's what's in the eyes, you know. One could sell the eyes alone.
+* Stand in the window, next to the picture, in the same pose. [thrill+9, exposure+7]
+    It takes the street about a minute. Then nobody can walk on. The nought's paid for itself by midnight.
+* Ask the man what he sees in it. [thrill+4, reputation+3]
+    He talks for ten minutes. He's got it all wrong, and it's beautiful. You don't tell him. He goes home without having looked at you once.
+* Swap it for a photograph of Inês. Asleep. With her mouth open. [leverage+6, nerve+1, thrill+5]
+    It sells within the hour. She's never been so offended, or asked so often who bought it.
+
+:: p_truce
+!bg balcony
+!hide
+Ten past three. It's the hour when even the taxis are asleep.
+!buzz
+~ led
+< Are you still awake?
+No threat. No dare. You wait for the second message, but there isn't one.
+? It could be a trick. It's a very lonely one, if it is.
+* > Yes. You too? [thrill+3, reputation+3]
+    < Always at this hour.
+    < May I ask you something that isn't for the book?
+    You talk until it's light. About trains, and about soup. In the morning there isn't a word of it on the page. There's just the time, and a dash.
+* > What do you want? [nerve+1]
+    < Nothing. That's what is so odd about it.
+* > Are you all right? [leverage+4]
+    Nothing, for eleven minutes.
+    < Nobody has asked me that since I took over the book.
+    < You had better go to sleep. I shall be quite horrible again tomorrow.
+* Go out on the balcony, and lift your hand. [thrill+5, exposure+4]
+    You don't know which window. So you wave at all of them. In three of them somebody waves back.
+
+:: p_bell
+!bg clocktower
+!show raf intense
+~ led
+< The clock strikes in one minute. By the last stroke there must be something on this page.
+< Otherwise I'll write it myself, and I warn you, tonight I'm in the mood.
+You're standing on a square with two hundred people on it, all of them looking up at the clock.
+!sound click
+?15 One. Two. Three.
+* Climb on the rim of the fountain. "LADIES AND GENTLEMEN!" [thrill+9, exposure+7]
+    You haven't got a speech. You've got two hundred faces. "You're all beautiful," you call, and it's true, just now, with the light on them. "That's all. Good night."
+* Pull Raf in and dance, right through the twelve strokes. [thrill+7, raf+2]
+    He's counting out loud, and he's counting wrong. At twelve you're both leaning against a lamp post, and nobody's looking at the clock any more.
+* Shout "FIRE!" No. Shout "ENCORE!" [thrill+6, leverage+3]
+    The clock's just finished. And the whole square, God knows why, takes it up. The old mechanism actually whirrs. It strikes again.
+* Do nothing at all. Stand quite still. Smile. [nerve+2, reputation+3]
+    ~ led
+    < "She did nothing," I have written. "It was unbearable."
+
+:: p_guestlist
+!bg club
+!show dancer smile
+"You're on the list," says the doorman, and frowns. "You're on it three times."
+He turns it round to you. There's the dancer from door number two, there's the widow from door five, and there's the third one, who's only ever supposed to exist on Sundays. All of them plus one. And all of them, it says here, have already gone in.
+? Behind you there's a queue. In front of you there's music, and somewhere in there are three of you.
+* "Then there's room for a fourth." Go in. [thrill+7, exposure+4]
+    The dancer's at the bar. She's an accountant in real life, she's paid good money for the name. "It's like a coat," she says. "One feels so *tall*."
+* Cross them all out, and write your own. [reputation+5, nerve+1]
+    It looks naked, all by itself. The doorman reads it, and steps aside, and says it. It's been a while since anybody's said it on a threshold.
+* "Who made that list?" [leverage+7]
+    He's got it here, in black and white. It was handed in at noon by a courier, in a good mood, with a lemon in his pocket. You'll be having a word with somebody.
+* Wait outside. Sooner or later you've got to come out. [thrill+4, leverage+4]
+    At two the widow leaves, on the arm of a man you'd never have chosen. She sees you. She curtsies.

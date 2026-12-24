@@ -48,10 +48,10 @@ bytes += pack('index', { words, stories: list });
 const camp = join(ROOT, 'content', 'campaign');
 if (existsSync(join(camp, 'story.txt'))) {
   const read = (n: string) => ({ name: n, text: readFileSync(join(camp, n), 'utf8') });
-  const files = readdirSync(camp).filter(n => /^\d+[a-z0-9_-]*\.txt$/.test(n)).sort((a, b) => parseInt(a) - parseInt(b) || a.localeCompare(b));
-  const { story, problems } = parseStory('c00r00', read('story.txt'), files.map(read));
-  if (problems.length) throw new Error(`campaign: ${problems[0].at} ${problems[0].msg}`);
-  bytes += pack('campaign', { ...story, cast: story.cast.map(({ motive: _m, secret: _s, ...c }) => c) });
+  const { story, problems } = parseStory('c00r00', read('story.txt'), [], read('echo.txt'));
+  if (problems.length) throw new Error(`campaign: ${problems.map(p => `${p.at} ${p.msg}`).join('\n')}`);
+  const lean = { ...story, cast: story.cast.map(({ motive: _m, secret: _s, ...c }) => c) };
+  bytes += pack('campaign', { ...lean, v: hash32(JSON.stringify(lean)).toString(36) });
 }
 for (const n of readdirSync(OUT)) if (!keep.has(n) && statSync(join(OUT, n)).isFile()) rmSync(join(OUT, n));
 console.log(`packed ${list.length} stories, ${words} words, ${(bytes / 1024 / 1024).toFixed(2)} MB`);
