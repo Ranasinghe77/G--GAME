@@ -1,0 +1,66 @@
+:: hook
+You've bought a case. It's flat and black, it's got a brass lock, and there was only one of them in the window.
+
+You've filled it with a telephone directory. It has got to have the right weight. You practise in the kitchen, with your heel, under the chair: hook, push, breathe out. It makes a sound like somebody who's just remembered something. You can do it in four seconds.
+
+He's reading, right now. It's Thursday, he's sitting in that lobby beneath the clock, he does it every week, and beside his shoe stands an identical one, and there are two hundred people in it.
+
+Your friend Ladina says that he's got no face. You looked for one for six weeks. He's really rather good-looking. One only forgets it at once.
+
+? It's five to nine. It's snowing, and you've got nineteen steps of marble in front of you.
+* Put on the green hat. [thrill+5]
+    You'd worn the grey one, all the other times. You couldn't say why. One would like to be noticed by somebody like that.
+* Take the matches with you. [reputation+4, leverage+2]
+    You'll burn it tonight. You're quite certain of it. You've never been so certain of anything.
+* Write your name in the directory first. No. No, don't. [leverage+5]
+    You've done it already. It's under H, very small. It's a silly thing to do. You did want him to have something to read.
+
+:: echo_aurel {if end=eleven or end=doors or end=widow or end=snowman}
+~ dep
+< I have done something I did not want to do any more. I have noticed something
+< There is a man who has been walking behind you since Tuesday. He turns his pages too quickly
+* > What did his hands do? [leverage+6]
+    < They were counting your steps
+* > You promised not to look. [reputation+5]
+    < I know. I was buying apples
+    < One cannot help it. It is like hearing one's name
+* > {end=widow ? You're dead. | Then write me a card.} [thrill+6]
+    < {end=widow ? It has done me so much good | I have not got any left}
+    < Blue scarf. New shoes. He is more afraid than you are
+
+:: echo_corsin {if end=snowman or end=instalments or end=doors}
+~ corsin
+< somebody left an envelope in the workshop. white. blue ink
+< it says "from now on: 1000". but thats not your sevens
+* > Don't pay it. [reputation+5]
+    < i wasnt going to
+    < im building him a coffin. i mean a boat. i mean i havent decided
+* > What does the stamp look like? [leverage+7]
+    < dead straight. he used a ruler
+* > Have you got anything that I don't know about? [thrill+6]
+    < the cherries. i thought we were past the cherries
+
+:: echo_ladina {if end=doors or end=snowman or end=widow or end=eleven}
+~ ladina
+< {end=widow ? i saw the funeral on tv. you looked amazing. i didnt cry. did you | im on top. ACTUALLY on top}
+< {end=widow ? theres a man asking the mountain guides about you. he pays cash | theres a man up here in city shoes. he asked me if you can climb}
+* > What did you tell him? [leverage+5]
+    < that you can fall. its nearly the same thing
+* > Take his picture. With your thumb in it. [thrill+6]
+    < haha
+    < done. hes hiding his face with a NEWSPAPER
+* > Come down. Now. [reputation+6]
+    < hes going down first. hes got a card with your name on it
+
+:: echo_zumthor {if end=overdrawn or end=instalments or end=vontobel or end=snowman}
+~ zumthor
+< Inspector Zumthor here. I'm wearing my own coat
+< I wanted to ask you something. Not officially. If one had a case standing here that nobody has collected
+* > Black? Flat? Brass lock? [leverage+7]
+    < It was handed in this morning. On a tram. It's ticking slightly
+* > Don't read it. [reputation+6]
+    < I've only read the top one
+    < It's you
+* > Is the furnace still going? [thrill+5]
+    < Yes
+    < It's just that there's something written on the lid. "She'll want to look inside first"
