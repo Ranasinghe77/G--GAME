@@ -3,7 +3,7 @@ from render import *
 
 EYE = {'brown': .33, 'dark': .2, 'hazel': .5, 'green': .6, 'blue': .72, 'grey': .7, 'ice': .9}
 BROWS_W = ['eyebrow005', 'eyebrow007', 'eyebrow009', 'eyebrow012']
-BROWS_M = ['eyebrow001', 'eyebrow003', 'eyebrow002', 'eyebrow004']
+BROWS_M = ['eyebrow001', 'eyebrow012', 'eyebrow011', 'eyebrow008']
 STYLE = {  # mesh, bend, drawn strands, painted scalp, short fur
     'slick': ('short04',), 'swept': ('short04', 'swept'), 'eyepatch': ('short04', 'swept'), 'receding': ('short04', 'receding'), 'sidepart': ('short01',), 'quiff': ('short01', 'quiff'),
     'wavy': ('short01', 'wavy'), 'tousled': ('short02',), 'undercut': ('short02', '', '', .55), 'curtain': ('short03', 'curtain'), 'long': ('long01', 'longm'), 'fade': (None, '', '', .85, .055), 'buzz': (None, '', '', .7, .05),
@@ -107,7 +107,7 @@ def build(s, p, job, fo, eyeballs):
     A.wear(fig, p, r, fig.head)
     for ex in job['expr']:
         if ex == 'mask': mask_layer(s, fo, p, fig, v0, r, A); continue
-        v = C.express(v0.copy(), ex); pv = fig.posed(v); move(skin_o, pv)
+        v = C.express(v0.copy(), ex, sex=p['sex']); pv = fig.posed(v); move(skin_o, pv)
         gaze = {'sad': (-1.6, 4.2, 17.), 'worried': (2.6, 6.6, 17.), 'soft': (0, 6.1, 17.), 'smirk': (0, 6.4, 17.)}.get(ex, (0., 6.4, 17.))
         move(eye_o, eyeballs(pv, np.array(gaze))[0])
         for o, c, cw in parts: move(o, H.skin(H.fit(c, v), cw, fig.M) + fig.shift)

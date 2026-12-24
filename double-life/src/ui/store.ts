@@ -1,4 +1,5 @@
 // Everything the app remembers. Stored only on this phone (IndexedDB, with localStorage as a fallback).
+import { deflateSync, inflateSync } from 'fflate';
 import { useSyncExternalStore } from 'react';
 import type { RunState } from '../engine/runtime.ts';
 import type { MeterId, Theme } from '../engine/types.ts';
@@ -23,13 +24,15 @@ export interface View {
 }
 export interface Save {
   at: number; mode: 'story' | 'secret'; story: string; v: string; title: string; chapter: string; count: number; run: RunState; view: View; camp?: CampaignState;
+  /** Secret Mode save that stands between two parts */
+  next?: boolean;
 }
 export interface Data {
-  name: string; settings: Settings; prog: Record<string, Progress>; saves: Record<string, Save>; camp: CampaignState | null; since: number;
+  name: string; settings: Settings; prog: Record<string, Progress>; saves: Record<string, Save>; since: number;
 }
 
 export const blank = (): Data => ({
-  name: '', since: Date.now(), prog: {}, saves: {}, camp: null,
+  name: '', since: Date.now(), prog: {}, saves: {},
   settings: {
     sound: true, heart: true, haptics: true, music: true, timers: true, size: 1, speed: 1,
     themes: { exhibitionism: true, dares: true, blackmail: true }, pin: '', salt: '', secure: false, look: 'h1',
@@ -37,8 +40,10 @@ export const blank = (): Data => ({
 });
 export const noProgress = (): Progress => ({ ends: {}, runs: 0, tried: [], clues: [], routes: [], pics: [], fav: false, last: 0, seen: [] });
 
-const KEYS = ['name', 'settings', 'prog', 'saves', 'camp', 'since'] as const;
+const KEYS = ['name', 'settings', 'prog', 'since'] as const;
 type Key = (typeof KEYS)[number];
+/** every save has a record of its own, so that autosaving stays cheap */
+const slotKey = (slot: string) => `save:${slot}`;
 
 let db: IDBDatabase | null = null;
 function open(): Promise<IDBDatabase | null> {
@@ -52,7 +57,7 @@ function open(): Promise<IDBDatabase | null> {
     } catch { res(null); }
   });
 }
-function get(key: Key): Promise<string | undefined> {
+function get(key: string): Promise<string | undefined> {
   if (!db) { try { return Promise.resolve(localStorage.getItem(`folio:${key}`) ?? undefined); } catch { return Promise.resolve(undefined); } }
   return new Promise(res => {
     const r = db!.transaction('kv').objectStore('kv').get(key);
@@ -60,20 +65,31 @@ function get(key: Key): Promise<string | undefined> {
     r.onerror = () => res(undefined);
   });
 }
-function put(key: Key, val: string) {
-  if (!db) { try { localStorage.setItem(`folio:${key}`, val); } catch { /* full */ } return; }
-  try { db.transaction('kv', 'readwrite').objectStore('kv').put(val, key); } catch { /* closing */ }
+function put(key: string, val: string | null) {
+  if (!db) { try { if (val === null) localStorage.removeItem(`folio:${key}`); else localStorage.setItem(`folio:${key}`, val); } catch { /* full */ } return; }
+  try { const s = db.transaction('kv', 'readwrite').objectStore('kv'); if (val === null) s.delete(key); else s.put(val, key); } catch { /* closing */ }
+}
+function saveKeys(): Promise<string[]> {
+  if (!db) { try { return Promise.resolve(Object.keys(localStorage).filter(k => k.startsWith('folio:save:')).map(k => k.slice(6))); } catch { return Promise.resolve([]); } }
+  return new Promise(res => {
+    const r = db!.transaction('kv').objectStore('kv').getAllKeys();
+    r.onsuccess = () => res((r.result as string[]).filter(k => String(k).startsWith('save:')));
+    r.onerror = () => res([]);
+  });
 }
 
 let data = blank();
 const subs = new Set<() => void>();
 const dirty = new Set<Key>();
+const dirtySaves = new Set<string>();
 let timer = 0;
 
 export function flush() {
   clearTimeout(timer); timer = 0;
   for (const k of dirty) put(k, JSON.stringify(data[k]));
+  for (const k of dirtySaves) put(slotKey(k), data.saves[k] ? JSON.stringify(data.saves[k]) : null);
   dirty.clear();
+  dirtySaves.clear();
 }
 export async function loadStore() {
   db = await open();
@@ -83,9 +99,21 @@ export async function loadStore() {
     if (raw === undefined) continue;
     try { next[k] = k === 'settings' ? { ...blank().settings, ...JSON.parse(raw) } : JSON.parse(raw); } catch { /* keep the default */ }
   }
+  const saves: Record<string, Save> = {};
+  for (const k of await saveKeys()) { try { saves[k.slice(5)] = JSON.parse((await get(k))!) as Save; } catch { /* broken save: leave it out */ } }
+  next.saves = saves;
   data = next as unknown as Data;
   document.addEventListener('visibilitychange', () => { if (document.hidden) flush(); });
   window.addEventListener('pagehide', flush);
+}
+
+export function putSave(slot: string, save: Save | null) {
+  const saves = { ...data.saves };
+  if (save) saves[slot] = save; else delete saves[slot];
+  data = { ...data, saves };
+  dirtySaves.add(slot);
+  if (!timer) timer = window.setTimeout(flush, 250);
+  subs.forEach(s => s());
 }
 
 /** Change something: update('prog', p => ({...p, ...})) */
@@ -105,19 +133,26 @@ export function progress(id: string, f: (p: Progress) => Progress) {
 export const setSetting = <K extends keyof Settings>(k: K, v: Settings[K]) => update('settings', s => ({ ...s, [k]: v }));
 
 export async function wipe() {
+  for (const k of Object.keys(data.saves)) dirtySaves.add(k);
   data = blank();
   for (const k of KEYS) dirty.add(k);
   flush();
   subs.forEach(s => s());
 }
 
-/** Text backup, so that saves can move to another phone or survive a reinstall. */
-export const exportData = () => JSON.stringify({ folio: 1, ...data, settings: { ...data.settings, pin: '', salt: '' } });
+/** Text backup of name, settings and everything that was found. Open games are not in it. */
+export function exportData(): string {
+  const d = { folio: 1, name: data.name, since: data.since, prog: data.prog, settings: { ...data.settings, pin: '', salt: '' } };
+  let bin = '';
+  for (const b of deflateSync(new TextEncoder().encode(JSON.stringify(d)), { level: 9 })) bin += String.fromCharCode(b);
+  return `FOLIO1.${btoa(bin)}`;
+}
 export function importData(text: string): boolean {
   try {
-    const d = JSON.parse(text) as Data & { folio?: number };
-    if (d.folio !== 1 || typeof d.name !== 'string') return false;
-    data = { ...blank(), ...Object.fromEntries(KEYS.map(k => [k, d[k]])), settings: { ...blank().settings, ...d.settings, pin: data.settings.pin, salt: data.settings.salt } } as Data;
+    const raw = atob(text.trim().replace(/^FOLIO1\./, '').replace(/\s+/g, ''));
+    const d = JSON.parse(new TextDecoder().decode(inflateSync(Uint8Array.from(raw, c => c.charCodeAt(0))))) as Partial<Data> & { folio?: number };
+    if (d.folio !== 1 || typeof d.name !== 'string' || !d.name) return false;
+    data = { ...data, name: d.name, since: Number(d.since) || data.since, prog: d.prog ?? {}, settings: { ...data.settings, ...d.settings, pin: data.settings.pin, salt: data.settings.salt } };
     for (const k of KEYS) dirty.add(k);
     flush();
     subs.forEach(s => s());

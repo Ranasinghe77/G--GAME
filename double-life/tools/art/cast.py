@@ -84,8 +84,10 @@ X = {  # face units per expression; L and R are added by name
     'sad': {'browInnerUp': .9, 'mouthFrown': .55, 'eyeBlink': .28, 'mouthShrugLower': .35},
     'intense': {'browDown': .55, 'eyeSquint': .35, 'eyeBlink': .1, 'mouthPress': .12, 'jawOpen': .035},
 }
-def express(v, name, strength=1.):
-    for u, w in X[name].items():
+# men keep heavier, lower brows: lift them where the mood is warm or open
+X_M = {'calm': {'browInnerUp': .42, 'browOuterUp': .10}, 'smile': {'browInnerUp': .55, 'browOuterUp': .25, 'mouthSmile': .85}, 'soft': {'browInnerUp': .80, 'mouthSmile': .45}, 'worried': {'browInnerUp': 1.35}, 'sad': {'browInnerUp': 1.35}, 'shocked': {'browInnerUp': 1.15}, 'smirk': {'browInnerUp': .2}}
+def express(v, name, strength=1., sex='w'):
+    for u, w in {**X[name], **(X_M.get(name, {}) if sex == 'm' else {})}.items():
         both = not (u.endswith(('Left', 'Right')) or u in ('browInnerUp', 'jawOpen', 'jawForward', 'mouthFunnel', 'mouthPucker', 'mouthRollUpper', 'mouthRollLower', 'mouthShrugUpper', 'mouthShrugLower', 'mouthClose', 'mouthLeft', 'mouthRight'))
         for s in (('Left', 'Right') if both else ('',)): H.face_unit(v, u + s, w * strength)
     return v

@@ -131,7 +131,7 @@ def strands(fig, style, r):
         L = .62 * (.82 + .2 * r.random(n)); t = np.linspace(0, 1, 14)[None, :, None]; q = R.at(v)[:, None] + d[:, None] * t * L[:, None, None]
         put(curl(q, .035, 4.5, r), .019)
     elif style == 'twists':
-        n = 210; R = Roots(v, S, n, r); put(curl(grow(R.at(v), R.normal(v), .34 * (.8 + .4 * r.random(n)), r, 12, lift=.7, fall=.62, out=.06), .016, 3, r), .046 * np.linspace(1, .6, 12))
+        n = 460; R = Roots(v, S, n, r); put(curl(grow(R.at(v), R.normal(v), .30 * (.75 + .5 * r.random(n)), r, 12, lift=1.0, fall=.45, out=.05), .018, 3, r), .036 * np.linspace(1, .6, 12))
         fig.scalp = np.maximum(fig.scalp, S * .9)
     elif style in ('locs', 'boxbraids'):
         lo = style == 'locs'; n = 150 if lo else 230; k = 44; R = Roots(v, S, n, r); L = (1.75 if lo else 2.7) * (.85 + .25 * r.random(n))
