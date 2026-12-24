@@ -1,0 +1,88 @@
+:: hook
+It isn't a letter this time. It's a glove. White silk, very long, the right one, in a box that's far too big for it. There's no name and no stamp, and when you pick it up a silver feather falls out of one finger.
+
+In the bottom of the box lies an old theatre programme from Montreal. Somebody has put a ring round a line in the small print, *Understudy*, and there's a pencil arrow, and at the end of the arrow it says: *They're a body short. You said once that you'd never dare.*
+
+You don't remember ever saying that. You put the glove on, only to see. It comes up past the elbow. It fits.
+
+And from the bottom of the box, where there's nothing at all, somebody seems to be calling out the time.
+
+? Eleven minutes, it says. Eleven minutes!
+* Keep the glove on, and go. [thrill+4]
+    You're halfway out of the door before you notice that you're walking to a drum.
+* Look for the left one. [leverage+2]
+    There's only a slip of paper. *That one*, it says, *you'll have to throw.*
+* "Who said that I wouldn't dare?" [reputation+2]
+    Nobody answers. But you could swear that the box looks pleased.
+
+:: echo_zac {if end=nothing_but or end=glass_price or end=paper_swan or end=house_full}
+~ zac
+< ma belle
+< i have learned the comma, look
+< {end=nothing_but ? you left your glass hat on my chair. it stares at me when i shave | im in a town with a lake. i havent pulled anybody over it}
+* > What do you want, Zacharie? [leverage+3]
+    < to say a thing and then not ask for anything after it
+    < its very hard. its like standing on one leg
+* > Say one true thing. [thrill+3]
+    Nothing, for an hour. Then:
+    < tuesday
+    < i know thats not much. but i checked it and it IS
+* Send him a photograph of a paper swan. [thrill+2]
+    < thats not one of mine
+    < the necks too short
+    < {name} who taught you to fold
+
+:: echo_cyprien {if end=whole_horse or end=mistress or end=as_seen or end=house_full or end=own_name}
+~ cyprien
+< {end=as_seen ? I inspected the vessel. She is dry. The pelican asks after you. C.G. | Thursday. Row A. I shall require a seat with room for the feet. C.G.}
+* > Are you tapping, Monsieur? [thrill+4]
+    < I am in a meeting.
+    < Yes.
+* > Somebody has been asking about the photograph. [leverage+4]
+    < Who.
+    < It's of no consequence. I have had it enlarged. It hangs behind my desk. They sit down, and they look at it, and they sign.
+* > What's in the envelope this time? [leverage+2]
+    < Oil. Merely oil.
+    < There is also a scarf. It will be cold on that stage. I dislike waste. C.G.
+
+:: echo_ginette
+~ crew
+< ginette: WHO HAS MY PENCIL
+< ovila: behind your ear
+< ginette: THE OTHER ONE
+< ginette: ALSO. A MAN WAS HERE. ASKED ME WHO WAS UNDER THE MASK THAT NIGHT
+!buzz
+* > And what did you tell him? [leverage+4]
+    < ginette: THAT I DO CUES
+    < ginette: HE BOUGHT ME A GIN. I GAVE IT TO THE HORSE
+* > Was he shy? [thrill+3]
+    < ginette: NO
+    < ginette: HE KNEW YOUR NAME. THE REAL ONE. HE HAD IT WRITTEN DOWN
+    < ovila: nice handwriting. no capitals
+* > Tell him it was you, Ginette. [reputation+3]
+    There's a long pause. Then a picture arrives. It's Ginette, from the chest up, in black plumes, with her headset on over the mask. She looks magnificent. She looks furious.
+
+:: echo_huguette {if end=house_full or end=own_name or end=fifth or end=glass_price}
+~ huguette
+< Chérie. I'm on a beach. There's a man here who says that my necklace is only glass.
+* > What did you say to him? [thrill+3]
+    < I said, "Is it?" and held it up to the lamp.
+    < He's gone to fetch his glasses. I've ordered soup.
+* > Which left are you on? [reputation+3]
+    < The one with the view! I can turn my neck again! There's such a lot of it!
+* > Somebody has been scratching at the door. [leverage+4]
+    < Which side of it?
+    < {end=fifth ? Is she carrying a tray? | Listen before you open. Always listen. You learn everything about people from how long they knock.}
+
+:: echo_aime {if end=glass_price or end=paper_swan or end=house_full or end=nothing_but or end=own_name}
+~ aime
+< Mademoiselle, forgive the hour (03:10). They permit us one telephone and no paper. (I had asked for paper.)
+< {end=glass_price or end=nothing_but ? I took it to a jeweller. He laughed for some time. I should like you to know that I found it well done. | I've been thinking about the ceiling. (I never once looked up.)}
+* > Are you still counting? [thrill+3]
+    < (Eleven bars on the window. Forty-one tiles.)
+    < (Please don't tell Zacharie that I asked how he is.)
+* > What are you selling, Aimé? [leverage+5]
+    < A warning, at cost. Someone wrote to me for advice about you. He does his capitals by hand. (Very uneven. I was shocked.)
+* > You may beg the chair's pardon and go. [reputation+3]
+    < I have done so.
+    < (It was very gracious about it.)
