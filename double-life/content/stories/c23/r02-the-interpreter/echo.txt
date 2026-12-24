@@ -1,0 +1,60 @@
+:: hook
+"Fifty francs," says somebody on the next towel, "that you can't make it as far as the white house."
+
+You're lying at the Geneva lido, it's half past six, the sun's low. The lake's as smooth as a tray. Over there, tiny, on the other shore, there's a villa like a slice of cake. Two rows of lanterns are being lit, one on the left and one on the right. In between it stays dark.
+
+"And back?"
+
+"*And* back."
+
+You get up. Your bathing suit's got a seam that's been meaning to tell you something for weeks. Half the beach is looking up from its newspapers. You walk down to the water between all those towels, very straight, like someone who does that every day.
+
+It's cold. It's a good deal further than it looks.
+
+? Halfway across you hear music. A waltz. On the landing stage, over there, a man's walking up and down, looking at his watch.
+* Swim faster. You'd like to know whom he's waiting for. [thrill+6]
+    He's got something white over his arm. It isn't a flag.
+* Turn round and look at the lido. Is there still anybody watching? [exposure+5]
+    They're all standing at the water's edge, as small as matches. One of them's waving. You think that he's waving you *back*.
+* Float for a bit. On your back. Listen. [reputation+5]
+    With your ears under water it sounds as though somebody were speaking. Two of them. Neither's letting the other finish.
+
+:: echo_kaspar {if end=towel or end=letter or end=silence or end=across}
+~ kaspar
+< Kaspar Lanz, hail damage. I've got a strange claim here. Somebody's insuring a towel. For a very large sum. Your initials are on it
+* > What's he insuring it against? [leverage+7]
+    < "Against its being needed by somebody else." I had to look up the column
+* > What did he look like? [thrill+7]
+    < Wet. He'd come across the lake. He said that he does it every evening, only one never sees him because one's always looking at the lights
+* > Turn him down. [reputation+6]
+    < He'd reckoned with that. He's paid the premium in advance. Since the day of the dinner
+
+:: echo_olympia {if end=wet or end=station or end=firstperson or end=letter}
+~ olympia
+< De Vries. I've been clearing out the safe. There's a second photograph. One can see you from behind, and across from you there's a third chair. We only ever had TWO
+* > Who's sitting there? [leverage+7]
+    < A dinner jacket. He's holding his menu in front of his face. He's cut two holes in it
+* > Which dinner is it? [thrill+6]
+    < All of them
+* > Burn it. [reputation+6]
+    < I'm neutral, dear. But I have turned it to the wall
+
+:: echo_lanz {if end=both or end=silence or end=towel or end=wet}
+~ lanz
+< Lanz. I received a letter in a language that I don't speak. That happens to me very rarely. My ears went back all the same
+* > Which language? [leverage+7]
+    < My nephew says that it isn't one. It's all your sentences from that evening. Only in the order in which you'd have LIKED to say them
+* > What's at the bottom? [thrill+7]
+    < "No translation required"
+* > Send it back. [reputation+6]
+    < There's no address. There's a wet ring on the paper, from a glass. It had been emptied
+
+:: echo_brisson {if end=station or end=across or end=both or end=firstperson}
+~ brisson
+< Anatole Brisson here. A gentleman sat down opposite me on the Lausanne train. He told me a story about you. He told it in the first person
+* > As if he were ME? [thrill+7]
+    < Yes. It was very accurate. He blushed in the right places. I know something about that
+* > Which story? [leverage+7]
+    < One that hasn't happened yet. He got off before the end. He said that he'd rather not spoil it
+* > Don't talk to him again. [reputation+6]
+    < I didn't say a word, Mademoiselle. I noticed that only afterwards. He'd answered me all the same
