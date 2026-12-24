@@ -1,0 +1,62 @@
+:: hook
+There's a second-hand bookshop on your way home, and there's a box in front of it, with a sign. *TAKE ONE, IT'S RAINING.* You take one. It's about keeping bees. You've got no bees.
+
+You only open it on the tram, between two stops. It opens by itself at page 88. Something's been lying there for so long that the paper's gone brown round it, in the exact shape of a postcard.
+
+There's a lady on it, with her chin up, and something dark at her throat.
+
+*I dare you*, it says on the back.
+
+? You've missed your stop.
+* Read on. [thrill+5]
+    It's only four lines. You read them three times. By the third you've got your chin up, too.
+* Look at the date on the stamp. [leverage+4]
+    1911. Somebody's been waiting for an answer for rather a long time.
+* Put it back, and shut the book. [reputation+3]
+    You manage it for one and a half stops.
+
+:: echo_leopold {if end=last_sentence or end=nine_years or end=exhibit or end=inventory}
+~ leopold
+< Good evening. Chapter two. She is at home, and she is bored.
+< {end=inventory ? I went to the newspaper today. I got as far as the porter. | Would you say she's the sort of woman who's bored?}
+* > {end=inventory ? How far will you get tomorrow? | Never for longer than a page.} [reputation+4]
+    < {end=inventory ? The lift, perhaps. I've written it down. | Good. I'll put a knock at the door.}
+* > Somebody's following me. How do you write that? [leverage+6, thrill+3]
+    < One doesn't. One writes: she stopped to tie her shoe, and so did he.
+* > I need a door left on the latch tonight. [leverage+5, thrill+4]
+    < Which one. I've got forty.
+    < Mind the draught.
+
+:: echo_xaver {if end=seventh or end=paste or end=exhibit or end=last_sentence or end=behind}
+~ xaver
+< i was on the roof today. on purpose
+< for four minutes. there was an eagle. i didnt need him
+* > {end=seventh ? Did you find it? Under the crack? | I'm proud of you, goldsmith.} [thrill+5]
+    < {end=seventh ? {name} i had to lie down | thank you. ive told everybody at the bakers}
+* > How can I tell whether something's real? [leverage+5]
+    < look at the back. nobody takes trouble with the back unless they mean it
+* > I need something that looks like a fortune. By tonight. [leverage+7, thrill+3]
+    < what sort of fortune
+    < never mind. ive got one here. dont hold a flame to it
+
+:: echo_henriette {if end=exhibit or end=behind or end=last_sentence or end=inventory or end=nine_years}
+~ henriette
+< {end=inventory ? I know you'll never read this. I go to room four every morning, before we open | I have worn the grey one. The letter in the hem says: Tuesday, usual place}
+* > {end=inventory ? What do you say to the curtain? | Did you go?} [reputation+4]
+    < {end=inventory ? That it's got eleven hundred reasons, and not one excuse | It was from 1871. I went all the same. One never knows}
+* > I need a dress that nobody will ever forget. [thrill+7, exposure+3]
+    < For how many people
+    < Tell me about the staircase first
+* > How do you look a man in the face who's holding a lighter? [leverage+6]
+    < You think of what's standing behind you
+
+:: echo_nemeth {if end=seventh or end=paste or end=exhibit}
+~ attila
+< I have retired. I grow tomatoes
+< My neighbour tells me when they're ripe. I've told him why. He was very decent about it
+* > What do they taste of? [reputation+4]
+    < Of August. One doesn't need to see that
+* > Somebody's put a price on me. What does that sort of man listen to? [leverage+7]
+    < To nothing. But he always looks at his own people first. Talk to them
+* > I've still got your lighter. [thrill+4]
+    < Good. You always look better with something burning behind you
