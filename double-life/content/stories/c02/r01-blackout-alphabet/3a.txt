@@ -1,0 +1,246 @@
+== 4 | Three Hundred and Eighty Steps | stairwell | joaquin smile
+
+:: t4_start @torch
+!hide
+You've got your shoes in one hand and the torch in the other. The stairwell's as black as the inside of a boot, and it's full of people.
+They're sitting on the steps where it's cooler, with wine, with cards, with their feet in a washing-up bowl. A couple of about sixty are kissing on the fifteenth and don't mind you at all. And someone lifts a candle, and looks at the dress, and says, "It's *her*."
+"She's going over!"
+It runs down in front of you. You can hear it, floor after floor, getting smaller. *She's going over. She's going over.*
+? They're making room. Hands, everywhere, to help you down.
+* Take every hand. Let yourself be passed down like a bucket at a fire. [thrill+7, exposure+4, crowd+1]
+    You don't touch a banister for ten floors. Somebody puts a hibiscus behind your ear on the twelfth. Somebody else says "Tell him that he spells beautifully."
+* "Has anybody seen the night manager?" [leverage+6, ev_seen]
+    "He's on the service stairs," says a man with his feet in the bowl. "He's been up and down there all evening. With *boxes*. I said, can I help, and he said, go and look at the balcony, señor, there's a lady."
+* Turn off the torch, and slip past them along the wall. [exposure-6]
+    It works for six floors. On the seventh a dog finds you.
+* Slide down the banister. [thrill+8, reputation-2]
+    You haven't done that since you were small. You've forgotten how fast it is. You've forgotten about corners.
+At the bottom the night hits you in the face like a wet towel.
+-> t4_street
+
+:: t4_street @torch
+!bg street
+The street's become a ballroom. They've put car headlamps on the band. People are dancing between the bonnets, barefoot, strangers with strangers, everyone's shining with sweat, and over it the two towers are standing there with their little flames like two enormous birthday cakes.
+You've got to go right through the middle. You're half way over when somebody takes you by the waist. He's a small man with a power company cap, very drunk and very happy.
+"Do you know how long?" he shouts in your ear. "Everyone's asking me! *Four hours!* Not a minute more! The lady was very particular about it!"
+!clue envelope
+He's patting his shirt pocket. There's an envelope in it, fat, and soaked through.
+? He's dancing really quite well.
+* "Which lady?" [leverage+7, knows_cut]
+    "I'm not allowed to say!" He puts his finger to his lips, and misses. "With the rings! She cried! She said, make it dark, Hernando, just the once! Who can say no to that?"
+* Turn him three times, and let him go in the direction of the rum. [thrill+5]
+    He sails off with his arms out. "FOUR HOURS!" you hear, getting fainter.
+* Take the cap off him, and put it on. [thrill+6, reputation+2, has_cap]
+    It suits you. Two people ask you when the light's coming back. "When I say so," you tell them.
+* Look up. [exposure+3, ul+1]
+    You find your own balcony at once. The candle's still burning up there. How small it is. How small you must have been, and he's seen everything.
+In the lobby of the other tower there's nobody but a parrot. You start to climb.
+-> t4_door
+
+:: t4_door @torch
+!bg hotel-corridor
+!show joaquin smile
+Nineteen floors. You stop on every one, and on every one you think of something better to say. Then you're standing outside 1912, and you've got no breath left and no sentence. You knock.
+He's even better looking from close up. It's almost a bit much. White shirt, a dimple, a trained eyebrow.
+joaquin: The lady from the balcony. (He leans against the door frame.) I knew that you'd come.
+"You said there was something you've got to tell me."
+joaquin: Did I?
+You look past him. There's a candle. There's a bottle of champagne, there's a big mirror, he's put it where he can see himself in it. Over the bed there's a gold frame, hanging on its nail. It's got dust on it.
+There isn't any torch.
+joaquin: I've been *waving* at you all evening. My arm hurts. (He's still smiling.) What do you mean, letters?
+{saw_cig ? Both hands round the lighter. Both arms round the dance. You'd known it for an hour, and you'd been too hot to believe it. | Both hands round the lighter. A glass of champagne, and a man who's only got warm beer. You could kick yourself.}
+? He's waiting for you to say something. It'd better be good.
+* Laugh until you've got to hold on to the door. [thrill+5, reputation+4]
+    He's a good sport, he laughs too, he just doesn't know why. "What did I say?" he asks, eagerly. "Was I good?"
+* "And what do you see, when somebody does this?" Blink: *IDIOT*. [thrill+6]
+    joaquin: That it's... flickering?
+    "I meant me," you say.
+* "You dance wonderfully. Who are you when nobody's looking?" [leverage+6, jo+1]
+    The eyebrow comes down. It's a different face then, tired, and ten times nicer.
+    joaquin: Page 112. (He's quickly drunk up.) Forget it. I'm an actor. I'm paying for something that I did in your hotel six years ago. I came to buy it back tonight.
+* Say nothing. Look at the ceiling. [leverage+5]
+    There are footsteps up there. Somebody's walking up and down.
+And while you're standing there, the wall of the corridor lights up. It's coming through the window at the end, down from the floor above, reflected in the glass of your own tower. It's looking for somebody on an empty balcony over there.
+~ torch
+{if told_name}
+< {name}
+{else}
+< HELLO OVER THERE
+{/if}
+< WHERE ARE YOU
+-> t4_up
+
+:: t4_up @torch
+!hide
+Room 2012 isn't locked. It's dark, there's no candle in there. There's only a man on a chair by the balcony door, with his back to you. He's got a torch in his hand, and an old pair of binoculars round his neck, and on the floor there's a bottle of beer.
+You're standing in the doorway. You can hear your own heart.
+"You took them two at a time," he says to the window. "Up to the tenth. Then you got sensible. I counted."
+!heart
+It's a deep voice, and it's hoarse, like something that's kept in the hold of a ship. He hasn't turned round. He's afraid to, you think. You've no idea how you know that.
+-> t5_start
+
+== 5 | The View from Here | hotel-room | ulises intense
+
+:: t5_start @torch
+!show ulises intense
+Then he turns round. He's got long dark locks tied back with string, a short beard, a shirt that's been washed too often. He isn't as handsome as the other one. He's got something else. He looks at you as if you were a coast.
+{told_lie ? "The admiral's widow," he says. "I've been wondering for two hours what the poor man died of." | "So that's what you look like when you're out of breath," he says.}
+ulises: I'm sorry about the steps.
+"I'm sorry about the dance," you say. "I thought that he was you."
+ulises: I know. (He turns the torch round in his fingers.) I saw. I'd have liked to break his candle.
+? There are two metres between you. It was easier with sixty.
+* Take the torch out of his hand. Shine it in his face. "Say something. With your mouth." [thrill+7, ul+1]
+    He doesn't blink. "Ulises Marrugo," he says. "I'm a pilot in the harbour. I bring in ships. I talk to them like that when their radio's gone."
+* Go up to him, and hold out your wrist, where the ice was. [thrill+8, ul+2] 
+    {iced ? He puts two fingers on it. He's got enormous, very careful hands. "That's where it was," he says. | He puts two fingers on it. He's got enormous, very careful hands. "You never told me where you put it," he says.}
+* "You warned me. Why?" [leverage+5, ul+1]
+    ulises: Because you'd turned round when I asked you to. (He clears his throat.) After that I couldn't just sit there.
+* Drink his beer. [thrill+5, reputation+2, ul+1]
+    It really is warm. It's dreadful. "And the bad conscience?" you ask.
+    He looks over to your tower. "That's coming," he says.
+-> t5_view
+
+:: t5_view @torch
+He pushes the chair towards you. He hangs the binoculars round your neck. "Look," he says.
+And there you are. That's to say: there you aren't. There's a balcony, small and golden, with a candle and an empty frame, and all round it there are two hundred others, and every one of them's turned towards it, like sunflowers. You see the railing where you put your hand. {danced ? You see the place where you turned round for him. | You see the place where you stood, and wouldn't turn round.}
+You'd thought that it was a flirtation. From over here it's a stage.
+ulises: Now do you see? I'd sat down here to do a job. And then you came out.
+It goes through you slowly, from the top to the bottom, like that ice cube.
+"*Are you ready*," you say. "That wasn't for me."
+ulises (sad): No.
+He says it straight out. There was somebody else, he says, who ought to have been in that room by then, someone small and bad-tempered, with a headlamp. One flash meant *ready*. She was lying on the wardrobe and couldn't answer. *You* answered. *ALWAYS.* He'd nearly dropped the torch off the balcony.
+? Your first message all evening, and it was meant for a woman on a wardrobe.
+* "Then say it again. To me, this time." [thrill+8, ul+2]
+    He needs no torch for it. He's very close to your ear. "Are you ready?" You're not. You say it all the same.
+* "So I've been flirting with a burglar's lookout." [leverage+6, thrill+3]
+    ulises: With a pilot. (A pause.) On loan.
+* "And everything after that? *Again. I see you*?" [reputation+5, ul+1]
+    ulises: There was no job any more, after that. That was just me, being stupid in capitals.
+* Give him the binoculars back. "You could have told me an hour ago." [leverage+4, reputation+3, ul-1]
+    ulises: In front of two hundred people? (He rubs his neck.) Yes. I could have.
+There's a book in that wall, he tells you, with thirty years of other people's secrets in it, and everyone who's in there pays. She's called Zunilda, he says. When he was twenty-six she pulled him out of the harbour by his collar, and she's never mentioned it since. So when she said, *I need somebody with a torch*, he'd bought batteries.
+-> t5_trap
+
+:: t5_trap @torch
+!show ulises worried
+You see it first, because you've got the binoculars again. There's a glow in your room, over there. A white jacket. He's walking up and down in front of your bed.
+Evaristo's back, and he's sat down on a chair in front of the wardrobe. He's folded his arms. He's got all the time in the world.
+"Where is she?"
+ulises: In the wall. (His voice is flat.) There's a panel behind the wardrobe. She'll have pulled it shut behind her. She's sitting in there, with the book, and she can't get out while he's on that chair.
+It's ten past eleven. In fifty-four minutes the lights are coming on, and the cameras, and the locks.
+{ev_seen ? *Up and down all evening, with boxes*, the man on the stairs had said. *Go and look at the balcony, señor, there's a lady.* So that's what you were for. | You think of him blowing out the match. *It'd have been a sin to put somebody dull in here.* All those eyes on you. And none on him.}
+? He's got the torch. You know the room.
+* "There's a thin partition to the next balcony. And a lady with ice." [leverage+7, plan=neighbour]
+    ulises: Would she help?
+    {knows_cut ? "She's paid for the dark," you say. "I think that she's on our side. She just hasn't told anybody." | "She's got a feeling for things," you say.}
+* "What does he want most? We'll show it to him, somewhere else." [leverage+7, thrill+4, plan=bait]
+    There's a blue hotel folder lying on the desk, with the breakfast menu in it. From sixty metres away it's as blue as anything.
+* "He wants people to look at the balcony. So let's give him no one looking." [thrill+7, plan=dark]
+    You can see him working it out. He starts to smile. It's the first time, and it changes the whole coastline.
+* Look at his hands. They're trembling. Hold them. [ul+2, reputation+4, plan=dark]
+    ulises: If they catch her in there it's six years. He knows that. It's his whole deal, he never has to say what he wants. And I was *spelling poetry*.
+    "Then we'll do the next bit in prose," you say.
+-> t6_start
+
+== 6 | Until the Lamps Come On | balcony | ulises intense
+
+:: t6_start @torch
+!show ulises intense
+It's twenty to twelve. You're standing on his balcony, shoulder to shoulder. It's the first time that anybody's seen the two of you together. There's a murmur over there, and it's growing, and then the eighth floor screams, "IT'S A *DIFFERENT* ONE!"
+{plan=neighbour ? You've got Doña Perpetua in the binoculars. She's sitting in her wicker chair, and she's looking exactly in your direction, and she raises her glass. | You've got the torch in your hand, all four hundred alphabets in front of you, and Evaristo in the corner of your eye. He's got up. He's come to the balcony door to see what's going on.}
+!heart
+? Two hundred flames, and one man on a chair. Twenty-four minutes.
+* Spell it for all of them: *PLEASE BLOW OUT YOUR CANDLES.* [thrill+8, exposure+4] -> t6_dark
+* Give him the torch. "You talk to her. I'll go back and talk to him." [reputation+7, thrill+6] -> t6_back
+* Hold up something blue. *EVARISTO. I HAVE YOUR BOOK. COME AND GET IT.* [leverage+8, thrill+6] -> t6_bait
+* Look at the gold frame on his wall. *They always want to know what's in the wall.* {if turned_frame and asked_frames} [leverage+9] -> x_letter
+
+:: t6_dark @torch
+You spell it slowly. They read it out, letter by letter. *PLEASE.* There's a silence, nobody's ever asked them for something tonight. Then the eighth floor goes out.
+Then the ninth. Then it runs up both towers like a hand over a face, and one after another they lean forward and blow, and in half a minute there's nothing left in front of you at all. No hotel. No street. There's a warm black sky with the sea underneath it.
+You hear Evaristo. He's standing on your balcony with a single candle, quite alone, the only man in Cartagena that you can see. "What is this?" he calls. "Señorita? *Where is everybody?*"
+And behind his back, where it's dark, a small bad-tempered shadow climbs out of a wall.
+? He's got the only light, and two hundred people are looking at him. He's never been looked at before. He doesn't like it.
+* *GOOD EVENING EVARISTO.* [thrill+7, leverage+4]
+    They read it out for him. All of them. In chorus, in the dark. He takes a step back.
+* Hold your breath, and count her steps. [ul+1]
+    Partition. Balcony. A hand with rings, reaching out for her. {plan=neighbour ? So she did understand you. | You'd never have thought it of her.}
+* Feel for his hand in the dark. It's already on its way. [thrill+8, ul+2]
+    You miss each other twice. You meet at the third go. He holds on to you like a rope.
+Nobody lights anything for ten minutes. They'd have to see each other again. You've got the feeling that some of them never want to.
+!pause 2
+Then, below, a car headlamp blinks. Two short ones, one long.
+ulises: That's her. (He lets out so much air.) She says, *GOT IT*. She says, *TELL THE FLAT ONE THANK YOU.*
+{ul>=5 ? He's still got your hand. | You've still got his hand, and you're both pretending that it's for the dark.}
+? It's eleven minutes to midnight.
+* "What does a pilot do when the lights come back?" [thrill+7, ul+1] -> t6_boat
+* "Show me what a harbour looks like from a boat." [thrill+7, ul+1] -> t6_boat
+* Kiss him. There's nobody who could be reading along. [thrill+10, ul+2] -> t6_boat
+
+:: t6_boat @torch
+!bg harbour
+!heart off
+The pilot boat's called *Paciencia*. It's got one lamp, one bench and one blanket, and it smells of rope. He steers with one hand. You've got the other one.
+Behind you Cartagena's lying there like something that someone's drawn with charcoal. There's a car with its headlamps off, down at the pier, and a woman sitting on the bonnet, tearing pages out of a book and dropping them into a bucket of seawater. She doesn't look up. She lifts one bare foot, as a greeting.
+At four minutes past midnight there's a *tock*.
+It comes on in stripes. First the harbour wall, then the old town, then the bridges, and last of all two hotel towers, twenty-four floors each, white, dazzling, all at once. It's hideous. You both cry out.
+ulises: Well. (He's got one arm over his eyes.) Now you can see me.
+You do. He's got a scar on his chin and grey in his beard and a hole in his collar. You look at all of it, in good light, for as long as you like. {told_name ? "{name}," he says. It's the first time that he's said it out loud. It's quicker like that. | "What's your name, anyway?" he asks. You tell him with one finger, on his palm. Long, short, short. It takes you half the way to the lighthouse.}
+!end pilot_boat
+
+:: t6_back @torch
+!bg stairwell
+You run. Nineteen, down. The street, with its elbows and drums. Nineteen, up. You've never been so wet in your life. {has_cap ? You've still got that cap on. "When's the light coming?" they ask on every landing. "SOON!" you pant. | On every landing they get out of your way. "She's going *back*!"}
+!bg hotel-room
+!show evaristo cold
+He's sitting on his chair in front of the wardrobe with a candle on his knee.
+evaristo: There's my star. (He doesn't get up.) You've left your stage. They're already getting bored out there, and starting to look at other things.
+? Behind the wall there's somebody who can hear every word. It's nineteen minutes to twelve.
+* "Come outside with me. They want to see you. They're calling for you." [thrill+7, leverage+6]
+    "For *me*?" It's the first thing all night that he hasn't prepared for. You've taken his hand already. You pull him out into all that light, and two hundred candles cheer, because you're cheering.
+* "I've been to see him. He's told me everything." Sit down on the bed. [leverage+7, reputation+3]
+    evaristo: He's told you the truth? For nothing?
+    You talk. You've no idea what about. You talk about a pilot, and about a beer, for eleven minutes. He's leaning forward so as not to miss a word, and his chair's creaking, and he doesn't hear what's creaking behind him.
+* Blow out his candle. [thrill+9, exposure-3]
+    It's one breath. Then nobody can see anything, and he's got you by the wrist, and he's swearing, and something brushes past your knees, quick, small and barefoot.
+!sound door
+When he turns round, the wardrobe's standing open, and there's a hole in the wall as big as a suitcase. There's nothing in it apart from a damp footprint.
+You look over to the other side. The light's burning, on the twentieth floor. You take the torch from the bed. *SHE IS OUT*, you write.
+~ torch
+< I KNOW
+< SHE IS STANDING HERE
+< SHE HAS HIT ME AND NOW SHE IS CRYING
+{ul>=4 ? And then nothing, for a long time. And then: | You wait.}
+< THE CAR IS WAITING. SHE CANNOT DRIVE LIKE THIS
+< I
+And that's as far as he gets. The light's turning yellow, and it's turning brown. It's been talking for four hours. You see it glow once more, a tiny red thread, sixty metres away, and you know exactly that there's a word in it, and you can't read it.
+At four minutes past midnight the whole city goes on. His balcony's empty. It's just a balcony, with a chair.
+In the morning there's something on your doormat, wrapped in a page from the harbour timetable. It's a torch. There aren't any batteries in it.
+!end one_torch
+
+:: t6_bait @torch
+You've got the breakfast menu over your head, and it's never been so blue. They read it out for him in chorus: *COME. AND. GET. IT.*
+He doesn't move. He's looking at the folder. Then he looks at the wardrobe behind him. You can watch a clever man doing a sum.
+!show evaristo smirk
+evaristo: BRAVO! (He's got a fine voice, too, when he wants.) And who's sitting in my *wall*, then?
+ulises (shocked): Oh no.
+He's pushed the bed in front of the wardrobe. It takes him ten seconds. Then he comes out on your balcony, and picks up your torch, and your alphabet. He's slow. He's never needed it before.
+~ torch
+< SHE STAYS IN THERE TILL THE POLICE COME
+< OR YOU BRING ME WHAT YOU KNOW ABOUT THIS ROOM
+< AND YOU STAND ON THIS BALCONY WHEN I SAY SO
+? Sixteen minutes. Two hundred people have read that, and they've gone very quiet.
+* *I WILL STAND THERE. LET HER GO.* [reputation+5, leverage-8] -> t6_taken
+* Grab Ulises by the sleeve. "Blow them out. All of them. *Now.*" [thrill+7] -> t6_dark
+* *THERE IS A LADY NEXT DOOR WITH A BUCKET OF ICE.* [thrill+7, leverage+5] -> t6_dark
+
+:: t6_taken @torch
+He keeps his word, in his own way. The bed's pushed back. Something small and barefoot flies out of the door of 1907 and down the service stairs, without a book. You can hear her crying for nineteen floors, with rage.
+At four minutes past midnight the lights come on. It hurts.
+There's a man at the desk of the Torre Almirante at eight in the morning, in a fresh white jacket. He's got a blue book in front of him. He turns to the back, where the pages are still clean, and he smooths one down with the side of his hand.
+evaristo: The room's paid for, of course. That's our deal. For as long as you like. (He's unscrewing his pen.) I've had enquiries. People would like to know when you'll be out there again.
+He writes the number at the top. He's got lovely handwriting. *1*.
+~ torch
+< I AM STILL HERE
+It says that every night, from the twentieth floor, for a week. And there you stand, in the dress, on the balcony, at eight, and two hundred people wait for you to answer. You've got the alphabet in front of you. You know what you'd like to say. They can all read.
+!end page_one

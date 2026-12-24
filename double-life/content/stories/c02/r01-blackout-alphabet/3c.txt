@@ -1,0 +1,257 @@
+== 4 | The Conductor | windows | joaquin smile
+
+:: f4_start @facade
+!show joaquin smile
+You've got a torch, a hand mirror from the bathroom, and a railing that comes up to your hip. In front of you there are two hundred balconies. They've gone quiet. They can see that you're up to something.
+You've been looked at all evening. It hadn't occurred to you until now that you could look *back*.
+You light the mirror from below, and send the spot travelling over the front of the other tower, slowly, floor by floor. Wherever it goes, people straighten up. Somebody does up a button.
+? What do you say to two hundred strangers who can read?
+* *LIGHTERS UP.* [thrill+7, exposure+4, crowd+2]
+    It goes up like a field of corn that somebody's running through.
+* *LEFT TOWER ASKS. RIGHT TOWER ANSWERS.* [leverage+7, crowd+2]
+    They get it at once. "WHO SNORES ON THE NINTH?" roars the left. "*WE ALL DO!*" roars the right.
+* *SHOW ME WHAT YOU HAVE GOT.* [thrill+8, exposure+4, crowd+1]
+    It's a lovely mistake. There's a hat, there's a baby grand on wheels, there's a bride. There's a gentleman on the sixth who will be regretting it tomorrow.
+* Conduct. With the torch. Left, right, piano, forte. [thrill+7, reputation+5, crowd+2]
+    You've never held anything as big as that. A roar, a whisper. You close your fist, and four hundred people shut up.
+-> f4_man
+
+:: f4_man @facade
+"JOAQUÍN BARBOSA!" someone screams, in the middle of all the lovely silence. "That's JOAQUÍN BARBOSA! From *Love in Quarantine*!"
+Two hundred lighters swing round. The man in the white shirt has frozen with a glass half way to his mouth. You can see him wanting to go inside. You can see him not managing to.
+joaquin: Good evening! (He's bowing.) What a night! And what a lady!
+"What did you WRITE to her?" yells the eighth floor. "Is it going to be a FILM?"
+joaquin: What did I write?
+"With the TORCH!"
+He looks down at himself, at a glass and a candle. He looks along the railing. He's got a good voice, and in that silence it carries right down to the pool.
+joaquin: I haven't got a torch. I thought that she was doing it.
+{saw_cig ? You'd known it. Both hands round the lighter, both arms in the dance. But it's one thing to know it and another to hear it from three balconies away in chorus. | Both hands round the lighter. Both arms in the dance. Oh, for heaven's sake.}
+"IT ISN'T HIM!" It goes from floor to floor like a dropped tray. "*IT ISN'T HIM! THEN WHO IS IT?*"
+? Everyone's looking for the light. It's gone out.
+* *DO NOT BE SHY.* [thrill+6, ul+2, crowd+1]
+    ~ torch
+    < I AM A PRIVATE PERSON
+    There. It's one floor higher up. Two hundred lighters go up by one floor. You can hear someone fall over a chair in there.
+* Turn off the torch, too. Let him have his dark. [reputation+6, ul+2, exposure-3]
+    It takes a minute. Then, very low, just for you, from behind a curtain:
+    ~ torch
+    < THANK YOU
+* "Joaquín! Are you any good at being looked at?" [leverage+6, jo+2]
+    joaquin: It's the only thing that I've ever learned!
+    "Then keep them busy for three minutes!" He's radiant. He starts with a death scene.
+* Look at your own tower for once. [leverage+7, saw_boxes]
+    You lean out backwards over the railing. On the outside of it there's a steel staircase, for the staff. There's somebody on it. He's carrying something, and he's going down.
+-> f4_stairs
+
+:: f4_stairs @facade
+It's as if he'd only been waiting until nobody was watching him. He's writing small, and fast, and he's holding his hand in front of it.
+~ torch
+< LOOK LEFT. OUTSIDE STAIRS
+< THREE MEN SINCE NINE O CLOCK
+< EVERY TIME YOU DANCE THEY CARRY SOMETHING DOWN
+{saw_boxes ? So you hadn't imagined him. | You'd never have looked.} There's a white jacket, on the outer stairs, on the fourteenth. There are two big fellows behind him with crates. They've stopped. They're looking up, at the balconies, at how everybody's looking the other way.
+*It'd have been a sin to put somebody dull in here.*
+*Do stay on the balcony. You're doing everybody so much good.*
+It's quite cold, all of a sudden, for thirty-one degrees. They hadn't given you the best room in the house because of a lucky number. You're the lamp. You've been put in the window so that nobody looks at the stairs.
+!show zunilda intense
+zunilda: The old man's files. He's clearing out the whole cellar. (She's next to you, on her knees, below the railing.) And when he's finished downstairs he's coming for the book. That's in *here*.
+? Four hundred people are waiting for you to start again.
+* Dance. Just as he wants it. And count what they're carrying. [leverage+8, thrill+5, counted]
+    Eleven crates. A filing cabinet. You turn, and you turn, and each time that you come round you've got a number more.
+* Leave the balcony. For the first time in two hours. [exposure-6, thrill+4]
+    It works at once. "Where's she gone?" they shout. They're leaning out. They're looking *everywhere*. On the stairs somebody drops a crate.
+* "Get your book. I'll see to the light." [zu+2, reputation+4]
+    zunilda: Six minutes. (She's got her ear to the wall already.) Make it loud.
+* Pick up the mirror. Tilt it. [thrill+9, leverage+5, crowd+1]
+    The spot runs along the front of your own tower, over the windows, over the gutter. It's looking for a white jacket.
+-> f5_start
+
+== 5 | Four Hundred Witnesses | windows | evaristo shocked
+
+:: f5_start @facade
+!heart
+You spell it with your whole arm, so that they can read it as far as the pool.
+~ facade
+> LOOK LEFT
+> GIVE HIM SOME LIGHT
+And they do. Lighters are no good, it's too far, but there's always someone with a bicycle lamp, a camping lantern, a phone that's still got four per cent. There's a bride with a storm light. There are two hundred mirrors, off two hundred bathroom walls, and now every candle's got a spot.
+It wanders over the wall. It's trembling, and it's getting smaller and brighter. In the middle of it, on the outer stairs between the eleventh and the twelfth, stands Evaristo Llerena in his white jacket, with a crate in his arms. He's got one foot in the air.
+!show evaristo shocked
+You could hear a match drop.
+? He's smiling. It's a reflex. It's the best smile in the house, and it's never been so naked.
+* "GOOD EVENING, EVARISTO!" In chorus. Count them in. [thrill+9, exposure+4, crowd+2]
+    *Good evening, Evaristo.* Four hundred voices. The crate goes down with a bang.
+* *WHAT IS IN THE BOX.* [leverage+8, crowd+1]
+    evaristo: TOWELS! (It comes far too high.)
+    "OPEN IT!" says the eighth floor.
+* Wait. Just hold the light on him. [leverage+6, reputation+4]
+    It takes him eleven seconds. That's a long time, to be looked at. You know how you do it. He's never learned.
+* {counted ? *THAT IS NUMBER TWELVE.* | *DO YOU NEED A HAND.*} [leverage+8, thrill+4]
+    He looks up at you. You raise your fingers, politely, one after the other.
+He's put his hand inside his jacket. He's got a telephone in there, one of the hotel ones, with an aerial. In your room, on the wall, the old one with the crank starts to ring.
+-> f5_evaristo
+
+:: f5_evaristo @facade
+!sound ring
+!call evaristo
+evaristo: Turn that off. (He's talking through his teeth, you can see him smiling with them.) Now. You've got no idea who you're playing with. You're standing there in a dress and showing half of Bocagrande your back, and I've written it all down. The ice. The *yes* and the *always*. I've got your name, your room and your address from the registration card. What's my silence worth to you?
+"So have they," you say. "I spelled it for them."
+evaristo: They've got a nice evening. I've got a *page*. (He's getting his voice back.) Tomorrow they'll go home, and I'll still be there. That's the whole secret of blackmail, it isn't the photos. Sooner or later everyone would like it not to have happened, and then they pay.
+? You're holding the receiver in one hand and the mirror in the other.
+* "I wouldn't. I'd like it to happen again." [thrill+8, reputation+6]
+    There's nothing on the line for a moment but trombone.
+    evaristo: That's not how it works.
+    "I know," you say. "It's awful for you."
+* Hold the receiver out over the railing. "Say that again. For everybody." [exposure+5, leverage+8, crowd+1]
+    It isn't loud enough. But he doesn't know that. He's hung up as if it had burnt him.
+* "How many pages have you got, Evaristo? Of your own?" [leverage+7, asked_plan]
+    evaristo: None. (It sounds nearly proud.) Nobody ever looked at me.
+    "They are now."
+* "Come up here, and bring the crates. Then I'll turn it off." [leverage+7, thrill+4]
+    You can see him calculating. He looks down: seven floors, and a street full of people dancing with their heads back. He looks up. It's you or them. He starts to climb.
+!hangup
+!heart off
+Behind you there's a click, and then something like a very heavy suitcase being put down. Zunilda's kneeling in front of the open wall with a blue book in her arms, as big as a paving stone, and she's staring over your shoulder.
+-> f5_perpetua
+
+:: f5_perpetua @facade
+!show perpetua sad, zunilda angry
+"Leave him the crates," says Doña Perpetua. "It's only old bills. He never asked."
+She's come through a door that you'd taken for a cupboard. She's got her shoes in her hand. It makes her small.
+perpetua: That one there's the real one. Thirty years. (She's looking at the book like at a dog that once bit somebody.) At midnight the bank gets the house. They'd have found it. So I paid a man at the substation to turn off the sun, for four hours, so that I could burn it. And then I sat there. I ate ice.
+{knows_cut ? "You *were* expecting it," you say. "Of course I was," she says. "I'd paid for it." | She'd packed the ice at four. *One gets a feeling for these things.*}
+zunilda: It's *your* writing!
+perpetua: Yes. (She doesn't make any excuses. That's nearly the worst of it.) He dictated. I had such a regular hand.
+? Outside they've begun to clap in time. They want to know how it goes on.
+* "Every one of those people out there might be in it. Or their sister." [reputation+7]
+    perpetua: Every fourth one. (She closes her eyes.) I've been counting them. All evening. Balcony by balcony.
+* "And why should you be allowed to burn it? It isn't yours." [leverage+7, zu+2]
+    It's so quiet that you can hear the ice. Zunilda looks at you. Nobody's ever said that out loud before.
+* Take the book out of Zunilda's arms. Open it. [leverage+6, thrill+4]
+    Dates, rooms, names. *See wall*, it says at the end of each line. {turned_frame ? You've read that before, tonight. On the back of something. | You wonder which one.}
+* Give Perpetua her glass. She needs it. [reputation+4, thrill+2]
+    perpetua: You're too kind. (She drinks.) That was always what frightened me about people.
+Someone's on the outer stairs. You can hear him panting. He's nearly at the top.
+-> f6_start
+
+== 6 | Every Letter of It | balcony | zunilda intense, evaristo angry
+
+:: f6_start @facade
+!heart
+It's twenty to twelve. You're standing on your balcony with the thing in your arms. It weighs as much as a small person. There's a man coming over the railing on the left, he's got oil on his white jacket and no smile left at all, and four hundred people are holding their mirrors on the four of you.
+evaristo (angry): That's MINE. Do you know what those secrets are worth? I've earned it! Ten years I've carried their *suitcases*!
+~ torch
+< I AM HERE
+< WHATEVER YOU DO I WILL READ IT
+? You've never had so much light on you.
+* Spell the room numbers. One by one. *COME AND FETCH YOUR PAGE.* [thrill+8, reputation+9, crowd+1] -> f6_pages
+* "You want a show?" Read it out to them. The best bits. [thrill+8, exposure+6, reputation-9] -> f6_read
+* Hold it over the railing, and look at Evaristo. "Mine, I think." [leverage+9, reputation-5] -> f6_mine
+* *They always want to know what's in the wall.* Look up at the empty nail. {if turned_frame and asked_frames} [leverage+9] -> x_letter
+
+:: f6_pages @facade
+You begin on the first page. *ROOM 803*, you write. *THERE IS SOMETHING HERE THAT BELONGS TO YOU.*
+Nothing happens for a while. Then there's a knock on the door. It's a woman of forty with a towel round her neck, and she's got a voice that you know. You tear it out for her. You fold it first, so that you can't read it, and she sees that you do.
+{asked_803 ? "I told you that it was about the minibar," she says. "It wasn't about the minibar." | She doesn't say *girl* now. She doesn't say anything.} She kisses you on the forehead, hard, like a stamp.
+!sound paper
+After that they come by the dozen. They're queuing on the stairs, from both towers, with candles, in dressing gowns and tailcoats. {crowd>=4 ? They've known you for four hours, and they talk to you as if they'd known you since school. | Nobody looks at anybody.} Some are fetching one for a cousin. Nobody has to pay. They keep asking, they've got the money in their hands. A very old gentleman takes his, and looks at the date, and starts to smile. "Good heavens," he says. "*Her.*"
+? Zunilda's tearing. Perpetua's reading out the numbers. She knows them by heart.
+* "Page 112?" Look for a white shirt. [jo+1, reputation+4]
+    He's come in a hat and sunglasses, at a quarter to twelve at night, in a blackout. Everyone steps aside for him. He takes his page, he takes off the hat, and he bows, and it's a completely different bow from before. {jo>=2 ? There's a man with him, with a stuntman's shoulders. "I wanted you to meet him," says Joaquín. | He's gone before anybody can ask for an autograph.}
+* "What about you, Evaristo? Are you in it?" [leverage+5, reputation+5]
+    He's sitting on the edge of your bath. He shakes his head. {asked_plan ? *Nobody ever looked at me*, he'd said. | "No one's ever bothered," he says.} After a while he gets up, and starts carrying the candles for them, so that they can see the steps.
+* Keep on spelling. Your arm's falling off. [thrill+5, ul+1]
+    ~ torch
+    < REST
+    < I WILL DO THE FOURTEENTH
+    And he does. The light runs along the balconies, floor by floor. *ROOM 1402. ROOM 1409.* You've got a second pair of hands, sixty metres away.
+!heart off
+At three minutes past midnight there's a blue cover left, and it's empty. Perpetua weighs it in her hands. She puts it on her head like a hat.
+*Tock.*
+It all goes on at once. There's a scream from both towers, everyone's got their arms in front of their eyes. And then, as you stand there blinking, you see them for the first time by electric light, two hundred balconies full of ordinary people in their nightclothes, and on every railing there's a little saucer with something burning in it.
+Over there on the twentieth there's a man with long locks, and a dead torch in his hand. He's raised it. {ul>=3 ? He's pointing downwards. *380 steps*, he means. He's considering it. | He's waving. He's got a nice way of doing it, now that you can see him.}
+!end own_page
+
+:: f6_read @facade
+"*FOURTEEN-OH-NINE!*" you call. You've got a good voice for it. "*The tenor! And the tenor's understudy!*"
+It gets a laugh. It's an enormous one. It goes round both towers and comes back. You feel it under your feet. You turn the page.
+"*Six-twelve! Three nights, and then the wife rang up!*"
+That's a laugh, too. It isn't quite as big. On the sixth floor a candle's gone out.
+? You've got them. They're all yours. There's a lot more in here.
+* "*Eleven-eighteen...*" [thrill+5, exposure+5, reputation-6]
+    On the eleventh somebody says "Please don't." It's not very loud. It's the trombone.
+* Stop. Look up. [reputation+2]
+    They aren't laughing. How long have they not been laughing? There are gaps now. You can see it from here, one after another, like teeth.
+* Look for the light on the twentieth. [ul-2]
+    ~ torch
+    < STOP
+    < THAT IS PEOPLE
+!heart off
+You shut the book. It's too late, you can hear that at once, the way you hear it when a glass is already falling. They're going in. No one's shouting. One after another they lean forward and blow, and there's another black window, and another.
+Zunilda's looking at you. She's got one page down her shirt and she's holding her hand over it.
+zunilda: You were the only one who hadn't done it.
+!show evaristo smile
+And there's somebody standing behind you, quite close, in a dirty white jacket. He's not even angry any more. He takes the book from you as one takes a tray off a tired waitress.
+evaristo: You see? (He says it nearly tenderly.) It's not so easy to stop.
+At four minutes past midnight the light goes on. There's no one there. There are two hundred empty balconies, all lit up, and there's you. In the morning there's a page about it. It's the first in the new volume.
+!end page_one
+
+:: f6_mine @facade
+Nineteen floors. The wind's turning the pages for you. Evaristo's stopped as if there were a pane of glass.
+"You don't want it to fall," you say. "You'd have to pick it all up, one page at a time, with four hundred people watching you."
+evaristo: What do you want?
+You think about it. So this is what it's like from the other side, blackmail. You've no idea what you want, and it doesn't matter, everybody's waiting.
+? The mirrors are blinding. You can't see a single face any more. Only light.
+* "Your keys. All of them." [leverage+8, thrill+4]
+    He puts them on the railing. It's a big ring. It's still warm.
+* "Tell them good night. Politely. By name." [leverage+7, crowd+1]
+    He does it. He really does know them all by name, two hundred of them, floor by floor. It takes nine minutes, and it's the most frightening thing that you've heard tonight.
+* "Page 112 stays with me. The rest is between us." [leverage+9, reputation-5]
+    Over there a man in a white shirt has stopped waving.
+You don't let it drop. You take it back in from the edge, and put it under your arm, and it fits there, that's what's so curious, as if somebody had measured you for it.
+~ torch
+< PLEASE THROW IT
+You look at that for a while. You know the alphabet by now, you no longer need the frame. It's only three letters, and you could say *yes*. You pull the curtain.
+At four minutes past midnight every lamp in the room goes on. Zunilda's gone. There's a damp footprint on the tiles, and beside it there's a hibiscus flower, and nobody can tell you who that was from.
+perpetua: Regular columns. (She's stopped in the connecting door.) And never lend anybody your pencil. (She's looking at your hands.) Good night, my dear. I hope that you've got ice.
+!end blue_book
+
+:: x_letter
+!bg balcony
+!show perpetua intense
+!heart off
+*See wall.* It's written behind every name in that book. And thirty years long people have been knocking on plaster.
+You've had it in your hands since a quarter past eight. It's got a gold frame. There's one over every bed.
+"It isn't *in* the wall," you say, slowly. "It's *on* it. The book's only the list. Who was where, and when. What they did there is on the back of the picture. In every room. In both towers. Four hundred of them, and everybody's been sleeping underneath."
+{asked_frames ? You see Perpetua's face, by the light of her lantern. | You see Perpetua's face.} It's the face of someone who's been waiting for thirty years to be caught.
+perpetua: He thought that it was so *funny*. A signal alphabet. (She's crying, and she isn't doing anything about it.) You can burn the book ten times over. The bank would have taken down the pictures.
+Fifteen minutes. Four hundred rooms. You'd never get round them all. And then you look out, and there they are: on every balcony there's somebody with a candle, and in front of him, leaning on the railing, is a gold frame.
+They've already got them down off the walls. They've been holding them in their hands all night.
+? You lift the torch. You've never been so careful with your spelling.
+* *PLEASE TAKE THE ALPHABET OUT OF ITS FRAME.* [thrill+6, reputation+8]
+    You can hear it, four hundred little brass clips.
+* *HAS ANYBODY EVER WRITTEN DOWN SOMETHING ABOUT YOU.* [reputation+8, exposure+4]
+    There's no answer. Two hundred candles, and not one of them is moving. They're all listening to that.
+* *DO NOT READ THE BACK. PROMISE.* [reputation+9]
+    "PROMISE!" calls the eighth floor. And the ninth. It goes up like that, solemnly, right to the top.
+And then: *HOLD IT IN THE FLAME.*
+It starts on the eighth. It's always the eighth. There's a small yellow light that gets bigger, and someone's holding it out over the railing by one corner. Then there are ten. Then it runs over both towers, from the pool to the roof.
+Four hundred sheets of paper, dots and dashes and gold edges, and they let go of them, and the hot air from the street lifts them up. They don't fall. They *rise*. You've never seen anything like it. The whole alphabet's flying past you, burning, and nobody can read it any more.
+!show perpetua soft
+Evaristo's standing in the light with his mouth open. He's holding a book in his arms that's got four hundred room numbers in it. {~"See wall," he reads.|He leafs. *See wall. See wall.*}
+There's one left. It's yours. It's got the senator on it, who wasn't there with his wife. You look over to the twentieth floor.
+~ torch
+< ONE LAST WORD
+< BEFORE WE ARE ALL ILLITERATE AGAIN
+? Three minutes to go. After that there'll be electric light.
+* *ALWAYS.* [thrill+10, ul+2]
+    The light goes out. You can hear a door, over there, and steps, somebody's taking them three at a time.
+* *COME AND GET IT.* [thrill+9, ul+1]
+    ~ torch
+    < CONSIDERED
+    There's the slam of a door. Down in the street the trombone starts up.
+* *GOOD NIGHT CARTAGENA.* [reputation+7, crowd+1]
+    They read it out for you, one last time, all of them, letter by letter. You've got no paper in front of you. Neither have they. They've learned it.
+You hold the corner in the flame. It's *Z* that goes last.
+*Tock.*
+!end last_letter

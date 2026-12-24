@@ -1,0 +1,72 @@
+:: hook
+The bus stops because the road's got no more lamps. Everything on the left of it's still lit, and on the right the city ends, as if somebody had put his hand over it. The driver says that it's only the wiring. He crosses himself.
+
+There's an envelope on your seat. You were sitting on it. There's a room key in there, with a brass tag as big as a plum. *1907.* And a card, in a round, friendly hand with lovely capitals: *You've been chosen, señorita. The best view in the house. Please wear something that ought to be seen.*
+
+From the hotel up there, out of all that black, somebody's blinking at you. It's quite slow. Long, short. Long, short.
+
+? You haven't got an alphabet with you.
+* Get out here, and walk towards the dark. [thrill+5]
+    It's like stepping into warm water. After ten steps you can't see your own shoes.
+* Turn the card over. [leverage+4]
+    There's nothing on the back. Only a bit of plaster dust, and the print of a thumb.
+* Blink back, with your phone. Anything at all. [thrill+4, exposure+3]
+    It stops. It's thinking. Then it begins again, much faster, as if it had been waiting for that all its life.
+
+:: echo_ulises {if end=pilot_boat or end=one_torch or end=own_page or end=laundry or end=last_letter or end=page_one}
+~ ulises
+< {end=one_torch ? I've bought batteries | Are you ready}
+< I'm lying off the coast and there's no mobile network. I've got four minutes of it because of a cloud
+* > {end=one_torch ? What was the word? The last one. | How's the bad conscience?} [thrill+5]
+    < {end=one_torch ? I've been practising saying it out loud. It's harder than you'd think | Sleeps in the engine room. Eats well}
+* > Which of us are you blinking at now? [thrill+4]
+    < At a Greek with forty thousand tonnes of soya. He doesn't write half as well as you
+* > I'm somewhere with a balcony again. [exposure+3, leverage+3]
+    < Which floor
+    < Never mind. I'll find it. I'll start at the top
+
+:: echo_zunilda {if end=laundry or end=own_page or end=blue_book or end=one_torch or end=pilot_boat}
+~ zunilda
+< {end=blue_book ? my mother asks why it's a woman's voice now, on the first of the month | my mother burnt it in the frying pan. then she put on the ring and danced round the kitchen}
+* > {end=blue_book ? Your mother's page is crossed out. | It was only glass, you know.} [reputation+3]
+    < {end=blue_book ? it is. the woman downstairs from her isn't | SHE ALWAYS KNEW THAT}
+* > I need somebody who can open something. [leverage+6]
+    < how thick
+    < and do i have to lie on top of anything
+* > Do I still sing flat? [thrill+4]
+    < i've got a new neighbour who sings in tune
+    < it's unbearable
+
+:: echo_evaristo {if end=page_one or end=blue_book or end=last_letter or end=own_page}
+~ evaristo
+< {end=page_one ? Friday, eight o'clock. The gentlemen from the bank are bringing guests. Something in red, perhaps. | Good evening. This is the night desk. Of a different hotel.}
+< {end=last_letter ? I still take every picture off the wall when I go into a room. It has become a sort of illness. | One gets used to being looked at. You were quite right about that.}
+* > Do they know your name there, Evaristo? [reputation+4]
+    < {end=page_one ? They will. | Two of them do. I've started a list. (That was a joke.)}
+* > What do you want? [leverage+4]
+    < {end=page_one ? Punctuality. | To ask how one stops. You seemed to know.}
+* > I've put a mirror in my handbag. Just so that you know. [thrill+5, leverage+4]
+    < He's gone offline.
+
+:: echo_perpetua {if end=last_letter or end=own_page or end=blue_book or end=pilot_boat or end=laundry}
+~ perpetua
+< I have taken a room without pictures, my dear. It's very restful. I look at the damp.
+< {end=blue_book ? They tell me that you have beautiful columns. I'm so sorry. | People greet me in the street. I've no idea what I have done to deserve it, and then I remember, and go home.}
+* > Have you got ice? [thrill+3]
+    < Always. One gets a feeling for these things.
+* > {end=blue_book ? How did you stop? | How do you spend your evenings?} [reputation+3]
+    < {end=blue_book ? A girl on a balcony asked me about the pictures, once. In a different life. Nobody has asked you yet? | I write letters. To all of them. I'm at *G*.}
+* > Somebody's keeping a book about me. [leverage+5]
+    < Then find out who dictates. The one with the pencil is always the one who'd like to stop.
+
+:: echo_joaquin
+~ joaquin
+< I'm taking lessons. Morse. My teacher is eighty-one and was at sea. He says that I have no feeling for pauses
+< -.-- . ...
+* > What does that mean? [thrill+3]
+    < I was hoping that you could tell me. I copied it off the wall
+* > That's "yes", Joaquín. [reputation+3, thrill+3]
+    < Oh! What did you ask me?
+* > I need a man who can keep two hundred people busy for three minutes. [leverage+5, exposure+3]
+    < Tragic or comic
+    < I've got a new death. It's got stairs in it

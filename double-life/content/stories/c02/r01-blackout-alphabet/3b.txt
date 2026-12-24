@@ -1,0 +1,213 @@
+== 4 | How You Open a Wall | hotel-room | zunilda calm
+
+:: r4_start @room
+!show zunilda calm
+Two women, one wardrobe. You put your backs to it, and it goes across the tiles with a groan like an old uncle.
+Behind it there's a panel, and behind the panel there's a round steel door, no bigger than a plate, with a dial. She kneels down in front of it. She blows on her fingertips.
+zunilda: Take that candle, and come here. Closer. I need to see the numbers, and I need my hands.
+There's room in there for one and a half. You kneel behind her, with your arm over her shoulder, and hold the flame next to her cheek. It's forty degrees at the least. You can see a drop running down her neck, and you think, *ah, so there you are again.*
+zunilda: Now don't breathe.
+? She's laid her ear on the steel. One click. It's very small.
+* Don't breathe. [zu+1, reputation+3]
+    You manage a whole minute. When you do have to, it goes over her neck, and she gets goose pimples in forty degrees, and loses her place. "Again," she says, hoarsely.
+* Whisper, "Who taught you that?" [leverage+4, zu+1]
+    zunilda: My father. He made locks, and he drank. When he'd been drinking he couldn't open them any more. So I did. (Click.) Nobody else in our street was allowed to stay up that late.
+* Hum. The low bits. [thrill+5, zu+2]
+    zunilda: You're impossible. (But her shoulders come down.) Go on. It drowns the trombone.
+* "How do you know that man with the torch?" [leverage+6, knows_ul]
+    Her fingers stop.
+    zunilda: He's my lookout. He was supposed to signal to *me*. He says ARE YOU READY, I say YES. (Click.) And then some woman in a ball gown walks out there and says ALWAYS.
+-> r4_click
+
+:: r4_click @room
+At the fourth number something inside it lets go. It isn't even loud. It's a noise like someone putting down a heavy suitcase.
+The book's as big as a paving stone. It's blue, linen, with worn corners. You put it on the bed, and both of you look at it for a while without touching it.
+Then she's leafing. Columns, in a slanting hand. Dates, room numbers, names. There's a little tick for every month. *Paid. Paid. Paid.* You see a bishop. You see a football club. You see what must be half a government, and all of them paid for silence. At the end of every line it says *see wall*.
+{turned_frame ? *See wall.* You've read that somewhere tonight. It was on the back of something. | "What's that supposed to mean, *see wall*?" "That this was in the wall," says Zunilda, and leafs on.}
+She's found it. Her finger's stopped. *Cassiani, R. Chambermaid. One ring, one night.* And three hundred and thirty-six little ticks.
+? She isn't crying. She's looking at it like someone who's reading a thermometer.
+* Tear the page out, and hold the candle for her. [zu+2, reputation+5]
+    zunilda: No. (She folds it up, and puts it down her shirt.) She'll want to do that herself.
+* Look up the last page that's been written on. [leverage+8, saw_page]
+    It's got tomorrow's date on it. It's another handwriting, a rounder one, with lovely capitals. *1907*, it says. And your name. *{name}.* And then nothing, a whole clean page of it, waiting.
+* "How much is a thing like that worth?" [leverage+6, reputation-4]
+    zunilda: As a book? (She thinks.) Two hotels. As blackmail? He's bought two hotels *with* it.
+* "They're all still paying?" [leverage+4, thrill+2]
+    zunilda: Every first of the month. The old man's been dead for eleven years. No one's told them that he's dead. They still send him the money, and somebody still collects it.
+-> r4_knock
+
+:: r4_knock @room
+!sound knock
+You both grab the book at the same time.
+"It's me," says a warm, dark, thrilling voice on the other side of the door. "The man from the balcony."
+Zunilda looks at you. You look at the door. You think of a light in the dark, *I see you*, and your knees do something silly.
+? *Not like this*, he'd written. *Everybody can read.* So he's come.
+* Open the door. [thrill+7]
+* Push the book under the mattress, sit down on it, then call "Come in!" [leverage+5]
+* "Say something in Morse," you call through the door. [leverage+6, thrill+3]
+    There's a silence out there. "Is that a dish?" says the voice.
+!show joaquin smile
+It's him. White shirt, a dimple, and a hibiscus flower, he's climbed down nineteen floors and up nineteen and he's hardly sweating. He takes your hand and kisses it.
+joaquin: You dance like a flame, señorita. I thought: this woman's been waving at me with a lamp for two hours. She must be lonely.
+"I've been waving at *you*? You were the one who... ARE YOU READY? The ice cube? *I see you*?"
+joaquin: I don't own a lamp. (He's got beautiful, innocent eyes.) I've got a candle. I've been wondering all evening what everybody was reading.
+{saw_cig ? Both hands round that lighter. You *knew* it. | He lit his cigarette with both hands. It comes to you now. It's got a real talent for timing.}
+Behind you Zunilda has begun to laugh, without a sound, with her forehead against the wardrobe.
+? So there's somebody else. He's sitting over there right now, a floor higher, in the dark, and watching a man kiss your hand.
+* Go to the balcony door, and spell: *THIS ONE CANNOT READ.* [thrill+6, ul+2]
+    ~ torch
+    < I KNOW
+    < I HAVE BEEN SUFFERING SINCE THE CIGARETTE
+* "And what do you want up here, really?" [leverage+7, jo+1]
+    The dimple goes out.
+    joaquin: There's supposed to be a book. (He looks at the hole in your wall.) I'm on page 112.
+* Put the flower behind Zunilda's ear. [thrill+4, zu+2]
+    She lets it stay there. She's going to deny it later on.
+And then all three of you hear it. A key, in the lock. It's a careful one, and it isn't in any hurry.
+-> r5_start
+
+== 5 | Five in a Room | hotel-room | evaristo smirk, zunilda angry
+
+:: r5_start @room
+!heart
+!show evaristo smirk
+When the door opens, you're sitting on the bed, on a very lumpy mattress, with your ankles crossed. The bathroom door's just closed on two people and one hibiscus.
+evaristo: {told_ev ? You told me yourself that there was somebody in here. I really ought to listen to my guests. | You've been rearranging the furniture.}
+He's got two of the kitchen staff with him, big ones. He sends them out into the corridor again. He pulls up a chair, he turns it round, he sits down on it back to front. Now he doesn't look like a good school any more. He looks like someone who's had to stand at the gate of one.
+evaristo: The room's in your name. The hole's in your wall. When the lights go on, I call the police, and I'll be terribly shocked. Or you give me what you're sitting on, and I'll have you moved to a suite. That isn't a threat, señorita. It's a price.
+? You can hear the bathtub creaking.
+* "What I'm sitting on isn't for sale." [thrill+7, exposure+2]
+    It takes him a moment. Then he actually blushes. So he's only human, after all.
+* "And what would you do with it?" [leverage+7, asked_plan]
+    evaristo: What the old man did. Secrets are like rooms, one lets them by the month. Only with better manners, and by bank transfer. (He's leaning forward.) I've carried those people's suitcases for ten years. They don't know my name. I know what *they* do at three in the morning. Is that fair?
+* "You'd be shocked? With that dust on your cuffs?" {if saw_dust} [leverage+9, dust_out]
+    He pulls down his sleeves. It's a tiny gesture. You've got him by it like a fish.
+* Get up. Go out on the balcony, in plain sight. "Say that again. Louder." [thrill+7, exposure+6, crowd+1]
+    You're standing in the doorway, with the candles behind you, both towers in front of you. He's stayed on his chair. He doesn't like it out there.
+There's a bang from the bathroom. Someone says "*Ow*", in a warm, dark, thrilling voice.
+evaristo (cold): How many people have you got in there?
+-> r5_perpetua
+
+:: r5_perpetua @room
+"Too many," says somebody. "It's an old bath."
+There's a connecting door behind the curtain. You'd taken it for a cupboard. In it stands Doña Perpetua, in her evening gown, with a flask of ice under one arm and a storm lantern in her hand, and she looks round your room like a hostess who's counting forks.
+!show perpetua calm, evaristo shocked
+perpetua: Get up, Evaristo. One doesn't sit like that in front of ladies.
+He gets up. It's stronger than he is.
+perpetua: At midnight this house goes to a bank. They'll have every wall opened, with everything that's in it. So at four o'clock this afternoon I gave a man at the substation a great deal of money, and I packed some ice. (She puts down the flask.) I needed four hours without cameras. And in three of them I've been sitting next door, trying to be brave enough.
+{asked_long ? *Until four minutes past midnight. I should imagine.* | Ice, packed at four. Candles in every room, before anybody needed one.}
+"It was *you*," you say. "You turned off the city."
+perpetua: Only this end of it. (She's looking at the bump in your mattress.) I was twenty-one when I started to keep that book for my husband. It's my handwriting, my dear. I've got a very regular hand.
+? The bathroom door's opened. Zunilda's standing there, with the flower, and she's looking at the woman who made three hundred and thirty-six ticks.
+* Get up off the mattress. Let Zunilda decide who's to have it. [reputation+7, zu+2]
+    She pulls it out. It's nearly as big as she is. She says nothing. She only opens it at the page, or at the place where the page was, and holds it under Perpetua's nose.
+    perpetua (sad): The ring was glass. (It takes her a long time.) I knew that. I wrote it down all the same.
+* "And what did you want to do with it, Doña Perpetua?" [leverage+6]
+    perpetua: There's a barbecue on the roof. I'd imagined it to be quite simple.
+* "You sat there and gave me *ice*." [thrill+5, reputation+4]
+    perpetua: You looked so alive. I thought, if somebody's dancing out there, nobody will hear me being afraid.
+* Look at Evaristo. He's looking at the book. Count the steps between them. [leverage+8, watch_ev]
+    There are three. He's shifted his weight already. You've put your foot out before you'd thought about it.
+-> r5_deal
+
+:: r5_deal @room
+!show evaristo intense, joaquin worried
+What comes next takes four seconds, and afterwards nobody can say in what order. Evaristo jumps. {watch_ev ? He goes full length over your foot. | He's got one corner of it.} Joaquín screams as he does on television, only for real. The lantern goes over, there's glass, there's ice all over the tiles, and Zunilda's sitting on somebody's back.
+And you're standing on the bed, barefoot, in evening dress, and you've got the book.
+They're all looking up at you. It's a very good place to stand. You've felt that all evening.
+zunilda: Give it to me. I'll sink it in the harbour.
+joaquin: Just the one page. Please. I'll pay. I've got a mother.
+perpetua: The roof, my dear.
+evaristo (soft): Half. (He's lying on his stomach, with a locksmith on his kidneys, and he's smiling.) Fifty-fifty. You're made for it. You know how to be looked at. I know how to look.
+? It's twenty-five to twelve. It's surprisingly heavy.
+* "Joaquín first. What's on 112?" [leverage+5, jo+2]
+    joaquin: I had a fiancée. And I had a stuntman. (He's crimson.) It was a very long hotel corridor. They both paid for their own rooms.
+    "That's *all*?" says Zunilda.
+    joaquin: It was a family series!
+* Tear out 112, and hold it out to him. [reputation+6, jo+2]
+    He doesn't kiss your hand this time. He holds it, with both of his. "Nobody's ever given me anything back," he says. It's the first sentence tonight that he hasn't rehearsed.
+* "Why does everything in here say *see wall*?" [leverage+7]
+    Perpetua's gone very still. {asked_frames ? You've asked her about the wall once already. She's looking at you, and at the empty nail over your bed, and back at you. *Go on*, says her face. | "It's an old habit," she says. Evaristo's not listening. He's only looking at the book.}
+* Read out one line. Any line. [thrill+6, reputation-5, exposure+3]
+    "*1409. The tenor, and the tenor's understudy.*" On the balcony below somebody chokes on his wine.
+!sound knock
+"Señor Evaristo?" says a big voice in the corridor. "Are you finished? Can we come in?"
+-> r6_start
+
+== 6 | Page 112 | hotel-corridor | zunilda intense, evaristo smirk
+
+:: r6_start @room
+!bg hotel-room
+!heart
+Two big men on the other side of a thin door. Four people on this side, and every one of them wants something different. And you've got the book, and the balcony at your back, and on the balcony there's a light that hasn't let you out of its sight.
+~ torch
+< TWO MEN AT YOUR DOOR
+< THE LAUNDRY SHAFT IS ON THE LEFT
+< {knows_ul ? SHE KNOWS | TELL HER}
+? It's a quarter to twelve.
+* Throw the book to Zunilda. "Left. The shaft. *Go!*" And run after her. [thrill+9, zu+2] -> r6_laundry
+* "Fifty-fifty? No. All of it. And you'll carry my suitcase." [leverage+9, reputation-6, thrill+5] -> r6_book
+* "Will you give me your word that nobody's going to be hurt?" Hold it out to Evaristo. [reputation-3, leverage-8] -> r6_taken
+* "Doña Perpetua. They always want to know what's in the wall. What's *on* it?" {if turned_frame and asked_frames} [leverage+9] -> x_letter
+
+:: r6_laundry @room
+!bg stairwell
+!heart off
+It's a steel flap, a metre wide. *LINEN ONLY*. Zunilda goes in head first, with the book in her arms, and she's gone, without a sound. You've got one leg inside when Evaristo comes round the corner.
+? He's four metres away, and his smile's come off.
+* "The room was lovely. The service was a bit pushy." Let go. [thrill+8]
+* Throw him the breakfast folder. It's blue. [leverage+7, thrill+5]
+    He catches it. He's got it pressed to his chest already when he sees the scrambled eggs.
+* Blow him a kiss from both towers. [thrill+7, exposure+3]
+Nineteen floors. There's a bend at the eleventh, you hadn't expected that. It's dark and warm and smells of soap, and you scream from the top to the bottom, and you've never screamed like that before in your life, just for fun.
+You land in four hundred bed sheets. Something moves in there, and spits out a hibiscus.
+zunilda: *Flat*. (She's laughing so hard that she can't get up.) Even when you scream!
+{hid_her ? "You stood in front of me," she says then, when she's got her breath back. "With that slipper. You didn't even know who I was." | "I'd have bet on you giving it to him," she says then. "I'd have lost my tools."}
+There's a car at the kitchen entrance, with its lamps off. At the wheel sits a man with long locks and a pair of binoculars round his neck, and when you fall out of the door in a pillowcase he looks at you the way people look at a coast.
+ulises: ALWAYS. (It's the first thing that he ever says to you aloud.) You wrote *always*. To a man with a torch.
+? The engine's running. The street's still dancing.
+* "I meant it." Get in. In front. [thrill+8, ul+2]
+    Zunilda gets in the back with the book and the sheets, and says that if anybody starts spelling she'll walk.
+* "Were you the one with the bad conscience?" [thrill+5, ul+1]
+    ulises: It's been getting worse all evening.
+* Give the hibiscus back to Zunilda. Get in the back, with her. [zu+2, thrill+4]
+    She's put her bare feet on the book. Half way along the bay she leans against you, and she's asleep, just like that, like somebody who's been lying on a wardrobe.
+At four minutes past midnight you're on the bridge to Manga. It goes *tock*, and the city stands up behind you with all its lights on. Zunilda winds down the window. She throws three hundred and thirty-six little ticks into the lagoon, page by page, and at the last bend the blue cover.
+It floats for quite a long time. Things that heavy hardly ever do.
+!end laundry
+
+:: r6_book @room
+!show evaristo shocked
+He laughs. Then he sees that you aren't laughing.
+"You've shown me how it's done," you say from up there, and climb down off the bed, with the book under your arm, like someone who's coming down a flight of steps. "The hole's in my wall. The room's in my name. {dust_out ? The dust's on your cuffs. | The night manager's on his stomach.} When the lights go on *I'll* be terribly shocked."
+? Nobody in the room says anything. Zunilda's got off him. She's looking at you as if you'd got up on the wardrobe and pulled up the ladder.
+* "Your mother's page is hers. She'll never pay again." [reputation+5, zu+1]
+    zunilda: {zu>=4 ? I thought that you were... never mind what I thought. And the others? | And the others?}
+    You don't answer straight away. That's an answer.
+* "Evaristo. Open the door, and tell those gentlemen that they can go." [leverage+8, thrill+5]
+    He gets up. He does up his jacket, button by button. And then he does it. You can see him noticing how easy it is.
+* {saw_page ? Show Evaristo the page with your name on it. | Turn to the last page.} "Now cross that out." [leverage+9]
+    He's got a very fine fountain pen. It makes a long wet black line.
+Perpetua's the last to leave. At the connecting door she turns round.
+perpetua: I was twenty-one, too, when I thought that I'd only keep it safe. (She puts the lantern down for you.) It gets heavier. It doesn't look like it.
+At four minutes past midnight the lights go on. Someone kisses your hand on his way out, without looking at you. The light on the other side has stopped. It hasn't gone out. It's only stopped talking to you.
+On the first of the month you're sitting at a table in the shade, with coffee. There's a tick to be made, and a second one. They've paid on time, all of them. Fear's very punctual. Page 112 pays by bank transfer. He's put in the reference line, *For the dance*.
+It's got room for another thirty years. You've bought yourself a pencil.
+!end blue_book
+
+:: r6_taken @room
+evaristo: My word of honour. (He's got his hand on his heart. It's the hand with the dust on it.) What do you think of me?
+You'd like to have it over with. It's hot, it's late, they're all shouting, and he's got such a sensible voice. You hand it down to him.
+Zunilda makes a noise as if she'd been hit.
+zunilda: He put you *in here*. You're the *lamp*! Don't you understand? You're what they were all looking at!
+? He's already leafing. He's found his place. He's unscrewing his pen.
+* "You gave me your word." [reputation+2]
+    evaristo: And I'm keeping it. Nobody's hurt. (He's writing.) You'd be amazed how rarely it's necessary.
+* Reach for the book. [thrill+4, exposure+3]
+    It's shut. He's got his elbow on it. The two big men are standing in the room, and they're embarrassed, and they stay.
+* Run out on the balcony. *HELP*, that's only four letters. [thrill+5, exposure+5]
+    You've got to *P* when there's a *tock*. Everything goes white. Both towers, the street, the sky. Nobody can see a torch any more.
+At eight o'clock in the morning the bank arrives, and is received by a charming young man in a fresh jacket. The new owners keep him on. He knows the house so well, they say.
+evaristo: Nineteen-oh-seven stays reserved. (He's put a key down in front of you.) People have been asking. Whether there's going to be another evening like that.
+He turns the book round, so that you can read it. It's the first page of a new volume. It's got a *1* on it, and underneath that, in lovely round letters, it's got you. *{name}. Balcony. Four hours. Two hundred witnesses.* There's a column next to it, for the ticks.
+!end page_one

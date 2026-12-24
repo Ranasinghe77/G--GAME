@@ -1,0 +1,283 @@
+== 1 | Four Minutes Past Eight | balcony | joaquin smile
+
+:: c1_start
+*TURN ROUND*, says the light.
+It comes from across the street, nineteen floors up, through sixty metres of hot black air. Long, short, short, long. You've got the alphabet leaning against the railing with a candle in front of it, and it takes you for ever, and you've never been so pleased with a verb.
+Eleven minutes ago there was a city here. Then something went *tock*, and all of Bocagrande fell into the sea. No lamps, no lifts, no cold air. Only two hotel towers, looking at each other across a street full of car horns, with candles coming out on one balcony after another.
+You were on your way up to the party on the roof. You're wearing a dress that was made for a room with air conditioning.
+!clue ready
+The first thing that the torch had said was *ARE YOU READY*. Over every bed in this hotel there's the same framed card, *Signals for Ships in Harbour*, dots and dashes in gold. So you'd taken it down off its nail, and found the emergency torch beside the bed, and written back: *ALWAYS*.
+There'd been a pause. It had been a very long one. And then it had said, *WHO ARE YOU*.
+And there he is. White shirt, open. Forearms on the railing, a candle next to his elbow, and the sort of face that gets its coffee for nothing. He's looking straight at you.
+? *TURN ROUND.* He's in no hurry. Nobody's in a hurry any more.
+* Turn round, slowly, with your arms a little way out. [thrill+7, exposure+5, danced]
+    The dress has no back to speak of. You can feel the night on it, and sixty metres of somebody looking.
+    ~ torch
+    < AGAIN
+* Spell it out: *FIRST YOU*. [thrill+5, leverage+4]
+    ~ torch
+    < HA
+    The man in the white shirt lifts his glass to you. He doesn't turn round. Perhaps he thinks that a HA is enough.
+* Blow out the candle, and let him look for you. [leverage+5, exposure-4]
+    You stand there in the dark and count to ten. The light wanders over the front of the building, left, right, up, like someone who's dropped a key.
+    ~ torch
+    < THAT IS MEAN
+* Take out your earrings, one after the other, and lay them on the railing. [thrill+6, exposure+3]
+    It isn't what he asked for. You take your time about it. There's a whistle from somewhere below, and it isn't his.
+-> c1_alphabet
+
+:: c1_alphabet
+The next one's long. You run your finger along the dots in the frame. The glass is warm. Everything's warm, the railing's warm, the stones under your bare feet are as warm as an animal.
+~ torch
+< I DARE YOU TO TELL ME YOUR NAME
+< OR ONE LIE
+? You've got a torch, a borrowed alphabet, and thirty-one degrees at a quarter past eight.
+* Give him your name. All of it. [thrill+5, reputation+4, exposure+4, told_name]
+    It takes four minutes. *{name}.* You get one letter wrong, and correct it, and he waits. When it's done the light goes on once, for a long time, like someone breathing in.
+* *I AM THE ADMIRAL'S WIDOW.* [thrill+6, leverage+3, told_lie]
+    ~ torch
+    < MY CONDOLENCES
+    < YOU SEEM TO BE BEARING UP
+* Turn the frame over. Is there more of it on the back? [leverage+6, turned_frame]
+    !clue back
+    There's no more alphabet. There's something in pencil, in a slanting hand, very small. *1907. 14 Feb. The senator, and not his wife. See wall.* The paper's yellow. You've got no idea what it means. You turn it back round, and wipe your fingers on your dress.
+    ~ torch
+    < HELLO
+* *COME AND GET IT.* [thrill+7, exposure+3]
+    ~ torch
+    < 380 STEPS
+    < I AM CONSIDERING IT
+-> c1_dares
+
+:: c1_dares
+It goes on like that. He's funny, and he's quick, much quicker than you. He wants to know what you're holding on to. He wants to know whether you've got ice. (You have, three cubes, in the little bucket, and they're dying.) He dares you to put one where it hurts.
+? Three ice cubes. They'll be water in five minutes.
+* Down your spine. All the way. [thrill+8, exposure+5, iced]
+    You hold your breath, and let it go at the nape of your neck. It finds its own way. You make a noise that you'd never have made with the lights on.
+    From somewhere above you a woman's voice says, with feeling, "*Ay, qué envidia.*"
+* On your wrist, where the pulse is. Hold it up, so that he can see it run. [thrill+6, exposure+2, iced]
+    It drips off your elbow, down nineteen floors. Somebody down there says "Rain!" and is happy.
+* Eat it. Loudly. [thrill+3, reputation+3]
+    ~ torch
+    < I HEARD THAT
+* *YOUR TURN.* [leverage+5, thrill+4]
+    ~ torch
+    < I HAVE NO ICE
+    < I HAVE A WARM BEER AND A BAD CONSCIENCE
+    The man opposite is drinking champagne. You can see the glass. You think: well, a man who flirts is allowed to lie about his drink.
+{if told_name}
+And then, from far below, out of the dark, somebody calls your name. It isn't him. It's a woman, she's laughing, she's perhaps on the eighth floor. "{name}! He's waiting! *Say something!*"
+{else}
+And then, from far below, out of the dark, a woman calls, "Tell him your NAME, girl! *We all want to know!*"
+{/if}
+You lean out over the railing. There's a candle on every balcony now, on yours and on the other side, a hundred, two hundred little flames, and behind each of them there's a face. And in front of each face, leaning on the rail, is a gold-framed alphabet.
+They've all got one. Over every bed. They've been reading along for half an hour.
+-> c1_cigarette
+
+:: c1_cigarette
+Your ears are glowing. It's a good thing that it's dark, you think. Then you think: but that's just what it isn't.
+? Two hundred people know what you did with that ice cube.
+* Bow. [thrill+6, reputation+5, exposure+4, crowd+1]
+    You get applause, on two sides, from top to bottom, like a deck of cards being riffled.
+* Step back into the shadow, and laugh into your hands. [exposure-4]
+    "Come BACK!" yells the eighth floor.
+* Spell, very slowly, for everyone: *GOOD EVENING CARTAGENA*. [thrill+7, exposure+6, crowd+2]
+    It takes three minutes. At *EVEN* they're already saying the letters aloud. At *GENA* they're singing them.
+* Look at him. Only at him. What's he doing? [leverage+5, saw_cig]
+    He's enjoying it. He's waving to the ladies on the fourteenth.
+He's got a cigarette between his lips, the man in the white shirt. He bends down to his lighter and puts his hand round the flame, like you do when there's wind.
+!clue two_hands
+~ torch
+< DO NOT MIND THEM
+< THEY ONLY SEE THE LIGHT. I SEE YOU
+{saw_cig ? He's lit it with both hands. Both of them. You look at that for a moment, and then you look at the light, which is still talking. It's a bit higher up than you'd thought. He must have put it on a ledge. | What a line. What a pair of shoulders. You don't think about it any further. It's far too hot to think.}
+-> c1_warning
+
+:: c1_warning
+!sound knock
+"Señorita? It's Evaristo, from reception. I've brought you candles."
+You'd asked for them, half an hour ago, on the telephone with the crank. "It's open!" you call over your shoulder. The door goes. There's a glow behind you. He's humming, he's putting something down, he's a nice man, he was the one who gave you the key this afternoon.
+You turn back to the light. It's going crazy.
+It's so fast that you can't keep up. You've got to let the first three letters go. Your finger's sliding over the gold dots. All over the front of the building people have stopped laughing. They're faster than you are, they're reading it together, half aloud, balcony by balcony.
+!heart
+~ torch
+< HE IS NOT ALONE IN YOUR ROOM
+On the eighth floor somebody says "*Madre de Dios*," and two hundred candles go very still.
+-> c2_start
+
+== 2 | Candles for Nineteen-Oh-Seven | hotel-room | evaristo smile
+
+:: c2_start
+!show evaristo smile
+He's put six candles on the chest of drawers and is lighting the seventh. White jacket, neat beard, a smile that has been to a good school.
+evaristo: You're the talk of the hotel, señorita. Reception's empty. They're all on the balconies.
+You're looking past him. There's the bathroom, with its door ajar. There's the curtain, right down to the floor. There's the bed, which is high enough, and there's the wardrobe, which is big enough for a small orchestra. *Not alone.*
+evaristo: I put you in this room myself, you know. Nineteen-oh-seven. You can see it from two hundred balconies. (He blows out the match.) It'd have been a sin to put somebody dull in here.
+!clue raffle
+? He's waiting for an answer. You've got a torch in your hand and two hundred people behind your back.
+* "And is it just you on duty tonight?" [leverage+5]
+    evaristo: Just me. (It comes at once.) And four hundred guests, and a wedding. One improvises.
+* "The man over there has just told me that there's somebody in here with you." [reputation+3, exposure+3, told_ev]
+    He turns round, quite slowly, and looks at every corner, one after another. He isn't frightened. He's thorough. That's what you notice.
+    evaristo: The dark makes people poetic.
+* "Would you do up my bracelet? I can't see a thing." [thrill+5, leverage+6, saw_dust]
+    He's very skilful. You look at his hands in the candlelight. There's white dust on his cuffs, and under his nails.
+    !clue plaster
+    "Were you baking?" you ask. He laughs a bit too long.
+* Smile. Go on humming his tune. Go for a walk past the curtain. [thrill+6, exposure+2]
+    You touch it in passing, with one shoulder. It's only a curtain. That leaves three places.
+He's not going, either. He's straightening your picture hook, where the alphabet used to hang. He raps on the wall beside it with one knuckle, *tock, tock*, and he puts his head on one side.
+evaristo: Old buildings. One never knows what's behind them.
+-> c2_drop
+
+:: c2_drop
+It's so hot that the candles are bending. You go and stand by the wardrobe, because it's dark there, and because one can see all the rest of the room from it.
+Something lands on your bare shoulder. It's warm. It runs down over your collarbone.
+!clue drop
+You're sweating, everybody's sweating. But that drop came from above.
+You don't look up. It costs you more than anything's cost you all evening. Up there, half a metre over your head, on top of the wardrobe, somebody's holding their breath.
+evaristo: Is anything the matter?
+?8 The candle in his hand has moved closer.
+* "Yes. I'm melting. You could fetch me some ice." [leverage+6, zu+2, hid_her]
+    evaristo: There's none left in the whole tower. (He considers you.) But I could ask Doña Perpetua. She always has some.
+* Lean your back against the wardrobe, and fan yourself with a slipper. [thrill+7, zu+2, hid_her]
+    He looks where you'd like him to look. It takes a good long while. The wood behind your back is trembling very slightly, or perhaps it's you.
+* "There's somebody up there." Point. [reputation+3, leverage-3, zu-2, told_on]
+    You've said it before you'd thought about it. There's a scrape. There's a foot, a bare one. And Evaristo doesn't call for help. He says, softly, "Well, well," and he smiles, and he goes to the door, and he turns the key. From the outside.
+    -> c2_wardrobe
+* Say nothing. Hold his eye. [thrill+4]
+    You've always been good at that. After four seconds he's the one who looks at his watch.
+evaristo: I've got to go and count my guests. (At the door he turns round again.) Do stay on the balcony, señorita. You're doing everybody so much good out there.
+And he's gone. The key turns, once, from the outside. It's quite a small noise.
+-> c2_wardrobe
+
+:: c2_wardrobe
+!show zunilda angry
+!sound lock
+Two feet. Two long bare legs in work trousers. She lets herself down from the wardrobe like a cat that's been insulted, and stands there. She's about thirty, she's got a headlamp round her neck and a roll of little steel tools between her teeth, and she's soaked from top to toe.
+She takes out the tools.
+zunilda: You sing when you're getting dressed.
+"You've been up there since..."
+zunilda: Since five. It's sixty degrees under that ceiling. And you sing *flat*.
+{told_on ? She looks at the door, and at you, and there's nothing friendly in it. "And you tell," she says. "Thank you very much for that." | She wipes her face with your bathrobe. "You felt that. The drop," she says. "And you didn't look up. I'd have looked up."}
+? She's between you and the balcony. Outside they're chanting something.
+* "Start with your name. Then with what you want in my wardrobe." [leverage+5, zu+1]
+    zunilda: Zunilda. And I don't want anything in it. I want what's behind it.
+* Hand her the last of the ice. [reputation+5, zu+2]
+    It's more water than ice. She holds it to her throat and shuts her eyes, and doesn't say anything rude for five whole seconds.
+* "Give me one reason why I shouldn't scream." [thrill+4, leverage+3]
+    zunilda: He's got the key, and he'd be the one who came. (She lets that sink in.) That's one.
+* "Flat?" [thrill+5, zu+1]
+    zunilda: The high bits. The low bits are all right. (Something's twitching in the corner of her mouth.)
+Then she tells you, quickly and quietly, while she's running her palms over the back wall. There's a safe behind it. In the safe there's a blue book, and it's full of secrets. The old man who built these towers used to have everything written down that happened in his four hundred beds, for thirty years. Names. Dates. Who with. And on the first of every month people paid for his silence. Blackmail, she calls it. He used to call it *membership*.
+zunilda: My mother cleaned on this floor. In 1996 she borrowed a guest's ring for one evening. To dance in. She put it back the next morning, and she's been paying for it for twenty-eight years. (She taps.) It isn't even a lot of money. That's what's so mean about it.
+-> c2_light
+
+:: c2_light
+!show zunilda worried
+You're both listening. It's gone quiet on the balconies. The light's still there. It's falling right through the open door onto your bed, on and off, on and off.
+"There's a man over there," you say, "who saw you. He warned me."
+zunilda: What man?
+She says it a fraction too fast.
+? The light's started again, slower now. It wants an answer.
+* Go out, and ask him how he knew. [leverage+4, ul+1]
+    ~ torch
+    < I HAVE GOOD EYES
+    < IS SHE ALL RIGHT
+* Hand her the torch. "You answer him." [leverage+6, zu+1, gave_torch]
+    She takes it. She doesn't look at any alphabet. Her thumb goes like a sewing machine, for two seconds, and she puts the torch on the bed as if it had bitten her.
+    ~ torch
+    < THANK GOD
+    < IS SHE ALL RIGHT
+* *EVERYTHING IS FINE.* [reputation+3, exposure-2]
+    ~ torch
+    < IS SHE ALL RIGHT
+* *THANK YOU. WHOEVER YOU ARE.* [thrill+4, ul+2]
+    ~ torch
+    < NOBODY IN PARTICULAR
+    < IS SHE ALL RIGHT
+You spell the last one out for yourself twice, with your finger on the gold dots.
+*He*, it had said. *He is not alone.* Nobody had said a word about a *she*.
+!heart off
+When you turn round, Zunilda's looking at the floor.
+-> c3_start
+
+== 3 | Two Hundred Alphabets | windows | joaquin smile
+
+:: c3_start
+!show joaquin smile
+"NINETEEN-OH-SEVEN! NINETEEN-OH-SEVEN!"
+They've got impatient. They're drumming on the railings. When you step out it goes up all round you like a flock of birds, both towers, from the pool to the roof.
+The telephone network takes one breath, for thirty seconds, and forty messages fall onto your screen at once.
+~ guests
+< 803: is she alive??
+< 1411: They say that she's a dancer from Bogotá and her husband has locked her in
+< 612: I heard he's the bishop
+< 2005: who is NOT ALONE. what does that MEAN. my wife can't sleep
+< {~1102: we have wine and a rope, tell her|1102: we have a doctor and a trombone, tell her}
+< 803: girl if you need a towel ladder we're ready
+Then it's dead again.
+? A towel ladder. They would, too.
+* Bang on the railing, and call out, "I'M ALIVE!" [thrill+5, exposure+5, crowd+1]
+    It passes on from balcony to balcony. By the time that it gets to the pool it's become "SHE'S GOT A KNIFE!", and there's huge applause.
+* Write, with light: *ALL IS WELL. WHO HAS A TROMBONE.* [thrill+6, reputation+4, crowd+2]
+    There's a silence. Then, from the eleventh, a deep and very lonely note.
+* > 803, do you know anything about the night manager? [leverage+6, asked_803]
+    You don't expect it to go through. It goes through.
+    < 803: evaristo? sweet. he asked my husband what he'd be prepared to pay so that i never read the minibar bill. he LAUGHED. i didn't
+* Only wave. Then lean on the wall, and get your breath. [exposure-3]
+    "She's modest," says somebody up above, disappointed.
+-> c3_ice
+
+:: c3_ice
+!show perpetua calm
+"You'll be thirsty," says someone, right beside your ear.
+There's only a thin partition between your balcony and the next. A hand comes round it, with rings, holding a glass. In the glass there's rum, and mint, and ice. Real, square, clinking ice.
+perpetua: Perpetua Escallón. I'm your neighbour. For tonight I'm also still your landlady.
+She's about fifty and sits in an evening gown in a wicker chair as if somebody were painting her. She's got a steel flask at her feet, as big as an umbrella stand.
+"Where did you get *ice*?"
+perpetua: I packed it at four. (She drinks.) One gets a feeling for these things.
+!clue ice
+At four. The lights went out at four minutes past eight. And there'd been candles on your bedside table already when you moved in, now that you think of it. In every room, the chambermaid had said, isn't that romantic.
+? She's looking at the balconies as if she were counting them.
+* "How long do you think it'll last?" [leverage+5, asked_long]
+    perpetua: Until four minutes past midnight. (She shakes the glass.) I should imagine.
+* "Were you expecting the dark, Doña Perpetua?" [leverage+7, knows_cut]
+    perpetua: At my age one expects everything. (But her glass has stopped.) What a clever girl they've given me tonight.
+* "Why does every room have the same picture over the bed?" {if turned_frame} [leverage+6, asked_frames]
+    She doesn't answer for so long that you look round the partition.
+    perpetua (intense): In thirty years, nobody's asked me that. (Very quietly) They always want to know what's in the *wall*.
+* "To the dark, then." Touch your glass to hers. [thrill+4, reputation+4]
+    perpetua: To the dark. (It's the first time that she's smiled.) I've never been so fond of it.
+-> c3_dance
+
+:: c3_dance
+!show joaquin smile
+Down in the street somebody's set up a band. It's just drums, a guitar and that trombone, there's no plug that would do them any good. It comes up the front of the building like heat.
+And the man in the white shirt has got to his feet. He puts his hand on his heart. He holds out his arms to you, across sixty metres of nothing at all, and calls out, in a voice that reaches the harbour:
+joaquin: DANCE WITH ME!
+? The towers roar. He's got his left hand on an invisible waist. It's yours, apparently.
+* Dance. As if he were there. [thrill+9, exposure+6, danced, crowd+1]
+    You put your hand on the shoulder of the night. You shut your eyes. When he turns you, you turn, and two hundred people go "Ahhh", and you'd swear that there's a hand at your back.
+* Dance, and keep your eyes on the light. [thrill+6, leverage+6, saw_cig]
+    He's got both arms full of you, over there. He's bending you back over the railing. And the light's hanging above his head, quite still, and says nothing at all, as if it were holding its breath.
+* Turn him down, with one finger. Then crook it at the trombone. [thrill+6, reputation+4, crowd+2]
+    The eleventh floor has never been so happy.
+* Let *him* dance. Sit down on the railing side of the wall, and watch. [leverage+5]
+    He does it beautifully, quite alone, with a candle. He'd do it for anybody, you think. It's odd how much that annoys you.
+When it's over he kisses his fingertips. The applause goes on for a long time. Through all of it you see the light, and it's talking, very low, so that you've got to lean out for it.
+~ torch
+< HE DANCES WELL
+< I HAVE TO TELL YOU SOMETHING. NOT LIKE THIS
+< EVERYBODY CAN READ
+-> c3_fork
+
+:: c3_fork
+!show zunilda intense
+zunilda: He's coming back. (She's got her ear against the door.) Evaristo. He's at the lifts, he's talking to somebody. He says "ten minutes".
+It's ten to ten. She's got the tools out, on your bed, on your towel, in order of size. {gave_torch ? You've seen her thumb on that torch. She doesn't need an alphabet. She's known that man for years, whoever he is. | She keeps looking at the light over there, and then very quickly somewhere else.} The door's locked from outside, but a lock's nothing to her. She can have it open in the time that it takes to sneeze.
+{asked_long ? *Until four minutes past midnight*, the lady next door had said. You believe her. | Nobody knows how long this night is going to last.} Outside they've started to clap again. In the wall there's a safe. And over there, sixty metres away, somebody wants to tell you something that he can't say in capitals.
+? She's sneezed. The door's open.
+* Run. Down three hundred and eighty steps, and across. You want to know who's holding that light. [thrill+7, ul+1] -> t4_start
+* Shut it again, from the inside. "Show me how you open a wall." [leverage+6, zu+2] -> r4_start
+* Go back out on the balcony. You've got two hundred people. Use them. [exposure+7, thrill+5, crowd+1] -> f4_start
