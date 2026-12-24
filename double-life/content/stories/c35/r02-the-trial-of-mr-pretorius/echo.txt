@@ -1,0 +1,60 @@
+:: hook
+"Three hundred and fifty," says the woman at the hatch. "With a drink."
+
+You've only come because of the dress. *Costume sale*, it had said in the window, *everything must go, the bank insists*. There are racks of dead queens. There's a hat with a bite taken out of it. And right at the end there's half a ball gown, red, without a back.
+
+"Is there anywhere that I could try it on?"
+
+"There's the stage," says she. "It's empty."
+
+It is. It's black, it's as big as a field. There's one lamp burning, on a stand, in the middle. You step out of your clothes behind the curtain and into Desdemona. She does up with tape.
+
+There's a floor there. It's looking at you.
+
+? You stand still, on one leg. You could swear that somebody's just stopped breathing.
+* Dance. [thrill+7]
+    It's got no edges, that floor. Nor have you.
+* "Is there anybody *there*?" [leverage+6]
+    "*No*," says a voice like dry leaves. It seems to have slipped out.
+* Take the tape. Do it up. Get out of here. [reputation+5]
+    You get as far as the lamp. It's so warm. One turn, you think. *One.*
+
+:: echo_yusuf {if end=friend or end=verdict or end=fridays or end=street}
+~ yusuf
+< Adams, Advocate & Carpentry. A client's been here. He'd like to be charged. I asked with what. He says "with patience"
+* > Who's the plaintiff? [leverage+7]
+    < You are. It's all filled in already. There's only your signature missing. It's quite a good imitation, by the way
+* > What did he look like? [thrill+6]
+    < Like someone who's been sitting in the public gallery for years. He knew your pauses
+* > Decline the case. [reputation+6]
+    < I did. He thanked me. He said "She'd have done that, too"
+
+:: echo_pretorius {if end=props or end=verdict or end=unwritten or end=guilty}
+~ pretorius
+< Pretorius. I beg your pardon, I don't write any more, on principle. But there's a brick loose again. By YOUR door
+* > What's behind it? [leverage+7]
+    < Envelopes. Not for me. There's money in them, and your name. Somebody's paying YOU. Since March
+* > What for? [thrill+7]
+    < It says "for the second of the month, 7.14 p.m., when she laughed on the stairs"
+* > Brick it up. [reputation+6]
+    < I've got the glue here. Bone glue. It wants ten minutes. He was standing behind me while I stirred it
+
+:: echo_zola {if end=stagedoor or end=fridays or end=street or end=unwritten}
+~ zola
+< dube, minutes. i've gone through the transcript. there's a voice in it that i can't assign. it says "sit up, my dear" at 22.45. right before you sat up
+* > One of the audience? [leverage+7]
+    < i've got ninety names and ninety voices. this is the ninety-first. he hadn't bought a ticket. he'd bought the CHAIR
+* > What else does he say? [thrill+6]
+    < only one other thing. at 4.52. "that'll do. she can manage by herself now"
+* > Strike it out. [reputation+6]
+    < i can't. it has to be correct
+
+:: echo_anneke {if end=guilty or end=stagedoor or end=props or end=friend}
+~ anneke
+< Marais. Accounts. I've had an offer for everything that I ever had on you. He didn't haggle. That's not normal
+* > What does he want to do with it? [leverage+7]
+    < He burned it. In front of me. In MY sink. He said that he'd got better ones
+* > Did you see his face? [thrill+7]
+    < I see everybody's. I couldn't describe him to you. And I'M saying that
+* > What did he pay? [reputation+5]
+    < With a cover. Knitted. It's got my initials on. I'm sitting here and can't open it

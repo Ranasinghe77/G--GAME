@@ -2,8 +2,8 @@
 
 Written by `tools/finish.sh` after every story. A new session can resume from here.
 
-- Finished stories: **66** (goal 1,000, then 2,000)
-- Words in finished stories: **1,001,091** (counted by `tools/validate.ts`, player-visible text only)
+- Finished stories: **67** (goal 1,000, then 2,000)
+- Words in finished stories: **1,015,919** (counted by `tools/validate.ts`, player-visible text only)
 - Shortest story: 12,098 words. Longest: 20,896 words.
 
 ## Newest instructions of the player (24 December)
@@ -56,7 +56,7 @@ Written by `tools/finish.sh` after every story. A new session can resume from he
 | 32 | A blackmailer she wants | blackmail | 2 | 27,633 | 01 02 |
 | 33 | A rival with a secret | blackmail | 2 | 34,976 | 01 02 |
 | 34 | The perfect bluff | blackmail | 2 | 28,747 | 01 02 |
-| 35 | Turning the tables | blackmail | 1 | 18,098 | 01 |
+| 35 | Turning the tables | blackmail | 2 | 32,926 | 01 02 |
 | 36 | Two blackmailers | blackmail | 1 | 18,528 | 01 |
 | 37 | Blackmailing the blackmailer | blackmail | 1 | 13,342 | 01 |
 | 38 | Setting a trap | blackmail | 1 | 13,027 | 01 |
