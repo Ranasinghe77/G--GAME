@@ -1,0 +1,82 @@
+:: hook
+You've never hired a costume in your life. All the same, there's a ticket for one in this morning's post, made out to {name}, in a nice round old-fashioned hand.
+
+*One gown, silver, 1912. Tansey's, Costumes for Hire, Dublin. To be returned.*
+
+There's a door key pinned to it, and a boat ticket for tonight. On the back somebody else has added a few lines, and this person can type.
+
+*The attic goes with the job. The last girl left in a hurry. You'll be asked to go through the pockets. Do it, everyone does. But read what you find before you hand it over.*
+
+It isn't signed. It only says *Yours, etc.*
+
+? The boat goes at nine. You own nothing that would go with silver.
+* Go through your own pockets first. [leverage+2]
+    There's a tram ticket, and a button that was never yours.
+* Try on the key, on a ribbon, round your neck. [thrill+3]
+    It's cold, and then it isn't. It suits you.
+* Smell the paper. [thrill+2]
+    Rain. And, unless you're mistaken, toast.
+
+:: echo_fintan {if end=company or end=one_cup or end=gerard or end=paid_up or end=pockets or end=regrets}
+~ fintan
+< {end=one_cup ? i know i said i wouldnt | {end=regrets ? how is the west. have they milk | are you up}}
+< i got one. a letter. in the post
+< dear friend it says
+< its not one of mine
+* > What does he want? [leverage+3]
+    < 55 euro. in a boot
+    < somebody is taking me off. and he can't do commas
+* > Mind your hem. [thrill+3]
+    < {end=one_cup ? you've no idea how glad i am to hear that | {end=company ? very funny. put on the kettle im on the stairs | i will if you mind yours}}
+* > I'll be there in eleven minutes. [thrill+4]
+    < you're twenty five away
+    < oh
+    < oh thats very good
+
+:: echo_dervla
+~ dervla
+< did pockets today. dont start
+< found your photo. you coming down a stairs. its not the old one. its from last WEEK
+* > Whose pocket? [leverage+4]
+    < a nun's. hired out to a man. paid cash. lovely manners he had
+* > Burn it. [reputation+3]
+    < did. then found 2 more
+* > Is it a good one? [thrill+3]
+    < jesus {name}
+    < yes
+
+:: echo_breffni {if end=thursday_firm or end=pockets or end=gerard}
+~ breffni
+< {end=thursday_firm ? Partner. You've gone very quiet. There's a staircase in Lisbon. | Contessa. They let me have a telephone on Thursdays. I thought of you, naturally.}
+* > How are your shoes? [thrill+3]
+    < {end=thursday_firm ? Waiting outside your door. Two pairs. One of them isn't mine, and I'd like to know whose it is. | They've taken the laces. One adapts.}
+* > What do you want, Breffni? [leverage+4]
+    < To tell you a name. Somebody has bought the rest of the tins. He asked which one was yours.
+    < {laughed_along ? You laughed so nicely, that night. I ought to have known. | It's the first thing that I've ever given away. I feel quite ill.}
+* Let it ring out. [exposure-2]
+    There's a parcel the next day, with no sender. It's one glove, yours, from the fourth step of somebody's staircase.
+
+:: echo_tansey {if end=company or end=house_style or end=paid_up}
+~ tansey
+< My dear girl. My sister does not allow buns. I hope that you are keeping warm. I.T.
+* > Did you take one of the tins with you, Mr Tansey? [leverage+4]
+    < {end=house_style ? I left you all of them, my dear. I counted them for you. There is one short. | Only a small one. It has a robin on it. I find that I like to have something of somebody's.}
+* > Everything belongs to somebody. [reputation+3]
+    < That is so. I have been wondering, these evenings, whom I belong to. Nobody has written to claim me.
+* > How's the sea? [thrill+2]
+    < It takes everything and it gives nothing back. A very sound business. I look at it a good deal.
+
+:: echo_friend {if end=one_cup or end=regrets or end=house_style}
+~ friend
+!buzz
+< Dear Friend, I seen you Thursday. You was the best looking thing in that room.
+< I got a photo. It will cost you 50.
+* > "Saw." And there's a comma missing. [leverage+4]
+    < What
+    < Who is this
+    You find that you've sat up straight. It's a long time since anything's done you so much good.
+* > You'd be the second. The first one did it better. [thrill+3]
+    < {end=house_style ? They said you would say that. They said you would be sitting at his desk | He told me you would say that. He said ask her did she ever get the bread bin seen to}
+* > Fifty-five, or I'm not interested. [thrill+4]
+    < You want to pay MORE??
+    < Your mad. I mean Yours etc

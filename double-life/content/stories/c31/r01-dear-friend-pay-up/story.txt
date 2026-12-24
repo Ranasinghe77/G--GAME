@@ -1,0 +1,45 @@
+title: Dear Friend, Pay Up
+tagline: You only told one person about the letters. He's been marvellous.
+themes: blackmail exhibitionism
+mood: warm, funny, treacherous
+setting: Tansey's, Costumes for Hire, five thin floors in the Liberties, Dublin, two wet weeks in February
+premise: She minds a costume house and gatecrashes the city's parties in borrowed gowns. When a blackmail letter turns up in her pocket she tells only Fintan, her best friend, who makes tea, finds clues and always knows what the blackmailer will do next. He types the letters. He does it because the man who wanted her file would have made a thief of her, and he has sold his bicycle to pay the difference. The secrets themselves come out of the pockets of hired costumes, and she has been emptying them for the firm every Friday, over a bun.
+opening: A warm envelope in the pocket of a borrowed silver gown at half past one in the morning, and a postscript about the hem she is standing on.
+meters: thrill 25, exposure 20, reputation 55, leverage 5
+
+[cast]
+fintan | Fintan Delahunt | 31 | m05 | knit | your best friend, eleven minutes away, brings his own milk | wants to be the one you ring first | he types the letters, and pays most of what they cost
+tansey | Ignatius Tansey | 64 | m15 | coat | owns the house and four thousand costumes, comes on Fridays with buns | wants everything returned to its owner, at a price | the firm has lived on other people's pockets for thirty years
+breffni | Breffni Tallon | 37 | m17 | suit | hires a Hussar's jacket and talks beside your ear | wants a woman whom a whole room will look at while he is upstairs | he has mislaid a diamond wren in something he had to give back
+dervla | Dervla Nagle | 37 | w06 | street | the steam laundry, drives the van, does pockets that nobody asked her to do | wants one week without other people's lives in it | she burns the worst of what she finds before anybody can read it
+friend | Dear Friend | 30 | - | - | signs himself Yours, etc. | wants you to eat something and stay at home | he has been in your kitchen
+
+[routes]
+duo | Delahunt and Company | You set a trap with your best friend. He has some very good ideas for it.
+alone | Don't Tell Fintan | You take your trouble to a man with better shoes.
+pen | Yours, Etc. | You write back.
+
+[clues]
+hooks | Eleven hooks | The letter was in a pocket that you can't find unless you know the dress. Two people know the dress.
+bicycle | On foot | Fintan's bicycle is being seen to. It's been being seen to since January.
+tin | The biscuit tin | What people leave in their pockets goes into the tin. The tin goes to Mr Tansey, and he returns everything to its owner.
+cheap | Fifty-five euro | It's an odd sum to go to so much trouble for. It's also exactly what you had.
+gerard | Gerard | "Leave it with Gerard." There are two people in the world who call the dummy on the second landing Gerard.
+jacket | The Hussar | A man offers you five hundred for one night with a jacket that has the moth in it.
+kettle | Bad tea | The money went while the kettle was on. It's the only bad cup of tea he's ever made you.
+
+[twists]
+p4_bin | Fintan, who has been helping her to catch the blackmailer, is the blackmailer | planted: start, c1_tea, c2_letter, c2_stakeout
+b4_half | He took her file because Tallon wanted it, and he has been paying four hundred and forty-five a week so that she should only pay fifty-five | planted: c1_tea, c2_letter, c2_breffni
+a4_tin | The firm is in her own house. Its secrets come out of the pockets of hired costumes, and she has been handing them over herself | planted: c1_thursdays, c2_tin
+b5_boiler | The stolen wren has been in the house the whole time, sewn into the lining of the jacket on the landing | planted: c2_breffni, c2_stakeout
+
+[endings]
+company | Delahunt and Company | triumph | There's a man who signs everything he does. Pick up his book.
+one_cup | One Cup | bittersweet | Some sums don't come out. Wash up afterwards.
+*gerard | Gerard | triumph | Straighten his jacket when nobody asks you to, and give a letter back without reading it.
+pockets | Hands in Your Pockets | triumph | Three hundred guests, all of them dressed by you.
+thursday_firm | Your Half | power | Nineteen minutes on a staircase, and never ask who's upstairs.
+house_style | House Style | ruin | There's a free desk behind the cardinals.
+paid_up | Paid Up | romance | Order your blackmailer to come to a ball, and don't let him leave as a stranger.
+regrets | The Countess Regrets | escape | Be gone by midnight. Leave something in his pocket for a change.

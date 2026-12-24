@@ -1,0 +1,140 @@
+== 1 | The Pocket | dressing-room | fintan calm
+
+:: start
+!hide
+There's a letter in the pocket of your dress, and it wasn't there when you went out dancing.
+
+It isn't your dress, either, but one thing at a time.
+
+It's half past one in the morning. You're standing in the front hall of Tansey's, Costumes for Hire, five floors of a thin old house in the Liberties, with your shoes in one hand and the rain running off you onto the tiles. You went into your pocket to put away the door key. Out came a cream envelope, folded once, and warm. You must have been dancing on it for hours.
+
+*Dear Friend,* it says.
+
+*You were the best-looking thing in that room on the ninth of January, and you knew it, and why wouldn't you. There was a lady there who went home without her diamond wren. The guards have a drawing of you. I've got a photograph. It's the kitchen stairs at the Chandlers' Hall, you've your shoes in your hand, and it's a lovely likeness.*
+
+*I'm not greedy. You'll hear from me. Tell nobody.*
+
+*Yours, etc.*
+
+*P.S. Mind the hem on those stairs.*
+
+You look down. You're standing on the hem.
+
+? {~Over your head hang four thousand costumes, and not one of them says a word.|The rain's coming in under the door.}
+* Read it again, looking for mistakes. [leverage+4]
+    There aren't any. You've been asked for money before, by all sorts, and never once by somebody who knew where to put a comma.
+* Put out the light, and look at the street through the letter box. [exposure-4]
+    There's the hill, and the lamp, and the wet. There's nobody out in it. You'd expected that to be a comfort. All it means is that he's at home in the dry, and that he knows where you live.
+* "Who's there?" Ask the whole house. [thrill+6]
+    It's full of people, that's the trouble. There are six cardinals on the third floor and an entire wedding on the first. They hang there in the dark with their shoulders touching, and they've got the look of a crowd that stopped talking when you came in.
+
+-> c1_thursdays
+
+:: c1_thursdays
+So, the dress.
+
+It's silver, 1912, first floor, third rail. It isn't to leave the house without a ticket in the hire book, and you of all people know that, because you write the tickets. You mind the place for Mr Tansey. You've the attic for nothing, and for that you answer the bell, sew on the buttons, and go through the pockets when the things come back.
+
+And on Thursdays he plays bridge. So on Thursdays you take down something that's been hanging there for months, being beautiful at nobody, and you go out in it.
+
+You walk into other people's parties. That's the whole of your crime. You've been a contessa at the Chandlers' Dinner, and somebody's cousin at a wedding, where you cried.
+
+You come in at nine, by the front stairs, slowly, and every head in the room goes round, and for three hours nobody in the world is more looked at than you. You eat a sandwich. You dance with anyone who's got the nerve to ask. By midnight you're gone. The papers call you the Thursday Countess. They printed a drawing, and it's pinned up over your bed.
+
+It was all good clean fun until the ninth, when old Mrs Plunkett-Daly lost her wren. It's a brooch, all diamonds, the size of the top of your thumb. You remember it well. You thought it was vulgar.
+
+There's one person in this town who knows who the Countess is. Somebody has to do up the hooks.
+
+~ fintan
+
+? *Tell nobody*, says the letter. You've got your phone in your hand.
+* > are you awake [trust+1]
+    < i am now
+    < is it the heel again
+    > it's a letter. somebody has a photo of me and he wants money
+    < jesus mary and the donkey
+* > I'm being blackmailed. It's very well written. [leverage+3]
+    The dots come up at once, and stop, and come up again.
+    < how well
+    < sorry. thats not what i meant to ask. are you all right
+* Ring him, and tell him everything in one breath. [thrill+4]
+    !call fintan
+    fintan (worried): Are you all right?
+    He's picked up before it's finished ringing once. You haven't even said hello.
+    !hangup
+
+< dont be handling it any more than you have
+< put the chain on the door
+< have you milk
+
+He's there in eleven minutes, with milk.
+
+It's twenty-five from his side of the canal. You're so glad to see him that you don't do the sum.
+
+-> c1_tea
+
+:: c1_tea
+!bg kitchen
+!show fintan worried
+Everyone should have a Fintan. He's got a duffel coat on over a pyjama jacket, and he's wet to the knees. He writes the verses in sympathy cards for a living, and he's the only person you've ever met who can make you laugh at a funeral, and did, and that's how you met.
+
+He sits down at the table in the basement and puts on your washing-up gloves to read the letter. He reads it twice. Then he puts it in a freezer bag.
+
+fintan (calm): Well. He can spell.
+
+"Fintan!"
+
+fintan: I'm only saying. It's something to go on. We're looking for a man who's opened a book.
+
+He makes the tea, with three sugars for you, because it's that sort of night. He pulls a yard of brown pattern paper off the roll, pins it to the wall, writes WHO KNOWS on it in big letters, and stands back. You've no right to feel as much better as you do.
+
+fintan: Right, {name}. Who were you near tonight? Who got a hand to that pocket?
+
+You count off your dances. A surgeon with cold fingers. A man who hummed. Breffni Tallon, who dances with his mouth beside your ear and never says a thing that you could repeat.
+
+Fintan writes down TALLON, and goes over it until the pencil tears the paper.
+
+But it's a queer sort of a pocket, you say. It's in the side seam, under the sash. It took you a week to find it yourself.
+
+fintan (calm): So he's clever, too.
+
+He comes round behind you to do the hooks. There are eleven, from the neck down. He did them up at eight o'clock, and now he undoes them again, one after the other, with his cold hands, looking away over your head at the calendar. You can feel him counting.
+
+!clue hooks
+
+? {~His breath is on the back of your neck. It smells of toast.|He's been running, you can hear it. He's trying to breathe quietly.}
+* "You're very silent back there." [thrill+4]
+    fintan (soft): I always lose one at seven.
+    He finds it. It takes him a while.
+* "Did you run the whole way? Where's the bicycle?" [sus+1, asked_bike]
+    His hands stop.
+    fintan (calm): It's being seen to.
+    It must be a very sick bicycle.
+* Lean back against him, just for a second. [thrill+5, trust+1, leaned]
+    He lets you. He holds both his arms out from his sides, though, like a man who's been told that the paint's wet.
+
+He won't go home. It's a long walk, the bicycle isn't well, it hasn't been well since January, and you're not to be left alone. He takes the chaise longue by the range, the one that they all die on in the last act, and pulls a bishop's cope over himself for a blanket.
+
+!clue bicycle
+
+fintan: He'll write again on Monday.
+
+"How do you know?"
+
+He's got his eyes shut already.
+
+fintan (soft): They give you the weekend. To get nervous in.
+
+You take the lamp. You go up five flights in your bare feet, holding the dress together at the back.
+
+fintan: And mind the hem on those stairs!
+
+You're on the first landing before you laugh. "You're quoting him!" you shout down.
+
+It takes him a moment.
+
+fintan: God. Am I? It's catching.
+
+So the weekend goes by, and you're nervous in it. And on Monday there's a letter.
+
+-> c2_tin
