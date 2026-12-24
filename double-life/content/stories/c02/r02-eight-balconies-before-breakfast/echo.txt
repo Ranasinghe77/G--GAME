@@ -1,0 +1,76 @@
+:: hook
+"What'll you have, my dear?" says the lady with the straw hat.
+
+It's midnight in the bar of the Reid's Cliff. There's a wedding tomorrow, everything's full, they've given you a room beside the lift. You're here for one night, you've got one good dress with you, and you've already spilled something on it.
+
+She's paid for the last three. She's got a notebook next to her glass, and she's been looking at you for quite a while, as one looks at a horse.
+
+"Tell me," she says, "are you afraid of heights?"
+
+"No," you say.
+
+"And of being looked at?"
+
+You laugh. You've gone a little red. You couldn't say why.
+
+"Ah," says Miss Quarles, and writes something down.
+
+? There's a key lying beside your glass. It says 609 on it. It isn't yours.
+* "What's that for?" [leverage+5]
+    "It's got a much better view," says the old lady.
+* Put it in your pocket. "I dare say I'll regret this." [thrill+5]
+    "I dare say," says she. She's beaming.
+* "I've got a room. 601." [reputation+4]
+    "I know, dear," says Miss Quarles. "That's what makes it interesting." And she waves for another round.
+
+:: echo_quarles {if end=magpie or end=eggs or end=apron}
+~ quarles
+< There is a man on the roof across from you. He has been there since four. He holds his binoculars like an amateur.
+< I give him a three.
+* > What's he looking at? [leverage+6]
+    < Not at you. At your *door*.
+    < I find that rather insulting, on your behalf.
+* > Then I'll go out on the balcony. In the shirt. [thrill+6, exposure+4]
+    < Oh, WELL done.
+    < He has dropped them. They fell on a bus.
+* > Euphemia, are you on the roof as well? [reputation+4, leverage+3]
+    < I'm here for the birds
+
+:: echo_telmo {if end=sky or end=wind or end=vows}
+~ telmo
+< Somebody's asked me for the raw material from Madeira. All of it. He's paying by the second
+< He only wants the seconds in which nobody's looking at you
+* > Why those? [leverage+6]
+    < I asked. He said "Because that's when she makes mistakes"
+* > Send him the lawn. Two hundred faces. [thrill+6]
+    < I've sent him the man with the egg
+    < On a loop. Four hours
+* > Is number one still switched off? [reputation+5]
+    < There isn't any number one
+    < I mean, there is. It's in my head. He can't have that
+
+:: echo_violante {if end=aisle or end=throne or end=vows or end=wind}
+~ violante
+< Darling. I'm in Lisbon at a dreadful party and there's a woman here in YOUR shirt
+< Three buttons. A tiara. She says that it was her on the balcony
+* > What does she look like? [leverage+6]
+    < Like somebody who's practised it
+    < She holds it down at the front!! You never held it down at the front
+* > Throw toast at her. [thrill+6]
+    < Done
+    < She cried. Then she rang somebody up
+* > Ask her who's paying for it. [leverage+4, reputation+3]
+    < A man. She's never seen him. He sends her PICTURES of you to copy
+
+:: echo_duarte {if end=eggs or end=throne or end=wind or end=apron or end=magpie}
+~ duarte
+< Vilhena here. I'm not writing officially. I've only shaved one side
+< Somebody has booked a room in your name again. Not with us. In your own street
+* > Which floor? [leverage+7]
+    < Yours. The next door along
+    < Paid for in cash. One week
+* > Have you still got those handcuffs, Inspector? [thrill+6]
+    < I have cleaned the butter off them
+    < I ask myself why I kept them
+* > Thank you, Duarte. Do shave. [reputation+5]
+    < I find that people tell me more like this
