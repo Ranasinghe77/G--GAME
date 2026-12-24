@@ -1,0 +1,233 @@
+== 4 | Follow the Peppers | attic | selim calm
+
+:: l4_start @last
+!hide
+The drying lofts run along the whole of the back street, one after another, forty of them, with a hole in every wall just big enough for a person who's in a hurry. In the old days people used to run through here to get away from the taxman. Now there are sheets hanging in there, hundreds of them, white and damp, and you run through them with your arms in front of your face, as if through forty rooms full of ghosts.
+And beside you something else is running.
+You hear it first. It's a small squeak. There's a string stretched along under the beams, as thin as a whisker, and on it there's a little wheel, and hanging from the wheel, swaying, on its way to the next hole in the next wall, there's a basket with a cloth over it.
+It smells of stuffed peppers.
+? It's going exactly the same way as you.
+* Run alongside it. Whoever's pulling it knows where he lives. [thrill+6, leverage+5]
+    It's faster than you round the corners. It's got no knees to bang.
+* Lift up the cloth, and put a note in. [reputation+5, wrote_note]
+    You've got nothing to write on. So you write it on a pepper leaf, with a hairpin: *COMING. I'M NOT FROM THE BOAT.*
+* Stop, and hold it for a moment. See who gets impatient. [leverage+6]
+    There's a twitch on the string, a polite one. Then two, a hungry one. You let it go. So he's alive, then.
+* Steal a pepper. You haven't had any dinner. [thrill+4, reputation-2, stole_pepper]
+    It's excellent. It's a bit salty. There are raisins in it.
+The last wall's got no hole. It's got a hatch, bolted from the other side, and the string goes through a little slit. The basket stops there, and knocks. You knock as well.
+-> l4_shed
+
+:: l4_shed @last
+!bg rooftop
+There's a long silence. Then someone says, on the other side of the wood, in the voice of a man who hasn't talked to anyone for a long time and had to clear his throat first: "The peppers are *early*."
+!show selim worried
+He's about forty. He's got glasses that are mended with film tape, a shirt that he's ironed under a mattress, and a round flat tin in his arms, he's holding it like a baby bird. Behind him's a shed, with a mattress, a stool, and forty-one empty baskets one inside the other. You can see the entire Golden Horn from here. You can see a little lamp on it.
+selim: Are you from the boat? (He sees the scarves round your waist, and goes white.) {wrote_note ? It says here, on the leaf, that you're not. I'd like to believe it. It's very neatly written. | I've been watching those. One, and two. I thought, somebody's getting married.}
+? Five months. He's looking at your face as if it were a film.
+* "I tied them. I didn't know what for." [reputation+7, honest]
+    He nods, slowly. He pushes the stool over to you with his foot. There's only one.
+* Take off the last two scarves, and lay them at his feet. [reputation+6, leverage+3]
+    He bends down, and folds them up. He's a tidy man. "It's good silk," he says. "One could make a curtain out of that."
+* "There are four men on their way with a petrol can. You might want to put on your shoes." [thrill+5, leverage+5]
+    selim: I always sleep in them. (He looks down at himself.) One gets used to it. I dream about being barefoot.
+* {stole_pepper ? "One of your peppers is missing. That was me." | "Your supper's here."} [thrill+3, reputation+4]
+    He laughs, and he's startled by it. It's been so long. He puts his hand over his mouth, as if he'd broken something.
+-> l4_tin
+
+:: l4_tin @last
+He eats standing up, with his back to the wall, while he tells you. He's a projectionist. In March he was standing at a window with an old camera, he'd wanted to film the storks. They nest on the chimney of the rope works, or they did.
+"What have you got on it?"
+selim: Two minutes ten. The storks fly off. Then you can see why. (He wipes his fingers, one by one.) He's lighting a cigarette. He's looking at the match. You can see him thinking about it. He's got such a *cultivated* face.
+He's never shown it to anyone. You can't take a thing like that to the police, he says, half of them have got a boat like that. You'd have to show it to *everybody*. At the same moment. So that nobody can say in the morning that he didn't know.
+While he's talking he's picking the raisins out of the rice. He lays them on the edge of the plate, one after another, in a neat little row.
+? You look at that row for a rather long time.
+* "Don't you like raisins?" [leverage+7]
+    selim: I've been telling my wife that for twelve years. (He's smiling.) She says it'll come.
+* Count them. Seven. [leverage+6]
+    *He eats everything apart from the raisins. That's all that I know.* There's something running down your back, and it isn't sweat.
+* "Who's cooking for you, up here?" [reputation+5]
+    selim: One doesn't ask. (He says it at once. They all do.) Someone kind. Someone with a heavy hand with the salt. Since April, as if she were crying into it.
+-> l5_basket
+
+== 5 | Two Roofs Away | rooftop | selim shocked
+
+:: l5_basket @last
+!show selim sad
+"What's her name?" you ask. "Your wife."
+You know it already. You just want to have heard it.
+selim: Feride. (He pushes his glasses up his nose.) They took her in for questioning, in March. I heard it from the one before me, through the wall. After that I heard nothing any more. She'll have gone to her sister's. She'll think that I'm dead. It's better like that.
+It's quite still. The basket's hanging on its hook and turning, first left, then right. You can see her thumb, running round and round a rim.
+*The one before me doesn't know me, and I don't know the one after.* They'd thought it out so well, to protect him. So nobody'd noticed, or somebody'd noticed and had said nothing: she's two roofs away. She's been sending him his supper every evening for five months, and crying into the rice.
+? There's a rule. It's a good one. It's kept him alive.
+* "She hasn't gone to her sister's." [reputation+8]
+    You point over there. You can see it from here, if one knows. A small pale square, flickering. He's looked at it every night, he says. He's always thought, *what bad focus.* And then he understands it, and he has to sit down on the stool.
+* "Those raisins. She does that *on purpose*?" Hold out the plate to him. [thrill+5, reputation+6]
+    He looks at the raisins. You can see it come up in him from a long way down, slowly, like something in a well. "They're in *every one*," he whispers. "Every day. She's having an *argument* with me. She doesn't even *know*!"
+* Say nothing. "Get your tin. I'm taking you somewhere where they've got a projector." [leverage+8, surprise]
+    selim: Is it a good one?
+    "The focus is dreadful," you say.
+* "There's somebody who asks about you every evening. She just doesn't ask out loud." [reputation+7]
+    It takes him three breaths. Then he's already got one leg over the parapet, and you've got to hold him by the shirt, because he hasn't got any shoes on, he's been dreaming after all.
+!buzz
+~ birdman
+< BE QUICK
+< THEY ARE ASKING IN THE BAKERY AND THE BAKER IS A FOOL
+~ orhan
+< No third scarf. No fourth one. And you had such nice handwriting.
+< I'll do the rest with a ruler, then.
+-> l5_back
+
+:: l5_back @last
+!heart
+You've got to go back the same way with him, past forty chimney pots, and he hasn't walked for more than nine metres at a time since March. He's got knees like a foal. He's holding the tin on his head with both hands.
+There are torches on the quay. Then they're on the stairs. Then they're on the bakery.
+*Tap.* And a pause. *Tap.*
+And there he is, in the middle of the ridge, big and broad, with a stick. Selim's stopped dead. You're holding your breath. Something white sits down on the big man's shoulder.
+!show zekeriya angry
+zekeriya: Well? Is she the right kind? (He's not asking you. He's asking Selim.)
+"She stole a pepper," says Selim, "or somebody did." He's got a sort of sob in his voice. "Yes. I think that she is."
+{knows_follow ? *A bad leg and a good heart.* It had been the grumpiest man in Balat, then, all night long. | The corn. The stick. GO HOME GIRL. It had been the grumpiest man in Balat, all night long.} He's the first in the chain, he tells you over his shoulder, and he's the last one too. Somebody's got to walk behind. If you'd been the wrong kind he'd have thrown you off the bakery. He'd have been sorry about it.
+? The torches have found you. There are four of them. There's eighty metres of roof between here and a bed sheet.
+* "Zekeriya. How do your birds feel about torches?" [leverage+7, thrill+5]
+    He grins, and it's a terrible sight, it's all broom. He puts two fingers in his mouth. And then the sky comes down on those four men like a feather bed.
+* Take the tin, tie it in a scarf, and run off in the other direction. [thrill+9, exposure+5, decoy]
+    "THERE!" they roar. "SHE'S GOT IT!" You've got a tin of anchovies that you found on a windowsill, wrapped in red silk. You've never been chased by so many men for so little.
+* {asked_last ? "Cihan! You let the wrong one across once. Here's the right one!" | "CIHAN!" Shout it as loudly as you can.} [thrill+6, reputation+5, c+1]
+    He's there before the echo is. He takes Selim on his back, just like that, like a carpet. {asked_last ? He says something to him while he's running. It might be *sorry.* | He doesn't ask anything. He counts.}
+-> l5_feride
+
+:: l5_feride @last
+!bg cinema
+!heart off
+!show feride calm, selim worried
+The film's still running. The woman with the hat's looking for something. Feride's sitting beside the projector with her back to you, smoking, and she says without turning round, "You owe me a red camel."
+You step aside.
+He's standing there in odd shoes. He's got his glasses on crooked, and the tin in front of his stomach. {surprise ? You haven't told him. You can hear the breath go out of him. | He's been practising all the way here what he's going to say, half aloud, over eighty metres of roof. It's all gone.}
+selim: The focus... (He's got to start again.) You've got to turn it to the *left*, Feride.
+She doesn't move. The ash falls off her cigarette. Then she reaches out her hand, very slowly, without taking her eyes off the screen, and turns the ring to the left. And the woman with the hat becomes so sharp that one can see she's been crying.
+? Forty people have noticed that something's going on behind them. Not one of them turns round. You've never seen backs that were so polite.
+* Take three steps back. Look at the moon. [reputation+7]
+    You hear a slap. Then you hear something that isn't a slap. It lasts longer.
+* Take over the projector, so that nobody's left in the dark. [reputation+5, thrill+3, friends+1]
+    It's hot, and it hums, and it's a bit like holding on to a big animal. Behind you somebody's saying "*Five MONTHS*," and hitting him with a hat.
+* "He didn't eat the raisins," you say. "I counted. Seven." [thrill+6, reputation+5, friends+1]
+    feride (shocked): Not *one* of them? (She's crying so much that she can't see him.) Not in all this TIME?
+!sound knock
+Somebody's hammering on the hatch, from below. It's got three bolts. The first one's coming off.
+-> l6_start
+
+== 6 | The Last Reel | cinema | feride intense, selim intense
+
+:: l6_start @last
+!heart
+Four men below the hatch, and a boat on the water. {decoy ? One of them's holding a tin of anchovies, he's taking it personally. | There's still a feather or two coming through the gap.} Up here there's a projector, and forty witnesses. And there's a bed sheet that's as big as a sail.
+Feride's holding the tin. Selim's holding Feride.
+feride: Two minutes ten. (She's thinking aloud.) If I turn the pole round, you'll be able to see it from the water. You'll be able to see it from *Asia*.
+selim: And after that he knows where we live.
+? It's ten past four. It's getting light at half past five, and then every film's over.
+* "Turn the pole round." [thrill+9, exposure+5, reputation+6] -> l6_reel
+* "Go to the ferry. Both of you. Down through the kitchens. I'll stay, and see to it that the film doesn't stop." [reputation+8, thrill+4] -> l6_roof
+* "We'll give him the tin. Then he'll leave you in peace." [leverage-8, reputation-5] -> l6_tin
+* "What did she do, the girl with the chalk?" You suddenly know. {if tale and friends>=5} [thrill+9, leverage+8] -> x_forty
+
+:: l6_reel @last
+It takes six people to turn the pole. The third row's volunteered. The sheet fills with wind, and swings round, slowly, like a ship going about.
+The film from 1971 has got to stop in the middle. Nobody complains. Selim threads in the new one. His hands know how to do it by themselves.
+?8 The second bolt's gone. The hatch is lifting.
+* Sit down on it. [thrill+6, reputation+3]
+    So does the third row. All of it. It's a good solid hatch.
+* "Lights!" Pull the plug out of the string of bulbs yourself. [thrill+5, leverage+4]
+    It goes so dark that you can hear them breathing.
+* Tie the last two scarves round the lamp. Let it start in red. [thrill+7, exposure+3]
+    It throws a glow over the entire hill, and in forty streets people open their windows, because they think that it's burning.
+And then it comes. There's no sound. There's a chimney, there's a nest, there are two storks. It's trembling a bit. It's in black and white, and it's nine metres wide. They fly off, both at once.
+And then there's a face. It's got silver temples. It lights a cigarette, and looks at the match. It thinks about it.
+You can't hear anything. You can hear nine thousand roofs not saying anything.
+The little lamp on the Golden Horn goes out. You count two. You count ten. You count a hundred.
+{if hat_scene}
+"There's the hat missing," says somebody in the third row, very quietly, and somebody else laughs, and then he's crying.
+{else}
+"Again," says somebody in the third row.
+{/if}
+selim: Again? (He looks at Feride.)
+They show it eleven times. By the fourth time people have come up with their tea, from everywhere, over every roof, and nobody's paying a toll. By the seventh time there are two police launches lying next to a mahogany boat, and nobody says in the morning that he didn't know.
+? It's getting light. The picture's fading, and you can still just see the storks.
+* "And the scene from 1971? Do they still want to see the end of that?" [thrill+7, c+1]
+    They do. {shadow_kiss ? "The one with the *kiss*," says the third row, "not the one with the hat." | "But with a kiss this time," says the third row.} Somebody pushes Cihan behind the sheet. He says that he thought it was about a fuse.
+* Sit down between them. Eat some sunflower seeds. [reputation+6]
+    On the left there's an old man leaning on you, asleep. On the right there's a white pigeon. You're being used as furniture, and you don't mind in the least.
+* Go down to the water. You've got something to settle. [leverage+7]
+    There's a boat there that no one's sitting in. "You tied two," says the man from the ferry. "He told me to tell you that you haven't won." You think it over. You think that you have.
+!end last_reel
+
+:: l6_roof @last
+!heart off
+There are always people who are up already in Balat. They go down through nineteen kitchens, a man and a woman in a leather jacket, and in every one somebody gives them something. By the time they're at the landing stage they've got two hats, a cake, and a budgerigar.
+You don't see that. You hear about it afterwards. You're standing at the projector, with a hot lamp and a cold neck, and in front of the sheet you've got a woman with a hat, and behind the hatch you've got four men who are coming up now.
+? They're standing on the roof, blinking. The film's running. Forty people turn round and say "SHHH!"
+* "Third row, gentlemen. And take off your shoes." [thrill+7, reputation+5]
+    You wouldn't believe it, but they do it. There's something about a voice in the dark, next to a big light.
+* Play them the three minutes. With yourself. Alone. [thrill+9, exposure+6]
+    You're the woman, you're the man, you're the hat. When it's over one of the four asks where the toilet is, in a whisper, so as not to disturb anyone.
+* "There's a toll here, you know. What have you got for me?" [leverage+8]
+    They look at one another. The biggest one's got a harmonica.
+At 5:40 there's a hoot, down there. You count two. It isn't a signal, it's just a ferry.
+There's one roof now that nobody's looking after, right at the end, with a wooden shed and the best view in the city. You only want to put it in order. You sweep. You hang two red scarves in front of the window, as a curtain. In the evening there's a knock at the hatch, and there's a basket hanging there, and it isn't from Feride any more. It smells of aubergines. You don't ask.
+You've been there for quite a while when somebody comes over the bakery one night, out of breath, with a torn jacket and somebody else's shoes. You let him get quite close.
+He asks for {name}. It takes you a second. It's been a while since anyone called you that.
+"That isn't your roof," you say, out of the dark. And then, because it's a warm night, and because it's always been like that here: "There's a toll."
+!end sixth_roof
+
+:: l6_tin @last
+Selim gives it to you straight away. He's so tired. He's got his arm round her, and he hasn't had that for five months, and it's only two minutes ten.
+Feride says nothing. She just looks at you as if a film had jumped.
+!bg yacht
+!show orhan smile
+He's very charming. He opens the lid, he holds the strip up against his lamp, and you can see two tiny storks upside down on his cheek. He drops it into the ice bucket, and strikes a match, and holds it to the end that's sticking out.
+orhan: They burn so well, these old ones. (He's watching it.) Tidy.
+? He gives you a fig. In one ribbon.
+* "So now you'll leave them in peace." [reputation+2]
+    orhan: Who? (He's thinking about it, honestly.) Ah. Yes. Why not? They've got nothing any more.
+* Look at the map. There's a third cross on it. [leverage+3]
+    It's Feride's roof. "I'd always wondered about that flickering," he says. "Now I know what's showing."
+* Throw the fig in the Golden Horn. [thrill+4]
+    He doesn't even take offence. He peels himself another one.
+On Friday there's a notice on Feride's door, with a stamp on it. The sheet's been hung out to dry somewhere, it's only a sheet. In the third row people are sitting on a bare roof in the dark, from habit, and they're looking at the place where it used to be.
+You've got a letter in your bag with papers in it. The *Nilüfer* belongs to you, although you only tied two. *For services beyond the bet*, it says. *Beautifully drawn.*
+!end well_drawn
+
+:: x_forty
+!bg rooftop
+!heart off
+!show sultana smile, cihan shocked
+*What did she do? Did she wipe it off? No, darling. That's what everybody would do.*
+Out she went with her chalk. And she made a cross on *every* door.
+You say it aloud. You say it to the first one who's standing next to you, and he looks at you, and you can see it going on in his face like a lamp in a window. "Red," he says. "It doesn't matter what. *Anything* red."
+And now you see what it is, that chain. The first one doesn't know the third one, but he knows the second. It took five months to build it so that nobody could run along it. It takes four minutes to send something down it: a knock on a wall, a whistle, a basket with a note, a white pigeon with a blue ring.
+? It's ten past five. There are nine thousand roofs. You've got one scarf left.
+* Tie it on the nearest one. Then take the next roof, and the next. [thrill+8, reputation+6]
+    You use your belt. You use the lining of a jacket. Someone holds out a pepper to you, on a string.
+* Run to Madam Sultana's tower, and see it from above. [leverage+6, thrill+5]
+    She's got the window wide open. She's standing there in her dancing shoes, with a curtain in her arms, it's crimson, it's from the old opera. "I've been waiting for *thirty years* for a reason," she says.
+* Wake the third row. All of them. "HAVE YOU GOT ANYTHING RED?" [thrill+7, exposure+6]
+    One's got a waistcoat. One's got a tablecloth. One's got a wedding sash, and asks for a minute, and comes back with his wife.
+There are tablecloths first, and pillowcases. There's a football flag, a dressing gown, a flamenco skirt that nobody'll explain. There are three hundred peppers on strings. Forty crates have got forty red rags on them, and an extremely cross man's standing there and saying that this is the stupidest thing he's ever done, and tying on a forty-first.
+And then the sun comes up, behind Asia, and it hits the hill.
+It's burning. There isn't any other word for it. The entire hill's burning, from the water to the walls, red on red on red, it's flapping and cracking and shining, and not one tile's getting hot.
+On the Golden Horn there's a small boat. There's a man standing in it, with a map in one hand and a pencil in the other. He puts the pencil to the paper. He takes it away again. He looks up. You see him look for a line.
+~ orhan
+> Good morning. You only asked for five.
+> I've done four hundred and twelve. I got warm.
+{~He sits down.|He takes off his glasses, and wipes them, and puts them on again. It doesn't help.} The four men come back down the stairs, one after another. Every one of them's got something red in his buttonhole and can't explain how it got there.
+!show cihan smile
+? He's standing next to you on the ridge, with his hair in his face, and he's counting, half aloud, and he's hopelessly lost count.
+* "So who sent me?" [thrill+8, c+2]
+    cihan: Nobody. (He's laughing. He can do it, then.) Nobody *sends* you. I've got it now.
+* "The boat's mine. Who'd like a lift?" [thrill+6, leverage+5]
+    Forty pigeons would, it turns out. And a man who's sworn that he can't swim.
+* "Where's the one from the last roof?" [reputation+8]
+    You find him two roofs along. There's a woman in a leather jacket hitting him with a hat, and crying, and there's rice everywhere. There are raisins in it. He's eating them. He's eating every single one.
+"And the thieves?" you ask Madam Sultana, much later on, when there's tea. "How does it go on, with the thieves?"
+"Oh, that," she says. She's put her feet up. The shoes are still done up. "They went home, {name}. What else could they do? They'd only got one piece of chalk."
+!end forty

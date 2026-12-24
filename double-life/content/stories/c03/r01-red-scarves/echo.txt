@@ -1,0 +1,62 @@
+:: hook
+There's a red silk scarf tied to the handle of your door. It wasn't there this morning. It's been done up in a bow, by somebody with patience, and when you undo it there's a fig inside, peeled, in one long ribbon.
+
+And there's a card. *Karaköy, the terrace, ten o'clock. I've been told that you never get cold. I'm prepared to bet against it.* It isn't signed. The paper's thick, and there's a smell on it. You've got to hold it right up to your nose before you've got it. It's smoke. It isn't from cigarettes.
+
+Below, on the water, a lamp goes out. It goes on again.
+
+? It's twenty to ten. There are ferries.
+* Tie the scarf round your waist, and go. [thrill+5]
+    It's a bit too long. It looks as if it had been measured for five.
+* Eat the fig first. [thrill+3, reputation+2]
+    It's perfect. That's what's worrying about it.
+* Look at the windows opposite. Who's watching which way you go? [leverage+5]
+    There isn't anyone. There's just a white pigeon on the cornice, with a ring on its foot, and it looks away at once.
+
+:: echo_zekeriya {if end=forty or end=night_shift or end=ferry or end=last_reel or end=sixth_roof or end=her_boat}
+~ birdman
+< THE WHITE ONE HAS LAID AN EGG
+< I HAVE CALLED IT AFTER YOU BECAUSE IT IS IN THE WRONG PLACE
+* > Congratulations. Where? [thrill+3]
+    < IN MY SHOE
+* > You've found the space bar, I see. [reputation+3]
+    < MADAM SULTANA SHOWED ME. NOW I CANNOT FIND THE OTHER THING THE SMALL LETTERS
+* > Is anybody walking behind me at the moment? [leverage+5]
+    < NOT ME. MY KNEE
+    < WAIT I WILL ASK SOMEONE
+
+:: echo_cihan {if end=night_shift or end=forty or end=ferry or end=her_boat or end=last_reel}
+~ cihan
+< 9,114
+< i counted again because of you. there's a new chimney on the coppersmith's. it was a man. he was looking for the toilet
+* > {end=night_shift ? And who's counting me tonight? | Is there still somebody sitting on my ridge?} [thrill+6]
+    < {end=night_shift ? me. in absence. i always put you in after the bathhouse | the white one. she's keeping it warm}
+* > What does one do, if somebody's sent me something with no name on it? [leverage+4]
+    < you ask who sent it
+    < and if they say nobody, you look at their shoes
+* > Do you smell of tar today? [thrill+5]
+    < i washed
+    < i'm sorry
+
+:: echo_orhan {if end=well_drawn or end=her_boat}
+~ orhan
+< {end=well_drawn ? I hear that she's got a scratch on the port side. One notices such things from the shore. | Does she still pull a little to the left? I never had it seen to. I rather liked it.}
+< {end=well_drawn ? I've got another map here. It's a different city. You'd only need to go for walks. | I've started to say good evening. It takes them a very long time to answer. I'm at the stage of nodding.}
+* > {end=well_drawn ? No. | Try taking your hat off.} [reputation+5]
+    < {end=well_drawn ? You said that so prettily the first time as well. | I'd have to buy one.}
+* > What do you want? [leverage+4]
+    < To know whether you ever do get cold.
+* > {end=well_drawn ? What would I be drawing? | You owe me a teaspoon. There are only eleven.} [thrill+4]
+    < {end=well_drawn ? A line. It's always only a line. | It's in my jacket. You're still wearing that, I think.}
+
+:: echo_sultana
+~ sultana
+< Darling, I've had one of these little telephones put next to the telescope. I can see you and scold you now at the same time.
+< {end=sixth_roof ? You've hung your curtains crooked. | You've gone out of my picture. It's very dull. Somebody's hanging out trousers.}
+* > What was it that you couldn't see this time? [thrill+4]
+    < Whether you're happy. It's not to be seen from behind.
+* > I need another story. A short one. I'm in a hurry. [leverage+4, reputation+3]
+    < Once upon a time there was a girl who was in a hurry. That's how it ends, too.
+    < Look behind the door, darling. It's always behind the door.
+* > Who does up your shoes? [reputation+5]
+    < I sleep in them. I'm not going to ask *twice*.
