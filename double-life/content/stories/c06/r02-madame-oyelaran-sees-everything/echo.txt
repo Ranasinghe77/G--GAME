@@ -1,0 +1,58 @@
+:: hook
+There's a window on the fourth floor, and it's yours. You've got the key since this morning. You've got two boxes and a geranium.
+
+You open the shutters. It's nine in the evening, the stones are still warm. The street's so narrow that you could shake hands across it. There's washing, there's a smell of garlic, there are people everywhere, leaning on their sills.
+
+They're all looking at the window opposite. It's lit. There's an old lady sitting in it, in green sequins, drinking coffee.
+
+She isn't looking at any of them. She's looking at you.
+
+She lifts her cup, two centimetres.
+
+? You've got dust in your hair and an old shirt on, and suddenly thirty-one heads are turning round to see what she's looking at.
+* Lift something back. The geranium's all you've got. [thrill+6]
+    There's a murmur. The old lady writes something down.
+* Close the shutters. Leave a gap. [reputation+4]
+    She looks at the gap, and smiles, and puts up one finger. *One.*
+* Look past her, into the room. [leverage+5]
+    There's a tape measure lying on the table. It's been rolled out as far as thirty-eight.
+
+:: echo_folake {if end=confetti or end=flat or end=shutters or end=only or end=mayor}
+~ folake
+< Madame Oyelaran. I have been looking out of the window. There is a new one, {name}, and this one is NOT an amateur
+* > Where is he? [leverage+7]
+    < That is what I find so impressive
+* > Should I shut the shutters? [reputation+5]
+    < You can. He's on the inside of the reflection. I only see him in your copper saucepan
+* > What does he want? [thrill+7]
+    < He is not looking at your window. He is looking at what you look at
+
+:: echo_kehinde {if end=flat or end=shutters or end=confetti or end=only}
+~ kehinde
+< Inspector Oyelaran, lost property. I mean Kehinde. Somebody handed something in for you
+* > What is it? [leverage+6]
+    < A notebook. It's number twelve. I only ever wrote eleven
+* > What's in it? [thrill+7]
+    < Everything that you did today. It's dated tomorrow
+* > Who handed it in? [leverage+5, reputation+3]
+    < I looked right at him. I always look right at them. He said "you're getting better at that"
+
+:: echo_lucienne {if end=lamp or end=ferry or end=nobodyx or end=only}
+~ lucienne
+< Lucienne here. I've written reports on people for forty years. I got one today. On me. In my own handwriting
+* > What does it say? [leverage+7]
+    < That I ought to tell the one with the plant to lock her window. It's good. It's better than mine
+* > Are you scared? [reputation+5]
+    < My dear, I'm FLATTERED. And yes
+* > Did you write it yourself? [thrill+6]
+    < I've checked. The ink is still wet
+
+:: echo_bastien {if end=nobodyx or end=ferry or end=lamp or end=mayor}
+~ bastien
+< You won't remember me. There's somebody better than me in this town. I sat next to him on a bench for an hour. I only noticed when he got up
+* > What did he look like? [leverage+7]
+    < I'd like to say like nobody. But he looked like somebody. I know the face. I can't think where from
+* > What did he say? [thrill+6]
+    < He asked me how you take your coffee. I didn't know. He did
+* > Why are you warning me? [reputation+6]
+    < You asked me my name once. Or you nearly did
