@@ -1,0 +1,69 @@
+:: hook
+It's pale green, and it has been following you for three towns. They've crossed out one address after another, very neatly, with a ruler. When you turn it over, a key falls out, and it isn't one of yours, and a photograph. It's you. You're in a red gown, laughing, in the booth at some station. You've got no memory of any photograph with a price tag in it.
+
+There's a slip of paper. It's typed. *Dear Miss, You will find that you have a flat in Rome until Sunday, and a tortoise. Kindly be there on Monday at eight. You are going to be blackmailed. We apologise for any inconvenience. Kind regards.*
+
+By eight o'clock on Monday it's thirty-four degrees. There's a rustling under the door. Down in the street somebody's kicking something, and saying please to it.
+
+? There's a bowl of peaches on the window sill. You go and have a look.
+* Take a peach. One ought to have something in one's hand. [thrill+3]
+    You lean out. Those are very good curls.
+* Read the letter first, slowly, down to the *kind regards*. [leverage+3]
+    You've been threatened before. You've never been *thanked* for it.
+* Ask the tortoise what he thinks. [reputation+2]
+    He draws in his head. He's seen this before.
+
+:: echo_oreste {if end=long_engagement or end=kind_regards or end=paid_in_full or end=the_window or end=clean_hands or end=cream}
+~ oreste
+< Dear Miss,
+< With reference to a customer at my table this morning.
+< He wanted a letter written to a woman whose name he didn't know. He described the way you laugh before you've got to the end of the joke.
+* > What did he want it to say? [leverage+4]
+    < "I know which one is the real one."
+    < I made it "we have reason to believe". It sounded friendlier.
+* > And did you write it? [reputation+3]
+    < I spelled everything wrong. On purpose. It was the hardest thing that I have ever done.
+* > You've noticed how I laugh? [thrill+4]
+    < Personal remarks are not envisaged.
+    < Yes.
+
+:: echo_ersilia {if end=clean_hands or end=pink or end=thursdays or end=paid_in_full or end=the_window}
+~ ersilia
+< Somebody has handed in a coat of yours. I never forget a hem.
+< It isn't a coat you've ever worn in Rome. There's something in the pocket.
+* > What does it cost? [leverage+4]
+    < {end=paid_in_full ? One euro. You know my prices. | For you, my dear, only an answer. Who is it that you're running from?}
+* > Don't read it. [reputation+4]
+    < I've ironed it. One can't help seeing.
+    < There are two names on it. Both of them are yours.
+* > Burn it, Donna Ersilia. [thrill+3]
+    < One doesn't burn. One washes at sixty degrees.
+    < It's gone. But whoever sent it will know now that somebody has washed it.
+
+:: echo_lemons {if end=cream or end=thursdays or end=the_window}
+~ lemons
+< settimia: she's READ it. two ticks
+< ruggero: Carissima, something came for you. It was addressed to the banner.
+< nazzareno: It's a dare. I dusted it for fingerprints but that was flour
+* > What sort of dare? [thrill+5]
+    < nazzareno: "One night without your name."
+    < settimia: we'd ALL do it with you. we've got the outfits
+* > Whose handwriting? [leverage+4]
+    < ruggero: That's what's so odd. We passed it round the table. Everybody thought that it was his own.
+* > Is there cake? [reputation+3]
+    < settimia: there's ALWAYS cake
+    < settimia: come home some time. bring something sweet
+
+:: echo_assunta
+~ assunta
+< {name}! IT'S ASSUNTA! HOW DO YOU MAKE THE LETTERS SMALL
+< THERE WAS A MAN HERE. ASKED IF I KNEW YOU. GOOD SHOES. I PUT A PLATE IN FRONT OF HIM AND HE SAID HE'D ALREADY EATEN
+< NOBODY WHO'S HONEST HAS ALREADY EATEN
+* > What did you tell him? [leverage+4]
+    < THAT YOU'VE GOT THE NERVES FOR TWO. AND THEN I STEAMED OPEN HIS BAG
+    < THERE'S A TICKET IN IT WITH THE NAME OF YOUR NEXT TOWN. I TOOK OFF A NOUGHT
+* > Did you like him? [thrill+3]
+    < CURLS! BUT HE DIDN'T WIPE HIS FEET
+* > Go to bed, Assunta. [reputation+3]
+    < THAT'S WHAT *I* SAY
+    < GO TO BED PAINTER

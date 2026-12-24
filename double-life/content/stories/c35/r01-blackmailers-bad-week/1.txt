@@ -1,0 +1,149 @@
+== 1 | Monday: Canary | windows | oreste worried
+
+:: start
+The blackmailer can't get his scooter to start.
+
+You're watching him from the second floor, with his letter in one hand and a peach in the other. He has kicked it four times. Now he's talking to it. He's wearing a helmet and dark glasses, for secrecy, and he has hung a towel over the crate at the back, also for secrecy, and the towel keeps sliding off.
+
+WE COLLECT, says the crate. WE DELIVER.
+
+!clue crate
+
+The letter came under your door at eight. It's typed. Only the sum has been stuck on afterwards, in little gummed figures, the sort you have to lick.
+
+*Dear Miss,*
+
+*We are in possession of four photographs which show you in a red gown. The gown costs twelve thousand euros. You did not buy it. Kindly let us have the sum of 5 000 euros by Friday, or the House of Mezzaluna will receive the photographs, with a covering letter.*
+
+*Kind regards, The Undersigned.*
+
+After the last nought there's a shiny empty place, about the size of one more. And the paper's gone wavy, as if somebody had been crying over it, or cooking.
+
+!clue nought
+
+It's Monday. It's thirty-four degrees. It's the second week of August, and Rome has gone to the sea. The whole street has got its shutters down, with a little sign on each, CLOSED FOR HOLIDAYS, and the last baker left on Saturday with his canary in the passenger seat.
+
+You've got a friend's flat until Sunday. You've got a fan with two speeds. You've got a tortoise called Fulmine, which means lightning, and he needs one leaf of lettuce in the morning. You have, in short, nothing better to do.
+
+? Kick number five. He takes off the helmet, to hear the engine better. Those are very good curls, for a criminal.
+* "Try the choke!" [thrill+5, helped]
+    "Thank you!" he shouts, and tries the choke, and it coughs, and he's delighted, and then he looks up. He sees the letter. He sees the peach. You wave with both.
+    You had no idea that a man could push a scooter so fast.
+* Finish the peach, take aim, and drop the stone. [leverage+4, thrill+3, peach]
+    *Tock.* Right in the middle of the helmet, which he has just put back on. He looks at the sky. He crosses himself. It doesn't occur to him to look at the second floor. He sets off on foot, pushing, and with his head down.
+* Say nothing, and write his number plate on the tortoise. [leverage+6, plate]
+    In pencil. It comes off. By the time you've got to the last figure he has given up, and he's pushing the thing down the middle of the road. He stops at the red light. There hasn't been a car since Thursday.
+
+-> m1_gown
+
+:: m1_gown
+!bg atelier
+!hide
+You'd better admit it, if only to the tortoise. You did do it.
+
+It was last Tuesday night. You were walking home past the House of Mezzaluna, which has had the same thing in its window every summer since 1961, one mannequin and one red gown. The back door was open, because of the heat. There was a key in it, and nobody with the key. And down by the river they were dancing.
+
+You only *borrowed* it! For one night! You undressed a mannequin, and apologised to her, and lent her your own dress so that she'd be decent. And then you danced on a barge till half past three with the price tag tucked down your back.
+
+There was a photo booth at the station. Four pictures, two euros. That sort of thing doesn't happen to one every day, so you felt that there ought to be some proof. On the last of them you can see the price tag. It has come out, and it's hanging over your shoulder and practically waving.
+
+And then came the bit that nobody knows about.
+
+It was ten to five. You'd just climbed back into the window with a mannequin under your arm, when a police car came round the corner and stopped, right in front. Two officers got out. They leaned on the bonnet, and unwrapped their breakfast.
+
+So you stood still. One hand on your hip, chin up, looking out over their heads. For seven minutes. They had two pastries each and they looked at you the entire time, and the younger one said it was uncanny, how alive they make them now.
+
+? You've been thinking about it all week, in front of the fan. What was the best part?
+* The dancing. A gown like that does half of it by itself. [thrill+6, best=dance]
+    It went on turning after you'd stopped. For a whole second, all that red, going round you by itself, as if it had an appointment.
+* Those seven minutes in the window. [exposure+6, thrill+4, best=window]
+    Nobody has ever looked at you for so long with so little idea. A drop of sweat ran down your back, all the way, and you didn't move. You could have stood there until September.
+* That you took it back. Practically clean! [reputation+6, best=honest]
+    There was a spot of red wine on it, but it's a red gown, and you'd dabbed it with salt. You even said thank you. If anybody in this affair has got manners, it's you.
+
+So you took it back. What you didn't take was the strip of photographs, which was in the pocket. (It has a pocket. *That's* what costs twelve thousand.)
+
+And you'd locked up behind you, out of politeness, and then you were standing in the street and you had a key.
+
+? It's been in the fruit bowl ever since, among the peaches.
+* Put it on a ribbon round your neck. [key, leverage+4]
+    It's cold for about a second. After that it's as warm as you are.
+* Hide it under the tortoise. [key, hid_key, leverage+3]
+    Nobody is ever going to say, let's look under Lightning.
+* Post it back through their letter box, with a thank-you card. [reputation+6]
+    It makes a very honest noise, going down. You're a little sorry, all the way home.
+
+-> m1_scooter
+
+:: m1_scooter
+!bg courtyard
+It isn't hard to follow a man who's pushing a scooter. You do it in slippers.
+
+He goes down through Testaccio, past the closed market, in at an archway. You wait behind the only parked car in the whole district. He leans the thing against a wall, under the washing. He pats it. Then he goes up a staircase with the tread of somebody who's expected for lunch.
+
+It's a white scooter, spotless. You've never seen such a clean one in your life.
+
+And next to it there's a ladder, and under the ladder there's a painter's bucket, with a note from the painter. BACK IN SEPTEMBER. The colour's on the lid. *Canary.*
+
+You look at the scooter. You look at the bucket. You really haven't got anything better to do.
+
+First you scratch at it with your fingernail, because a good painter wants to know what she's painting on. And that's odd. Under the white there's pink. Under the pink there's green. {run>=2 ? And under the green, you could swear to it, there's a hint of yellow. | And right down at the bottom, under the green, it's white again.}
+
+!clue layers
+
+Somebody has been here before you. Somebody pink.
+
+? Well, tradition's tradition. How yellow?
+* All of it. Seat, spokes, mirrors, horn. [thrill+8, paint=all]
+    You don't stop until there isn't anything left that you could stop at. In the sun it's so bright that a pigeon turns round in mid-flight.
+* All of it, and then white spots with your thumb. [thrill+6, exposure+3, paint=spots]
+    It looks like something you'd win at a fair. You step back. You step forward again and give it eyelashes, over the headlamp.
+* Properly. Two coats, nothing on the tyres, and polish the chrome. [reputation+5, leverage+3, paint=neat]
+    If a thing's worth doing. You even do the inside of the mudguards, where nobody will ever look. He'll look. You've got a feeling about him.
+
+When you've finished, you write on the mudguard with one finger, so that there'll be no misunderstanding. *Kind regards.*
+
+Somewhere above you a shutter goes *clack*.
+
+You look up. Forty windows, all shut. On the fourth floor there's a geranium, and it's still wobbling.
+
+-> m1_reply
+
+:: m1_reply
+!bg apartment
+It takes him until ten past one.
+
+~ undersigned
+!buzz
+< Dear Miss,
+< With reference to the scooter.
+< This was not necessary.
+< The sum remains 5 000. The scooter is a separate matter and will be dealt with in a separate letter.
+< Kind regards, The Undersigned
+< P.S. Is it washable
+
+? He hasn't even given it a question mark. He's too sad for one.
+* > Dear Undersigned, it is not. Kind regards. [thrill+4]
+    < Noted
+    < It was white
+* > It suits you. You've got the curls for yellow. [thrill+6, flirted]
+    Three dots come. They go. They come again. You eat a whole peach in the time.
+    < Dear Miss, personal remarks are not envisaged
+    < Thank you
+* > What sort of notes would you like the five thousand in? [leverage+6, businesslike]
+    < Used ones please
+    < Would fifties be all right? I mean. Fifties are to be preferred.
+
+You put your feet up on the fruit bowl. He says *please*. He says *thank you*. You've met waiters who were more threatening. There's something wrong with this blackmailer, and you've got six days to find out what it is.
+
+And then it comes in at the window. It comes from three streets away, over all the shut shutters of the district, and you've known fire engines with less behind it.
+
+"ORESTE! WHY IS THE SCOOTER YELLOW?"
+
+You take your feet down.
+
+He's got a name. He's got a name, and he's got a *mother*. She's on the fourth floor, she has a geranium. And tomorrow's only Tuesday.
+
+*Monday, final score. You, one. The Undersigned, nil.*
+
+-> t2_mamma
