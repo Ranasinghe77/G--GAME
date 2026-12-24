@@ -1,0 +1,70 @@
+:: hook
+There's a man lying under the piano in the bar.
+
+You only see his legs. There's a tuning fork next to his knee, and a glass of water, and he's hitting one single key, over and over, with a hand that's found its way up from below.
+
+"You've been sitting there for ten minutes," he says from underneath, "and you haven't ordered anything. You've crossed your legs four times. You're waiting for somebody, and he isn't coming."
+
+You look round. There's nobody else there.
+
+"I'm sorry," says he. "It's a bad habit. I can't look away, you see. I haven't got anything to do it with." He's come out. He's got dust on his forehead, and his eyes are shut. "There's a concert on Thursday," says Klemens Wierzba, "up at the Szembeks'. You ought to come. They've got a gown there that nobody's allowed to touch."
+
+? He's put a card on the bar. It's lying a little too far to the left.
+* "And why should that interest *me*?" [leverage+5]
+    "Because you've just stopped swinging your foot," says he.
+* Take the card without a sound. [thrill+5]
+    "You've got it," he says after a moment, and he's smiling. "Your bracelet."
+* "Will you be there, too?" [reputation+4]
+    "In the dark," says Klemens. "I'm always there. People forget it."
+
+:: echo_klemens {if end=middlec or end=white or end=silence or end=bar32}
+~ klemens
+< I'm dictating this. There's a man who comes to every house where I tune. He says nothing. He's got a watch that ticks at 5 per second
+< I heard it on Monday in your stairwell
+* > Which floor? [leverage+7]
+    < Between yours and the one above
+    < He was standing on the outside edges of his feet. People do that who don't want to be heard by ME
+* > What does he sound like? [thrill+4, leverage+3]
+    < Like somebody who's counting
+* > Hum something when you hear him next time. [thrill+6]
+    < I did. He hummed the end of it
+    < Nobody knows the end of it
+
+:: echo_ludmila {if end=silence or end=nightline or end=listener or end=confession}
+~ ludmila
+< This is Ludmiła Szembek. I have been offered a photograph of you, my dear. A new one.
+< You are asleep in it. I did not care for the angle.
+* > Who offered it? [leverage+7]
+    < A voice. Very well brought up. He asked if I still collect things that don't belong to me
+* > What did you do? [reputation+5]
+    < I made him say it again. More slowly. With my napkin on
+    < He hung up. They can't bear it, can they
+* > I sleep beautifully, I'm told. [thrill+6]
+    < You had your mouth open.
+    < I thought that somebody ought to tell you
+
+:: echo_halszka {if end=barefoot or end=nightline or end=white or end=middlec or end=confession}
+~ halszka
+< I found one more folder. It isn't his. It's got the same kind of pictures but better
+< They're all of you. The first one's from before the wine
+* > Before? How long before? [leverage+7]
+    < You've got a summer dress on
+* > Burn it. [thrill+5]
+    < I did. All except the envelope
+    < There's an address on it and it's yours. SENDER, not recipient
+* > Are you all right, Halszka? [reputation+6]
+    < I wear blue now
+    < Nobody ever sees me coming
+
+:: echo_guests {if end=silence or end=listener or end=barefoot or end=bar32}
+~ guests
+< Dear lady, this is the bass voice. We're forty, and we've been talking
+< On Thursday there were forty-ONE napkins in the basket
+* > Whose was the extra one? [leverage+7]
+    < It was tied at the back with a sailor's knot. None of us can do that
+* > Did he take off his shoes? [thrill+5, leverage+2]
+    < No
+    < We all heard it. Nobody liked to say anything
+* > Listen to him next time. All of you. [reputation+5, thrill+2]
+    < With PLEASURE
+    < The general is oiling his chair
