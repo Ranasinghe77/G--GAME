@@ -1,0 +1,58 @@
+:: hook
+You've trodden on somebody's foot.
+
+It's the number fourteen, it's packed, it's going round a bend. "Sorry," you say, and look up.
+
+He's in his thirties, he's got a brush behind each ear. He doesn't say *never mind*. He doesn't say anything. He's staring at you, and all the blood's gone out of his face, as if you'd got up out of a grave in a summer dress.
+
+You feel yourself going red. The strap's slipped, both your hands are full, there are fifty people in this tram, and because he's staring they've all begun to stare. It comes from below. You can't do a thing about it.
+
+"*Don't*," says the man. He's hoarse. "Don't stop. I mean. Excuse me. Would you *sit* for me?"
+
+? The tram's gone quiet. An old lady's put down her newspaper, so as to be able to hear better.
+* "I'd be glad to. There's never a seat." [thrill+5]
+    Someone laughs. He doesn't. He's looking at your collarbone like someone who's found his house again.
+* "Do you say that to everybody who treads on you?" [reputation+5]
+    "Nobody's ever trodden on me before," says he. "Not like *that*."
+* Look at his fingers. There's something red under the nails. [leverage+6]
+    It's very old, that red. He's put his hand in his pocket.
+
+:: echo_neri {if end=wet or end=unveil or end=grating or end=solvent}
+~ neri
+< It's Neri. I've been to see a private collection. Somebody's got a room full of you. They aren't mine
+* > Whose are they? [leverage+7]
+    < He does them himself. They're bad. But he's got one thing that I never got. How you look when you think there's nobody there
+* > How many? [thrill+7]
+    < One a day. They're dated. Today's was still wet
+* > Did you say anything to him? [reputation+5]
+    < I told him the left shoulder's a bit too high. He said "Not when she's reading"
+
+:: echo_ottavia {if end=ottavia or end=unveil or end=laugh or end=owner}
+~ ottavia
+< Salviati. I've been asked for an opinion. A portrait of you, unsigned. I have been wrong only once, on purpose
+* > Is it genuine? [leverage+7]
+    < Everything about it's right. The skin, the light, the kitchen behind you. There's just one thing. You're wearing something that you haven't bought yet
+* > Who brought it to you? [thrill+6]
+    < A very quiet man. He wanted to know if one could see from it that he loves you
+* > And? What did you say? [reputation+6]
+    < I said that one can see that he's got a ladder
+
+:: echo_tessa {if end=laugh or end=ottavia or end=solvent or end=crackle}
+~ tessa
+< Tessa here. I've X-rayed your passport photo. Don't ask, I had a slow night
+* > And what's underneath? [thrill+6]
+    < There's somebody standing behind you. In the booth. One can only see the hand
+* > What's the hand doing? [leverage+7]
+    < It's holding the curtain shut. So that nobody could look in
+* > Throw it away. [reputation+5]
+    < I've scraped it off. He's in the next one as well
+
+:: echo_lapo {if end=owner or end=crackle or end=grating or end=wet}
+~ lapo
+< Torrigiani, umbrellas. My dear, I had a customer. He'd like to buy your blush
+* > It's not for sale. [reputation+6]
+    < I said that. He said that he didn't want to HAVE it. He only wants to be the cause of it
+* > What did he offer? [leverage+7]
+    < Everything he's got. He'd written it down. It was one line. It was your address
+* > What sort of umbrella did he take? [thrill+6]
+    < None. It started to rain and he just stood there. He was looking up at your window as if it was June
