@@ -1,0 +1,68 @@
+:: hook
+There's a phone ringing on the tram, and it isn't yours.
+
+It's lying on the seat next to you, face down, in a silver case with a cat on it. There's nobody else in the carriage. It rings four times, and stops. It rings again. The driver's looking at you in her mirror. She lifts one shoulder.
+
+You turn it over. *MYSELF*, it says on the display.
+
+You really oughtn't to.
+
+"Good evening," says a voice, before you've said a word. It's a man's voice, deep and dry, and you'd swear that you've known it all your life. "Please don't hang up. I've been reading. I'm afraid there's something in it about *you*."
+
+? The next stop's yours.
+* "Read it to me." [thrill+5, leverage+3]
+    There's a rustle. "I'd rather you sat down," he says.
+* "Who's *myself*?" [leverage+5]
+    "That's what I'd hoped you'd tell me," says the voice.
+* Stay on. [thrill+4, reputation+3]
+    The doors shut. The driver nods. She seems to have expected that.
+
+:: echo_witold {if end=read_to_me or end=film_at_four or end=dumplings or end=last_dialled or end=tidy}
+~ witold
+< Good evening. It's me. I mean it's really me, nobody has written this
+< I had to begin four times
+* > What did the first three say? [reputation+4]
+    < One was about the weather
+    < One was about you. I've kept that
+* > I need a voice. Somebody has to believe that you're a bank. [leverage+6, thrill+3]
+    < Which bank
+    < I'm rather good as a bank. People apologise to me
+* > Do up your coat, Witold. [thrill+5]
+    < I'm indoors
+    < I've done it up all the same
+
+:: echo_kazik {if end=third_number or end=finders_keepers}
+~ kazik
+< {end=third_number ? You don't have to answer. It's a new number | You've left your watch at my place}
+< {end=third_number ? I've got your key. It's on a hook. I look at it | No. That was me. Sorry. I'll bring it over}
+* > {end=third_number ? What did you get for me? | Which one? I had three.} [leverage+5]
+    < {end=third_number ? Less than you'd think | All of them. It's Tuesday, I get nervous on Tuesdays}
+* > How do I get something out of a man's pocket without his noticing? [leverage+6, thrill+4]
+    < Don't take it. Give him something else to hold
+    < You used to be very good at that
+* > Thirty-eight and a half. [thrill+4, reputation+2]
+    < On the left
+
+:: echo_bogna {if end=dumplings or end=third_number or end=film_at_four or end=finders_keepers or end=last_dialled}
+~ bogna
+< theres someone here asking about you. he orders without looking at the menu. i dont like people like that
+* > What does he look like? [leverage+6]
+    < like someone who has ironed his jeans
+    < i gave him the ones with too much pepper
+* > Is he sitting under the television? [thrill+4, reputation+2]
+    < stool 5
+    < do you want me to press the button
+* > Keep a plate warm for me. [reputation+4]
+    < its been warm since midnight. eat first then panic
+
+:: echo_irmina {if end=tidy or end=dumplings or end=read_to_me or end=finders_keepers}
+~ irmina
+< Somebody has asked me to tidy up after you. I have declined
+< I thought you would like to know that there is something to tidy
+* > Who asked? [leverage+7]
+    < I used to make a point of not knowing that
+    < He wears two watches
+* > What would you do in my place? [leverage+4, reputation+3]
+    < Look up. I always tell people that now. Nobody ever does
+* > Have you learnt to eat with your fingers? [thrill+4]
+    < On Sundays. I still fold the napkin
