@@ -1,0 +1,408 @@
+== 3 | Row M, Seat 14 | cinema | itzel worried
+
+:: b3_row @booth
+*Row M. Eleven at night, with cake.*
+
+The stage door is on the latch. You walk into somebody on her way out, and the two of you jump like burglars.
+
+itzel (shocked): Oh, it's you. He's in the darkroom. I'm off. I was never here.
+
+{covered_itzel ? She stops with her hand on the bar of the door. "That thing you said about your coat," she says. "Why did you do that?" You tell her that she'd looked as if she needed it. You see something come up in her as far as the teeth, and then she shuts them on it, and goes. | She's got her jacket zipped up to the chin on a warm night. She looks as if she'd like to tell you something, and then she takes it out into the street with her.}
+
+You go in by yourself. The one lamp is burning on the stage. You walk down the slope of the aisle, count off the rows with your free hand, turn in at M, and sit down in the fourteenth seat.
+
+It's warm.
+
+The rubber bulb is hanging over the arm, where he always leaves it. There's a smell of cloves and gardenias. On the next seat stands a paper cup, and on its rim there's a mouth, in a red that nobody has sold for forty years.
+
+You put your thumb where somebody's thumb has been. You squeeze. Up on the stage the camera opens its eye, click, and it stays open. You hold on. It goes on looking. As long as you don't let go, it doesn't shut.
+
+So that's how it was. The hand went into the wall, and out here someone was so surprised that she forgot to breathe, and forgot her thumb.
+
+!clue pale
+
+You look up. In the square hole, high in the back wall, a match flares. Nobody lights anything with it. It's being held up politely, to show you the way.
+
+? Somebody has been in the audience all the time.
+* Go up. Hold the cake where it can be seen. [thrill+4, reputation+2]
+    You take it in front of you like a flag of truce. The stairs are behind the gentlemen's cloakroom, iron, and wound as tight as a spring.
+* Stay in your seat and start on the cake. [thrill+5, ate_cake]
+    You've had two forkfuls when a voice comes down from the wall. It's a voice that could fill a bullring, and it's making an effort to whisper.
+    "That, mi vida, is *my* cake."
+* Go up on the stage, into the lamp, and walk for her. [thrill+9, exposure+6, walked_for_her]
+    You do the slow walk, the turn, the look back across the shoulder. You do it for a hole in a wall. When you've finished, somebody up there claps. One pair of hands, unhurried, professional, and it stops one beat before you'd like it to.
+
+-> b3_booth
+
+:: b3_booth @booth
+!bg attic
+!sound door
+There's a key in the door, on the inside. {asked_booth ? So it did move. | Somebody lives here.}
+
+!show cuca smile
+Two old projectors stand there like cattle in the dark. There's a camp bed, a hotplate, a film can full of gardenias. There's a mirror with bulbs round it, four of them working. And in front of the mirror, in a green dressing gown, sits a woman you've seen on every bottle in the city.
+
+She's forty years older than the bottle. She wears it as though she'd had it made.
+
+!set met_cuca
+
+cuca (smile): You took your time. I pressed that thing on Wednesday.
+
+You say the only thing that you can think of. "You're dead."
+
+cuca: I know. It's done wonders for my career.
+
+She blows out the match.
+
+{if kissed_dark}
+cuca (soft): And you blew me a kiss. Forty years, and nobody has blown me a kiss. They were all looking at the label.
+{elif asked_booth}
+cuca: *Pigeons!* He told you that I was pigeons. I nearly threw a shoe.
+{else}
+cuca (soft): You gave me your whole face on Wednesday, right up here, and you didn't know if there was anyone home. I put down my glass for that.
+{/if}
+{asked_37 ? "A member of the audience," you say. "I was quite truthful," says Cuca Montalvo. | "You write like a telegram," you say. "One pays by the word," says Cuca Montalvo.}
+{if frame12=slow}
+cuca: Four minutes for the glove! Very pretty. I did it in three and a half. The rest was the projectionist, he kept stopping it to look.
+{elif frame12=stare}
+cuca: But folding your arms at him. No, no. Never stare them down, let them do the work. You stand there and think about your supper.
+{elif frame12=threw}
+cuca: And you threw it at him! I sat up in bed. They'd never let me throw it. They were afraid that somebody would catch it.
+{else}
+cuca: And you walked right into the lens. I wanted to do that for eleven films. They always said, Cuca, stay on your mark.
+{/if}
+
+? There's nowhere to sit except on a crate marked REEL 4.
+* "You photographed me in my sleep." [reputation+4]
+    cuca: I photographed a robbery. You happened to be in front of it.
+    She looks at you a little longer.
+    cuca (soft): But you're right. One asks. I of all people. I apologise, and I don't do that before midnight as a rule.
+* "Could I have your autograph?" [thrill+4, cuca_soft+1, asked_autograph]
+    It throws her completely. She looks for a pen among the powder and can't find one, and for a moment there's nothing grand about her at all.
+    cuca (soft): What do I write? I'm not certain what I'm called.
+* "What did they take out of the wall?" [leverage+5]
+    cuca (cold): Ah. She's come about the furniture.
+    But she looks pleased. She's been waiting for somebody to come about the furniture.
+* Cut her the bigger half of the cake. [cuca_soft+1]
+    cuca: A professional. At last.
+    She eats like somebody who has lived on a hotplate since January. {ate_cake ? She does remark that two forkfuls are missing. | She doesn't offer you any.}
+
+She turns down three of the four bulbs. She says that she'll show you hers, now that she's seen yours. She hasn't got a single picture to show. She knows them all by heart.
+
+-> b3_roll
+
+:: b3_roll @booth
+!show cuca soft
+*Old roll, frames 1 to 36. September 1985. As told by the sitter.*
+
+cuca: One, me in a coat. Nine, me on a ladder. It's always a ladder, they've no imagination. He was twenty-five. He was going to be a lawyer, and he owned one good shirt, and I let him hold the camera.
+cuca: He was funny, Abelardo. You wouldn't think it.
+
+She's smoking a clove cigarette out of a long holder, and between sentences she lets it go out.
+
+cuca: He'd brought a piece of paper along, for a joke. *I, Refugio Montalvo, give my face to Abelardo Rentería, for one peso.* I signed it with my eyebrow pencil. He paid me the peso. Then around four o'clock I saw him folding it up. Very carefully. He put it inside his shirt.
+cuca (sad): And I thought, oh.
+
+cuca: So I said, give that here, and I held it over the ashtray. I was laughing. He took the picture, thirty-six, he always had good timing. You should have seen how he looked at the ash. He had never once looked at me like that.
+
+He'd gone to fetch the car. She'd opened the back of his camera under her coat, in the dark, and wound the bare film into a tin that had been full of pomade. It had a swallow on the lid. She'd taped it shut and put it in the wall, behind a star, because on some nights you know that you're going to need a thing later.
+
+"And then?" you ask.
+
+cuca (calm): Then it was a quarter past seven, and I'd stopped to buy bread.
+
+She doesn't go on. You've met other people of her age in this city who have a sentence that stops in the same place.
+
+cuca: My building was gone. My name was on the list. A month later he came out with a paper, and it had my signature on it, and I thought, well, let him have her. I was tired. I went to Veracruz and ran a hotel with nine rooms. Nobody looked at me for forty years, and I slept like a stone.
+
+So there never was an emerald.
+
+cuca (angry): An *emerald*! Is that what he tells people? He used to say I hadn't a jewel worth stealing. It's film. Thirty-six pictures that nobody ever developed, and in the last one his precious contract is on fire.
+
+? You have a tequila bottle on your phone with your own face on it.
+* Show her the bottle. [leverage+4, showed_bottle]
+    She holds the phone at arm's length. She looks from the label to you, and you can see her adding up forty years and getting the same figure.
+    cuca (cold): He's still got no imagination.
+* "And why were you sitting down there with your thumb on the bulb?" [leverage+5]
+    cuca (smile): Because I'd sent him a card. THE SWALLOW IS STILL IN ITS STAR. No signature. I knew he'd come and look, and he'd come at night. I sat there for nine nights. I only wanted the one picture, Abelardo Rentería with his arm in my wall.
+    cuca: And who comes? Some creature with a ponytail.
+* "Did you love him?" [cuca_soft+1, thrill+3]
+    cuca: I was twenty-six. I loved the camera. He was standing behind it.
+
+A ponytail, she says. {saw_tape ? You see a roll of black tape with a green thread on it, going into a pocket. | You think of a jacket zipped up to the chin.} You know only one ponytail in this building, and it left by the stage door half an hour ago, in a hurry.
+
+? Down there the lamp's still burning on the empty chair. On Monday there won't be a chair.
+* "Then we'll get it back. Both of us, on Saturday." [thrill+6, leverage+4] -> b4_line
+* "Come outside with me. Now. You're alive, it would all be over in five minutes." [reputation+4, pushed_her]
+    She laughs. She goes on a bit too long. Then you see that she's holding on to the edge of the table.
+    cuca (worried): Out there? Like this? They've had me at twenty-six for forty years, mi vida. I can't go on after *her*.
+    "On Saturday, then," you say. "And not alone."
+    -> b4_line
+* "What would you want, if you could have it?" [cuca_soft+1, asked_wish]
+    cuca (soft): I'd like him to look up and see me. Not her. And then he can go to hell in a taxi.
+    You tell her that this sounds quite feasible.
+    -> b4_line
+* "You sent one card. I'll send five. Same text, same time, everybody." [thrill+8, leverage+8] {if saw_nava and saw_glint and caught_light}
+    You tell her about the name on the form, and the glass in the dark, and the stone that minds the light. She listens to all three with her head on one side.
+    cuca (smile): Sell out the house. Now that's how they did it in my day.
+    -> z_five
+
+== 4 | Too Old for the Part | dressing-room | cuca smile
+
+:: b4_line @booth
+*Friday, noon. They had a photographer of their own.*
+
+WANTED, FOR SATURDAY NIGHT: TWELVE MONTALVOS. OWN SHOES.
+
+It was on the lamp post outside the bakery. The Licenciado is opening his great exhibition, MONTALVO ETERNA, in the old customs house, forty rooms and her face on every wall, and he'd like twelve of her to go round with the trays.
+
+And so on Friday you're standing in a corridor with sixty women in green gloves. It's like being on the inside of a mirror that somebody has dropped. The one behind you has a black coat on, and dark glasses, and is holding on to your belt.
+
+cuca (worried): I haven't stood in a queue since they shot my second film. {walked_for_her ? Do the turn, the way you did it for me on Thursday. Not so good. You'll frighten them. | Don't be too good. You'll frighten them.}
+
+A man with a clipboard claps his hands.
+
+He says walk, and you walk. He says shoulder. He says glove. {frame12=slow ? You start with the little finger, and by the wrist he's leaning on the wall. | You give him what you gave the lamp on Wednesday, with some left over for the corridor.} He writes a twelve on a piece of paper and pins it to you with trembling fingers.
+
+"Next," he says.
+
+!show cuca intense
+She takes off the coat. She walks. It isn't much, it's nine steps, there and back. The whole corridor stops talking. When she looks round over her shoulder and laughs, you feel it behind the knees, and next to you a woman of thirty with a drawn-on beauty spot says something that might be a prayer.
+
+The man looks at his clipboard.
+
+"Thank you, señora," he says. "You haven't got the walk."
+
+? She stands there with her chin up. No one has ever been so tall.
+* "She's my dresser. I don't go on without her." [leverage+5, reputation+3, dresser]
+    He looks at your number, and at the time, and at sixty women.
+    "Black dress, then," he says to her. "And stay out of the light."
+* "Look again," you tell him. "Take your glasses off and look again." [thrill+6, asked_again]
+    He does. For a second you see it get through to him, all of it. Then he shakes his head, like a man who has been too long in the sun.
+    "Remarkable," he says. "But there's the age. You can come as her dresser."
+* Laugh. You can't help it. It gets out before you've seen her face. [thrill+3, laughed]
+    The laugh dies on the way. So you say the next thing that comes into your head, which is that she's with you, she does your hooks, and you can't be held responsible for your hooks without her. He waves you both through.
+
+You find her on the back stairs with the gloves in her lap.
+
+{laughed ? "I'm sorry I laughed," you say. "I'd have laughed too," says Cuca, "it was very well timed." | You sit down on the step below her.}
+
+cuca (sad): He's quite right. *She's* got it, the one on the bottle. I left it with her.
+
+-> b4_kiosk
+
+:: b4_kiosk @booth
+!bg garden
+*Friday, five in the afternoon. The man had put his camera away.*
+
+There's an iron pavilion in the square at Santa María la Ribera, painted like the inside of a jewel box. On Fridays couples dance there to a loudspeaker. There's a man with a cart of ices, and there are the benches, and on the benches is everybody over sixty.
+
+{pushed_her ? Yesterday you told her to come outside, and you saw what it did to her hands. Today you put it differently. | You've thought of something. It isn't kind.}
+
+"From here to the ices," you say. "No glasses and no coat. Just you. The first person who turns round, I buy."
+
+cuca (angry): And if nobody turns round?
+
+"Then you do."
+
+? She looks at forty metres of paving stones the way other people look at the sea in winter.
+* Go first, and show her that it holds. [thrill+8, exposure+6, went_first]
+    You do it with your bare shoulders and your chin up, as you'd do it for a lamp. Two waiters turn round, and a dog. You buy yourself a lime ice and stand there and eat it at her.
+* Walk beside her, half a step behind. [cuca_soft+1, reputation+3, walked_beside]
+    You carry the coat, like staff. You don't look at her, you look at the people, and so you see it coming before she does.
+* "I dare you, Cuca. I double dare you. In Puebla they stopped the film." [thrill+6, dared_her]
+    cuca (cold): In Puebla they were carried out.
+    And that has done it. She's furious. She's off.
+
+She gets as far as the pavilion with her eyes on the ground. Then somebody puts on a danzón, and her back remembers something. You couldn't say what she's doing differently. She's an old woman crossing a square. But the man with the cart stops scooping.
+
+On the third bench a very old gentleman gets to his feet. He takes off his hat. He looks at the hat, and at her, and he plainly has no idea why he's standing.
+
+cuca (soft): Good afternoon.
+
+He's still standing when you've finished your ices.
+
+You buy. She has tamarind and doesn't notice what she's eating.
+
+~ itzel
+!buzz
+< are you at the customs house tomorrow
+< im doing the lights for him
+< i have to tell someone something jajaja its not funny
+
+{covered_itzel ? You don't have to ask her twice. She rings before you've typed it. | You have to ask her three times, and in the end you just write *the glove, Itzel*, and then she rings.}
+
+!call itzel
+itzel (sad): It was me, with my arm in the wall. And I told him that it was you. He's got my brother in his pocket, or his brother's papers, whatever. I gave him the tin an hour ago.
+itzel: And do you know what he says? He says, *Monday, or perhaps after Easter.* He's put it in his breast pocket. He pats it. He's going to stand there tomorrow in front of nine hundred people and pat it.
+
+? Cuca has stopped with the little wooden spoon in her mouth.
+* "Who works the lights tomorrow, Itzel? Only you?" [leverage+7]
+    itzel: Only me.
+    You can hear her understand. It sounds a lot like someone putting down a bag.
+* "You let me be a thief for two days." [reputation+4, itzel_owes]
+    itzel: I know.
+    itzel: Tell me what you want tomorrow and you'll get it. I don't need to know what it is.
+* Hold the phone out to Cuca. "Tell *her*." [thrill+4, itzel_told_cuca]
+    There's a small silence at the other end when that voice says good evening. Then comes a scream, and after that they talk for forty minutes, mostly about lamps.
+
+!hangup
+
+-> b5_twelve
+
+== 5 | Eterna | museum | renteria smile
+
+:: b5_twelve @booth
+*Saturday, ten at night. Nine hundred telephones, and one man with film.*
+
+She's on every wall. Forty rooms of Cuca Montalvo, ten metres high and laughing, twenty-six years old. Under her go twelve women with trays. You've drawn on the beauty spot, and you're number twelve.
+
+By a pillar stands Fermín Arrieta in a borrowed jacket, with one camera and one roll. They've hired him for the evening. When you go by, his eye goes from your gloves to your face, and stays there.
+
+fermin (soft): You're too good for the tray.
+
+The Licenciado is coming down the line, tall and white-haired, with a small bow for each Montalvo. When he gets to you he doesn't bow.
+
+renteria (soft): Number twenty-two.
+
+He's delighted. He gives you his arm. It turns out that each Montalvo has one turn of the floor with him, and he'd like to begin at the end.
+
+renteria: You've come to tell me that you give in.
+
+"I've come to be looked at," you say.
+
+renteria (smile): Yes. She was the same. I've given her forty years of it. What could be kinder?
+
+He's a beautiful dancer. In his breast pocket, where other men have a handkerchief, there's something round.
+
+? His hand's in the middle of your back. The whole room is watching you turn.
+* Take it. On the turn, between one bar and the next. [thrill+10, leverage+9, has_tin]
+    It comes out like a coin out of an ear. It's in your left glove, under the satin, before he has set you back on your feet. {stole=ashtray ? You think of a small tin hat on a shelf. | Think about something you stole, a man once told you.} You've got a much better answer now.
+* Lay your palm on it. "You're ticking, Licenciado." [thrill+6, leverage+4]
+    He puts his own hand over yours, and holds it there. You can feel the swallow through the cloth.
+    renteria (soft): Thirty-six pictures that nobody has ever seen. I've waited for forty years. On Monday they'll be worth more than this house. Except for one of them. One I shall keep.
+* "You could have asked her." [reputation+5, asked_her]
+    renteria: She was dead.
+    "You could have checked."
+    He misses a step. You don't think that has happened since he learned to walk.
+* Tell him that he leads well, and count the exits. [leverage+4]
+    Four. There's one behind the bar and one behind the big screen. One's the way you came in. And then there's the staircase, white marble, the full width of the hall, and halfway up it in the shadow stands a thin figure in a black dress with pins in her mouth.
+
+The band stops. He bows. And you look up at the stairs.
+
+-> b5_stairs
+
+:: b5_stairs @booth
+!show cuca worried
+She was going to come down on the last bar. That was the plan. She's in black, with a mouth full of pins. She's got one hand on the banister and one foot over the next step, and the foot isn't moving. Above her, and right and left of her, she's forty times as large and twenty-six years old, and laughing.
+
+You know that face. You saw it on the back stairs yesterday.
+
+?10 In a moment somebody is going to notice an old woman on the stairs and offer her a chair.
+* Walk. By yourself, right down the middle, and leave room beside you. [thrill+10, exposure+10, led_her]
+    You put down the tray. You do the nine steps, and nine more, and nobody has told you to. You keep to the left. There's a gap next to you as wide as a woman, and you talk to it, and you laugh at what it says. Nine hundred people look at the gap.
+    Up on the stairs a foot comes down.
+* Look for Itzel at her desk, and point. All of it, there. [leverage+6, forced_light]
+    Itzel shoves up every handle she's got. The staircase goes white. It's like seeing someone pushed into the sea, and for one second you think, what have I done? And then she swims.
+* Blow her a kiss. [thrill+6, cuca_soft+1]
+    {kissed_dark ? She knows that one. She's had it before. | Someone ought to have done it on Wednesday.} You see it cross the hall and arrive. Up on the stairs she takes the pins out of her mouth, one after another, and hands them to a waiter.
+* Do nothing. Just look at her, and wait. [reputation+5, waited]
+    It's the hardest thing you've done all week. You don't nod and you don't smile. You just don't look anywhere else. You're an audience of one, and you've paid.
+
+She comes down.
+
+{dresser ? The man with the clipboard told her to stay out of the light. | The man with the clipboard had put her down for hooks.} She has let the black dress stay where it was. Under it is a green one that she's brought from Veracruz in a suitcase.
+
+{walked_beside ? You know from yesterday where to look, and it isn't at her. | You'd meant to watch the room, and you can't.} She doesn't do the walk. The walk does her. The trays come to a stop, and then the talking, and on forty walls a woman who's been dead for forty years goes on laughing at somebody just behind the camera.
+
+A man with a clipboard says, to no one, "There are only supposed to be twelve." {asked_again ? Then he takes his glasses off, and looks again. | }
+
+!show renteria shocked, cuca calm
+renteria: Refugio.
+
+It has been a long time since anyone called her that.
+
+-> b6_open
+
+== 6 | Frame Thirty-Six | ballroom | cuca intense, renteria shocked
+
+:: b6_open @booth
+She holds out her hand, palm up. {has_tin ? You take the tin out of your glove and put it there. He claps his hand to his pocket, much too late. | He looks at the hand. Then he gives her the tin. His arm does it before anyone has consulted him.}
+
+The swallow, the grey tape, the eyebrow pencil. DO NOT OPEN.
+
+cuca (calm): Do you remember the last one, Abelardo?
+renteria (soft): You were laughing.
+cuca: I was laughing because I thought you were going to.
+
+{asked_wish ? *I'd like him to look up and see me,* she told you. He's looking. He's got forty of the other one round him, and he isn't looking at any of them. | He hasn't looked at the walls once since she came down. He had them put up ten metres high.}
+
+{asked_her ? "You could have checked," you say quietly, for the second time tonight. He doesn't hear you. | Somewhere behind you a glass gets put down very carefully.} He has got nine hundred guests and he's forgotten all of them. He comes a step closer. It isn't the voice from the telephone now, there's no brandy in it.
+
+renteria (worried): Listen to me. Nobody has ever seen them. You were never like that before and never again after it, I was there, I know. We'll have them developed. Half for you and half for me. You've got no idea what they're worth.
+
+She turns her head and looks at you. {forced_light ? "You pushed me," she says, by the way. "I'd have done the same." | {waited ? "You waited," she says, by the way. "Nobody ever waits." | }}
+
+cuca: What would you do, {name}? You know something about being looked at.{showed_bottle ? He had your face on that bottle by Thursday. | }
+
+? Forty projectors are humming. One second of any of them would be enough.
+* "They're your pictures. You could open the tin." [thrill+10, reputation+4] -> end_eterna
+* "Thirty-six is proof. Develop that one and hang him with it." [leverage+8]
+    cuca: That's what a lawyer would say.
+    She thinks about it, though. She weighs the tin in her palm, with forty years in it.
+    cuca (smile): But I'm here now, mi vida. What do I need proof for?
+    -> end_eterna
+* "I think you've been looked at enough. Shall I see to the lamps?" [reputation+6, leverage+4]
+    She looks round at herself, wall after wall. You see her shoulders come down by the width of a finger.
+    cuca (soft): Would you?
+    -> end_dead
+* "Dance with him. Make him look. Then go home." [thrill+6]
+    So she dances with him, once round, and he looks. He looks at every single line. He can't lead any more, she has to do it. And when the band has got to the last eight bars she winks at you across his shoulder and glances up at the lamps.
+    -> end_dead
+
+:: end_eterna @booth
+!show cuca smile, renteria shocked
+She works her thumbnail in under the tape.
+
+"No," says the Licenciado. He says it quite softly. "No, Refugio, not here, not in the *light*."
+
+She takes it by the end and pulls. It comes out of the tin with a rustle, a metre and a half of it, grey and curly, and she holds it up over her head in the beams of forty projectors. A strip of nothing. Thirty-six pictures that she had by heart, and now she's the only one who has.
+
+He makes a sound that you wouldn't wish to hear twice.
+
+cuca: And now the other one.
+
+It's in the middle of the hall, in a gold frame, with a cord round it. *I, Refugio Montalvo, give my face.* {led_her ? She doesn't have to ask. You've already stepped over the cord. | You step over the cord.} Nobody stops you. You're one of twelve. You hand it to her, and someone at the front, he'll dine out on it for the rest of his life, gives her a light.
+
+She holds it over an ashtray, and she laughs. It's the same laugh. It's on all the walls, so anyone can compare. {dared_her ? "In Puebla," she says to you out of the corner of it, "they were carried out." | The man with the clipboard is crying into his clipboard.}
+
+Nine hundred telephones go up. And by the pillar a man with one eye has stopped counting. He's got his thumb down, and he leaves it there for four seconds.
+
+It's on every front page on Sunday. THE THIRTEENTH MONTALVO, by F. Arrieta. She has the bus shelters done over by Wednesday, and it's her on them, this year's, in a green dress with a cigarette holder. Underneath it says: I'M NOT FOR SALE. TRY THE BEER.
+
+{asked_autograph ? She has found a pen, too. The first one she signs is for you. She's written it right across frame thirty-seven, *with thanks for the loan of the chair,* and she knew what she was called. | She gives you frame thirty-seven back, the only print of it. *With thanks for the loan of the chair,* it says on the back.}
+!end eterna
+
+:: end_dead @booth
+!show renteria shocked
+!sound click
+Itzel does it with the flat of her hand, every handle at once.
+
+It's darker than you'd have thought possible. Nine hundred people breathe in. All the walls are gone, and with them the bare shoulders and the laugh. There's a rustle beside you, and somebody's fingers close round yours, cool and dry, with rings on. There's a breath of cloves.
+
+"What a relief," says a voice close to your ear.
+
+Then the lights come up.
+
+Twelve Montalvos are standing about in the hall with trays. You can count them, and everybody does. The Licenciado's in the middle of the floor with both hands held out in front of him, as if he were being shown how to hold wool. He asks the guests which way she went. He asks them if they saw her. They say that it was wonderful, really very moving, and how was it done?
+
+Itzel is looking hard at her lamps. {itzel_told_cuca ? There's a trace of old red lipstick on her cheek. | {itzel_owes ? When she's quite sure that nobody's watching, she holds up two fingers. Two days. You're quits. | She's whistling.}}
+
+The tin's gone. On the white marble lies one black dress, with pins in it. In the middle of the hall, behind a cord, his contract was on show in a gold frame. There's still a frame. In the ashtray under it something is warm.
+
+He never opened the exhibition again. They say he goes to the coast a lot. Without the paper he had to take the bottles off the shelves. You see one sometimes in a junk shop, and you turn it to the wall.
+
+{went_first ? In June you get a parcel, a wooden spoon from an ice cart with a bow on it. | In June you get a postcard with a prawn on it.} There's no sender, only a postmark, Veracruz. *Nine rooms. Nobody looks at me. {cuca_soft>=2 ? The cook makes a tres leches. Yours was better. | The prawns are good.} You must come, I'll put you in the one with the window. STOP.*
+
+She has signed it with a name you'd never heard before. You decide that it suits her.
+!end dead_again

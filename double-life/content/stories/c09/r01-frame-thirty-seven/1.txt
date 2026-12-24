@@ -1,0 +1,201 @@
+== 1 | Thirty-Seven of You | photo-studio | fermin calm
+
+:: start
+There are thirty-seven of you on the table, and you only posed for thirty-six.
+
+They lie in strips on the light box, each of you the size of a stamp. You in the coat. You on the ladder. You in the green gloves, which was his assistant's idea, and you laughing, which wasn't anybody's. One long night of looking at a man who looked straight back.
+
+You count them again. It was your roll. You heard every click.
+
+"A hundred pesos a frame," you say. "One roll, thirty-six pictures, nothing twice. Those were your rules."
+
+Fermín Arrieta doesn't lift his head from the magnifying glass. He has one eye and a black patch, and in five hours on Wednesday he never once used the eye to flatter you.
+
+fermin (calm): I had one left.
+
+He slides the last strip across. There is a single picture on it.
+
+*Frame 37.* The stage of a dead cinema. A chair. You in the chair with your shoes off, fast asleep.
+
+{if run>=2}
+Somebody has put a tiny figure on the edge of the strip in yellow grease pencil. {run}. You can't think what it's counting. You don't like how familiar it looks.
+{/if}
+
+fermin: You dropped off. I'd gone out for coffee. I came back, there was a frame in the camera, I used it.
+
+You'll stand in any light for anyone who asks. It's the part where nobody asked that sticks in your throat.
+
+? He waits for it. He has the face of a man who has been shouted at by widows.
+* "You took a picture of me while I was asleep." [reputation+4, cross_fermin]
+    fermin: Yes.
+    He says it to the table. All Wednesday night he could look at you down to the bone, and this he says to the table.
+* "Do I have to pay for that one?" [thrill+3, joked]
+    fermin: That one's free.
+    It's the first joke he has made in your company. He doesn't seem to be enjoying it.
+* "Why is it so pale?" [leverage+6, saw_pale]
+    You'd noticed that before you noticed yourself. Thirty-six pictures as dark as wells, and then this one, washed out, with every lamp in it burning a hole.
+    fermin (worried): Film gets tired towards the end.
+    You've heard better lies from parking attendants.
+    !clue pale
+* Take the magnifying glass out of his hand. [leverage+4, took_glass]
+    His fingers let go a second late. You gather that people don't do that to him. You also gather that he'd quite like to see what you do next.
+
+You bend over yourself. Under the glass a stamp turns into a room.
+
+You know that wall. It's plaster, painted night blue in 1944 and covered with plaster stars, because the place is called the Cine Lucero and somebody took the name seriously. Behind your sleeping head one of the stars is hanging open on a hinge, like the door of a very small safe.
+
+There's a hand in it.
+
+It comes in from the edge of the picture in a long green satin glove, and it's there twice, blurred, like a stammer. One hand going into the wall with nothing in it. One hand coming out, holding something round.
+
+"Who's that?" you say.
+
+fermin (calm): Who's what?
+
+He bends down to the glass. He stays down. You have a good view of the back of his neck, and it belongs to a man who has never seen this picture before in his life.
+
+!clue never_seen
+
+fermin (shocked): I don't...
+
+He feels in his shirt pocket for cigarettes. There aren't any. He told you on Wednesday that he gave them up eleven years ago.
+
+-> ch1_coat
+
+:: ch1_coat
+!bg stage
+!show itzel smile, fermin calm
+*Frame 1. Wednesday, ten at night.*
+
+That's the trouble with a night like that one. It doesn't come back in order. It comes back in frames.
+
+You've found your way through the foyer with one hand on the wall, past a ticket window with a calendar for 1985 still hanging in it. Then down the slope of the aisle, four hundred seats and nobody in them. There's a stage. There's one lamp, one chair, and a camera on three legs with no one behind it. You climb the steps in your coat.
+
+!sound camera
+Click.
+
+"That's one," says a voice from the seats. "You've got thirty-five left. Take the coat off or don't."
+
+He's sitting in the middle of the dark with a rubber bulb in his fist and twenty metres of black tube running from it to the camera.
+
+"No good evening?" you ask.
+
+fermin: You'd have put on a face for it.
+
+A woman in overalls comes down a ladder. She has a ponytail, a grin, and a roll of black tape on her wrist like a bracelet, and she tears a strip off it with her teeth while she talks.
+
+itzel (smile): Don't mind him, he was brought up by police radios. Itzel Robles. I do the light and the conversation. Sign here, here and here. It's only the release, nobody's ever read it.
+
+Two pages. Small grey print. A pen on a string.
+
+? Up on its pole the lamp ticks as it warms.
+* Sign it on her back. [thrill+5, itzel_soft+1, signed_blind]
+    She turns round and bends so that you've got something to lean on, and she giggles when the pen crosses her shoulder blades. Three signatures. You don't read a word. It's that sort of evening and you're that sort of guest.
+* Read it, including the grey part. [leverage+6, read_seven]
+    Her grin lasts for a page and a half. At the bottom there's a clause seven. *All images produced on the premises remain the property of the premises.*
+    "What's this?"
+    itzel (worried): That's the landlord. He puts it on everything. I think it's on the toilet door.
+    You sign. You aren't happy about it, and you remember where it is.
+* Cross out clause seven before you sign. [leverage+8, read_seven, struck_seven]
+    *All images produced on the premises remain the property of the premises.* You put a line through that, nice and straight, with your initials beside it.
+    itzel (shocked): Can you do that?
+    "It's a pen," you say. "It goes both ways."
+    Out of the dark comes a noise that might be a one-eyed man laughing through his nose.
+* "You first. There's a line here for a witness." [leverage+5, saw_nava]
+    That surprises her. She signs against her knee, fast, the way you sign for a parcel. *I. Nava.*
+    It takes you a moment. The label on her lamp case says ROBLES, in capitals, in that same black tape.
+    You keep it to yourself. People have all kinds of reasons for a name.
+    !clue witness
+
+-> ch1_gloves
+
+:: ch1_gloves
+*Frame 12. The gloves.*
+
+By eleven he has given you nothing but nouns. Chin. Shoulder. Again. He hasn't said beautiful. He has said "don't help me", twice. You came because you wanted to see yourself through somebody who wasn't being nice, and you'd no idea how warm that would make you.
+
+He gives every picture the same. Click, and then a second click, close behind.
+
+fermin: Half a second. After that people start to lie.
+
+Itzel has been down in the old wardrobe under the stage. She comes back with a flat box, tissue paper, mothballs. A pair of satin gloves, bottle green, so long that they go up past the elbow.
+
+itzel (soft): These were hers.
+
+She nods at the side wall. The poster is five metres high and coming off in strips. Bare shoulders, green gloves, a laugh aimed at somebody just behind the camera. CUCA MONTALVO in THE QUEEN OF THE LONG NIGHT. You've seen that face every day since you got here. It's on matchboxes. It's on a tequila bottle in every bar in the city.
+
+itzel: She died in eighty-five. They've never let her lie down since. In *Queen* she takes off one glove, only that, and it takes her four minutes. In Puebla they stopped the film.
+
+You put them on. They fit.
+
+fermin (intense): Twelve.
+
+? The lamp has found you. Out there in row M, somebody's thumb is waiting.
+* Take one off, a finger at a time. Use all four minutes. [thrill+10, exposure+6, frame12=slow]
+    You start with the little finger. You look at the place in the dark where he must be, and you don't hurry. Somewhere around the wrist Itzel stops coiling cable. The click, when it comes, comes late.
+    fermin: I nearly missed that.
+    He doesn't sound like a man who nearly misses things. You put the glove back on, just as slowly, for nothing, for luck.
+* Fold your arms in satin and stare him down. [leverage+4, reputation+3, frame12=stare]
+    You've been looked at for an hour. You decide to look. Green to the elbows, chin up, straight down the lens to whoever's at the other end of the tube, and you think: go on, then. Half a second. Let's see who starts to lie.
+    Click. Out in row M he shifts in his seat. You heard it. It's a very old seat.
+* Throw one at him. [thrill+7, frame12=threw]
+    It goes a long way, for satin. There's a soft slap out in row M, and then the click.
+    fermin: You can come and get that.
+    You go. Down the steps, along the row, to a man holding out a green glove by one finger. You put out your arm, so that he has to put it back on you himself. He does it the way he loads a camera, with great attention and no remarks.
+* Walk straight at the camera until there's nothing in it but you. [thrill+8, exposure+4, frame12=close]
+    One step, another step. The lens is a small black pond with you coming up in it. You stop when your breath mists the glass.
+    fermin: That'll be out of focus.
+    "Which of us?" you ask.
+    Click. It takes him a while to say the number.
+
+By frame thirteen you're wearing both of them again, and they stay on for the rest of the roll.
+
+-> ch1_back
+
+:: ch1_back
+!bg photo-studio
+!show fermin worried
+*Frame 37 again. Thursday, noon.*
+
+So you know those gloves. You ought to. And in the picture you're only wearing one.
+
+You move the glass over your own left arm. It's hanging down beside the chair, bare, with the palm turned up. When you woke at three you had cold fingers, and you thought that you'd dropped it. You hadn't dropped it. While you slept somebody had taken it off you, a finger at a time, and you never felt a thing.
+
+!clue glove
+
+It's been a long while since anybody undid so much as a button of yours without your having seen to it that they would.
+
+~ x37
+!buzz
+< ASK HIM WHERE HE BOUGHT THE COFFEE. STOP.
+
+You don't know the number. Where the name should be, somebody has put two figures. 37.
+
+? Fermín is bent over the light box again. He hasn't heard the phone. He wouldn't have heard a train.
+* "Where did you buy the coffee?" [leverage+6, knows_coffee]
+    fermin: On the corner. The woman with the cart.
+    "At three in the morning."
+    fermin: There was a queue.
+    He hears that as he says it. You watch him do the sum. A man in a queue on the corner can't have his thumb on a rubber bulb in row M.
+* > Who is this? [thrill+4, asked_37]
+    < A MEMBER OF THE AUDIENCE. STOP.
+    The manager's office has a little window that looks down into the auditorium. You go and look. Four hundred seats. They're as empty as they were last night, and last night you'd have sworn to it.
+* Show him the message. [fermin_soft+1, showed_msg]
+    He reads it. Then he goes to the little window that looks down into the auditorium, and he stands there with his back to you and counts the seats, or that's how it looks.
+    fermin: There isn't any audience. It's why I rent it.
+* Photograph the strip with your phone while he isn't looking. [leverage+7, has_37]
+    You've been photographed for nothing. You may as well own a copy. On your phone the hand in the wall is only a smear, but the green comes out very well.
+
+!sound knock
+Two soft knocks, and then a cough that apologises for them.
+
+!show nicanor calm, fermin worried
+The man in the doorway is round and careful. He has a moustache, a brown suit and a plastic folder, and he smells of tamarind. He looks at Fermín. He looks at the light box, and then at you, and he goes a little pink, and you understand that he's already seen all thirty-seven.
+
+nicanor (calm): Señorita {name}? Sandoval, Nicanor. Insurance. Forgive the hour.
+
+It's noon.
+
+nicanor: It's about the emerald.
+
+-> ch2_wall

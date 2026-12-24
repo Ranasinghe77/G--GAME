@@ -1,0 +1,78 @@
+:: hook
+This time it's a cinema ticket. It's from 1985, ADMIT ONE, Cine Lucero, Mexico City, and somebody has kept it in face powder for a long time. On the back there's an address, and under that, in eyebrow pencil: *He takes thirty-six pictures and no compliments. A hundred pesos a frame. Go on. I'd like to see what you do with half a second.*
+
+There's no signature. There never is, with the hand that throws you from one life into the next. But you've got a black dress, and a coat, and by Wednesday night you're standing in front of a dead cinema with a bulldozer parked beside it. The door is ajar. Inside, a long way down in the dark, one lamp is burning over an empty chair.
+
+? You could still go and have your supper.
+* Go in with your coat on. Let him earn the rest. [thrill+3]
+    Your heels sound very loud on the slope. Somewhere among the seats somebody is holding his breath, or his thumb.
+* Look up first, at the little square hole in the back wall. [leverage+3]
+    It's black. You've got the feeling that it has just looked away.
+* Say good evening to the empty house. [reputation+2]
+    "Louder," says a woman's voice, very faintly, from no direction at all. Or it was the hinges.
+
+:: echo_fermin {if end=thirty_eight or end=apron or end=frame_zero}
+~ fermin
+< {end=apron ? visiting day. a room with eleven tables. f/2. | kitchen. seven in the morning. you, with your back to me}
+< {end=apron ? nobody at mine | i didn't take it. i only wanted to say that it was there}
+* > Half a second or four? [thrill+3]
+    < {end=apron ? four. i've got the time | you'd have gone on longer}
+* > Next time ask me. I might say yes. [reputation+3]
+    < that's why i'm writing
+    < i have one roll left. nobody's making it any more. i'd been saving it for somebody who snores
+* > Somebody wants to buy number 37. He says he knows you. [leverage+4]
+    It takes him ten minutes. He'll have gone to look for a cigarette, and there won't have been one.
+    < tall? white hair?
+    < don't sell. don't open the door either
+
+:: echo_cuca {if end=eterna or end=dead_again or end=bottle_glass or end=frame_zero}
+~ x37
+< I HAVE BOUGHT A TELEPHONE OF MY OWN. STOP. THE MAN SAYS I NEED NOT WRITE STOP. STOP.
+< {end=dead_again ? ROOM SEVEN IS FREE. IT HAS THE WINDOW. SOMEBODY HAS BEEN ASKING FOR YOU HERE. | A YOUNG MAN STOPPED ME ON THE STREET TODAY. HE SAID I HAD THE WALK.}
+* > What did you tell him? [thrill+3]
+    < I SAID GUESS. STOP.
+* > Who's asking about me? [leverage+4]
+    < SOMEBODY WITH VERY CLEAN SHOES AND NO NAME. HE KNEW YOURS. I GAVE HIM THE ROOM WITHOUT THE WINDOW. STOP.
+* > Dare you to go swimming in the gloves. [thrill+4]
+    < WHO TOLD YOU THAT I HAVEN'T. STOP.
+
+:: echo_itzel {if end=apron or end=thirty_eight or end=eterna or end=dead_again}
+~ itzel
+< my brother burned the rice yesterday. a COOK. he cried and then he laughed so much he had to sit on the floor
+< i took one picture. i didnt move anything
+* > Send it to me. [reputation+3]
+    It comes. A pot, a thin man, a floor. The apron's on its nail.
+* > You still owe me two days as a jewel thief. [leverage+4]
+    < i know jajaja
+    < so listen. somebody offered me money for your release form. the one with your real signature. i ate it
+    < i mean i really ate it
+* > Are you all right? [thrill+1]
+    < ask me on a monday. on mondays im nearly all right
+
+:: echo_renteria {if end=new_face or end=clause_seven or end=bottle_glass}
+~ renteria
+{if end=new_face}
+< Licenciado Rentería kisses your hand. He's been asked whether you would also wave.
+{elif end=clause_seven}
+< Licenciado Rentería has no licence and no office now, but he still has manners. He kisses your hand. Have you repainted the walls?
+{else}
+< Licenciado Rentería writes from a very small flat. He has one picture on the wall. It's of nobody. He finds it restful.
+{/if}
+* > What do you want, Licenciado? [leverage+3]
+    < To warn you, and it costs me something. There's a person who collects people like us, the lookers and the looked-at. I sold that person a list once. You're on it.
+* > Guess. [thrill+4]
+    Nothing for a whole evening. Then:
+    < She used to say that. You know perfectly well she used to say that.
+* Don't answer. Turn off the lamp and let him imagine it. [exposure-3]
+    He writes again at midnight, one line, without a single kiss in it.
+    < I counted the bars. It was sixteen.
+
+:: echo_nicanor
+~ nicanor
+< Good evening. Excuse the hour. Regarding our matter: it's closed. Regarding me: I handed in my notice, and I start on Monday as an usher. There's a small cinema that shows old films.
+* > In a uniform? [thrill+3]
+    < With a torch. I've been practising in the corridor. My neighbour has complained.
+* > How many postcards now? [reputation+2]
+    < Two hundred and fourteen. I'd rather not say who's on the last one. She's asleep in it.
+* > I need something found, Nicanor. Something that isn't there. [leverage+4]
+    < Then you've come to the right man. Would you describe it to me? Take your time. I'll unwrap a sweet.
