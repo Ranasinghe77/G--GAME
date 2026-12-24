@@ -1,0 +1,63 @@
+:: hook
+It's a flat box, and it's been left on your side of the door. There wasn't any knock. There's no sender on it, there's just a ribbon that somebody's tied with cold fingers.
+
+It's got tissue paper in it, and in the tissue paper there's an evening gown, grey, like water with the light just going out. You hold it up against yourself. And then you stand there, in the hall, and don't move. It's warm.
+
+There's a card as well, thick and pale green. *Seven sittings. Tuesdays, from eight to ten. You will wear what is sent.* There's an address in Antwerp. And if you tilt it to the lamp there's something in the margin, very thin, in red. *You have such a good back. It would be a pity if only mirrors knew about it.*
+
+? It's Tuesday. It's twenty past six.
+* Put it on. Straight away, while it's still warm. [thrill+7]
+    It closes round you as if somebody had just been holding it open.
+* Go to the window. Who's down there? [leverage+4]
+    There's a car at the corner with its lamps off. As you're looking at it, somebody in there draws a curtain.
+* Write underneath, *Who was wearing this?* and put the card outside the door. [thrill+4, leverage+3]
+    Five minutes later it's gone. There's a hairpin lying there instead.
+
+:: echo_joris {if end=eighth or end=witness or end=glass or end=vermilion or end=painted_over}
+~ joris
+< It's Joris. I am sending you a picture of a dahlia. Can you tell me what is the matter with it.
+< Nele says it's green. I think she's lying to me for fun. She does that now.
+* > It's green, Joris. [reputation+3]
+    < I knew it!
+    < I bought it for you as red.
+* > {end=painted_over ? Has anything come through yet? | Are you breathing with your shoulders again?} [thrill+4]
+    < {end=painted_over ? Only in winter. One line. I've been dusting round it. | Since you left. I've put your chair to the wall and I'm told it's rude of me.}
+* > It's as if somebody'd kissed you, and then gone. [thrill+7, j+1]
+    < Then it's red after all.
+    < Now I can't put it in water.
+
+:: echo_ghislaine {if end=double or end=train or end=vermilion or end=likeness or end=eighth or end=painted_over}
+~ patron
+< {end=likeness ? I go and look at you sometimes, in room four. You've aged better than I have. | I am staying in a small hotel with a low ceiling. It ticks. I can't tell you how homelike that is.}
+< {end=vermilion ? I have bought a postcard of it. I've read it to the end. My spelling was excellent. | There's a window here that would suit you.}
+* > {end=likeness ? Tell them the truth. | What would I be wearing?} [thrill+5]
+    < {end=likeness ? My dear, I did. I said that it was a good likeness. | Something of mine. I have only just taken it off.}
+* > What have you written in the margin this time? [leverage+5]
+    < Nothing.
+    < Tilt your telephone.
+* > You could simply ask, you know. [reputation+4]
+    < I'm practising. *Would you mind.* It feels like walking downstairs in the dark.
+
+:: echo_nele
+~ nele
+< guess who's got a wall
+< it's two metres and it's next to the toilets but it's a WALL and it says GOOSSENS
+* > What's on it? [reputation+4]
+    < {n>=2 ? you, stirring blue. round, not up and down | a woman in a window, from the street. everyone's looking at her and she's looking at a spoon}
+* > Has he seen it? [thrill+2, reputation+2]
+    < he stood there for an hour. then he said "there's something red in it isn't there" and i said how do you know and he said "it's too quiet round it"
+* > I've had a letter, Nele. With nothing in it. [leverage+5]
+    < hold it over a lamp. then hold it at an angle. then burn it
+    < in that order. i've got experience
+
+:: echo_wout {if end=glass or end=witness or end=double or end=train or end=likeness}
+~ wout
+< This is Claessens. I am writing to you in a private capacity. I have looked up how one does that.
+< {end=double ? The paperwork is in order. It is all lies, but it's in order. | It has come to my attention that a lady has been seen in a window, in another town, on a Tuesday.}
+* > And you'd like to know whether it was me. [thrill+4]
+    < I should like to know whether I'd recognise it if it weren't.
+* > How's the hand? [reputation+3]
+    < There's a scar. It's shaped like a very small umbrella. I'm told that's not possible.
+* > I need somebody thorough. It's about a threat. [leverage+6]
+    < Send me everything. Don't tidy it up first.
+    < Who has been standing under your lamp?

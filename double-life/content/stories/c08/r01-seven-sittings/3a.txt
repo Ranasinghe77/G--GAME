@@ -1,0 +1,204 @@
+== 5 | Fifth Sitting: What He Sees | art-studio | joris intense
+
+:: p5_start @painter
+!show joris intense
+You turn the lamp to the wall. If they want a woman in the window they can have an empty chair tonight.
+You sit on the floor, behind the stove, with your back against the coal box, the two of you, with four green letters on your knees, and you read him the margins. You read them slowly. You leave nothing out.
+*Take out the hairpin.* He's got his eyes shut. *You have been very obedient.* His hands have turned into fists. *Let the left strap slip. Leave it where it falls.*
+joris: And I put it up again. (It's half a groan.)
+{j>=6 ? "You put it up again," you say. "That was when I began to like you." | "You were very correct," you say. "It drove me mad."}
+? His shoulder's against yours. It's warm, there's turpentine, there's wool. Nobody can see you down here. It's the first time in four weeks.
+* "And what would *you* have written? If there'd been a line for you?" [thrill+8, j+2]
+    joris: That's easy, {name}. (He isn't looking at you.) *Stay a bit longer.*
+* "Tell me what I look like. I mean, to you. With the colours that you've got." [reputation+6, j+2]
+    He thinks it over. "Like the hour before it gets light," he says. "Everything's there already. It just hasn't decided."
+* Lay the letters out in a row. Never mind the margins. What's in the black lines? [leverage+8, saw_dates]
+    An umbrella in a tree. A clock at five to four. A pane with a newspaper, and you can read the date on it. A man with a bandaged hand. "They're all things that you can *look up*," you say. "Every one of them's got a day."
+* Take his chin, and wipe off the green. [thrill+7, j+1]
+    "It's green," you tell him. "I know," he says. "I can do green." He hasn't moved. You haven't taken your hand away yet, either.
+-> p5_alibi
+
+:: p5_alibi @painter
+"Why does somebody want a picture with things in it that you can look up?" you ask.
+{saw_window ? You'd seen it from down there yourself, in the rain. It was like a stage with no curtain. | You look at that window. It's like a stage with no curtain.} It's so simple that it makes you dizzy. {asked_madame ? *She got out of her car, she nodded to me. And a moment later she's sitting up there in the window.* | *Good evening, Madame Stalpaert. We could see you from here.*}
+The dress was always warm. Someone's worn it as far as the front door, so that the baker's wife can say good evening to it.
+And then there's a woman sitting in the window for two hours, in the same dress, in a hat with a veil, and half the street would swear to it. *She was sitting there. I could set my watch by her. She took a hairpin out at nine, it was so graceful.* And if anyone still doesn't believe it, there's an oil painting. It's got the umbrella in it, and the clock, and page six.
+joris (shocked): And the face last.
+"And the face last," you say. "It was never going to be mine."
+You both look at the canvas. The white oval's looking back at you. It's as clean as a plate.
+!heart
+"I'm somebody's alibi, Joris. I've been sitting here for four weeks, and being *not there* for someone else."
+*Tk. Tk. Tk*, says the floor.
+? You've got it all now. You've only got to say what you want to do with it.
+* "What is it worth to her, that picture?" [leverage+7]
+    joris: Everything. (He's got up.) And only I can paint it. That's the first good news in four years.
+* "I took off my *hairpin* for that woman." [thrill+6, reputation+3]
+    joris: You did it for me. (He's gone red. You decide to tell him another time.) You thought that you did.
+* "We could stop. Now. Lock the door, and get drunk." [reputation+5, j+1]
+    joris: She knows my secret. She'd have the academy here on Wednesday. (A pause.) I'd quite like to finish it, all the same. I'd quite like to finish *something*.
+!sound knock
+Someone's on the stairs.
+-> p5_wout
+
+:: p5_wout @painter
+!show wout cold, joris worried
+It's the man from under the lamp. He's got a black umbrella, a parting like a ruled line, and a clean white bandage. He introduces himself with a card, and holds it so that you have to come to him to read it.
+wout: Claessens. I work for the people who insured what's downstairs. (He's looking past you, at the empty chair.) Madame Stalpaert's gone home early tonight?
+Joris opens his mouth. You tread on his foot.
+"What happened to your hand?" you ask.
+wout: On Friday I got a letter. *Cut yourself on something, and stand under the lamp.* (He smiles without his eyes.) I thought I'd find out who writes a thing like that. So I did it. I'm a thorough man.
+? He's looking at the hem of your dress. White silk. He's looking at it as if he'd once undone it.
+* "You know this dress." [leverage+8, wout+1]
+    wout: I know all of them. (It's very quiet.) I was in love with what was in them for a whole winter. She found out from me how a vault like that is insured. I didn't notice. I've been noticing it every day since.
+* "Madame Stalpaert has a cold. I'm sitting in for her." [leverage+5, exposure+4]
+    He gets out a notebook. He writes that down, and underlines it, twice. Afterwards he looks happier than he's looked in months.
+* "Come back next Tuesday. At nine. You'll see her in the window." [leverage+6, thrill+4]
+    wout: That's what I'm afraid of. (He puts his hat on.) That I'll see her there. And be wrong again.
+* Say nothing. Let Joris decide. [reputation+4, j+1]
+    joris: I paint what's in the letter. (He's standing very straight.) But I'm thinking about it.
+{wout>=1 ? At the door he turns round again. "If you should see her," he says to you, "I'd like to know whether she's sleeping." | He leaves a dry patch behind him where his umbrella wasn't.}
+When he's gone Joris bolts the door. Then he takes the biggest brush that he's got, and dips it in black, and looks at the white oval, and at you.
+joris: She wants to have it in three weeks. (Slowly.) We've got three weeks, too.
+-> p6_start
+
+== 6 | Sixth Sitting: Working from Life | art-studio | joris smile, nele worried
+
+:: p6_start @painter
+!show joris smile, nele worried
+From the outside nothing's changed. The gown comes, it's plum-coloured, it's warm. There's a woman in the window, as still as a plate. And at nine she lets down her glove, finger by finger, and leaves it hanging on the sill, as the margin asks.
+But Joris has put up a second easel, behind the first one, where you can't see it from the street.
+!show nele soft
+And Nele's back. She came up the stairs with her suitcase, to resign. He listened to all of it. Then he said, "You've known it all these years? And you never laughed?" and she burst into tears, and now she's grinding again, and nobody's talking about it.
+joris: Tell me. (He's got two brushes behind his ear.) What colour's that glove?
+? It's red. It's the whole trouble with it.
+* "It's the noise a door makes when it slams." [thrill+7, j+2]
+    He paints that. You don't know how. When you look at it later on, it bangs.
+* "Like this." Press your thumb hard into the inside of his wrist, and let go. [thrill+8, j+2]
+    He feels the blood coming back. "Oh," he says. "*That.*" He's got it on the canvas in four strokes.
+* "Ask Nele. She sees it better than I do." [reputation+6, n+2]
+    nele: More brown. (She's come up to the easel for the first time.) No. Give it here. *Look.* (She's taken the brush out of his hand. He lets her. He's watching her, and then he starts to smile.)
+* "It's the colour of the line in the margin. Paint it like that. As though somebody'd threatened you with it." [leverage+7, j+1]
+    His jaw gets hard. That glove's got a hook in it when he's finished, and it's meant for somebody.
+-> p6_shadow
+
+:: p6_shadow @painter
+The one at the front's for her. It's got everything in it that she ordered. The other one, at the back, has got everything in it that's *there*.
+There's the chair, there's you, there's your own face on it. He's asked you whether he may. There's the boards under the chair, and a fine grey dust that's trickling out between them. There's a warm evening gown on the arm of a girl with a plait, who's looking away.
+{saw_dates ? "Put the date in," you say. "The way she does. Something that one can look up." | "She puts things in that you can look up," says Nele. "We could do that, too."}
+? What should be in it, so that nobody can say later that it was invented?
+* The shadow. At nine there are two women in this house, and only one of them's got a shadow at the window. [leverage+9, proof_shadow]
+    joris: The car. (He's looking out.) There's a car standing at the corner, every Tuesday, with its lamps off. And in the wet street you can see who's getting out of it. Mirrored. *I've been painting around it for five weeks.*
+* The baker's wife. With today's newspaper, and her clock. [reputation+7, proof_baker]
+    She comes up for it, in her best apron. She looks at you without the hat. She looks at you for a long time. "But you're not her at *all*," she says.
+* Nothing. Just him, in the mirror behind you. How he's looking. [thrill+7, j+2]
+    joris: That isn't evidence.
+    "It is for me," you say.
+!buzz
+~ nele
+< i gave her the letter back through the car window. she asked how you are
+< i said still
+~ patron
+< I am told that there is a second easel.
+< How industrious. I should be sorry if the Academy were to learn what colour he thinks a dahlia is.
+< The last sitting is on Tuesday. I shall bring the face myself.
+-> p6_night
+
+:: p6_night @painter
+Nele's gone home. The stove's ticking. You ought to have gone home as well.
+He's standing in front of the white oval with a cloth in his hand. He's been standing there for a while.
+joris: {name}. I've been painting for twenty years as if somebody were going to catch me. (He doesn't turn round.) You've been here for six Tuesdays, and I've stopped looking over my shoulder. I don't know what one does with one's neck.
+? There's no letter tonight. There's nothing in the margin. If something's to happen now somebody's got to think of it himself.
+* Turn out the lamp. "Now neither of us can see red." [thrill+10, j+3, night]
+    It's very dark, and then it isn't quite so dark. He finds the strap by himself. He leaves it where it falls. {~The tram goes by, and for a moment there's a stripe of light on the ceiling.|Somewhere a clock that's stopped is showing five to four.} Nobody's looking. It's the first time that that's what makes your heart beat.
+* "Put your forehead here." On your shoulder. The left one. [reputation+6, j+2]
+    He does. He's heavy, and he smells of linseed oil. You stay like that till the stove's gone out. That's all, and it's a great deal.
+* "One does this with it." Turn up his collar. "Good night, Joris." [thrill+5, j+1]
+    On the stairs you hear him laughing to himself, up there, like someone who's found some money.
+* "Which one are you going to finish? The front one or the back one?" [leverage+6]
+    joris: I've got a brush for each hand. (He's looking from one to the other.) But I've only got one name.
+-> p7_start
+
+== 7 | Seventh Sitting: The Face | art-studio | ghislaine calm, joris intense
+
+:: p7_start @painter
+!heart
+!show ghislaine calm, joris intense
+She comes without a hat.
+She's tall. She's got silver hair, and she carries it like something she was awarded. She's in the same dress as you, down to the last pleat, a red one. You're standing opposite each other like a woman and a mirror that's had an idea of its own.
+ghislaine: So that's my back. (She walks round you, once.) It's better than mine. I've been meaning to tell you. You've made me the most admired woman in the diamond quarter.
+"You've been under the floor."
+ghislaine: On Tuesdays. (She sits down on the platform, on your chair, and lifts her chin to the light.) My husband sold my mother's stones one by one, and put glass in their place, and gave me a kiss on the forehead for each of them. They're lying down there in Zaveri's vault. I'm fetching them. And at the same time I'm sitting here, and I'm being painted. Everyone can see that. (She smiles at Joris.) The face, please.
+? She's not afraid of you. She's got a photograph in her bag, of a dahlia with the word *yellow* on it, in his handwriting. She's shown you one corner of it. Silence for silence, that's the deal.
+* "Paint her, Joris." Nod at him. *The front one.* [leverage+7] -> p7_paint
+* "What if he simply told them himself?" Look at him. Not at her. [reputation+8, j+1] -> p7_tell
+* Take the pot of white, and stand yourself in front of the picture. [thrill+8, leverage+4] -> p7_white
+* "There's something in the margin, Madame. You'll have to come a bit closer." {if letters>=1 and n>=2} [leverage+9, thrill+7] -> x_vermilion
+
+:: p7_paint @painter
+He paints her. It takes an hour and ten minutes. It's the best head that he's ever done. She's clever in it, and bored, and very lonely. It fits onto your throat as though it had grown there.
+"Marvellous," she says. She's quite moved. She signs a cheque. The canvas goes down the stairs, still wet, between two men, and into a car, and nine days later it's hanging in a room at the Palace of Justice, with a number on it.
+!bg museum
+!show wout intense, ghislaine calm
+*On the evenings in question my client was sitting for her portrait.* The baker's wife nods. The tram driver nods. The umbrella's in it, and the clock, and page six.
+? Then Joris gets up, in his good jumper. He's carrying something wrapped in a sheet.
+* "Would the court like to see the other one?" Say it for him. His voice has gone. [reputation+8, leverage+7]
+* Pull off the sheet. [thrill+8, exposure+5]
+* Sit down on the witness's chair as you sat in the window. From behind. And take out a hairpin. [thrill+9, exposure+6]
+    There's a sigh in the room. It's the tram driver. "*That's* her," he says. "That's the one."
+{if proof_shadow}
+It's the same chair, the same street, and the same minute. And on the wet cobbles, upside down, as small as a stamp and as sharp as a tack, a tall woman with silver hair's getting out of a car in a boiler suit.
+{elif proof_baker}
+It's the same chair and the same evening. In the window there's a baker's wife in her best apron, with today's paper, and a clock, and behind her, bare-faced, there's you. "I was there when he painted it," says the baker's wife. "She's a different person altogether."
+{else}
+It's the same chair, the same street. It's you, with your own face. In the mirror behind you there's a man, and he's looking at you like that, and one of the judges takes off her glasses. "One can't invent that," she says.
+{/if}
+Ghislaine looks at it for a very long time. Then she begins to clap, slowly, in her grey gloves. She means it. She was always a judge of quality.
+"What do you call it?" asks the clerk, with his pencil ready. Joris looks at you.
+joris: It's got a lot of red in it. (He says it out loud, in front of the whole court.) I'm told.
+!end witness
+
+:: p7_tell @painter
+You can see him thinking. It takes him as long as it takes to drink a glass of water.
+Then he goes to the window, and opens it. It's never been opened, it screams. The whole street looks up. There's the baker, there's the lady with the dog, there's a tram.
+joris: I CAN'T SEE RED! (It's a big voice, for a man like that.) I never could! I'm a painter and I CAN'T SEE RED!
+It's quite still down there. Then the tram driver leans out of his window. "So?" he calls. "Nor can I!"
+Joris turns round. He looks as though somebody'd taken a cupboard off his back. The photograph in Madame's bag isn't worth the paper it's on.
+!show ghislaine shocked
+? She's got up. She's looking at the picture, at the white oval, at the hour that's running away.
+* "You can go. There's a back way, through the yard. We've seen nothing red." [reputation+6, thrill+4]
+    ghislaine: Why?
+    "Because he put glass in their place," you say. "And kissed you on the forehead."
+    She looks at you for a moment with her head on one side. She takes off one earring, and lays it on the palette.
+* "Claessens is standing under the lamp. You might like to say sorry to him first." [leverage+6]
+    She looks out. The tall man's down there with his umbrella and his bandage. Something goes across her face that no one's ordered. "He never could stand up straight on Fridays," she says. She goes down. She goes down to *him*.
+* Pick up the red dress at the hem. "I'm keeping this one." [thrill+6]
+    ghislaine: It suits you better. They all did. (She's at the door.) I've been jealous of my own window for six weeks.
+!heart off
+And then you're alone up there. The stove's ticking. He's taken the canvas off the easel, and put up a new one, it's small, and it's got no contract.
+joris: There's no money in this one. (He's got his sleeves pushed up.) I'd need somebody who... I'd need someone to tell me what I'm doing.
+"Every Tuesday?"
+joris: I'd thought of tomorrow.
+You sit down. He puts his hand under your chin, and turns it towards the lamp. He's looking at you with narrowed eyes, as if you were standing against the sun. {night ? He knows by now what's under the silk. It's your eyes that he's nervous about. | He's starting with the face.}
+"What's that, there?" he asks. He touches your lower lip, with the tip of his little finger.
+"Red," you say.
+He thinks about that. He mixes something. "Say it again," he says. "Slowly."
+!end eighth
+
+:: p7_white @painter
+It's lead white, the heavy one. It covers anything. You've got a brush as broad as your hand.
+ghislaine (angry): That's *mine*. I've paid for that.
+"You've paid for the back of it," you say. And you put the brush on the canvas.
+? The umbrella goes first. It's surprisingly easy.
+* The clock. The pane. The man under the lamp. [leverage+6]
+    Every one of them's got a day on it, and every day disappears.
+* Your own throat. [thrill+5, reputation+4]
+    It's a strange feeling. It's cold, and then you don't feel anything any more.
+* Leave the glove. Paint round it. [j+1, thrill+4]
+    There's one red glove left on a window sill, in the middle of nothing. It's the best bit.
+Joris has made one step towards you. Then he's stood still. It was the first one in four years that he'd have finished. He could stop you with one hand. He takes the other brush out of the pot, and starts at the bottom.
+You paint towards each other. In the middle of it your hands touch.
+When you've finished there's a white canvas standing there, two metres by one metre forty, and behind it there's a woman who isn't going to help anybody any more, and won't ever hang anywhere. Madame's looking at it. She does up her gloves, one button after the other.
+ghislaine: He could have been famous. (To you.) That was you, there. You know that, don't you? You've painted over *yourself*.
+She goes. They get her on Thursday, at the airport, with a hatbox. On Friday there's a letter from the Academy. It's not green. It's got nothing in the margin.
+He never puts another canvas over it. It's still on the wall when you go up there, sometimes, in winter. When the sun's low and comes in from the side, you can see that there's something underneath. It's only a line. It starts at the neck, and it doesn't know yet where it's going.
+!end painted_over
