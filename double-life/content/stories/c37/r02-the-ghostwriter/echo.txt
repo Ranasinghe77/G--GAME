@@ -1,0 +1,60 @@
+:: hook
+He comes on Thursdays, at ten. Grey gloves. He sits down on the kitchen chair and lays the money on the oilcloth, small notes, straightened out.
+
+"Seven letters," he says. "For a lady who likes being told."
+
+"Told *what*?"
+
+"What she's to do." He's looking at the typewriter as others look at a piano. "In public. Nothing indecent. Only so that everybody *looks* at her. You'll think of something."
+
+It's August. It's thirty-six degrees under this roof, you're barefoot and have got a peach. You bite into it. The juice is running down to your elbow.
+
+You ought to ask who she is.
+
+? You're already thinking of something. It's got an opera house in it.
+* "What's she most *afraid* of?" [leverage+6]
+    He's smiled for the first time. "What are *you* most afraid of?" says he. "Take that."
+* Put in a sheet. "*You will wear yellow*." [thrill+6]
+    The e jumps. You laugh out loud. He's closed his eyes, as one does at a concert.
+* "Forty a page. Fifty, if it's to *hurt*." [reputation+4]
+    He's counted out three hundred and fifty. He'd had it ready.
+
+:: echo_viorica {if end=understudy or end=noon or end=corrected or end=house}
+~ viorica
+< Viorica. There was a man in the last row tonight. He didn't clap, he didn't cry. He'd stood up when I came on and forgot to sit down again. For two HOURS, darling
+* > What did he want? [thrill+7]
+    < I had him sent for. There was only a programme on the seat. He'd corrected it. One comma, on page three
+* > Was he right? [leverage+7]
+    < Annoyingly, yes. It's your comma. He'd put "with her permission" next to it
+* > Have the seat taken out. [reputation+6]
+    < We did. He stood where it used to be
+
+:: echo_radu {if end=pages or end=restante or end=noon or end=eighth}
+~ radu
+< Oltean. I've been clearing out the case file. There's a statement in it that nobody took. No name, no signature, eleven lines about you
+* > What does it say? [leverage+7]
+    < "She was cold. I would respectfully draw the officers' attention to the fact that she was cold the whole time." It's got a coat check ticket stapled to it
+* > For which coat? [thrill+7]
+    < I redeemed it. It's a woman's. Your size. It's never been worn, and the pockets have been warmed
+* > Strike it from the record. [reputation+6]
+    < I have. It's back in there. He's apologised in the margin
+
+:: echo_zamfira {if end=eighth or end=return or end=corrected or end=restante}
+~ zamfira
+< Zamfira. I got a letter myself. Me! Who writes to me. I steamed it open before I saw that it was for ME
+* > What was in it? [leverage+7]
+    < A bill for a new kettle, paid. And "Please do go on reading her post. Somebody should. But do dry it properly"
+* > Who's it from? [thrill+7]
+    < It smells of nothing at all. In fifty years I never had an envelope that smells of nothing
+* > Stop reading my post, Zamfira. [reputation+6]
+    < Of course dear. Theres one from him to you as well, its very sweet
+
+:: echo_silviu {if end=house or end=return or end=corrected or end=pages or end=understudy}
+~ silviu
+< Marcovan. I have writen this myself. Somebody has been in my files. There's a new one, it has no name on it. It's empty
+* > Then what's so bad about it? [thrill+6]
+    < It says on the cover WHAT I AM ASHAMED OF. and inside is a page with a ring on it, from a cup. As if someone had sat there a long time and couldnt think of anything small enuogh
+* > Whose is it? [leverage+7]
+    < I asked aloud. The page turned over. Your name was on the back, and then "that I have not said good evening"
+* > Burn it. [reputation+6]
+    < I cant. Its the only polite thing I own
