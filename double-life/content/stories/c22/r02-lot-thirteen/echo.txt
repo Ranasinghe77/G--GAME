@@ -1,0 +1,58 @@
+:: hook
+"You wouldn't," says the sign at the front gate. That is, it says BY INVITATION ONLY, but you know what it means.
+
+Behind it there's music, there's a lawn, there are four hundred candles. Cars as long as ships are putting in. The ladies get out one leg at a time, and there's a flash for each leg.
+
+You're standing on the other side of the road, in a silver dress that's only just got dry, with bare feet and your shoes in your hand. You've got a bet on with yourself: in at eight, one glass, one dance, out by nine.
+
+There's a hedge. It's three metres high. It's got thorns as long as matches. And a bit to the left, at about the height of someone your size, there's a hole in it.
+
+It looks as if it'd been *cut*.
+
+? In there somebody's banging a hammer on a table. "*Lot Three!*" booms a voice. "*A secret! Concerning somebody in this garden!*"
+* Head first. Don't think about the dress. [thrill+6]
+    *Rrrip.* You're thinking about the dress.
+* Feet first. Like a lady. [exposure+5]
+    You get stuck halfway. There's a tortoise in front of you. You both wait.
+* Whisper into the hole. "Is anybody *there*?" [leverage+5]
+    "Not officially," says a man's voice. "Mind the step."
+
+:: echo_ravi {if end=hour or end=fourteen or end=hedge or end=paid}
+~ ravi
+< Ravi Desai here. The books don't balance. Someone's paid off my four million. In one go. In the reference line it says "for the HOUR"
+* > Who was it? [leverage+7]
+    < Anonymous. But he's rounded it up. By exactly the price of one samosa
+* > Send it back. [reputation+6]
+    < I tried to. The account's in your name. It was opened in the year that you were born
+* > What does he want for it? [thrill+6]
+    < Nothing. That's what I don't like. I asked the bank. They said "He's only settling things"
+
+:: echo_barasa {if end=bus or end=reserve or end=fourteen or end=telephone}
+~ barasa
+< It's Barasa. There's somebody riding on the 46 who's wearing MY suit. The white one. I'd taken it back
+* > Did you speak to him? [thrill+7]
+    < He made room for me. He said "She bowed to ME on Thursday, you know. You were only standing in the way"
+* > What did he look like? [leverage+7]
+    < I don't know. I was looking at the suit. I ought to know better
+* > Get off the bus. [reputation+5]
+    < He got off first. At the fountain. He took a towel with him
+
+:: echo_achieng {if end=song or end=paid or end=reserve or end=hour}
+~ achieng
+< Darling, Achieng. I found a slip in my hammer box. It isn't mine. It's got three words on it, that's already one too many. "I know HER"
+* > Green ink? [leverage+7]
+    < Silver. I didn't know that there was such a thing. It rubs off. It smells of your dress
+* > Burn it. [reputation+6]
+    < I did. There was a second one beneath it: "You needn't have done that"
+* > How much would it fetch? [thrill+7]
+    < Darling! There's a bid on it already. It came by telephone
+
+:: echo_tobias {if end=hedge or end=telephone or end=bus or end=song}
+~ tobias
+< Tobias Okello, garden. There's a second hole in the hedge. Not by me. It's cut very neatly. It's as high as a tall man
+* > Going in or coming out? [leverage+7]
+    < That's what's strange. It only goes as far as the middle. There's a stool in there. One's got a good view of the pedestal
+* > How long has it been there? [thrill+6]
+    < It's grown over at the edges. I'd say, since before you ever came
+* > Close it up. [reputation+6]
+    < I will. He's left his gloves there. He'd warmed them up for somebody. They're your size

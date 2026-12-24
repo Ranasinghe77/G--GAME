@@ -2,8 +2,8 @@
 
 Written by `tools/finish.sh` after every story. A new session can resume from here.
 
-- Finished stories: **65** (goal 1,000, then 2,000)
-- Words in finished stories: **986,106** (counted by `tools/validate.ts`, player-visible text only)
+- Finished stories: **66** (goal 1,000, then 2,000)
+- Words in finished stories: **1,001,091** (counted by `tools/validate.ts`, player-visible text only)
 - Shortest story: 12,098 words. Longest: 20,896 words.
 
 ## Newest instructions of the player (24 December)
@@ -43,7 +43,7 @@ Written by `tools/finish.sh` after every story. A new session can resume from he
 | 19 | Lost bets | dares | 2 | 28,668 | 01 02 |
 | 20 | Casino forfeits | dares | 2 | 33,144 | 01 02 |
 | 21 | Dares against the clock | dares | 2 | 25,924 | 01 02 |
-| 22 | Party dares | dares | 1 | 17,098 | 01 |
+| 22 | Party dares | dares | 2 | 32,083 | 01 02 |
 | 23 | Swapped identities | dares | 1 | 18,835 | 01 |
 | 24 | Sneaking in where she shouldn't be | dares | 1 | 14,341 | 01 |
 | 25 | Couples' dares | dares | 1 | 13,755 | 01 |
