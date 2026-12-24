@@ -1,0 +1,158 @@
+== 1 | Forty | casino | denes calm, baron smile
+
+:: start
+!set chips=40
+The dentist has lost everything but his trousers, and now he puts his hand in the crystal bowl.
+
+The whole salon leans forward. One does lean, on the *Aranyhal*. There are sixty people here in evening dress, on a paddle steamer, on the Danube, on the wrong side of eleven o'clock, and what they've come to see isn't the wheel. It's this. A man with nothing left, up to the wrist in glass, feeling about among the folded papers for something he can afford.
+
+The bowl used to have a goldfish in it. Now it has forfeits. The rule is engraved on the rim, in gold: *Who cannot pay in chips shall pay in courage.*
+
+He draws. He unfolds. He holds it at arm's length, because he has pawned his reading glasses.
+
+"Put out every candle on the left side of the room," he reads, "and tell nobody why."
+
+He doesn't know why. That's what makes them laugh.
+
+? He is the third tonight. You've got a glass in one hand and forty chips in the other, and you're counting.
+* Laugh with the rest of them. It really is a very good show. [thrill+5]
+    You laugh, and a half-second later you notice that you were late. They'd all started just a shade before he got to the end.
+* Watch the candles go out, one by one. [leverage+5, watched_dark]
+    He does it properly, with a wet finger and thumb. There are fourteen candles. When he has finished, the port side of the ship is black, windows, river and all, and nobody there can see out. Or in.
+* Watch the man who holds the bowl. [thrill+4, leverage+3, watched_denes]
+    The croupier has beautiful cuffs and no expression. When the dentist's hand went in, he turned the bowl. Only a finger's width, only as one turns a glass so as not to show a chip in the rim.
+
+-> c1_three
+
+:: c1_three
+The first was an old lady with a fan. *Dance with the captain, and don't let go until the bridge is behind us.* So the captain, a lean woman with cropped grey hair, was marched away from her wheel and waltzed twice round the salon, looking like thunder in white gloves.
+
+The second was the pianist. *Borrow the owner's watch. Give it back in an hour.*
+
+The third was the candles.
+
+They're so small. That's what has begun to itch. A forfeit ought to make a person blush, and these don't even make a person late.
+
+You wrote one yourself, two hours ago. Everybody does, on the gangway, on a slip of cream paper, for a stranger to draw. They'd run out of black, so they gave you the green ink.
+
+? You remember exactly what you wrote. You were rather pleased with it.
+* *Tell us about the worst thing you ever won.* [mine=worst, reputation+3]
+    You thought it was a clever one. Everyone has a story about losing.
+* *Go down on one knee to the person you've treated worst.* [mine=knee, thrill+4]
+    You hoped it would go to somebody with bad knees and a good memory.
+* *Take off everything that isn't yours.* [mine=borrowed, exposure+4]
+    You'd been thinking of jewellery, mostly. On a ship like this one it might come to a good deal more.
+
+Nobody has drawn it. Well, there's time. The *Aranyhal* doesn't put in until dawn. They take your coat at the gangway, and your telephone, and any idea of leaving early. In exchange they lend you a slim gold telephone that knows only the people on board.
+
+!clue green_ink
+
+-> c1_wheel
+
+:: c1_wheel
+~ denes
+!buzz
+< The bank wishes madame a good evening, and draws her attention to the chair on its right. It is said to be lucky.
+
+You look up. He's twenty feet away, squaring a pile of chips, with both eyes on his work.
+
+He's thirty or so, pale, dark, tall, and put together like an expensive umbrella. Nothing hurries, and nothing's spare. His card says DÉNES RÉVÉSZ. You've been told that it means ferryman.
+
+You take the chair.
+
+denes (calm): The bank bids madame welcome. Forty.
+
+He hasn't counted them. He has only looked.
+
+denes: The wheel is honest until midnight. After that it is tired. *Tegyék meg tétjeiket.* Place your bets.
+
+? {chips} chips, gold, with a fish on every one. The ivory ball ticks against his thumbnail.
+* Twenty on black. It suits the river. [bet=black]
+* Twenty on red. It suits you. [bet=red]
+* Twenty on number seven, for no reason at all. [bet=seven, thrill+5]
+* Keep your chips, and look at his hands. [bet=none, leverage+5]
+    "Madame is not playing?"
+    "Madame's watching."
+    denes (calm): It is the more expensive game.
+
+!sound chip
+The wheel goes round. It has a sound like a very rich cat. He writes the last result on his score sheet while it's still spinning, without looking down, a neat violet seventeen with a little hook in the seven.
+
+{if bet=none}
+It drops. {ball=black ? Black. | {ball=red ? Red. | Seven.}} Somebody sighs. You've lost nothing, and it feels exactly like losing nothing.
+{elif bet=black and ball=black}
+Black. He slides a small gold tower across to you with one finger.
+!set chips+20
+{elif bet=red and ball=red}
+Red. "It suits madame," he says, to the little gold tower that he's pushing across the cloth.
+!set chips+20
+{elif bet=seven and ball=seven}
+Seven. There's a noise from the table like a tyre going down. It takes him three trips to bring you all of it. "For no reason at all," he says, and for the first time he does look up.
+!set chips+120
+{else}
+It drops {ball=black ? in the black | {ball=red ? in the red | into number seven}}. Your twenty go away from you on his little silver rake, and you're surprised how much you'd like to follow them.
+!set chips-20
+{/if}
+
+denes: {chips}.
+
+He's got it right again.
+
+? His hands are resting on the green cloth, a few inches from yours.
+* "Do you ever say *I*, Mr Révész?" [thrill+5, noticed_i]
+    denes (calm): The bank finds that it can manage without.
+    He considers it, though. It goes in somewhere, and you hear it land.
+* "Who writes all these little papers?" [leverage+6]
+    denes: The guests, madame. Madame did so herself.
+    He's quite right. And his eyes go to the bowl, and come back, as eyes do from a clock.
+* "Your sevens have hooks." [leverage+7, noticed_sevens]
+    He looks down at his score sheet as though somebody had left it there.
+    denes (cold): One is taught to write by one's mother.
+    !clue sevens
+* Move your hand an inch closer to his, and leave it there. [thrill+8, exposure+3, close_hands]
+    He doesn't take his away. He doesn't do anything. But the next time he throws the ball he misses the rim, and the entire table looks up, because apparently that has never happened.
+
+-> c1_baron
+
+:: c1_baron
+!show baron smile, denes calm, piroska smile
+"My *dear*!"
+
+It's said the way that other people open champagne. The owner is bearing down on you with both his hands out. White hair, white moustache, a dinner jacket with a little gold fish in the buttonhole. Kornél Pazar. *Pazar* means splendid. He isn't a baron, somebody has told you, and he isn't a Pazar. He chose them both himself, from a list.
+
+baron (smile): A new face! We never have a new face! Has my bank been polite to you? He's a machine, my bank, I adore him. And did you see the dentist? I nearly died! Isn't it *heaven*, my bowl?
+
+"Did you invent it?"
+
+baron: I invented all of it! They love it. Look at them. They love *me*.
+
+You look at them. Sixty people, and all of them are smiling at him, with all of their teeth. When he raises his hand to wave, they begin to applaud. It's very warm. It begins just before the hand goes up.
+
+!clue early
+
+? The Baron beams at you. He has a bare left wrist, with a pale stripe where the watch should be.
+* "They'd do anything for you, I expect." [leverage+5]
+    baron (smile): They would! And do you know why? Because I know them all so *well*.
+    An old gentleman behind him drops his fork.
+* "What time is it, Baron?" [leverage+6, asked_time]
+    He looks at the stripe. He laughs like a man slapping a horse.
+    baron: No idea! The pianist's got it! Isn't that heaven?
+* Give him your hand to kiss. Everyone is looking. [thrill+5, exposure+5, kissed_hand]
+    He does it beautifully, bent double, with a click of the heels. The old lady with the fan is standing at his elbow. He kisses hers as well, in passing. She looks at the top of his white head in a way that you can't quite read.
+
+He's gone again, into the smiles, with his arms wide open.
+
+~ piroska
+!buzz
+< (She sips. She does not look round. She wonders why the old lady with the fan is writing to her.)
+< (She has noticed about the candles. It shows in the left eyebrow.)
+
+You put your eyebrow back where it belongs.
+
+A captain who isn't at her wheel. A watch that isn't on its wrist. One whole side of the ship gone dark. Any one of them's a joke. But you've been piling them on top of one another, in your head, for lack of anything better to do. And it's a funny thing. It doesn't look like a pile. It looks like stairs.
+
+!clue staircase
+
+A staircase goes somewhere. And there are forty papers left in the bowl.
+
+-> c2_cards

@@ -1,0 +1,80 @@
+:: hook
+It comes in a glass of water. You find it on your table, in a bar, when you come back from the telephone. Somebody has sunk a gold chip in your glass, with a fish on it. There's a slip of cream paper folded underneath, only a little wet.
+
+*You stood on a chair last week and forty people put down their drinks. Kindly do not make other plans for Thursday.*
+
+The ink's violet. It isn't signed. On the back there's a landing stage and a time, and a small, neat number seven with a hook on it, like a man tipping his hat. When you ask who left it, the barman looks at the chip and stops smiling. "Those aren't for spending," he says. "They're for owing."
+
+You own one green dress. It's at the cleaner's. By six o'clock on Thursday it has been delivered to your door. Someone's paid.
+
+? There's a ship at the landing stage with all her lamps lit. They want your coat and your telephone, and they'd like you to write something down.
+* Ask for the pen. [thrill+3]
+    "We've only the green," says the man. He seems to be sorry about it.
+* Ask when one gets off again. [reputation+2]
+    "At dawn, madame," says the man. "As a rule."
+* Drop the wet chip in your shoe, just in case. [leverage+3]
+    It's cold all the way up the gangway. You're the only guest on board with one chip that the bank hasn't counted.
+
+:: echo_denes {if end=ninety or end=dealer or end=green or end=oars or end=described}
+~ denes
+< {name}. A paper was left at my table tonight. Not my hand. Not yours either.
+< {end=described ? I have also written to the newspaper about you eleven times. They have printed the first word. | I put it at the very bottom of the bowl. It came up again.}
+* > Read it to me. [leverage+4]
+    < "Ask her what she owes for the green dress."
+    < I'd paid the cleaner. I should like you to know that.
+* > Did you say *I*? [thrill+3]
+    < Three times now. I'm getting reckless.
+    < My mother says that it wants oiling.
+* > Then don't draw it. [reputation+2]
+    < Someone will. That is what a bowl is for. You told me so, or you should have.
+    < I taught them all too well. Burn anything that's got a hook on its seven.
+
+:: echo_vince {if end=oars or end=dealer or end=lady or end=ninety}
+~ vince
+< psst. green dress. they've made me first class
+< it's {~the red beard|the cook|the soprano}'s fault, they all wrote to the ministry to say how badly i play
+* > Are you still losing? [thrill+3]
+    < professionally!!
+    < i lost a tram on tuesday. it wasn't my tram
+* > What do you need, Vince? [leverage+4]
+    < one page. it's always one page. there's a boat on lake balaton with a very nice bowl on it
+    < guess who's got the pen now. go on. {end=lady ? it's got your name on it & i'd hate to have to spell it in a report | guess. you won't like it}
+* > I never met you. [reputation+2]
+    < correct!! that's what i put
+
+:: echo_baron {if end=friend or end=green or end=ninety}
+~ baron
+< MY DEAR {name}!!! We have a FLAT!!! It has a WINDOW!!! I look OUT of it!!!
+* > What can you see? [thrill+2]
+    < A man with a ladder! Every morning! I don't know a single thing about him! Isn't it HEAVEN!
+* > How's the watch, Béla? [reputation+3]
+    < I gave it to the dog.
+    < Piri says that I am seven minutes late for everything and always was.
+* > Has anybody been asking about the safe? [leverage+4]
+    < Oh yes! Such a polite young man. He asked if I had ever kept copies.
+    < I said NO. I said it very well!!! And then Piri kicked me.
+
+:: echo_judit {if end=lady or end=green or end=friend or end=oars}
+~ judit
+< 06:40. Kilometre 1447. Mohács. Wind west, light.
+< First time since Easter that I have needed the chart.
+* > What's round the bend? [thrill+2]
+    < More river.
+    < Worth it.
+* > Is there anyone behind you? [leverage+4]
+    < One boat. No lamps. Two days now.
+    < They asked at the lock for a woman in green. I said I only carry gravel.
+* > And your passengers? [reputation+2]
+    < {end=lady ? Yours. They clap at nothing. It gets on one's nerves. | Sixty of them. They paid for their tickets. I had to look up how that is done.}
+
+:: echo_piroska
+~ piroska
+< (A flat, evening. An old lady is writing to a young one. She has a fan, a cold, and a piece of news.)
+* > (She sits up. She can't bear the suspense.) [thrill+3]
+    < (She learns that a gentleman called about a certain green dress. He left no card. He looked in the wardrobe.)
+* > What was the news? [leverage+3]
+    < (Impatient, the young. It is part of their charm.)
+    < Somebody has had the bowl copied, my dear. In four cities. I have seen the invitations. The sevens are quite wrong.
+* > Did he ever read your paper? [reputation+3]
+    < (She does not answer at once.)
+    < He asked me to read it to him. I did all the voices.

@@ -1,0 +1,171 @@
+== 2 | Who Cannot Pay | card-room | vince smile, denes calm
+
+:: c2_cards
+{chips} chips. By midnight the ship has slid under the motorway bridge and out of the city, and the wheel has got tired, as promised. They've lit the card room. It's all green silk and gold leaf, and it's about as big as a jewel box, and people go into it as people go into a jewel box, one at a time and for good.
+
+vince (smile): Don't sit there. That chair ate my car.
+
+The man on the sofa has a bow tie coming undone, a tooth-white smile and not one single chip. You've been watching him lose since ten o'clock. He does it as others eat cherries.
+
+vince: Vince. I'm on the list for the bowl. I'm hoping for something with a tango in it.
+
+? He moves up, to make room for you.
+* "You lose very cheerfully for a man without a car." [leverage+7, vince_odd]
+    vince (smile): It wasn't my car.
+    It takes you a moment to see that he's told you the truth.
+* Sit down. Tie his tie for him. [thrill+7, tied_tie]
+    He holds his chin up like a man at the barber's. He's got a pulse in his neck that's going rather faster than his jokes.
+    vince (soft): You're the only person on this boat who isn't sweating. Did you know that?
+* "What have the others drawn so far?" [leverage+5]
+    He counts them off on his fingers, and he misses nobody out: the lady, the captain, a bridge; the pianist, a watch; the dentist, fourteen candles.
+    vince: And the soprano gave her whole dessert to the owner's dog. I thought *that* one was sweet.
+    There's a dog? There's a dog. He sleeps on the stairs to the lower deck. And you can hear him from here, snoring like a man with a clear conscience.
+
+Four, then. It has a landing on it now.
+
+-> c2_safe
+
+:: c2_safe
+"And what's at the bottom of the stairs with the dog?" you ask.
+
+vince (calm): The safe. That's where he keeps his friends.
+
+He tells it lightly, looking at the ceiling. When your money's gone, the Baron lends you some. When that has gone too, he smiles and asks for a secret, as security. You write it down, you sign it, he ties a ribbon round it. He never sends a bill. He never makes a threat. He only knows. It's the politest blackmail on the whole of the Danube. And one day he asks you for a favour, and it's such a small one.
+
+vince: The red beard signed his ship's licence. The cook hasn't been paid for three years. The dentist brings him new guests, with money. They all come back every Thursday, and they all clap. You would, too, if a man had the worst thing you ever did in a drawer.
+
+? So that's what those teeth are. It isn't adoration. It's sixty people being blackmailed in evening dress.
+* "And what has he got on you, Vince?" [leverage+6]
+    vince (smile): A lie. A really good one. I'm rather proud of it, I signed it with somebody else's name.
+* "He asked me at supper what I'd put up if my chips ran out." [thrill+5, exposure+3]
+    vince (worried): What did you say?
+    "That I hadn't got any secrets, only habits."
+    He laughs so hard that he has to hold on to the sofa, and an old lady in the doorway hides her mouth behind her fan.
+* Look at the Baron through the open door, waving to people. [reputation+4]
+    He's feeding a truffle to a woman who hates truffles. She's eating it. You can see her swallow. He pats her cheek.
+
+-> c2_warn
+
+:: c2_warn
+You ought to tell someone. It's the sort of thing a person tells someone. Somebody's going to be robbed on this boat tonight, by several people who don't even know that they're doing it.
+
+? You look about for a sensible face.
+* The waiter with the silver tray. [warned=waiter]
+    "I think that there's something going on," you say quietly. "The papers. They fit together."
+    He doesn't drop anything. He looks at you kindly, as one looks at a person who has come down to breakfast in a hat.
+    "Madame is very quick," he says. "Most of us needed a rehearsal." And then, louder: "The pike-perch, madame, or the goose?"
+* The soprano, who's looking for her dog. [warned=soprano]
+    "Your forfeit," you begin. "The dessert. Did you ever ask yourself..."
+    She squeezes your arm. She has a grip like a stagehand.
+    "You're *lovely*," she says. "Is this your first time?"
+* The captain, who's come in for a coffee. [warned=captain]
+    judit (cold): There's a boat following us. No lamps. I expect you'd seen that.
+    You hadn't. {watched_dark ? But you'd seen fourteen candles go out, on just that side. | It's black as a hat out there on that side.}
+    judit: Then you haven't seen it. That's the way.
+
+You stand there with your mouth a little open. It isn't a good look, and nobody is looking. That's what's so odd. Nobody asked you what you meant.
+
+~ judit
+!buzz
+< 00:20. Kilometre 1632. Wind nil. Passenger in green dress asking questions. Course unchanged.
+
+-> c2_double
+
+:: c2_double
+!show denes calm
+There's a fresh pack on the little table, and the bank is sitting behind it. He's alone. You have an idea that he's been alone for some time and has kept other people out of the chair.
+
+denes: Twenty-one. One hand. Madame may put up whatever she can bear.
+
+They're Hungarian cards, acorns and leaves and hearts and bells, with William Tell on them. He deals you a ten and a seven. He's showing a ten himself. He waits, with one finger on the pack.
+
+? {chips} chips. He's looking at you and not at the cards.
+* Put it all in, and take another card. [thrill+9, bet=all]
+    {if ball=seven}
+    It's a nine. You didn't need a nine. He turns it round so that you can see that it's a very pretty one, with a little man asleep under a tree.
+    !set chips=0
+    {else}
+    It's the King of Hearts. In this game kings are only worth four, and they always look as if they knew. Twenty-one. He gazes at it for longer than anyone needs to gaze at a king.
+    denes (calm): The bank congratulates madame.
+    !set chips+60
+    {/if}
+* Put it all in, and stay where you are. [thrill+7, bet=stay]
+    {if ball=red}
+    He turns up a seven, takes an eight, and he's too high. He knocks twice on the cloth with one knuckle, for luck, or for you.
+    !set chips+40
+    {else}
+    He turns over his other card. It's another ten. He seems sorry. It's hard to be certain, it's a very small area.
+    !set chips=0
+    {/if}
+* "Not until you deal me one off the *top*, Mr Révész." [leverage+9, caught_deal]
+    It's the first time that you've seen him move quickly. It's only his eyelids.
+    denes (soft): Madame has very good sight.
+    He deals you one off the top. It's a king, who is worth four and makes you twenty-one. He pays you ten extra, like a man paying a fine.
+    !set chips+10
+* Get up. Turn your seventeen face down, and wish him good night. [reputation+5]
+    denes: Madame is wise.
+    He says it as though it were a pity, and he keeps ten for the table.
+    !set chips-10
+
+denes: {chips}. 
+
+-> c2_draw
+
+:: c2_draw
+!show baron smile, denes calm, piroska calm
+!sound crowd
+{if chips<=0}
+baron (smile): *Nothing* left? Oh, my dear! Oh, how heavenly! Bring the bowl!
+They bring the bowl. They bring everybody else, too.
+{else}
+"I'd like a paper," you say.
+Nobody says a word. You've still got gold in front of you. It has never, you gather, been done.
+baron (shocked): With *chips*? You want to do it for *fun*?
+baron (smile): Oh, I love her! Bring the bowl!
+{/if}
+
+Sixty people come in on tiptoe. The green silk rustles with them. You know this feeling. It starts at the back of your knees. You've got the lowest dress in the room and the straightest back, and you put your hand in the bowl up to the wrist, and you take your time.
+
+The croupier turns it. {watched_denes ? You saw him do that for the dentist. | It's just a finger's width.} A folded corner comes up against your fingertips, as a fish comes up to be fed.
+
+? You could take it. You could take another.
+* Take the one that he's giving you. [thrill+6, took_his]
+    You look at him while you do it. He looks at the bowl.
+* Push it aside and dig right down to the bottom. [leverage+6, dug]
+    You go through all forty with your fingers. The one that you come up with, from the very bottom, is the same one. He's much, much better at this than you are.
+* Hold it up to the lamp, unopened, for the people at the back. [exposure+7, thrill+5]
+    They like that. There's a sigh. Through the cream paper you can see the ghost of the ink, back to front. Violet.
+
+!sound paper
+You unfold it. The Baron claps his hands to his cheeks.
+
+*At two o'clock by the ship's clock, stand on the roulette table and be looked at. Let nobody look away for ninety seconds. How you do it is your affair.*
+
+!heart
+There's a two in it, and a ninety. There isn't a seven. But you know that violet ink. And you know what it is now, what you're holding. All of the others are the stairs.
+
+This one is the noise you make at the top, while somebody opens the door.
+
+baron: *Ninety seconds!* I shall die! What will you do? No, don't tell me!
+
+It's a quarter to one. The bowl's gone. They're all going back to their tables, chattering, and not one has asked you what you're going to do, or whether you mind.
+
+-> c2_fork
+
+:: c2_fork
+~ denes
+!buzz
+< The bank takes its pause at one, for ten minutes, among the wine. It does not expect company.
+
+~ baron
+!buzz
+< SIT WITH ME!!! I have the best chair and nobody ever takes it!
+
+~ vince
+!buzz
+< psst. green dress. i've just lost my last shirt stud & found out where they keep the blank papers
+
+? One hour and fifteen minutes. {name}, somebody on this ship has given you the last word in a sentence that you haven't read.
+* Go down among the wine, and ask the hand that wrote it. [thrill+5] -> a3_ink
+* Take the best chair on the ship, next to the man who's being robbed. [leverage+4, exposure+3] -> b3_chair
+* Blank papers? [leverage+7, thrill+4, way=pen] -> p3_ink

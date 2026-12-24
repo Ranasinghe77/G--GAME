@@ -1,0 +1,342 @@
+== 3 | Blank Paper | office | vince smile
+
+:: p3_ink @pen
+{chips} chips, one gambler, and a cupboard that belongs to the purser. {vince_odd ? *It wasn't my car*, he'd told you, and it's been bothering you ever since. | He seems to know his way about it remarkably well.}
+
+vince (smile): Mind the stamps.
+
+It's a tight fit. He's holding a match. {tied_tie ? You did up that tie yourself, an hour ago. It's come undone again, out of loyalty. | His tie has given up altogether.} On the shelf in front of your nose there's a ream of cream paper, cut into slips, and a bottle of violet ink with a steel pen lying across the top of it like a sleeping snake. Next to them there's a pile of used ones. *Dance with. Borrow the. Put out every.*
+
+"But these are the forfeits," you say. "The *guests* write the..."
+
+vince: One guest does. A guest with lovely handwriting.
+
+He holds up a score sheet from the wheel beside the pile. Seventeen, twenty-seven, seven. They've all got the same small hook.
+
+!clue sevens
+? The match goes out. You can hear him breathing, and grinning.
+* "The croupier. He's robbing the ship on slips of paper." [leverage+7]
+    vince: And nobody knows what they're part of, except him. It's gorgeous. I could weep.
+* "And who are you, that you know where the purser keeps his ink?" [leverage+8, vince_honest]
+    There's quite a pause for a man who talks so much.
+    vince (calm): Gaming authority. Inspector, second class. I've been losing the state's money on this boat for six weeks.
+    vince (worried): You could shout that up the stairs and I'd be in the river. I don't know why I told you.
+* Light another match. Hold it near his face. [thrill+8, close_match]
+    He's got a nice face when he isn't using it. He looks at you over the flame until it reaches your fingers, and then he blows it out for you.
+    vince (soft): That's against regulations. All of them, I should think.
+
+You uncork the ink.
+
+You've always been able to do hands. It isn't about the letters. It's about knowing what the person's afraid of. This one's afraid of leaving a gap. He sits up straight, he closes his loops, and he only lets himself go in one place, at the top of the seven, with a tiny little backward flick. It's like a man who dances only when he's alone in the lift.
+
+By the fifth slip you've got it. By the seventh you've got *him*, a bit.
+
+vince (shocked): Mother of God. Do me a tax return.
+
+? One ought to test it on somebody. Vince has got a waiter in mind, the solemn one with the goose.
+* *Kindly give your tray to the lady in green and curtsey.* [thrill+6, first=tray]
+* *Whisper to the lady in green what you are most afraid of.* [leverage+7, first=fear]
+* *Put your left shoe on the piano.* [thrill+5, exposure+3, first=shoe]
+
+He finds it under a coffee cup. He reads it. And he looks neither to the right nor to the left, and he doesn't smile, and he *does* it.
+
+{if first=tray}
+You're left with eleven kilos of goose on your arm and a waiter going down before you like a swan.
+{elif first=fear}
+He puts his lips to your ear. "That he won't look away," he whispers. "At two. That he'll look down and see us." And then he straightens up and asks whether madame would like the horseradish.
+{else}
+It stands there on the lid between two candlesticks, size forty-six, for the rest of the evening. The pianist plays round it.
+{/if}
+
+It goes all the way down to your heels. They've been told to do whatever the paper says. They've practised. And not one of them, in all that time, has ever thought that there might be somebody else on board with a pen.
+
+-> p4_obey
+
+== 4 | Everyone Obeys | casino | baron smile, denes cold
+
+:: p4_obey @pen
+You begin modestly. You're not a monster.
+
+*Tell the lady with the red shoes that you have loved her since Easter.* It turns out that he had. *Play something from this century.* *Kiss the captain's hand.* You leave them under ashtrays, in the folds of napkins, in the dentist's top pocket. In twenty minutes the salon has got a flush on it. People are laughing in places that weren't rehearsed.
+
+You sit in the middle of it with your ankles crossed, looking decorative. It's perfect, a low green dress. They look at you all the time, and there isn't one of them who sees that you've got violet fingers.
+
+? You've got a clean slip on your knee. What would you like?
+* *Give your chips to the lady in green. She is having a run of luck.* Ten copies. [leverage+6, exposure+5]
+    They come by one at a time, on their way to somewhere else. A red-bearded man puts down fifteen as if he were tipping a singer. The soprano adds nine and pats your cheek.
+    !set chips+100
+    {chips}. You've never been so well thought of.
+* *Say one true thing to the owner of this ship.* One copy, for the soprano. [reputation+6, true_thing]
+    She goes to him with a face like a woman going to the dentist. She puts her hand on his sleeve. "You've got goose in your moustache," she says.
+    He takes out his handkerchief. He's delighted. He tells everybody. He'd no idea, he says, and you see her go away rather quickly with her head down.
+* *Dance with the lady in green as though nobody were watching.* You slip it to Vince. [thrill+9, exposure+4, danced]
+    He reads it, and looks at you, and turns pink up to the tie. He dances very badly, and you have never laughed so much. He puts his mouth to your ear at the turn. "You know that this isn't his seven," he says. "The hook's *happy*."
+
+~ denes
+!buzz
+< There were forty papers in the bowl. There are now fifty-three people doing as they are told. The bank can count.
+
+You look up. He's at his wheel. He goes on dealing, he goes on raking in, and his eyes are moving over the room from hand to hand, as slow as a searchlight.
+
+? He goes over you, and past, and he doesn't stop. He's looking for someone who's writing.
+* > Perhaps somebody's playing. [thrill+7]
+    < The bank does not play. It is the thing that others play against.
+    > How lonely.
+    The ball goes round for a very long time.
+* > What will you do when you find her? [leverage+5]
+    < *Her.* Thank you.
+    Damn.
+* Drop your handkerchief, bend for it slowly, and stop up your inkwell. [exposure+6, thrill+4]
+    Eleven people watch you pick it up. He's the only one who watches the handkerchief. It has got a small violet flower on it that wasn't embroidered.
+
+-> p4_letter
+
+:: p4_letter @pen
+!show baron smile, vince worried
+It's while you're looking for more blotting paper, at the purser's desk, that you find the evening post. There's one envelope in it. *Baron Pazar. By hand. At one o'clock.*
+
+It isn't sealed. They're so sure of one another.
+
+*You will be robbed tonight, at two, by a woman in green.*
+
+!heart
+You read it through twice. It's in violet ink, with a hook on nothing, because he's been careful, and there isn't a seven in it. You look down at your lap.
+
+vince (soft): Oh, that's not nice. Oh, that's not nice at *all*. They needed someone to be holding the bag. That's a trap, that is, with a bow on it.
+
+? The post goes up in four minutes. You've got a pen.
+* Change it. *By a man in a white dinner jacket, with a fish in his buttonhole.* [thrill+9, leverage+7, letter=himself]
+    You have to lean on the desk, you're laughing so much. "He's *wearing* one," says Vince. "There's only... That's *him*." Yes. It is.
+* Change it. *By nobody. They love you. Sleep well.* [reputation+5, letter=love]
+    vince (sad): That's the cruellest one you've written.
+    You look at it. You had thought it was the kindest.
+* Leave it exactly as it is. Put it back. Now you know something that he doesn't know you know. [leverage+11, letter=green]
+    vince (worried): You're mad. You're absolutely... What are you going to do?
+    "Change my dress," you say, "for one thing."
+* Take it along. It's the only thing he's ever written to you. [leverage+6, thrill+4, letter=kept]
+    You put it where you keep important things. It's rather scratchy.
+
+And then you take a clean slip, and you think for a minute, and write the shortest one yet. You carry it over to the crystal bowl in front of everybody and drop it in.
+
+"Oh, but the *bank's* never drawn," you say to the Baron, with your eyes very wide. "Is that fair?"
+
+baron (shocked): Never! He never has! Oh, how *heavenly*! RÉVÉSZ!
+
+-> p5_draw
+
+== 5 | The Bank Draws | card-room | denes intense
+
+:: p5_draw @pen
+He comes in at twenty-five past one and closes the door behind him, and stands with his back against it. He has the paper between two fingers.
+
+*Go to the card room. Take off your cufflinks. Answer three questions, and use the word that you don't like.*
+
+denes (cold): That is not the bank's seven.
+"There isn't a seven in it."
+denes: No. The bank noticed that. It thought it very polite.
+
+He puts the cufflinks down on the green cloth, one, two. His sleeves fall open. He seems younger with wrists.
+
+denes: Three.
+
+He's lost a lot of blood from the face, and he's standing up very straight.
+
+? He's magnificently angry. {close_hands ? There's an inch between your hand and his again. | You find that you're enjoying it.}
+* "Whose ship is it?" [leverage+6]
+    denes (sad): My mother's. He won it from her with a marked pack, one Thursday. The pack's in the safe. It opens at two, for seven minutes, and his watch is seven minutes slow. I...
+    He stops. He looks as if he had bitten on something.
+    denes (soft): I was in the room. I was twenty-three. I was holding the lamp.
+* "Who else is in it?" [leverage+7]
+    denes: Everybody.
+    "I mean on the ship."
+    denes: So do I.
+    You think about the waiter, and the red-bearded man, and how nobody had asked. You'd thought that you were pulling strings. You've only been conducting a choir that knew the tune.
+* "And who's the woman in green?" [thrill+8, asked_green]
+    {if letter=kept}
+    You take the letter out from where it is and lay it on the table. It's warm. He looks at it like a man who's being shown his own X-ray.
+    {else}
+    He puts out a hand for the back of a chair.
+    {/if}
+    denes (sad): Someone I hadn't met. It had to be a stranger, someone who'd go home in the morning. I wrote it at six. You came aboard at nine. I've been looking for a way to unwrite it ever since, and I'm supposed to be good with a pen.
+
+!clue two
+
+"That's one," you say. "Two. Where's mine? I wrote a paper too. Green ink."
+
+He takes it out of his waistcoat pocket. {mine=worst ? *Tell us about the worst thing you ever won.* | {mine=knee ? *Go down on one knee to the person you've treated worst.* | *Take off everything that isn't yours.*}}
+
+denes: I didn't dare leave it in. It's the only one in three years that I'd have liked to have written.
+
+? He's holding it out to you.
+* "Then put it back where it belongs. Let it take its chance." [green_in, reputation+5]
+    He gives a small bow. He looks quite frightened. For three years there hasn't been any chance on this ship at all.
+* "Keep it. Three. What do you want, Dénes, apart from the ship?" [thrill+9, asked_want]
+    denes (worried): I've got a very short list. It used to have one thing on it.
+    You wait. He looks at your violet fingers.
+    denes (soft): Your *g* is better than mine.
+* "Three. If I'd been anybody else, would you have let them arrest her?" [leverage+7, reputation+4]
+    It's the longest of all the silences. He could lie. He's got his sleeves undone and he can't, somehow.
+    denes (sad): Yes. I think so. I'd like to have been asked that at six o'clock.
+
+The door opens. It's Vince, and he isn't grinning.
+
+vince (cold): I'm sorry. I'm so sorry, I like you both. I'm to have the police at the landing stage at six. I need one page out of that man's ledger, and I'll have it, and I'll have to give them sixty names to go with it. Blackmail's a crime. So is burglary.
+vince (sad): They're all *in* it. I counted. I've got the cook down as an accessory.
+
+-> p6_two
+
+== 6 | The Last Word | casino | baron smile, denes worried, vince worried
+
+:: p6_two @pen
+Ten minutes to two. Two men are looking at you, one of them with a badge and the other with no cufflinks. They both want the safe. They can't both have it.
+
+You sit down, and dip your pen.
+
+"Nobody's going to be robbed," you say, "and nobody's going to be arrested. Give me a minute. I'm writing the last one."
+
+It goes up to the platform on a silver tray.
+
+*At two o'clock, stand on the roulette table and be looked at. Let nobody look away for ninety seconds. How you do it is your affair.*
+
+baron (shocked): *Me?*
+
+He puts his hand on his heart. {true_thing ? He has seen to his moustache. | He looks as if somebody had given him a pony.} He looks round at all of them. You've never seen anyone so happy.
+
+And he gets up there. {letter=himself ? He has had a letter to say that a man in a white dinner jacket would rob him, and he keeps looking round for the fellow. | {letter=love ? He's got a letter sticking out of his breast pocket, next to his heart, and every so often he pats it. | {letter=green ? You're in the soprano's second-best black, and you've never been so inconspicuous. "Where's the lady in green?" he calls. "She'll miss it!" | He needs two waiters and a chair.}}}
+
+!sound applause
+He sings. He's got a dreadful voice. It's an old, silly song about a boatman, and it has a great many verses. And sixty people who have been waiting two months to look at their watches stand there with their mouths open. They can't look away. It's *awful*. He means every word of it.
+
+He's giving the performance of his life, to cover his own robbery. Down below, somebody's shoes are going very softly along the iron.
+
+? You've got ninety seconds. You've got the only pen.
+* Go down with Vince, and tear out his one page before Dénes gets there. [leverage+8] -> p6_page
+* Go down with Dénes, hold the lamp, and send Vince a paper of his own. [thrill+8] -> p6_lamp
+* Go down before either of them, and be in the rowing boat when the song ends. [exposure+5, leverage+10] -> p6_oars
+* Stay. Wait until he's bowed. Then take your chips to his table. {if chips>=100 and green_in} [thrill+9] -> g_table
+
+:: p6_page @pen
+!bg vault
+He finds it at once. It's on the top. *Ministry, Officials, Police.* His hands aren't steady.
+
+vince (shocked): That's my director. That's my *director*. No wonder they sent someone second class.
+
+He sits down on the floor next to the dog. {close_match ? He looks at you as he did over the match. | He looks about twelve hours older.} {vince_honest ? "I told you who I was in a cupboard," he says. "I've never told anybody. I thought, what's the harm, it's dark." | "I'm from the gaming authority," he says. "I expect you'd guessed. I lose too well."}
+
+? Upstairs there's another verse. Dénes stands in the door with a silk handkerchief in his hand, and he doesn't move.
+* "You need one name for your report, Inspector. You've got it in your hand." [leverage+9]
+    You watch him think it over. He's got sixty names in his notebook, one cook, one dentist. And one director. He licks his pencil and crosses out sixty.
+* "Write that the wheel was honest until midnight." [thrill+6]
+    vince (smile): And after?
+    denes (calm): After midnight it's tired.
+    Vince writes that down.
+* Take the notebook out of his hand and drop it to the dog. [thrill+8, exposure+3]
+    Zseton gives it his full attention. In a surprisingly short time there's hardly any crime left on the Danube at all.
+
+At six there are two policemen on the landing stage. They've come for a gentleman from the ministry, it turns out, and he isn't on board, so they go away again to find him.
+
+There's a boat tied up on the dark side, with nobody in it, and a pair of oars. Vince has got his shoes off. He's holding a hand out to you.
+
+vince (smile): I've got no job, no car, no shirt studs, and I know a place for breakfast. {danced ? You've seen me dance. It's all like that. | It isn't far. It's eleven strokes.}
+!set with_vince
+
+-> p6_shore
+
+:: p6_oars @pen
+!bg cellar
+The dog lets you by. You've brought him the rest of the goose.
+
+You don't take much. You take one silk handkerchief with William Tell in it. You take a box marked *Ministry*. It's all so neatly done up in ribbons that you feel you ought to leave a tip. And on the empty place on the shelf you put a slip of cream paper, in your very best violet.
+
+*Whoever finds this owes the lady in green a ship.*
+
+He'll like that. It's got a rather good *g* in it.
+
+The rowing boat's on the dark side, where there aren't any candles. The old engineer who's in it looks you up and down. He'd been told to expect a man with cufflinks.
+
+? "Where's Révész?" says the engineer.
+* Hand him a paper. *Get out of the boat, please, and say nothing.* [leverage+7]
+    He reads it by the refinery. He sighs, and gets out. They really are wonderfully trained.
+* "He's upstairs, listening to a song. Row." [thrill+7]
+    He rows. He's got forearms like a bridge, and in midstream he starts humming the chorus.
+* "I'm the woman in the letter." [reputation+4, exposure+4]
+    He takes off his cap. "They told us about you," he says. "I said that it was a dirty trick. I said so at the rehearsal." And he gives you the oars and climbs up the ladder.
+
+-> p6_shore
+
+:: p6_shore @pen
+!bg bridge
+!hide
+Eleven strokes. They call it the bank as well, you think, the thing you get to at the end of it. It's all reeds and mist and one astonished heron.
+
+{if with_vince}
+Vince rows like a man stirring soup. He goes on ahead, up the bank in his socks, to see about breakfast.
+
+You look back. She's lying at the landing stage with her lamps gone pale, all the gilt, all the glass, like a chandelier that somebody has put out for the dustmen. The Baron's giving the policemen a verse. You can hear people clapping, and it's late, it's ragged, it's got a yawn in it somewhere. It sounds real.
+{else}
+You look back. She's lit up from stem to stern, all the gilt, all the glass, like a chandelier that somebody has left out on the river. They've come out onto the deck. You can hear the last verse. You can hear them clapping, and it's late, it's ragged, it's got a sob in it somewhere. It sounds real.
+{/if}
+
+~ denes
+!buzz
+< {with_vince ? There is an empty chair at the wheel. The bank has looked at it several times. | There is a piece of paper on the shelf. The bank has read it several times.}
+< I have.
+
+? The gold telephone's got one bar left. It only knows the people on that ship, and it's going out of range.
+* > {with_vince ? Show your mother the cards first. Hold them up to a window. | Your mother's cards are hanging in a willow over here, in their handkerchief. Come and pick them.} [reputation+6]
+    < You could have had anything in that room.
+    > I know. I had a look.
+* > You owe me a ship, a coat and an apology. In that order. [leverage+6, thrill+4]
+    < The coat is on its way. The ship will take until Thursday.
+    < I am working on the last one. I've got as far as *I*.
+* > Keep practising your sevens. Yours are sad. [thrill+6]
+    < They used to be.
+
+< {asked_want ? You asked what was on my list, {name}. It has two things on it. This is a very bad moment to find that out. | Which way did you go? I'm looking, {name}, and I can't see you.}
+
+And then there's no signal at all, only a slim gold thing with a fish on it, as warm as your hand. You skim it out over the water. It bounces seven times.
+
+You've got one shoe, violet fingers, {chips} chips and nobody's leave. There's a road along the top of the dyke, with {with_vince ? the sun coming up on it | the moon on it}, and it looks as if somebody had put it out for you, like a carpet.
+
+!end oars
+
+:: p6_lamp @pen
+!bg vault
+!show denes soft, vince shocked
+You find a slip for Vince in your glove. You had written it an hour ago. You must have known.
+
+*Look the other way for ninety seconds. You'll never have a better reason.*
+
+He reads it. He looks at the badge in his hand. And then he turns round, very slowly, and he studies the rivets in the wall like someone in a museum. {danced ? "It's still a happy hook," he says to the rivets. | "Second class," he says to the rivets. "And I'll never make first."}
+
+You hold the lamp.
+
+Dénes lifts the handkerchief down from its shelf. He opens it on the palm of his hand. He was twenty-three, and he stood just like this, and held a lamp for a man in a white jacket, and he'd seen the light come through. That's what he's telling you. He's telling it to the cards. He'd *seen* it. A row of tiny stars, on the back of the Winter ace. He hadn't said a word, because he hadn't been sure, and in the morning he was sure, and there wasn't a ship.
+
+denes (sad): I've been looking for something to say since then. All I could think of was other people's sentences.
+
+? Overhead they've reached the last verse. You've got violet ink to the wrist, and so has he.
+* Give him the pen. "Write one that's yours." [thrill+8]
+    He writes it against the wall, standing up. He doesn't blot it. *Stay.* It hasn't got any sevens in it, and he's pressed so hard that it's gone through.
+* Kiss him. He's got the cards in one hand and no idea what to do with the other. [thrill+12]
+    He finds out. The lamp goes over. Vince says to the rivets that he can hear something, but that he couldn't swear to it in court.
+* "You could have told somebody. You could still. Out loud, up there." [reputation+6]
+    He goes white, and he nods. And he goes up those stairs in his open sleeves, two at a time, before he has got time to say *the bank*.
+
+The song's finished. When the two of you come up on deck, with your hands the same colour, they're all standing about, not knowing what to do. There isn't any paper for this part. The Baron's still up on the table, bowing. "They wept!" he's shouting. "Did you see? They *wept*!"
+
+And a small old lady with a fan goes up to him, and holds out her hand to help him down, and says, "Mind the step, Béla." But that's somebody else's story.
+
+It's five o'clock. Vince is writing his report. It says that the wheel was honest until midnight, and that he lost sight of things after that.
+
+denes (soft): I'd like to deal one hand. No chips.
+He cuts. He turns up Spring, a girl of twenty-five with flowers in her apron. You cut. You don't look at yours. You hold it up to the sunrise, with its back to him, and he laughs out loud, because you can both see it from there. It shines right through.
+
+"I win," you say.
+denes (smile): Yes. *I* do too.
+
+{asked_green ? He's written to the Baron. *I beg to correct my letter of last night. It was not a robbery, and I did not know her then.* | He's put his cufflinks in the bowl. It looks as though they're going to stay there.}
+
+And when the ship puts in there's a woman waiting on the landing stage in an anorak from the bus company. She's watching how he comes down the gangway. He's got his arm round somebody in a green dress. He isn't counting anything.
+
+!end dealer
