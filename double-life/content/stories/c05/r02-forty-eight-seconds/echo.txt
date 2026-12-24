@@ -1,0 +1,58 @@
+:: hook
+There are four seconds left until the doors close. You've still got your shoes on.
+
+It's your first evening in Baku. You've got a room on the ninth floor, a sunburnt nose and nobody to have dinner with. The atrium's as big as a cathedral. There's a piano somewhere. All the landings are empty, one above the other, twenty-two of them, like the tiers of a theatre on a Monday.
+
+The lift's made of glass. It's got a brass rail and a very faint hum.
+
+You were only going to go up to your room. You've pressed twenty-two by mistake.
+
+? The doors shut. It's going up. There's nobody there, not anywhere. The piano's playing something with three beats to it.
+* Tap your foot. Only the foot. [thrill+4]
+    It rings a bit, on the glass. And there's your hip, it's come along without being asked.
+* Look round. All the way up. Really nobody? [leverage+4]
+    Nobody. There are just doors. They've all got a tiny red light. That'll be the smoke alarm.
+* Take off your shoes. [thrill+6, exposure+3]
+    It's cool, it's smooth. You raise your arms. *Nobody'll ever know*, you think, and turn.
+
+:: echo_ilqar {if end=between or end=thirtyone or end=counterweight or end=floor23}
+~ ilqar
+< It's Ilqar. I had to inspect the lift in your building. By chance. I looked at the log. Somebody rides up to your floor every night at 3:10 and stays in the cabin for eleven minutes with the doors shut
+* > Who? [leverage+7]
+    < I've only got the weight. Eighty-one kilos. He doesn't move AT ALL. Nobody weighs that still
+* > What's he doing in there? [thrill+6]
+    < Listening. I know that needle. I used to be that needle
+* > Can you make it stop between floors? [reputation+4, leverage+4]
+    < I've already moved the screw. From tonight he'll be getting to know a piece of wall
+
+:: echo_teymur {if end=turned or end=ground or end=counterweight}
+~ teymur
+< Teymur, floor fourteen. I've been taking lessons. There was a new man in the class. He couldn't dance. But he knew what you do at second thirty-one
+* > You never told anybody? [leverage+7]
+    < I'd sooner sell my mother. He did it with the LEFT hand. The others have all got it wrong
+* > Then he was there. In the hotel. [thrill+7]
+    < There were 22 letters and 22 floors. I've counted the landings again. There were 23 people who paid
+* > Step on his foot. [reputation+5]
+    < I weigh 110 kilos. It'd be an honour
+
+:: echo_zivar {if end=ground or end=glasses or end=encore or end=turned}
+~ zivar
+< It's the old lady. I found one more film behind the chair. It isn't mine. Somebody had put a lens in MY room
+* > What's on it? [leverage+7]
+    < Me. In the chair. Looking at them looking at you. Twenty-one nights
+    < I have never been so ashamed. It's very well lit
+* > Now you know. [thrill+6]
+    < Yes. Yes, yes
+* > Was there a letter with it? [reputation+5]
+    < A card. "Thank you, that will do." I should like to see his face. One would so like to see a face
+
+:: echo_gulnar {if end=between or end=thirtyone or end=glasses or end=encore or end=floor23}
+~ gulnar
+< This is Gulnar from the towels. There was a room to be done on the ninth. YOUR old one. The guest had already left. He'd slept on the floor
+* > On the floor? [thrill+6]
+    < In front of the spyhole. He'd taken it out and put it in the other way round
+    < So one could see in from the corridor. Who DOES that
+* > Somebody who wants to know what it's like. [reputation+6]
+    < Then he's stupid. I could have told him what it's like
+* > Did he leave a name? [leverage+7]
+    < Your one
