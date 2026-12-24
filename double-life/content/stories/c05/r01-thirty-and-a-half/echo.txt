@@ -1,0 +1,80 @@
+:: hook
+It's a beer mat, and it's lying on your pillow. You didn't bring it home. On the front there's a skyline and the name of a bar on a fiftieth floor in Seoul. On the back somebody has written, very neatly:
+
+*One drink. It's paid for. Come up at a quarter past eight. There are four lifts, and three of them have walls. Do wear the dress. It has been waiting long enough.*
+
+You haven't told anybody about the dress. It's hanging at the very back, behind the winter coats, with the label still on. You bought it in June, by yourself, in cash.
+
+You look at it for as long as it takes to miss a train and catch the next one. Then there's marble under your heels, and four doors in a row, and one of them's made of glass.
+
+? Somebody knows what's in your wardrobe.
+* Take the glass one. You were always going to. [thrill+3]
+    It opens before you've touched the button.
+* Take a photograph of the beer mat first. [leverage+3]
+    In the picture you can read the ink straight through the cardboard, back to front. It says the same thing.
+* Hold the door for the people behind you. [reputation+2]
+    There are three of them. None of them says thank you. The lift does.
+
+:: echo_tak {if end=corner or end=wet_paint or end=unanimous or end=soup}
+~ tak
+< I've signed the gas bill
+< I've signed for a parcel for next door. I've signed next door's cast, he broke his wrist
+* > Is it still crooked? [thrill+2]
+    < Horribly
+    < {wrote_first ? I still can't do yours. Two letters wrong every time, just like you | I'm thinking of doing it bigger}
+* > How's he? [reputation+2]
+    < He rang the bell yesterday and asked if he might come in. He's got a key
+    < I let him stand there for a bit. It was lovely
+* > Has anybody asked about the drawings? [leverage+3]
+    < {way=parcel ? A man with a torch and a rope. He was in the lift shaft for an hour | A gallery. They want the whole dozen. I said I needed them for wrapping cakes}
+    < {kept_sketch ? He's got eleven. He'd like to know who's got the twelfth | And then he asked who you were. I said, that was the curtain}
+
+:: echo_pyo {if end=soup or end=ten_percent or end=certified}
+~ pyo
+!buzz
+< Good evening. It is nine o'clock. I hope that this isn't a bad time.
+< I'm practising how to ask people for things. May I ask you for something?
+* > Only if you do it from your own number. [reputation+3]
+    < This is my own number. I've thrown the other one in the river.
+    < {you_lead ? Would you come dancing? Se-ryeong says that I only learn it if somebody else leads. | Would you tell me honestly whether I've got anything on my tie?}
+* > Is it a signature? [leverage+3]
+    < No! No. It's an umbrella. I believe I left it with you.
+    < {wrist ? I look at people's wrists now. One sees such a lot. | It rained, and I thought of you, and then I thought that I mustn't write that.}
+* Let it ring. [thrill+2]
+    Four bars of accordion come out of your own telephone. You never put that on there.
+
+:: echo_ban {if end=clause or end=doors or end=unanimous or end=ten_percent}
+There's a silver lid on your doormat. You look up and down the stairs. Then you lift it, by one finger. There's an abalone tart, with a bite out of it, and a telephone, and the telephone lights up.
+~ ban
+< before you say anything. i was nervous
+* > What is it this time? [thrill+4]
+    < something in a museum. nobody's supposed to look at it for a whole night
+    < {stood_up ? you'd have to stand on something high. i thought of you | you'd have to stand in front of it. i thought of you}
+* > Two per cent. [exposure+3]
+    < four!! there was a survey
+* Eat the rest, and put the lid back outside. [reputation+2]
+    In the morning it's gone. There's a note from a Mi-ran. She'd like her jacket.
+
+:: echo_ok {if end=certified or end=clause or end=corner or end=wet_paint}
+~ ok
+< Good evening. You will remember me. I am the one who was not looking up.
+< {end=certified ? The picture is a small one. I shall expect you on Thursday. | I have had a great deal of time to read lately. I have now read every page of everything.}
+* > What do you want? [leverage+3]
+    < Your opinion. Somebody has sent me a photograph of a glass lift. There are five people in it.
+    < I count four. I have always counted correctly.
+* > I'm not for hire. [reputation+3]
+    < So you say. People do keep looking at you. I should charge for it, before somebody else does.
+* > How's the pear? [thrill+3]
+    < One has to wait for the right day. Then one must be quick.
+
+:: echo_guk
+It isn't your telephone that crackles. It's the grille in an ordinary lift, in an ordinary house, between the third floor and the fourth.
+guk (calm): Good evening. This is the man for the lift. Please don't be alarmed. One.
+He seems to be waiting for something.
+* Hold the button down. "Agreed with whom?" [leverage+4]
+    guk (worried): That's just it, miss. Somebody's paid. It's all in order, it's in block letters. Only, where it says who's to be notified, they've put you.
+* "How's the boat?" [reputation+2]
+    guk (smile): She leaks. I've never been so happy. I'm only here for the pump.
+    Then he lets you go, and the lift says thank you. It never used to do that.
+* Put your lipstick on. Somebody's bound to be watching. [thrill+4]
+    guk (soft): It suits you. The other lady who was in here earlier said that you'd do that.
