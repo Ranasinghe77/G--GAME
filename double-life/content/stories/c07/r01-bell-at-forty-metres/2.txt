@@ -1,0 +1,190 @@
+== 2 | The Long Way Home | harbour | frane cold, niksa worried, jerko worried
+
+:: c2_path
+"Who's Smilja?" you ask, and three men look at their feet.
+
+"Who invited you?" says Frane.
+
+It's a fair question, so you show them the card. Frane had thought it was the doctor. The doctor had thought it was one of Dinka's ideas. Nikša says, a bit too quickly, that he hadn't thought anything. Then all of them look at the fifth stone.
+
+dinka (sad): Somebody see her home. By the upper path. Not past the cafés.
+
+Which settles it, of course.
+
+? You'll want a witness. Preferably one who talks.
+* Take the diver. He's angry, and angry people forget to lie. [walk=frane]
+* Take the singer. He has stopped joking, and it must be hurting him. [walk=niksa]
+* Take the doctor. He looks as if he'd crack if you tapped him. [walk=jerko]
+* Take nobody. Let the village tell you. [walk=alone, thrill+5, exposure+4]
+
+{if walk=frane}
+The cliff path takes twenty minutes, and for fifteen of them he says nothing. You can hear him not saying it.
+frane (cold): It was her dress.
+You wait. You're learning.
+frane: Smilja Vitaljić. A year ago, the third night.
+frane (sad): Five of us swam out. The bell rang five times. Four of us came back. The court says drowned.
+He breaks a stalk off a bush, smells it, seems to remember why he shouldn't, and throws it over the edge.
+{elif walk=niksa}
+niksa (sad): She's my cousin. Was. Is. How do you say it? There's a paper from the court in Split to say she's dead, with a stamp on it. It's a very good stamp.
+"What happened?"
+niksa: Third night, last August. Five of us go in. I hear the bell five times, everybody hears it, so she got there, you see? She rang it. And then there's four of us on the rock and five towels.
+He starts to sing something, to be helpful, and it turns out to be a sad one.
+{elif walk=jerko}
+jerko (worried): The court in Split declared Smilja Vitaljić dead in March.
+"She drowned?"
+He walks into a fig tree and begs its pardon.
+jerko: A year ago, on the third night, five of us swam out, the bell rang five times, and four came back. The court asked me about water temperature and how long a person can last in it. I gave them the figures.
+You notice that he hasn't answered. You notice him noticing.
+!set doc_stops
+{else}
+Where the path comes down to the first houses an old man is sitting on a wall with a cigarette. He gets up. He takes off his hat.
+"Smilja," he says. Then he sees your face. "Forgive me, miss. It's the dress."
+He tells you the rest because it's late and because he'd like to have it told. A year ago, the third night. Five swam out, the bell rang five times, four came back. In March the court in Split declared her dead. There was nothing to put in the coffin, so they put in her swimming medals.
+"It was too light," he says. "You could feel it on your shoulder."
+{/if}
+
+!clue five_rings
+
+-> c2_cafe
+
+:: c2_cafe
+!sound crowd
+Komiža goes to bed late in August. The whole waterfront is still out, four cafés, a queue for ice cream, a table of old men slapping down cards.
+
+{walk=alone ? You take one breath at the corner of the old Venetian tower, and walk round it. | At the old Venetian tower you tell your escort to stay where he is. This part you want to do by yourself.} And the noise goes out. It goes out table by table, from the near end to the far end, at exactly the speed you're walking.
+
+You know about being looked at. You've arranged it often enough. This is a kind you haven't had before. A hundred and fifty people are staring at you, and not one of them is looking at *you*.
+
+? Two hundred metres to your door. *Slowly*, the message said.
+* Slowly, then. Down the middle, chin up, and meet every eye. [thrill+10, exposure+9, paraded]
+    So you make them. You go from face to face, and you don't let one of them off until he has got as far up as yours. It takes a while. By the last café they are looking at you all right. Somebody even says good evening.
+* Stop at the loudest table. "Go on. Who do I look like?" [thrill+6, leverage+5]
+    An old man has just laid down an excellent hand of cards, face up, without noticing.
+    "Nobody, miss," he says. "It's the dress that looks like somebody."
+* Let them look at the dress. You look at them. [leverage+8, read_faces]
+    Most of them are only sad. A waiter crosses himself with the tray still in his hand. But sad people look down, or look away, and at the last table there's a man doing neither. He is doing sums.
+* Walk faster. The back of your neck has gone cold. [exposure-3]
+    The silence keeps up with you without any trouble. It isn't even out of breath.
+
+At the last table sits a man in a linen suit that has never met a sardine. He has been smiling since you came round the tower. He looks at the dress, and the smile stays exactly where it is, but the glass in his hand has begun to ring, very softly, against his saucer.
+
+-> c2_room
+
+:: c2_room
+!bg apartment
+!hide
+Your room is over the bakery. You lock the door, which you haven't bothered to do before, and you go through the pocket.
+
+At the bottom there's a sprig of small yellow flowers. There's your curry smell. *Smilje*, they call it. Immortelle. It grows wild all over the island, and it keeps its colour for years after it's been cut, which is why people put it on graves.
+
+You press the stem with your thumbnail. It's wet. Somebody picked this today.
+
+!clue fresh
+
+~ number
+!buzz
+< one question
+< when you came into the light. who looked guilty
+
+? You sit on the bed with a dead woman's flower in one hand and a live number in the other.
+* > The diver. He told me to take it off. [blamed_frane, leverage+2]
+    < yes
+    < i thought it would be him
+* > The old lady. She sat down on a wet rock. [named_dinka, leverage+4]
+    < she's sixty-six. she's allowed to sit
+* > All four of them. [told_all, leverage+3]
+    < damn
+* > Give me back my dress and I'll tell you. [bargained, thrill+4]
+    < no
+    < it's got TWO pockets
+
+> Who are you?
+< i've only ever had the one
+< pocket i mean
+< go to sleep. you ring like a cow with opinions
+
+-> c2_dawn
+
+:: c2_dawn
+The bakery lights its ovens at four, and by five your floor is too hot to sleep over. You stand at the window in a T-shirt.
+
+Flat calm. A small white cap is going out across the bay, dead straight, to the buoy and back again. Dinka. Every morning at five, your landlady says, winter and summer. Half the village puts the coffee on by her.
+
+At six a little blue boat putters out along the same line. That's Frane. He leans over beside the buoy, does something under the water, wipes his hands, takes a turn round the white yacht, and comes home.
+
+You think: what a peaceful place.
+
+-> c2_bread
+
+:: c2_bread
+!bg market
+At eight you go down for bread.
+
+"Again?" says the baker.
+
+"Again what?"
+
+"You've had yours. An hour ago. One white, one brown, no good morning, and you didn't pay." She looks you over. "You looked nicer in the yellow."
+
+!clue yellow
+
+? Two loaves. You've heard about two loaves quite recently.
+* "Which way did I go?" [thrill+4]
+    "Up the steps, in your sunglasses, in a great hurry." She sniffs. "You'd already started on the white one."
+* Pay for all of it. Yours, and yours. [reputation+5, paid_bread]
+    It's an odd feeling, settling up for a woman who's been out in your dress. The baker thaws, and puts a fig in the bag.
+    "You looked thin," she says. "Earlier, I mean. You're all right now."
+* "And how did I seem to you?" [leverage+4]
+    She thinks about it honestly. "Hungry," she says. "And very pleased with yourself. Like somebody who's been let out."
+
+-> c2_company
+
+:: c2_company
+!show tvrtko smile
+!bg harbour
+You've hardly sat down outside with your coffee when the linen suit pulls out the other chair.
+
+tvrtko (smile): Tvrtko Galić. It means firm. In both senses. My mother had plans.
+He takes the pot out of your hand and pours for you. He looks at your bread.
+tvrtko: Only the one loaf? Our doctor buys two every morning. And he lives alone.
+
+He says it lightly. He gets every word right.
+
+{if fee=cafe}
+tvrtko: And you swim across the harbour at noon because that's when the café is full. I was flattered. This is my regular table.
+{elif fee=fish}
+tvrtko: And here's our marine biologist, who has never met a fish socially. I laughed out loud.
+{elif fee=scared}
+tvrtko: And you're not that fast, you were scared. It looks the same from outside. I thought that was rather fine.
+{else}
+tvrtko: And you read other people's postcards. Every chance you get. I feel we shall be friends.
+{/if}
+
+!clue word_for_word
+The coffee goes on arriving in your cup. You said that at half past midnight, on a rock, to four wet people and a lamp. It is ten to nine.
+
+? He leans back to see where it has hit you.
+* "Who told you that?" [leverage+3]
+    tvrtko (calm): Oh, nobody ever tells me anything. I hear stories.
+* Smile, and let him wonder how much you know. [leverage+7, kept_face]
+    It isn't hard. You think of something pleasant and you don't tell him what. After a while he starts to straighten the cutlery.
+* Let the milk jug have an accident. On linen. [thrill+8, spilled]
+    It's a small jug, but it gives everything it's got. He stands there with his arms held away from his sides, dripping on his own shoes.
+    tvrtko (cold): This suit cost eight hundred euros.
+    "Then you'll have a story about it," you say.
+
+tvrtko: Lunch. On board, at one. Do wear the blue. I'm so curious to hear where you found it.
+
+He slides a card under your saucer and leaves too much money on top of it.
+
+-> c2_fork
+
+:: c2_fork
+{name}, you tell your coffee, there's still a ferry.
+
+There's a white card under your saucer. On the mole, next to a little blue boat, Frane has put down a bucket and two scrubbing brushes, and he's looking at you as if you were late for something. And at the top of the steps behind the church, for one second, at the corner of a wall: yellow.
+
+? The second swim is at midnight. The day is your own.
+* Go and find out who the second brush is for. [thrill+4, way=keeper] -> a3_boat
+* Have lunch with the man who hears stories. [leverage+5, way=buyer] -> b3_go
+* Run. That's *your dress*. [thrill+7, way=ghost] -> c3_steps

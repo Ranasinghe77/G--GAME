@@ -1,0 +1,358 @@
+== 3 | You Have Been Here Already | street | jerko worried
+
+:: c3_steps @ghost
+Komiža goes uphill like a ladder. You take the steps two at a time, and wherever you arrive, you've just left.
+
+"Forgotten something?" says the woman at the post office. You posted a letter ten minutes ago, to a court. You had no change.
+
+"Good on you," says an old man outside the church. You lit a candle, apparently, and then you swore at it.
+
+And at the ferry office the clerk looks up from his fan and sighs. "It's still Thursday, miss. Half past five. One passenger. Name of {name}." He turns the book round to show you. It's quite a good imitation of your signature.
+
+? You've got a stitch, and she has got a head start, your dress and your name.
+* Stop running. Think. Where would you go with two loaves of bread? [leverage+7, bread_trail]
+    The white one was already started. You look down. There's a crumb on the third step. There is another on the fifth. God bless a greedy woman.
+* Take off your sandals and *run*. [thrill+8, exposure+3]
+    You go over a wall, through somebody's washing, and past a goat that has clearly seen all of this before. Yellow, at a corner. Yellow, behind a fig tree. A door bangs.
+* Text her. [thrill+5]
+    ~ number
+    > That's MY dress.
+    < it suits me
+    > It's got my ferry money in it!
+    < it had
+    Somewhere above you, behind a green door, a phone goes *ping*.
+
+{spilled ? There's still milk on your wrist. | There's jam on your thumb.} The door is green, and it has a brass plate. *Dr J. Mladineo. Please ring. Please don't knock.*
+
+-> c3_doctor
+
+:: c3_doctor @ghost
+!bg pharmacy
+He opens it with a cup in each hand.
+
+jerko (shocked): Good morning. Two cups. I'm thirsty.
+
+It isn't even a lie, you realise. You can see that he *is* thirsty. He's a man who picks his way through the truth like somebody crossing a stream on stones.
+
+He's standing so as to block your view of the corridor. He's not built for it. {bread_trail ? There's a crumb on the doorstep. He puts his foot on it. | There are two pairs of sunglasses on the hook, and one of them is yours.}
+
+? You could look past him. It's more fun to look straight at him.
+* "Is she alive?" [leverage+5]
+    jerko (worried): I can't answer that.
+    "You mean that you won't."
+    jerko: I mean if I open my mouth, it will be the truth. It's a defect. I've had it all my life.
+* "The court *says* she's dead. What do *you* say?" [leverage+7]
+    {doc_stops ? He remembers you noticing, last night, by the fig tree. He shuts his eyes. | He looks at the ceiling. It isn't any help.}
+    jerko: I gave the court the temperature of the water. It was correct to one decimal place.
+* Hold out your wrist. "I've been running. You'd better check that." [thrill+7, pulse]
+    He puts down both the cups. He can't help it, it's a wrist. Two cool fingers, and his eyes on the clock.
+    jerko: A hundred and eleven. You ran up the steps?
+    "I've been standing here for five minutes, Doctor."
+    He goes on holding it. A slow, magnificent blush comes up out of his collar. "A hundred and fifteen," he says.
+
+jerko (sad): I'm so bad at this. I've had a year of it. I tell people the exact truth and I stop two words early, and then I lie awake.
+
+He puts bread, batteries and a tin of peaches in his doctor's bag. He looks at the bag. He looks at you, in yesterday's rope-soled shoes.
+
+jerko: I'm going to see a patient. I can't tell you not to follow me. I'd only be wasting my breath.
+
+It's twenty minutes round the headland in a boat that he rows like a man apologising to the water. There's a hole in the cliff there, square and black and taller than a church door. The navy cut it, to hide submarines in. He ships the oars, and you slide in out of the sun. It's as cold as a cellar. Water knocks on stone.
+
+Something yellow is hanging on a washing line. And a voice says, out of the dark:
+
+"Mind the step, it's wet. And I'm dead, so be nice."
+
+-> c4_smilja
+
+== 4 | Officially | cellar | smilja smirk, jerko worried
+
+:: c4_smilja @ghost
+There's a mattress, a camp stove, forty books about feet, and a woman of about thirty in a man's shirt, eating bread. She looks you up and down as if she'd ordered you from a catalogue. {counted ? So here's your sixth. | So that's who was out there in the dark, with your dress over her arm.}
+
+smilja (smirk): You ring like a cow. But you walk like a ship. I watched you from the doctor's roof. The *cafés*. I nearly fell off.
+"You're Smilja Vitaljić."
+smilja: The court says no.
+
+? She has got jam on her chin. For a drowned woman she's in very good health.
+* "I want my dress back." [thrill+4]
+    smilja: It's drying. I sat in something. {bargained ? You did say that you'd bargain. | It's got TWO pockets.} Take the blue one, I've always hated it.
+* "Five rings. You got to the bell. What happened then?" [leverage+7]
+    She stops chewing.
+    smilja (cold): Good. Somebody can count.
+* "You dressed me up as your *ghost*." [leverage+5, angry_smilja]
+    smilja: Yes.
+    smilja (sad): I'm sorry about that. I've had nobody to be polite to except him, and he does enough for two.
+
+She tells it with her mouth full. A year ago she was last. There was a jar hanging on the chain, right under the bell, and the sea was sparking so hard that she could read by it. Four slips of paper. All of them were in there, all her friends, word for word, with a price each. Hers said three thousand.
+
+smilja: One of them sold me. One of the four. And they were all sitting on that rock with towels, waiting for me to come back and be told I was paid up.
+smilja: So I swam the other way.
+
+"But to be *dead*..."
+
+smilja (smile): Have you ever tried to buy land from a dead woman in Croatia? I've got forty-three cousins, and thirty of them are in California. The court has to write to every one. I didn't die to hide, sister. I died to get into the queue.
+
+It's the most beautiful thing that you have ever heard. You sit down on the submarine navy's cold stone and laugh until it echoes.
+
+!clue five_rings
+
+? And then it isn't so funny, because Nikša has found a way round the queue, and he signs on Thursday.
+* "And last night you wanted to see who looked guilty." [leverage+4]
+    {told_all ? "And you told me ALL of them," she says bitterly. "I'd ironed a dress for that." | {named_dinka ? "And you said the old lady sat down. That's no use. She's got a knee." | "And it's Frane," she says. "I always knew it would be Frane. He keeps the chain."}}
+* "Why me?" [thrill+5]
+    smilja: You swim at noon for people you don't know. I thought, she won't mind being stared at. I thought you might even be good at it.
+    {paraded ? "You met every eye," the doctor puts in. "I watched it too. It was extraordinary." | "You were," the doctor puts in, and drops a tin of peaches.}
+* "Show me the jar." [leverage+6]
+    It's behind the feet. It's the sort for peaches. She doesn't touch it. She points with her toe.
+
+There's one slip that she knows by heart. She holds it out to you between two fingers.
+
+*S. V. signed for the grandmother. Left hand. 3,000.*
+
+smilja: And there's the thing. I never said that.
+"You never signed?"
+smilja: I never said which *hand*. I told it on the rock two years ago, I said that I'd signed for her because she died on the Thursday and it was due on the Friday. I never said it was the left. Whoever typed that has put it in for themselves. They were just showing off.
+
+You look at each other.
+
+Then somebody knows a thing that nobody was told. And if you were to say it wrong, in front of them, quite loudly...
+
+-> c5_rock
+
+== 5 | Left Hand | beach | dinka calm, frane intense, jerko worried
+
+:: c5_rock @ghost
+The wind's in the south, and nobody likes anybody. You all swim anyhow, and it's like being beaten up by laundry. {pulse ? The doctor's last again. When you ask him for the temperature he tells you your pulse. | The doctor is last again, and pays with something very small about a library book.}
+
+You wait till the cake has gone round. The lamp's jumping. Frane sits with his back to the dress, and Nikša isn't singing, and Dinka's hands are lying in her lap.
+
+{asked_stone ? This is the stone you asked about. Number five. It's got a chip out of one side. You sit on it, in the blue, and you let them look. | You sit down on the fifth stone, in the blue, and you let them look.}
+
+? You've got one line to say. It all depends on how you drop it.
+* Offhand, to the lamp. "So this is hers. The one who forged the old lady's name." [leverage+8]
+* As a toast. "To Smilja, who signed for her grandmother." [thrill+6, exposure+5]
+* To Nikša, like gossip. "Is it true about your cousin and the deed?" [leverage+6, needled]
+    niksa (angry): Who told you that? That's paid. That *stays* here.
+
+"With her right hand," you say. "Poor thing. I heard that she practised it all night, with her right hand."
+
+You don't look at any of them. You look at all of them. Frane has gone white and he's staring at the ground between his feet. Nikša has opened his mouth to defend her. The doctor has stopped breathing. Any one of those would do. Any one of them looks like a man with a jar.
+
+dinka (calm): Left, dušo.
+
+It's so gentle. She's picking a crumb off her skirt.
+
+dinka: It was the left. The grandmother was left-handed. One ought to get these things right.
+
+!clue fingers
+And her ten fingers run along her knee, and go back, and put it right.
+
+? Nobody else has noticed. The lamp hisses. It's all happening inside your own two ears.
+* Keep your face exactly as it is, and ask for more cake. [leverage+8, kept_still]
+    "It's *so* good," you say. She cuts you a big one. You eat all of it. It's like swallowing a cushion.
+* Look at the doctor. [leverage+4, jerko_in]
+    He heard. He's a man who listens for a living. He's gazing at Dinka's hands, and two big tears have run down behind his glasses and are waiting there.
+* "How did you know that, Dinka?" [thrill+7, reputation+3, asked_dinka]
+    It's the first silence on that rock that has ever been hers.
+    dinka (smile): Why, she told us.
+    "No," says Frane slowly. "She didn't."
+
+-> c5_after
+
+:: c5_after @ghost
+!bg cellar
+!show smilja shocked, jerko sad
+{asked_dinka ? You left them on the rock, not looking at each other. | {kept_still ? You can still taste the cake. | You came straight from the rock, with the doctor, and neither of you has said a word.}}
+
+"No," says Smilja. "Try again."
+
+You've told her twice. She's standing at the edge of the black water with her arms wrapped round herself.
+
+smilja (angry): She held my *chin* up. When I was learning. She'd one hand under my chin and she said, *kick, I've got you.* It's Frane. It's got to be Frane, I've been hating him for a YEAR.
+
+? The lamp makes her shadow enormous on the navy's wall.
+* "He dived for you for eleven days." [reputation+5, frane_clear]
+    She didn't know that. The doctor had thought that somebody else had told her. She sits down on the mattress as if her strings had been cut.
+    smilja (sad): Eleven?
+* Say nothing. Put the blanket round her, and hold on to both ends. [reputation+4, trust+1]
+    She's all elbows. It takes a while. Then she's crying so hard that the tunnel does it with her, a whole platoon of women crying, away into the rock.
+* "You heard *left*, Smilja. You knew it as soon as you heard it." [leverage+5]
+    smilja: Yes.
+    smilja (sad): I think I knew it when I saw the g.
+
+Jerko rows you home without a light. {jerko_in ? "I bought the flour for that cake," he says once, in the middle of the bay. | He doesn't say a word about the temperature.} Under the oars the green has come back, a small flash at every stroke, and he's looking at it, and then he's looking at you.
+
+? He's stopped rowing. He doesn't seem to know it.
+* Lean across the oars and kiss him. [thrill+10, kissed_jerko]
+    He's very careful, and very thorough, and his glasses fog. "I don't know what that was," he says at last. "I'd have to take several more readings."
+    The boat has drifted round in a complete circle.
+* "You could have told somebody, Jerko. In a whole year." [jerko_in, reputation+3]
+    jerko (sad): I told everyone. Every day. I bought two loaves. Nobody asked me why.
+* Trail your hand in the water, and let him look. [thrill+6, exposure+4]
+    You draw a long slow line with one finger, and it burns, and closes. He watches it as if it were the first thing he had seen in months that didn't need treatment.
+
+It's then that you see the other light. It's a cold white one. It's coming round the headland from the tunnel, on a small fast boat, and there's a man standing up in it in linen.
+
+~ tvrtko
+!buzz
+< Two loaves, I read. And I thought, for whom? Kindly tell Miss Vitaljić how happy I am that she is in good health.
+< A dead woman can wait for years. A live one with a forged deed goes to prison. She may sign on Thursday at nine, in person. Regards, T. G.
+
+-> c6_before
+
+== 6 | Six Rings | cellar | smilja intense, jerko worried
+
+:: c6_before @ghost
+smilja (cold): So I'm to be alive for him. After all that trouble.
+{frane_clear ? She has been saying "eleven days" to herself since last night, in different voices. | She hasn't slept. She's read the same page about feet for four hours.} {angry_smilja ? "I'm not making a ghost out of you twice," she adds. "Whatever we do." | "Whatever we do," she adds, "I'm not doing it on one loaf."}
+
+It's Wednesday. Tonight's the third night. Outside in the bay the sea's as flat and heavy as lead, and the doctor says that there's a storm coming, and that he'd like it minuted.
+
+There's a ferry ticket on the stove, propped against the peaches. Half past five tomorrow morning. One passenger, in your name.
+
+? Smilja's looking at the ticket. You're looking at Smilja.
+* "Come back tonight. Not for him. In front of *everyone*, and say it before he can." [leverage+8, thrill+5] -> c6_alive
+* "Use the ticket. Be me. I'll be you for a day." [exposure+6, reputation-4] -> c6_swap
+* "Dinka's never been last. Not in thirty-nine years. What if nobody were polite?" {if read_log} [thrill+9] -> x_plan
+* "First tell Frane. You owe him eleven days." [reputation+6, frane_clear, told_frane] -> c6_frane
+
+:: c6_frane @ghost
+!bg houseboat
+!show frane calm
+You find him on his boat, scrubbing something that's already clean.
+
+"Smilja is alive," you say. "She's in the submarine tunnel. She's got your jumper. No, I've got your jumper. She'd like you to know that she's hated you all year, and that it was a mistake."
+
+He puts down the brush. He picks it up. He gets as far as the ladder, and he comes back, and very seriously he hands you the brush.
+
+frane (soft): Hold that.
+
+And he goes off the end of the mole in his clothes.
+
+~ number
+!buzz
+< he's HERE
+< he swam. he's dripping on my feet books
+< he won't stop saying sorry. how do you turn it off
+> You don't.
+< ok
+< ok we're doing it tonight. all of it. in front of the whole bloody village
+
+? It's a long way from here to midnight. She'll want it done properly.
+* Go and see Nikša about his tour boat. [leverage+6, tour]
+    niksa (worried): A *what* night?
+    "A special," you say. "Sell every seat. Tell them that this time there's a guarantee."
+* Go and buy her two loaves of bread, and pay for them in your own name. [reputation+5]
+    {paid_bread ? "You again," says the baker. "That's five." She puts in a fig. | "So there *are* two of you," says the baker slowly. She looks at the bread, and works it out, and has to hold on to the counter.}
+* Iron the yellow dress. [thrill+4]
+    You do the pockets last. Both of them. If you've got to lend it, it may as well be seen.
+
+-> c6_alive
+
+:: c6_alive @ghost
+!bg beach
+!show dinka calm, frane intense, niksa worried
+Midnight. {tour ? There's a boatful of tourists off the rocks, thirty-four of them, holding up their phones. | There's a tour boat off the rocks, with her engine off, because it's Nikša's best night of the year and he never learned to say no.} You fold your clothes on stone number five. Black sky. Black sea. You put in one foot, and it flashes.
+
+There's thunder somewhere, thinking about it. You swim out, the five of you, in green fire, in front of an audience, and you've never been so conscious of your own elbows.
+
+You ring first. You've got a reputation to keep up. One.
+
+Frane. Two. Nikša. Three. Dinka's small hand on the rope, four, and the doctor, wheezing. Five.
+
+And then you all hang there on the cage, and nobody swims back, because you've said so. "Wait," you've told them. "Just count."
+
+!heart
+A long way out, on the seaward side where there's nothing until Italy, something has started to burn.
+
+It's a swimmer. It's coming in slowly, a long easy stroke, dragging a green cloak behind it as wide as a street. On the boat all the phones go down. You hear a woman say "Oh," quite quietly. It comes on. It comes right in among you, between Dinka and the doctor. An arm goes up out of the light.
+
+Six.
+
+{told_frane ? Frane says nothing. He's known since noon, and it's no help to him at all. He's holding on to the cage with both arms. | Frane lets go of the cage. He goes under without a sound, and has to be pulled up again by the collar he isn't wearing.}
+niksa (shocked): I've been doing the voice all *wrong*.
+
+? Smilja's hanging on to the rope by one hand, blowing like a seal, and she's looking at Dinka.
+* "Don't say it here. Say it where they can all see you." [exposure+6]
+    So she climbs up on the cage. Somebody on the boat has the sense to put a searchlight on her.
+* Take Dinka's cold hand under the water, so that she can't let go. [reputation+5]
+    It's a very small hand. All its fingers are moving.
+* Say nothing. You've been looked at all week. It's her turn. [thrill+6]
+    You let yourself sink as far as your chin. It's remarkably pleasant. From down here, you see how it must have looked.
+
+"I'm Smilja Vitaljić," she shouts, to the boat and the rock and all four cafés. "I'm NOT dead. I forged my gran's name on a deed, WITH MY LEFT HAND! And I'd do it again!"
+
+It goes round the bay and comes back. {needled ? "So much for *that stays here*," says Nikša faintly. | Dinka has shut her eyes.} You can hear a village thinking.
+
+And someone, over by the card table, half a mile away in the still air, shouts, "WE KNOW, LOVE!"
+
+-> c6_after
+
+:: c6_after @ghost
+!bg harbour
+!show dinka sad, smilja intense
+The storm comes, and breaks everything it can find in twenty minutes, and goes. At three in the morning you're all in the bakery, because it's warm there. Dinka has asked for a chair by herself.
+
+dinka: I never thought you'd *look* in the jar. You were always such a fast swimmer.
+smilja (sad): I was last, Dinka.
+dinka (sad): Yes. I had let you be last. I was tired that night.
+
+She takes a key from her neck and puts it on the counter between the loaves. Behind it there's a wardrobe, she says, and thirty-nine years. She'd be obliged if somebody would help her carry it down.
+
+At nine o'clock there's a notary on the waterfront with a folding table, and a man in linen with his own pen. He has got a paper that says forgery. He's got it ready.
+
+? Smilja walks up to the table, in front of everybody. She looks round for you.
+* "Tell him your story, Mr Galić. I believe we've all heard it." [leverage+8]
+    He looks at the cafés. Every chair has been turned his way. An old man is mouthing the words *left hand*, so as to help him along.
+    tvrtko (cold): There's a price for that kind of thing.
+    "There was," you say. "It was three thousand. Then she shouted it across a harbour."
+* Go and stand next to her. In the blue. [exposure+5, thrill+5]
+    Two women, two dresses, one size. He looks from the one to the other, and you see him get the two of you mixed up, and give up, and put the cap on his pen.
+* {kissed_jerko ? Look at the doctor. He's standing up straight. | Look at the doctor. He's got something to say, for once.} [reputation+4]
+    jerko (intense): She's alive. I've known for a year. I lied to a court.
+    He seems to be listening to the sentence. It has got both its last words.
+    jerko (smile): Goodness. That's much better.
+
+It'll be a year before the court admits it. They have to write to California. But the clerk from the ferry office brings a form, and at the bottom, where it says *Name*, she writes it with her left hand, in full, taking her time.
+
+{told_frane ? Frane's standing behind her. He's waiting. He's got the look of a man who has found out what it's for. | Frane has brought her a goat. Nobody has explained it to you, and you find you don't want them to.}
+
+And then she turns out both the pockets of your dress, to show the notary she's got nothing to hide, and half a bread roll falls on the deeds.
+
+!end alive
+
+:: c6_swap @ghost
+!bg ferry
+!show smilja sad, jerko sad
+It's a bad plan, and it's perfect. He's waiting at nine for a live woman with a forged deed. He'll find a dead one, with a queue.
+
+On the third night you swim in the blue dress. You all but drown in it. You ring second to last, and you wait till Galić's telescope has had a good look at the drowned woman's dress, coming up the ladder in the lightning, in front of a boatload of tourists who scream like a football crowd. {tour ? Thirty-four of them. | Nikša gets his first ever tip.} He'll swear to anybody who'll listen that he saw her there at half past one.
+
+At half past five she's on the car deck in yellow, in your sunglasses, with your ticket. The sun isn't up. You're behind a stack of fish boxes.
+
+smilja (smile): How do I look?
+"Hungry," you say. "And very pleased with yourself."
+
+? She holds out her hand. There isn't much time, and neither of you is any good at this.
+* "Where will you go, {name}?" [thrill+4]
+    It's odd, saying it to somebody else. She tries it on. She turns round in it.
+    smilja: Somewhere with a queue. I like a queue.
+* "Dinka's still going to be here. She'll still be typing." [leverage+5]
+    smilja (sad): I know. I left her a jar on the hook. There's one slip in it. It says, *I know. Kick. I've got you.*
+* Hug her. Hard. You'll be needing the practice, if you're her. [reputation+4]
+    She smells of paraffin, bread and your perfume. She's gone before you've finished, up the ramp, past her own cousin.
+
+Nikša tears her ticket. "Have a good trip, miss," he says to the sunglasses, and yawns.
+
+And that's how the dead woman leaves the island, under your name, waving with the wrong hand. The doctor stands beside you until there's nothing left to look at. "One loaf," he says at last. "I'll only need the one." {kissed_jerko ? He has got hold of your sleeve. You move your hand down until it's in his. "Buy two," you say. | He takes off his glasses and can't find anything to wipe them on.}
+
+You walk home along the water in the blue dress. The first tables are out. They look at it, and then they look up, one after another, and there you are.
+
+~ number
+!buzz
+< there's a woman on this boat reading a postcard over somebody's shoulder
+< i think i'm going to like being you
+
+You feel in the mended pocket. She's put a fresh sprig in it. It'll keep.
+
+!end exchange

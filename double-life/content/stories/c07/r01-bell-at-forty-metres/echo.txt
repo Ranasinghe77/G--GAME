@@ -1,0 +1,80 @@
+:: hook
+There's sand in the envelope. It runs out over your fingers when you open it, and after the sand comes a card. *You swim as if someone were watching. Someone is.*
+
+There's no name on it. On the back is a tide table for an island that you've never been to, with one hour circled in green. Behind the card, folded very small, is a receipt from a bakery. Two loaves. It's made out to you. It is dated tomorrow.
+
+You've packed a swimsuit and a yellow dress before you have quite decided to. From the deck of the last ferry you see a bay, a white yacht, and a cage of iron leaning in the water. Nobody's near it. It says one word to you, all the same.
+
+? Four people are standing on the rocks, folding their clothes. There are five stones.
+* Fold yours too, with corners. [thrill+3]
+    Nobody looks round. An old lady moves her cake tin over, to make room.
+* Ask them how far it is. [reputation+2]
+    "Not far," somebody says. He seems to think that you've asked the wrong question.
+* Count them first. Then count the towels. [leverage+3]
+    Four people. Five towels. Somebody has brought one from habit.
+
+:: echo_smilja {if end=alive or end=exchange or end=aground or end=last_ring or end=ferry}
+~ smilja
+< {end=exchange ? hello me. it's you | hello. it's the late miss vitaljić}
+< i was at a counter today and the man said, name. and i said it. out loud. twice, because i liked it
+* > Which name? [thrill+2]
+    < {end=exchange ? yours. sorry. i gave it back at the door | mine!! first time in a year. he spelled it wrong. i could have kissed him}
+* > Have you still got my dress? [reputation+2]
+    < it's had a hard life
+    < i sewed on a third pocket. don't be angry. you can never have enough
+* > What do you want, Smilja? [leverage+3]
+    < somebody asked for you on the island. nice shoes, no tan. he had a drawing of a bell
+    < i told him you'd drowned. it's a very good system, i can recommend it
+
+:: echo_frane {if end=together or end=last_ring or end=alive or end=ferry}
+~ frane
+< Bell needs scrubbing.
+* > It's winter there. [thrill+2]
+    < Yes.
+    A whole hour goes by. He must have walked twice round the harbour with it.
+    < I bought a second brush.
+* > That's three words. Are you ill? [reputation+2]
+    < Four now. Better.
+* > Has anything been hanging on the hook? [leverage+4]
+    < This morning. A jar. Not hers, she swears it.
+    < Your name on the lid. I didn't open it. I'm asking you first.
+    < {end=together ? Wait for me. I'm bringing it. | Shall I open it?}
+
+:: echo_dinka {if end=typist or end=aground or end=last_ring or end=alive or end=together or end=exchange}
+~ dinka
+< Dear {name}, I hope this finds you well. They have given me a telephone. It has no margins.
+* > Are you behaving yourself, Dinka? [reputation+3]
+    < I am teaching the doctor to swim. It is a long punishment and I believe that I have earned it.
+* > What do you remember about me? Word for word. [leverage+3]
+    < All of it, dušo. Down to the comma.
+    < But I have not written it down. You cannot imagine how my fingers itch.
+* > Send me the recipe. [thrill+2]
+    < Figs, fennel, brandy.
+    < {end=typist ? P. S. You are typing with too much force. They can hear you from the street. | P. S. A gentleman wrote and offered me a very great deal for a story about you. I sent him this same recipe.}
+
+:: echo_tvrtko {if end=sold or end=typist or end=aground}
+~ tvrtko
+< Dear {name}. I find that I am obliged to sell a yacht. {end=aground ? It has a small hole in it, in one way or another. | One owner. Very discreet.} Regards, T. G.
+* > Does it come with a telescope? [thrill+3]
+    < It does. I have it here now.
+    < You ought to draw your curtains, wherever you are. I say it as a friend. Regards, T. G.
+* > I've heard a story about you. [leverage+5]
+    The dots come up at once. They go away. They come up again.
+    < From whom?
+    You leave it there. You let him have a week of it.
+* > No. [reputation+2]
+    < You are the only person who has ever answered me in one word, except for a certain diver. It is very bracing. Regards, T. G.
+
+:: echo_niksa {if end=sold or end=typist or end=ferry or end=aground}
+~ niksa
+< ok so. new tour. ten euros. The Lady Who Rang First
+< i do your voice
+* > What do I say? [thrill+3]
+    < mostly you say "i was scared, it looks the same from outside"
+    < no wait. that's my line. i borrowed it from somebody. hahaha
+* > I want half. [leverage+4]
+    < half of ten euros is a coffee
+    < come and get it. the ferry's at 5.30, i'm on the ramp, i'll pretend i don't know you
+* > Is anybody buying secrets out there? [exposure+2]
+    < not since {end=aground ? the wardrobe | the summer}
+    < funny thing though. someone's been leaving them on the hook anyway. for free. people miss it
