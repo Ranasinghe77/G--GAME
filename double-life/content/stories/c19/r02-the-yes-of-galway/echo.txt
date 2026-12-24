@@ -1,0 +1,57 @@
+:: hook
+"You're very quiet for somebody in a hat like that," says the woman beside you.
+
+It's Thursday, it's twenty to five. You've been in Galway for two days. You've lost eleven euros, and your return ticket, and your heart to a brown horse whom you've seen once from behind. He's a hundred to one. You've nothing left to put on him.
+
+There's a bookmaker standing on a box. He's got a tall hat on and a face like a locked gate. He's just told a bishop to wait his turn.
+
+"What'd *you* bet," says the woman, "if you'd nothing at all?"
+
+? You look down at yourself. There's a yellow dress. There's a hat. There are forty thousand people, and not one of them's looking at you. It's a pity, really.
+* "My hat." [reputation+4]
+    "He's got one," says she.
+* "My good name." [leverage+4]
+    She looks you up and down. "Have you nothing *bigger*?"
+* "Something he's not allowed to refuse." You're grinning already. [thrill+7]
+    "Oh, you'd want to be careful," says the woman happily, and lets you go ahead of her in the queue.
+
+:: echo_malachy {if end=question or end=envelope or end=head or end=bell or end=same}
+~ malachy
+< Malachy here. I'd a man in today who wanted to put money on you. Not on a horse. On you
+* > What odds did you give him? [thrill+6]
+    < I closed the book. He said it was open already. He showed me a slip in my own handwriting. I never wrote it
+* > What was the bet? [leverage+7]
+    < "That she'll look round." No date on it. No stake either
+* > Did you look round yourself? [reputation+5]
+    < I did. That's when I noticed he'd won
+
+:: echo_peig {if end=head or end=road or end=no or end=same}
+~ peig
+< THIS IS PEIG. THERE WAS A GENTLEMAN HERE FOR THE ROOM BESIDE YOURS. I SAID IT WAS TAKEN. HE SAID HE KNEW. HE HAD ONLY WANTED TO HEAR IF THE BOARDS CREAK
+* > Do they? [leverage+7]
+    < THEY DO FOR EVERYBODY ELSE
+* > What did you do? [thrill+5]
+    < I RANG THE BELL AT HIM
+* > Was he harmless? [reputation+6]
+    < I HAVE BEEN DOING THIS FOR FORTY YEARS AND I COULD NOT SAY
+
+:: echo_fidelma {if end=owner or end=envelope or end=no or end=bell}
+~ fidelma
+< It's Fidelma Lally. I've been going through old papers. There's a will here that names you. I didn't draw it up. It isn't signed yet
+* > Whose is it? [leverage+7]
+    < It says "a friend". He's leaving you a window. That's all it says. "The window, and what can be seen from it"
+* > Say no to him. [reputation+7]
+    < I did. I'm getting so good at it
+* > Since when? [thrill+6]
+    < It's dated the Thursday. Twenty to five
+
+:: echo_town {if end=road or end=owner or end=question or end=no}
+~ town
+< Hello {name}, we've still got the group. There's 11,001 of us now
+* > Who's the new one? [leverage+7]
+    < That's what we were going to ask you. He never writes anything. He's just read every message since the beginning. Twice
+* > Would you ever throw him out? [thrill+6]
+    < We tried. It says he's the administrator
+* > Say hello to him from me. [reputation+5]
+    < He's typing
+    < He's stopped
