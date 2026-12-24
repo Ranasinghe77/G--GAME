@@ -1,0 +1,151 @@
+== 1 | Midnight in Athens | backstage | gunnvor calm
+
+:: start
+You're the hundred and seventy-fifth guest, and they have made tickets for a hundred and seventy-four.
+
+The woman in the cloakroom goes through her roll twice to be certain. She has white hair cut with a ruler, a jumper with a seal on it, and your coat over her arm, so you can't very well leave.
+
+gunnvor (calm): The numbers come in pairs. Two of everything, one for you and one for a stranger. And you're one too many.
+
+You are. You weren't even invited. The friend who was invited has gone home from the harbour gate with a blister, and pushed you in the back, and said *go, go, there'll be dancing*.
+
+Behind the woman hang a hundred and seventy-four coats. In front of you is a door, with music leaning on it from the other side. Everything glitters. It's an art house now, but it was a fish factory for sixty years, and about half of the glitter is scales.
+
+? She looks at you over her glasses, as one looks at a herring of the wrong length.
+* "One too many is my best number." [thrill+4]
+    gunnvor: Is it.
+    But she hasn't given you back the coat. She gives it a little shake instead, and it settles on her arm like something that has decided to stay.
+* "I can go. I wasn't exactly invited." [reputation+4, honest]
+    gunnvor (soft): Nobody has said that to me in eleven years. They all say that they're on the list.
+    She looks at the door to the street, and the dark behind it, and shakes her head at the pair of you.
+* "Then give me a ticket nobody wants." [leverage+4, asked_for_it]
+    She stops moving. You couldn't say what you've done, but you've done it with some precision.
+    gunnvor: Be careful with that sort of remark. Tonight of all nights. The hidden folk are moving house, and they take you at your word.
+
+Under the counter there's a biscuit tin. She goes through it with one finger, and stops, and you see her decide not to tell you something.
+
+gunnvor: There's this one. It's from last year.
+
+It's cardboard, soft at the corners, with a ring on it from the foot of a glass. The number is written by hand, in blue, round and careful. 88.
+
+On the back there's a single word in pencil. *Hverfðu.*
+
+gunnvor: That's your dare. Everybody gets one. Do it before you go home, and find your double. There are two of every number in there. What do I put in the book?
+
+"{name}," you say.
+
+She writes it down very slowly. Then she hangs your coat at the end of the row, on a nail, because it hasn't got a hook.
+
+-> m1_door
+
+:: m1_door
+!bg club
+!show tryggvi smile
+!sound crowd
+Ten to ten, and it's nearly midnight.
+
+That needs explaining, and somebody's already doing it, from on top of a herring barrel, with three wristwatches on each arm. He has curly hair and fogged-up glasses, and he's shouting for joy.
+
+tryggvi (smile): Welcome to the Salt House! We don't do *one* midnight! We do all of them! Istanbul was at nine, Athens is at ten, Madrid's at eleven, we're on at twelve like everyone else, and then it goes west and we go with it! Last call is Samoa! Eleven in the morning! There's soup!
+
+A hundred and seventy-four people cheer. They're all wearing their tickets pinned to their fronts, and running from one to the other, reading each other's chests in the friendliest way. *Sixty-one! Has anyone seen a sixty-one? He owes me a waltz!* Two men have just discovered that they're both twelve and are hugging like brothers.
+
+You pin on yours.
+
+It's odd how it works. People come up to you laughing, look at your number, and go on laughing for about a second longer than they mean it.
+
+~ x88
+!buzz
+There's a little square of dots on the front of every ticket. You hold your phone over yours, as everybody does, and it opens a chat for your number and whoever else has got it. *You have joined 88. Members: 1.*
+
+? One member. It's a small word for a big room.
+* > Hello? I'm the other one. [thrill+3, wrote_first]
+    It goes out into the noise and sits there with one grey tick, like someone on a platform.
+* > I'm in the green light under the big hook. Come and be found. [thrill+5, exposure+4, wrote_first]
+    You do look rather good in the green light. You stand there and look it for quite some time. People go round you like water.
+* Put the phone away and look at the word instead. [leverage+3]
+    Nobody ever got to know a stranger by staring at a phone. Nobody ever got to know a word that way either. This one's got a letter in it that you can't even say.
+
+-> m1_word
+
+:: m1_word
+You have a dare and you can't read it. This makes you the only person in the building who doesn't know what she's supposed to be ashamed of.
+
+? *Hverfðu.* Somebody here must speak it.
+* Ask the man with the six watches. [asked_tryggvi, leverage+3]
+    tryggvi (shocked): It says dance.
+    He has said that much too fast. He takes off his glasses and wipes them on his jumper, and puts them on, and looks at your number, and gets out a notebook.
+    tryggvi: Dance until midnight! That's all it says. Where, um, did you get that? No reason!
+* Ask the woman at the ice bar. [asked_bara, thrill+4]
+    The bar's in the old cold store, behind a rubber curtain. It's six below, everything's made of ice, and the woman behind it has plum-coloured hair, a padded coat, a scarf right up to her nose, and a name badge, BÁRA. She reads your ticket without touching it.
+    bara (cold): It says mind the step.
+    She puts a glass in front of you and doesn't want any money for it. It's a real glass, thick and greenish. There are two bubbles in the foot, one on top of the other.
+    !clue bubbles
+* Ask your phone. [phone_word]
+    It thinks about it, with a little wheel. *Neighbourhood,* it says. Then it thinks again. *Turn. Vicinity. Did you mean: herring?*
+    You did not mean herring.
+* Go back and ask the woman with the coats. [knows_word, leverage+6]
+    !show gunnvor calm
+    gunnvor: It's an old word, it's got two sides. If you put nothing after it, it means *vanish*.
+    gunnvor: And no, I don't know who wrote it to you. I know who wrote it to the last one.
+    She has to see to a fur.
+    !clue word
+
+So that's one answer. {asked_tryggvi or asked_bara ? You're good at faces, it's more or less all you do at parties, and that one was lying. | {knows_word ? You'd like to hear what somebody says to it who doesn't know that you know. | You'd like to try it on something with a face.}} You try a woman in a tailcoat, and she tells you that it's a kind of cheese. You try the two number twelves. They read it, and stop hugging.
+
+Something cold goes down the back of your dress, and it's only the door.
+
+-> m1_candle
+
+:: m1_candle
+!show illugi calm
+He comes in from the yard with a candle in his hand, and the whole room makes way for the candle.
+
+He's tall and pale, with white-blond hair down over the shoulders of a grey jumper, and he looks as if someone had blown him, out of the same stuff as the icicles. That's Illugi Bragason, a sixty-one tells you, that's the host, it's all his. The house and the party and the idea.
+
+He goes from corner to corner and holds the light into each one. The music has stopped by itself. He says something over it in a low voice, the same words each time.
+
+"It's for the hidden people," the sixty-one whispers. "They're moving house tonight. You have to invite them. *Let those come who want to come. Let those stay who want to stay. Let those go who want to go.*"
+
+When he gets to you he stops.
+
+He looks at the ticket. He looks for so long that some wax runs over his fingers, and he doesn't notice that either.
+
+illugi (soft): Good evening. That's an old number.
+
+? His eyes are the colour of a swimming pool in winter. There's nobody in it.
+* "I'm told there are two of everything. Are you mine?" [thrill+7, asked_him]
+    illugi (calm): I've been found already.
+    Which would be a perfectly good answer. Only there's no ticket on his jumper. There are four small pinholes in the wool, where one has been.
+* "Can you read this for me?" [leverage+4]
+    You turn the card round. He could simply read it. Instead he takes your wrist, quite lightly, and turns the card back again with the number to the front.
+    illugi (calm): I could.
+    And he doesn't. It's a new kind of lie. You've never met it before, and you rather admire it.
+* Blow out his candle. [thrill+8, exposure+5, blew_candle]
+    A hundred and seventy-four people breathe in. It's gone very dark round his face.
+    illugi (smile): Now they won't be able to find the door.
+    He holds the wick to somebody's cigar and gets it going again. But he has smiled. It was a real one, and it seems to have hurt him somewhere.
+* Hold your hand under his, for the wax. [thrill+5, reputation+4, caught_wax]
+    One drop, then another. It's hot, and then at once it isn't. He looks at the two white coins in your palm.
+    illugi (soft): You'd better keep those. You never know what you'll have to pay with.
+
+He says the words over you too, all three lines of them. Then he goes on to the next corner, and the next, and you see that he has left out the one with the harbour door. He only stands in front of it for a moment with his back to everyone.
+
+!sound applause
+tryggvi (smile): TEN! And it's midnight in ATHENS! Cut the cake!
+
+It's a cake as big as a cartwheel, with a coin baked in it. In Greece whoever gets the coin has luck for a year. They put the pieces in your hands, warm, a hundred and seventy-four and one, and everybody bites, very carefully, all at once.
+
+? Your teeth meet something hard.
+* Take it out and hold it up. "Here!" [thrill+5, exposure+6, coin=shown]
+    There's a roar. They lift you up, two sailors and a sixty-one, and carry you once round the hall with your ticket swinging. From up there you can see all the faces. Most of them are looking at the coin. Four of them are looking at the number.
+* Keep it under your tongue and say nothing. [leverage+6, coin=kept]
+    It tastes of money and orange peel. Everybody's turning out their crumbs. Four people aren't bothering with their cake at all. They're looking at you, or a bit lower down, at the number, and from different corners.
+* Pass it on. Slip it into the next person's cake. [reputation+7, coin=given]
+    The next person is a very old man with a hearing aid, and he shouts as if he'd been waiting for it since the war. While they're all kissing him you look up. Four people aren't. They're looking at you, from four different corners.
+
+!buzz
+~ x88
+*88. Members: 2.*
+
+-> m2_grapes

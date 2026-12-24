@@ -1,0 +1,60 @@
+:: hook
+It's in the pocket of a coat that you've owned for years, and it wasn't there this morning. A bit of cardboard, soft at the corners, with a ring on it from the foot of a glass. The number's on the front, in blue. 88. On the back somebody has written a time and a place, and then, underneath, as if it had occurred to them later: *Everybody there comes in twos. You'll be one too many. Go in all the same.*
+
+The place is a harbour at the top of the map. The time's tonight. You've only got thin shoes with you. By a quarter to ten you're standing in the snow in front of a door with music leaning on it from the other side, next to a friend with a blister, who's just pushing you in the back.
+
+? The cardboard has gone from your pocket. You look twice.
+* Knock, although it's open. [reputation+2]
+    "Coats to the left," someone calls. "And if it's number a hundred and seventy-five, she's late."
+* Shake the snow out of your hair and go in like a duchess. [thrill+3]
+    There's nobody to see it but a woman with a biscuit tin. She has seen duchesses.
+* Look back at the harbour first. [leverage+2]
+    There's a lantern going along by the water. And then a whole row of them. You decide that it's fishermen.
+
+:: echo_illugi {if end=two_rings or end=half_a_ticket or end=full_house or end=gone}
+~ x88
+< It is midnight in Vladivostok. I thought that you might like to know.
+< {end=two_rings ? Your chalk is still in my boot. | I still light a candle for that one. It has become a habit.}
+* > What do they do there at midnight? [thrill+3]
+    < I have no idea. I kissed a pineapple.
+* > Is this a message or a dare? [thrill+4]
+    < I am told that with me there is very little difference.
+    < Come and be found.
+* > Has anyone been asking for me? [leverage+4]
+    < A gentleman without a number. He knew yours. I said nothing at all, and I believe that he understood it.
+
+:: echo_kolbeinn {if end=bait or end=full_house or end=plot_88 or end=off_the_air}
+~ kolbeinn
+< {end=bait ? morning elskan... it's sunday... | remember me... i found something on the beach...}
+< a green folder... it's got your new name on it... not the 88... the other one
+* > I'm not buying. [reputation+4]
+    < no no... it isn't mine... that's what worries me... somebody's better at this than i was
+* > What does it cost to read it? [leverage+4]
+    < up to the knees... that's what you said to me once
+    < i've done it... it's three degrees
+* Leave him sitting on the beach. [exposure-3]
+    He sends a photograph. There's nothing on it but the sea, and it's terribly sharp.
+
+:: echo_bara {if end=hot_glass or end=off_the_air or end=full_house or end=two_rings}
+~ bara
+< i've made you a glass. it has three bubbles in it. that was a mistake. you can say it's art
+* > Who's the third one for? [thrill+3]
+    < you, idiot
+    < mind the step
+* > Do you miss it? Being nobody? [reputation+3]
+    < on saturdays. there's a programme about gloves now
+* > I may need to vanish for a bit. [leverage+4]
+    < finally
+    < size of shoe?
+
+:: echo_tryggvi
+~ tryggvi
+< Hi! It's Tryggvi! (With the watches!) I've got a new clock and it only goes backwards and I thought of you!
+< Also, um. This isn't a good bit. Somebody's sent a letter to the old programme. Cut out of a newspaper. It wasn't me this time!
+* > What does it say? [leverage+4]
+    < "ASK HER WHO SHE WAS BEFORE."
+    < The S is beautiful. I'd have been proud of that S.
+* > Read it to me in the voice. [thrill+4]
+    He rings up and does it, two octaves down, with the carpet. You both get the giggles. Then you both stop.
+* > Burn it, Tryggvi. [reputation+3]
+    < I ate the last one! With soup!
