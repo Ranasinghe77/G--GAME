@@ -34,6 +34,8 @@ export interface RunState {
   nd: string;
   seed: number;
   run: number;
+  /** beats that are decided but not shown yet */
+  q: Beat[];
   done?: string;
 }
 
@@ -99,7 +101,6 @@ export class Run {
   s: RunState;
   /** test hook: called with every block that starts to run */
   trace: ((block: number) => void) | null = null;
-  private queue: Beat[] = [];
   private pending: Extract<Op, ['q', ...unknown[]]> | null = null;
 
   constructor(story: Story, opt: StartOptions, saved?: RunState) {
@@ -112,7 +113,7 @@ export class Run {
     const v: Record<string, Value> = { ...story.meters, run: opt.run };
     for (const [key, list] of Object.entries(story.vary)) v[key] = list[(opt.run - 1) % list.length];
     Object.assign(v, opt.vars ?? {});
-    this.s = { v, st: [], ch: -2, cc: 0, th: '', nd: '', seed: opt.seed, run: opt.run };
+    this.s = { v, st: [], ch: -2, cc: 0, th: '', nd: '', seed: opt.seed, run: opt.run, q: [] };
     this.go(opt.at ?? story.start);
   }
 
@@ -128,7 +129,7 @@ export class Run {
       this.s.ch = n[1];
       if (n[1] >= 0) {
         this.s.cc++;
-        this.queue.push({ k: 'chapter', i: n[1], count: this.s.cc });
+        this.s.q.push({ k: 'chapter', i: n[1], count: this.s.cc });
       }
     }
   }
@@ -151,13 +152,13 @@ export class Run {
         if (op !== '=') d[key as MeterId] = (d[key as MeterId] ?? 0) + (op === '+' ? Number(val) : -Number(val));
       }
     }
-    if (Object.keys(d).length) this.queue.push({ k: 'fx', d });
+    if (Object.keys(d).length) this.s.q.push({ k: 'fx', d });
   }
 
   /** The next thing to show. Returns the choice or the end again until it is dealt with. */
   next(): Beat {
     for (let guard = 0; guard < 100000; guard++) {
-      if (this.queue.length) return this.queue.shift()!;
+      if (this.s.q.length) return this.s.q.shift()!;
       if (this.s.done) return { k: 'end', id: this.s.done };
       const top = this.s.st[this.s.st.length - 1];
       if (!top) throw new Error(`${this.story.id}: story stops at "${this.s.nd}" without an ending`);
@@ -206,7 +207,7 @@ export class Run {
     const t = this.text(o.t);
     this.s.st[this.s.st.length - 1][1]++;
     this.pending = null;
-    this.queue.push(o.k === 'msg' ? { k: 'out', chat: this.s.th, t } : o.k === 'say' ? { k: 'say', who: 'me', ex: '', t } : { k: 'act', t });
+    this.s.q.push(o.k === 'msg' ? { k: 'out', chat: this.s.th, t } : o.k === 'say' ? { k: 'say', who: 'me', ex: '', t } : { k: 'act', t });
     if (o.fx) this.apply(o.fx);
     this.trace?.(o.b);
     this.s.st.push([o.b, 0]);
