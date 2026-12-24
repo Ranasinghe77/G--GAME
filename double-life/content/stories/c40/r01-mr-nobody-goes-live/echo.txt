@@ -1,0 +1,81 @@
+:: hook
+There's a radio in the room that isn't yours. It's an old one, with a lit dial, and you'd swear that it wasn't there when you went to bed. It's playing an ad for pickles.
+
+You reach over to turn it off. *Don't touch that*, says a man's voice, slow and dark, out of the cloth. *I'm talking to you. You, with your arm out.*
+
+You take your arm back.
+
+*You did something in June*, says the voice. *I've got it written down. I'd like to ask you about it, on the air, next Thursday, at two. There'll be a car. Somebody else is looking for you, too, and he won't send a car.*
+
+? The dial glows. It seems to be waiting.
+* "How do you know which room I'm in?" [exposure+3]
+    *I asked everybody to blink*, says the radio. *You were the only one who didn't.*
+* "What do I wear?" [thrill+4]
+    *You know what*, it says. *Wear the green.*
+* Pull out the plug. [leverage+3]
+    You hold it in your hand and look at it. *That's a nice touch*, says the voice. *See you Thursday.*
+
+At nine minutes to two there's a black car at the curb with its engine running. The driver doesn't turn round. "Sixtieth floor," he says. "Mind the bell."
+
+:: echo_dell {if end=out or end=eleven or end=nobody or end=survived}
+~ dell
+< IT'S DELL. THIS IS ME TALKING
+< LINE 4: SOMEBODY'S PLAYING THE PICKLE SONG, DOWN AT THE BOTTOM OF THE DIAL, AND IT ISN'T US
+* > Where's it coming from? [leverage+3]
+    < CAN'T TELL. IT MOVES
+    < IT'S GOT YOUR VOICE ON IT. YOU'RE SAYING A LIST OF NAMES. I'M ON IT
+* > Dell, you can take the caps off now. [reputation+2]
+    < it feels like whispering
+    < {climbed ? i went up a ladder today. eleven rungs. i thought of the flashlight | {held_eyes ? i looked at a city today. i did it like you said. i looked at somebody instead | {sang_pickles ? i still can't hear that song without getting under the desk | i slept nine hours. i wanted to tell somebody}}}
+* > Come over. Bring the soldering iron. [thrill+4]
+    < I'M IN THE STREET
+    < I WAS JUST CHECKING IF YOUR LIGHT WAS ON
+
+:: echo_roe {if end=nobody or end=survived or end=everybody or end=out}
+~ roe
+< Your obituary has been stolen. It was in the drawer; now it isn't. I thought that you should be told by the author.
+< The thief has left a note. It says "too soon". I resent that. It was three paragraphs, and it was the best thing I'd done since the Bishop.
+* > Read me the last line. [thrill+3]
+    < "She is survived by."
+    < {took_box ? I've left it open. I've also given up matches; I thought that you'd like to know. | {slid_card ? I had a line. I've turned it over, and I'm not mentioning it. | You see my difficulty. It could be anybody.}}
+* > What does he want for it? [leverage+4]
+    < Nothing. That's what I don't care for. Everybody I've ever blackmailed, I could at least tell you why.
+* > Are you taking your cough drops? [reputation+2]
+    < Notwithstanding.
+
+:: echo_grady {if end=deadair or end=howard or end=everybody or end=eleven or end=sold}
+~ grady
+< {end=sold ? wasn't going to write to you. but i heard something | morning. it's emmett. listen to this}
+< there's a man been calling round about a green dress. nice manners. he's in a room with a clock that's four minutes fast
+* > You can hear that it's fast? [leverage+3]
+    < church outside strikes four minutes after it does
+    < {end=sold ? i didn't tell him a thing. that one was free. the next one won't be | so now i know which church}
+* > What did you say to him? [exposure+2]
+    < told him i'd never heard of you
+    < {rang_grady or haggled ? he said you'd say halves isn't enough | he said that's just what you'd told me to say}
+* > {end=sold ? I'm sorry about the lids, Emmett. | Did you ever get that breakfast?} [thrill+3]
+    < {end=sold ? i know. i can hear it | i'm outside a place right now. two eggs. i can hear you've got your shoes on}
+
+:: echo_howard {if end=howard or end=sold or end=deadair}
+~ tull
+< {end=deadair ? They let me have a radio here. It is a very small house. I find that I can hear all of it. | It is two minutes past two. I hope that I'm not disturbing you.}
+< Someone telephoned to ask what I would pay for your name. I said that I had stopped doing that.
+* > And had you? [leverage+4]
+    < {end=sold ? No. But I thought about it for a full minute. That is new. | Yes. I was as surprised as he was.}
+* > Good night, Howard. [reputation+3]
+    < Thank you.
+    < You've no idea.
+* > Who was it? [exposure+2]
+    < He wouldn't say. He had a very nice voice. I'm afraid I noticed that.
+
+:: echo_wanda
+~ wanda
+< HONEY ITS WANDA. I GOT A PHONE. YOU HAVE TO HOLD IT FAR AWAY
+< I FOUND SOMETHING IN A BASKET ON 47. ITS YOUR PICTURE. ITS CUT OUT VERY NEAT
+* > Whose basket? [leverage+3]
+    < NOBODYS. THAT OFFICE IS EMPTY. BUT THE COFFEE WAS WARM
+* > Are you eating, Wanda? [reputation+2]
+    < THATS MY LINE
+* > Leave it there, and put something back in the basket for me. [thrill+4]
+    < I DID ALREADY. I PUT HALF A SANDWICH
+    < WITH A NOTE. IT SAYS I KNOW YOU

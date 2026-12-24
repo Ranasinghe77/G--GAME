@@ -1,0 +1,97 @@
+== 2 | Ask Me During the Pickles | radio | dell worried
+
+:: c2_ask
+2:19. The light's red. It has got no cooler.
+
+nobody: We're back, and nobody's gone to bed. My guest was going to tell us what scares her.
+
+It's the same voice. It's got the same smoke in it and the same slow stairs going down. But you were going to tell him nothing of the kind. You'd already told him, four minutes ago, and it cost you something.
+
+? There's a pencil next to his glove. He hasn't picked it up yet.
+* "I told you in the break. Have you forgotten?" [leverage+7, pressed_him]
+    It's only a second. Nobody down there would notice it.
+    nobody: Tell it to the people. They weren't there.
+    *Nor were you*, you think, and you can't imagine why you've thought it.
+* Tell him something else altogether. "Like I said, it's shoes." [leverage+9, lied_shoes]
+    nobody: Shoes. That's what the lady said.
+    He says it to the whole city, with great warmth.
+    You take a sip of water. Your hand isn't quite steady. He's either the kindest man alive or he was never in the room.
+* Give the city a good one about spiders, and watch his hands. [thrill+4, leverage+6, watched_hands]
+    He picks up the pencil. He turns it round, twice, and makes a small neat tick on the pad. He does it all with the left.
+
+And there's something else. You lean in to your microphone, and he leans in to his, and it isn't menthol. It's lemons. It's the smell of a long corridor very early in the morning.
+
+!clue lemon
+
+-> c2_line
+
+:: c2_line
+nobody: Time for the first secret. As always, folks, I give no names. You'll know who you are.
+
+He always waits, before he reads. All over the city people stop with a hand on the refrigerator door.
+
+nobody: There's a tape in a drawer, in an office with a view. A year ago tonight they played it over the loudspeakers of a pickle works and two laundries and a radio station. *As of four o'clock this morning your services are no longer required. Please leave by the nearest exit.* It takes eleven seconds. He'd recorded it himself. Somebody had once told him that he had a nice voice.
+
+Nobody's breathing. You can hear eighty-eight degrees.
+
+!clue tape
+
+nobody: I thought that he might like to know we kept a copy.
+
+~ board
+< LINE 3: HOWARD AGAIN. WON'T SAY WHAT ABOUT. HUNG UP
+< LINE 2: WON'T GIVE A NAME. SAYS HE'S A FAN OF YOUR ELEVATOR
+
+nobody: Line two. You're on.
+
+"Long-time listener," says a man. He's got a warm, slow, outdoor sort of voice, and an engine ticking behind it as it cools. "I was enjoying your pickles, back there, at eleven minutes past. Right behind the second *tickles* you've got a bell. Brass, with a crack in it. That's a Halloran. They only ever hung six of those in this town, on six elevators. One's in a museum."
+
+The grey glove has come down flat on the desk.
+
+"So that's five," says the man pleasantly. "I've got a full tank. Which one of you two would like to tell me, and save me the parking?"
+
+!clue bell
+
+? Behind the glass the engineer is on his feet.
+* "Five buildings, and ninety minutes, and you're going to *walk* up them? In this heat?" [thrill+8, dared_grady]
+    "Oh, ma'am," he says, and you hear the car door open. "I do like you."
+* Reach over the desk, and pull out the plug of line two. [exposure-3, leverage+4, cut_grady]
+    It goes dead. There's a little silence, and then, all by itself, the telephone in your bag lights up. It says UNKNOWN. It says, *that was rude*.
+* "What do you want with him, once you've got him?" [leverage+6]
+    "With him? Half a million dollars. The gentleman who's paying would like a word." A lighter clicks. "With you I'd settle for a drink."
+
+nobody: Well, folks. There's one in every building. Here's a word from our sponsors.
+
+-> c2_doors
+
+:: c2_doors
+*Locked out? Locked in? Lost your key in the lake?*
+*Kaminski's get in while you're still wide awake!*
+
+The light's off. This time he doesn't switch off the black box. He picks up the microphone in his left hand, and unscrews a thermos with the other, and leans over to you, and it's the big voice that comes out, the one for a million people.
+
+nobody: When did you last eat?
+
+You look at him. It isn't what you'd expected to be asked by the terror of Chicago. He's brought out half a ham sandwich, in waxed paper, and he pushes it over to you, and he waits until you've bitten into it.
+
+nobody: You've got one question, sweetheart. Eat first.
+
+"Who *are* you?" you say, with your mouth full.
+
+He thinks it over. And you'd swear that the grey thing's smiling.
+
+nobody: Nobody, honey. That's the whole trouble.
+
+Then he goes out to have a look at the elevator, and the padded door sighs, and you're alone with a red light that isn't on.
+
+It's 2:36. In your bag the telephone starts to hum. UNKNOWN. And over on the small black screen it's writing, green on black, one letter at a time.
+
+~ board
+!buzz
+< LINE 4: YOU'VE GOT FOUR MINUTES OF KEYS AND MATTRESSES
+< LINE 4: THIS DOOR ISN'T LOCKED
+
+? There are three ways to spend four minutes.
+* Go and lean on the heavy door, the one next to the glass. [thrill+5] -> b3_box
+* Go round the desk, and sit down in his chair. [thrill+7, exposure+3] -> c3_seat
+* Answer the telephone. [leverage+7] -> s3_line

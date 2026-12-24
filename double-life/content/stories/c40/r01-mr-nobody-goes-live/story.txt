@@ -1,0 +1,47 @@
+title: Mr Nobody Goes Live
+tagline: At four o'clock he takes off the mask. Unless somebody says his name first.
+themes: blackmail
+mood: late, low, velvet and static, a storm on its way in
+setting: a closed radio studio on the 60th floor of the Tull Building, Chicago, an August night from two until four in the morning
+premise: For a year a man in a grey mask has been reading the city's secrets on the radio, and a rich man has put half a million dollars on his face. Tonight he has you in the studio as his guest, live, with an envelope on the desk that has your name on it. You have two hours to find out who he is, and the only honest minutes are the ones when the red light is off.
+opening: Nine seconds to two in the morning, a masked man, one microphone too many.
+meters: thrill 30, exposure 20, reputation 30, leverage 15
+
+[cast]
+nobody | Mr Nobody | 40 | - | - | the voice that a million people go to bed with | wants to take off the mask at four o'clock | there has never been one Mr Nobody, there's a rota
+board | The Call Screen | 30 | - | - | green letters on a small black screen, somebody types them | wants the lines kept clear | somebody is using it to tell her the truth
+dell | Dell Pruitt | 35 | m13 | knit | the night engineer, who would sooner type than talk | wants to walk out of here and sleep for a week | a year ago he was the man who pressed the button on the tape
+roe | Casimir Roe | 44 | m31 | suit | he wrote the obituaries of half the city, some of them while the people were still alive | wants the show to go on for ever | he held the matches when they drew for the short one
+wanda | Wanda Zielinski | 48 | w20 | uniform | cleans floors forty to sixty and reads what the city throws away | wants one night on which somebody looks at her | she wrote the first secret herself, and it was her own
+grady | Emmett Grady | 39 | m10 | leather | he finds people by the noises behind their voices | wants the half million, and a drink with you | he knows the pickle song by heart and doesn't care to say why
+tull | Harlan Tull | 52 | m06 | evening | he owns the tower, the station and most of what used to be on the way to it | wants Mr Nobody's name before four | he has rung the show every single night
+
+[routes]
+board | Talkback | The man behind the glass has been typing you messages. The heavy door isn't locked.
+chair | The Other Chair | Sit down in his seat, take the microphone and ask the city who he is.
+sponsor | A Word from Our Sponsor | Take the call. Half a million dollars is looking for this room, and it has a very pleasant voice.
+
+[clues]
+notch | Two notches | Every time Mr Nobody comes back from a break his chair has moved, two notches up or two notches down.
+lemon | Lemon and menthol | In the first break he smelled of cough drops. In the second he smelled of floor polish.
+bell | The Halloran bell | The elevator in this building has a brass bell with a crack in it. You can hear it on the air, if you know how to listen.
+tape | Eleven seconds | A year ago tonight, at four in the morning, a recorded voice fired eighty people. The man who recorded it had been told that he had a nice voice.
+sponsors | The sponsors | Pulaski's Pickles, Kaminski's Keys, the Mattress Barn. Every shop in the ad breaks has been shut for a year.
+gloves | The fourth pair | Three people take turns at being Mr Nobody. There are four pairs of gloves.
+match | The short match | They drew matches for who has to take off the mask at four. One of them held the box.
+
+[twists]
+b3_three | There is no Mr Nobody. There are three of them, and one of them wants out | planted: c1_break, c2_ask
+b5_match | All the matches were short | planted: b3_three, b4_tape
+c6_envelope | The last secret of the night is a job offer | planted: c1_break, start
+s4_howard | The man who is hunting Mr Nobody has rung him up every night for a year | planted: c1_caller, c2_line
+
+[endings]
+out | There's Nobody Here | freedom | Leave a microphone open and the chair empty.
+eleven | Eleven Seconds | bittersweet | Let the man who wants out go first.
+nobody | Nobody | power | Say yes to nights.
+survived | Survived By | triumph | Say his name on the air, where nobody will notice it.
+deadair | Dead Air | triumph | Find out what a man says when he thinks that it's only the ads.
+sold | A Nice Voice | ruin | Take the money.
+howard | Line Three | bittersweet | Tell the truth about the red light.
+*everybody | Everybody | freedom | Unmask yourself first, and then ask the whole city to do the same.

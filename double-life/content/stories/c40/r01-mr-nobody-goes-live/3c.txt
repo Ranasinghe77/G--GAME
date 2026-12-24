@@ -1,0 +1,324 @@
+== 3 | Line Two | windows | grady smile
+
+:: s3_line @sponsor
+At the end of the corridor there's a tall window, and you take the telephone there, into the dark, as you would if you'd done something.
+
+!call grady
+grady (smile): Evening, {name}.
+
+It's the first time tonight that anybody has said it out loud. It sounds like a coin going down on a counter.
+
+grady (calm): You took a taxi home, in June. You tipped him like a person who's just found out something about herself. I've had your name since Tuesday. I haven't sent it to anyone.
+
+Here's the deal, then. It's half a million for the man in the mask, and he'd go halves on it. You only have to tell him the building and the floor. Then he never heard of any dress. Or else you don't, and at four o'clock he sells them the pair of you.
+
+"That's blackmail."
+grady (soft): Yes, ma'am. I don't care for it. I'd a good deal sooner have bought you breakfast.
+
+? You can hear his windshield wipers. It hasn't started raining yet. He's been driving towards the storm.
+* "Where are you now?" [leverage+7]
+    grady (calm): The Corn Exchange. It's got a beautiful bell, and there's nobody in. So that's one down.
+    He tells you the other four. He's quite open about it. Yours is the last one on the list.
+* "And what's my name worth? By itself?" [reputation+4, thrill+4]
+    grady (soft): To him? He thinks that he ought to get it for free.
+    There's only the engine for a moment.
+    grady (soft): I've said it over a couple of times. Driving.
+* "Halves isn't enough." [leverage+9, haggled]
+    He laughs. It's a big, slow, delighted laugh, with a door in it.
+    grady (smile): There she is. That's the lady who read out the card.
+
+grady (calm): You're standing next to a big pane of glass, by the way. It's humming. That's a B flat. You won't get that under forty floors.
+
+You step back from it as if it had bitten you.
+!hangup
+
+-> s3_sounds
+
+:: s3_sounds @sponsor
+!show wanda calm
+"What did he offer?" says somebody behind you.
+
+She has got a bucket in one hand, a grey overall, a dark knot of hair with a pencil through it. She's about fifty. She's also wearing Mr Nobody's gloves. Mr Nobody's face is pushed up on top of her head, like a pair of glasses that she's going to spend the morning looking for.
+
+You say the only thing that you can think of. You say, "Thank you for the ham."
+
+wanda (calm): You looked like you could use it. Wanda Zielinski. There's three of us, honey, we take turns. That's Casimir in there now, he does the fancy ones. Dell does Wednesdays. (She nods at your telephone.) So how much?
+"Half of half a million."
+wanda (calm): Huh. I'd have thought about it, too.
+
+She opens a door that you'd taken for a fuse box. It's a closet, and it goes back and back. There's a sheet of tin as tall as a man. There are coconut shells, a tray of gravel, a ship's bell, a small sad organ. It's forty years of radio plays. If he wants to listen, says Wanda, then let's give him something to hear.
+
+Through the wall comes the jingle for the mattresses, and she sings along under her breath.
+
+wanda (sad): They're shut, you know. The mattresses and the keys and the pickles. All the ones we play. He closed them on the same night as us. Dell found the old ads, and he can't stand the quiet.
+
+!clue sponsors
+
+? "Who did?" you say, and she says, "The gentleman downstairs." But the red light's coming on. Where are you going to send Emmett Grady?
+* To the pier. Ship's bell, and the whistle that does gulls. [thrill+7, sent=pier]
+    You do the gulls. You'd no idea that you had it in you. They come wheeling in behind one of Roe's longest sentences, and Wanda swings the bell as though it were a baby whale.
+* Under the elevated tracks. Tin sheet, gravel, and everything you've got. [thrill+7, sent=train]
+    It takes two of you to shake the tin. For nine seconds there's a train going over the head of Mr Nobody, and he raises his voice to it, like a professional, without knowing why.
+* To church. One long note on the little organ. [leverage+6, sent=church]
+    It's asthmatic, and holy, and very slightly flat. Wanda adds a cough. It's an old man's, from about the ninth pew. You look at her with respect.
+
+~ grady
+!buzz
+< {sent=pier ? gulls. so you're down on the pier. well how about that | {sent=train ? that's the brown line going over. i know that curve | that's an organ with a cold. i'm turning round}}
+< {sent=pier ? {name}. gulls sleep | {sent=train ? {name}. the brown line quits at two | {name}. who plays the organ in the dark}}
+< but thank you. there's just one place in this town that ever had a closet full of that stuff
+
+You read that twice. Then you remember what she'd said.
+
+"Which gentleman?" you ask. "Down *which* stairs?"
+wanda (calm): Just the one flight. (She points at the floor with her mop.) Fifty-nine. That's Mr Tull. He doesn't sleep. On a quiet night you can hear him walk.
+
+He's put half a million dollars on a man's head. And the man's been sitting on his.
+
+-> s4_howard
+
+== 4 | The Floor Below | penthouse | tull calm
+
+:: s4_howard @sponsor
+2:58. It's Wanda's idea, and it's you who says it out loud. There's a tape, in his desk, in the second drawer. Eleven seconds. She's had the key to it for eleven years, and she's never had the nerve.
+
+wanda (soft): He'd look at you. He never looks at me.
+"Then lend me the overall," you say.
+
+So you go down one flight as nobody. You've got a bucket, a headscarf and WANDA sewn over your heart, and there are two inches of green silk under the hem that you can't do anything about.
+
+It's a very large room, with one lamp. Harlan Tull is standing at the window with his back to you. He's in evening dress, and his feet are bare. The radio's on. Roe's voice is coming out of it, and it's coming, too, much smaller, half a breath ahead of itself, down through the ceiling.
+
+tull (calm): Leave the baskets, would you.
+
+He hasn't turned his head. He's been looking for you since June. You're eleven feet away from him, holding a mop.
+
+Then he picks up the telephone, and he dials without looking.
+
+"Line three," says the ceiling. "That'll be Howard. You still up, Howard?"
+
+tull (soft): I'm afraid so.
+
+You hear it twice. You hear it in the room, and you hear it again from the loudspeaker, with a crackle round it. The ice turns over in his glass. It turns over on the radio.
+
+{howard_brave ? *I don't believe that I've ever done anything again tomorrow*, he'd said to you. | {howard_asked ? "Were you there, Howard?" you'd asked him. You bet he was. He'd been standing right beside you, waiting to have his card read. | *That's what was so dreadful about it*, he'd said to you, and you'd felt sorry for him.}} Every night for a year he's paid people to find that voice, and every night he's rung it up, under another name, so that it would tell him good night.
+
+? The second drawer is on your side of the desk. His back's still turned.
+* Go on mopping. Listen to him. [leverage+8]
+    "What will you do, after four o'clock?" he's asking. "Sleep," says the radio. "Yes," says Harlan Tull. "I've been told that people do." He says that he doesn't know what he'll do himself. He says it lightly, and the hand with the glass in it isn't steady.
+* Open the drawer. Now, while he's talking. [thrill+11, took_tape]
+    The key goes round like a spoon in cream. It's a little grey reel in a flat box. He's written on it himself, in ink. It doesn't say *closures*, it says *VOICE, TAKE 11*. You drop it in the bucket.
+* "You ought to be in bed, Howard." [exposure+10, thrill+8]
+    He puts the receiver down on the desk. He hasn't hung up. From the ceiling, and from the loudspeaker, and very small and tinny out of the telephone, Mr Nobody says, "Howard? You there?"
+
+He turns round. His eyes come down slowly, over the headscarf and the mop, and there they are, at the hem. Two inches of June.
+
+-> s4_talk
+
+:: s4_talk @sponsor
+tull (shocked): It's you. It's the green.
+"It's you," you say. "It's Howard."
+
+He could shout. There must be a button. He looks at the telephone, and he looks at the radio, and it goes out of him like air. He's quite an old fifty-two, when he's alone. He asks if you'd care for some ice.
+
+tull (calm): They all suppose that I want to take him to court.
+"Don't you?"
+tull (sad): I want him to go on. It's four o'clock that I can't have. I've asked all my lawyers whether you can stop a man from stopping. I thought that if I had his name, I could buy him.
+"And then what would you do?"
+
+He gives it some thought. You see him get there, and you see that he doesn't care for the view.
+
+tull (sad): I'd close him, I suppose. I always do. I've never known why.
+
+Something scrapes over your heads. It's a chair, going up a notch, and another one. Harlan Tull lifts his eyes to the ceiling, with the patience of a man who's had this out with the superintendent.
+
+tull (calm): It's only the pipes. They've been telling me for a year that it's the pipes.
+
+? You've got your hand over your mouth. He's the richest man in Chicago, and you know something that he'd pay half a million for.
+* "There were eighty of them, that night. Can you tell me one name?" [reputation+8, asked_names]
+    He tries. He honestly does try. He stands there with his eyes shut. "There was a woman who did this floor," he says. "I asked her once." And then he opens them, and reads what's sewn on your chest, and you watch it arrive.
+* "Say the tape for me. The way you did it." [leverage+8, recited]
+    He doesn't need the tape. He puts down his glass, and he does it, all eleven seconds, with the little drop before *nearest exit*. It's beautifully done. In the silence afterwards you can both hear just how beautifully.
+    "Who was it that told you that you'd a nice voice?"
+    tull (soft): The man who sold me the microphone.
+* "I could get him to say good night to you in person. What's that worth?" [leverage+11, named_price]
+    It's the voice that you'd use to somebody else's dog. You hear yourself do it. He reaches for his cheque book so fast that he knocks over the ice.
+
+"Take the elevator at ten to four, Howard," you tell him. "By yourself. Press sixty."
+tull (calm): There's nothing on sixty. I closed it.
+
+-> s5_light
+
+== 5 | The Red Light | control-room | dell worried, wanda worried
+
+:: s5_light @sponsor
+3:22. You tell them, in the control room, with the door shut. It's the first time that all four of you have been in there at once, and there's one mask lying on the desk between the paper cups. On the air it's mattresses.
+
+dell (shocked): He's *under* us?
+wanda (sad): He told me good morning once. I dined out on it.
+
+Roe only laughs. He laughs until he has to hold on to the fuse box. {teased_him ? "And to think that I've been called short," he says, "by a woman who hides in buckets." | "A year," he says. "I've been reading that man his own secrets, a year, for free, and wishing him sweet dreams."}
+
+You're looking at the lamp over the door.
+
+"That thing," you say. "The whole world's scared of it. When it's red they sit up straight, and lie. When it goes dark, they take off their shoes." {wants_answers ? "You said it yourself. *Real answers. In every break.*" | "You told me so yourself. *When it's off, I can't.*"} "Dell. Could you make it tell a lie?"
+
+He looks up at it as if you'd asked him about his mother.
+
+dell (sad): It's two wires. You'd only have to cross them. (He rubs his neck.) It's the one thing in here that never did.
+
+? A man who thinks that it's only the ads will say anything. You all know that. You've been doing it all night.
+* "Cross them." [leverage+10]
+    He does it with a butter knife. He puts a switch on it, no bigger than a shirt button, and he runs it down under the edge of the desk to where your thumb will be. He doesn't look at the lamp while he's working. He says sorry to it.
+* "Cross them, and show me how to put them back." [reputation+6, leverage+6, learned_wires]
+    He shows you. It's a little switch, no bigger than a shirt button, under your edge of the desk. Up, and it lies. Down, and it doesn't. He makes you do it five times in the dark. "It's just so you know," says Dell, "that there's a down."
+* Ask Wanda. "It's your eleven years. What do you want him to do?" [reputation+8, asked_wanda]
+    She thinks about it for so long that the mattresses run out.
+    wanda (soft): I'd like him to say it to *me*. I'd like him to have to look.
+    Dell reaches for the butter knife. The switch that he puts under your edge of the desk is no bigger than a button.
+
+And then there's a cracked brass *ting*, right outside. No one has pressed anything. The four of you stand there and listen to the doors.
+
+-> s5_grady
+
+:: s5_grady @sponsor
+!bg hotel-corridor
+!show grady smile
+He's leaning in the elevator as if he'd been delivered in it. He's big, and slow, and wet through. There's a scar through one eyebrow and a jacket over his shoulder, and he's got a telephone in his hand with his thumb over it.
+
+grady (smile): I'd like to say, first of all, that nobody's ever lied to me with a coconut before.
+
+{cut_grady ? "You hung up on me," he says. "You'd be surprised how few people do. They mostly beg." | {dared_grady ? "Five buildings," he says. "You were right. I did have to walk some." | "I said that I'd settle for a drink," he says. "I've been in the rain since. I'd settle for a towel."}}
+
+It takes one call, and one word. *Sixty.* That's all that he has to sell.
+
+Then behind the padded door they start up the next ad. *Pulaski's Pickles! Pulaski's Pickles!* And you see his face. He's trying not to. His lips are moving.
+
+"You know the words," you say.
+grady (sad): I had nine years on the lids.
+
+You've got to tap each one with a spoon, he says. If it's sealed, it sings. B flat. You do that every night for nine years, and there's nothing in the world that you can't hear. One night they switched off the belt, and there came a voice out of the wall. So he'd had to find some other use for his ears.
+
+He never did like that voice. He'd know it anywhere.
+
+? His thumb's still on the telephone. He has never met his client. It all went through a lawyer.
+* "Emmett, who do you think is paying you?" [leverage+10, told_client]
+    You tell him. You point at the floor. He looks at it for some time, and then he takes his thumb off, one joint after another, as if it had been frozen on.
+    grady (cold): Well, now. He'd have heard me on the stairs.
+* Kiss him. And while you're about it, take the telephone. [thrill+12, kissed_grady]
+    He tastes of rain and gasoline. He lets you have both. It's a while before either of you mentions the telephone.
+    grady (soft): I'd have given you that. You only had to ask for it. (He considers.) I'm glad you didn't, though.
+* "Wait until four. If you don't like how it comes out, you can sell my name along with his." [exposure+6, reputation+7, staked_name]
+    grady (soft): I've had your name since Tuesday. I wasn't ever going to sell that. I was only saving it up.
+
+~ tull
+!buzz
+< I am in the elevator. I have pressed sixty.
+< It appears to go there.
+
+-> s6_guest
+
+== 6 | Dead Air | radio | tull calm, wanda calm
+
+:: s6_guest @sponsor
+!sound door
+3:50. He's put on shoes. He stands on the soft floor and looks at the two chairs, at the black box, and at the man in the grey mask, with a hat in his hands that he must have brought to be able to hold on to something.
+
+tull (soft): So that's you.
+nobody: So that's you, Howard. Sit down. You're letting the heat in.
+
+He sits in the guest chair. You're at the end of the desk, and you've got your thumb underneath it. Wanda has come in with him and hasn't gone out again. She's standing by the wall, with her hands in front of her, and he hasn't noticed. He's looking up at the red light, and he's got his back quite straight.
+
+tull (calm): Good evening, everybody. I'm only here as an admirer.
+nobody: We'll be right back, after the pickles.
+
+The jingle starts. It fades out rather sooner than it should. And over the door, the lamp goes dark.
+
+You see it work. It starts with his shoulders. He undoes his tie. He leans his elbows on the desk, and rubs his eyes with both hands, and he lets out what he's been holding in since five after two.
+
+tull (sad): Thank God. I can't bear that thing. I never know what to say when it's
+
+He stops there. He's looking at the black box, with great affection.
+
+There's a needle on the wall behind him that's still moving. A million people have put down whatever they were holding.
+
+? 3:52. The switch is under your thumb. It's no bigger than a button.
+* Leave it where it is. Let him talk. [leverage+12, thrill+9]
+    -> end_deadair
+* "Howard, don't. It's lying to you. You're on." [reputation+12, exposure+4]
+    -> end_howard
+* Push it down. Hold out your other hand to him. "Five hundred thousand dollars. He's all yours." [leverage+9, reputation-12]
+    -> end_sold
+
+:: end_deadair @sponsor
+tull (sad): I didn't have to do it, you know. The pickles. It wasn't even the money. I couldn't sleep, and I was standing down there at the window, and there was a light on. It was four in the morning. They were *singing*.
+
+nobody: Go on, Howard.
+
+tull (sad): I thought, what have they got to sing about? So I closed it. And I closed the laundry, because it was next door. I did the tape in one night. I did it eleven times. I wanted it to be good. (He laughs a little.) If they ever found out that it's me who rings up. That I sit there with the ice, and I wait for you to say it. I believe I'd die of that.
+
+Nobody says anything. He looks round at last, to see why.
+
+The first thing that he sees is a woman in a grey dress, by the wall. "I'm sorry," he says. "I don't think that I know your name." And Wanda tells him.
+
+You push the button down, and the light goes on. He looks up at it. You see him work it out. It goes very slowly, from the top of the house to the bottom.
+
+!sound click
+~ board
+< LINES 1 TO 80
+< ALL OF THEM
+
+{took_tape ? You've got it in the bucket, *TAKE 11*. Dell threads it with two fingers. | Dell has always had a copy.} It's exactly four o'clock. *As of four o'clock this morning*, says that beautiful voice, over every loudspeaker in the city, *your services are no longer required. Please leave by the nearest exit.*
+
+He does. He does it with his hat on. {told_client ? Grady holds the doors for him. "Nine years on the lids," he says. It's all that he does say. | Grady holds the doors for him, and doesn't get in.} {recited ? He says it along with himself, under his breath, as far as the elevator, with the little drop and all. | You hear the *ting* on every floor, all the way to the bottom.}
+
+There's a grey envelope left on the desk, with your name on it. Wanda pushes it across to you. *We are pleased to offer you the position of Mr Nobody*, it says. *Nights. There is a view.*
+
+{kissed_grady ? "Does it say anything about breakfast?" asks Grady, into your neck. | "Well, now," says Grady, reading it over your shoulder. "Could you start after breakfast?"}
+!end deadair
+
+:: end_howard @sponsor
+{learned_wires ? There's a down. Dell had made you do it five times over, in the dark, so that you'd know. | You push it down.} Overhead the lamp jumps on, red as a stove, and you see him see it, and you see him go through the last nine seconds with both hands, looking for what he'd said.
+
+"You only said *I can't bear it*," you tell him. "And *when*. Nobody was ever hanged for *when*." You nod at the glass. Dell brings up the mattresses. The light goes out, and this time you hold your hands up, both of them, on top of the desk.
+
+"Now it's off," you say. "It's really off. There's no one here but us. Go on, Howard."
+
+He has to believe you or not. You've no way to prove it to him. It's quite some time before he undoes the tie.
+
+What he said then never went out, so you won't hear it from me. The city of Chicago had fifty minutes of mattresses, and pickles, and keys, round and round, and rang up to complain, and was very worried, and stayed on the line. At twenty to five Mr Nobody took off his mask. Howard looked at him for a good long while. "I thought that you'd be older," he said.
+
+There's paper on the desk, a grey envelope, and he writes it on the back of that. The works. The laundries. The station, with all its lamps. *To the eighty.* He can only think of one of them, and he turns round to where she's standing, and this time he asks.
+
+wanda (calm): Zielinski. It's got a Z at both ends, nearly. I'll wait while you write it down.
+tull (soft): I don't suppose that it makes it all right.
+wanda (calm): No. It doesn't.
+And she goes and gets the man some water.
+
+He had one condition. It's in the lease. Line three stays open.
+
+{asked_names ? He knows forty of them by Christmas. He learns them off a card. | {named_price ? He'd offered to pay you for it. You tore the cheque up into the bucket, and you still think of that voice, the one that you'd used to him. | He never did find a way to sleep. He's quite good company.}}
+
+It was only when you got home, with the sun up, that you turned the envelope over, and opened it, and read what they'd wanted you for. {staked_name ? You read it out to Emmett Grady. He burned his hand on the toast. | You start on Monday. Line three rings at two minutes past.}
+!end howard
+
+:: end_sold @sponsor
+!hide
+For a moment no one understands you. Then Wanda does.
+
+He writes it out on his knee. He buys the mask, and the box, and both the chairs. He buys three names, with their addresses. You spell them for him. He's as happy as a man can be who's holding a thing that he has wanted for a year, and he turns it over, and looks at the back of it.
+
+And at one minute after four he closes it. He always does. He's never known why.
+
+They go by the nearest exit. Roe takes his cough drops. Dell stops in the door to switch the red light off, and then he remembers, and leaves it. {asked_wanda ? *I'd like him to have to look*, she'd told you. She's looking at you. | Wanda has put a sandwich down in front of you, in waxed paper. She must have made it before.} Emmett Grady looks at you as he'd look at a lid that hadn't sealed.
+
+You put your ear to the city, that night, with the window open. There isn't a sound. All those people are lying awake down there, and nobody's saying good night to them.
+
+It clears on Tuesday. It's a great deal of money. And on Wednesday there's an envelope on your mat, a cream one, very thick. *There was one more secret*, writes Harlan Tull. *It's that I should like to offer you a position.* He's got a hospital to see to, and a cannery. It isn't hard. It's eleven seconds each, and he does so admire the way you read.
+
+So there you are, in a small padded room, with a glass of water and a card. {breathed ? You breathe in. A year ago somebody could have heard you do that. | You've got the card the right way up. You can see what's on it. This time you've understood every word.}
+
+The light goes red. You lean in to the microphone, and somebody behind the glass holds up his thumb. You've got such a nice voice.
+
+"As of four o'clock this morning," you say.
+!end sold
