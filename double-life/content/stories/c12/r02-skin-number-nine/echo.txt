@@ -1,0 +1,61 @@
+:: hook
+"Arms up," says the machine.
+
+It's two years ago. It's March, two in the morning, there's a parcel on your kitchen table. It cost you three months' rent. You're standing barefoot on the tiles in a silver leotard which nobody's ever going to see you in, and are sticking on the last sensor, that one between your shoulder blades. You need a comb for it.
+
+*Welcome to Club Zero. Choose a skin.*
+
+You go through them. A saint, a dragon. Something with claws. Something with a pair of ears.
+
+*Before you begin, please accept our terms (31 pages).*
+
+You click. You click. You're thirty centimetres away from being somebody else.
+
+The kitchen's gone. There's a hall there as big as a railway station. They're all moving, so beautifully. In your hand there's a coat, *welcome gift*.
+? You don't know where to put it.
+* "Could somebody just hold that for a moment?" [reputation+5]
+    You say it to nobody. You've let go of it. You don't look round to see whether it's fallen.
+* Climb up on the bar. Nobody *knows* you here. [thrill+6]
+    Your heart's thumping. You've put your weight on one leg. Someone's turned his head.
+* Sneeze. It's that dust. [exposure+5]
+    Sixty thousand people hear nothing, the sound isn't on. In the corner of the screen something flickered, for a second, like a word.
+
+:: echo_farhan {if end=floor or end=logoff or end=mistake or end=tenth}
+~ farhan
+< Farhan. I've been going over the old sheets. On the night of 11 March there's somebody else up there. I'd written it down and forgotten it
+* > What did he sound like? [thrill+7]
+    < That's the thing. I'd put a rest. A very long one, with a name over it: "Someone standing still"
+* > Where was he standing? [leverage+7]
+    < By your door. As if he'd brought something and couldn't find the bell
+* > It was the fridge. [reputation+5]
+    < Fridges don't take their shoes off
+
+:: echo_devika {if end=admin or end=mistake or end=idle or end=rain}
+~ devika
+< Devika. I've been cleaning up the servers. There are 700 nights of you. There's a second track underneath. It's got one sensor
+* > Whose? [leverage+7]
+    < Nobody's logged in. It's only a pulse. It goes faster whenever you stumble
+* > And if I DON'T stumble? [thrill+7]
+    < Then it goes slowly. As if somebody'd breathed out. It's in there every single night, {name}, down to the last second
+* > Delete it. [reputation+6]
+    < I pressed it. It said "Are you sure?" It's never asked ME that before
+
+:: echo_kabir {if end=moth or end=rain or end=logoff or end=admin}
+~ kabir
+< Kabir. I was in the club last night. It's empty now. There was a second moth sitting at the edge
+* > What did it want? [thrill+7]
+    < Nothing. I nodded to it. It moved up a bit, to give me the better view
+* > View of WHAT? [leverage+7]
+    < That's what I asked. It wrote, "She'll be here in a minute. She always thinks that no one's left"
+* > Don't go there any more. [reputation+6]
+    < You said that very kindly. It says hello. It says you should put something on your feet
+
+:: echo_raghav {if end=floor or end=tenth or end=idle or end=moth}
+~ raghav
+< Raghav, tea stall. A gentleman paid for your tea this morning. For the whole year. In very small coins
+* > What did he have? [leverage+6]
+    < Nothing. I asked him how he takes it. He said, "I've never dared to stay that long"
+* > What did he look like? [thrill+7]
+    < I know how everybody takes their tea. I can't tell you one thing about his face. He'd put the glass back exactly on its ring
+* > Give him his money back. [reputation+6]
+    < I ran after him. There was nobody there. The puddles hadn't even got any rings in them
