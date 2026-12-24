@@ -1,0 +1,56 @@
+:: hook
+"I've got a splinter," you'd said, two years ago, on the first of those Fridays, and had taken off your shoe under the bar.
+
+That's how it started, really. You were both so nervous. He'd come up to you in a borrowed tie, he'd wanted to be a pilot and had said, "I'm a. I fly." You'd laughed till you slid off the stool.
+
+There'd been three dares in his envelope, in pencil. *One: Take your shoes off. Two: Ask somebody to dance. Three: Let everyone see that you're happy.*
+
+The whole bar had been looking. Your ears were burning. You were standing there barefoot, in the middle of the room, and had held out your hand.
+
+? He'd gone to get the drinks. It had been dim. Somebody had been standing there.
+* "Would you dance with me? It's a *dare*." [thrill+6]
+    You'd said it to the wrong one, there'd been a pillar in between. You never saw his face. Something had fallen over, a glass, a chair, and someone had said "*I couldn't possibly*" and was gone.
+* "Excuse me. Have you seen a *shoe*?" [reputation+5]
+    It'd been held out to you, out of the dark, by the heel, with two fingers. You'd said thank you. There'd been no answer, only a very long breath.
+* Shut your eyes. Just hold out your *hand*. [exposure+6]
+    It'd hovered there for four bars. Someone had almost taken it. You'd felt the warmth, a centimetre away. Then Aksel had come back.
+
+:: echo_signe {if end=tuesday or end=single or end=envelopes or end=third}
+~ signe
+< Signe, from the bar. I've been doing the accounts. The gentleman with the third glass has overpaid. For two years. Always by exactly the same amount
+* > How much? [leverage+7]
+    < What a taxi to your place costs. He'd written "in case she's cold" on every single bill. I'd never turned them over
+* > What did he drink? [thrill+7]
+    < Water. I looked. I've been charging him for whisky, he never said a word
+* > Pay it back to him. [reputation+6]
+    < I put it on the bar in an envelope. It's gone. There's a tip there now
+
+:: echo_aksel {if end=tuesday or end=eleven or end=character or end=ballad}
+~ aksel
+< Aksel. I found the curtain from 408 in our cellar. I never took it. It's been mended
+* > Who by? [thrill+7]
+    < Somebody with very small stitches. There's a note pinned to it: "For her window. She needn't use it. But she ought to have the choice"
+* > Does the cat know anything? [leverage+7]
+    < She was asleep on it. She was PURRING. She doesn't purr for me
+* > Throw it away. [reputation+6]
+    < I'll do it tomorrow. It's quite a good curtain
+
+:: echo_jogvan {if end=ferry or end=ballad or end=single}
+~ jogvan
+< Joensen. We've got a new verse. None of us wrote it. It was in the hymn book, on Sunday, in pencil
+* > Sing it to me. [thrill+7]
+    < "And one there was who held her shoes and never said his name." It scans perfectly. It's very annoying
+* > What comes AFTER that? [leverage+7]
+    < Nothing. There's a second line, but he's rubbed it out so hard that there's a hole in the page
+* > Leave it out. [reputation+6]
+    < We tried to. The whole choir stumbled at the same place. One can hear that there's somebody missing
+
+:: echo_mathis {if end=eleven or end=envelopes or end=ferry or end=character or end=third}
+~ mathis
+< Mathis. Do me a favour and don't laugh. I tried to be a stranger again last night, in a bar in Malmo. Someone corrected me
+* > Corrected you how? [leverage+7]
+    < There was a note under my glass. "One does not lie to her about lighthouses." I hadn't said one word about YOU
+* > Did you see him? [thrill+7]
+    < I turned round so fast that I hurt my neck. An empty stool. It was still turning
+* > You deserved it. [reputation+6]
+    < That's what the second note said. Rather more politely
