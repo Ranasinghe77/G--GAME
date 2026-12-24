@@ -1,0 +1,334 @@
+== 3 | Eleven to Four | street | pura calm
+
+:: b_start @bank
+The kiosk's about as big as a confessional, and it has a lamp, a heater, and a small hatch to put your sins through. Pura's counting. She licks her thumb between the notes, and she doesn't look up.
+
+pura (calm): You got out, then.
+
+"You sound surprised."
+
+pura: I'm never surprised, love. I only do the odds.
+
+{bet_self ? She pushes a hundred euros through the hatch, ten of them yours and ninety on top. "You were the only one who was on," she says. | "Nine to one," she says. "They stood round two corners to put money on it that you'd run. Nobody put a cent on you."}
+
+She's been taking bets on this street for thirty years. On whether you'd get the watch. On whether you'd bow. She opens the drawer for you by the width of a hand, and it's packed to the top with other people's certainty.
+
+? There's a great deal of money in there, and none of it's hers.
+* "What were you giving on my breaking my neck?" [leverage+6, neck]
+    pura (calm): Forty to one. It was only up for an hour. Then somebody took it down again.
+    "Who did?"
+    pura: The bank.
+* Put the watch in front of her. "What's that worth?" [thrill+3, showed_pura]
+    She turns it over. She reads the back of it. She hasn't got her glasses on, and she doesn't seem to need them.
+    pura (soft): Nothing. That's been paid for.
+* "Who gets it all, when everybody's wrong?" [leverage+4]
+    pura (calm): The bank. I put it in an envelope, and on Fridays the envelope's gone. I've never been introduced.
+
+{aniseed ? And there it is again! Aniseed. It's coming from under the counter. | Under the counter something cracks, as if somebody had bitten on a hard sweet.} You lean over, and look down through the hatch. Pura's wearing slippers. Beside the slippers there are two red heels.
+
+"Pura," you say, "you've got four feet."
+
+pura (calm): It's the damp.
+
+So she's safe. "I'm glad," you tell the counter, and the red heels cross over at the ankles, and keep quiet.
+
+-> b_number
+
+:: b_number @bank
+!show pura calm, cosme calm
+cosme (calm): One, please. The same.
+
+He's right behind you, with his bucket on his arm. He puts down a coin, without looking in through the hatch. Pura tears off a ticket, without looking out. 14294. He touches his cap to you, and off he goes with it along the wall, sticking down a corner here and there.
+
+!hide
+!show pura sad
+Pura picks up the coin, and rubs the paste off with her sleeve. She goes on rubbing for rather longer than there's paste.
+
+"Is it always that number?"
+
+pura (sad): Every day for thirty years. It has never come up.
+
+"And he's never even said good evening?"
+
+pura (calm): Who to? He only ever looks at the ticket.
+
+!clue number
+
+~ fulgencio
+!buzz
+< Esteemed thief! They tell me that you've fallen out of my trunk. I congratulate you.
+< I'm in the chocolate shop, behind the pillar. Bring me the screw.
+
+You haven't told a soul about any screw.
+
+-> b_fulgencio
+
+:: b_fulgencio @bank
+!bg bar
+!show fulgencio worried
+The Great Fulgencio has been sleeping ten hours a night since he lost his theatre to you, and it suits him. He's got a napkin tucked into his collar. He puts out his hand, and you drop your screw in it, and he produces another one from his waistcoat. New, sharp, same thread.
+
+fulgencio (sad): I got mine on the third of January. I didn't make a noise about it. I just asked around for somebody who liked playing cards.
+
+"I beat you with a pair of sevens," you say.
+
+He wipes his fingers. He takes out his wallet, and lays four cards down on the marble, one next to the other. He's been carrying them about with him ever since, he says, so as to have one thing in his life to be proud of.
+
+Four aces.
+
+It's a hard moment, ladies and gentlemen. You eat one of his churros without asking.
+
+fulgencio (worried): Nobody in this street breaks his neck as long as he's got an enemy. It's when he makes a friend. I'd begun to get on so well with the gentleman opposite! We'd gone to the steam baths. And the next day, that.
+
+"On Friday I sat over there with Roca," you say. "One cup."
+
+He lays his hand on yours, as you might with somebody who's trodden on a mine.
+
+? The chocolate's going cold. You're thinking back to Friday, table by table.
+* "Who was in here that night?" [leverage+6, recalled]
+    He can't know. But you can. There was the waiter. There was a harlequin. And at the next table, on a chair of its own, there'd been a bucket.
+* "How much time have I got?" [thrill+4]
+    fulgencio: Until Wednesday. It's always settled on Ash Wednesday. One of them stays, and one of them goes. The posters are generally printed by the weekend.
+* "Give me one of those aces. I've earned it." [reputation+4, thrill+2]
+    He thinks it over, and gives you the ace of hearts. You'd have liked to put it up your sleeve.
+
+fulgencio (sad): There's a door behind the dustbins, between his house and yours. It hasn't got a bell. In all those years I never had the courage.
+
+You wish that he hadn't put it like that. You've never in your life been able to walk past a dare.
+
+-> b_print
+
+== 4 | Every Possible Thursday | archive | cosme calm
+
+:: b_print @bank
+!hide
+Sunday night. It takes a hairpin and eleven seconds.
+
+~ fulgencio
+< Esteemed thief, I've thought it over. Don't go in there.
+< You're in there already, aren't you?
+
+It's a long, low room, and it lies crosswise behind both the theatres, like a drawer under two beds. There's an iron press. There are trays and trays of wooden letters. It smells of paste. A red pencil hangs from the ceiling on a string. You find the Ñ, and there's a notch in the top of it, where the wave has broken off.
+
+In the big flat drawer there's Thursday.
+
+You take them out one after another, and hold them up to your telephone. *SHE HAS WON!* That's nice. *HE HAS WON!* That's less nice. *BOTH! THE STREET WEEPS!* *THE CANDIL IS CLOSED IN MOURNING.* *THE GAVILÁN IS CLOSED IN MOURNING.* And right at the bottom, on pink paper, *THEY'VE GOT MARRIED!*
+
+He's got one for every way that this can end. They're all dry.
+
+!clue drawer
+
+? You've got one pocket, and perhaps a minute.
+* Take the one with MOURNING on it, and your name. [leverage+6, took_mourning]
+    You fold it up small. It crackles against your hip. It's a peculiar feeling, to be carrying that about with you.
+* Take the pink one. Purely as evidence. [thrill+5, took_pink]
+    You don't look at it again. You do notice that the names have been left blank.
+* Set a line of your own. [thrill+6, exposure+3]
+    The letters are heavy, and cold, and back to front. *THE OWNER WILL BOW.* You've got no idea yet who that is. You only feel that somebody ought to.
+
+-> b_owner
+
+:: b_owner @bank
+On the wall above the press there's a frame, and in it there are two leases, side by side. *Teatro Candil. Teatro Gavilán.* There's one landlord. There's one signature, with a drip on it. *C. Tordera.*
+
+And in the basket underneath there's a sheaf of paper, all in the same pencil. *They will never meet.* There are three other versions of that, crossed out. *Without the key!* Somebody has gone back and underlined *twelve metres*.
+
+!show cosme calm
+cosme (calm): Careful, señorita. The top one's still wet.
+
+He's standing in the doorway with his bucket. He isn't angry in the least. He pulls out a stool for you, and wipes it with his sleeve.
+
+cosme: I used to have just the one theatre. It was always empty. Then I bought the one opposite. People like to have somebody to be against.
+
+"You screwed down my trunk."
+
+cosme (sad): Two little screws. It was only ever meant to be a jolt. I'm a man of the theatre, I'd never hurt anybody. You were meant to be *angry*.
+
+{neck ? "Forty to one," you say. He looks at his boots. "I took that down again," he says. "It didn't look nice." | "And Patience?" you say. He looks at his boots. "He'd only have lost the hat," he says.}
+
+cosme (worried): One cup, señorita. Two spoons. Have you any idea what a thing like that costs me?
+
+{signed ? And you'd *signed* it, he adds, quite tenderly. In red. In thirty years nobody has ever signed one for him. | You'd read it like a queen, he adds. He's seen a lot of people read them.}
+
+Then he makes you an offer. He's never made it to anybody. Ten seasons! He'd find you the best enemies in Europe. And the dares that he'd write for you!
+
+? The awful thing is that you'd be so good at it.
+* "And if I go out there and tell them all?" [reputation+5]
+    cosme (smile): Then that's the best poster that I've ever had.
+    He's right, too. They'd queue round three corners.
+* "So I'd hate anybody that you send me." [thrill+3]
+    cosme (soft): You've got such a gift for it. You only have to see somebody's name in lights.
+* Look past him, at the oldest poster on the wall. [leverage+8]
+    It's quite brown. *THE GREAT TORDERA! THE ASSISTANT DISAPPEARS!* It says the fourteenth of February.
+    "And what's on for the fifteenth?" you ask him.
+    The brush drips. "There wasn't a fifteenth," says Cosme.
+
+-> b_bet
+
+== 5 | The Only Real Feud | archive | cosme calm
+
+:: b_bet @bank
+You look round at thirty years of other people's quarrels. You look at the old man in the middle of them, as straight as his own ladder. And something strikes you. He tips his cap. He nods. But on Friday his brush had fallen in the road, and he'd stood there and looked at it, until a harlequin picked it up for him.
+
+"When did you last take a bow, Cosme?"
+
+He turns quite grey.
+
+It was thirty years ago, he says. Nine hundred people. He'd had a wardrobe made. He put her in it himself, and shut the doors, and opened them, and she was gone, and up to that point it was all quite right. At twenty past ten he put his hand out for her. He stood there with his hand out until midnight. They'd all gone home. You can't bow by yourself, he says. One hasn't got the balance.
+
+"I'll make you," you say. "Wednesday. In the middle of the street, in front of both houses."
+
+It's the best dare that you've ever made, and you've got no idea how it's done.
+
+cosme (intense): And if I don't?
+
+"Then you've got me for ten seasons."
+
+cosme: And if I do?
+
+"I get both keys."
+
+? A bet like that needs something to hold it down.
+* Spit in your palm, and hold it out. [thrill+7]
+    He shakes on it. His hand's all paste. It takes you both a moment to get loose again, and neither of you would care to say who had let go first.
+* "Print it. Now. I'd like to see it in capitals." [exposure+7, reputation+3]
+    He sets it himself, with those big, careful fingers. *WILL HE BOW?* He stands back from it, and tilts his head. It's a good one, he says. He could kick himself that it isn't his.
+* Take his red pencil off its string, and keep it. [leverage+7]
+    "You'll get it back on Thursday," you tell him. He puts his hand up to his ear all the same, twice, while you're still in the doorway. He looks undressed without it.
+
+-> b_pura
+
+:: b_pura @bank
+!bg street
+!show pura calm
+Four in the morning, Tuesday. There's only one light on in the whole of the Calle del Desengaño.
+
+"I've got to make a man bow," you say through the hatch.
+
+{name}, love, says Pura, there's nothing to it, they fold up like deckchairs. Which one?
+
+You tell her. She laughs until she has to put down the tickets.
+
+You take the watch off your ankle, and push it across. {showed_pura ? She doesn't pick it up this time. She only moves it a little, so that it lies straight. | She turns it over. She hasn't got her glasses on. She doesn't need them.} *For C., so that he's never late. P.*
+
+"P," you say. "For Pura."
+
+It gets very quiet in the kiosk. You're looking at the tickets on their little pegs. 14294. That's the fourteenth of the second, ninety-four. He's never been buying a number. All this time he's been buying a date.
+
+pura (soft): It was a good wardrobe. It hadn't got any stairs then. They only put those in later on.
+
+"So how did you get out?"
+
+pura (smile): There you are, {name}. Thirty years, and you're the first person who's asked.
+
+She doesn't tell you, though. There's somebody who'd have to ask her that himself, and she can wait. She's got a heater.
+
+"You've been sitting ten metres away from him."
+
+pura (calm): Eleven. I just wanted to see how long it'd take him to look up.
+
+? She won't come out for you. She wouldn't come out for two theatres and a ladder.
+* "I dare you." [thrill+6, dared_pura]
+    pura (cold): Sweetheart. I walked out of a locked box in front of nine hundred people. Don't you go *daring* me.
+    But she's put the tickets down.
+* Leave the watch there with her. [reputation+7, gave_watch]
+    "It's been on the wrong wrists," you say. She holds it to her ear. She's still got it there when you look round from the corner.
+* "And if he never asks?" [leverage+4]
+    pura (soft): Then we'll both have been magnificently stubborn. It's something to have been good at.
+
+From under the counter there comes a crunch.
+
+chelo (calm): Tell her about the coin.
+
+"What coin?"
+
+chelo: He can't walk past one. I've seen him stop for a cent. If you need him down there, and it doesn't matter to you *why* he's down there, then there's always the coin.
+
+pura (cold): That's cheap.
+chelo (calm): It's a euro.
+
+-> b_final
+
+== 6 | Will He Bow? | street | cosme calm, roca smile
+
+:: b_final @bank
+It has been up on both walls since Monday, *WILL HE BOW?*, and there isn't a barber in Madrid who hasn't got a theory about who's meant.
+
+Now it's Ash Wednesday, half past nine, and round the corner come the mourners. Black capes, top hats, one tuba, a very great deal of crying, and a sardine in a coffin with brass handles. It's the last hour of carnival. After that they'll all be good. But they can't get past, because both houses have come out to look, two thousand strong, and in the middle of the road, in two spotlights, stands Nobody's Wardrobe.
+
+{recalled ? You'd counted the tables back to Friday, and got to a bucket. There it is again, right at the edge of the light. | Right at the edge of the light there's a bucket.} Next to it there's Cosme. He's put on a tie.
+
+~ roca
+!buzz
+< SEÑORITA. I HAVEN'T THE FAINTEST IDEA WHAT YOU'RE UP TO.
+< I'VE PUT TEN EUROS ON YOU. B. ROCA
+
+Nine-forty.
+
+? You've promised two thousand people a bow, and it isn't going to be yours.
+* Lay your hand on the wardrobe, and wait. Somebody else has got the last word here. [reputation+9] -> b_bow
+* "You've dropped something, Cosme." It's a euro. It's been stuck to the road since noon, with his own paste. [leverage+12] -> b_bucket
+* Do it by yourself, with the greatest trick of your life. He'll *have* to bow. [thrill+10] -> x_ten
+* Let go of the wardrobe. Leave tonight to the person that nobody has looked at all week. {if aniseed and thanked and kept_mum} [reputation+6] -> u_both
+
+:: b_bow @bank
+You open the doors. There's nobody in it.
+
+You shut them, you turn it round, you knock on the back. You open the doors. There's nobody in it. A groan goes down the street. Cosme allows himself a very small smile, and puts his hand in his inside pocket, where the contract is.
+
+And then there's a sound that you'd never notice if you weren't waiting for it. It's a bolt. Behind them all the door of the kiosk has opened.
+
+Nobody looks round! You can see it, and it takes your breath away. There are two thousand people here, and not one of them looks.
+
+A tall old lady comes along through the crowd in a good coat. "Excuse me, love," she says, and they make way for her without turning their heads. She walks right through the middle of the light, and she stops in front of him. {gave_watch ? She's wearing a man's watch. | {dared_pura ? She gives you a look over his shoulder. *There*, it says. | She's put on lipstick.}}
+
+!show pura calm, cosme shocked
+pura (calm): Good evening, Cosme.
+
+He looks up.
+
+It takes him a very long time. The cap comes off first. He opens his mouth, and shuts it. There's one thing that a magician never asks. He would sooner die than ask it. He's gone and bought eleven thousand lottery tickets instead.
+
+cosme (soft): How did you do it?
+pura (soft): Through the door.
+cosme: What door?
+pura: The front one. I got out at the back, and I put on my coat, and I walked up the middle aisle. I said good night to the doorman.
+cosme (shocked): There were nine hundred people there.
+pura (smile): They were all looking at the wardrobe, love. And so were you.
+
+And Cosme Tordera bows. He goes down, and he goes on going down, until his forehead's nearly on her slippers, and there he stays. The street hasn't the faintest idea what it has just seen. It's crying its eyes out. So are the mourners, and this time they mean it.
+
+roca (soft): That was the best thing I've ever seen on a stage. What *was* it?
+
+There are two keys in your hand. They're sticky.
+
+{took_pink ? On Thursday a pink poster goes up. It wasn't printed for the two people that everybody supposes. | On Thursday he comes to the kiosk, puts down his coin, and looks in through the hatch. "Good evening," he says. It's a new number.}
+
+!end take_a_bow
+
+:: b_bucket @bank
+He looks down. He can't help himself.
+
+There's a brand-new euro lying on the cobbles, right in the middle of the spotlight. And he's had two theatres for thirty years precisely because he's never yet left one lying.
+
+He bends down for it. He picks at it. It won't come. He bends down a bit further, and gets a fingernail under the edge. It's excellent paste. He makes it himself.
+
+And two thousand people see a straight old man go down, and down, with one hand behind his back, before a woman with bare arms.
+
+"Thank you, Cosme," you say. "That'll do."
+
+What a noise! They'll have heard it in Toledo. He looks up at you, from down there, with his nail still under the coin. You'd expected him to be furious.
+
+cosme (smile): The *coin*!
+
+It's the voice of somebody who's been the only one of his kind for a very long time. He gives you the two keys. He gives you the cap. And because your hand's still out, he gives you the bucket.
+
+In the kiosk the shutter comes down. You've got no time to think about that now.
+
+In the spring you let the Gavilán to a pair of brothers from Murcia, and the Candil to a woman with a trained goose. And they get on so well together! They have lunch on the steps, all three of them, and the goose. You watch it from the ladder. Nobody notices you. You used to think that you'd mind that.
+
+{took_mourning ? You've still got a poster with your own name on it, on the subject of mourning. You've had the name changed. It's good paper. | You'd never hurt anybody, of course. It'd be half a turn. It'd only be a jolt.}
+
+You take the red pencil out from behind your ear, and give it a lick. It ought to be something about the goose.
+
+!end bucket

@@ -1,0 +1,81 @@
+:: hook
+Somebody has pasted a poster over your front door. It covers the keyhole. The paste's still wet, and it's dripping on the mat.
+
+*TONIGHT! MADRID! THE INCREDIBLE {name}! ON SOMEBODY ELSE'S STAGE! WITH SOMEBODY ELSE'S WATCH! ONE NIGHT ONLY, OR ELSE!*
+
+You've got two suitcases in your hall that you never packed. In the first one there are a hat with a veil, a ring with a glass stone, and a ticket for row seven. In the second one there's a pair of doves. They look at you as if you were late.
+
+You tear off one corner, to get at the lock. There's another line under there, in pencil, in very small letters. *He won't feel a thing. Be quick.*
+
+? Out in the street a taxi's waiting with its door open. The driver has never heard of you, but he's been paid.
+* Put on the hat. [thrill+3]
+    The veil comes down to your chin. You already feel like somebody who's got something up her sleeve.
+* Give the doves the window seat. [reputation+2]
+    They know the way. They start cooing one street too early.
+* Peel the poster off, and keep it. [leverage+3]
+    On the back of it there's last night's. It has got your name on it too.
+
+:: echo_roca {if end=one_night or end=left_hand or end=ten_seasons or end=take_a_bow}
+~ roca
+!buzz
+< SEÑORITA. A MAN IN LISBON CLAIMS THAT NOBODY CAN STEAL THE HAT OFF HIS HEAD. B. ROCA
+< {end=ten_seasons and way=roca ? i know that i'm supposed to be gone. i read about it on a wall | sorry. it's me. i only wanted to see if you still jump at capitals}
+* > What sort of hat? [thrill+3]
+    < enormous
+    < {fond ? i could write you something rude about it. i know that you liked those | i'll hold his attention. you do the other thing}
+* > Can you feel anything yet? [reputation+3]
+    < on thursday i burnt it on the kettle. i shouted! i've never been so pleased
+* > Who asked you to ask me? [leverage+3]
+    < now that you say it. it came by post. there wasn't a signature
+    < there was a bit of paste on it
+
+:: echo_chelo {if end=third_poster or end=vanish or end=both_ends or end=ten_seasons}
+There's a bag of aniseed drops in your coat pocket. It wasn't there this morning. It's got a telephone number on it, in pencil, with a little arrow.
+~ chelo
+< cue one. look behind you
+* Look behind you. [thrill+4]
+    There's nobody there. When you turn back again the bag's gone.
+    < cue two. too slow
+* > {end=ten_seasons ? I'm still holding out my hand. | Where are you?} [reputation+2]
+    < {end=ten_seasons ? i know. i was in row four. you never looked at row four | everywhere. it's only a matter of shoes}
+* > What do you need? [leverage+3]
+    < somebody that people can't take their eyes off. for forty seconds
+    < i'll do the rest. don't ask
+
+:: echo_cosme {if end=bucket or end=ten_seasons or end=one_night or end=left_hand}
+~ cosme
+< Good evening, señorita. I hope the paste is keeping. Cold water, and never stir it to the left.
+< {end=bucket ? They tell me that the goose has got an enemy now. I was proud when I heard that. | I've been looking at your street. There's a very nice wall opposite your window.}
+* > Don't you dare. [reputation+3]
+    < That's good! That's strong. May I use that?
+* > What would you put on it? [thrill+3]
+    < I'd leave it empty for a week. People can't bear that.
+    < And then just your name, and a time.
+* > I know where you get your Ñ. [leverage+4]
+    < I had it mended, señorita. Now I miss it.
+
+:: echo_pura {if end=take_a_bow or end=both_ends or end=bucket or end=one_night}
+A ticket comes through your letter box, all by itself. It isn't for the lottery. There are odds on it, in purple ink.
+~ pura
+!buzz
+< somebody's opened a book on you, love. it isn't me
+< seven to two that you don't last the month where you are
+* > Put ten on me. [leverage+3]
+    < i already have
+    < and put a scarf on
+* > Who's the bank? [thrill+3]
+    < never been introduced. but he's got very clean hands. i don't like that in a bank
+* > How's Cosme? [reputation+3]
+    < {end=take_a_bow ? he says good evening. mornings, too. i can't get him to stop | looks up now and then. it'll come}
+
+:: echo_fulgencio
+~ fulgencio
+< Esteemed thief! I've been asked to a game of cards. The gentleman's very polite, and he's putting up a castle.
+< I've got a dreadful feeling that he means to lose.
+* > What's wrong with the castle? [leverage+3]
+    < That's just what I asked him. He went quite pale and raised me two hundred.
+* > Fold. Whatever you've got. [reputation+3]
+    < I've got four aces again. It's a curse.
+* > Is there a seat free? [thrill+4]
+    < He's kept one. He says that it's for a lady who can't walk past a dare.
+    < I never told him about you.
