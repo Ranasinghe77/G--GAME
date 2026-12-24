@@ -1,0 +1,58 @@
+:: hook
+"Don't talk," says Fosca Lentini. "Don't laugh. Breathe through the straws."
+
+It's March. You're lying on a trestle table in a cold studio, and are getting three hundred euros for it. She's spreading it on with a brush: forehead, cheeks, eyelids. It's wet, it's heavy as a hand. Then your ears are full, and the world's gone. You've only got your bare shoulders left, somewhere outside, in the draught.
+
+"Forty minutes," you hear, from a very long way off. "I'm going down for cigarettes. Don't run *away* from me."
+
+A door. Then nothing.
+
+It's getting warm. You can't see anything, you can't say anything. Your left foot itches.
+
+? You're quite alone. You're almost certain of that. There'd been a curtain at the back, hadn't there?
+* Hum something. Just so that there's *somebody* there. [thrill+6]
+    It sounds enormous in there. You go up where it ought to go down. It doesn't matter, nobody can hear it.
+* Wriggle your foot. It's *unbearable*. [exposure+5]
+    You could swear that there's a breath of air on your sole. As if somebody'd bent down and thought better of it.
+* Lie still. Listen. [leverage+5]
+    There's the plaster, setting. It creaks like snow. And in between it, very evenly, there's something that isn't you.
+
+:: echo_saverio {if end=ear or end=mould or end=prize or end=groove}
+~ saverio
+< Malaspada. I said good morning to somebody on the stairs today, very warmly. I thought that it was the coat stand. It answered
+* > What did it say? [thrill+7]
+    < "She's well. She's got a cold. She's humming a third too low." I'm only passing it on
+* > Whose steps were they? [leverage+7]
+    < That's just it. I know everybody by their steps. He hadn't got any. He apologised for it
+* > Lock the door. [reputation+6]
+    < I have done. He said through the keyhole that that was very sensible
+
+:: echo_agata {if end=role or end=edge or end=domino or end=face}
+~ agata
+< Agata. I've got your red coat on and I'm sitting by the sea. A man just came up to me and said "Excuse me, I took you for someone." Then he looked at me properly
+* > And then? [leverage+7]
+    < He said, "You're very good. But she'd have put sugar in it." I HAD forgotten the sugar
+* > What did he look like? [thrill+7]
+    < I couldn't play him. I've been trying for an hour in front of the mirror. There's nothing to get hold of. He's polite right through
+* > Come home, Agata. [reputation+6]
+    < In a minute. He's paid for my coffee. Yours, he said
+
+:: echo_gaspare {if end=prize or end=face or end=ear or end=mould or end=role}
+~ gaspare
+< Porter's lodge. I still can't account for that one chestnut. I ate it today. There was a note in it
+* > In the CHESTNUT? [thrill+7]
+    < Rolled up very small. "I didn't touch the door. I waited until somebody left. I hope that's all right"
+* > Was that all? [leverage+7]
+    < On the back: "She's got a stone in her left shoe again. Would you tell her?"
+* > Throw it away. [reputation+5]
+    < I have. You HAD one though, signorina, didn't you?
+
+:: echo_fosca {if end=groove or end=domino or end=edge}
+~ fosca
+< Fosca. I've mixed fresh plaster. It was left standing overnight. In the morning there was a face in it
+* > MINE? [thrill+7]
+    < No. A man's. He'd shut his eyes. Very ordinary. I'd only turned round to get my glasses, and it had gone smooth again
+* > What did you see? [leverage+7]
+    < He was smiling as you do when you're listening to someone in the next room
+* > Pour it away. [reputation+6]
+    < Done. It was still warm. It hummed in the pipe
