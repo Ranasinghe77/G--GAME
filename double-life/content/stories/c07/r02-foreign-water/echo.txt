@@ -1,0 +1,56 @@
+:: hook
+Nobody's dancing with you.
+
+It's the foreign minister's ball. There are four hundred people in white tie, and there's an orchestra, and you've got a black silk gown on that cost you three months' wages. You've been standing beside this window for an hour and ten minutes. You could be a curtain.
+
+It's thirty-one degrees outside. You can see a street down there, with high walls, and behind each wall there's a small square of blue. They're all lit up. There's nobody in them.
+
+"A glass of water?" asks a waiter. He's got a brown face and a grin, and he smells a bit of chlorine. He's looking right at you. He's the first.
+
+? There's a card on his tray, under the glass. It's printed. It says *I dare you*.
+* Drink the water first. Look at the blue. [reputation+4]
+    "It's twenty-eight degrees," says the waiter. "I'm only mentioning it."
+* Take the card. Turn it over. [leverage+5]
+    There's nothing on the back. There's a wet thumbprint.
+* "Is that for *me*?" [thrill+6]
+    He's gone red. "It's for whoever's standing by herself," says he. He doesn't sound happy about it.
+
+:: echo_ottokar {if end=gown or end=island or end=drained or end=below}
+~ ottokar
+< Ottokar Thorsk here; I hope that I'm not disturbing you. We have a list of everybody who has ever crossed the border without being noticed. There's one name on it
+* > Whose? [leverage+7]
+    < Yours. He's crossed as you. Seven times. The photograph's very good. It's taken from behind
+* > What did he bring in? [thrill+6]
+    < Under "goods to declare" it says: "One evening gown, black. Hers"
+* > Close the border. [reputation+5]
+    < I did; he thanked us. He was already inside
+
+:: echo_jacinta {if end=gates or end=gown or end=truck or end=strip}
+~ jacinta
+< Captain Moura. I've counted the slabs in front of your house. There's one too many
+* > What does that mean? [leverage+7]
+    < That somebody's put one down so that he'd have somewhere to stand that isn't on any plan
+* > Can you arrest him there? [thrill+6]
+    < I looked it up. It belongs to nobody. He had it laid at night. It's still wet
+* > Stand on it yourself. [reputation+6]
+    < I'm standing on it. You can see your whole kitchen from here. It's very tidy
+
+:: echo_dario {if end=truck or end=republic or end=gates or end=below}
+~ dario
+< It's Dário. I had to print more of those cards. Somebody ordered them. A hundred. Same paper. Same words. Only your name's on them
+* > Who's paying? [leverage+7]
+    < Cash. In a wet envelope. He'd like them delivered one at a time
+* > When's the first one coming? [thrill+7]
+    < Look under your glass
+* > Don't print any more. [reputation+5]
+    < I've stopped. The machine's still going
+
+:: echo_eulalia {if end=republic or end=island or end=drained or end=strip}
+~ eulalia
+< Eulalia. I lost at cards last night, my dear, to a gentleman whom nobody had invited. He didn't want money. He wanted me to describe how you came out of the water
+* > And? [thrill+6]
+    < I left out the lemon. He noticed at once
+* > What did he look like? [leverage+7]
+    < Like somebody who'd been sitting in the next room for years
+* > Don't play with him again. [reputation+5]
+    < I'm afraid I bet the rematch. I put up your address. I LIED, naturally. He thanked me for the wrong number and wrote down the right one
