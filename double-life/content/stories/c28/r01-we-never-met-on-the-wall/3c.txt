@@ -1,0 +1,287 @@
+== 3 | Transparency | office | miltos calm, vlastaris smile
+
+:: c3_glass @glass
+For the record, you have no idea which jacket they mean.
+
+The party's headquarters is made of glass. So are the doors, the desks and the stairs. Everybody in there can see everybody else at any time, and so nobody has said anything interesting for years. You have put on your good skirt. On the first flight of glass stairs you regret that. By the third you've stopped regretting it, and you're taking them rather slowly.
+
+miltos (calm): We're so glad that you could come. We see that you've come without the jacket.
+
+me: We're having it cleaned.
+
+At the end of a glass corridor stands Epaminondas Vlastaris with both arms open. White hair, white moustache, a voice for stadiums. He gives you a chair. It's glass, of course. You cross your legs.
+
+vlastaris (smile): {name}! My dear young friend! Between me and the citizens there are no walls.
+
+me: I've got a bruise that says there are.
+
+It goes quiet. It goes quiet in eleven offices, one after the other. On the floor below, somebody stops stapling.
+
+"*What* wall?" say Vlastaris, Miltos and a woman with a stapler, all at the same time.
+
+? They're all looking at your knee. You've had worse audiences.
+* "The one behind your house. Three metres. Flowers on top." [said_wall, leverage+7]
+    You could swear that the building flinches. Miltos goes and shuts a glass door, which helps nobody.
+    vlastaris (cold): You're mistaken. You were very tired.
+* "Did I say wall? The hedge. It's an extremely hard hedge." [reputation+5]
+    vlastaris (smile): It's the soil!
+    miltos (calm): We're very proud of the soil.
+    The stapler starts again. You've never seen three grown people so grateful for a plant.
+* Say nothing, and move the knee into the light. [thrill+7, exposure+4]
+    It's a beautiful bruise by now, blue with a green edge. The lamp shines through the chair and brings out the grain of the stones. Miltos takes off his jacket and offers to put it over you.
+
+-> c3_offer
+
+:: c3_offer @glass
+An envelope comes sliding across the desk. It's the only thing in the entire building that you can't see through.
+
+miltos (calm): Twenty thousand. We'd like the jacket back, with whatever may be in the pockets. We'd like you to read out one sentence tomorrow at lunch.
+
+He turns a sheet of paper round for you. *I have been a guest in this garden, and I have never seen a wall.*
+
+miltos (calm): And we'd like to know the name of the gentleman with the rucksack. His whole name.
+
+vlastaris (sad): He's a thief, my dear. He has been in my garden every night since Tuesday. Did you really believe that it was about you?
+
+He puts his hand on his heart as he says it. The cuff slides back. On the right he's wearing a gold link. On the left it's a safety pin.
+
+!clue pin
+? Twenty thousand euros. You've been wondering what you'd do with so much money. You notice that you're also wondering what's in that bag.
+* Show him the photograph. [showed_photo, exposure+5, leverage+9]
+    You hold up your phone. You're watching his face, and so you see where he looks. He doesn't look at you. He doesn't look at the man, either. He looks at what's underneath.
+    vlastaris (shocked): Who... who took this?
+    He's whispering. It's an odd thing to hear, a stadium whispering.
+* "I'll think about it until lunch." [reputation+4]
+    miltos (cold): We're not sure that this is a thing one thinks about.
+    me: That's what makes me want to try it.
+* Put the envelope in your bag. [took_money, leverage+3, reputation-7]
+    It goes in as if it had always lived there. Vlastaris smiles. Miltos makes a tick. On the glass stairs your bag weighs exactly as much as a cat.
+
+At the door Miltos helps you into your coat. His lips hardly move.
+
+miltos (cold): If you're not there at twelve, we'll have to report a theft. A jacket. We have a guest list, and you're not on it, and we've got you in our portrait book in your own handwriting.
+
+-> c4_kiosk
+
+== 4 | What Wall? | street | evlampia calm
+
+:: c4_kiosk @glass
+For the record, kiosks know nothing.
+
+evlampia (calm): What are they paying you?
+
+It's half past two in the morning. You're inside, on a crate of lemonade, between the ice and the icons, because she said that it was cheaper to talk sitting down.
+
+me: Twenty thousand.
+
+She gives a long, low whistle.
+
+evlampia (calm): For a hedge.
+
+? There's a price list for questions. She has written it out for you by now, on the back of a lottery ticket.
+* "Why can't anybody say the word?" One carton of milk. [leverage+5]
+    evlampia (cold): Because he took an oath on it. On the Gospel, with his hand flat. Since then a wall has been standing there that would make him a liar, and nobody wants to be the one who sees it.
+* "Who is Fivos to you?" Two cartons. [knows_aunt, truth+1]
+    evlampia (soft): My brother's boy. I taught him everything he knows about lying. You'll have noticed that I'm not a teacher.
+    me: {asked_aunt ? You told me that you'd never seen him in your life. | He tastes of your sesame bars. I mean, he *smells* of them.}
+    evlampia (smile): That's on the house.
+* "What's in the rucksack?" That one isn't on the list. [knows_lion, leverage+4]
+    She looks at an empty place under the counter, behind the chewing gum. It's about as big as a loaf. There's a cushion in it.
+    evlampia (soft): Somebody who lived here for fourteen years. He'd like to go home. That's not stealing, is it, when somebody goes home?
+
+-> c4_map
+
+:: c4_map @glass
+She takes the cigarettes off the back wall, one row after the other. Behind them hangs a map.
+
+*Municipality of Psychiko, 1987.* There's Acacia Street. There's a dotted line that comes down the hill, straight across the place where the swimming pool is, and it's called FOOTPATH. In the middle of it there's a small blue lion.
+
+Next to it hangs a newspaper cutting. *POLITICIAN SWEARS: NO WALL.* A younger moustache, a hand on a book.
+
+evlampia (cold): We went to court. He said there was no wall. The Town Planning Office said there was no wall, it had a paper from the owner. The judge asked for photographs. We had photographs. In the morning the shop that was developing them had burst its pipes. On the satellite you see trees. Whoever stands here with a camera gets a letter from that man who says "we".
+
+You take out your phone. You look at the picture again, for the hundredth time. *Kindly don't cover the stones.*
+
+me: Then this one...
+
+evlampia (intense): Is the only photograph in the world of a wall that doesn't exist. And you two sweethearts are on it so that one can see how high it is.
+
+You sit down on the lemonade again.
+
+Nobody's blackmailing *you*. You're the scale. He's the one who is on that picture, all three metres of him.
+
+{showed_photo ? That's why he looked at the stones. | {hid_paper ? And you've been carrying the paper around with you since Friday, and told Fivos that it was a laundry list. | That's what the paper in the jacket is worth, then. *There is no wall.* Signed, stamped, and sworn.}}
+
+evlampia (worried): Down!
+
+She pushes your head under the counter. You're crouching between the crisps and the ice cream when you hear steps, and then somebody breathing through his nose. A coin clicks on the plate. Paper rustles. It smells of chocolate.
+
+? It's five to three. All you can see is a hand's width of light.
+* Look up over the edge. [looked, leverage+7]
+    A white shirt. A cuff with a safety pin. He takes the pastry out of its bag, looks up and down Acacia Street, puts the bag between his teeth, and goes to the left-hand corner, where the stones stick out.
+    You sink back down among the crisps. You have to bite one.
+* Stay down, and count the steps as he goes. [reputation+2, thrill+3]
+    Nine, ten, eleven. Then there's a rustling, as of leaves, and a small grunt. Then there aren't any more. It's an odd place for steps to stop. There's only a wall there.
+* Breathe through your mouth, and look at what she's writing. [ledger, leverage+6]
+    She has a blue notebook on her knees. *02:55. One chocolate croissant. No good evening.* You turn back a page, and then ten, and then a year. It's the same line, every night, in the same ink.
+
+-> c4_call
+
+:: c4_call @glass
+~ fivos
+!buzz
+< Regarding tomorrow: I'll be up there at twelve
+< Regarding what's in the bag: I'd like to tell you. Not by message
+< Regarding the hour: why are you awake
+
+You're sitting on the kerb, with a sesame bar that nobody made you pay for. {took_money ? The envelope is in your bag. You've sat on it twice by mistake. | Twenty thousand, you think. You think it in his voice, politely.}
+
+? He's typing, and stopping, and typing. He must be sitting somewhere among his chandeliers, with his thumb in a plaster.
+* > They've offered me 20,000 for your name. [told_offer, truth+2]
+    < Regarding 20,000: take it
+    < I'm honoured. I've never cost more than the call-out charge
+    < Regarding my name: it's Kanellis, with two L
+* > What if I'm not on your side of the wall tomorrow? [thrill+4]
+    < Then you'll be on the other one
+    < It isn't very thick
+* Don't answer. [silent, leverage+4]
+    The three dots come and go for eleven minutes. Then he sends you a photograph. It's a saucer of water. It's still full.
+    < He says good night, {name}
+
+-> c5_podium
+
+== 5 | The Hedge | garden | vlastaris smile, miltos cold
+
+:: c5_podium @glass
+For the record, this is the happiest day of your life. It says so on the sheet they've given you.
+
+Sunday, ten to twelve. A lawn, a lamb, sixty people in linen, four television cameras. A banner eight metres wide says NO WALLS BETWEEN US, and it's hanging in front of the wall. You're wearing the silver dress and the dinner jacket. It seemed the safest place for it.
+
+vlastaris (smile): And now, my friends, a young citizen! {name} has been a guest in this garden, and she would like to tell you what she saw.
+
+He leads you up to the microphone. His hand rests on the shoulder of his own jacket, and through the cloth you can feel it feeling for the pocket.
+
+miltos (calm): One sentence. Then the name. {said_wall ? We've underlined the word *never* for you. Twice. | We're all counting on you.}
+
+The church of Saint Dimitrios begins to strike twelve. Behind the letters of the banner the bougainvillea moves. A hand comes up over the edge, with a plaster on its thumb. Then comes the rest of him, with a rucksack, and he sees the cameras, and the linen, and you.
+
+He doesn't duck. He just looks at you, over all those hats. {told_offer ? Then he nods. *Take it*, says the nod. *Really.* | {silent ? You never answered him last night. He wishes you a good morning all the same, with one eyebrow. | He raises one hand a little, as one does to somebody one has never met.}}
+
+? Four cameras. A sheet of paper. It's extremely quiet for a garden.
+* Read out the sentence. Then lift your arm, and point. [reputation+5, leverage+5] -> c5_sell
+* "I agree with him. About everything. *What* wall?" [thrill+8] -> c5_hedge
+* Crumple up the paper. "I've never seen that man before." -> x_never
+* Put your hand in your pocket. "You've lost something, Minister." {if cufflink and (looked or ledger)} -> x_frame
+
+:: c5_sell @glass
+You read it very well. You've got a voice that people believe. *I have been a guest in this garden, and I have never seen a wall.* Then you lift your arm. All four cameras follow your finger, over the hats and up into the flowers.
+
+me: His name's Fivos. Kanellis, I think. With two L.
+
+They get him down with a ladder. The thing in his rucksack turns out to be a lion's head, marble, public property, missing since 2011, and there it is in his arms, with his fingerprints all over it. He could say something. He could say quite a lot about who was sitting on that wall in whose jacket.
+
+? They lead him past you, close enough to touch.
+* Look at him. [truth+1]
+    He looks back, politely, at a point just beside your ear.
+* Look at the ground. [reputation+3]
+    There's a sesame seed on the toe of your shoe. You've no idea how long it has been there.
+* "Say something!" [exposure+4]
+    fivos (calm): I'm afraid you're confusing me with somebody, miss.
+
+tzimas (sad): Do you know this lady?
+
+fivos (calm): No. We've never met.
+
+He keeps an agreement, that man. It's the only thing they ever get out of him.
+
+On Monday Epaminondas Vlastaris is sworn in. On Tuesday you have a job. There's a glass desk in it, and a glass chair, and a title. *Special Adviser on Openness.* You're terribly good at it. The jacket's back in its wardrobe, and somebody has cut the inside pocket out.
+
+They've made the hedge one metre higher. The kiosk had to go. It was in the way of something, they said, and they couldn't say of what.
+
+~ studio
+!buzz
+< Dear customer, we regret to inform you that your portrait has been lost.
+< Please don't be sad. You had moved.
+
+You have that message for a long time. The bruise you have only until the end of October. It goes green, and yellow, and then one morning you put your foot up on your glass chair to do up a shoe, and you look for it, and there's nothing there.
+
+It was the last piece of evidence.
+
+!end transparency
+
+:: c5_hedge @glass
+You can feel two hands relax on your shoulders.
+
+me: I've looked for a wall. I looked for it on Friday night, with my knee. The minister's right, there isn't one. Would you say it for us once more, sir? For the cameras?
+
+vlastaris (smile): There's no wall here!
+
+me: On your oath?
+
+vlastaris (smile): On my oath! Behind these flowers there's nothing but... but openness!
+
+The sixty people clap. You clap as well. Miltos has stopped clapping. He's looking at you, and at your phone, and he has begun to walk.
+
+me (smile): Then it won't disturb anybody if we use the footpath.
+
+You've pressed a button. On the other side of the bougainvillea, at the end of a street that used to go on, somebody starts an engine.
+
+evlampia (calm): My cousin Babis. He's only passing.
+
+She's standing at the garden gate in her overcoat. {knows_aunt ? There seems to be no end to that family. | You'd never have thought that she could walk. You've only ever seen the top half.}
+
+It's a very large yellow excavator. You can see its arm above the flowers, politely raised. "Afternoon!" shouts Babis. "I've got a map here from 1987! Is there anything in my way?"
+
+You turn round to the next Minister for Transparency, and hold the microphone out to him.
+
+? You can see him do the sum. If he says yes, he's a liar. If he says no, he's got a new view.
+* Wait. Smile. Hold the microphone quite still. [thrill+7, leverage+6]
+    Somewhere a bee goes past. The lamb drips. You can hear a career making up its mind.
+* "Take your time, sir. It's only a word." [leverage+9]
+    miltos (shocked): We have no comment! *We have no comment!*
+    It's the first time you have ever seen him mean only himself.
+* "Fivos! Mind your feet!" [truth+1, reputation+4]
+    Up in the flowers a man picks up his rucksack, looks to the right and to the left, as one does before crossing a road, and steps down on the far side.
+
+vlastaris (soft): ...No.
+
+me: I'm sorry, I didn't...
+
+vlastaris (sad): *No.* There's nothing in the way.
+
+It makes a noise like the end of an opera. The banner goes down, NO WALLS and all. When the dust gets thinner there's daylight standing in the garden, a big square piece of it, and behind it a street, and a kiosk, and quite a lot of people with bottles.
+
+"What was that?" asks the bright woman with the microphone.
+
+me: The hedge.
+
+tzimas (intense): I have to ask. Does anybody wish to report any damage?
+
+Nobody does. You can't break something that isn't there. It'll keep eleven lawyers in bread for the rest of their lives, and none of them will ever get further than page one.
+
+!show fivos soft
+And out of the dust comes a man, white from head to foot, with a marble lion in his arms like a rescued cat. {knows_lion ? So that's who the cushion was for. | So *that's* the cat.}
+
+fivos (calm): Good afternoon.
+
+me: You're breaking in.
+
+fivos (smile): There's nothing to break.
+
+? He's standing where the wall was. So are you. There's nothing at all left between you but a certain amount of fresh air.
+* Take hold of him by the shirt. [thrill+11]
+    It's a very dusty kiss. He forgets that he's holding eight kilos of marble, and then he remembers, and shifts it to the other arm, and goes on.
+* "So that's Agamemnon." [truth+1, reputation+3]
+    fivos (soft): He's pleased to meet you. He says that he has heard a lot.
+    You scratch the lion behind the ear. Your hand comes away white, and so does your nose, for some reason, and he's taking a long time to wipe it clean.
+* "We ought to introduce ourselves. {name}." [reputation+6]
+    fivos (smile): Fivos. I don't think we've met.
+    me: No. I'd have remembered the cat.
+
+On the first floor a window has opened. A lady in black is leaning out of it with a large old camera and pink rubber gloves. "Lovely," she calls. "And now one more, *without* the wall!"
+
+The jacket you keep. Epaminondas Vlastaris never asks for it back. He'd have to say where he lost it.
+
+And in the Town Planning Office, in a file at the very back, there's still a paper with a great many stamps on it. *At 14 Acacia Street there is no wall.* It's the only thing they've ever certified there that turned out to be true.
+
+!end no_wall

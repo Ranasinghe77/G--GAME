@@ -1,0 +1,68 @@
+:: hook
+It's a passport photograph, and it's you. You have never had it taken. It's lying in your pocket among the small change, still a little damp, and it smells like a very clean swimming pool. On the back there's a rubber stamp. *Portraits that are not collected will be displayed in our window.* Under the stamp, in pencil, is an address in Athens, and a time that no shop is open at.
+
+There's a parcel too. It holds a silver dress, and nothing else, and it fits as if somebody had been looking at you for quite a long while.
+
+? Somewhere a party is just coming to an end. You can hear it over a garden wall. It takes you a moment to realise that you're on the wrong side.
+* Pick up your skirt and look for a stone that sticks out. [thrill+3]
+    There's one at the left-hand corner. Somebody has worn it quite smooth.
+* Take the dinner jacket from the chair. It has got cold. [leverage+3]
+    It has a small flag on the lapel. It's still warm from somebody else.
+* Look round first, to see who's watching. [exposure+2]
+    Nobody. Only a small red lamp in a window, for some saint or other.
+
+:: echo_fivos {if end=number_one or end=everybody or end=no_wall or end=first_over or end=negative}
+~ fivos
+!buzz
+< Regarding last night: a lady has ordered a chandelier. For a flat without a ceiling
+< Regarding her payment: it was a passport photograph. Of you
+< {end=number_one ? Regarding our engagement: she asked whether it was real. I said it had started as a lie, like all the good ones | Regarding you: I told her that I'd never seen you in my life. I think I've got better at it}
+* > Did she believe you? [leverage+3]
+    < She said, "Which wall was that?"
+    < I hadn't mentioned a wall
+* > What does she look like? [thrill+2]
+    < That's just it. I looked at her for an hour. I couldn't draw you her hat
+* > How's Agamemnon? [reputation+2]
+    < He's got a pigeon on his head. He's very shaken
+    < Regarding you: come home by the street, please. For once
+
+:: echo_studio {if end=retouching or end=negative or end=never_met or end=first_over}
+~ studio
+!buzz
+< {end=never_met ? Dear customer, I still have the one with the faces on it. I look at it when it rains. | Dear customer, a colleague has been in touch. I didn't know that I had any.}
+< Somebody has sent me a film to develop. Thirty-six pictures. You're asleep in the first one.
+* > And in the last one? [thrill+3]
+    < You're reading this.
+    < Chin up, darling. No. Down. Behind you is the window.
+* > Who sent it? [leverage+4]
+    < No name. But whoever it is knows how to wait for the light. I'd have hired them.
+* > Burn it. [reputation+3]
+    < I did, of course.
+    < This morning it was on the washing line again.
+
+:: echo_miltos {if end=transparency or end=no_wall or end=everybody or end=retouching}
+~ miltos
+!buzz
+< {end=transparency ? We need to talk about your glass desk. You left something in the drawer. | We are looking for work.}
+< I am, that is. I am looking for work. I'm still getting used to it.
+* > What was in the drawer, Miltos? [leverage+3]
+    < {end=transparency ? A sesame seed. We had it analysed. | Which drawer? There's only the one, and there's a photograph in it that I didn't take.}
+* > What can you do? [reputation+2]
+    < Signatures.
+    < That was a joke. It was my first. How was it?
+* > Why me? [thrill+2]
+    < Because somebody rang yesterday and offered me twenty thousand for *your* whole name.
+    < I said that we would think about it until lunch. I've never enjoyed a sentence so much.
+
+:: echo_tzimas {if end=never_met or end=number_one or end=transparency or end=everybody}
+~ tzimas
+!buzz
+< Sergeant Tzimas here, on patrol, 03:07 hours. Nothing to report.
+< {end=never_met ? Two halves of something are lying on the wall. I'm driving past very slowly and seeing nothing. | It's a quiet night. I wrote down the word wall, just to look at it.}
+* > What did the paper taste like? [thrill+3]
+    < Of pencil. And a bit of the bell.
+* > Is anyone standing by the kiosk? [leverage+3]
+    < A lady. She's got a camera and no car. When I put the light on her she asked me whether I'd ever met you.
+    < I said, met whom?
+* > Go home, Sergeant. Go to a wedding. [reputation+3]
+    < I'm invited to one in May. I'm told that nobody knows whose it is.
