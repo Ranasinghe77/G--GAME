@@ -1,0 +1,79 @@
+:: hook
+The woman beside you on the night bus gets off in a hurry and leaves a flat brown parcel on the seat. You call after her. The doors are already shut.
+
+It's got your name on it, {name}, in painted capitals, and every letter has a shadow.
+
+Inside there's a wide brush and a pot of black enamel. There's a rent receipt for a furnished flat in Buenos Aires, third floor, window on the passage, paid until the winter. There's a cloth bag full of chessmen, and you count them, because one should always count what one gets from strangers. Thirty-one. At the very bottom lies a card. BE AT THE WINDOW BY TEN, it says. HE'LL START.
+
+? The bus is empty. Next stop, the airport.
+* Find out who's missing. [leverage+2]
+    It's the white queen. You'll have to think of something.
+* Pack the dress with hardly any back. [thrill+3, exposure+2]
+    If one's going to be looked at, one may as well know from which side.
+* Read the card again, slowly. [thrill+2]
+    The paint on it is still a little bit wet.
+
+:: echo_lisandro {if end=ten_metres or end=knight_short or end=night_boat or end=nobody}
+~ lisandro
+< THEY'VE GIVEN ME A TELEPHONE.
+< IT CAN DO SMALL LETTERS. I DON'T TRUST IT.
+* > What are you painting? [thrill+2]
+    < A DOOR, FOR A LADY WHO WANTS TO KNOW WHO'S BEEN ASKING FOR YOU. SO DO I.
+    < HE HAD A PHOTOGRAPH. IT WAS TAKEN FROM MY WINDOW. THERE'S NEVER BEEN A CAMERA IN MY WINDOW.
+* > How far can you walk now? [thrill+3]
+    < {end=knight_short ? AS FAR AS I LIKE. I GO TO THE PASSAGE AND LOOK UP. SOMEBODY ELSE'S CURTAINS. | {end=night_boat ? AS FAR AS THE HARBOUR. THE BOAT GOES AT TWO, I'VE HEARD. | TO THE RIVER AND BACK. I STOPPED ONE METRE BEFORE THE WATER. HABIT.}}
+* > You owe me a move. [leverage+3]
+    < KNIGHT TO F6. I PUT IT BACK.
+    < {touched ? IT STILL HAS THE MARK OF YOUR THUMB. | THIS TIME YOU'LL HAVE TO WORK FOR IT.}
+
+:: echo_fausto {if end=own_hand or end=nobody or end=gallery or end=knight_short}
+~ fausto
+< helo. this is fausto. i am riting this my self
+Eleven minutes go by.
+< it is long becos i look for the leters
+* > It's the best message I've had all week. [thrill+3]
+    < i no. nelida red me yours. no. she did not. i red it
+    < {kissed_f ? i still take salt | i put suger in my cofee now. i mis the salt}
+* > Who's teaching you? [leverage+2]
+    < a cook book and the man from the bak
+    < a lady askt me to hold up a sign agen. in a hotel. she pays wel. i can reed it now. it has your name on it. shal i say no
+* Read it slowly, the way he wrote it. [reputation+2]
+    You go along it with your finger. It takes you nearly a minute, and you feel looked at the whole time.
+
+:: echo_nelida
+~ nelida
+!buzz
+< 22:58 theres a light on in your old window
+< 23:01 it isnt you. i looked twice. SHE has your dress on. the green one with the chain
+* > What does she want? [leverage+3]
+    < 23:04 she waved. to the whole bar. like you do
+    < 23:05 {end=gallery ? i threw her a key. it was a teaspoon. i wanted to see if she can catch | i sent her up a coffee. with salt}
+* > Take bets. [thrill+3]
+    < 23:06 already have. white 2 to 1. walter says black
+* > Lock your door tonight. [exposure-3]
+    < 23:07 {name}. i havnt locked it since march
+    < 23:07 best thing you ever did in that dress
+
+:: echo_ofelia {if end=let_in or end=forty_one or end=gallery}
+~ ofelia
+< {end=let_in ? Dear customer. This is a reminder. | {end=forty_one ? The coffee is on your desk. A gentleman rang. | I am told one can simply write to people. Good evening.}}
+* > What do you want, Ofelia? [leverage+3]
+    < {end=gallery ? Somebody has been cutting keys in this city that are not mine. | A gentleman has brought me a key to copy. I knew the teeth at once.}
+    < {end=gallery ? One of them is yours. I thought that you should hear it from me. | It opens a door that you have not told me about.}
+    < I told him that it would take a week. You have a week.
+* > Are your feet warm? [reputation+3]
+    < {kind ? I still have your blanket. I have looked everywhere. There is no price on it. | You are the first to ask. I shall make a note of it.}
+* Don't answer. [exposure-2]
+    A small tin comes with the morning post. Violet sweets. It's half empty.
+
+:: echo_delfina {if end=night_boat or end=forty_one or end=let_in}
+~ delfina
+< Good evening dear comma I have another flat full stop
+< It has a very ugly piano question mark No exclamation mark No I mean full stop
+* > What's in the piano, Delfina? [leverage+3]
+    < Nothing that would interest a musician full stop
+    < You would only have to stand next to it dear comma in something nice full stop
+* > What does it pay? [thrill+3]
+    < {end=night_boat ? You could keep the dog full stop | More than the last one comma dear full stop You were a very good chandelier full stop}
+* > No. Full stop. [reputation+3]
+    < That is what the notary said full stop He is coming on Friday full stop

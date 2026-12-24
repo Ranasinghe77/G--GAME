@@ -1,0 +1,306 @@
+== 3 | Both Voices | stairwell | fausto worried
+
+:: d3_voices @dark
+fausto (worried): And then I go down again on my own?
+
+"Loudly," you say. "As two people. Then you go over to yours and put the lamp on. I want to see her face."
+
+You go up your front stairs arm in arm, making as much noise as a wedding. You've forgotten your umbrella, you tell the whole staircase, you'd forget your head. You drop the keys. You look for them. It gives her all the time in the world, and as your door swings open you hear another one close, nineteen metres away, very softly.
+
+The violets are so fresh that they've got an edge.
+
+{took_arm ? He gives your arm back, a little unwillingly.|He looks at the long dark corridor, and then at you.} Then he goes out and slams the door behind him, and you stay in.
+
+You hear him go down. He does himself, and then he does you. He's got your laugh. It's an insult, and it's horribly good.
+
+~ nelida
+!buzz
+< 23:19 fausto has come out on his own. he is having a row with himself
+< 23:20 feet on the iron stairs. going UP
+< 23:20 {name} where are YOU
+
+You turn off the sound.
+
+Your lamp goes out with a click. You feel your way to the table under the window and sit down on the near side of the chessboard. By and by you can see your own hands.
+
+? What do you keep in them?
+* Your queen. [leverage+4, held_queen]
+    You take her off the board and close your fingers on her. She's cold, with three small teeth. You don't know why you want her. She's been good company.
+* The phone, face down, recording. [leverage+6, recorded]
+    You lay it next to the board. It draws a thin line of light round itself, like a door with somebody behind it, and then it goes dark.
+* Nothing. Flat on the table, where she'll see them first. [thrill+5, reputation+3]
+    You've read somewhere that it calms them. It was probably about horses.
+
+-> d3_dark
+
+:: d3_dark @dark
+At first there's nothing. Then the sweetness gets stronger, and that's how you know that the kitchen door is open.
+
+She doesn't creep. She's long past that. She walks about your flat in her stockings like somebody who's come home from work. A tin clicks open, a sweet knocks against teeth. So that's what it is. It's violet sweets.
+
+She's humming. You know the tune. You've been humming it yourself, these last few days, and you'd wondered where you'd picked it up.
+
+"Not in there, Papa," says a voice, two rooms away, quite kindly. "And not in there either."
+
+Then she's in the room. You're only a darker bit of dark, on a chair. She comes past so close that the air from her sleeve goes over your bare arm. On the other side of the chessboard she lets herself down with a small groan, stretches out her feet, and puts the open tin on the table between you.
+
+You could touch her. She thinks that she's alone, and she looks it. Hardly anybody has ever seen that woman's real face, you imagine, and you can't see it either.
+
+?10 She's an arm's length away, and she has no idea.
+* "White to move," you say. [thrill+6, spoke]
+    You say it in a perfectly ordinary voice. Something falls down on the other side of the table and rolls a long way. It's a violet sweet.
+* Strike a match. [exposure+6]
+    For three seconds there are two women at a chess table, both looking their best. The match goes out before either of you has thought of anything.
+* Reach over, and take a sweet out of her tin. [thrill+10, took_sweet]
+    You put it in your mouth. It clicks against your teeth. Opposite you, somebody stops breathing.
+
+-> d4_talk
+
+== 4 | A Kind of Insurance | apartment | ofelia cold
+
+:: d4_talk @dark
+Across the passage Fausto's lamp goes on. It reaches just far enough. You see a small upright woman of about fifty, in a dark coat, buttoned, with her hair in a knot and her hands already back in her lap.
+
+ofelia (cold): Ah. You stayed in.
+
+{if took_sweet}
+ofelia (cold): Do help yourself.
+{elif spoke}
+ofelia (cold): I don't play.
+{else}
+ofelia (cold): You'll burn the table. She's very particular about her table.
+{/if}
+
+She doesn't scream, and she's got no excuse ready. {called_out ? "I've smelled better perfume," she says thoughtfully. "I was on the stairs. I thought that was uncalled for." | {drawers ? "I did your spoons," she says. "I couldn't look at them any longer." | She looks at your dress, and then for a draught.}}
+
+"You've been walking about behind me for fifteen nights."
+
+ofelia (calm): You never turned round. I thought that you must be very happy.
+
+She doesn't say it to be cruel. That's the part that gets in under your skin.
+
+She explains it to you as she'd explain a bill. Her father kept a copy of every key he cut. When he died she had forty-one front doors in a box, and a shop with a leaking roof. She has never opened one of them. Not one, in nine years.
+
+ofelia: I tell them there's a copy, and that it's safe with me. People insure their bicycles, {name}.
+
+{if score}
+"Forty-one," you say. "They've got money on my game, too, all forty-one. They're down there every night until twelve. I don't think they can sleep."
+ofelia (worried): In the bar? All together?
+It's plain that she's never thought of them as being all together.
+{else}
+"And how do they sleep?" you ask.
+ofelia (calm): I've had no complaints.
+{/if}
+
+ofelia (angry): And then an old woman drinks my tea, and goes home with the lot.
+
+She stops. That was more than she meant to say, and you both know it. So she hasn't got them. She hasn't had them since February. They're all still paying, and there's nothing in her hand.
+
+? Her feet are side by side on the bare floorboards. They're blue with cold.
+* Fetch her the blanket from the sofa. [reputation+5, kind]
+    She looks at it as if there must be a price on it somewhere. Then she puts it round her feet, with great care.
+    ofelia (soft): Nobody has given me anything in this street since he died. They're always so polite.
+* "So they're insured with an empty box." [leverage+8]
+    ofelia (cold): If you say that out of this window, I'm finished. You know that, of course. That's why I'm being so nice.
+* "What was it like, watching me?" [thrill+6, exposure+4]
+    ofelia (calm): I couldn't see you. I listened. You say the letters aloud when you're painting. I knew every one of your signs before he did.
+
+-> d4_offer
+
+:: d4_offer @dark
+Somewhere outside, a tram that was abolished in 1962 is still making the windows hum. Or it's a lorry.
+
+ofelia (soft): He made her something, once. My father, for Delfina Rocca. He was seventy. He whistled for a month, and he wouldn't tell me what it was.
+
+She's looking round at the furniture while she says it. The bookcase. The clock. The sofa. Her elbow's on the chess table.
+
+{told_game ? You remember a message. *That is what it is for full stop.* | It's a pity that she doesn't play. She's leaning on Black's bishop.}
+
+Then she takes out a cream envelope, a thick one, and lays it down between the armies.
+
+? {~Black has never had so good a move all week.|It's a new piece, and you can see at once what it can do.}
+* Open it. [exposure+4, opened_env]
+    There's money in it, a great deal, with a paper band round it. And there's a key, tooth for tooth the twin of the one in your bag. It's got a tag on it. The tag says 42.
+    ofelia (calm): I like to be prepared.
+* Push it back over the board with one finger. [reputation+4]
+    You push it all the way to the black king. She lets you. She doesn't take her eyes off your finger.
+    ofelia (calm): Two years' rent. I'll leave it lying there. They always look at it again.
+* "And what would I have to do?" [leverage+3]
+    ofelia (calm): What you've been doing so nicely. Stand there. Wave. I've only got this one room left.
+
+She means the room you're both sitting in.
+
+!sound ring
+Your phone lights up the whole table, kings, sweets and all. DELFINA ROCCA, it says.
+
+Ofelia Barbieri reads it upside down, without any trouble.
+
+ofelia (intense): Go on. I'd so like to know how she is.
+
+-> d5_call
+
+== 5 | Montevideo | apartment | delfina calm, ofelia intense
+
+:: d5_call @dark
+!call delfina
+You take the phone down the corridor, as far as the linen room, and from there you keep an eye on the pale square of light with a woman in it.
+
+delfina (worried): Are you alone question mark
+
+There's a pause.
+
+delfina (calm): Forgive me. One gets into the habit.
+
+You tell her who's sitting at her chess table. It's very quiet in Montevideo. A small dog sneezes.
+
+delfina (calm): And has she looked at it?
+
+"At what?"
+
+delfina (soft): Good. She hasn't.
+
+Then it all comes at once, as though somebody had taken the cork out.
+
+delfina: I had eleven people who wanted that flat, you know. A notary, with a very clean collar. Two sisters. And then you, in that hat, and in the lift you caught sight of yourself in the mirror, and you winked. And I thought, well, nobody's going to look at my table with *that* in the window.
+
+You lean against the linen. The rent that was much too cheap. *Stay by the window, dear.* The pieces in their cloth bag, one queen short. And at the bottom of the flour a little key, where anybody would find it who ever felt like a pancake.
+
+"You put it there. You put us both there."
+
+delfina (soft): In the best light in the passage. It's no use hiding a thing. One's got to put something nicer next to it.
+
+{asked_violets ? *How far does it go?* she'd asked you, about the smell. She's known for two weeks who was in her drawers.|{asked_delfina ? *Has somebody been in?* she'd asked you. She knew quite well who.|She wrote to you every single night. You'd thought that she was lonely.}}
+
+? She's waiting. You can hear her not dictating anything.
+* "You used me as a curtain!" [leverage+5]
+    delfina (smile): As a chandelier, dear.
+* "What was he like, old Barbieri?" [reputation+4, asked_father]
+    delfina (sad): He made locks for people, and then he couldn't sleep for worrying about them. He was going to give all those keys back. He never got round to it. He gave me a table instead, and told me that the queen knows her own way home.
+* "How much are you going to take off the rent?" [thrill+4]
+    delfina (calm): All of it, if you get her out of there before she puts her elbow through the board.
+
+delfina: There's a boat at two. There's also a man with a van down at the harbour, I've had him on call since February. Or throw them in the river, the whole forty-one. But don't let her have them back, {name}. Full stop.
+
+!hangup
+
+*When the game is over the queen goes home.* You can see your own two fingers, nine days ago, setting her down on her square, and how she stood there, straight as a candle. You'd thought that it was charm.
+
+When you get back Ofelia hasn't moved. Only her eyes have. They've left the furniture, and they've come down to the chessboard.
+
+{if held_queen}
+ofelia (intense): There's one missing. What have you got in your hand?
+{else}
+ofelia (intense): What on earth have you been using for a queen?
+{/if}
+
+-> d6_home
+
+== 6 | White to Move | windows | ofelia intense, fausto worried
+
+:: d6_home @dark
+{if held_queen}
+You open your fingers. There's no sense in being coy about it. She's got quite warm in there.
+{else}
+You're there half a second before her. You pick up your queen and hold her in the light from across the passage.
+{/if}
+
+Three teeth, and a ring like a clover leaf. Ofelia draws in her breath, as if somebody had used her first name.
+
+ofelia (soft): That's his work.
+
+ofelia (intense): What does it open?
+
+She's got both her elbows on it.
+
+You look at the first row, at the white square where the queen belongs. If you know that it's there, you can see it, a slot no thicker than a hair, running with the grain. {opened_env ? You also think of a tag that says 42. She'd had it cut already.|You think of forty-one people, each of them lying awake behind a very good lock.}
+
+In the window opposite Fausto's pressed up against the glass. {told_sign ? He's got a card in his hands. It's from him, you can tell, because there's nothing on it but a big black arrow, pointing at the door.|He's put his hand up like a man in school who knows the answer: a wave, a small one, down by his hip, in case you need it.}
+
+? {recorded ? The phone's still recording, by the way. It's got nine minutes of her. | It's very quiet.} It's your move.
+* Show her. Turn the key, and take the box yourself. [leverage+12] -> forty_one
+* "The linen room. Behind the sheets." And then send for a man with a van. [thrill+6] -> night_boat
+* "How much did you say was in that envelope?" [reputation-10] -> let_in
+* Put on every lamp, open the window, and finish the game. [thrill+10, exposure+15] {if score and kind} -> gallery
+
+:: forty_one @dark
+It opens without a sound. He was very good, old Barbieri. There are forty-one hooks with forty-one keys, and then one more, with a name on it instead of a number.
+
+She reads it when you do. OFELIA. He'd kept hers as well.
+
+She holds out her hand for it, and you shut the lid.
+
+"Fifteen nights you've been walking about behind me," you say. "Now you can go in front."
+
+It's cold, how easy it is. Nobody pays less attention than a person who's frightened, and there are forty-two of them.
+
+On the first of April you sit down in her chair, in the shop. It's still warm. She's only got up to make your coffee. {recorded ? You played her nine minutes of herself, once, and never had to do it again. | She makes it very well, and she doesn't ask how long.} You've lowered the prices, because you aren't a monster. They come in at five-minute intervals, number one at nine o'clock, and they're all so polite. Señora Haddad puts her money on the counter and doesn't mention chess.
+
+The man with the brush has painted your name over the door. It's beautiful work. He's left off the shadow, and when you asked him about it he said that he'd thought you wouldn't want one.
+
+At ten you go for a walk in Pasaje Espejo. All the lamps are on, up and down the street, and they've left the curtains open for you, on every floor. They think that it's one of the conditions.
+
+You haven't corrected them.
+
+!end forty_one
+
+:: night_boat @dark
+She knows the way to the linen room. When she's in there up to her shoulders you turn the key on her, and through the door you wish her a good night. Nélida can let her out at half past two. She'll want to write it down.
+
+Then you whistle. Fausto brings three regulars from El Empate, and a man arrives with a van, and the table that you've never been able to move goes down the front stairs like a drunk uncle, with a hand on every corner.
+
+At two o'clock you're standing on the night boat with your bare back to the wind and your shoes on a chess table. Buenos Aires gets small, and yellow, and then it gets to be only a colour.
+
+In the middle of the river you put your queen on her own square and turn her. You read out the numbers, for the sake of good manners. Then you drop them over the rail one by one, because it's a very wide river, and because you like the sound. {asked_father ? It's nine years late, but he did mean to. | It takes a while. Nobody in the world is awake but you and forty-one front doors.} OFELIA you put in an envelope. She can have that by post, like everybody else.
+
+At seven there's an old lady on the quay in Montevideo, in a good coat, with a small dog under her arm. She looks at the table first.
+
+"Is everything in order?" she says.
+
+"Question mark," you say, and she laughs so much that she has to give you the dog.
+
+On the quay your phone wakes up again.
+
+~ nelida
+< 02:31 i have let her out of your linen. she said thank you
+< 02:32 she is walking home in her stockings. i nearly called after her
+
+There's a piece of cardboard under the blanket. Somebody must have pushed it in at the very last moment, over the tailboard of the van. It's got a shadow, and a leaf. BLACK RESIGNS, it says. WRITE TO ME. I'VE GOT TIME.
+
+!end night_boat
+
+:: gallery @dark
+You put on the lamp. You put on the one in the corridor, and the one with the terrible fringe. Then you push up the window as far as it goes and lean out into eleven metres of warm air.
+
+"Nélida!" you call. "Who's keeping the score?"
+
+They're outside in half a minute with their glasses in their hands, all the people who can't sleep. Fausto's in his window. Behind him, on a chalk line, stands a broad man with a brush.
+
+ofelia (worried): They'll see me.
+
+She's still got your blanket round her feet.
+
+"Yes," you say. "It isn't so bad. Stand up straight, and don't hurry."
+
+You pick up your queen, high, so that the whole street can see her. You take the pawn beside the king.
+
+"Mate," you tell Pasaje Espejo.
+
+They've been waiting since Tuesday to make that noise. Somebody kisses Walter Pintos, who's lost his shirt. Across the way the man at the back lays down his king and takes a bow, the first that he's ever had to take himself.
+
+And when the game is over, the queen goes home. You turn her, and the table opens. There are forty-one keys in it, with nothing on them but numbers. Only one person alive knows which is whose.
+
+She needn't say a word. All you've ever given her is a blanket. She's looked and looked, and she can't find the price on it.
+
+ofelia (soft): Four. Haddad. The bar.
+
+You throw it. It turns over and over in the lamplight, three floors down, and Nélida catches it in her apron.
+
+ofelia: Seventeen. Pintos. He always pays in coins.
+
+It takes until three. By the thirties you can hear her down at the corner. The last one hasn't got a number. OFELIA, it says, in an old man's capitals. She holds it for some time, and nobody down there says anything.
+
+nelida (calm): Well, come down, woman. Your shoes are getting cold.
+
+{name}, says the card in the window opposite, when it's all over. It's got a shadow, and a leaf, and, for once, two men are holding it. ANOTHER GAME?
+
+!end gallery

@@ -1,0 +1,211 @@
+== 2 | He | stairwell | fausto smile
+
+:: c2_door
+fausto (smile): {name}! You came to the door. I'd got a whole speech ready for the door.
+
+He's got a jacket on, and three of the buttons are closed for the occasion. He's run up the stairs. He holds the flowers out to you, sees that he's holding out the key, and changes hands.
+
+{if pan}
+Then he notices the pan, and his face falls.
+fausto (worried): Oh. You've already started cooking.
+{elif ambush}
+It takes him a moment to find you, behind the door, with an umbrella over your shoulder.
+fausto (worried): Is it raining at your place?
+{elif posed}
+He looks at you under your lamp, from the shoes up, and has to begin again.
+fausto (soft): You're not any smaller from close to. I'd thought you'd be smaller.
+{else}
+He's still got his arm stretched out, for a lock that has gone.
+fausto (smile): You open doors the way you paint.
+{/if}
+
+HE HAS A KEY. So he has. It's got a loop of red wool on it, and it's the twin of the one in your bag, tooth for tooth.
+
+? Behind you there are nineteen metres of corridor and a kitchen door that somebody unlocked.
+* "What did your sign say?" [leverage+5]
+    fausto: Dinner.
+    He says it as other people say their date of birth. Then he looks at your face.
+    fausto (worried): Didn't it?
+* "That's the key to my front door." [leverage+4]
+    fausto: No, it's the key to ours. Over there. She said, if there's no bell, try it, you'll be surprised.
+    He looks at your lock, and he really is.
+    "Who's she?"
+    fausto (worried): Could I tell you over a starter?
+* Take the flowers. Then take the key. [thrill+4, leverage+3, took_key]
+    He lets go of both. You get the impression that he'd let go of his shoes if you asked him nicely. The key's warm from the stairs.
+    fausto (soft): I was only to use it if you hadn't got a bell. You haven't got a bell.
+
+You aren't going to have this out between two open doors. There's a bar on the corner of the passage, with lamps and witnesses. You get your coat.
+
+-> c2_passage
+
+:: c2_passage
+!bg alley
+The passage is called Espejo, mirror, and it takes the name seriously. Two houses, one on each side, with the same stone faces over the same front doors.
+
+fausto: Two brothers built it. They couldn't stand each other. One drawing, one carpenter, one locksmith, and everything delivered twice. When they found out about the locks, each of them waited for the other one to change his.
+
+He thinks about it with sympathy.
+
+fausto (smile): That was in 1911.
+
+!clue twins
+
+So your key fits his door. You put that away for later.
+
+Then you look up, and you forget what you were going to say. You've never seen it from down here. Your window is the only bright thing in the whole passage: the red curtain, the lamp, the table with the pieces on it, and the exact spot where you stand every night and turn round so that he can see the back. You'd wondered if anybody could see you from the pavement. From the pavement you could sell tickets.
+
+Beside your house there's an iron gate, and behind it the yard, and the foot of your kitchen stairs. On the bottom step stands a pair of lady's shoes. They're black, good leather, side by side, with their toes to the wall. Above them the bulb is swinging on its wire, and there isn't a breath of wind.
+
+? {~Fausto offers you his arm.|Fausto has stopped when you stopped. He offers you his arm.}
+* "Whose are those?" [leverage+3, saw_shoes]
+    fausto: Somebody with tired feet.
+    He'd like to go and look for her, in case she needs anything. He's that sort of man, and it's making him very hard to be afraid of.
+* Take his arm, for the benefit of the windows. [exposure+6, thrill+4, took_arm]
+    On the second floor a blind goes up by two fingers. On the first, somebody turns a television down. You've come down marble staircases in front of a smaller public. You don't hurry.
+* Look up at your own window once more. [leverage+2, looked_up]
+    Red curtain, lamp, table. And behind them, dark, the door to the corridor, standing open. You shut that door. You're nearly sure that you shut that door.
+
+-> c2_salt
+
+:: c2_salt
+!bg bar
+!show nelida calm, fausto smile
+The bar is called El Empate, the draw. When you walk in, eleven people stop talking. Then an old man at the counter says, quite clearly, "It's White," and they all find something to look at in their glasses.
+
+The woman behind the bar comes out with a cloth over her shoulder, takes you by the elbow and puts you at the table by the window like a vase.
+
+nelida: Nélida. You I know. Him I know by the shirt. Two coffees, and then we'll see if you've deserved wine.
+
+There are two tins on every table, the same size, the same blue. One says SAL and the other one says AZÚCAR, in fat painted capitals. Each letter has its own little shadow. You find that you're staring at the leaf.
+
+Fausto takes the left-hand tin and puts three spoons of salt in his coffee. He does it with complete confidence. He stirs. He looks deep into your eyes, and drinks.
+
+Something very slow happens to his face.
+
+fausto (intense): Perfect.
+
+? He puts the cup down as if it might go off.
+* "You take it strong." [thrill+3]
+    fausto: I take it the way it comes.
+    He drinks it, down to the last drop. It's the bravest thing you've seen all week, and you've no idea what it's for.
+* Swap your cup for his, without a word. [trust+1, swapped]
+    He looks at the clean cup, and at you. The smile goes out. It's the first time that you've seen him without it, and it's a better face.
+* Push the menu across. "Read me something nice." [leverage+4]
+    He holds it at arm's length with his head on one side, and waits. You know that look. He's read all your signs like that. But nobody says anything, and in the end he gives it back to you.
+    fausto (calm): It's all good here.
+
+-> c2_table
+
+:: c2_table
+!show nelida angry, fausto calm
+nelida (cold): Now. Tuesday.
+
+At the end of the counter, under the good lamp, there's a chessboard. It takes you a moment, because you've never seen it from the side. It's your game. Every pawn is where you left it, and where your queen ought to be lying there's a teaspoon.
+
+nelida (angry): Mate in one! He put it on a plate for you, {name}! I had grown men crying in here. And the lady moves a pawn.
+
+On the wall there's a slate. WHITE, EVENS. BLACK, 3 TO 1. DRAW, FREE DRINKS. Under it a man in a uniform shirt and glasses is eating a sandwich without a crust.
+
+"Why am I a teaspoon?" you ask.
+
+nelida: Because nobody can make out from down here what you've got up there. Something small that shines. We took a vote.
+
+? Fifteen nights in that window, and all the time there was a gallery.
+* "Who keeps the score?" [leverage+5, score]
+    nelida (calm): I do. Every move and every sign, with the time. And I've got forty-one names in the book with money on you.
+    She begins to polish a clean glass.
+    nelida (worried): It's always forty-one, round here.
+* "Who's been betting against me?" [reputation+3, met_walter]
+    !show walter calm, nelida calm
+    The man in the uniform shirt lifts his sandwich.
+    walter (calm): Pintos, Walter. It's nothing personal, señorita. I find that Black has more to lose.
+* "You've all been watching me?" [exposure+8, thrill+5, liked_it]
+    nelida (smile): Since the noodles. Last Thursday, the green one with the chain down the back, we had people in from Barracas. I ran out of ice.
+    You wait to be embarrassed. It doesn't come. What comes is a quick count of what you wore on which night, and whether you repeated anything.
+
+-> c2_write
+
+:: c2_write
+!show fausto smile
+Back at the table you turn over a beer mat, put a pencil on it, and push both across to Fausto.
+
+"Write down what you showed me at ten o'clock."
+
+The smile stays where it is. Everything behind it leaves.
+
+fausto (calm): I'm better at holding.
+
+He turns the pencil round, in case the other end is easier. When he talks again, it's to the beer mat.
+
+fausto (sad): The leaf goes at the top. He puts it on so that I know. Tonight he forgot it.
+
+"Who's he?"
+
+fausto: The man at the back. He reads me yours and he paints his, and I hold them up. The lady who pays me says he's shy. I thought it was the nicest job I'd ever been given.
+
+So that's the coat at the back of the room. Every joke, every dare, every THAT LOOKS GOOD FROM HERE was somebody else. You've been flirting with a pair of hands for fifteen nights, and smiling at the wrong man.
+
+{if asked_who}
+You asked who had a key, tonight, and he pointed at himself, delighted. Nobody had told him the question.
+{elif clapped}
+He's carried a warning about himself to a lit window, and you gave him a standing ovation for it.
+{elif dared}
+You asked if it was a dare, and he put his hand on his heart. He'd have done it for any two lines of paint.
+{else}
+And you stood in the dark and saw the coat move, and you thought: a coat.
+{/if}
+
+? He's waiting for you to laugh. You can see that he's used to it.
+* Put the pencil back in your bag, before Nélida sees it. [trust+1, kept_secret]
+    fausto (soft): Thank you.
+    There's no sound in it. You have to read it off his mouth.
+* Tell him what the sign really said. Word for word. [leverage+3, told_sign]
+    GET OUT. HE HAS A KEY. You watch it arrive. He looks down at his right hand, the one that turned the lock, and takes it off the table.
+    fausto (shocked): He means me.
+* "Which bits were you?" [thrill+5, trust+1, asked_bits]
+    He gives it honest thought.
+    fausto: The wave. The bow. The shirt was her idea, but the buttons were me.
+
+-> c2_truth
+
+:: c2_truth
+!show nelida cold, fausto worried
+nelida (cold): Shy!
+
+She's been standing behind you for some time. She puts a long ledger with a marbled cover on the table, and then most of her weight next to it.
+
+nelida: Lisandro Funes painted every shop sign from here to the river. And one number plate, and for that they gave him a year, at home, with a thing on his ankle. If he goes within a metre of that window it rings at the police. There's your shy man.
+
+She opens the book and turns it round for you. On the left, in ink, is every move of your game, with the time. Down the margin, very small, in pencil, there's another column.
+
+*First sign 22:02. Kitchen stairs 22:05.*
+
+*First sign 22:00. Kitchen stairs 22:03.*
+
+There are fifteen nights of it. The pencil is never more than three minutes behind you.
+
+!clue ledger
+
+nelida: She leaves her shoes on the bottom step, so that she doesn't click. Ofelia Barbieri, from the lock shop, third of the name. Her father kept a copy of every key he cut, in case we locked ourselves out. He was a darling. He died, and she sent us each our own front door key in the post, with a card. *First of the month.* So I pay for my door, and half the street pays for theirs, and nobody says a word.
+
+Outside, a moth is walking up the glass. Behind it you can see your lamp.
+
+nelida: In February old Delfina drinks a cup of tea in that shop, and the same night she's off to Montevideo. They turned out her suitcases at the harbour. Ofelia has been looking for something ever since. So it must still be up there.
+
+You think of a man with a card in front of you and nineteen metres of dark behind you. You never once turned round. Nobody cared who won. They only wanted you at the right end of the flat, for as long as you liked, with your back to the rest of it.
+
+{looked_up ? You did shut that door. | He was so good at it. That's what makes you go cold.}
+
+fausto (shocked): She told me he was shy.
+
+nelida (cold): Ten fifty-one. The shoes are still there.
+
+She writes it down. Then she holds out her hand for your phone, and puts her number in it.
+
+nelida: In case, {name}. I'm up until three.
+
+? Everybody in the bar is looking at you, and for once nobody pretends not to.
+* "Take me dancing, Fausto. When she rings, you'll say what I tell you." [thrill+6] -> a3_floor
+* Cross the passage, and try your own key in his door. [thrill+6] -> b3_key
+* Go home, put out the lamp, and sit down in the dark. [leverage+6] -> d3_voices

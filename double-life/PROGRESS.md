@@ -2,9 +2,9 @@
 
 Written by `tools/finish.sh` after every story. A new session can resume from here.
 
-- Finished stories: **18** (goal 1,000, then 2,000)
-- Words in finished stories: **324,321** (counted by `tools/validate.ts`, player-visible text only)
-- Shortest story: 13,881 words. Longest: 20,896 words.
+- Finished stories: **19** (goal 1,000, then 2,000)
+- Words in finished stories: **337,584** (counted by `tools/validate.ts`, player-visible text only)
+- Shortest story: 13,263 words. Longest: 20,896 words.
 
 ## How to resume
 
@@ -22,7 +22,7 @@ Written by `tools/finish.sh` after every story. A new session can resume from he
 | 3 | Rooftop nights | exhibitionism | 0 | 0 | - |
 | 4 | Daring dresses | exhibitionism | 1 | 16,300 | 01 |
 | 5 | Glass elevators | exhibitionism | 1 | 13,881 | 01 |
-| 6 | The watcher across the street | exhibitionism | 0 | 0 | - |
+| 6 | The watcher across the street | exhibitionism | 1 | 13,263 | 01 |
 | 7 | Midnight swims | exhibitionism | 1 | 20,592 | 01 |
 | 8 | Modelling for an artist | exhibitionism | 0 | 0 | - |
 | 9 | Private photo shoots | exhibitionism | 1 | 18,993 | 01 |
