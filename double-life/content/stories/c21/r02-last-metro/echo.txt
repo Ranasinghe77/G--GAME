@@ -1,0 +1,60 @@
+:: hook
+You're standing by the coats.
+
+It's a party on the Butte, it's loud, it's hot. You've got a dress on the colour of a struck match, you've paid far too much for it, and it hasn't got a back. You'd put it on, you'd come in, two hundred people had turned round. And you'd gone and stood by the coats.
+
+That was three hours ago.
+
+"The last metro's at 00:36," says somebody next to you. She's helping herself to a scarf. She's got black gloves on, she's very upright. She's looking you over, from your bare shoulders down to your new shoes. "What a waste," says she.
+
+It goes through you like a stitch.
+
+You look at the clock. It's 00:29. It's four hundred metres, and it's all stairs.
+
+? Out there in the hall mirror there's a woman the colour of a flame, with her arms crossed in front of it.
+* Take off the shoes. *Run*. [thrill+6]
+    You take the first flight in three jumps. Somebody whistles. You laugh out loud.
+* "What's a waste?" [reputation+4]
+    "Standing," says she. She's gone already.
+* Look for your coat. You can't find it. It's gone. [exposure+5]
+    There's only a red umbrella hanging there. You leave it where it is.
+
+:: echo_malo {if end=malo or end=eight or end=first or end=lecluse}
+~ malo
+< It's Malo. I found a ticket between my keys. It isn't from any of us. It's got tomorrow's date on it
+* > What does it say? [thrill+7]
+    < "She takes the 8.14. Second carriage. Let her have the window." That's all. It isn't even a dare
+* > Which ink? [leverage+7]
+    < None. It's scratched in. With a key, I think. I tried it on your front door and it fits. The scratch I mean. The width
+* > Throw it on the track. [reputation+5]
+    < I did. The 8.14 stopped for it
+
+:: echo_yannick {if end=exit or end=lecluse or end=cake or end=eight}
+~ yannick
+< Le Dantec, line 4. There's a man who's been riding with me for weeks. To the end and back. He always sits where you sat
+* > What's he doing? [thrill+6]
+    < He's holding the place free. He's got a coat on it. If somebody wants to sit down he says "It's taken"
+* > Ask him by whom. [leverage+7]
+    < I did. He said "She'll be tired later on"
+* > Make an announcement. Tell him to change. [reputation+6]
+    < I said "All change". Everybody got out. So did he. He took the seat with him
+
+:: echo_isaure {if end=holder or end=gap or end=cake or end=first}
+~ isaure
+< Delcourt. A matter's been brought before me. A man's applying for access. To you. He cites eleven years
+* > Eleven years of what? [leverage+7]
+    < He's enclosed a list. It's got everything that you've ever dropped, and where. He's picked it all up. He isn't asking for a reward
+* > Refuse it. [reputation+6]
+    < I have. He thanked me. He said that he'd only wanted to have it on file
+* > What does he look like? [thrill+6]
+    < I couldn't say. I only noticed afterwards that I'd stood up when he came in
+
+:: echo_lazare {if end=holder or end=gap or end=exit or end=malo}
+~ lazare
+< Vasseur. I don't watch any more. I only wanted to report something. There's one camera on the line that I never installed. It isn't pointing at the platform
+* > What's it pointing at? [leverage+7]
+    < Your stairs. It's got a very clean lens. Somebody breathes on it and wipes it every day
+* > Take it down. [reputation+6]
+    < I did. There was a note stuck behind it. "Thank you, I know it by heart now"
+* > Who's looking through it? [thrill+7]
+    < I followed the cable. It goes down four floors, then it goes into your wall

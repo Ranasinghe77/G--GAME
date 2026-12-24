@@ -1,0 +1,230 @@
+== 4 | On the Track | tunnel | yannick worried
+
+:: t4_track @tunnel
+It's black, it's hot, it smells of iron. You're running on the sleepers, barefoot, with a match-coloured rag flying behind you, and in front of you there's nothing but two rails and a green lamp.
+!show yannick worried
+Four hundred people are staring down over the edge at your bare back. Behind you the headlamps go on, full beam. Your shadow jumps out in front of you, thirty metres long. The train's creeping after you, at walking pace. He's lighting your way.
+"*Keep to the right!*" says the loudspeaker. It echoes as if God had a cold. "*There's a niche every twenty-five metres! And don't tread on the rats, they've got a union!*"
+~ quai
+< SHE'S IN THE TUNNEL
+< The whole of Châtelet's gone quiet. You can hear her feet
+!heart
+{askback ? "*Thermals!*" somebody's bawling after you out of the dark. It does you good. | You can hear four hundred people holding their breath.}
+There's a small red lamp on the wall. There's one every ten metres. They turn, one after another, as you run past. It's as though somebody were passing you along from hand to hand.
+? The light from behind's going right through what you've got on.
+* Run faster. Show him your teeth. [thrill+18, exposure+15, bold, teeth]
+    You hiss at the next one like a cat. At the one after that you stick out your tongue. You run past forty eyes, and with each of them you've got less breath and less shame, your ribs are going, the sweat's running down your bare back, and you think, *look, then, look properly, I'm coming to you*.
+    At the forty-first you notice that they're beginning to turn away. They're doing it one after the other, just before you get there. He doesn't want to see it any more. It isn't in the right direction.
+* Pull the plugs out. Every single one. [leverage+20, pulledplugs]
+    They hang on a cable, at knee height. It's a plug like the one on a bedside lamp. *Plop*. It's gone out. *Plop.* You're running bent double, with your behind up, you must look a sight, and behind you there's half a train giggling, and each time it's as if somebody'd taken a finger off your skin. *Plop.*
+    You get up to thirty-nine. At the fortieth there's a hand on the cable already. It's a railwayman's glove. "I've been wanting to do that for eleven years," says Yannick Le Dantec. He's climbed down. Nobody's driving the train.
+* Stop. Turn round, into the headlamps. Let them all see you once more. [exposure+18, thrill+16, turnlights]
+    It hits you from top to toe. You're standing in a tunnel in front of the last metro in Paris, and there are a hundred and fifty faces behind the windscreen, they've squashed up into the driver's cab. You haven't got anything left to hide, and nothing to hide it with.
+    You lift one arm. You don't know why. And they lift theirs, all of them, behind the glass. There's an old gentleman there, a priest, a judge. You turn round again. You've got their eyes on your back the entire way, and it's like being pushed by a warm hand.
+!heart off
+-> t4_cab
+
+:: t4_cab @tunnel
+!show yannick intense
+{teeth ? "You *hissed* at them," says somebody over your head, full of respect. | {pulledplugs ? "Thirty-nine," says he. "You stopped at thirty-nine. Did you do that on purpose?" | The headlamps have gone off. You've got green spots in front of your eyes.}}
+yannick: Get in, says Yannick. He's pulled you up into the cab. It's as narrow as a wardrobe. He's forty-four, he's got a beard and a flask of soup, and he's looking at you, and looking at the signals, and very hard at the signals.
+yannick: There's a room, says he. I know where. I drive past it eleven times a day. It's got a door, and there's never anybody getting out there.
+!clue map
+He's put his finger on the line map. It's on the scratched dot. Between Cité and Saint-Michel.
+{lookedgrey ? *You from the left. You from behind.* You think of that thumb. | {torered ? "*From the first year*," the judge had said. | You're so close to him that you can feel him not breathing.}}
+!heart
+"It isn't on the plan," he says. "They'd built it, and then the river came in. L'Écluse. It's got tiles and everything. It's only that there's never been a train that *stopped* there. (He's got his hand on a lever, it's rusty.)
+? If I turn left there I'll lose my licence."
+* "What did you tell them? In the dark? Eleven years ago?" [reputation+16, yan+2, askyannick]
+    He's silent. A signal turns the cab red, and then green. "I was the one who'd *stopped*," says Yannick. "There wasn't anything the matter. No fault. Nothing on the line. I'd got the lever in my hand, and I thought, *go left. Just once.* And I couldn't do it. I couldn't go right either. I sat there for thirty-nine minutes. I turned off the light, so that no one'd see. (He's wiping his beard.) And back there I heard them starting to *sing*." He's looking at you. "I've never told them that," says he. "They think that it was a fuse."
+    !clue seat
+* Put your hand on his, on the lever. "I dare you." [thrill+19, yan+2, bold, daredyannick]
+    He's got a hand like a shovel. It's shaking. You're leaning against him, there isn't any other way in here, your bare shoulder's against his uniform, it's scratching you. "That's what they always say," says Yannick. "And then they push it through the rubber. Nobody's ever *stood* here." He's looking straight ahead. The dot's coming towards you. "On three?" he asks. "On twenty-two," you say. You count. You've never heard anybody count so quietly. At nineteen he's begun to grin.
+* "How long have we been at 00:36?" [leverage+18, stoppedwatch, askclock]
+    He's looking up at the clock over the windscreen. He's tapping on the glass. "It's been like that ever since," says Yannick. "I thought that it was only *this* one." He's looking at you out of the corner of his eye. He's gone a bit pale under his beard.
+    "There's a thing I've never told anybody," says he. "I drive this train every night. I put it in the shed. I go home. And then I think: what colour's my front door?" The wheels are going *tacka-tack, tacka-tack*. "D'you know that I can't tell you," says the driver.
+    !clue clock
+!heart off
+-> t5_ecluse
+
+== 5 | A Station That Isn't There | station | lazare calm
+
+:: t5_ecluse @tunnel
+!sound train
+{askyannick ? "*They think it was a fuse*," he's just said once more, and pulls. | {daredyannick ? *Twenty-two.* He pulls. | "Red," he's saying suddenly. "I think that it's *red*. My front door." He pulls.}}
+The points shriek. The whole train's leaning over. Somebody back there's shouting "*LEFT! He's turned LEFT!*", and it's a cheer.
+And then there's light. L'ÉCLUSE, it says, in blue and white tiles. There's a platform, there are benches. There's an advertisement for an aperitif that hasn't been made since the war. And right in the middle of the platform there's a desk, and there are four hundred little screens on the wall.
+!show lazare calm
+lazare: You oughtn't to have come by train, says Lazare Vasseur. He'd got there first. One doesn't know how. It'll wake everybody.
+Four hundred times you. Dancing at Simplon. Hanging in the door at Barbès. Your knees. Your back. The place where the strap was. He's got each of them running in a loop, without the sound. *Your mouth, opening. Your mouth, opening.*
+!clue camera
+!heart
+Behind you a hundred and fifty people are getting out. They're standing there. They're seeing it. It's a queer thing: you were there, you've done it all of your own free will, and yet you go hot and then cold.
+? You've got no *time* on there. He's taken away the twenty-two seconds.
+* "Turn on the *sound*." [thrill+18, exposure+14, bold, soundon]
+    "There isn't any sound," says he. "It's not necessary." So you do it yourself. You go up to screen number one. "*Tack-tack, tack-tack*," you say, "that's the train. And then somebody dropped his kebab." There's a giggle from behind. "And there I said *nothing*."
+    "*There wasn't room!*" a hundred and fifty people are shouting. They're coming closer. They're all standing round you, they're doing the voices, the poodle, the warning tone. On the wall you're still opening and closing your mouth. But it's got something in it now. You see Lazare Vasseur putting his hands over his ears.
+* "Which is the one you like *best*?" [leverage+19, reputation+10, whichbest]
+    No one's ever asked him that. He's gone to one of them, it's quite at the bottom, on the left. It isn't you at all. It's an empty platform. It's a bench, there's a man sitting on it in a grey coat, one sees him from above. He's got his hands on his knees. "That's from the second of February," says he.
+    "I'd put it up there to see whether I'd be *in* it. (He's straightening it, by a millimetre.) I waved. One can see it there. It's me who's waving, and it's me who's looking. I've got it on for company." You've got gooseflesh. You're standing there half bare in front of four hundred pictures of yourself, and it's *he* who's got nothing on.
+* "Have you got everybody here? From the first year?" [leverage+21, firstyear]
+    There's a cabinet with drawers. *Rambaud. Kervella. Delcourt.* "Thirty-nine minutes," says he, "in the dark. With the sound." He'd been sitting there with a recorder. He'd recorded what they told each other. All of it, what they'd never dared to do.
+    "I've only ever used it if somebody wanted to stop," says Lazare. He says it like something that one does for others. "Otherwise they'd have gone *home*." There's a noise behind you. It's the judge. She's found her drawer. She's holding it against her chest with both hands, as one holds a cat that's been run over.
+!heart off
+-> t5_choose
+
+:: t5_choose @tunnel
+!show lazare worried, yannick intense
+{soundon ? They're still doing the poodle. | {whichbest ? "I *waved*," says he again. | The drawers are standing open. Nobody's saying anything.}} The station's full. They're standing on the benches, there's a priest with an ice cream. Over the stairs there's a clock. It says 00:36.
+~ quai
+< Has she fallen on the track? Is she all right?
+< Ssh. Listen
+~ quai
+< We can hear you! It's coming up through the grating on the Place Saint-Michel! There are 500 of us up here
+~ umbrella
+< It's lying here on the seat. Nobody's got it. Whose turn is it, {name}?
+!heart
+?12 "The doors," says Yannick. "They'll shut. I can't stop them. It's automatic. In twenty-two seconds we'll be gone, and whoever's still standing here will stay."
+* "It's *his* turn. Lazare. Twenty-two seconds. No camera. *I dare you*." [thrill+26, leverage+20, bold] -> z_eight
+    A hundred and fifty people turn round to him. He's never seen so many eyes from the front.
+* Pull the main switch. All four hundred. Then up the ladder. [thrill+22, leverage+18] -> w6_exit
+    There's an iron ladder at the end of the platform. There's a square of orange light right at the top.
+* {if stoppedwatch or askcake} Look at the clock. "It hasn't stopped. It's *waiting*. Yannick, turn off the light." [leverage+24, thrill+16] -> x_ecluse
+    He's looking at you. He's got it. He's gone as white as the tiles.
+* You want to see that one more time. Number thirty-one. How you're laughing there. You're so *lovely* there. [exposure+16] -> z_gap
+    *Eighteen*, somebody's shouting. *Nineteen.* You're only going to look at it to the end.
+
+== 6 | All Change | station | lazare worried
+
+:: w6_exit @tunnel
+!pause
+It went *tchunk*. Four hundred of you went out, from left to right, like a street in the morning.
+!heart
+You climbed. It was forty rungs, they were rusty, they were freezing. They'd pointed their torches at you from below, so that you could see where to put your feet, and you knew exactly what else they could see. "*Don't look up!*" somebody was hissing. "*We're not looking!*" a hundred and fifty voices said.
+? There was a grating. You pushed it up with your shoulders. It fell over with a clang like a bell. And there you were, up to the waist, in the middle of the Place Saint-Michel, at the foot of the fountain, in front of five hundred people and eleven taxis.
+* Pull yourself up. Bow. "*Good morning, Paris!*" [thrill+27, exposure+19, bold]
+    You'd come out of the ground like something that somebody'd forgotten to plant. You were black, you were wet, there was one single strap, and it wasn't holding anything. There was a hush. Then they started to clap.
+    It wasn't like on the platforms, there wasn't any glass in between. You could smell them. Somebody was giving you a coat, you took it, you hung it over the archangel's foot. "In a *second*," you said. You wanted to have it on your skin a bit longer: it was wind.
+* "Which way's home?" [reputation+22, exposure+10]
+    They'd all pointed. They'd pointed in five hundred different directions. You had to laugh so much that you'd got to sit down on the edge of the shaft. "It's a long way on foot," said a taxi driver. "I've got four hours," you said. You didn't look at your watch. You'd dropped it, somewhere at rung twenty. You'd heard it fall. It took ages.
+* Climb into the fountain. [thrill+25, exposure+17]
+    It was ice cold. The soot came off you in long black ribbons. You stood beneath the dragon's mouth with your head thrown back, and what was left of that dress was clinging to you like a wet flame, and five hundred people were standing round it in a ring, and nobody was counting. That was what was so odd. Nobody was *counting*. You could stay under there until you were clean.
+!heart off
+!pause
+!hide
+!bg street
+{firstyear ? The judge had caught up with you at the bridge. She'd got her drawer under her arm. She tipped it into the Seine, and you both watched it float. | The judge walked with you as far as the bridge, with her shoes in her hand.} "Good night," she'd said. "I'll be going *straight on*."
+You walked home. It takes three hours and ten minutes, if one hasn't got any shoes on. You went by way of all of them. There's a lit yellow M at each one, with an iron gate in front of it.
+At Barbès there was an old gentleman with a stick on the steps. He'd missed it. He looked at you. "*Nothing*," said he, happily, and lifted his hat.
+You live near the terminus. You'd never noticed how much *sky* there is over it.
+You go everywhere on foot now. You're always late. You've got calluses.
+Now and again there's a grating in the pavement, there's warm air coming up out of it, it gets in under your hem. You stop there. You can hear it, right down there: *tacka-tack, tacka-tack.* There's a bit of accordion with it.
+You stand there, with your skirt round your ears. People look.
+You let them. It isn't going anywhere, and nor are you.
+!end exit
+
+:: z_eight
+!pause
+!hide
+!show lazare shocked
+He was standing on the platform. It wasn't important which one. There were white tiles, there was a neon tube.
+You'd written it down for him, on the back of a ticket, in pencil. *STAND STILL. LOOK AT US. SAY YOUR NAME.*
+!heart
+The doors were open. You were standing in them, in the light, barefoot, in the last orange rags, and behind you there was a whole train. The judge was there, and the priest, and an old gentleman. They'd all got to the windows. They were looking at him. No one was holding up a phone.
+"But there's no," said Lazare Vasseur. He was looking up at the ceiling. The little lamp had gone out. "There's nobody *recording* it."
+"No," you said. "It'll only have been *now*."
+*One.* He was pressing his hand flat against his grey coat. You could see him swallow. *Four.* You knew that.
+? You knew precisely what was happening to him, from the knees up.
+* Count aloud. Slowly. For him. [reputation+27, thrill+20]
+    "*Six*," you said, "*seven*," and you'd got a voice for it as if you were holding out your hand to somebody on ice. A hundred and fifty people joined in, quite softly. It started at his collar.
+    It was a blush, a real one, blotchy, it must have been years since he'd had one. It went right up into his thin hair. "Lazare," said he. *Twelve.* "I'm called Lazare. I was sitting there, by the brake. I'd have liked to say something as well." *Fifteen.* "I didn't know what."
+* Step out to him. Stand beside him. "It's horrible, isn't it?" [exposure+15, reputation+25, bold]
+    "Yes," said he. His teeth were chattering. "They can all *see* me." "Yes," you said. You were standing there in next to nothing, shoulder to grey shoulder. "What do you do *against* it?" "Nothing," you said. "It goes through you. And then it's out at the other side." *Eleven.* You could feel how it was going through him. He'd reached for your hand like somebody who's drowning. *Seventeen.* "Oh," said Lazare Vasseur. There was a sort of a hiccup. It'd come out.
+* "Dance." [thrill+27, leverage+24]
+    "There's no music," said he. "No," you said. *Five.* He lifted one foot. He put it down. Somebody laughed, and stopped, for Achille Rambaud had got up. He'd put his box down on the seat. He'd gone to the door, in his wedding suit.
+    "Like *this*," said he, and showed him. *Thirteen.* He couldn't do it either. There were two men of a certain age on a platform, in the middle of the night, lifting their feet. It was dreadful. You'd got such a lump in your throat. *Eighteen.*
+!heart off
+*Twenty-one*, you said. The tone.
+He could have stayed where he was. He'd got a whole platform to himself. He was looking at the gap.
+He jumped.
+!pause
+!bg station
+!show malo smile, achille smile
+It's the last Thursday in March. There are six of them now. He's sitting next to the brake. He's always a bit too early. He's burned the drawers, all of them, he'd wanted to do it by himself. He hadn't listened to them again.
+At the terminus there was somebody standing in a green coat. You'd pushed Achille out with the flat of your hand, between the shoulder blades. You didn't look. One doesn't look at everything.
+It's 01:15. You look twice, to be sure. It really is.
+!bg train
+It's a year later. There's a red umbrella hooked over the rail. It's Lazare's turn. He's been sitting over that ticket since Clignancourt, he's been chewing his pencil. He's so nervous.
+He pushes it through the rubber.
+There's somebody sitting in the next carriage, he's in a suit, he's fifty, he's a dentist. He's reading it. He goes red.
+"What did you write?" you whisper.
+Lazare Vasseur shows it to you. It's grown quite damp in his hand.
+*SIMPLON*, it says. *PLEASE WAVE. SOMEBODY WILL WAVE BACK.*
+!end eight
+
+:: z_gap
+!pause
+It didn't slam. It only sighed, as they do.
+? You turned round. There were a hundred and fifty hands on the inside of the glass. They were sliding away to the right.
+* Run after it. [exposure+13, thrill+4]
+    You ran as far as the end of the platform. There was a small white gate there. *No Entry*, it said. You'd always had such a nice feeling about that.
+* Look at the screens. You'll be on there. [exposure+16]
+    You were there. It was four hundred times an empty platform with a small orange figure on it, seen from above. She was looking up. You waved. She waved a bit later.
+* "I'll just take the next one." [exposure+13, reputation+3]
+    "Of course," said a polite voice from the desk. "It's due in one minute." It was 00:36.
+!pause
+!hide
+!bg station
+It's a nice station. There are blue and white tiles. There's an advertisement for an aperitif.
+One hears them. They come past, eleven times a day. They don't stop, they only slow down a little. For a moment there are lit windows, there are people with their foreheads against the glass, and they've got their mouths open.
+You're good at it. You've got it down to the second. When it starts to hum in the rails you stand up. You smooth your dress down. You put up your arms.
+You dance. You've got precisely as long as the windows last.
+They see something orange. They nudge the person next to them. *Did you see that? There was somebody there!* And he looks up from his newspaper, and there's only the tunnel, and in the black glass his own face.
+Then it's quiet.
+"That was *nice*," says the voice from the desk. There's a click. *Saved.*
+You sit down on the bench. You look at the clock.
+The next one's in one minute.
+!end gap
+
+:: x_ecluse
+!pause
+!hide
+!bg station
+Left. It leans, it shrieks, there's a bang. And then there's nothing at all. No wheels. No hum.
+The light goes off.
+You can hear water dripping. You can hear a hundred and fifty people not breathing.
+!clue clock
+!clue ticket
+"*Don't worry*," says a voice in the dark. It's Achille's. It sounds younger. "*It's only a fuse.*"
+!heart
+You're sitting. That's the first thing. You'd been *standing*. You've got a seat beneath you, it's ribbed. You feel for your knees. They're clean. You feel for your shoulder, there's a strap there, and there on the other side, too.
+? You've got your shoes on your lap.
+* "How long have we been sitting here?" [leverage+24, reputation+13]
+    "Thirty-eight minutes," says somebody next to you. She's got a cool voice, she might be a judge. "One's lost count of the *seconds*." There's a wheeze, there's an accordion there, somebody's leaning on it by mistake. "And you went on so *beautifully*," says a man, across the aisle. He's got a grin, one can hear it. "Do go on! She's just jumped down on to the track!" You open your mouth. You shut it. You can feel your blush, in the dark, from the inside.
+* Put out your hand, straight ahead. [thrill+19, reputation+20, bold]
+    There's a hand there. It's got a carnation next to it, it's fresh, you can smell it. It's holding on to somebody else's already. "Oh, pardon," says Achille. "This one's taken. I don't know by whom." There's a woman laughing, quite softly.
+    She's got on something that rustles, a coat. "I get off at the end," says she. You find another hand. It's from a bit further back, from beside the emergency brake. It's cold. It flinches. And then it holds on so tightly that it hurts. "I haven't said anything yet," somebody whispers.
+* "Did I really do that? At *Barbès*?" [exposure+15, thrill+22]
+    There's a gale of laughter. It goes through the whole carriage, there must be thirty, or fifty. "You did it *wonderfully*," calls an old gentleman, right at the back. He's got a dreadful cough. "I had your *dress* on!" "I was the *priest*!" "Why did *I* have to be the one with the poodle?"
+    "You said that everyone was to think something up," says the man with the accordion. "What he'd never dare. And then you said, *I'll do it for you. Tell me the station.*" He's stopped laughing. "You did all of ours," he says. "The whole line. You haven't told us *yours*."
+!heart off
+It's quiet. It's so nice and dark. There's nobody who could see how you look.
+You've never done any of it. You'd come from a party where you'd stood by the coats. You'd run for the train, and you'd been ashamed of the dress. You'd sat down in the corner, and pulled it over your knees.
+And then the light had gone.
+"I'd like," you say. You've got to begin again. There are fifty people leaning forward, you can hear the cloth. "I'd like it if somebody *looked* at me," you say into the dark. "Just like that. On an ordinary day. And I wouldn't have to do anything for it."
+Nobody laughs.
+"What's your name?" asks the cold hand by the brake.
+"{name}," you say.
+!pause
+There's a crackle. "*Ladies and gentlemen*," says a Breton. He's hoarse, as if he'd been crying. "*Thank you for your patience. We're going on now. I've, I've made up my mind.*"
+!sound train
+And the light goes on.
+!show achille smile, malo smile, isaure soft
+You blink. They all blink. There's a train full of strangers, with creased coats and their mouths half open. There's a man with a cake box. There's one with an accordion, he's holding it the wrong way round. A lady in black gloves has got somebody's scarf on her knees and is as red as fire. By the emergency brake somebody's sitting in a grey coat. He's looking at the floor.
+The red umbrella's hanging there on its rail. It's dripping. It seems that it's raining, up there.
+Nobody's saying anything. They're looking.
+They're looking at you. It isn't at the dress.
+You let your knees go. You sit up.
+On the platform there's a clock. The big hand's trembling. It's been wanting to for such a long time.
+It moves.
+!end lecluse
