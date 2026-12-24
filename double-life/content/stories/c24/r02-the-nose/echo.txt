@@ -1,0 +1,60 @@
+:: hook
+Sunday, nine people round a kitchen table, a hat in the middle. That's how it works. Everybody puts one dare in, everyone draws one, and whoever chickens out goes to the market in swimming things.
+
+You've drawn yours. You read it twice.
+
+*Grasse. The house of Vaucresse. There's a library there that's always locked. On the top shelf stands a bottle that nobody may open. One drop, left wrist, before the clock strikes nine.*
+
+"Whose is *that*?" asks Hippolyte with his mouth full. "That's proper paper."
+
+They all shrug. Nobody'd put that one in.
+
+There's a smell coming off it. You hold it to your nose. It's very faint: something like rain before it falls. And over it, much coarser, somebody's suntan cream.
+
+? They're all looking at you. They've begun to drum on the table. "Well? Or shall we get your swimming things out?"
+* "What does the bottle *do*?" [leverage+5]
+    "They say that one can't lie afterwards," says Hippolyte. "So for you it'd be *fatal*."
+* Put on the good dress. Take a chisel. [thrill+6]
+    "For a *burglary*?" they ask. "One never knows whom one'll meet," you say.
+* Draw another one. Just to be on the safe side. [reputation+5]
+    You put your hand in the hat. There's only one slip left. It's the same one.
+
+:: echo_aurelien {if end=name or end=base or end=rain or end=label}
+~ aurelien
+< Vaucresse. I was sitting in the library with all of the bottles open. I couldn't smell a thing, of course. And then for one second I could. ONE thing
+* > What was it? [thrill+7]
+    < Rain. Before it falls. I ran to the window. There was somebody on the garden path who raised his hat. I believe that he'd wanted to do me a favour
+* > What did he look like? [leverage+7]
+    < Like someone who's about to say "Don't get up"
+* > It was your imagination. [reputation+5]
+    < Possibly. But he's put the ladder back. You'd left it standing under the window
+
+:: echo_theodora {if end=blank or end=base or end=fixative or end=rain or end=rumour}
+~ theodora
+< Blum. I've been invited to judge a scent. Unmarked bottle, no sender. I've been in this trade for thirty-five years. It's you, my dear
+* > Me?? [thrill+7]
+    < You on a Tuesday, with a tin of tomatoes. It's perfect. There's even the moment in it where you give up and have bread instead
+* > Who made it? [leverage+7]
+    < Somebody who's never once put his nose too close. It's all been smelled from the DOOR
+* > Pour it away. [reputation+6]
+    < I couldn't. It said underneath, "Not for sale. I only wanted someone to know"
+
+:: echo_odile {if end=label or end=lorry or end=blank or end=name}
+~ odile
+< Odile. I've been trying to rebuild that one note for months. The one between your shoulder blades. I've got four thousand bottles
+* > And? [leverage+7]
+    < I had it, last night. For about a minute. Then there was a knock. Nobody there, only a note: "Please don't. It's the only thing I've got that's mine"
+* > Did you stop? [thrill+6]
+    < Of course. He'd knocked so QUIETLY
+* > Send me the formula. [leverage+5]
+    < It's gone. He's washed up the glasses as well
+
+:: echo_marius {if end=rumour or end=lorry or end=base or end=fixative}
+~ marius
+< Marius. I'm selling fish. That film of you's gone, I swear. Somebody's cut it. There's one frame left
+* > Which one? [leverage+7]
+    < You've just got through the window, you've got your feet on the floor. You're looking round. You look so PLEASED with yourself. He's written "That's the only one worth keeping" on it
+* > Who's "he"? [thrill+7]
+    < I turned round very fast. There was only a wet umbrella
+* > Delete it. [reputation+6]
+    < I'd like to. My thumb won't do it. It's very polite, but it won't
