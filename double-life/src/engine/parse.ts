@@ -190,6 +190,9 @@ export function parseStory(id: string, header: SourceFile, chapters: SourceFile[
           if (m && to === undefined) { t = m[1]; to = m[2]; continue; }
           m = /^(.*?)\s*\{\s*if\s+([^{}]+)\}\s*$/.exec(t);
           if (m && c === undefined) { t = m[1]; c = cond(m[2], ln.at); continue; }
+          // the condition may also stand in front of the reply
+          m = /^\{\s*if\s+([^{}]+)\}\s*(.+)$/.exec(t);
+          if (m && c === undefined) { t = m[2]; c = cond(m[1], ln.at); continue; }
           m = /^(.*?)\s*\[([^\[\]]*)\]\s*$/.exec(t);
           if (m && f === undefined) { t = m[1]; f = fx(m[2], ln.at); continue; }
           break;
