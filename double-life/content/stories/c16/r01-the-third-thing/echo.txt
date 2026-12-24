@@ -1,0 +1,63 @@
+:: hook
+Your bus stops because there isn't any more road. There's a red lamp, and a bar across it, and behind it there's a wall of white, moving sideways. The driver switches off the engine. He's got a flask, and a book. He's done this before.
+
+"There's a house," he says, and points with his thumb. It's one yellow window, a long way up. There's a set of footprints going towards it. No, there are several. They all come from different directions.
+
+Your phone's got no signal. It hums all the same. It isn't a number. It's a picture of a bird. *There is a place laid for you, {name}. Look in the butter.*
+
+? It's twenty-one below. The driver's already turning pages.
+* Follow the footprints. [thrill+5]
+    They're all going up. There isn't a single one that's coming back.
+* Count them first. [leverage+4]
+    Six. You'd make it seven. It sounds as though somebody had been waiting for that.
+* "Do you know who lives there?" [leverage+3, reputation+2]
+    The driver licks his thumb. "Somebody who's good at waiting," he says.
+
+:: echo_raven {if end=house_rules or end=snowplough or end=seven_pairs or end=footprints}
+~ raven
+< {end=house_rules ? There's a harbour here. It smells terrible. I love it | {end=footprints ? I still look out in the evenings. I have stopped counting | He's put the kettle on. The whole house is a third too low}}
+< Have you still got the card
+* > It's looking at me right now. [thrill+4]
+    < Then it's your turn
+* > Truth: are you all right? [reputation+5]
+    < {end=footprints ? Dare | Yes. I had to look the word up}
+* > Somebody's bluffing me. How do I tell? [leverage+6]
+    < Ask him something that he would like to answer
+    < Liars hurry
+
+:: echo_eirik {if end=two_hundred or end=unposted or end=six_winters or end=seven_pairs}
+~ eirik
+< {end=two_hundred ? It snowed on the harbour today. You'd have had something to say about it | This is Eirik. The one who isn't Halvard}
+< {end=two_hundred ? When are you coming back | She corrects my commas now. In person}
+* > {end=two_hundred ? Don't have the kettle mended. | Good evening, one who isn't.} [thrill+5]
+    < {end=two_hundred ? I'd sooner have myself mended | I practise it in the mirror. It goes quite well by now}
+* > I'm standing behind a birch tree of my own at the moment. [reputation+5]
+    < How far is it
+    < It's always less than you think. Go on. I'm counting
+* > I need somebody who can write me a letter. [leverage+6]
+    < What's it supposed to do
+    < To make them come, or to make them go away. I can only do the first
+
+:: echo_ragna {if end=house_rules or end=snowplough or end=seven_pairs or end=six_winters or end=unposted}
+~ ragna
+< My dear, we have got a whale.
+< {end=snowplough ? Tove is on the till. She counts the passengers like evidence. | Torvald has christened it after the ship that went down first.}
+* > Is it a real one? [thrill+4]
+    < As real as my ring. It comes when he laughs.
+* > What do you do when someone's lying to you, and you love him? [reputation+5, leverage+3]
+    < Open the post. Then wait until he has finished the story.
+* > I'd like to borrow a diamond. [leverage+6]
+    < Take two. They are ever so good from a distance.
+
+:: echo_mikkel {if end=six_winters or end=seven_pairs or end=snowplough or end=footprints or end=unposted}
+~ mikkel
+< i've got new skis
+< no sponsor. they're green. i go out at night on my own
+* > Is it dark? [reputation+5]
+    < very
+    < it's quite nice in here
+* > I dare you to send me a film. [thrill+6]
+    < ok but it's eleven minutes and nothing happens. there's a hare
+* > I'm about to do something stupid. [thrill+4, exposure+3]
+    < what's the slope saying
+    < seriously. stop. listen. THEN do it

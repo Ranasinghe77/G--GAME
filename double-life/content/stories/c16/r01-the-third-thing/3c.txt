@@ -1,0 +1,245 @@
+== 4 | My Deal | cabin | halvard shocked, sunniva cold
+
+:: d4_start @deck
+You've got the whole pack against your chest. It's quite warm, for paper.
+torvald: She can't do that! (He's delighted.) Can she do that?
+sunniva: No, says Sunniva.
+"Then stop me," you say.
+The door's rattling in its frame. He's standing there with his hand on the latch, halfway out of his own life.
+? They're all waiting for you to go on. It would be good if you knew how.
+* "New rule. The dealer deals everyone the card that they need." [leverage+9, thrill+6]
+    ragna: Oh, I like that. (She's sweeping up her patience with one hand.) Deal me something with teeth, my dear.
+* "The Third Thing can wait. It's waited for years. We're not even warm yet." [reputation+7, leverage+4]
+    Something goes across the quiet woman's face. "That's true," she says, as if she'd never looked at it like that.
+* "You," to the shy one. "Sit. I dare you to stay in a room." [thrill+8, ha+2]
+    halvard: That's a hard one. (But he lets go of the latch.) How long for? "Until I say so."
+You shuffle. You've got the raven at the bottom. You can feel it there, as if it had a pulse. It's not cheating if you're the house.
+!buzz
+~ raven
+< What are you doing
+> Watch and learn.
+< I have played this game for a very long time, {name}
+> Have you ever won?
+There are three dots, and then there's nothing.
+-> d4_tove
+
+:: d4_tove @deck
+!show tove worried, torvald smile
+The first one you deal to Tove. It slides over the table and stops at her glass.
+tove: Oh no. (She looks at the bird. She looks at Torvald.) Oh no, please.
+{if to_knows}
+"Warmer," you say to her, quite softly. "You said that people are pleased to see the police."
+{/if}
+tove: *Truth.* (She's shut her eyes.) I'm a bailiff. I'm not on holiday. I've been trying to give that man an envelope since Tuesday, and every time he tells me a *story*.
+You could hear a sock drop. Torvald Krogh's still smiling. It's just that there's nobody behind it any more.
+? You've got the next card in your hand. It could be a truth. It could be a dare. It's lying between a man and his wife.
+* Deal it to Torvald. "I dare you to open it." [thrill+8, leverage+6]
+    He looks at that envelope as he'd look at an iceberg. He's got big hands. They can't find the flap.
+* Deal it to Ragna. "Truth. What have you got on your finger?" [leverage+8, ra+1]
+    ragna: Glass, she says. (She holds it up to the candle.) It's glass, Torvald. I sold the other one in September. I paid eleven crews with it. It's a *very* nice bit of glass.
+* Put it down in the middle, face up, and say nothing. [reputation+7]
+    They both look at it. It's not the raven. It's only a fox with a lantern. It's Torvald who picks it up, in the end.
+torvald: They're gone. (It's quite a small voice. You wouldn't have thought that he owned one.) The ships. All eleven. In August. I was going to tell you at Christmas. And then you'd got that dress on.
+ragna: I've known since August, you great ox. I open the *post*.
+torvald: You *knew*? You let me go on about the whale?
+ragna: I *like* the whale.
+There's a pause. It might go either way. Then he starts to laugh, and it isn't the foghorn. It's something quite different, it's wet, and he's got his face in her diamonds.
+tove: I'm supposed to seize those, says Tove, and blows her nose. {to>=2 ? You filled my glass, {name}. I ought to have known. | } (She looks at you, over her handkerchief.) Glass isn't on the list.
+? It's half past twelve. The room's got warmer, and the wood's no nearer.
+* "Who's next?" [thrill+7]
+    mikkel: Not me, says Mikkel. And that's how you know.
+* Pour everybody a drink, out of the bailiff's bottle. [reputation+5, to+1]
+    She'd had it in the briefcase, under the summons. It's twenty years old. It was for afterwards.
+* Look at the woman with the needle. She hasn't laughed. [leverage+6, su+1]
+    She's looking at Ragna's hand, in Torvald's hair. It's how you look at a lit window from outside.
+-> d4_mikkel
+
+:: d4_mikkel @deck
+!show mikkel worried, halvard calm
+You deal him a moon.
+mikkel: Dare! (It comes like a hiccup.) I've never...
+"I know. That's why it's a *truth*," you say.
+He's looking at the moon with the toothache. He's twenty-eight, and he's got his own name on his chest.
+mikkel: I haven't been on a pair of skis for two years. (He says it to the card.) They're all old, the films. I've got enough for another six months. I was under for eleven minutes. When it's dark, and it's quiet, then I'm still... (He shrugs. He's trying to do it like in the films.) That's why I come to parties.
+? Nobody's laughing. You've got a pack of cards in your hand, and it turns out that it's loaded.
+* "Then I dare you to be bored. For ten minutes. With us." [reputation+8, mi+2]
+    He sits there. He doesn't know what to do with his hands. After four minutes Ragna gives him her wool to hold. After ten he's asleep, sitting up, with his mouth open, like a proper person.
+* "Four hundred thousand people, and you tell *us*." [reputation+6, mi+1]
+    mikkel: You can't press *like*, he says. (He looks round.) That's quite nice, actually.
+* "Now you deal one to *me*." [thrill+8, dealt_me]
+    He draws for a long time. It's a dare. "Dance," says Mikkel. "With the one that you trust least."
+{if dealt_me}
+You get up. You go round the table, past Torvald, past the woman with the green finger. You hold out your hand to the shy one.
+!sound thunder
+There isn't any music. Torvald hums. It's a waltz, or a shipwreck. The shy one dances like someone who's crossing a river on stones, and you've got one hand on his neck, and he's got a pulse there like a bird.
+halvard: Me? (It's just by your ear.) Of all of them?
+"You can't spell your own name without looking," you say, just as softly. {saw_label ? He misses a step. | You're only guessing. He misses a step.}
+{else}
+And across the table the shy one's looking at you. He's got his chin on his rucksack. He knows that there aren't many cards left. You can see him counting them.
+{/if}
+-> d5_start
+
+== 5 | Green Ink | cabin | sunniva calm, halvard worried
+
+:: d5_start @deck
+There are two people left who haven't said a true word all evening. You've got one raven.
+It's one o'clock. The fire's burnt down to something red. The others have moved together, there's a heap of blankets with four heads sticking out of it. They're watching you, the way that people watch somebody with a match.
+Whom do you deal it to? You lay out what you've got, in your head, like a patience.
+? There's the envelope. Nobody's supposed to know what's in it. But whoever wrote it, knew. And the ink's green.
+* The seventh stair. [leverage+8, su+1]
+    {saw_stair ? Everybody's trodden on it, except for one. | You send Tove up for a pillow, and Mikkel, and they both make it scream. "Mind the seventh," says a voice. It hasn't been up there today, as far as you know.}
+* The mending. [leverage+7, su+1]
+    It's a sock. It's a man's sock, and it's grey, and nobody here's wearing it. It's been darned so often that there's hardly any sock left.
+* The note about the butter. [leverage+7]
+    *Please wipe your feet.* You hold it next to the lid. It's got the same tail on the *y*, like a little fish.
+{if su>=2}
+She'd tucked your feet in. It had been so tight, as you'd do it for somebody who's got a long night ahead. She'd known how to do that.
+{/if}
+-> d5_green
+
+:: d5_green @deck
+!show sunniva intense
+You lay the raven down in front of Sunniva Aas.
+It gets so quiet that Mikkel wakes up.
+sunniva: I'm out of practice. (She looks at it. She touches one of the feathers with her fingertip, just where the paint's come off.) I painted that when I was twenty-nine. I couldn't get the beak right.
+torvald: You *painted*...? But you said that you'd never been...
+sunniva: Truth. (She folds her hands.) It's my house. My grandfather built it. I wrote the invitations, and the note, and I put the key in the butter. I wrote what's in the box. I needed five people, so that he'd not feel... (She's looking for the word.) So that it would look like a *party*.
+? She hasn't once looked at the shy one. She's like somebody who's walking past an open window.
+* {asked_raven ? "*Yes, but I didn't mean me*," you say. "That was you." | "You're the Raven."} [leverage+8]
+    She takes the phone out of her mending. She lays it on the table, next to the card. "It's so much easier with feathers," says Sunniva.
+* "You stood out there yourself." [reputation+7, su+2]
+    sunniva: Four hours. (She smooths the sock.) I had on a green dress. I'd sewn it for it. I thought: I'll know him by the lantern.
+* "And what were *we* supposed to be? The audience?" [leverage+6, thrill+4]
+    ragna: Oh, hush, my dear. (But she's sat up.) We've all been worse things.
+sunniva: I only wanted to see if he'd go. And if one of you would *want* to. (She's looking into the red.) I've been wondering for six winters whether that's a thing that people do. I thought, if one of them gets up, just one, then it wasn't me. Then it was only *him*.
+Nobody has got an answer to that. {ra>=2 ? Ragna's put down her cards. She gets up, in all her glass, and goes round the table, and sits down on the arm of that chair. She doesn't say a word. | The fire falls in on itself.}
+Then there's a chair scraping. It's the shy one.
+-> d5_name
+
+:: d5_name @deck
+!show halvard intense, sunniva shocked
+halvard: He did come. (He's standing there with both arms round his rucksack.) He was behind the birch. He'd driven, *I'd* driven, because there's a bridge. He couldn't. And then he asked me to go, and I couldn't, either. And it was an hour. And he died in April. I'm not him.
+{if rescued}
+He looks at you, just for a second, as he'd done over the spilt aquavit. This time you don't rescue him. He's nodding, as if you'd said something.
+{else}
+He looks at you, just for a second. You don't move a muscle. It's the best thing that you can do for him.
+{/if}
+eirik: I'm Eirik Sand. I've got a kettle that sings a third too low.
+{watched_su ? It goes through her as the needle went through the sock, quite slowly, and out on the other side. | You see her lips move. *When you come, please don't have it mended.*}
+sunniva: *You* wrote that. (It isn't a question.)
+eirik: He built bridges. I only wrote the letters. (He's put the bundle down on the table. It looks very small.) All of them. I'm so sorry. That was the sentence. I've had it since April. I'm so sorry that it's so short.
+? There are two people standing on two sides of a table. There's a raven between them. And six people are looking at you, because you're the dealer.
+* Deal her a card. [thrill+7, leverage+6]
+    It's the hare. It's sitting in the snow with its ears back, and it's waiting. She laughs, it's a very cracked little sound. "I always hated that one," says Sunniva.
+* Put the pack down. [reputation+8]
+    You put it down quite gently. Sometimes the house has got to shut up.
+* "Truth or dare?" you ask, both of them. [thrill+8, both_asked]
+    "*Truth*," they say, both at once. And then they look at each other, startled, like people who've bumped into each other in a corridor.
+It takes them the rest of the night. You can hear them under the roof, two voices, one like paper and one like a harbour. The seventh stair doesn't scream once. {su_noticed ? *She asks things as though she already knew the answer*, he'd said. Now she's asking the other sort. | At five o'clock somebody up there laughs so loudly that Torvald says "*What?*" in his sleep.}
+-> d6_start
+
+== 6 | What the Rule Doesn't Say | cabin | ragna calm, tove calm
+
+:: d6_start @deck
+!sound engine
+At half past six there's a light at the bend. It's orange, and it's going round.
+"That's the plough," says Tove. "He's early." Nobody seems to be pleased.
+You're sitting in front of the stove, with the box on your knees. You're putting them all back, the fox, the moon, the hare. There's one thing left over.
+{mi>=2 ? Mikkel's asleep with his head on your feet. | Mikkel's looking out into the dark, and he isn't filming it.} There's that envelope, with its broken seal. *Wait there until somebody comes to fetch you.*
+!buzz
+~ raven
+< That is the end of the game, I think
+< Nobody has done it
+> Is that good or bad?
+< I don't know. I never thought about what comes after
+? She's typing that upstairs, and he's most likely looking over her shoulder. What do you do with it?
+* Keep it in the box. "It needs somebody who knows when *not* to deal it." [leverage+10, thrill+5] -> d6_house
+    There's a creak on the stairs. It's not the seventh. She must have been listening.
+* {if saw_boots and ra>=2} Read it out once more, slowly. There's something that it doesn't say. [reputation+9, thrill+6] -> x_seven
+    *Go out, as you are.* You count the boots in the hall. You count the people. You start to smile.
+* Throw it in the fire, and get your coat. There's a snowplough. [thrill+7, exposure+3] -> d6_plough
+    It burns green. It's only for a moment, it's the ink.
+* Deal one last round for the road. [thrill+6, reputation+4] -> d6_plough
+    It's Torvald who gets the raven. He holds it out at arm's length, without his glasses. "Truth," he says. "I'd like to find out what it's like."
+
+:: d6_house @deck
+!show sunniva smile
+sunniva: You looked them all in the face, {name}, she says, and you knew what each of them needed. (She's sat down on the bottom stair, in a green dress. Her hair's undone.) I can only paint them. I've never known who to *give* them to.
+She puts something into your lap. It's a key. It smells of butter.
+? The plough's hooting. The others are looking for their gloves. You could be in Tromsø by lunchtime.
+* "What are you offering me?" [leverage+8]
+    sunniva: The winters. (She looks round at all of it, the stove, the ferns on the glass.) I'd like to go and see a harbour. Someone's got to look after the bird.
+* "I've got conditions." [leverage+9, thrill+4]
+    You've got three. The seventh stair stays as it is. The aquavit's on the house. And nobody waits longer than nine minutes.
+* Put the key round your neck. [thrill+8]
+    It's cold at first. It gets warm quite quickly, there.
+People write to you now. You don't know where they've got the address from. *We're a couple, and we've stopped asking each other anything. I'm a surgeon, and I've never lost at anything. My husband thinks I don't know.* You choose seven every time. You always sit on the stairs, and count the boots.
+They think that it's a holiday. They look into the drawer on the second evening. They always do.
+In December there's one who won't take his eyes off you. He's got a scar on his chin, and an answer for everything. He's never in his life been dealt anything that he didn't like.
+You're shuffling. You've got the raven at the bottom.
+"What happens," he asks, "if I refuse both?"
+You smile at him. You've got a little bit of green on your finger.
+!end house_rules
+
+:: d6_plough @deck
+!show torvald calm, ragna smile
+There's a cab, as high as a house, and a driver called Odd, who doesn't talk. There's room for four, if nobody minds a briefcase.
+torvald: I want to go in the front, says Torvald. (He's got a borrowed anorak on, and no tie.) I've never been in a snowplough. I've had eleven ships, and nobody's ever let me *steer* anything.
+Tove's sitting on her own files. She's arresting him, sort of. He has to go to the office in Tromsø, and sign, and then there won't be anything left, and he can go home. "Which home?" says Ragna, and she's laughing, and he's laughing, and Tove says that she's got a sofa.
+? You're squashed in between a bankrupt and a bailiff. Outside there's nothing but white, flying.
+* "Truth. What are you going to do now?" [reputation+6]
+    torvald: Whales, he says at once. (He draws one on the window pane, with a finger.) People'll pay to look at them. You only need *one* ship. And a man who can talk.
+* "Dare. Ask Odd if you can have a go." [thrill+8]
+    Odd thinks about it for three kilometres. Then he takes his hands off the wheel. You've never seen a man of fifty-two so happy. You've never been so frightened.
+* Take the ring off Ragna's finger, and hold it to the window. [thrill+5, reputation+4]
+    It throws a rainbow all over the cab, over the files, over Odd. "Look at that," says Ragna Krogh. "And it's only *glass*."
+!buzz
+~ raven
+< You left the pack on the table
+< {both_asked ? We are playing with it. It is all truths up here | We are playing with it. I have lost four times}
+> Does he know how it goes, with the third one?
+< I took it out of the box
+< He asked me what it was, and I told him: that was only the snow
+> Say hello to the kettle.
+There's a bend. You look back. There's a small yellow square on a lot of blue, and a line.
+You've got something in your pocket. You only find it in Tromsø, when you're looking for your gloves. It's the raven. {~She must have put it in there herself.|It must have got in there by itself.} It's looking at you, with its head on one side.
+Seven people are waiting for the same bus. They don't know each other.
+You sit down in the middle.
+!end snowplough
+
+:: x_seven @deck
+!show ragna smile, sunniva soft
+"*Go out, as you are, to where the light stops*," you read. "*Wait there until somebody comes to fetch you.*" You look up. "It doesn't say how many."
+They look at you.
+"It doesn't say that you've got to do it *alone*."
+It's Ragna who gets up first. She's got a woollen blanket on over a ball dress, and she lets it fall. She's looking at the hall, at those grey boots, behind the door, with their heather.
+ragna: There are eight pairs, my dear, she says. I noticed that as well.
+? There's a creaking on the stairs. They've both come down. She's in green. She's holding on to the banister.
+* "It's not a dare," you say to her. "You can say no. You can say no as often as you like." [reputation+9]
+    sunniva: I've been saying it for six winters. (She's looking at the door.) I'm sick to death of it.
+* Hold out your hand. [thrill+7, reputation+5]
+    It's like ice. It gets hold of yours like somebody on a cliff.
+* "Who's got the smallest feet?" [thrill+8]
+    There's a great scramble. In the end Torvald's got Mikkel's boots, and Mikkel's got Tove's, and the bridge man's in his socks. And the grey ones go to the one that they fit.
+!bg snow
+!hide
+!sound steps
+You go out, all of you, just as you are. There are two ball dresses, a waistcoat, a T-shirt with a name on it. Twenty-one below. Torvald says a word that you haven't got any letters for.
+You walk along the yellow square, side by side, until it gets pale. And there's the line. You put your toes on it, seven pairs, like swimmers at the edge of a pool.
+It's green up there. It's moving. Nobody says a word. Mikkel's taken Tove's hand, or she's taken his. {ra>=3 ? Ragna's got her arm through yours. | Somebody's got hold of your sleeve.} Next to you there's a woman breathing, very fast, and then slower. She's standing exactly in the same place. It isn't the same place at all.
+"And who fetches us *now*?" whispers Torvald, after a while. "There's nobody left in the house."
+!pause
+You hadn't thought of that.
+They look round at the door, it's standing open, there's the stove in it, there's a warm red light on seven empty chairs. They look at each other. And then somebody laughs. It's her. It's a big, rough, rusty laugh, it hasn't been used for years, it rolls all the way down to the fjord.
+? So who starts?
+* Take one step back, over the line. Turn round. Hold out both your hands. [reputation+10, thrill+6]
+    "I've come to fetch you," you say.
+* Wait. You want to see who wants to. [leverage+5, thrill+6]
+    It's Eirik. He goes five steps, back into the light, and turns round, and he's crying, it's freezing on his face. "I've come to fetch you," he says to her. "I'm a bit late."
+* Look at Mikkel. It's dark, and it's quiet, and he isn't trembling. [reputation+8]
+    He's noticed it himself. He walks backwards, over the line, with his arms wide open. "I've come to fetch you," says Mikkel Bru, to every one of you.
+And that's how it goes. Somebody steps back, and fetches the next one. And that one turns round, and fetches the next. It takes for ever. Nobody wants to be the last, and nobody wants it to stop. By the end you've all been fetched three times.
+The snowplough's standing at the bend with its orange light. Odd's got out. He's driven this road for thirty years. He sees seven people in evening dress in the snow, at seven in the morning, hugging each other and shouting *I've come to fetch you!*
+He takes off his cap. He scratches his head.
+"Is there one for me as well?" says Odd.
+!end seven_pairs

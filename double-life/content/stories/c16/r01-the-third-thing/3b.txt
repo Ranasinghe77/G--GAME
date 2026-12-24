@@ -1,0 +1,196 @@
+== 4 | Nobody May Be Sent | cabin | sunniva intense, mikkel worried
+
+:: b4_start @birch
+You've got his rucksack on your knees, and it weighs hardly anything. It's quite amazing how little sixty letters weigh.
+He's standing out there on the line. He hasn't got a coat on. {swapped ? He's got *your* jumper on. It stops above his wrists. | He's put his hands into his armpits.} He's not looking at the house. He's looking the other way, at that birch.
+Nobody says anything.
+torvald: Well? (He's rubbing his knees.) Somebody's got to go and fetch the poor devil. What? I'd go myself, but there's my chest.
+sunniva: They may not be asked, she says. (She's standing at the window, very straight.) They may not be sent.
+? Five people are looking at the door handle. It's a dare, and it's not for him. You've just understood that.
+* "How long did *she* have to wait?" [leverage+6, su+1]
+    sunniva: Four hours. (It comes at once. Then she closes her mouth, like somebody who's dropped a plate.)
+* Look at them, one after another. [leverage+6, reputation+3]
+    Mikkel's looking at his own reflection. Torvald's looking at his chest. Tove's got her briefcase in her arms like a hot-water bottle. Ragna's looking at *you*.
+* "I've got his letters here. I dare you all to leave me alone with them." [thrill+6, leverage+4]
+    ragna: That's not a very nice dare, my dear. (She turns over a fox.) But it's a very good one.
+* Reach for your boots. [reputation+7, ha+1]
+    There's somebody's hand on your arm. It's the quiet woman's. "*Please*," she says. "Not yet. I've got to know if..." And she doesn't finish it.
+-> b4_minutes
+
+:: b4_minutes @birch
+!heart
+Four minutes. The wind's getting up. The snow's running across that yellow square like smoke.
+!buzz
+~ raven
+< He isn't even looking
+< Why isn't he looking
+> {asked_raven ? You said that somebody'd lied. Was it him? | Who's he supposed to look at?}
+< Tell me what is in the rucksack
+? She's standing two metres away from you, with her back turned. She's typing it under her shawl. You can see her elbow.
+* > Come and ask me out loud, Sunniva. [leverage+9, su+1, named_her]
+    Her elbow stops. She doesn't turn round. In the window pane you can see her eyes, quite big, next to his small back.
+* > Letters. Yours, I think. [reputation+6, su+2, named_her]
+    She puts her hand on the glass. {saw_wool ? "It's my wool," she says, not to anybody. | "I wondered who'd tied them up again," she says, not to anybody.}
+* > Truth or dare? [thrill+6, leverage+4]
+    < Dare
+    < I can't bear any more of the other
+{if asked_third}
+*Then you'll know something that I've wanted to know for six winters*, she'd written. It's a long time, to want to know something.
+{/if}
+mikkel: This is sick. (It bursts out of him.) It's a *card*! It's a bloody bird! He's going to lose his toes! Why isn't anyone...
+torvald: Then go! You're the one who's never refused a dare!
+mikkel: There's a *slope* up there. (He's quite white. He's holding on to the window sill.) It's all loose. Can't you hear it? You don't know what that sounds like. You don't know what it sounds like from *underneath*.
+It's quiet. Even the fire's quiet.
+{if mi>=1}
+You take his hand. It's the one from under the blanket, or from the bench. You know it already.
+{/if}
+? So that's what's wrong with the wax.
+* "How long were you under there?" [reputation+7, mi+2]
+    mikkel: Eleven minutes. (He tries to smile for you.) I had my phone in my hand. I'd been filming. It's all on there. It's got four million views, and all you can see is black.
+* "You don't have to go. But I need to know what the slope's saying." [leverage+7, mi+2]
+    He shuts his eyes. He listens. It's another man, all at once, it's one who knows something. "Not tonight," he says. "Not if we stay left of the birch."
+* "I'm afraid of it too. That's two of us." [thrill+5, mi+2]
+    He laughs, it breaks in the middle. "That's the worst pep talk I've ever had," says Mikkel Bru.
+And when you all look out again, the line's empty.
+There's the yellow square. There's the snow, running. There's a row of footprints, and they don't come back. They go off, towards the birch, into the dark.
+!heart off
+-> b5_start
+
+== 5 | The Wrong Wax | snow | mikkel intense
+
+:: b5_start @birch
+It's astonishing how fast it goes, once nobody has to *want* to any more.
+Torvald's got a rope over his shoulder that he's cut down from the washing line. Ragna's tying up your scarf. Tove's emptied her briefcase onto the table, paper and stamps and all, and is stuffing it full of flasks. And somebody holds out a pair of boots to you, grey ones, stiff as boards.
+sunniva: They're good, she says. (There's heather falling out of the left one.) They're better than yours. I only ever wore them once.
+{if saw_boots}
+*Eight pairs.* They've been standing there for six years, with their toes to the door.
+{/if}
+? She's got a lantern in her other hand. She isn't giving it to you. She's just holding on to it.
+* "Come with us." [reputation+6, su+1]
+    She looks at that line, out there. She's got one foot on the doorstep. "I can't," she says, quite surprised. "Look at that. I *can't*."
+* "Then hold it up high. We've got to find our way back to something." [leverage+6, su+2]
+    That she can do. You'll see it from a long way off, it doesn't shake at all.
+* "Did you want him to freeze?" [leverage+5, reputation-2]
+    sunniva: I wanted him to *turn round*. (Her lips are white.) Once. That's all. I wanted to see his face.
+Mikkel's got his skis on. He did it with his eyes shut. "There's *summer* wax on them," he says, through his teeth. "I'm going to go like a pig on a tray."
+torvald: And how will you find the way back? (He's got the end of the rope round his belly.) If the wind gets up you won't see a thing!
+ragna: Laugh, says his wife.
+torvald: What?
+ragna: You can hear it in Tromsø, Torvald. For once in your life it'll be *useful*. Laugh.
+-> b5_birch
+
+:: b5_birch @birch
+!sound steps
+You've got a rope round your waist, and Mikkel's back in front of you, and snow in your teeth. The prints are filling up. You put your feet where his were. Behind you, far away, there's a man bellowing with laughter, on and on, into the night, "HA! HA! HA!", with quite a desperate look, no doubt, and it's the most comforting sound in the world.
+Left of the birch. Mikkel's going ahead. He's talking the whole time, to himself, to the slope, to you. "Good girl. Lie down. Nobody's going to wake you."
+And there he is.
+He isn't lying down. He's on his knees, on the far side of the tree, and he's digging. He's doing it with his bare hands.
+? He hasn't heard you. He's saying something, over and over again. It sounds like *I know that it was here.*
+* Get down on your knees next to him, and dig. [reputation+8, ha+2, thrill+5]
+    He doesn't ask. You dig. It's like glass. It's got a crust on it, and then it's soft, and then your fingers strike tin.
+* "Halvard!" He doesn't look round. "*Halvard!*" [leverage+8]
+    It takes a while. Then he does turn round, slowly, as you'd turn round for somebody else's name. "He's not here," he says. "He's *dead*."
+* Take his hands, and put them under your jumper. [thrill+10, ha+2]
+    They're like two fishes. You scream, and Mikkel screams, for company. He looks at you. It's as if he was coming up from a long way down.
+It's a biscuit tin. It's got rust on it, and a picture of a ship. He can't get it open. He can't bend his fingers any more.
+eirik: He put it here, he says. (It's coming out in lumps.) He couldn't go any further. He put it down here, and he said, the snow'll be gone in May, she'll find it. She never... I looked out of the window the whole evening. And I thought, it's still there. It'll still be there. (He looks up at you.) I'm not him. I'm not him. I'm Eirik. I only wrote the letters.
+? Mikkel's looking from one of you to the other. "Who's *Eirik*?" he says.
+* "Someone who's coming home with us." [reputation+8, ha+1]
+    You've got the rope round him already. He's looking at your hands, tying the knot.
+* "You wrote them? All of them?" [leverage+8, knows_wrote]
+    eirik: He couldn't write *dear*. (His teeth are chattering.) So I wrote *dear*. And then she answered.
+* "Truth, at twenty-one below. I'm impressed." [thrill+7]
+    eirik: It was this or the dare. (There's a corner of his mouth. It's blue.)
+!buzz
+~ raven
+< Is he alive
+< Is he alive
+< {name}
+-> b5_hut
+
+:: b5_hut @birch
+!bg baths
+!show eirik soft
+There's a hut by the fjord, and it's nearer than the house. Mikkel fetches wood. He's whistling. He's been twice round the birch on his own, "just to see". And you're sitting on the floor in front of the stove, with somebody's frozen hands between yours, and a biscuit tin on your knees.
+He's told you everything, by now. The bottle, and the first word. Sixty letters. The bridge, and the towel. He and Halvard, behind that tree, and a woman in the light, and an hour.
+? There's still that tin.
+* Open it. [thrill+7, leverage+5]
+    It gives with a shriek.
+* Let him open it. Hold it steady. [reputation+6, ha+1]
+    It takes him three goes. He won't give it to you.
+* "It isn't ours." [reputation+8, ha+1]
+    eirik: No. (He strokes the ship with his thumb.) But I'd like to know that it's still in one piece. He'd have wanted me to check the load.
+It's a bridge. It's as long as your hand, and it's made of matches. There must be a thousand. It's got railings, and little lamps, and in the middle, on the highest point, there's a bench, with room for two.
+He couldn't write *dear*.
+eirik: She's got to have it. (His voice has gone.) And then I'll go. When the road's open. I'll put it in front of her door, and I'll ring the bell, and then I'll be gone. {knows_wrote ? She needn't ever know who wrote what. | She can have him, just as he was.}
+? The lantern's still up there. You can see it through the little window. It hasn't moved.
+* "That's the birch again. You've just moved it a bit nearer the house." [leverage+7, reputation+5]
+    He's quiet. The fire's ticking. "You're a terrible woman," he says, with great respect.
+* "Stay here tonight. I'll talk to her." [thrill+6, ha+1, talk_first]
+    He looks at you. You've still got his hands. They've been warm for a long time.
+* "If you don't tell her, I will." [leverage+8, reputation-3]
+    You see it shut in his face, like a door. "Yes," he says. "You could do that."
+-> b6_start
+
+== 6 | Six Winters | cabin | sunniva intense, torvald calm
+
+:: b6_start @birch
+At six in the morning they're all still up. Torvald's lost his voice. He's sitting there with a scarf round his neck, and he's *whispering*, and Ragna's holding his hand and looking as if she'd got married yesterday.
+Sunniva's standing at the window with the lantern. She hasn't put it down. Tove's tried to take it out of her hand. It won't open.
+sunniva: Well? (She's looking past you.) Where is he?
+"In the hut," you say. "He's warm."
+? It's the first time that she's asked for somebody out loud. They've all got their cups in front of their faces, and nobody's drinking.
+* "He's got something for you. He can't bring it. He's got as far as the birch." [reputation+7, su+1] -> b6_six
+    You can see that word go into her, *birch*, like a needle into wool.
+* "He's not Halvard Lunde. I'll read you what he is." Untie the blue wool. [leverage+10, thrill+5] -> b6_foot
+    There are sixty letters in your hand. They're all looking at you. It's a wonderful feeling. It lasts for about a minute.
+* {if named_her} "You asked for a dare, Raven. In the night." [thrill+9, leverage+6] -> b6_six
+    Six heads turn round. She goes red, slowly, right up to that chestnut fringe. "I'd forgotten that I'd sent that," she says.
+* "He's leaving. As soon as the road's open. You'd better hurry up." [leverage+6, reputation+3] -> b6_six
+    sunniva: *Again?* It comes out so loud that a cup falls over.
+
+:: b6_six @birch
+You put the tin on the table in front of her. She takes off the lid. She looks into it for a very long time.
+sunniva: {named_her ? You called me by my name, in the night. It was the first time that anybody'd... (She stops.) There are nine hundred and twelve, she says at last. | There are nine hundred and twelve, she says at last.} (She hasn't touched it.) He wrote that he was counting something. He said that he'd tell me when I came. (Her finger is hovering over the little bench.) He wrote, no. *Somebody* wrote.
+"They were two," you say. "One of them built it. One of them wrote. They were standing behind that tree, both of them. For an hour."
+She gets up. She's got the lantern. She's got a dress on, you hadn't noticed that before, under the shawl, it's green, and it's six years out of fashion. The grey boots are standing by the stove, dripping.
+? It's two hundred metres. There's a yellow square on the snow, and a line. She's never crossed it again.
+* Open the door for her, and say nothing. [reputation+8, su+1]
+    The cold comes in like a dog. They all let it.
+* "I dare you," you say, very softly. [thrill+9]
+    sunniva: That's not allowed. (She's tying her laces.) They have to *want* to. (She stands up.) Stand aside, {name}.
+* Kneel down, and do up her boots. [reputation+7, su+2]
+    They're still warm from your feet. She puts her hand on your head for a moment, as if you were a banister.
+!bg snow
+!hide
+!heart
+You all stand in the doorway, six pairs of socks. You can see the lantern go down the path, quite steady. It comes to the line. It stops.
+Nobody's breathing. Torvald's whispering something, it might be a prayer, or a bet.
+Then, down there, by the fjord, a door opens. And somebody comes out who hasn't got a lantern. He's only got a kettle in his hand. {~He'd been making tea.|He seems to have forgotten that he was holding it.}
+The light goes on. It crosses the line. It goes faster. It's *running*.
+!heart off
+You don't see what happens at the birch. It's a very thick birch. But the lantern's standing in the snow next to it for a good hour, and when it finally comes back up the hill there are two people carrying it.
+mikkel: I'm filming, he whispers. (He looks at his phone. He looks at that light. And he puts it away, in his pocket.) No, I'm not.
+There's a bridge on the mantelpiece now, with a bench on it. The Third Thing's still in its box. She didn't burn it. She's only crossed out one word and written another one over it, in green.
+*Go out, as you are, to where the light stops. Wait there until* you *want to.*
+!end six_winters
+
+:: b6_foot @birch
+You read well. You've got a good voice for it. *It sings a third too low, please don't have it mended.* You read the bit with the snow on the harbour, and the one about the towel, and there's laughter, it's only a small one, it's Torvald's, without a voice. And then you tell them the rest. That he's called Eirik. That he's a neighbour. That he stood there for an hour with his hands in his pockets, and watched.
+You're really very good. {talk_first ? *I'll talk to her*, you'd told him, with his hands in yours. | You've got it all in writing.}
+? Sunniva's sitting quite still. She hasn't said a word. Somebody's standing in the doorway. He's got a biscuit tin under his arm.
+* "Well?" you say to him. "Truth or dare?" [thrill+6, leverage+4]
+    He looks at the letters in your hand. He looks at *her*. "You've told it quite right," says Eirik Sand.
+* Stop in the middle of a sentence. [reputation+4]
+    It's too late. It's hanging there in the room, *and then he went home*, and nobody can put it back in the box.
+* Hold the letters out to him. [reputation+3]
+    He doesn't take them. "They're not mine," he says. "I only wrote them."
+He puts the tin down on the bench, by the door. He's very careful with it. He looks at your boots, that are hers, and at the lantern, and at that woman, who's holding on to her sleeves. He'd had one sentence. He'd carried it for six winters. Now it's been read out, by somebody else, with the right pauses.
+He goes out, and shuts the door behind him, so that it won't get cold.
+!bg snow
+!hide
+By the time she's got to the window there's nobody there. There's a yellow square, and a line, and footprints. They go past the birch this time. They go on to the road.
+It's started to snow. It falls into each of them, one after another, quite gently, until there's only a row of small blue bowls, and then nothing.
+sunniva: You had them in your hand all night, she says. (She isn't even angry.) You were the only one who knew. You could have let him say it.
+The raven's still lying on the table. Nobody wants to play any more.
+!end footprints

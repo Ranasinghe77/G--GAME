@@ -1,0 +1,277 @@
+== 1 | The Drawer | cabin | torvald smile, sunniva calm
+
+:: c1_start
+The raven's lying in front of you, face up, and six people have put down their glasses.
+It's a very good raven. Somebody painted it by hand, a long time ago, one feather at a time. It's looking at you with its head on one side.
+torvald: The *lady*! Miss {name}! (He slaps the table so hard that the candles jump.) The bird's chosen the lady! Read it out, somebody, I've left my glasses on the ship.
+sunniva: *Whoever gets the raven must choose.* (She's holding the lid of the box to the lamp. She's got a low, dry voice, like paper.) *Truth, or dare. Whoever refuses the truth, and refuses the dare...*
+She turns the lid round. There's more on the inside, in small green letters.
+!clue green
+sunniva: *...shall have the Third Thing.*
+There's an envelope at the bottom of the box. It's sealed.
+Nobody says a word. You can hear the stove, and the wind, and a hundred kilometres of nothing. The road's been shut since four o'clock, on both sides. It's twenty-one below.
+? Six strangers, one stove, one bird. They're all leaning forward a little.
+* "Truth." [reputation+5, truth1]
+    There's a rustle of delight. It's Saturday night, and there's no television.
+* "Dare." [thrill+7, dare1]
+    mikkel: *Yes!* (He's got his fist in the air. He's very good-looking, and he's been waiting for someone to notice for an hour.) I like her! I like her best!
+* "What's the Third Thing?" [leverage+5]
+    sunniva: It doesn't say. (She's looking at the envelope as though it was something that might wake up.) It says that nobody knows until somebody does it.
+    torvald: Then nobody's going to be such an ass! Truth or dare, young lady!
+    "Dare," you say. It just comes out.
+    !set dare1
+* Turn the raven round, so that it's looking at somebody else. [thrill+4, leverage+4, turned]
+    ragna: Oh, very good. (She doesn't look up from her patience. She's fifty carats of diamonds in a woollen blanket.) It's still yours, my dear.
+    "Dare, then," you say. "Before it moults."
+    !set dare1
+{if truth1}
+-> c1_truth
+{else}
+-> c1_dare
+{/if}
+
+:: c1_truth
+They need some time to agree on a question. It's the shy one with the long fair hair who asks it in the end, the one who's sitting right at the back, with his rucksack between his feet.
+!show halvard calm
+halvard: What's the silliest thing that you've ever done, to be looked at? (He's gone red up to his ears.) And did he? Look?
+? It's got very warm by the stove.
+* Tell them. All of it, including the fountain. [reputation+6, exposure+6, thrill+5, ha+1]
+    By the end Torvald's crying into his napkin, and the shy one hasn't taken his eyes off you once. "He was an idiot," he says, "if he didn't."
+* "I came here. With no return ticket, in *January*." [thrill+6]
+    tove: That's not silly, that's insane. (She's got a purple crop, and a briefcase on her knees, and she's on holiday.) Cheers.
+* "Ask me again when they've gone to bed." [thrill+8, leverage+3, ha+1]
+    There's a howl. He looks down at his rucksack, as if it might help him.
+* Tell them half. Stop at the best bit. [leverage+6]
+    You put your finger to your lips, and take a sip of your aquavit. "That's *cheating*!" bellows Torvald. "Is that allowed? It's *brilliant*!"
+-> c1_book
+
+:: c1_dare
+!show mikkel smirk
+They put their heads together. There's whispering, there's a squeal. Then they point at the window. There's ice on it as thick as a thumb, right up to the top, with ferns in it.
+mikkel: You've got to look out. (He grins.) Only you mustn't use your hands.
+? You've got a mouth, then. And six people watching.
+* Kiss it. Take your time. [thrill+9, exposure+5, glass_kiss]
+    It burns, first with cold, then with something else. You breathe, and you kiss, and you breathe. The room's gone quiet behind you. When you step back there's a hole in the ice, just the shape of your lips, and the night's looking in through it.
+* Breathe on it, with your eyes on the shy one. [thrill+8, ha+1, glass_kiss]
+    He's sitting right at the back, with long fair hair and a rucksack between his feet. The hole gets bigger and bigger. So do his eyes.
+* Borrow Torvald's cigar. [leverage+6, thrill+3]
+    torvald: Oh, she's *practical*! I'd have made you a captain! (There's a hiss, and a hole as round as a coin.)
+You put your eye to it. There's snow, as blue as milk. There's the end of the light from the window, like a line drawn with a ruler. And past that line, two hundred metres away, one single birch tree.
+-> c1_book
+
+:: c1_book
+You all signed in this afternoon, one after another, stamping the snow off. There wasn't anybody here to meet you. There was only a book, a fire already lit, and a note. *Back when the road is. The key to the drawer is in the butter. Please wipe your feet.*
+You were first. Afterwards you sat on the stairs, and watched them come in, it's better than the theatre.
+!show halvard calm
+? You try to remember. There's something that you've been thinking about since then.
+* The shy one, how he signed. [leverage+7, saw_label]
+    !clue label
+    He'd taken the pen. He'd stopped. And then he'd bent down, and looked at the label on his own rucksack, and written very carefully, *Halvard Lunde. Bridge builder.*
+* The boots in the hall. [leverage+7, saw_boots]
+    !clue boots
+    You'd counted them, because yours are the smallest. There are seven of you. There are eight pairs. The last ones are standing by themselves behind the door, grey and stiff, and there's a sprig of heather in the left one.
+* The stairs. [leverage+7, saw_stair]
+    !clue stair
+    It's the seventh one, it screams like a pig. You'd jumped, and Torvald had jumped, and Mikkel had said a word. Only the quiet woman with the chestnut fringe had stepped over it, with her suitcase, without looking down. She'd just been telling you that she'd never been this far north.
+Then your phone hums on the table.
+There's been no signal since the tunnel. The mast's down, there's only the lodge's own wifi, and that stops at the woodpile. You turn it over.
+!buzz
+~ raven
+< Good choice, {name}.
+< Now watch the others. One of them has told a lie already
+You look up. All six of them have got a phone in their hand.
+? It can only have come from this room.
+* > Which one are you? [leverage+4]
+    < The one with feathers.
+* > Is it you who lied? [leverage+5, asked_raven]
+    < Yes
+    < But I didn't mean me
+* Put your own on the table, and watch their thumbs. [leverage+6]
+    Mikkel's looking at himself. Tove's got a chess problem. The shy one's holding his upside down. And the woman with the fringe lays hers away, quite quietly, and takes up her mending.
+{~The stove cracks like a shot.|A log falls over in the stove.} Everybody laughs, a little too long.
+torvald: *Next!* (He's shuffling. He's got hands like shovels.) Who's afraid of a bird?
+-> c2_start
+
+== 2 | Round Two | cabin | mikkel smirk, tove calm
+
+:: c2_start
+There's a rhythm to it. The cards go round. There are fish, there are foxes, there's a moon with a toothache, and then the raven. Whoever's got it goes a bit pale. The others go a bit pink.
+{glass_kiss ? The hole that you kissed into the window's freezing over again. Somebody's drawn a moustache on it. | There's a moon in the round hole in the window, looking in.}
+First it's Tove.
+tove: Truth. (She hasn't let go of the briefcase.) I don't do dares when I'm working. (There's a pause.) On *holiday*.
+ragna: What's in the briefcase, my dear?
+tove: Paper. (She takes a very long drink.) It's for somebody. I'm waiting for a good moment. (She looks at Torvald, and Torvald gives her a delighted wave, with his cigar.) He's just told me the story about the whale. I can't do it *now*.
+? You don't get the feeling that anybody else has noticed.
+* Fill her glass. [reputation+5, to+1]
+    tove: You're kind. (She says it as though you'd stepped on her foot.) Don't be so *kind*, all of you.
+* "Is it a love letter?" [thrill+4, to+1]
+    tove: It's the opposite of a love letter. (She sighs.) It's got a stamp on it.
+* Whisper: "You're a policewoman." [leverage+7, to_knows]
+    tove: Warmer. (Her lips aren't moving.) People are *pleased* to see the police.
+And then it's Mikkel's turn, and he's already standing on the bench.
+-> c2_mikkel
+
+:: c2_mikkel
+!show mikkel smile
+mikkel: *Dare!* What else? (He's pulled his jumper off. He's got a T-shirt on underneath with his own name on it.) I've never refused one. Ask anybody. Ask four hundred thousand people!
+? They all look at you. You had the bird first, so you're the judge.
+* "Swap jumpers. Everybody. With whoever's on your left." [thrill+8, reputation+4, swapped]
+    It's chaos. For one minute there are only arms. When it's over Torvald's sitting there in something lilac, with a reindeer on it, Ragna's diamonds are glittering on a fisherman's jersey, and you're wearing the shy one's. It's still warm. It smells of tar, and snow, and it comes down to your knees.
+    halvard: It suits you better. (He's got yours. He's trying to get his wrists into it.)
+* "Ski down the roof." [thrill+7, dared_ski]
+    There's a cheer. He's laughing along, and then he isn't.
+    mikkel: In the *dark*? (He's still got his smile on, but he's forgotten why.) My... I'd have to do the wax. It's the wrong wax.
+* "Tell us something that you're no good at." [reputation+6, mi+1]
+    mikkel: That's a truth, that's not a... (He gets down from the bench. He thinks about it. He thinks for much too long.) Being on my own, he says then. I'm really rubbish at that.
+{if dared_ski}
+!clue wax
+You'd seen them in the hall, the famous skis, leaning next to the boots. There'd been dust on the bindings.
+{else}
+You'd seen his skis in the hall, the famous ones. You'd written your name on them with a finger, in the dust.
+!clue wax
+{/if}
+torvald: And you there! Bridge builder! (He's caught sight of the shy one, trying to be a coat stand.) What's *your* worst fear? Don't wait for the bird, we're all friends!
+halvard: He's afraid of bridges. (It's come out before he's thought.) I am. I mean. *I'm* afraid of bridges.
+!clue slip
+There's a tiny gap. Then Torvald roars. "A bridge builder! Who's *afraid* of...!" And everybody laughs, and it's gone.
+Only one of them isn't laughing. The woman with the fringe has pricked herself with her needle, and she's looking at the blood as if it belonged to somebody else.
+-> c2_halvard
+
+:: c2_halvard
+!show halvard worried, sunniva intense
+And then the raven's lying in front of *him*.
+He looks at it for a long time.
+halvard: Truth.
+sunniva: I've got one. (It's the first time that she's asked for anything. Her voice is very friendly.) I only know bridges from postcards. But I once knew somebody who used to write letters. He was very good at it. (She threads her needle.) Do you write, Halvard Lunde?
+? He's opened his mouth. He's got his hand on his rucksack. You're the only one who's sitting close enough to see that it's shaking.
+* Spill your drink over the table. [reputation+4, ha+2, rescued]
+    It's a lot of drink. There's a great to-do with napkins. When it's all dry he's got his face back, and he looks at you, as people look at somebody who's pulled them out of the water by the hair.
+    halvard: Now and then, he says. (And then, quite softly.) Not well.
+* Watch her, and not him. [leverage+8, watched_su]
+    She's not blinking. She's stopped breathing. She's sitting there with a sock in her hand, and she wants that answer more than anybody's ever wanted anything from a bridge builder.
+    halvard: Sixty, he says. (He's staring at the raven.) I wrote sixty letters. To one person.
+    The needle goes through the sock, very slowly, and out on the other side.
+* Watch his hand, on the rucksack. [leverage+8, saw_wool]
+    !clue wool
+    It's come open a bit. There's a bundle in there, thick, white, tied up with blue wool. And you've seen that wool. It's lying on the table. It's what the cards were tied up with.
+    halvard: No, he says. (It's the worst lie that you've ever heard.) Never.
+* "That's two questions," you say. "It's *his* bird." [leverage+5, ha+1, rescued]
+    sunniva: So it is. (She smiles at you. It doesn't go all the way up.) You're quite right. I'll wait.
+halvard: And you? he asks. He's looking at the sock. Did he ever come and see you? The one with the letters?
+sunniva: It isn't my turn, says Sunniva.
+!buzz
+~ raven
+< That was the one
+< Did you see his ears
+-> c2_ragna
+
+:: c2_ragna
+!show ragna calm, torvald smile
+Ragna's got the raven too, by the time it's half past eleven. She lays it next to the queen of foxes, as if that was where it went.
+ragna: Dare. (She holds her hand out to you.) Help me up. I'm going to do my own one, I've been married for nineteen years, I don't need any help with it.
+She goes to the window, with all those diamonds, and she puts her ring to the pane, where it's clear, and draws a heart. It's quite large. She does it slowly, so that he can see it.
+Nothing. There isn't a scratch.
+!clue glass
+torvald: Bravo! (He's clapping. He hasn't noticed anything. He's the only one who hasn't.) That's my girl! That ring cost more than a *tug*!
+? She's still standing there, with her back to all of you. Her shoulders are very straight.
+* Stand next to her. Say something about the moon. [reputation+7, ra+2]
+    ragna: It paid for eleven crews. (It's barely a breath on the glass.) In September. He thinks I didn't open the post.
+* Breathe on the pane, and draw the heart again, with your finger. [thrill+5, reputation+6, ra+2]
+    Now you can see it. She looks at it until it's gone. "Thank you," she says. "That's the first one that's cost nothing."
+* Say nothing, and catch Tove's eye. [leverage+6, to+1]
+    Tove's seen it as well. She's got her hand on the lock of her briefcase, and she looks as if it had bitten her.
+And the clock strikes, and somebody puts another log on, and the wind's got up. It's a very comfortable room. {~You're beginning to feel as if you were sitting in a clock.|There's a lie in every armchair.}
+-> c3_start
+
+== 3 | The Envelope | cabin | mikkel worried, halvard worried
+
+:: c3_start
+!sound door
+At midnight the light goes out.
+It isn't dramatic. It goes brown, and then it's gone, and Torvald says, "Hands off my wife!", and nobody laughs. There's still the stove, and four candles. The temperature's got a sound now, it ticks in the logs.
+? You've all moved closer together. There's one blanket for every two people.
+* Share with the shy one. [thrill+7, ha+2]
+    He holds up his side of it, like a gentleman with a door. He's as warm as a loaf. He's got the rucksack on his knees, underneath, and he moves it, so that it isn't between you.
+* Share with Mikkel. [thrill+5, mi+2]
+    He's trembling. He's got his arm along the back of the sofa, in the way that he does in the films, and he's trembling from top to toe. "It's only the cold," he says. You put his hand under your arm, and he leaves it there.
+* Share with the quiet woman. [leverage+5, su+2]
+    She tucks it round your feet, without being asked, very tight, the way that you'd do it for somebody who's got a long night ahead. She's got ink on her finger. It's green.
+* Stay where you are, with the cards. [leverage+4, reputation+2]
+    You're shuffling. They run through your hands like something that knows the way.
+!buzz
+~ raven
+< Somebody will have to open it tonight
+< Nobody ever does. They always say yes to one or the other
+< Isn't that sad
+? The others are watching the fire. You type under the blanket.
+* > What happens if I do? [leverage+5, asked_third]
+    < Then you'll know something that I've wanted to know for six winters
+* > You've read it. [leverage+6]
+    < Oh yes
+* > You sound lonely, for a bird. [reputation+5, su+1]
+    There are dots. They stop. They start again.
+    < I'm a very old card
+-> c3_gram
+
+:: c3_gram
+!show torvald smile, mikkel smile
+There's a gramophone, under a cloth. You wind it up with a handle. It doesn't need any electricity, says Torvald, it only needs *character*. There's one record. It's a tango, and somebody's sat on it.
+The raven's come to you again. {dare1 ? "She's a dare," says Mikkel. "I can tell. She's a dare all the way through." | "She's had a truth," says Mikkel. "Now she's got to *do* something."}
+ragna: On the table. (She hasn't looked up.) Until it runs down. I'd do it myself, but I'd only be showing off.
+? It's quite a stout table. Five candles, six glasses, seven people, and a needle that's just finding its groove.
+* Take off your shoes, and climb up. [thrill+9, exposure+7]
+    You dance between the glasses, barefoot, and you don't knock over a single one. It's dark up to your knees, and gold from there on. {name}, says somebody, down there, only the name, the way that you'd say *careful*. You can't see who it was.
+* Climb up, and hold out your hand to the shy one. [thrill+8, ha+2]
+    He's never been on a table before. He holds you as if you were both on a ledge. By the third turn he's got his eyes shut, and he's got it, he's *got* it, and then you go round the corner with the scratch in it.
+* Climb up, and stand quite still. Let *them* look away first. [thrill+7, leverage+7]
+    The tango goes round you like water round a post. Torvald's the first, then Mikkel. The woman with the fringe doesn't. She's looking at your dress. She's looking at it as if she'd once had one herself.
+It gets slower and slower, and lower, and there's a last long groan, like a ship. You're standing there with your hair in your face, and you can hear your heart. {~The wind's applauding.|Somebody hands you up a glass.}
+-> c3_loft
+
+:: c3_loft
+!bg attic
+!hide
+Somebody's got to fetch wood from the loft. The bird says that it's you, and *one other*. It's the shy one. {ha>=2 ? He's on his feet before the card's been turned over. | He goes ahead with the candle.}
+!show halvard soft
+It's a low room, under the roof. There's a trunk, there's a stack of birch logs, and a window as big as a book. He puts his candle on the sill. You're both bent double.
+{if saw_stair}
+On the way up he'd trodden on the seventh stair, and so had you. It had screamed twice.
+{/if}
+There's a card table folded up behind the trunk. There's an inkwell on it, dried out. It's green. And under the window there's a woollen basket, blue, blue, blue.
+halvard: Somebody's been sitting here. (He's touched the wool, with one finger, and taken it away again.) Somebody sat here, and looked out.
+You look out. There's the light from the stove, on the snow. There's the birch.
+? He's quite close to you. He's looking at that tree as if it owed him money.
+* "Who's Halvard Lunde?" [leverage+8, ha+1, asked_who]
+    The candle flickers. "He was the best man I ever knew," he says. Then he hears it. *Was.* He picks up far too much wood.
+* "What's in the rucksack?" [leverage+6]
+    halvard: Sixty letters. (He seems surprised himself that it's so easy.) And one that was never sent. I was going to hand them over at the door. And then somebody asked me my name.
+    !set asked_who
+* Take the wood shavings out of his hair. [thrill+8, ha+2]
+    There are a good many of them. It goes on for some time. He's shut his eyes. "I'm not..." he says, "I'm not who..." And then Torvald bellows up the stairs that they're *freezing to death* down there.
+* "You're afraid of her. The one with the needle." [leverage+7, su_noticed]
+    halvard: Not of her. (He shakes his head.) She asks things as though she already knew the answer. I know somebody who used to write like that.
+-> c3_bird
+
+:: c3_bird
+!bg cabin
+!show halvard shocked, sunniva intense
+You've hardly put down the wood. The cards go round one last time, and it's as if they'd all known it. The raven slides across the table. It turns round once. It stops exactly between the two of you, between his hand and yours.
+torvald: *Whose* is that? (He's leaning over it with a candle.) Is that hers? Is that his? It's looking at both of them!
+sunniva: Then I'll ask, and whoever wants to can answer. (She's laid down her mending. She's folded her hands on top of it. They're quite steady, and as white as paper.) *Truth.* A man said that he'd come. It was January. She'd walked out to meet him, to where the light stops, without a coat, because she'd wanted him to see the dress. She stood there for four hours. (There isn't a sound.) Did he come?
+!heart
+Nobody understands the question. They're all looking at each other, they're half smiling. Only he isn't. He's gone as grey as those boots.
+halvard: I can't, he says. I can't answer that.
+sunniva: Then the dare. (She doesn't let go of him.) *Say his name.* Say your name, out loud, and swear to it.
+He looks at the raven. He looks at the door.
+halvard: No.
+That's twice. {turned ? You'd thought it was funny, two hours ago, to turn the bird round. | It's got very quiet.} She reaches down into the box, and takes out the envelope, and lays it between you, and breaks the seal with her thumb.
+It's one single line. It's in green.
+!sound paper
+*Go out, as you are, to where the light stops. Wait there until somebody comes to fetch you. They may not be asked. They may not be sent. They have to want to.*
+?20 It's twenty-one below. She's looking at him. He's getting up, and he's holding on to the table. The raven's lying there between the two of you.
+* Put your hand on the card. "It was mine." And go. -> s4_start
+    You've said it before you've thought about it. There's a cry, it's Ragna. You're already in the hall, in your dress. The cold comes under the door like water.
+* Let him go. And then watch what *they* do. -> b4_start
+    You take your hand away. He nods to you, as if you'd done him a kindness. He lays his rucksack on your lap. "Mind that," he says.
+* Take the whole pack, and hold it against your chest. "No. *Nobody's* going out." -> d4_start
+    "It's my deal," you say. You've no idea where you got that voice from. Even the raven looks impressed.
