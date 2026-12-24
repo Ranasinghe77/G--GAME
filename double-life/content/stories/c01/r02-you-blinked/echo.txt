@@ -1,0 +1,71 @@
+:: hook
+"Nobody can stand still for four hours," says the woman with the pins between her lips.
+
+You're four floors up, among arms and legs. It's three nights before Christmas. Down on the street they've pasted brown paper over the big corner window, and people are already queueing in front of it, in the snow, to see what's behind.
+
+There's a green dress hanging in the light. It hasn't been worn since the man who made it died.
+
+"What's the bet?" you ask.
+
+She takes you by the hips, with both hands, and turns you a little to the left.
+
+"You don't move," says Efua Rennie. "You don't smile. And whatever you see in there, hen, you don't let on."
+
+? She's looking at your eyes, as if she wanted to know whether they work.
+* "Four hours? Make it five." [thrill+5]
+    She nearly swallows a pin. "Four," she says. "I'm not a monster."
+* "What am I going to see?" [leverage+5]
+    She has turned round, and is looking for something in a drawer full of hands. "Snow," she says.
+* Step into the dress. [thrill+4, exposure+3]
+    It closes as if it had been waiting. It smells of camphor. Down in the street somebody has begun to count.
+
+:: echo_ruaridh {if end=glass or end=frost or end=window or end=still}
+~ ruaridh
+< I was passing a window tonight and there was a woman in it who looked like you. She wasn't you. I counted
+* > What did you count? [thrill+5]
+    < Breaths. She took one every nine seconds. You're at eleven
+    < She was wearing your coat though
+* > Whose window was it? [leverage+6]
+    < An empty shop. There is a lease in the door and it's in your name
+    < I took it down. I hope that was right
+* > Are you standing in the snow again? [reputation+5]
+    < Only a little
+
+:: echo_lorcan {if end=statue or end=tiara or end=dust or end=keys}
+~ lorcan
+< theres somebody been standing across from your door since noon
+< i know standing. thats not waiting thats WORK
+* > What does he look like? [leverage+6]
+    < grey coat. he shifts to the left foot every four minutes. hes had training
+    < i put a pound in his pocket. he never noticed
+* > Stand opposite him. See who gives up first. [thrill+6]
+    < i am
+    < hes sweating
+* > Leave by the back, Lorcan. [reputation+4]
+    < right so. i left him my hat
+
+:: echo_efua {if end=window or end=keys or end=still or end=frost}
+~ efua
+< hen im doing a new window. somebody sent me a photo to work from. its a room. its got your green dress over the chair
+* > Who sent it? [leverage+6]
+    < no name. he paid in advance. he wants it EXACT
+    < hes even sent the letter thats to lie on the table
+* > Build it. Leave one thing out. [thrill+6]
+    < i know. the woman
+    < ill put agnes at the window with her back to the street and we see who comes to look
+* > Read me the letter. [reputation+3, leverage+3]
+    < its empty hen
+    < its only got todays date on it
+
+:: echo_catriona {if end=dust or end=tiara or end=glass or end=statue}
+~ catriona
+< Hello, wax
+< I've been offered something of yours. I thought I'd ask what it's worth to you
+* > What is it? [leverage+6]
+    < A key. It's got a little tag on it and the tag says HERS
+    < I'd say a third
+* > You still drink for two? [thrill+6]
+    < Only on cold nights
+    < I could bring it round. I'd like to see your face. I never could tell with your face
+* > Sell it back to whoever offered it. For double. [reputation+4, leverage+3]
+    < Oh I LIKE that

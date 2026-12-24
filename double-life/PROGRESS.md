@@ -2,9 +2,14 @@
 
 Written by `tools/finish.sh` after every story. A new session can resume from here.
 
-- Finished stories: **40** (goal 1,000, then 2,000)
-- Words in finished stories: **626,404** (counted by `tools/validate.ts`, player-visible text only)
+- Finished stories: **41** (goal 1,000, then 2,000)
+- Words in finished stories: **644,029** (counted by `tools/validate.ts`, player-visible text only)
 - Shortest story: 12,098 words. Longest: 20,896 words.
+
+## Newest instructions of the player (24 December)
+
+- The first round was far too mild. From round 2 on every chapter puts her on display and it costs her something: rules in chapters 4 and 5 of the guide, checked by the validator. Hard limits unchanged. Round 1 gets sharpened later.
+- All drawn art is deleted, none is ever made again. Only existing 3D, cartoon or anime pictures from the internet may be used, never photographs (`DECISIONS.md`, 12). Stories come first.
 
 ## How to resume
 
@@ -17,7 +22,7 @@ Written by `tools/finish.sh` after every story. A new session can resume from he
 
 | # | Category | Theme | Stories | Words | Rounds done |
 |---|---|---|---|---|---|
-| 1 | Open curtains | exhibitionism | 1 | 16,784 | 01 |
+| 1 | Open curtains | exhibitionism | 2 | 34,409 | 01 02 |
 | 2 | Hotel balconies | exhibitionism | 1 | 13,628 | 01 |
 | 3 | Rooftop nights | exhibitionism | 1 | 13,810 | 01 |
 | 4 | Daring dresses | exhibitionism | 1 | 16,300 | 01 |
