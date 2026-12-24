@@ -145,7 +145,7 @@ A block that is shown only under a condition.
 - `[...]` after a reply: meters `thrill exposure reputation leverage` with +n or -n (3 to 12), numbers of your own (`trust+1`), flags (`saw_key`), words (`plan=roof`). Meters run from 0 to 100. Test them where it matters: `{if exposure>=60}`.
 - Every path of a scene ends with `-> label` or `!end id`. A reply without `->` falls through to the text below the choice.
 - At least 3 replies must be visible at any time, so give a choice with one `{if}` reply three others.
-- Commands: `!bg place`, `!show anton calm, mirela cold`, `!hide`, `!clue id`, `!missed anton`, `!call anton` ... `!hangup`, `!buzz`, `!heart`, `!heart off`, `!pause 2`, `!set flag, n+1`, `!sound name`.
+- Commands: `!bg place`, `!show anton calm, mirela cold` (`!show me soft` puts the heroine herself on stage), `!hide`, `!clue id`, `!missed anton`, `!call anton` ... `!hangup`, `!buzz`, `!heart`, `!heart off`, `!pause 2`, `!set flag, n+1`, `!sound name`.
 - Sounds: ring door glass camera rain steps lock lift crowd thunder engine splash applause click knock paper train chip.
 - Expressions: calm smile smirk cold angry worried shocked soft sad intense. Set them whenever the mood changes, the picture follows.
 - Outfits: evening cocktail suit open leather coat knit uniform stage street.

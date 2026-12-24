@@ -99,13 +99,13 @@ async function bitmap(url: string): Promise<ImageBitmap> {
 const canvas = (w: number, h: number) => { const c = document.createElement('canvas'); c.width = w; c.height = h; return c; };
 const heads = cache<ImageBitmap>(6), dressed = cache<HTMLCanvasElement>(8), figures = cache<HTMLCanvasElement>(10), thumbs = cache<HTMLCanvasElement>(80);
 
-async function dress(l: Look, tone: string): Promise<HTMLCanvasElement> {
+async function dress(l: Look, tone: string, size: number): Promise<HTMLCanvasElement> {
   const [main, mask] = await Promise.all([bitmap(`art/b/${l.body}.webp`), bitmap(`art/b/${l.body}m.webp`)]);
-  const w = meta.w, h = meta.h - meta.top, c = canvas(w, h), g = c.getContext('2d', { willReadFrequently: true })!, half = main.height - h;
+  const W = meta.w, H = meta.h - meta.top, w = Math.round(W * size), h = Math.round(H * size), c = canvas(w, h), g = c.getContext('2d', { willReadFrequently: true })!, half = main.height - H, tall = half * 2 * size;
   g.imageSmoothingQuality = 'high';
-  g.drawImage(mask, 0, 0, w, half * 2); const M = g.getImageData(0, 0, w, h).data;
-  g.clearRect(0, 0, w, h); g.drawImage(main, 0, h, w / 2, half, 0, 0, w, half * 2); const R = g.getImageData(0, 0, w, h).data;
-  g.clearRect(0, 0, w, h); g.drawImage(main, 0, 0, w, h, 0, 0, w, h); const I = g.getImageData(0, 0, w, h), D = I.data;
+  g.drawImage(mask, 0, 0, w, tall); const M = g.getImageData(0, 0, w, h).data;
+  g.clearRect(0, 0, w, h); g.drawImage(main, 0, H, W / 2, half, 0, 0, w, tall); const R = g.getImageData(0, 0, w, h).data;
+  g.clearRect(0, 0, w, h); g.drawImage(main, 0, 0, W, H, 0, 0, w, h); const I = g.getImageData(0, 0, w, h), D = I.data;
   main.close(); mask.close();
   const S = SKIN[tone] ?? SKIN.olive, A = cloth(l.c1), B = cloth(l.c2);
   for (let i = 0; i < D.length; i += 4) {
@@ -121,27 +121,32 @@ async function dress(l: Look, tone: string): Promise<HTMLCanvasElement> {
   return c;
 }
 
+async function person(l: Look, mood: string, masked: boolean, size: number, body: (f: Face) => Promise<HTMLCanvasElement>): Promise<HTMLCanvasElement> {
+  const f = meta.people[l.id];
+  if (!f) throw new Error(`no picture of ${l.id}`);
+  const [torso, head] = await Promise.all([body(f), heads(l.id, () => bitmap(`art/p/${l.id}.webp`))]);
+  const w = Math.round(meta.w * size), h = Math.round(meta.h * size), c = canvas(w, h), g = c.getContext('2d')!, tmp = canvas(meta.w, meta.h), q = tmp.getContext('2d')!;
+  g.imageSmoothingQuality = 'high';
+  const put = (k: string, replace: boolean) => { const r = f.c[k]; if (!r) return; if (replace) q.clearRect(r[4], r[5], r[2], r[3]); q.drawImage(head, r[0], r[1], r[2], r[3], r[4], r[5], r[2], r[3]); };
+  put('calm', false); if (mood !== 'calm') put(mood, true); if (masked) put('mask', false);
+  g.drawImage(torso, 0, Math.round(meta.top * size)); g.drawImage(tmp, 0, 0, w, h); // the head is put together in full size: no seams
+  return c;
+}
 /** the whole person, 720 x 900 */
 export function figure(l: Look, mood: string, masked: boolean): Promise<HTMLCanvasElement> {
-  return figures(`${l.id}|${l.body}|${l.c1}|${l.c2}|${mood}|${masked}`, async () => {
-    const f = meta.people[l.id];
-    if (!f) throw new Error(`no picture of ${l.id}`);
-    const [body, head] = await Promise.all([
-      dressed(`${l.body}|${l.c1}|${l.c2}|${f.s}`, () => dress(l, f.s)),
-      heads(l.id, () => bitmap(`art/p/${l.id}.webp`)),
-    ]);
-    const c = canvas(meta.w, meta.h), g = c.getContext('2d')!;
-    const tmp = canvas(meta.w, meta.h), q = tmp.getContext('2d')!;
-    const put = (k: string, replace: boolean) => { const r = f.c[k]; if (!r) return; if (replace) q.clearRect(r[4], r[5], r[2], r[3]); q.drawImage(head, r[0], r[1], r[2], r[3], r[4], r[5], r[2], r[3]); };
-    put('calm', false); if (mood !== 'calm') put(mood, true); if (masked) put('mask', false);
-    g.drawImage(body, 0, meta.top); g.drawImage(tmp, 0, 0);
-    return c;
-  });
+  return figures(`${l.id}|${l.body}|${l.c1}|${l.c2}|${mood}|${masked}`, () => person(l, mood, masked, 1, f => dressed(`${l.body}|${l.c1}|${l.c2}|${f.s}`, () => dress(l, f.s, 1))));
 }
-export function smallFigure(l: Look, mood: string, masked: boolean): Promise<HTMLCanvasElement> {
-  return thumbs(`${l.id}|${l.body}|${l.c1}|${mood}|${masked}`, async () => {
-    const big = await figure(l, mood, masked), c = canvas(200, 250), g = c.getContext('2d')!;
-    g.imageSmoothingQuality = 'high'; g.drawImage(big, 0, 0, 200, 250); return c;
+// covers are put together small from the start, and one after the other, so that a list of them never blocks a finger
+export const SMALL: [number, number] = [216, 270];
+let line: Promise<unknown> = Promise.resolve();
+export function smallFigure(l: Look, mood: string, masked: boolean, wanted: () => boolean = () => true): Promise<HTMLCanvasElement> {
+  return thumbs(`${l.id}|${l.body}|${l.c1}|${l.c2}|${mood}|${masked}`, () => {
+    const next = line.then(() => new Promise(r => setTimeout(r, 0))).then(() => {
+      if (!wanted()) throw new Error('scrolled away');
+      return person(l, mood, masked, SMALL[0] / meta.w, f => dress(l, f.s, SMALL[0] / meta.w));
+    });
+    line = next.catch(() => undefined);
+    return next;
   });
 }
 

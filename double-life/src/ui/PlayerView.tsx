@@ -110,7 +110,7 @@ export function PlayerView({ s, onExit, onAgain }: { s: Session; onExit: () => v
     return () => document.removeEventListener('goback', back);
   }, [over]);
 
-  const cast: Actor[] = v.show.map(([key, mood]) => ({ key, mood, art: v.contacts[key]?.art ?? '-', outfit: v.contacts[key]?.outfit ?? 'evening' })).filter(a => hasFace(a.art));
+  const cast: Actor[] = v.show.map(([key, mood]) => key === 'me' ? { key, mood, art: data.settings.look, outfit: 'cocktail' } : { key, mood, art: v.contacts[key]?.art ?? '-', outfit: v.contacts[key]?.outfit ?? 'evening' }).filter(a => hasFace(a.art));
   const actors = cast.length ? cast : [{ key: 'me', mood: v.heart ? 'intense' : 'calm', art: data.settings.look, outfit: 'cocktail' }];
   const last = v.log[v.log.length - 1];
   const speaker = s.caller || (last && (last.k === 'say' || last.k === 'in') && last.who !== 'me' && cast.some(a => a.key === last.who) ? last.who ?? '' : '');

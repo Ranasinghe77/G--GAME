@@ -113,6 +113,13 @@ export function forward(c: CampaignState, w: World): CampaignState {
   return c;
 }
 
+/** between two stories every meter drifts back towards its middle: factor, plus */
+const COOL: Record<MeterId, [number, number]> = { thrill: [0.75, 8], exposure: [0.7, 4], reputation: [0.65, 18], leverage: [0.7, 7] };
+const AFTER: Record<string, Partial<Record<MeterId, number>>> = {
+  ruin: { reputation: -30, leverage: -18, exposure: 18 }, escape: { reputation: -10, exposure: 6 }, triumph: { reputation: 8, leverage: 4 }, power: { leverage: 10, reputation: -4 },
+  freedom: { exposure: -8, thrill: 4 }, romance: { thrill: 6, reputation: 3 }, bittersweet: { reputation: 3 }, mystery: { leverage: 5, exposure: 5 },
+};
+
 const keepMeters = (c: CampaignState, v: Record<string, Value>) => { for (const m of METERS) c.meters[m] = Math.round(Number(v[m] ?? c.meters[m])); };
 
 /** The values a part starts with. */
@@ -142,9 +149,8 @@ export function settle(c: CampaignState, v: Record<string, Value>, w: World) {
     if (c.past.length > KEEP) c.past.splice(0, c.past.length - KEEP);
     c.seen[p.id] = (c.seen[p.id] ?? 0) + 1;
     c.lives++;
-    // the night cools down a little between two stories
-    c.meters.thrill = Math.round(c.meters.thrill * 0.8 + 6);
-    c.meters.exposure = Math.round(c.meters.exposure * 0.8);
+    // the night cools down a little between two stories, and how the last one ended follows her into the next
+    for (const m of METERS) c.meters[m] = Math.max(0, Math.min(100, Math.round(c.meters[m] * COOL[m][0] + COOL[m][1] + (AFTER[kind]?.[m] ?? 0))));
   }
 }
 

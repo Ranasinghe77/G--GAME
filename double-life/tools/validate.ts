@@ -387,11 +387,11 @@ function bots(story: Story, rep: Report, err: (m: string) => void, where: Map<st
         }
         if ('t' in b) {
           words += countWords(b.t);
-          if (/[{}]|undefined|NaN/.test(b.t) || !b.t) { err(`${where.get(run.s.nd)}  broken or empty text on screen: "${b.t.slice(0, 80)}"`); return; }
+          if (/[{}]|undefined|NaN|\s\|\s/.test(b.t) || !b.t) { err(`${where.get(run.s.nd)}  broken or empty text on screen: "${b.t.slice(0, 80)}"`); return; }
         }
         if (b.k === 'choice') {
           q++;
-          const raw = [b.prompt ?? '', ...b.opts.map(o => o.t)].find((x, i) => /[{}]|undefined|NaN/.test(x) || (i > 0 && !x.trim()));
+          const raw = [b.prompt ?? '', ...b.opts.map(o => o.t)].find((x, i) => /[{}]|undefined|NaN|\s\|\s/.test(x) || (i > 0 && !x.trim()));
           if (raw !== undefined) { err(`${where.get(run.s.nd)}  broken or empty text on a button or question: "${raw.slice(0, 80)}"`); return; }
           if (b.opts.length < 3) { err(`${where.get(run.s.nd)}  only ${b.opts.length} replies visible at "${b.prompt || b.opts[0]?.t}", must always be 3 or 4`); return; }
           let pick = b.opts[Math.floor(r() * b.opts.length)];

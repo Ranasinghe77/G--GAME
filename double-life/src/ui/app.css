@@ -141,7 +141,7 @@ svg { display: block; flex: none; }
 .readback { display: flex; flex-direction: column; gap: 13px; } .readback h4 { font: 500 21px var(--serif); text-align: center; padding: 14px 0 4px; color: var(--gold); }
 
 /* the phone */
-.phone-wrap { position: absolute; inset: 0; z-index: 45; background: rgba(6, 5, 10, .66); display: grid; place-items: end center; animation: fade .2s both; padding: calc(var(--top) + 10px) 8px calc(var(--bot) + 8px); }
+.phone-wrap { position: absolute; inset: 0; z-index: 45; background: rgba(6, 5, 10, .66); display: grid; grid-template: minmax(0, 1fr) / minmax(0, 1fr); place-items: end center; animation: fade .2s both; padding: calc(var(--top) + 10px) 8px calc(var(--bot) + 8px); }
 .phone { width: 100%; max-width: 440px; height: 100%; max-height: 860px; background: #100c17; border: 1px solid rgba(255, 255, 255, .16); border-radius: 34px; display: flex; flex-direction: column; box-shadow: 0 0 0 5px #06050a, 0 20px 60px #000; animation: up .32s cubic-bezier(.2, .8, .3, 1) both; position: relative; }
 .status { display: flex; justify-content: space-between; align-items: center; padding: 9px 24px 5px; font-size: 12px; font-weight: 600; color: var(--soft); } .status span { display: flex; align-items: center; gap: 4px; min-width: 62px; } .status span:last-child { justify-content: flex-end; font-weight: 400; } .status i { width: 78px; height: 20px; border-radius: 12px; background: #000; }
 .phone > header { display: flex; align-items: center; gap: 10px; padding: 5px 8px 8px 12px; border-bottom: 1px solid var(--line); min-height: 54px; } .phone > header h3 { flex: 1; padding-left: 8px; } .phone > header b { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }

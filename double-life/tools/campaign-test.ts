@@ -82,7 +82,7 @@ function play(player: number, themes: Record<Theme, boolean>): Log {
     } else if (b.k === 'text' || b.k === 'act' || b.k === 'in' || b.k === 'out') { say(where, b.t); textInPart++; }
     else if (b.k === 'say') { say(where, b.t); textInPart++; if (b.who !== 'me' && !story.cast.some(x => x.id === b.who)) problems.add(`${where}: unknown speaker ${b.who}`); }
     else if (b.k === 'bg') { if (!places.has(b.id)) problems.add(`${where}: unknown place ${b.id}`); }
-    else if (b.k === 'show') { for (const [who] of b.list) if (!story.cast.some(x => x.id === who)) problems.add(`${where}: unknown person ${who}`); }
+    else if (b.k === 'show') { for (const [who] of b.list) if (who !== 'me' && !story.cast.some(x => x.id === who)) problems.add(`${where}: unknown person ${who}`); }
     else if (b.k === 'choice') {
       choices++; for (const o of b.opts) say(where, o.t);
       if (b.opts.length < 3 || b.opts.length > 4) problems.add(`${where}: ${b.opts.length} replies`);

@@ -1,7 +1,7 @@
 // Small building blocks: icons, portraits, the stage with its people, sheets and switches.
 import { memo, useEffect, useRef, useState } from 'react';
 import type { ReactNode } from 'react';
-import { faceStyle, figure, hasFace, look, place, placeSmall, smallFigure } from './art.ts';
+import { SMALL, faceStyle, figure, hasFace, look, place, placeSmall, smallFigure } from './art.ts';
 
 const P: Record<string, string> = {
   back: 'M15 5l-7 7 7 7', close: 'M6 6l12 12M18 6L6 18', phone: 'M8 3h8a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM11 18h2',
@@ -35,10 +35,12 @@ export const Figure = memo(function Figure({ art, outfit, seed, mood = 'calm', m
     let live = true, raf = 0;
     if (!hasFace(art)) return;
     const l = look(art, outfit, seed);
-    (small ? smallFigure : figure)(l, mood, masked).then(next => {
+    const get = () => small ? smallFigure(l, mood, masked, () => live) : figure(l, mood, masked);
+    // the first try may have been given up by a row that had just scrolled away: ask once more
+    get().catch(e => { if (live) return get(); throw e; }).then(next => {
       const c = ref.current;
       if (!live || !c) return;
-      const w = small ? 200 : 720, h = small ? 250 : 900, g = c.getContext('2d')!;
+      const w = small ? SMALL[0] : 720, h = small ? SMALL[1] : 900, g = c.getContext('2d')!;
       if (c.width !== w) { c.width = w; c.height = h; }
       const old = shown.current, t0 = performance.now();
       shown.current = next;
