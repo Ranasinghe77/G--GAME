@@ -32,7 +32,7 @@ async function play(n) {
 const toChoice = async () => { for (let i = 0; i < 900 && !(await has('.choices .opt')); i++) { if (await has('.calling button')) await page.evaluate(() => document.querySelector('.calling button')?.click()); else if (await has('.ending')) await btn(/Turn the page|Play again/); else await page.evaluate(() => document.querySelector('.card, .log')?.click()); await wait(12); } return (await page.locator('.choices .opt').allInnerTexts()).join(' / '); };
 try {
   await open(); ok('first start asks for the name', await has('.welcome .field'));
-  await page.fill('.field', 'Vesna'); await btn('Go on'); await btn('That is me'); ok('adult question blocks the way', await page.locator('.btn.main').isDisabled()); await tap('.check'); await btn('Open the door'); await page.waitForSelector('.home'); ok('greets her by name', /Vesna/.test(await text('.home')));
+  await page.fill('.field', 'Vesna'); await btn('Go on'); ok('adult question blocks the way', await page.locator('.btn.main').isDisabled()); await tap('.check'); await btn('Open the door'); await page.waitForSelector('.home'); ok('greets her by name', /Vesna/.test(await text('.home')));
   // Secret Mode
   await tap('.bigcard.secret'); await play(45); const a = await toChoice(); const m1 = await page.locator('.meter').evaluateAll(e => e.map(x => x.getAttribute('aria-label')).join(', ')); ok('Secret Mode runs through 45 replies', a.length > 5, m1);
   ok('exit button is always visible', await page.locator('.ib.exit').isVisible());

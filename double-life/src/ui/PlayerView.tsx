@@ -3,9 +3,7 @@ import { calm } from './motion.ts';
 import { memo, useEffect, useLayoutEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
 import type { MeterId } from '../engine/types.ts';
 import { METERS } from '../engine/types.ts';
-import { hasFace } from './art.ts';
-import { Avatar, Icon, Rich, Scene, Sheet } from './parts.tsx';
-import type { Actor } from './parts.tsx';
+import { Avatar, Icon, Rich, Sheet } from './parts.tsx';
 import { PhoneView } from './PhoneView.tsx';
 import { SaveList, SettingsBody } from './screens.tsx';
 import { awake } from './shell.ts';
@@ -42,7 +40,7 @@ const ChatCard = memo(function ChatCard({ who, items, contacts, typing, live }: 
   const many = new Set(items.filter(e => e.k === 'in').map(e => e.who)).size > 1;
   return (
     <div className={`chatcard${live ? ' live' : ''}`}>
-      <header><Avatar art={who.art} name={who.name} size={30} /><b>{who.name}</b><span>{typing ? 'typing…' : live ? 'online' : ''}</span></header>
+      <header><Avatar name={who.name} size={30} /><b>{who.name}</b><span>{typing ? 'typing…' : live ? 'online' : ''}</span></header>
       {items.map((e, i) => (
         <div key={i} className={`bub ${e.k === 'out' ? 'me' : 'them'}`}>
           {many && e.k === 'in' && items[i - 1]?.who !== e.who && <small style={{ color: hue(e.who ?? '') }}>{contacts[e.who ?? '']?.name}</small>}
@@ -110,10 +108,6 @@ export function PlayerView({ s, onExit, onAgain }: { s: Session; onExit: () => v
     return () => document.removeEventListener('goback', back);
   }, [over]);
 
-  const cast: Actor[] = v.show.map(([key, mood]) => key === 'me' ? { key, mood, art: data.settings.look, outfit: 'cocktail' } : { key, mood, art: v.contacts[key]?.art ?? '-', outfit: v.contacts[key]?.outfit ?? 'evening' }).filter(a => hasFace(a.art));
-  const actors = cast.length ? cast : [{ key: 'me', mood: v.heart ? 'intense' : 'calm', art: data.settings.look, outfit: 'cocktail' }];
-  const last = v.log[v.log.length - 1];
-  const speaker = s.caller || (last && (last.k === 'say' || last.k === 'in') && last.who !== 'me' && cast.some(a => a.key === last.who) ? last.who ?? '' : '');
   const fresh = v.unread.length;
   const known = s.phase !== 'choice' && s.story && s.known();
 
@@ -122,8 +116,6 @@ export function PlayerView({ s, onExit, onAgain }: { s: Session; onExit: () => v
 
   return (
     <div className={`player size${data.settings.size}${v.heart ? ' beating' : ''}`}>
-      <Scene bg={v.bg} actors={actors} seed={s.story.id} speaker={speaker} />
-      <div className="veil" />
       <header className="top">
         <button className="ib exit" onClick={onExit} aria-label="Leave the story"><Icon n="close" /></button>
         <Meters s={s} />
@@ -131,7 +123,6 @@ export function PlayerView({ s, onExit, onAgain }: { s: Session; onExit: () => v
         <button className="ib" onClick={() => setOver('menu')} aria-label="Menu"><Icon n="menu" /></button>
       </header>
 
-      <div className={`window${s.phase === 'choice' ? ' tight' : ''}`} onClick={s.tap} />
       <main className="log" ref={log} onClick={s.tap}>
         <div className="pad" />
         {blocks.map((b, n) => b.kind === 'chat'
@@ -167,12 +158,12 @@ export function PlayerView({ s, onExit, onAgain }: { s: Session; onExit: () => v
       )}
       {s.phase === 'call' && (
         <div className="calling">
-          <Avatar art={v.contacts[s.caller]?.art ?? '-'} name={v.contacts[s.caller]?.name ?? '?'} size={148} />
+          <Avatar name={v.contacts[s.caller]?.name ?? '?'} size={148} />
           <h2>{v.contacts[s.caller]?.name}</h2><p>is calling</p>
           <button onClick={s.answer} aria-label="Answer"><Icon n="call" s={30} /></button><small>Answer</small>
         </div>
       )}
-      {s.phase === 'end' && s.end && <Ending s={s} onExit={onExit} onAgain={onAgain} look={data.settings.look} />}
+      {s.phase === 'end' && s.end && <Ending s={s} onExit={onExit} onAgain={onAgain} />}
       {s.toast && <div className={`toast ${s.toast.kind}`} key={s.toast.id}><Icon n={s.toast.kind === 'clue' ? 'board' : 'check'} s={16} /> {s.toast.t}</div>}
 
       {over === 'phone' && <PhoneView s={s} tab={tab} setTab={setTab} onClose={() => setOver('')} />}
@@ -201,13 +192,10 @@ export function PlayerView({ s, onExit, onAgain }: { s: Session; onExit: () => v
 }
 
 const KIND: Record<string, string> = { triumph: 'Triumph', romance: 'Romance', freedom: 'Freedom', power: 'Power', escape: 'Escape', bittersweet: 'Bittersweet', ruin: 'Ruin', mystery: 'Mystery' };
-const FACE: Record<string, string> = { triumph: 'smirk', romance: 'soft', freedom: 'smile', power: 'cold', escape: 'calm', bittersweet: 'sad', ruin: 'worried', mystery: 'intense' };
-function Ending({ s, onExit, onAgain, look }: { s: Session; onExit: () => void; onAgain: () => void; look: string }) {
+function Ending({ s, onExit, onAgain }: { s: Session; onExit: () => void; onAgain: () => void }) {
   const e = s.end!, secret = !!s.camp;
   return (
     <div className={`ending ${e.kind}`}>
-      <Scene bg={s.view.bg} actors={[{ key: 'me', art: look, outfit: e.kind === 'ruin' || e.kind === 'escape' ? 'coat' : e.kind === 'power' ? 'suit' : 'evening', mood: FACE[e.kind] ?? 'calm' }]} seed={s.story.id} />
-      <div className="veil deep" />
       <div className="end-body">
         <small>{e.hidden ? 'Hidden ending' : 'Ending'} · {KIND[e.kind] ?? e.kind}</small>
         <h2>{e.title}</h2>

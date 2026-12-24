@@ -1,5 +1,4 @@
 import { useEffect, useRef, useState } from 'react';
-import { loadArt } from './art.ts';
 import { nav } from './nav.ts';
 import type { Screen } from './nav.ts';
 import { loadLibrary } from './packs.ts';
@@ -14,7 +13,7 @@ import { current, flush, loadStore, useData } from './store.ts';
 export function App() {
   const [ready, setReady] = useState(false), [broken, setBroken] = useState('');
   useEffect(() => {
-    Promise.all([loadStore(), loadLibrary(), loadArt()]).then(() => { if (current().settings.secure) secure(true); setReady(true); }, e => setBroken(String(e)));
+    Promise.all([loadStore(), loadLibrary()]).then(() => { if (current().settings.secure) secure(true); setReady(true); }, e => setBroken(String(e)));
     const wake = () => sound.wake();
     document.addEventListener('pointerdown', wake, { passive: true });
     return () => document.removeEventListener('pointerdown', wake);

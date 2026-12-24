@@ -6,8 +6,6 @@ import { join } from 'node:path';
 import { Run } from '../src/engine/runtime.ts';
 import { compileExpr } from '../src/engine/expr.ts';
 import { METERS, type Op, type Story, type Theme } from '../src/engine/types.ts';
-import { PEOPLE } from '../src/art/people.ts';
-import { PLACES } from '../src/art/places.ts';
 import {
   CATEGORIES, countWords, describeDir, findStories, loadStory, opText, plain, rng, ROOT, storyWords, themeOf, walk, wordsBelow,
   type Found,
@@ -113,21 +111,7 @@ export function check(f: Found, opts: { index?: IndexEntry[]; plays?: number } =
   if (story.cast.length < LIMITS.cast) err(`story.txt  needs at least ${LIMITS.cast} characters, has ${story.cast.length}`);
   const full = story.cast.filter(c => (c.motive ?? '').length > 8 && (c.secret ?? '').length > 8 && c.motive !== '-' && c.secret !== '-');
   if (full.length < LIMITS.cast) err(`story.txt  at least ${LIMITS.cast} characters need their own motive and secret, only ${full.length} have both`);
-  const artIds = new Set(PEOPLE.map(p => p.id));
-  const usedArt = new Map<string, string>();
-  for (const c of story.cast) {
-    if (!(c.age >= 25)) err(`story.txt  ${c.name} is ${c.age}: everyone must be 25 or older`);
-    if (c.art !== '-') {
-      if (!artIds.has(c.art)) err(`story.txt  ${c.id}: unknown art "${c.art}" (m01-m36, w01-w30 or -)`);
-      else {
-        const p = PEOPLE.find(x => x.id === c.art)!;
-        if (Math.abs(p.age - c.age) > 12) warn(`story.txt  ${c.name} is ${c.age} but ${c.art} looks about ${p.age}`);
-        if (usedArt.has(c.art) && !c.alias) err(`story.txt  ${c.art} is used for both ${usedArt.get(c.art)} and ${c.id}`);
-        usedArt.set(c.art, c.id);
-      }
-    }
-  }
-  if (usedArt.size < 3) err('story.txt  at least 3 characters need a picture (art id)');
+  for (const c of story.cast) if (!(c.age >= 25)) err(`story.txt  ${c.name} is ${c.age}: everyone must be 25 or older`);
   if (story.endings.length < LIMITS.endings) err(`story.txt  needs at least ${LIMITS.endings} endings, has ${story.endings.length}`);
   if (!story.endings.some(e => e.hidden)) err('story.txt  mark at least one hard-to-find ending with * before its id');
   if (story.routes.length < LIMITS.routes) err(`story.txt  needs at least ${LIMITS.routes} routes, has ${story.routes.length}`);
@@ -136,10 +120,7 @@ export function check(f: Found, opts: { index?: IndexEntry[]; plays?: number } =
   if (story.chapters.length < LIMITS.chaptersMin) err(`needs at least ${LIMITS.chaptersMin} chapters`);
   for (const [i, c] of story.chapters.entries()) {
     const at = where.get(`chapter ${i}`);
-    if (!PLACES[c.bg]) err(`${at}  unknown background "${c.bg}"`);
-    if (!c.show.length) err(`${at}  name at least one character on screen for the chapter`);
     if (c.show.length > 3) err(`${at}  at most 3 characters on screen`);
-    for (const [w] of c.show) if (story.cast.find(x => x.id === w)?.art === '-') err(`${at}  ${w} has no picture and cannot be on screen`);
   }
 
   // --- graph ---
@@ -202,7 +183,6 @@ export function check(f: Found, opts: { index?: IndexEntry[]; plays?: number } =
       if (op[0] === 'n' && chap >= 0 && /["“]/.test(t)) talk++;
       if (op[0] === 'm' || op[0] === 'r') calls++;
       if (op[0] === 'x') for (const [k] of op[1]) note(writes, k, chap);
-      if (op[0] === 'b' && !PLACES[op[1]]) err(`${where.get(l)}  unknown background "${op[1]}"`);
       if (op[0] === 'c') note(writes, `clue_${op[1]}`, chap);
       if (op[0] === 'f') for (const [c] of op[1]) if (c) { readExpr(c, chap); variants++; }
       if (op[0] === 'q') {
@@ -318,6 +298,15 @@ export function check(f: Found, opts: { index?: IndexEntry[]; plays?: number } =
     const d = ((body.match(LEX[th]) ?? []).length / Math.max(1, countWords(body))) * 100;
     if (d < 1) err(`theme check: "${th}" is declared but the story is barely about it (${d.toFixed(1)} per 100 words)`);
   }
+  // --- intensity: from round 2 on every chapter has to put her on display (guide, chapter 4) ---
+  const PRESSURE = /\b(star(?:e|es|ed|ing)|gaz(?:e|es|ed|ing)|laugh\w*|giggl\w*|whistl\w*|jeer\w*|blush\w*|humiliat\w*|asham\w*|shame\w*|embarrass\w*|bare|barefoot|strap\w*|hem|zip\w*|hook|hooks|thighs?|knees?|kneel\w*|knelt|shoulders?|skin|expos\w*|everyone|everybody|crowd|audience|watch\w*|spotlight|obey\w*|obedien\w*|orders?|ordered|beg|begs|begged|begging|please|sorry|apolog\w*|trembl\w*|shak(?:e|es|ing)|judg\w*|points?|pointed|pointing|priced?|bid|bids|bidding|sold|verdict|burn\w*|scarlet|goosebumps|gooseflesh|undress\w*|unbutton\w*|unhook\w*|cling\w*|clung|wet|soaked|slip\w*|naked\w*|on display|look at (?:you|her|me)|looking at (?:you|her)|looks at you|looked at you)\b/gi;
+  const heat: string[] = [];
+  for (const [c, t] of byChap) {
+    const n = (t.match(PRESSURE) ?? []).length / Math.max(1, countWords(t)) * 1000;
+    heat.push(n.toFixed(0));
+    if (Number(story.id.slice(4)) >= 2 && n < 14) err(`intensity: chapter "${story.chapters[c].title}" is too mild (${n.toFixed(0)} pressure words per 1000, needs 14): put her on display, let it cost her something`);
+  }
+  if (process.argv.includes('--heat')) console.log(`heat ${story.id} ${heat.join(' ')}`);
   for (const [c, t] of byChap) {
     const n = story.themes.reduce((a, th) => a + ((t.match(LEX[th]) ?? []).length), 0) / Math.max(1, countWords(t)) * 100;
     if (n < 1.2) err(`theme check: chapter "${story.chapters[c].title}" is not clearly about ${story.themes.join(' / ')}`);

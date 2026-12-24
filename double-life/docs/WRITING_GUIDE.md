@@ -54,17 +54,36 @@ Habits to avoid (some are errors in the validator):
 - the same comparison machine in every line. Two good comparisons per page are plenty.
 - repeating a sentence on several branches. Rewrite it each time.
 
-## 4. Content rules
+## 4. Intensity (since round 2, decided by the player: the first round was far too mild)
 
-- Seductive, daring, intense, **never explicit**. Kisses, closeness, undone buttons, then fade to black. No sex scenes, no explicit words, no nudity described, no underwear scenes. "Bare shoulders", "the dress slides to the floor, the light goes out" is the limit.
+This is what she comes for: being exposed, watched, judged, talked about as if she were a thing, and having to stand there. Charm and wit are seasoning. Pressure is the meal.
+
+**Every chapter needs at least one scene in which she is truly on display and it costs her something.** Not "somebody might look". They look, they comment, they compare, they laugh, they wait for her to break.
+
+Tools, use several per story:
+- **The exposed body, never explicit**: a hem pinned too high, a dress that is wet, borrowed, too small, held by one hook, slipping by centimetres while both her hands are taken. Bright light. No coat. No way to turn her back on everybody. The reader feels skin and air, the text never describes nudity.
+- **The verdict**: strangers discuss her in front of her. Price, points out of ten, bets on how long she lasts. Somebody speaks about her to somebody else as if she could not hear.
+- **The order in public**: kneel and tie my shoe, read it aloud, ask him properly, say thank you, stay on the table. Small, exact, seen by everyone.
+- **The known secret**: he knows, she knows that he knows, and he makes her smile through dinner. Her own words, diary, recording or photograph used in front of people who matter.
+- **The double shame**: part of her likes it. Say so. Her face is hot and she has not left. Somebody notices, and says it aloud.
+- **The ladder**: each step a little worse than the last and only just worse, so that refusing now would mean having done the last one for nothing.
+- **The aftermath**: people remember. The next day the waiter smiles. The lift goes quiet.
+
+**The way out is always real.** At every humiliating demand one visible reply refuses, fights back or turns it on him, and that reply leads to a story that is just as strong. Turning the tables should hurt *them* in the same coin: public, exact, deserved. She is humiliated, she is never broken, and she chooses what she wants.
+
+The validator counts words of exposure and pressure in every chapter from round 2 on. The count is a floor, not the goal.
+
+## 5. Hard limits
+
+- **Never explicit.** Kisses, closeness, undone buttons, then fade to black. No sex scenes, no explicit words, no nudity described.
 - **Everybody is 25 or older** except her (24). Adult places only. No children or teenagers, not even mentioned.
-- Intimacy happens only if the player chooses that reply, and there is always another reply. Nobody is too drunk to choose. Nobody is pressured into sex, ever.
-- Blackmail is suspense and a battle of wits. Demands are about money, silence, objects, information, humiliating or risky tasks, betrayal. **Never sexual demands, never sexual violence.**
+- Intimacy happens only if the player chooses that reply, and there is always another reply. Nobody is too drunk to choose. Nobody is pressured into sex or into being touched, ever.
+- Blackmail demands are about humiliation in public, clothes, obedience, confession, service, money, silence, betrayal. **Never sexual acts, never nudity, never sexual violence.**
 - Refusing, fighting back and turning the tables always lead to good story, never to a dull stop.
 - No real people, real companies or real crimes. No slurs. No drugs as fun. No suicide.
-- Every chapter is about being seen, a dare or a secret held over somebody. No job, shopping, travel or small-talk scenes unless a dare or a secret is burning inside them.
+- Every chapter is about being seen, a dare or a secret held over somebody.
 
-## 5. The format
+## 6. The format
 
 `story.txt`:
 
@@ -96,7 +115,7 @@ id | Title | kind | hint shown in the library while it is not found yet
 *id | Title | kind | hint            (* = hidden, hard to find)
 ```
 
-Kinds: triumph, romance, freedom, power, escape, bittersweet, ruin, mystery. An anonymous number is a cast entry with art `-` and outfit `-` (it still needs an age, use 30). Portraits: pick art ids whose looks fit your character's age and origin.
+Kinds: triumph, romance, freedom, power, escape, bittersweet, ruin, mystery. An anonymous number is a cast entry with art `-` and outfit `-` (it still needs an age, use 30). Characters have no portraits: art is always `-`, outfit is always `-`. Backgrounds and expressions in old stories are ignored; a chapter header may name any place.
 
 Chapter files `1.txt`, `2.txt`, `3a.txt`, `3b.txt`, `3c.txt` (one file may hold several chapters):
 
@@ -147,8 +166,7 @@ A block that is shown only under a condition.
 - At least 3 replies must be visible at any time, so give a choice with one `{if}` reply three others.
 - Commands: `!bg place`, `!show anton calm, mirela cold` (`!show me soft` puts the heroine herself on stage), `!hide`, `!clue id`, `!missed anton`, `!call anton` ... `!hangup`, `!buzz`, `!heart`, `!heart off`, `!pause 2`, `!set flag, n+1`, `!sound name`.
 - Sounds: ring door glass camera rain steps lock lift crowd thunder engine splash applause click knock paper train chip.
-- Expressions: calm smile smirk cold angry worried shocked soft sad intense. Set them whenever the mood changes, the picture follows.
-- Outfits: evening cocktail suit open leather coat knit uniform stage street.
+- Expressions: calm smile smirk cold angry worried shocked soft sad intense. They are not shown, leave them out.
 - `{name}` is the player's name. `*word*` is italic. `run` is the number of this playthrough: `{if run>=2}` may show something only a returning player gets.
 
 `echo.txt` holds the Secret Mode material. In Secret Mode an unknown hand throws her from one life into the next, and people from old stories write to her again.
@@ -170,7 +188,7 @@ A block that is shown only under a condition.
 
 At least 4 echoes from different characters, 50 to 120 words each. Together they must cover every ending (leave out the `{if}` for one that always fits). They may test any flag of the story. An echo is a small scene of its own: a new threat, a temptation, a debt called in, a joke only the two of them get.
 
-## 6. Quality check before you finish
+## 7. Quality check before you finish
 
 - Would the first 100 words make her miss her stop?
 - Could any chapter be moved into another story unchanged? Then it is filler. Rewrite it.

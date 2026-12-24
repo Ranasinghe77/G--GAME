@@ -49,8 +49,7 @@ async function playUntil(cond, max = 700) {
 }
 try {
   await page.goto(srv.url); await page.waitForSelector('.welcome', { timeout: 9000 }); await shot('welcome-name');
-  await page.fill('.field', 'Vesna'); await tap('.btn.main'); await shot('welcome-look');
-  await tap('.looks button:nth-child(3)'); await tap('.btn.main'); await tap('.check'); await shot('welcome-themes');
+  await page.fill('.field', 'Vesna'); await tap('.btn.main'); await tap('.check'); await shot('welcome-themes');
   await tap('.btn.main'); await page.waitForSelector('.home'); await wait(700); await shot('home');
   await tap('.tabs button:nth-child(2)'); await wait(500); await shot('library');
   await tap('.chips.small button:nth-child(1)'); await shot('categories'); await tap('.sheet header .ib');
@@ -63,13 +62,12 @@ try {
   if (await playUntil(() => !!document.querySelector('.timer'))) await shot('player-timer');
   await playUntil(() => !!document.querySelector('.event.clue')); await shot('player-clue');
   await tap('.top .ib[aria-label=Phone]'); await shot('phone-messages'); if (await page.locator('.who').count()) { await tap('.who'); await shot('phone-thread'); await tap('.phone > header .ib'); }
-  for (const [i, k] of [[2, 'calls'], [3, 'gallery'], [4, 'board']]) { await tap(`.phone nav button:nth-child(${i})`); await shot(`phone-${k}`); }
+  for (const [i, k] of [[2, 'calls'], [3, 'board']]) { await tap(`.phone nav button:nth-child(${i})`); await shot(`phone-${k}`); }
   await tap('.phone > header .ib'); await tap('.top .ib[aria-label=Menu]'); await shot('menu');
   await tap('.menu button:nth-child(1)'); await shot('read-back'); await tap('.sheet header .ib'); await tap('.menu button:nth-child(2)'); await shot('saves'); await tap('.saverow'); await wait(200);
   await playUntil(() => document.querySelectorAll('.choices .opt').length > 3); await shot('player-choice-4');
   await playUntil(() => !!document.querySelector('.ending'), 2500); await wait(900); await shot('ending');
   await tap('.end-body .btn:last-child'); await wait(400); await tap('.tabs button:nth-child(3)'); await shot('collection');
-  await tap('.chips button:nth-child(3)'); await shot('collection-pictures');
   await tap('.tabs button:nth-child(4)'); await shot('settings'); await page.evaluate(() => { document.querySelector('.scroll').scrollTop = 9999; }); await shot('settings-lower');
   await page.evaluate(() => { document.querySelector('.scroll').scrollTop = 0; }); await page.locator('.row', { hasText: 'PIN lock' }).click(); await shot('pin'); await tap('.cover-all .btn.quiet');
 } catch (e) { errors.push(`stopped: ${String(e).split('\n')[0]}`); await page.screenshot({ path: `${out}/99-stopped.png` }); }

@@ -9,7 +9,6 @@ An offline Android game for one adult player. Three themes: exhibitionism, risky
 | Story text | `content/stories/cNN/rNN-slug/` | plain text files in our own script format, one folder per story |
 | Secret Mode frame | `content/campaign/` | the linking chapters, same script format |
 | Engine | `src/engine/` | parser, runtime, conditions. No text, no pictures |
-| Artwork | `src/art/` | drawn people and places, generated as vector art from hand-made parts |
 | App | `src/ui/`, `src/audio/` | React interface, phone, saves, sound made with WebAudio |
 | Tools | `tools/` | validator with word counter and bots, similarity check, packer, APK build |
 
@@ -18,7 +17,7 @@ An offline Android game for one adult player. Three themes: exhibitionism, risky
 1. Format, engine, validator, word counter, similarity check. **done first, because everything depends on it**
 2. One model story written to the full standard.
 3. Helpers write in parallel, each with different categories and the same guide (`docs/WRITING_GUIDE.md`). Every premise is planned centrally in `content/seeds/` so that no two stories share a plot.
-4. Meanwhile: early APK, interface, Secret Mode, art.
+4. Meanwhile: early APK, interface, Secret Mode.
 5. One story in each of the 40 categories, then round after round over all categories.
 6. A new APK in `release/` after every 20 stories. Only finished, validated stories are packed.
 

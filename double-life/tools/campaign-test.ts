@@ -4,7 +4,6 @@
 // and places, and for repetition.
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { PLACES } from '../src/art/places.ts';
 import * as D from '../src/campaign/director.ts';
 import { parseStory } from '../src/engine/parse.ts';
 import { Run } from '../src/engine/runtime.ts';
@@ -24,7 +23,6 @@ const stories = new Map<string, Story>();
 for (const f of findStories()) if (done.has(f.id)) stories.set(f.id, loadStory(f).story);
 const cards = [...stories.values()].map(s => ({ id: s.id, cat: s.cat, themes: s.themes, endings: s.endings.map(e => [e.id, e.title, e.kind, e.hidden ? 1 : 0, e.text] as [string, string, string, number, string]), echoes: s.echoes }));
 const frameScenes = frame.echoes.filter(([l]) => !l.startsWith('_'));
-const places = new Set(Object.keys(PLACES));
 const titles = new Set(frame.routes.map(r => r.id));
 for (const [l] of frameScenes) if (!titles.has(l)) problems.add(`frame scene ${l} has no title`);
 for (const r of frame.routes) if (!frame.nodes[r.id]) problems.add(`title for a frame scene that does not exist: ${r.id}`);
@@ -78,10 +76,9 @@ function play(player: number, themes: Record<Theme, boolean>): Log {
           if (p) { r.s.q.unshift(b); c.n--; D.interrupt(c, p, r.snapshot()); inPart = 0; textInPart = 0; start(); continue; }
         }
       }
-      const ch = story.chapters[b.i]; if (!places.has(ch.bg)) problems.add(`${where}: unknown place ${ch.bg}`);
+      const ch = story.chapters[b.i];
     } else if (b.k === 'text' || b.k === 'act' || b.k === 'in' || b.k === 'out') { say(where, b.t); textInPart++; }
     else if (b.k === 'say') { say(where, b.t); textInPart++; if (b.who !== 'me' && !story.cast.some(x => x.id === b.who)) problems.add(`${where}: unknown speaker ${b.who}`); }
-    else if (b.k === 'bg') { if (!places.has(b.id)) problems.add(`${where}: unknown place ${b.id}`); }
     else if (b.k === 'show') { for (const [who] of b.list) if (who !== 'me' && !story.cast.some(x => x.id === who)) problems.add(`${where}: unknown person ${who}`); }
     else if (b.k === 'choice') {
       choices++; for (const o of b.opts) say(where, o.t);

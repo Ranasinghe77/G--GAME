@@ -3,27 +3,20 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import type { CSSProperties, ReactNode } from 'react';
 import type { Theme } from '../engine/types.ts';
 import { THEMES } from '../engine/types.ts';
-import { hasFace } from './art.ts';
 import { nav } from './nav.ts';
 import { card, CATEGORIES, library, THEME_NAME, themeOfCat } from './packs.ts';
 import type { Card } from './packs.ts';
-import { Avatar, Icon, Scene, Sheet, Switch } from './parts.tsx';
-import type { Actor } from './parts.tsx';
+import { Avatar, Icon, Sheet, Switch } from './parts.tsx';
 import type { Session } from './session.ts';
 import { leaveApp, secure, vibrate } from './shell.ts';
 import * as sound from './sound.ts';
 import type { Data, Save, Settings } from './store.ts';
 import { exportData, hashPin, importData, noProgress, progress, putSave, setSetting, update, useData, wipe } from './store.ts';
 
-export const LOOKS = ['h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'h7', 'h8'];
 export const THEME_COLOR: Record<Theme, string> = { exhibitionism: '#e9b872', dares: '#e0566f', blackmail: '#6fb9c6' };
 const THEME_ICON: Record<Theme, string> = { exhibitionism: 'eye', dares: 'flame', blackmail: 'key' };
 const nf = (n: number) => n.toLocaleString('en-US');
 export const allowed = (d: Data) => library().stories.filter(s => s.themes.every(t => d.settings.themes[t]));
-const actorsOf = (s: Card): Actor[] => {
-  const by = new Map(s.cast.map(c => [c[0], c])), list = s.show.length ? s.show : s.cast.slice(0, 1).map(c => [c[0], 'calm'] as [string, string]);
-  return list.map(([w, m]) => ({ key: w, mood: m || 'calm', art: by.get(w)?.[2] ?? '-', outfit: by.get(w)?.[3] ?? 'evening' })).filter(a => hasFace(a.art));
-};
 const when = (t: number) => { const d = new Date(t); return `${d.toLocaleDateString(undefined, { day: 'numeric', month: 'short' })}, ${d.toLocaleTimeString(undefined, { hour: '2-digit', minute: '2-digit' })}`; };
 const Tag = ({ t }: { t: Theme }) => <span className="tag" style={{ color: THEME_COLOR[t] }}><Icon n={THEME_ICON[t]} s={12} />{THEME_NAME[t]}</span>;
 
@@ -33,8 +26,6 @@ export function Welcome() {
   const done = () => { update('name', () => name.trim()); };
   return (
     <div className={`welcome step${step}`}>
-      <Scene bg={['windows', 'dressing-room', 'rooftop'][step]} actors={[{ key: 'me', art: d.settings.look, outfit: 'evening', mood: step === 2 ? 'smirk' : 'calm' }]} seed="welcome" />
-      <div className="veil deep" />
       <div className="wbody" key={step}>
         {step === 0 && (
           <>
@@ -46,15 +37,6 @@ export function Welcome() {
           </>
         )}
         {step === 1 && (
-          <>
-            <h2>And how do they see you?</h2>
-            <div className="looks">{LOOKS.map(h => <button key={h} className={d.settings.look === h ? 'on' : ''} onClick={() => setSetting('look', h)} aria-label={`Look ${h[1]}`}><Avatar art={h} name="" size={70} /></button>)}</div>
-            <small>You can change this at any time.</small>
-            <button className="btn main" onClick={() => setStep(2)}>That is me</button>
-            <button className="btn quiet" onClick={() => setStep(0)}>Back</button>
-          </>
-        )}
-        {step === 2 && (
           <>
             <h2>What may happen tonight?</h2>
             <div className="themes">{THEMES.map(t => <button key={t} className={d.settings.themes[t] ? 'on' : ''} style={{ '--c': THEME_COLOR[t] } as CSSProperties} onClick={() => toggleTheme(d, t)}><span><Icon n={THEME_ICON[t]} /><b>{THEME_NAME[t]}</b><small>{{ exhibitionism: 'The thrill of being noticed', dares: 'Somebody says: you would not', blackmail: 'Secrets, and what they cost' }[t]}</small></span></button>)}</div>
@@ -106,7 +88,6 @@ export function Home() {
   const surprise = () => { const fresh = list.filter(s => !(d.prog[s.id]?.runs)); const from = fresh.length ? fresh : list; const s = from[Math.floor(Math.random() * from.length)]; if (s) nav.play(s.id); };
   return (
     <div className="page home">
-      <div className="hero"><Scene bg="rooftop" actors={[{ key: 'me', art: d.settings.look, outfit: 'evening', mood: 'smirk' }]} seed="home" /><div className="veil" /></div>
       <header className="htop"><button className="ib" onClick={leaveApp} aria-label="Exit"><Icon n="close" /></button><button className="ib" onClick={() => setSlots(true)} aria-label="Saves"><Icon n="save" /></button></header>
       <div className="hbody">
         <small className="hello">{h < 5 ? 'Still awake' : h < 12 ? 'Good morning' : h < 18 ? 'Good afternoon' : 'Good evening'}, {d.name}</small>
@@ -122,7 +103,7 @@ export function Home() {
         </div>
         <p className="stat">{nf(ends)} of {nf(all)} endings found</p>
       </div>
-      {ask && <Sheet title="A new secret life?" onClose={() => setAsk(false)}><p className="para">The old one ends at chapter {secret?.count}. Endings and pictures you have found stay with you.</p><button className="btn main" onClick={() => nav.secret(true)}>Begin again</button><button className="btn" onClick={() => setAsk(false)}>Keep the old one</button></Sheet>}
+      {ask && <Sheet title="A new secret life?" onClose={() => setAsk(false)}><p className="para">The old one ends at chapter {secret?.count}. Endings you have found stay with you.</p><button className="btn main" onClick={() => nav.secret(true)}>Begin again</button><button className="btn" onClick={() => setAsk(false)}>Keep the old one</button></Sheet>}
       {slots && <Sheet title="Saves" tall onClose={() => setSlots(false)}><SaveList onDone={() => setSlots(false)} /></Sheet>}
     </div>
   );
@@ -172,7 +153,6 @@ function Row({ s, d }: { s: Card; d: Data }) {
   const p = d.prog[s.id], n = p ? Object.keys(p.ends).length : 0, open = !!d.saves[`s:${s.id}`];
   return (
     <button className="story" onClick={() => nav.go({ at: 'story', id: s.id })} style={{ '--c': THEME_COLOR[s.themes[0]] } as CSSProperties}>
-      <div className="thumb"><Scene bg={s.bg} actors={actorsOf(s).slice(0, 1)} seed={s.id} small /></div>
       <div className="stext"><small style={{ color: THEME_COLOR[s.themes[0]] }}>{CATEGORIES[s.cat]}</small><b>{s.title}</b><p>{s.tagline}</p><em>{open ? 'Reading now' : n ? `${n} of ${s.endings.length} endings` : `${nf(Math.round(s.words / 1000))}k words`}{p?.fav && <Icon n="heart" s={13} fill />}</em></div>
     </button>
   );
@@ -182,10 +162,9 @@ function Row({ s, d }: { s: Card; d: Data }) {
 export function StoryPage({ id }: { id: string }) {
   const d = useData(), s = card(id), p = d.prog[id] ?? noProgress(), save = d.saves[`s:${id}`], [ask, setAsk] = useState(false);
   if (!s) return null;
-  const n = Object.keys(p.ends).length, act = actorsOf(s);
+  const n = Object.keys(p.ends).length;
   return (
     <div className="page story-page">
-      <div className="cover"><Scene bg={s.bg} actors={act} seed={s.id} /><div className="veil" /></div>
       <header className="htop"><button className="ib" onClick={() => nav.go({ at: 'library' })} aria-label="Back"><Icon n="back" /></button><button className={`ib${p.fav ? ' fav' : ''}`} onClick={() => progress(id, x => ({ ...x, fav: !x.fav }))} aria-label="Favourite" aria-pressed={p.fav}><Icon n="heart" fill={p.fav} /></button></header>
       <div className="sbody">
         <small style={{ color: THEME_COLOR[s.themes[0]] }}>{CATEGORIES[s.cat]}</small>
@@ -198,7 +177,7 @@ export function StoryPage({ id }: { id: string }) {
           {save && <button className="btn" onClick={() => setAsk(true)}>Start from the beginning</button>}
         </div>
         <h4>People</h4>
-        <div className="cast">{s.cast.map(c => <figure key={c[0]}><Avatar art={c[2]} name={c[1]} size={74} ring={THEME_COLOR[s.themes[0]]} /><figcaption><b>{c[1]}</b>{c[4]}</figcaption></figure>)}</div>
+        <div className="cast">{s.cast.map(c => <figure key={c[0]}><Avatar name={c[1]} size={74} ring={THEME_COLOR[s.themes[0]]} /><figcaption><b>{c[1]}</b>{c[4]}</figcaption></figure>)}</div>
         <h4>Endings <small>{n} of {s.endings.length}</small></h4>
         <ul className="ends">{s.endings.map(e => { const f = !!p.ends[e[0]], hid = !!e[3] && !f; return <li key={e[0]} className={f ? 'on' : ''}><Icon n={f ? 'check' : hid ? 'lock' : 'dot'} s={16} /><span><b>{f ? e[1] : hid ? 'Hidden ending' : e[1]}</b><small>{f ? e[2][0].toUpperCase() + e[2].slice(1) : hid ? 'Hard to find.' : e[4]}</small></span></li>; })}</ul>
         <h4>Routes</h4>
@@ -212,17 +191,16 @@ export function StoryPage({ id }: { id: string }) {
 
 // ---------------------------------------------------------------- collection
 export function Shelf() {
-  const d = useData(), [tab, setTab] = useState<'ends' | 'fav' | 'pics'>('ends');
-  const known = library().stories.map(s => ({ s, p: d.prog[s.id] })).filter(x => x.p && (x.p.runs || x.p.pics.length || x.p.fav)).sort((a, b) => b.p.last - a.p.last);
-  const ends = known.flatMap(({ s, p }) => s.endings.filter(e => p.ends[e[0]]).map(e => ({ s, e }))), fav = known.filter(x => x.p.fav), seen = known.filter(x => x.p.pics.length);
+  const d = useData(), [tab, setTab] = useState<'ends' | 'fav'> ('ends');
+  const known = library().stories.map(s => ({ s, p: d.prog[s.id] })).filter(x => x.p && (x.p.runs || x.p.fav)).sort((a, b) => b.p.last - a.p.last);
+  const ends = known.flatMap(({ s, p }) => s.endings.filter(e => p.ends[e[0]]).map(e => ({ s, e }))), fav = known.filter(x => x.p.fav);
   return (
     <div className="page shelf">
       <header className="ptop"><h2>Collection</h2><button className="ib" onClick={leaveApp} aria-label="Exit"><Icon n="close" /></button></header>
-      <div className="chips">{([['ends', `Endings ${ends.length}`], ['fav', `Favourites ${fav.length}`], ['pics', `Pictures ${seen.length}`]] as const).map(([k, n]) => <button key={k} className={tab === k ? 'on' : ''} onClick={() => setTab(k)}>{n}</button>)}</div>
+      <div className="chips">{([['ends', `Endings ${ends.length}`], ['fav', `Favourites ${fav.length}`]] as const).map(([k, n]) => <button key={k} className={tab === k ? 'on' : ''} onClick={() => setTab(k)}>{n}</button>)}</div>
       <div className="scroll">
         {tab === 'ends' && (ends.length ? ends.map(({ s, e }) => <button key={s.id + e[0]} className={`endcard ${e[2]}`} onClick={() => nav.go({ at: 'story', id: s.id })}><small>{e[2]}{e[3] ? ' · hidden' : ''}</small><b>{e[1]}</b><p>{s.title}</p></button>) : <p className="none">The endings you reach are kept here.</p>)}
         {tab === 'fav' && (fav.length ? fav.map(({ s }) => <div key={s.id} style={{ height: 132 }}><Row s={s} d={d} /></div>) : <p className="none">Tap the heart on a story to keep it here.</p>)}
-        {tab === 'pics' && (seen.length ? <div className="grid">{seen.map(({ s }) => <button key={s.id} onClick={() => nav.go({ at: 'story', id: s.id })}><Scene bg={s.bg} actors={actorsOf(s)} seed={s.id} small /><small>{s.title}</small></button>)}</div> : <p className="none">Scenes from the stories you open are kept here.</p>)}
       </div>
     </div>
   );
@@ -255,7 +233,7 @@ export function SaveList({ session, onDone }: { session?: Session; onDone: () =>
 
 // ---------------------------------------------------------------- settings
 export function SettingsBody({ inGame = false }: { inGame?: boolean }) {
-  const d = useData(), s = d.settings, [pin, setPin] = useState<'' | 'new' | 'again' | 'off'>(''), first = useRef(''), [bad, setBad] = useState(0), [sheet, setSheet] = useState<'' | 'reset' | 'backup' | 'look'>(''), [text, setText] = useState(''), [msg, setMsg] = useState(''), [name, setName] = useState(d.name);
+  const d = useData(), s = d.settings, [pin, setPin] = useState<'' | 'new' | 'again' | 'off'>(''), first = useRef(''), [bad, setBad] = useState(0), [sheet, setSheet] = useState<'' | 'reset' | 'backup'>(''), [text, setText] = useState(''), [msg, setMsg] = useState(''), [name, setName] = useState(d.name);
   const on = <K extends keyof Settings>(k: K) => (v: Settings[K]) => setSetting(k, v);
   const pinDone = async (p: string) => {
     if (pin === 'new') { first.current = p; setBad(0); setPin('again'); }
@@ -283,14 +261,12 @@ export function SettingsBody({ inGame = false }: { inGame?: boolean }) {
         <>
           <h5>You</h5>
           <label className="row field-row"><b>Name</b><input value={name} maxLength={18} onChange={e => setName(e.target.value.replace(/[{}*<>|]/g, ''))} onBlur={() => { if (name.trim()) update('name', () => name.trim()); else setName(d.name); }} /></label>
-          <button className="row" onClick={() => setSheet('look')}><span><b>Your look</b></span><Avatar art={s.look} name="" size={40} /></button>
           <button className="row" onClick={() => { setText(''); setMsg(''); setSheet('backup'); }}><span><b>Backup</b><small>Copy your endings and favourites as text, or bring them back</small></span><Icon n="copy" /></button>
           <button className="row danger" onClick={() => setSheet('reset')}><span><b>Erase everything</b></span><Icon n="trash" /></button>
           <p className="fine">{nf(library().stories.length)} stories, {nf(library().words)} words. Everything is inside this app: no internet, no account, no tracking. All characters are invented adults.</p>
         </>
       )}
       {pin && <div className="cover-all"><Keypad key={pin + bad} title={{ new: 'Choose a PIN', again: 'Once more', off: 'Enter your PIN' }[pin]} note={bad ? 'Those were different. Try again.' : 'Four digits. There is no way to recover it.'} bad={bad} onDone={p => { void pinDone(p); }} /><button className="btn quiet" onClick={() => setPin('')}>Cancel</button></div>}
-      {sheet === 'look' && <Sheet title="Your look" onClose={() => setSheet('')}><div className="looks">{LOOKS.map(h => <button key={h} className={s.look === h ? 'on' : ''} onClick={() => setSetting('look', h)} aria-label={`Look ${h[1]}`}><Avatar art={h} name="" size={70} /></button>)}</div></Sheet>}
       {sheet === 'reset' && <Sheet title="Erase everything?" onClose={() => setSheet('')}><p className="para">Name, saves, endings, favourites and PIN are deleted from this phone. This cannot be undone.</p><button className="btn warm" onClick={() => { void wipe(); }}>Erase</button><button className="btn" onClick={() => setSheet('')}>Keep it</button></Sheet>}
       {sheet === 'backup' && (
         <Sheet title="Backup" onClose={() => setSheet('')}>

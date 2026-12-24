@@ -8,8 +8,11 @@ Taken without asking, because nobody was awake to ask.
 4. **Story format**: own plain-text script (see `docs/WRITING_GUIDE.md`), compiled to compact JSON and compressed, one pack per story.
 5. **"At least 10,000 words across its branches"** is counted on player-visible text only. Header notes, plans and Secret Mode messages do not count.
 6. **"3,000 words in a single playthrough"** is checked on the shortest possible path, not on the average.
-7. **The heroine's looks** are never described in the text. The player can choose a look for her in the app, so stories and pictures cannot contradict each other.
+7. **The heroine's looks** are never described in the text, so the player can fill them in.
 8. **Different lives**: stories place her in different situations. Secret Mode explains this: an unknown hand, the Bookkeeper, sends her from one life into the next.
 9. **Blackmail** never involves sexual demands. Intimacy is always one reply among several and fades to black.
-10. **Pictures** are vector drawings made by code from hand-made shapes. That keeps the app small and lets every character change expression, pose, outfit and light in every scene.
-11. **Helpers**: stories are written by parallel helpers with one guide, centrally planned premises and automatic checks.
+10. **Pictures**: replaced by decision 12.
+11. **Writing**: stories are written one after another in one hand, with planned premises and automatic checks.
+12. **Pictures** (new instructions by the player, 24 December). All drawn people, places, covers and the whole drawing pipeline are deleted, and no picture is ever made here again. The story has the whole screen, with larger type and more contrast. Pictures may only be existing 3D, cartoon or anime illustrations from the internet: no photographs of real people. Only pictures that are free to reuse and show clearly adult women in party wear or swimwear are taken, few of them, with source and licence noted. Until such sources can be reached the app is text only.
+13. **Much higher intensity** (new instruction by the player, 24 December). Round 1 was too mild. From round 2 on exhibitionism, dares and blackmail have to expose and humiliate her in public, with consequences, and the reply that refuses or turns the tables is always there. Rules in chapters 4 and 5 of `docs/WRITING_GUIDE.md`, enforced per chapter by the validator. The 40 stories of round 1 are to be sharpened afterwards.
+14. **The hard limits stay**: fade to black, adults only, nobody is ever forced into sex, touch or nudity.
