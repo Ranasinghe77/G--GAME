@@ -1,0 +1,64 @@
+:: hook
+The woman at the hire shop has got a pin between her teeth. "Breathe out," she says, and pulls.
+
+Five o'clock. It's thirty degrees. She's been tying you up for forty minutes, layer after layer: under-robe, robe with the cranes on it, collar, second collar, a sash that's four metres long. A red cord on top. You can't bend. You can't breathe. You look wonderful.
+
+"That won't come undone by itself," says the woman. She's standing back and looking at you, with her head on one side. "Someone would have to *want* that."
+
+You laugh. She doesn't.
+
+"You're going out by yourself tonight?" she asks. "On the seventh?"
+
+? She's writing something on a card, quite small. It's an address.
+* "I'm meeting friends." [exposure+3, lie+1]
+    She's tapped on the counter with her knuckles. *Knock knock.* She didn't seem to notice it herself.
+* "Yes. By myself." [reputation+5]
+    She's nodded. "It's six stools," says she, and gives you the card. "They always keep one free."
+* "What's that?" [leverage+4, thrill+3]
+    "It's a place where one can sit down," says the woman. "My sister-in-law runs it. She's been waiting for somebody."
+
+:: echo_kanzaki {if end=letter or end=sixtyone or end=nobody}
+~ kanzaki
+< This is Tetsuo Kanzaki. I tuned a piano today in an apartment. The man was not at home. He'd left the key under the mat
+< Your letter was on the music stand. Not the letter. A photograph of the letter. Page seven
+* > That's not possible. [leverage+7]
+    < No. I only ever read it to the man downstairs
+    < I have just remembered that nobody lives downstairs
+* > Did you tune it? [thrill+6]
+    < All but one key. I left it a semitone flat. I shall recognise it if he ever plays to you
+* > Get out of there. [reputation+5]
+    < I'm in the wardrobe. I have never been in a wardrobe before
+    < It's a C sharp
+
+:: echo_doi {if end=festival or end=knock or end=nobody or end=pays}
+~ doi
+< Fusae Doi. There was a gentleman on stool three. He wished to make the bet. He did not lie once in the whole hour
+* > Then he's honest. [reputation+4]
+    < No. He said "I don't want to answer that". Forty-one times
+    < I have hung them all up. It looks like snow
+* > What did you ask him? [leverage+7]
+    < Whether he knows you
+* > Did he pay? [thrill+5]
+    < He left a teaspoon
+
+:: echo_onuma {if end=speech or end=festival or end=knock}
+~ onuma
+< Chizuko Onuma here. I'm retired, so I may say this. A man has applied to look at the file on your evening. There IS no file
+* > What reason did he give? [leverage+7]
+    < "Private interest". I knocked on the desk
+* > What did he look like? [thrill+6]
+    < He looked at the clock. I know that look. Whatever it is, he's been doing it for years
+* > Thank you, Judge. [reputation+6]
+    < I put his application in a drawer. And then I took it out again and rang you. One learns
+
+:: echo_muto {if end=bridge or end=speech or end=pays or end=sixtyone}
+~ muto
+< Shigeru Muto. You'll be surprised. I've had an offer for my recordings of you. I told him that I haven't got any more
+* > *Knock.* [thrill+7]
+    < ...
+    < I've got one. The first four minutes. I sold it to him. I'm sorry
+    < That was true. It feels odd
+* > Who's the buyer? [leverage+7]
+    < He paid in coins. He wanted only the part where you say why you sat down
+* > Why are you telling me? [reputation+5]
+    < I've been practising. My doctor says one a day
