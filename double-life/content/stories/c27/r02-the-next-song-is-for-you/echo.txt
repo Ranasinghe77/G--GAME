@@ -1,0 +1,73 @@
+:: hook
+"Heads," you say.
+
+The coin goes up, over the steps of the Songbird Palace, pink on one side from the neon light, and green on the other. It's half past nine, it's thirty-one degrees, there are eight of you, and it's Ligaya's birthday.
+
+She catches it. She looks at it for a moment too long.
+
+"Tails," says Ligaya. She doesn't show it to anyone.
+
+They've got it with them in a plastic bag. It weighs nothing. There's a skin-coloured body stocking, as thin as a promise, and there are twelve rows of gold fringe that can be pressed on. And pulled off.
+
+"The loser's the Showgirl," they're singing, "the loser's the *Show*-girl," and a man in white gloves holds the door open, and doesn't look.
+
+? You could still say no. They'd only tease you until next year.
+* "Give it here." Change behind a potted palm. [thrill+5, exposure+5]
+    When you come out the whole lobby has fallen silent. You turn round once. It rustles like money.
+* "Show me the coin, Ligaya." [leverage+6]
+    She's already put it in her pocket. "It's my *birthday*," she says, and she's laughing, and she isn't looking at you.
+* "With a coat over it, as far as the room." [reputation+4]
+    "As far as the room," says Ligaya. "I'll look after it for you. I promise."
+
+:: echo_perla {if end=comeback or end=curtain or end=blackout or end=zero}
+~ perla
+< there is a man in the fourth row every night. he does not clap. he only looks at you
+< i know the ones who look at me. this is not that
+* > What does he do when I sing? [leverage+6]
+    < he moves his lips. he knows it before you sing it
+    < i changed the words on tuesday to catch him. he knew those too
+* > Breathe wrong tomorrow. On purpose. See if he does it with me. [thrill+6]
+    < oh that is GOOD
+    < i will watch his chest
+* > Don't be frightened, Perla. [reputation+5]
+    < i am not frightened. i am furious. it is very good for the voice
+
+:: echo_ligaya {if end=choir or end=till or end=jukebox or end=exit}
+~ ligaya
+< somebody paid my bar bill again. i didnt ask!!! i swear
+< theres a note on it. it says ask her to toss a coin with you
+* > Heads or tails? [thrill+6]
+    < it says that too
+    < it says shell say heads
+* > What did you tell him? [leverage+6]
+    < i said i dont do that any more
+    < then i threw up. then i rang you
+* > Show me the coin this time. [reputation+4, leverage+3]
+    < im holding it up to the camera
+    < {name} its got two tails
+
+:: echo_amado {if end=blackout or end=exit or end=zero or end=comeback}
+~ amado
+< I am sorry to disturb you, miss. There is a gentleman at the desk who has asked for the room you had.
+< He says he has left something in it. He has never been here before. I remember everybody
+* > Give him the room. Keep the light on. [leverage+6]
+    < He has gone straight to the camera and hung his hat on it
+    < He was not even looking for it. He knew
+* > What's he wearing? [thrill+5]
+    < Gloves
+    < Better ones than mine
+* > Sing him something, Amado. [thrill+5, reputation+3]
+    < In the LIGHT?
+    < I have put out the light. I will try
+
+:: echo_room {if end=choir or end=till or end=jukebox or end=curtain}
+~ room
+< GOOD EVENING, SHOWGIRL.
+< THIS MACHINE WAS SWITCHED OFF IN SPRING. I DO NOT KNOW WHO IS TYPING EITHER.
+* > What's the next song? [thrill+7]
+    < IT HAS GOT TODAY'S DATE ON IT.
+    < IT HAS ONLY GOT ONE LINE SO FAR. YOU ARE STANDING IN A DOORWAY.
+* > Who's in room nine now? [leverage+6]
+    < NOBODY. THE BENCH IS WARM.
+* Look up. Is there a red light anywhere? [leverage+5, exposure+4]
+    There's one on the smoke alarm. It's always been there. It has never blinked in time with your heart before.
