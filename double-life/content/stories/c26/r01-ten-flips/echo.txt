@@ -1,0 +1,79 @@
+:: hook
+There's a coin in the pocket of your coat. It isn't yours. It's a big old silver thing, too thick, with a woman's head on it, and wheat in her hair. It's been wrapped in a page out of a cheap notebook with a marbled cover.
+
+*Double or nothing*, says the page. *You're good at that. Café of the Two Seas, Tangier, the lowest terrace, at noon. Sit where people can see you. A man will lose a cup of coffee to you. Let him.*
+
+Below that somebody has kept a count, in pencil, in bundles of five. It's the last line that you don't like. *He has two hundred and twelve. How many have you got?*
+
+? The coin lies in your palm. It is warm, though the coat was cold.
+* Toss it. Heads you go. [thrill+4]
+    Heads.
+* Toss it. Tails you go. [leverage+4]
+    Heads. You find that you're packing anyway. You tell yourself that it's only a coffee.
+* Put it back in the pocket, and leave the coat at home. [reputation+3]
+    You're wearing a different coat when you get off the ferry. You put your hands in the pockets, because of the wind, and something is already in there.
+
+:: echo_ghali {if end=cape or end=ferry or end=medal or end=window or end=two_heads or end=book}
+!buzz
+~ ghali
+< {end=book ? They tell me that you've put me on the third shelf. I hope I'm not in a draught. | I have a new one. That's four this month. I'm becoming quite an interesting person.}
+* > Is it about me? [thrill+4]
+    < The fourth one is. The third is about a hat.
+* > Don't tell me. Keep it. [reputation+4]
+    < Keep it? Just... keep it? For no reason?
+    He's quiet for nearly an hour.
+    < It's extraordinary. It's like having a coin in one's shoe.
+* > Heads or tails, Ghali? [leverage+3]
+    < You choose. I should like to be surprised.
+    < By the way, a lady was at the café. She'd sat down at your table. She asked the waiter how you'd *learned* it.
+
+:: echo_zhor {if end=window or end=two_heads or end=medal or end=thursday or end=cape}
+A postcard. It shows a lighthouse, and there's sand stuck to it. The handwriting looks like bracelets.
+
+*My heart. I've been to the sea, and to the cinema, and I have been to a wedding, and nobody was sold a boat. People think I'll stop asking, now that I can go out. I haven't. What have you got for me?*
+* Write her a good one. A true one. [thrill+4, exposure+3]
+    The answer comes by return. *Oh, very good. I read it standing up. I'll be quiet as a grave.*
+* Write: *Nothing. I've been behaving.* [reputation+3]
+    The answer comes by return. *Then who's the gentleman who has been asking about you in the street of the Lamp Makers?*
+* Send her a spoon. [leverage+3]
+    You never hear what she says. But Taha writes that a hundred and forty people asked for the story, and she told it with *gestures*.
+
+:: echo_taha
+!buzz
+~ taha
+< hello its taha 😊 taha chairs & events & NEW: discretion
+< i found something with your name in it. both your names
+* > How much? [leverage+4]
+    < for you free. no. 200
+    < its a notebook. its not my handwriting. it has all the chairs in it but i never rented these chairs
+    < theres a row for venice??
+* > You said you'd stopped, Taha. [reputation+3]
+    < i stopped WRITING
+    < i never said i stopped reading
+* > Is it good, at least? [thrill+3]
+    < 10/10
+    < it stops in the middle though. whoever it is theyre still sitting there
+
+:: echo_sqalli {if end=medal or end=book or end=ferry or end=passed_on}
+~ sqalli
+< Madame. {end=medal ? I'm permitted one hour in the garden. There are no peacocks. | {end=passed_on ? I hear you have been seen at the café with a coin on your thumb. One has to feel for you. | One hopes that you are well, and that the money is keeping you warm.}}
+* > What do you want, Mr President? [leverage+4]
+    < To tell you a thing that nobody asked me. I had two of them made.
+    < I gave the other one to a person who collects such things. She said that she knew just the woman for it.
+* > Do you still do it? With your thumb? [thrill+4]
+    < I don't know what you mean.
+    < Only when it rains.
+* Send him a picture of a teapot. [leverage+3]
+    He reads it. The dots appear. An hour later they're still there, like someone who's sweating on a night that isn't hot.
+
+:: echo_remedios {if end=thursday or end=medal or end=ferry or end=passed_on or end=window or end=book}
+!buzz
+~ remedios
+< GOOD MORNING. THE RASH IS GONE
+< I SOLD A TICKET TODAY TO SOMEBODY WHO PAID WITH YOUR NAME
+* > How does a person pay with a name? [leverage+3]
+    < SHE SAID "PUT IT ON {name}'S ACCOUNT". I SAID WHAT ACCOUNT. SHE SAID "SHE'LL FIND OUT"
+* > What number did she take? [thrill+3]
+    < ALL THE ELEVENS
+* > {end=passed_on ? Are you still having fish on Thursdays? | Have you got any secrets again yet?} [reputation+3]
+    < {end=passed_on ? WE HAVE KEPT YOU A CHAIR. NOBODY WILL ASK YOU ANYTHING. WE KNOW | ONE. IT IS SIX FOOT TALL AND IT IS A TENOR. DON'T TELL PERCY}

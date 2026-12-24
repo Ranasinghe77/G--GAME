@@ -1,0 +1,45 @@
+title: Ten Flips
+tagline: He loses with such beautiful manners. By the car, you should have wondered why.
+themes: dares, blackmail
+mood: suave, sun-struck, sly, with a chill
+setting: a terrace café on the cliffs of Tangier and the streets above it, June, from noon until the last ferry
+premise: On a café terrace a man flips a coin with her, double or nothing, and loses a coffee, a lighter, a hat, a ring, a car and a house. The house comes with an old lady who must be told one true secret every evening at nine, or she opens her window and tells the street one of the owner's. The coin has two heads, every former owner knew it, and that is the one secret none of them ever dared to tell her.
+opening: A silver coin going up into the noon light above the strait, tossed by a stranger at the next table before she has agreed to anything.
+meters: thrill 25, exposure 15, reputation 60, leverage 10
+vary: real = heads, tails
+
+[cast]
+ghali | Ghali Chentouf | 37 | m04 | suit | the man with the coin, who loses and says thank you | wants to lose a house to somebody who will last longer than he did | has not one secret left, and has told the whole street why
+zhor | Lalla Zhor Temsamani | 70 | w26 | evening | the lady at the top window | wants to hear one particular truth before she dies, and will not ask for it | has always known how her house was lost
+taha | Taha Riffi | 28 | m35 | street | rents out chairs, front row twenty dirhams | wants the window to open every night for ever | finds the secrets for her, and writes all of them down
+sqalli | Abdelhak Sqalli | 62 | m27 | suit | President of eleven charities, Man of Honour of the year | wants an old silver coin melted down before Saturday | was the first to win the house, with a coin that he had had made
+remedios | Remedios Villalba | 52 | w08 | open | sells lottery tickets and says whatever she thinks | wants the new one to get out before she is empty | boasts that she has no secrets, and has exactly one
+
+[routes]
+house | The Key | You take the seventh flip, and climb the hill to see what you have won.
+car | The Boot That Won't Open | You stop at the car, and drive.
+ring | What the Ring Says | You stop at the ring, and walk into town with it on.
+
+[clues]
+never_looks | He never looks at it | When the coin comes down, he looks at your face. He has never once looked at the coin.
+lighter | With my sympathy | The lighter is engraved: *To the winner, with my sympathy.*
+hat | Five names in a hat | Under the hatband somebody has written five names. Four have been crossed out.
+known | Common knowledge | You won one true answer from him. The waiter knew it already. So did the next table.
+dull | It doesn't ring | An honest coin sings when it lands. His makes a flat little sound, like a door closing in another house.
+chairs | Nine o'clock | A man is renting out chairs for something that happens every evening at nine.
+last_secret | The one they all skip | The people who used to own the house have told each other everything. They all stopped at the same place.
+
+[twists]
+h3_zhor | He was never trying to get rid of the house. He was getting rid of the lady at the window, who has to be told a secret every night | planted: f5_truth, f6_chairs
+h4_coin | The coin has two heads. He has been losing on purpose since noon | planted: f1_coffee, f4_ring, f6_car
+r5_medal | The first winner had the coin made. He is the city's Man of Honour | planted: r4_tea, r3_table
+
+[endings]
+window | Front Row, Twenty Dirhams | triumph | If the street is going to hear it anyway, tell it better than she does.
+passed_on | Heads Is Yours | ruin | Say *yes, fairly* once too often.
+cape | Where Two Seas Meet | romance | Let him win, for once.
+ferry | The Last Ferry | escape | Take the first thing you won, and leave the rest.
+book | Thirty-One Years of Tuesdays | power | Keep the trunk. Everybody is in it.
+medal | How Do You Know, Mr President? | triumph | Offer an honest man a game he can't accept and can't refuse.
+thursday | The Thursday Table | freedom | Tell them all of it. It costs less than you think, and more.
+*two_heads | The Other Side of the Coin | freedom | Look hard at the coin while it is still a game, never swear that it was fair, and then put it into the one hand that has been waiting for it.
