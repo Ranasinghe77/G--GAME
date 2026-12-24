@@ -73,6 +73,8 @@ Tools, use several per story:
 
 The validator counts words of exposure and pressure in every chapter from round 2 on. The count is a floor, not the goal.
 
+**Harder still, and more to choose from (the player's wish, 24 December, second message).** Stories written after that date need 17 pressure words per 1,000 in every chapter, and at least 60 of 100 choice points must offer four replies instead of three. Blackmail has teeth: a named deadline, a price that is public and humiliating, a sample that is really shown or played, and a next step that is worse. The fourth reply is a different *event*, best the most shameless or the most vengeful one, never a rewording. One visible reply always refuses.
+
 ## 5. Hard limits
 
 - **Never explicit.** Kisses, closeness, undone buttons, then fade to black. No sex scenes, no explicit words, no nudity described.

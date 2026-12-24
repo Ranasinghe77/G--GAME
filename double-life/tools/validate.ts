@@ -49,7 +49,7 @@ const TIRED: [RegExp, number, string][] = [
 const LEX: Record<Theme, RegExp> = {
   exhibitionism: /\b(watch\w*|seen|sees|see you|eyes|gaze\w*|star(?:e|es|ed|ing)|look(?:s|ed|ing)?|visible|window\w*|curtain\w*|audience|crowd|spotlight\w*|light\w*|lit|camera\w*|lens|photograph\w*|photo\w*|dress\w*|gown|mask\w*|stage|perform\w*|danc\w*|pose\w*|posing|public|notic\w*|display\w*|expos\w*|bare|mirror\w*|glass|reveal\w*|show\w*|portrait|sitter|model\w*|follower\w*|viewer\w*|stream\w*|undress\w*|silhouette\w*|applau\w*|balcon\w*|swim\w*|zip\w*|strap\w*|shoulder\w*|veil\w*|paint\w*)\b/gi,
   dares: /\b(dar(?:e|es|ed|ing)|bet|bets|wager\w*|challeng\w*|forfeit\w*|rules?|game|games|play(?:s|ed|er|ers|ing)?|win|wins|won|winn\w*|lose|loses|losing|lost|loser|double|stake\w*|clock|seconds?|minutes?|deadline|task\w*|truth|refus\w*|risk\w*|caught|catch|card|cards|dice|chip|chips|odds|luck\w*|score\w*|round|rounds|turn|turns|prove\w*|brave|nerve\w*|chicken|coward\w*|quit|fold|raise\w*|swap\w*|pretend\w*|sneak\w*|midnight)\b/gi,
-  blackmail: /\b(blackmail\w*|photo\w*|picture\w*|footage|video\w*|film\w*|proof|evidence|secret\w*|leak\w*|send|sends|sent|price|pay|pays|paid|payment|money|demand\w*|deal|deals|expos\w*|cop(?:y|ies)|negatives?|leverage|record\w*|file|files|envelope\w*|silence|threat\w*|delete\w*|publish\w*|know|knows|knew|truth|lie|lies|lied|lying|liar|unknown|anonymous|bluff\w*|trap\w*|unmask\w*|hid(?:e|es|den|ing)|name|names|reputation|ruin\w*|trust\w*|betray\w*|phone|message\w*|screenshot\w*|owe\w*|ledger|tape\w*|confess\w*|forg(?:ery|eries|ed|er|ers)|contract\w*|signature\w*|ransom\w*|extort\w*)\b/gi,
+  blackmail: /\b(recording\w*|blackmail\w*|photo\w*|picture\w*|footage|video\w*|film\w*|proof|evidence|secret\w*|leak\w*|send|sends|sent|price|pay|pays|paid|payment|money|demand\w*|deal|deals|expos\w*|cop(?:y|ies)|negatives?|leverage|record\w*|file|files|envelope\w*|silence|threat\w*|delete\w*|publish\w*|know|knows|knew|truth|lie|lies|lied|lying|liar|unknown|anonymous|bluff\w*|trap\w*|unmask\w*|hid(?:e|es|den|ing)|name|names|reputation|ruin\w*|trust\w*|betray\w*|phone|message\w*|screenshot\w*|owe\w*|ledger|tape\w*|confess\w*|forg(?:ery|eries|ed|er|ers)|contract\w*|signature\w*|ransom\w*|extort\w*)\b/gi,
 };
 
 export interface Report {
@@ -101,6 +101,10 @@ export function check(f: Found, opts: { index?: IndexEntry[]; plays?: number } =
     chapters: story.chapters.length, endings: story.endings.length, routes: {}, minChapters: 0, minChoices: 0, plays: 0,
   };
 
+  // --- player's second wish of 24 December: harder still, and mostly four replies. Stories finished before it are exempt. ---
+  const BEFORE = 'c01 c14 c27 c02 c15 c28 c03 c16 c29 c04 c17 c30 c05 c18 c31 c06 c19 c32 c07 c20 c33 c08 c21 c34 c09 c22 c35 c10 c23 c36'.split(' ').map(x => x + 'r02');
+  const hard = Number(story.id.slice(4)) >= 2 && !BEFORE.includes(story.id);
+  let four = 0;
   // --- header ---
   for (const k of ['title', 'tagline', 'mood', 'setting'] as const) if (!story[k]) err(`story.txt  missing "${k}:"`);
   for (const k of ['premise', 'opening'] as const) if (!notes[k]) err(`story.txt  missing "${k}:"`);
@@ -186,7 +190,7 @@ export function check(f: Found, opts: { index?: IndexEntry[]; plays?: number } =
       if (op[0] === 'c') note(writes, `clue_${op[1]}`, chap);
       if (op[0] === 'f') for (const [c] of op[1]) if (c) { readExpr(c, chap); variants++; }
       if (op[0] === 'q') {
-        if (chap >= 0) rep.choices++;
+        if (chap >= 0) { rep.choices++; if (op[3].length >= 4) four++; }
         for (const o of op[3]) {
           texts.push({ t: o.t, chap, label: l }); allText.push(o.t); readInline(o.t, chap);
           if (o.c) readExpr(o.c, chap);
@@ -199,6 +203,7 @@ export function check(f: Found, opts: { index?: IndexEntry[]; plays?: number } =
       if ((op[0] === 'i' || op[0] === 'o') && countWords(t) > 45) warn(`${where.get(l)}  chat message of ${countWords(t)} words, too long for a text`);
     });
   }
+  if (hard && four < rep.choices * 0.6) err(`only ${four} of ${rep.choices} choices have four replies, needs 60 of 100`);
   if (rep.choices < LIMITS.choices) err(`only ${rep.choices} choice points, needs ${LIMITS.choices}`);
   if (chat < LIMITS.chat) err(`only ${chat} chat messages, needs ${LIMITS.chat}`);
   if (talk < LIMITS.talk) err(`only ${talk} dialogue lines, needs ${LIMITS.talk}`);
@@ -304,7 +309,7 @@ export function check(f: Found, opts: { index?: IndexEntry[]; plays?: number } =
   for (const [c, t] of byChap) {
     const n = (t.match(PRESSURE) ?? []).length / Math.max(1, countWords(t)) * 1000;
     heat.push(n.toFixed(0));
-    if (Number(story.id.slice(4)) >= 2 && n < 14) err(`intensity: chapter "${story.chapters[c].title}" is too mild (${n.toFixed(0)} pressure words per 1000, needs 14): put her on display, let it cost her something`);
+    if (Number(story.id.slice(4)) >= 2 && n < (hard ? 17 : 14)) err(`intensity: chapter "${story.chapters[c].title}" is too mild (${n.toFixed(0)} pressure words per 1000, needs ${hard ? 17 : 14}): put her on display, let it cost her something`);
   }
   if (process.argv.includes('--heat')) console.log(`heat ${story.id} ${heat.join(' ')}`);
   for (const [c, t] of byChap) {
