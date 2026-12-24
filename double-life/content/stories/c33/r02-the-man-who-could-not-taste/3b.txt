@@ -1,0 +1,197 @@
+== 4 | The Laundry Room | kitchen | gaspard worried
+
+:: t4_laundry @label
+Up the back stairs, along a passage with stags on the wall. Your feet leave wet prints on the parquet, and from the salon somebody calls "*There she goes!*", and a whole flock of evening dresses is pressing into the doorway to see you run.
+!show gaspard worried
+gaspard: In here, says Monbazin. He bolts it behind you.
+It's a laundry room. There's a mangle, there are bed sheets on a line. In the middle stands a tub, on four iron paws, big enough for a horse. It's white on the outside. On the inside there's a line all the way round, at the height of your hip, in the deepest, loveliest red.
+!clue label
+gaspard: They pulled the plug on me in October, says he. He's speaking to the tub. I said, madame, that's a *sin*. She said, Gaspard, it's a *roof*.
+!heart
+You put your hand on the line. It's sticky. You sniff at your fingers. There it is. You're standing there with raspberries on your hand, in front of the greatest wine of the century.
+? It's got a rubber duck sitting on the rim.
+* "She made it *herself*?" [leverage+17, sheherself]
+    "At night," says Gaspard. "In rubber gloves. In her nightdress. She'd got a recipe from a chemist. I had to stir." He's making the movement, slowly, with an invisible oar. "She cried into it. That isn't on the label either." He's looking at you over his shoulder. "Two hundred bottles, we were going to do. Only for the bank. And then that clown came, with his nose, and said it was *real*. And then everybody wanted one."
+* Climb in. You want to know how that feels. [thrill+18, exposure+13, bold, climbedin]
+    It's cold as a grave. You're sitting in there with your knees up, in the wet dress, and it comes up to your armpits, that line. It's got something. It's like sitting in somebody's *lie*. There's a click, that's the bolt, Gaspard's face goes stiff.
+    The door's open. There are eleven people in evening dress standing there with glasses in their hands, looking for the lavatory. They look at you. You look at them. "It's *occupied*," you say. You've gone red up to the line, and quite a bit above it.
+* "Where's the real one, then? If there ever was one?" [reputation+15, whererealone]
+    He's silent for so long that the water in the pipes can be heard. "There's the wine that one *has*," says Gaspard Monbazin, "and there's the wine that's *there*." He's wiping his nose on his sleeve.
+    "My father was cellar master before me. In that last winter there were strangers in the house, in uniform. They wanted it, all of it, every drop. He took them down there. It was empty. They shot at the barrels." He's looking out into the yard, where the well is. "He never said a word about it," says he. "He only always *counted*."
+    !clue steps
+!heart off
+-> t4_honorine
+
+:: t4_honorine @label
+!show honorine angry, gaspard sad
+honorine: Well, says a voice like a rusty gate. *There's* where the draught's coming from.
+{whererealone ? *He only always counted.* You'd have liked to ask what. | You're blushing from your hairline to your knees, and there's nothing to hide behind but laundry.}
+She's standing between the sheets with her stick. She's seventy-one. She's in black silk, she's got a corkscrew hanging round her neck, on a ribbon, as others wear a cross. She's looking at the duck.
+honorine: I fetched you, says Honorine de Sainte-Ombre, because you sent back that glass. I thought, there's one who can tell. And then I lay awake for a week, because there's one who can *tell*.
+!heart
+{sheherself ? You see her in front of you, in a nightdress and rubber gloves, stirring. | {climbedin ? You're climbing out of the tub. There's no way of doing that with dignity. She watches it through to the end. | Gaspard's looking out of the window. He's counting.}}
+? She could have you thrown out. You could have her arrested. You're standing face to face between two damp sheets, and through the thin linen, yours and the bed's, one can see the pair of you like something on a slide.
+* "Why did you do it?" [reputation+17, whytub]
+    honorine: I was *born* in that bed upstairs, says she. She says it as if you'd asked her the way. "They came with a tape measure. In my bedroom. There was a young man, he was thirty or so, who lay down on it to see how long it was. With his *shoes* on." The stick's trembling. "I've got nothing left that anyone would want to look at. You'll find that out, some day. One stands in the middle of a room, and they look round for the *owner*. (She's looking at your ruined dress, at the bare wet shoulder.) They're looking at you as if you were on fire," says the old lady. "Do you know how I envy you that? I could *hit* you."
+* "I'm being blackmailed. It's got to do with your cellar, and my backside." [leverage+15, exposure+13, bold, toldmadame]
+    She wants to see it. She puts her glasses on for it. She studies the picture for a very long time, at arm's length, and then close to, while you're turning all the colours of the evening. "That's a good apron," says Honorine at last. "It was my father's." She's handed it back to you.
+    Something's happening round her mouth, it's like a door that nobody's opened since the war. "In my day," she says, "I climbed *up* on the thing. In the summer of seventy-six. There's no photo of *that*. I've always regretted it." And then she's grown quite hard again. "Capdeville," says she. "He's the only one who's got a tripod."
+* "Tell them. Tonight. Before he makes *me* do it." [reputation+20, tellthem]
+    "In front of three hundred people?" she asks. "In front of the *bishop*?" "I've been standing there for two hours," you say, "in front of three hundred people, and I'm practically wearing a *puddle*." You've got your teeth clenched so that they don't chatter.
+    "It doesn't kill one. I thought it would. It's like that water in the first moment. And then it's just your skin." She's looking you up and down, once, quite slowly. It's not a kind look. It's the look of somebody who's standing at the edge of a pool, and is testing it with her stick.
+!heart off
+-> t5_tub
+
+== 5 | The Expert | cellar | aurelien worried, honorine cold
+
+:: t5_tub @label
+!show aurelien worried, honorine cold
+{tellthem ? She hasn't said yes. She's standing in front of the mirror, and is practising with her chin. | {toldmadame ? She's asked if she might have another look at the picture. | You've put a sheet round your shoulders. It's got a monogram.}}
+There's a knock. It's Aurélien Castagnède. He's got wine in his hair. He's holding a candle, and behind him there's a woman with a fan, who's pushing him.
+aurelien: Madame Larrieu says I'm to tell you something, says he. He's looking at the tub, at the red line. He walks up to it. He bends down, he puts that famous nose right in, and stays there. Nothing's moving in his face. "It's a bathtub," he says. "I can see it. It ought to *stink*." He's turned round. He's as white as the sheets. "I've certified a *bathtub*."
+!clue nose
+You're the first who starts laughing. It's nerves.
+"You can't," you say, "you can't *smell*. You said it was real, and you can't," and Honorine's sitting down on the mangle.
+!heart
+{howlong ? *It tasted wet.* He'd told you that himself, with his knee against yours. | {oweme ? He still owes you something. You look at him. He knows it. | He's looking at the white streaks on you. "You did that for *me*," he says.}}
+So that's how it is. There's one single man in the world who can prove that it's a fake: the one who said that it isn't. He'd only have to say *why*.
+? You're all standing round a tub like people at a christening, and every one of you is holding somebody else's ruin.
+* "Then we've *all* got something. Everybody say what he's got on whom." [leverage+21, thrill+13, roundtub]
+    It takes a while, it's complicated. Solange has got Aurélien. Aurélien has got Honorine. Honorine's got Gaspard, on account of the stirring. Gaspard's got you, in an apron. "And I've got *all* of you," you say.
+    You're standing in the middle, dripping, with one strap, and are turning round on your own axis, from one to the next, and they're all looking at you, and nobody's looking below the chin. It's the oddest feeling of the entire night. "And Capdeville thinks that *he's* got us," says Solange Larrieu. She's opened her fan. She's smiling, behind it. One can tell from her eyes.
+    !clue fan
+* Go up to Aurélien. Hold your wrist under his nose. The red one. "Nothing?" [thrill+17, au+3, exposure+9, wristnose]
+    He's taken it with both hands. He's shut his eyes. You can feel him breathing in, along the vein, up to the elbow, it's tickling, you've got goosebumps right up to your scalp, and all the others are looking extremely hard at the mangle. "No," says he at last.
+    He isn't letting go. "But it's *beating*. That's something. I'd forgotten that things do that, underneath." His forehead's sunk down on to your bare arm. "They'll tear me to pieces," he's saying into it. "Probably," you say. "I'll lend you my dress."
+* "How many people have bought it?" [reputation+15, leverage+16, howmanysold]
+    Honorine's got a book. She knows it by heart. "The bishop," says she. "The prefect. Two banks. A pop singer." They'd given it as wedding presents. They'd drunk it at funerals. "And nobody's *ever*," you say. "One," says Honorine.
+    "There was a plumber from Langon. He won it in a raffle. He brought it back. He put it on the table there, and said, 'Madame, I'm a simple man, but that's *jam*.'" She's smoothing her black silk. "I had the dog set on him," she says. She's looking at her hands. She's blushing, one wouldn't have thought it possible any more, quite faintly, like the very last of a sunset.
+!heart off
+-> t5_choose
+
+:: t5_choose @label
+~ cork
+< Where are you hiding, {name}? The fifth is on the trolley. If you aren't in your chair in five minutes I'll start with row one
+~ cork
+< They're singing for you
+{roundtub ? You've all got each other. It feels a bit like a family. | {wristnose ? He's still holding your wrist. | "*That's jam*," says Honorine to herself, and shakes her head.}}
+You can hear it through the floor. Three hundred people stamping, in time: *In white. In white. In white.*
+!show honorine intense, gaspard worried
+{whytub ? "With his *shoes* on," murmurs the old lady once more. | {toldmadame ? "Seventy-six," murmurs the old lady. "What a summer." | "It's like water," murmurs the old lady. She's trying it out. "In the first moment."}}
+!heart
+She's got up. She's looking at you, they're all looking at you: a cheat, a forger, a stirrer, a fan.
+? And you, the barefoot one, who wanted to know. The stamping's getting louder.
+* "Bring up *all* of it, Gaspard. The nine hundred. And glasses. It's going to be drunk tonight, as what it is." [reputation+25, thrill+20, bold] -> t6_table
+    honorine: As *jam*? asks Honorine. She's gone quite pink.
+* "I'm going down there by myself. I'll say it. With my back to them." [exposure+20, thrill+23] -> z_red
+    "Take the *apron*," says Honorine de Sainte-Ombre. She's got tears in her eyes. "It's hanging behind the door."
+* {if tastedwater} "Gaspard. The well. What did your father *pour* in there?" [leverage+22, thrill+16] -> x_sixth
+    He's sat down on the edge of the tub. He's laughing without a sound. "Eighty years," says he. "I thought nobody'd ever *ask*."
+* "How far is it to the river?" [thrill+19, exposure+7] -> z_barge
+    "Four hundred metres," says Gaspard. "Through the Merlot. You've got the tide at three."
+
+== 6 | The Finish | courtyard | honorine smile
+
+:: t6_table @label
+!pause
+Someone had wanted to hang a coat round you. You'd shaken your head. They should *look*.
+They rolled it out into the yard, in wheelbarrows. The tiers had come up, all three hundred, with their candles, because it had turned out that the duel was going to take place in the open air.
+!heart
+You were standing on the rim of the well in that dress. There wasn't a centimetre of it that hadn't been drunk already. The wind had got into it, and into you, and each candle in the yard was turned up towards you, and you thought: *now he'll do it*. You could see him, over by the steps, with his thumb on his phone.
+"This is the 1945," you called, and held up a bottle. "It's worth four thousand a glass. Who'd like some?" Every hand was up.
+? "It was made last October, in the bath."
+* Pull the cork with your teeth. Drink from the bottle. Wipe your mouth on your bare arm. "It's *nice*!" [thrill+27, exposure+15, bold]
+    It was. That was the ridiculous thing. It was sweet, it was silly, it was like the end of a summer. It was running down your chin on to your chest, and you were laughing, and there was a deathly hush.
+    "It really is quite *nice*," said the prefect's wife, all of a sudden. She'd had one at home for a year, on a small cushion. She'd never dared. She sat down on the steps in her good dress, and held out her glass. "Fill it up," said she. "Right to the *top*."
+* Look at Capdeville. "And *he's* got a photo of my backside. Pass it round. It's from the same cellar." [exposure+21, leverage+20]
+    There was a wave of heads turning. He was standing there with the thing in his hand, like someone who's been caught with a spoon. "It's art," he stammered. Honorine'd taken it from him. She'd put on her glasses. She held it up beside you, she compared. You'd gone red all the way round. "It's *authentic*," said the old lady loudly. "It's the only thing in this house tonight that is." It got a round of applause that made the pigeons fly up.
+* Give the first glass to Aurélien. "Well? What do *you* say?" [reputation+26, thrill+15]
+    He'd drunk it. He'd looked round, at three hundred faces, from habit. He put down the glass. "I say that it's wet," said Aurélien Castagnède. "I've been saying that to myself for a year. I can't taste anything, ladies and gentlemen. I've got no idea. You'll have to find out for *yourselves*." You've never seen so many people look so frightened of a glass. And then the bishop shut his eyes, and took a sip. One could see him *thinking*. "Raspberries?" he asked, quite timidly.
+!heart off
+!pause
+!hide
+!bg courtyard
+!show honorine smile, gaspard smile
+They'd stared at each other until it stopped being embarrassing.
+By dawn there were nine hundred empty bottles in the yard, and three hundred people sitting on the ground between them with pink teeth. They'd told each other everything. *I like it sweet. I've never been able to tell the difference. I put ice in it.* You'd lent the dress to the prefect's wife. She'd wanted to know what it's like.
+The company sent somebody with a tape measure on the Monday. There was a long table standing in the yard, right through the gate and out on to the road. They were sitting there, the whole village. There wasn't any price on anything. "Who does this belong *to*?" asked the man. They looked at each other. Someone passed him the bread.
+It's still standing there. It's got longer. Honorine sits at the head, in her nightdress, if she feels like it.
+On the first of October they roll out the tub. There's always somebody who gets in.
+You come barefoot. Nobody turns round any more when you come across the yard. They just move up.
+You hold out your glass to whoever's got the jug. It's red. You don't know what it is. You've no idea.
+You drink it.
+"Well?" says Gaspard.
+"More," you say.
+!end table
+
+:: z_barge
+!pause
+Everyone had seen you go. They'd stared after your bare back until it was round the corner of the house.
+The Merlot grabbed at you with both hands. You ran through it, downhill, with the bell behind you, and three hundred voices, and then lanterns, a long swaying chain. They'd come after you. They wanted to see the fifth stain.
+The river was brown and wide, and it was lying there like something asleep. There was an old barge at the jetty, a flat thing for sand. There was a light on it.
+!heart
+"You're going out with the tide?" you called.
+"At three," said the woman at the tiller. She was sixty, she had a pipe. She looked at you. Then she looked past you, at the lanterns.
+"What are you *running* from?" asked she. "Is that blood?"
+You looked down at yourself, by the light of her lamp.
+? You were soaked and scratched and as good as bare, and you had the whole wine list on you.
+* "That's a Chambolle. That's a Loire. That one's a blackmailer." [thrill+22, reputation+16, bold]
+    She'd listened to it to the end, with her pipe in her mouth. "I only drink *beer*," she said. She'd put out her hand. It was like a piece of rope. You jumped. The jetty was full of people by then, holding up their candles, there was one at the front with a silver jug, he was up to his knees in the mud. "*Mademoiselle! The rules!*" he was calling. The gap got wider. It was two metres, it was five. "*Pour it in the river!*" you shouted.
+* Pull it over your head. Throw it to them. [thrill+27, exposure+22, bold]
+    You did it on the jetty, at the last second, with your back to them, just like in the picture. It stayed hanging on a post, stiff, red and white, with its arms out. You heard it go through them, three hundred people, one single breath. By then you were in the water.
+    It was warm, it was as thick as soup. It covered you up to the chin, at last. When you came up beside the barge there was a jersey hanging over the rail. "They've got what they came for," said the woman with the pipe. "Look. They're *kneeling* in front of it."
+* "Somebody who wanted to see if I'd go wrong." [reputation+21, leverage+10]
+    "And? Did you?" "Twice," you said. She'd laughed. She untied the rope. You were sitting on the sand in the bow, with your arms round your knees, and the current took hold, softly, like a hand on one's back. Your phone buzzed. *I'll send it to everybody*, it said. You held it out over the side. It was still lit when it went under. There was a little green light, going down and down, with your bare back on it. The fish were having a look at it.
+!heart off
+!pause
+!hide
+!bg river
+In the morning there was mist. It smelled of salt. You hadn't noticed it at first, because there was nobody there whom you'd have had to tell.
+She'd made some coffee, in a tin pot. It was terrible.
+"What does it taste of?" she asked. She'd heard that you were some kind of an expert.
+You held it in your mouth. You could feel it, how they were coming up, all the words, in their little white dresses. You waited until they'd gone past.
+"Coffee," you said.
+The woman with the pipe nodded. She turned the tiller a bit to the left.
+There's an open sea, back there. You could see it by now, a bright line. It hadn't got a label on.
+!end barge
+
+:: x_sixth @label
+!pause
+!hide
+!bg courtyard
+"They were coming up the drive," says Gaspard. "He could hear the lorries. He'd got all of the forty-five down there, every barrel. It was the best thing that he'd ever made. He'd got twenty minutes. He knocked out the bungs. It ran along the gutter, across the yard. It ran down into the well."
+He's leading you out by the wrist. Down below they're still stamping. *In white. In white.*
+gaspard: Thirty-one steps, says he. He tied a stone to the last barrel and let it down whole. It's still lying there. It's been leaking for eighty years. A drop a day.
+!clue steps
+!clue water
+!heart
+You're standing at the rim, in rags of other wines. You look at the bucket. You think of that waiter, *to rinse with*. You think of the whole village, that does its cooking with it, and its washing. They're christened in it. *A glass of water on every tray.*
+? Nobody ever says what it tastes of.
+* Run down. To the table. In front of everybody. Take the *sixth* glass. [thrill+25, exposure+17, bold]
+    You take the steps three at a time. They cheer as you come in, dishevelled, scratched, wet, more bare than not. Capdeville's holding out the fifth to you, under its glass bell. You go right past it. You pick up the water. You see his smile slip.
+    "Mademoiselle, that's only to," says he. You drink it. You shut your eyes. The microphone's on. And you *say* it. You say it as it comes, it takes you quite a while: chalk. Iron. Snow. A lorry in the distance. A man who's running. *Black cherries.*
+* "Who else knows?" [reputation+20, leverage+19]
+    "Everyone," says Gaspard. "Haven't you noticed? There's nobody who's ever moved *away* from here." You look round. The windows are full of candles. The waiters have come out on to the steps, and the cook, and the man who does the drive. They're standing there in the dark, quite still, and they're looking at you.
+    It isn't how the tiers look. "We don't say anything about it," says the cook. "If somebody notices, he may stay. There was a plumber." She's blowing her nose. "You drank out of the *bucket*," says she. "Like a horse. We've been watching you the whole evening. We were so *hoping*."
+* Climb in. Down the iron rungs. You've got to know. [thrill+26, exposure+10]
+    Thirty-one. You're counting them aloud, it echoes. The dress catches on the last rung but three, it's had enough, it stays there. You let yourself down into the water as you are. It's black, it's icy, it closes round your bare shoulders like a collar. You take a breath. You feel for it with your feet.
+    And there it is. It's lying on the bottom, round and patient, as big as a calf. You put your arms round it. It's *warm*. There's something beating against your stomach, quite slowly: a drop. A drop. It was made on the last night of a war. You hold on to it until you're out of air.
+!heart off
+!show aurelien shocked, honorine soft
+It's got quiet down there, at the table. Aurélien Castagnède's got the water in his hand. He's lifted it only out of politeness.
+He's put it down again. He's staring into it. You can see his nostrils move.
+"*Cherries*," says he.
+He says it like a word in a foreign language that he used to dream in. He's started to cry. He's drinking, he's holding out the glass. "There's *cherries* in there! Can't you, is there nobody who," and the tiers are looking at one another, and one after the other, hesitantly, they're reaching for the water. It's been standing in front of them for years.
+Honorine's got to her feet. She's holding on to her stick.
+"*Papa*," she says to the glass.
+!pause
+No one won. One can't, against water. It isn't worth anything, it comes out of the ground.
+The man with the tape measure bought it in the end, the whole house, cheaply. He had the well tested. *Drinking water*, it says in the report. *Slightly hard.* He had a proper pipe laid from the town. He moved out again in the spring. He said that he couldn't put his finger on it, but there was something *missing*.
+You've got the room over the yard. You go down in the mornings, barefoot, with the bucket, in an old leather apron. The sun's on your back, all of it. There's always somebody at a window. You say good morning.
+A drop a day, Gaspard's worked it out. It'll last until about 2090.
+There's a stranger standing at the gate today. He's got dust on his shoes. He's asking if he might have a glass of water.
+You give it to him. You don't say anything. You're leaning on the rim of the well, and watch.
+He drinks it. He says thank you. He's half turned away already.
+And then he stops. His eyebrows have gone up.
+Behind you, in the house, very softly, all the windows are opening.
+!end sixth

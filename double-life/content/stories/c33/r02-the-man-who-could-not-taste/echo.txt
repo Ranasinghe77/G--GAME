@@ -1,0 +1,60 @@
+:: hook
+"Take it back, please," you say. "It's corked."
+
+It's a restaurant with starched napkins. You're here because somebody'd invited you, and then he hadn't come. You've ordered one single glass of the second cheapest.
+
+The waiter's looking at you. The tables on both sides are looking at you. You've got the wrong shoes on for this place, and a dress whose strap won't stay up, and you can feel it, how you're beginning to blush. "The other guests," says the waiter, "were *very* satisfied with it."
+
+It's gone quiet. A man by the window has put down his fork.
+
+At the table in the corner there's an old lady in black, with a corkscrew round her neck. She's drinking the same wine. She sniffs at it. She pours it slowly into the flowers.
+
+"Mademoiselle," says she. "What are you doing in October?"
+
+? They're all waiting for what you'll say. You've got a taste of wet cardboard on your tongue, and you're *right*.
+* "Being stared at, by the looks of it." [thrill+6]
+    "Good," says the old lady. "Then you've had some practice."
+* "Sending things back." [reputation+5]
+    She laughs. It's like a rusty gate.
+* Smell the glass once more. "It isn't the cork. Somebody's *swapped* it." [leverage+6]
+    The waiter's gone the colour of the napkin.
+
+:: echo_aurelien {if end=lemon or end=corked or end=red or end=sixth}
+~ aurelien
+< Castagnède. I read faces on the train, one doesn't lose that. Yesterday there was a man who had YOURS. Not the features. The expression. The one you have with a Pauillac
+* > How does somebody have my expression? [leverage+7]
+    < By practising it. For a long time. In front of a mirror, I should say, with a photograph
+* > What was he drinking? [thrill+6]
+    < Nothing. He was looking out of the window. We were passing your house
+* > Ask him, next time. [reputation+5]
+    < I did. He turned to me, and there was mine
+
+:: echo_solange {if end=red or end=corked or end=palate or end=house}
+~ solange
+< Larrieu here. I'm doing Capdeville's books, there's an account that doesn't belong to anyone. It pays in something for every evening on which you've been seen in public
+* > How much? [leverage+7]
+    < It depends. There's a table. "Smiles: 5. Blushes: 40. Looks round: 300"
+* > Who's paying? [thrill+6]
+    < It says "Subscriber". He's been a member for longer than you've had the dress
+* > Close the account. [reputation+6]
+    < I've tried. One needs two signatures. The second one's already there, and it's yours. It's a very good one
+
+:: echo_gaspard {if end=table or end=sixth or end=barge or end=palate}
+~ gaspard
+< Monbazin. The nephew's typing. There's a bottle turned up in the cellar that isn't ours. It's got a label with your name on
+* > What year? [thrill+6]
+    < Next year
+* > What's in it? [leverage+7]
+    < I held it up to the lamp. It's water, I think. And there's a rolled-up bit of paper. It says "Please don't open until she's thirsty"
+* > Pour it away, Gaspard. [reputation+5]
+    < I did. There was another one behind it
+
+:: echo_honorine {if end=barge or end=table or end=lemon or end=house}
+~ honorine
+< Sainte-Ombre. I do not like these machines. A gentleman came to look at the bedroom. He took his shoes off, which I appreciated. He asked which window you had stood at
+* > I never stood at your window. [leverage+6]
+    < That is what I told him. He said: "Not yet"
+* > What did he look like? [thrill+7]
+    < Polite. I have been trying to remember more than that since Tuesday
+* > Set the dog on him. [reputation+6]
+    < I did. It lay down in front of him and showed its stomach
