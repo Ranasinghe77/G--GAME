@@ -1,0 +1,60 @@
+:: hook
+There's a jar on your doormat. It's got no lid, and it smells faintly of olives.
+
+There's just one strip of paper in it. It isn't folded. *One a day*, it says, in upright letters, in blue ink. *No questions.*
+
+You look up the stairs. You look down the stairs. The light's on, it's the old kind, it's ticking. It'll go out in a moment.
+
+You turn the paper over, and that's when it goes out.
+
+? Somebody's standing on the landing below, and they aren't breathing, either.
+* "Is that a dare?" [thrill+5]
+    "That's a question," says a man's voice, rather out of breath. It sounds as if he was smiling.
+* Hold the strip against your warm phone. [leverage+5]
+    There's something coming up on the back. It's brown and tiny. It's *numbers*.
+* Sit down on the stairs, and wait for the light. [reputation+4]
+    Two floors down somebody else has sat down too. You wait together for quite a while.
+
+:: echo_iker {if end=only_questions or end=half_second or end=two_hands or end=night_boat or end=sandwich}
+~ iker
+< i lied today. at the dentists. she asked if it hurts
+< {end=only_questions ? you were out for eleven minutes and the tap was running when you came back. i know you noticed | i didnt turn on anything. i thought youd be proud}
+* > Does it hurt? [reputation+4]
+    < thats a question
+    < yes. a bit. only when its raining
+* > Tell me something true. From very low down. [thrill+5]
+    < i still hate olives
+    < i still buy them
+* > Can you hide something for me? No questions. [leverage+6]
+    < i know a very good larder
+
+:: echo_maite {if end=only_questions or end=two_hands or end=night_boat or end=half_second or end=fourth}
+~ maite
+< i have added something up. it comes to you
+< somebody is spending a lot of money to find out where you sleep. its in very small amounts. thats how i know its serious
+* > Can you see who? [leverage+7]
+    < not who. when. always on a thursday. always after youve been brave
+* > How do you live in a wall? [thrill+3, reputation+3]
+    < you sing the anthem of uruguay. and you listen for somebody peeling apples
+* > Write me one. A dare. A proper one. [thrill+6]
+    < look under the 9 on your front door
+
+:: echo_koldo {if end=sandwich or end=only_questions or end=right_address or end=two_hands}
+~ koldo
+< {end=right_address ? I'm not supposed to write to you. I just wanted to say that I drove slowly. I drove as slowly as I could | There's a grey car in front of your house. It isn't mine. He's doing it all wrong}
+* > {end=right_address ? Did she say anything? | What's he doing wrong?} [reputation+3, leverage+4]
+    < {end=right_address ? She counted. Under her breath. The whole way | He's looking at your window. One looks at the bakery. Then one sees the window}
+* > Look at your watch, Koldo. [thrill+5, leverage+3]
+    < {end=right_address ? I haven't got one any more | How long do you need}
+* > What have you got on it today? [reputation+4]
+    < Egg
+
+:: echo_begona {if end=fourth or end=right_address or end=half_second}
+~ begona
+< {end=right_address ? I've had the wall plastered. I left the room as it is. One needs it again sooner than one thinks | The third stair's loose. Whoever's been coming up at night knows that. So he's been here before}
+* > {end=right_address ? How can you still write to me? | Who has got a key, apart from you?} [leverage+5]
+    < {end=right_address ? You're still in the house book. In green. I don't rub people out | Nobody. But people do put down their coats, when they come to lunch}
+* > What do I do with somebody who's threatening me? [reputation+5, leverage+4]
+    < What does he like to eat
+* > Is there any soup left? [thrill+2, reputation+4]
+    < There's always one plate too many. That's how one does it
