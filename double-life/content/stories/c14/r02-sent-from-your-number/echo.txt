@@ -1,0 +1,89 @@
+:: hook
+Six o'clock, and your phone buzzes on the edge of the bath.
+
+*Put on the gold one*, it says.
+
+You laugh out loud. There's only one gold one. It hangs right at the back, behind the winter things. You bought it in a sale, for a woman whom you'd have liked to be, and it has never been further than the mirror.
+
+You look to see who it's from. Then you stop laughing.
+
+It's from you.
+
+There's a hockey game tonight, the trains will be full to bursting. You're standing barefoot on the bathroom mat, and the thing's in your hand already. It weighs nothing. You could pull the whole dress through a ring.
+
+? You've gone quite hot, and nobody is even looking.
+* Put it on. And the raincoat over it, buttoned up. [thrill+5]
+    Nobody's going to see it. You say that out loud. The mirror doesn't believe a word.
+* > Who is this? [leverage+5]
+    Nothing. It's only that you see your own thumb in the glass, and it's a bit ahead of you.
+* Put it on, and go without the coat as far as the corner. [thrill+4, exposure+5]
+    A man with a dog walks into a lamp post. You run back for the coat, scarlet, with your heart in your mouth. You can still feel it on your skin at half past nine.
+
+:: echo_marit {if end=two or end=applause or end=season}
+~ marit
+< I was somebody else today. She's got a scar on her thumb and she's dreadfully rude
+< Then a man stopped me and called me by YOUR name. I didn't do anything! I was just standing there
+* > What did he want? [leverage+6]
+    < He wanted to know if I'd still got the envelope
+    < I said yes. I do that. I say yes and then I find out
+* > Which leg were you on? [thrill+6]
+    < ...
+    < oh no
+* > Say you're me. Then tell me where he goes. [thrill+4, leverage+4]
+    < Two fingers?
+    < I'll do two fingers
+
+:: echo_kenji {if end=rain or end=leak or end=draft}
+~ kenji
+< There's somebody running cues on you again. I can tell. The lamp outside your place goes off at 22:10 every night and on again at 22:14
+< Nobody times a lamp like that for nothing
+* > What happens in the four minutes? [leverage+6]
+    < Somebody crosses the street
+    < I counted his steps. 31. He's rehearsed it
+* > So stand by, stage manager. [thrill+6]
+    < Standing by
+    < I've got the green umbrella and a very big torch
+* > Say stop, Kenji. [reputation+5]
+    < I did
+    < He said sorry. He said he'd thought it was a different house
+
+:: echo_stroud {if end=encore or end=owner}
+~ stroud
+< You were slouching on Thursday. I was at the next table but one.
+< So was a gentleman with a notebook. He wrote down what you ordered.
+* > Did you see his notebook? [leverage+7]
+    < I sat on it.
+    < There are nine pages. You have got a whole page for your hands.
+* > Did he see you? [thrill+5]
+    < My dear, nobody sees a woman of fifty-seven.
+    < It is the only thing I have ever stolen with.
+* > What should I do? [reputation+5]
+    < Let him look. Heels together. Hands open.
+    < They cannot bear it when one has finished with it.
+
+:: echo_rusk {if end=season or end=applause or end=leak}
+~ rusk
+< I've been asked for your list. Somebody wants to buy the old programme. He's offering a good deal more than nine hundred
+< I thought that you might like to know what you're worth these days
+* > Who's asking? [leverage+7]
+    < He didn't give a name. He gave a seat number. F1
+    < There's only ever been one person in F1, and it isn't him
+* > Burn it. Send me a picture of the ashes. [reputation+6]
+    < I can't seem to. I've been sitting here with the matches for an hour
+    < Would you tell me to again? Louder?
+* > Sell it to him. Change number nineteen. [thrill+6, leverage+3]
+    < To what?
+    < Oh, that's wicked. Oh, he'll do it, too
+
+:: echo_doug {if end=encore or end=owner or end=two or end=rain or end=draft}
+~ house
+< This is Doug. From the train. I don't expect you'll remember
+< I just wanted to say that there are men outside my work asking about you. In my canteen!! They've got your picture
+* > What did you tell them, Doug? [leverage+6]
+    < I told them about my dental implants for forty minutes
+    < One of them's booked an appointment
+* > Look them in the face till they blush. [thrill+6]
+    < I tried
+    < It was me
+* > Thank you, Doug. Go home. [reputation+5]
+    < I'm going by train. I'm standing by the second door. I thought, somebody ought to
