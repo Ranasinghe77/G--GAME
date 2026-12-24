@@ -28,7 +28,7 @@ At 11:31 a streetcar pulls up in front of you, though you hadn't put out your ha
     < A man with a notebook came here too. I told him that I had put up a fight.
     < He wrote it down. He believed me. It has been a wonderful day.
 
-:: echo_everett {if end=seat or end=copy or end=expired or end=wrong}
+:: echo_everett {if end=seat or end=copy or end=wrong or clue_frame}
 ~ everett
 < Question one. Are you awake
 < Question two. Are you wearing anything that reflects
@@ -54,7 +54,7 @@ At 11:31 a streetcar pulls up in front of you, though you hadn't put out your ha
     < It is RED.
     < You are the only one who ever checks. Hold on please.
 
-:: echo_cyril {if end=seven or end=expired or end=gordon or end=void}
+:: echo_cyril {if end=seven or end=expired or end=gordon}
 ~ cyril
 < THIS IS CYRIL. I HAVE AN ADDRESS NOW. THERES A DOOR ON IT AND EVERYTHING
 * > Cyril, that's wonderful. Do you sleep there? [reputation+3]

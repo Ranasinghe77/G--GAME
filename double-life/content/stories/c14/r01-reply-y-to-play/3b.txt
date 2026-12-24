@@ -298,14 +298,14 @@ There's a night shelter on Sherbourne Street, she says, with ninety beds and hal
 bernadette (worried): Walter hadn't any.
 "He had a grandson."
 
-bernadette (sad): Yes. *Had.* That's how he always said it. *I had a grandson.* Every Friday. He could talk about that man for an hour, he'd get as far as the boat, and then he'd take off his glasses. We never liked to ask him how it happened. {told_y ? When your message came, Halyna had to stop the car. We think that somebody's playing a very cruel joke. | When he hung that picture up, we bought the heather for it.}
+bernadette (sad): Yes. *Had.* That's how he always said it. *I had a grandson.* Every Friday. He could talk about that man for an hour, he'd get as far as the boat, and then he'd take off his glasses. We never liked to ask him how it happened. {told_y ? When your message came tonight, not one of us could speak. We think that somebody's playing a very cruel joke. | When he hung that picture up, we bought the heather for it.}
 
 You look round the edge of a fir tree.
 
 In the front row, the dead man is having a free muffin.
 
 ? A minute ten. You're the only person in the world who's got both halves of this.
-* Take her by the wrist and walk her over to the front row. [reputation+6, introduced, ev_knows]
+* Take her by the wrist and walk her over to the front row. [reputation+6, ev_knows]
     "Bernadette, this is Everett. Everett, they thought you were dead."
     It isn't how you'd have done it with more time. She puts both hands on his face, in front of eleven nurses, as if she were checking it for damage. He's still holding the muffin.
 * Go to him by yourself, and tell him what Walter did on Fridays. [ev_trust+2, ev_knows]
@@ -404,7 +404,7 @@ It's the voice that has been telling you to hold on since 11:38. Every message a
 
 halyna (cold): That's Walter's place. We make him one every Friday. We don't move it.
 
-{introduced ? Bernadette has told them. You can see that they want it to be true and don't dare. | {told_y ? "This is him?" says Cyril hoarsely. "This is the fella says he's..." | They're looking at a man in a dinner jacket who's got his hand on a dead friend's coffee.}}
+{ev_knows ? Bernadette has told them. You can see that they want it to be true and don't dare. | {told_y ? "This is him?" says Cyril hoarsely. "This is the fella says he's..." | They're looking at a man in a dinner jacket who's got his hand on a dead friend's coffee.}}
 
 Everett picks up the cup. He takes the lid off. He drinks some, and he pulls a face.
 
@@ -483,7 +483,7 @@ You turn round.
 
 They're standing outside the window, in the snow, in a row, with their paper cups. Five of them. No one's shouting. They've got the faces that people have when the house lights go up and it wasn't such a good play after all. Cyril's head is bare. He holds up the real one, just for a second, between two fingers, and puts it away.
 
-{introduced or told_y ? The worst of it is that they've been told who he is. Bernadette takes one step towards the glass, and stops. | "Don't tell them," says Everett. "Please. Who I am. Let them think it was nobody."}
+{ev_knows or told_y ? The worst of it is that they've been told who he is. Bernadette takes one step towards the glass, and stops. | "Don't tell them," says Everett. "Please. Who I am. Let them think it was nobody."}
 
 everett (sad): Question one.
 
