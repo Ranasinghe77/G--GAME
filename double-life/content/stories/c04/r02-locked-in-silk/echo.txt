@@ -1,0 +1,65 @@
+:: hook
+"Stand still, please," says the woman with the pins.
+
+You've been standing still for an hour. It's a back room in the Rue de Sèze, with a fan and no window. They'd stopped you in the street. *Would you, for one evening? It's for charity. You only need to stand up straight.*
+
+It's the most beautiful dress that you've ever seen. It's cream. It's as thick as a curtain. It's running through her fingers like water, and she's handling it as if it might wake up.
+
+"Did *you* make that?" you ask.
+
+The seamstress stops. She's got nine pins in her mouth. She's looking at the door.
+
+Then she's taken your hand, and put it on the inside of your own wrist, where the pulse is. She's held it there. She's looking you in the eye, imploringly, and shaking her head.
+
+? "Two minutes!" somebody's calling outside. You can hear them, through the wall. It sounds like the sea.
+* "What do you mean? Mustn't I get nervous?" [leverage+5]
+    She's nodding. Then she's shaking her head. Then she's shrugged, and there are tears in her eyes.
+* "How do I look?" [thrill+5]
+    She's looked at you for a long time. She's taken out one pin. "*Legible*," whispers Colombe Attia.
+* "It'll be all right. I never blush." [reputation+4]
+    She's crossed herself.
+
+:: echo_colombe {if end=text or end=threads or end=thermostat or end=locksmith}
+~ colombe
+< Somebody has ordered something. By post. He sent his own measurements for you. They're correct to the centimetre
+< I didn't know that you had a scar on the inside of your left arm
+* > Nobody knows that. [leverage+7]
+    < He'd like it to be cut so that one can see it
+* > What does he want written on it? [thrill+6]
+    < He says that it's already been written. I'm only to leave ROOM
+* > Send him a coat, Colombe. A thick one. [reputation+5]
+    < With pins in it
+
+:: echo_baroness {if end=first or end=naked or end=mannequin}
+~ baroness
+< My dear. I was at the opera. There was a gentleman in the box opposite who did not look at the stage. He was holding a thermometer out of the box
+* > A THERMOMETER? [leverage+6]
+    < He asked me at the interval at what temperature one can tell that you're lying
+* > What did you say? [thrill+6]
+    < I said that you go white, not red. I thought he ought to have something to look for
+* > Did he blush? [reputation+4, leverage+2]
+    < That's just it. NOTHING. Not at the ears, not anywhere. I've never seen such a well-insulated man
+
+:: echo_idris {if end=locksmith or end=river or end=text}
+~ idris
+< It's about your front door. I've looked at the lock. Somebody has opened it, but not with a key
+< He was patient. He did it beautifully. He LISTENED to it
+* > When? [leverage+7]
+    < Several times. He always locked it again afterwards
+* > Can you put in a better one? [reputation+5]
+    < I've put in one that hums when it's touched
+    < It's a B flat
+* > Leave it as it is. I'd like to be there when he comes. [thrill+7]
+    < Then I'm going to sit under the table with a file
+
+:: echo_salon {if end=thermostat or end=river or end=mannequin or end=naked or end=threads}
+~ salon
+< Row one here. We've got something to tell you and THIS time we're telling you beforehand
+< There's going to be a man at the next reception who asks everybody when you were last alone
+* > Thank you. That was decent. [reputation+6]
+    < We've been practising
+    < We've burned the petticoats
+* > What are you going to tell him? [leverage+6]
+    < Forty different things
+* > Look at his neck and pay him a compliment. [thrill+7]
+    < Oh we ARE going to have fun
