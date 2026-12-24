@@ -1,0 +1,90 @@
+:: hook
+The box is light, and it has no sender. Inside, in tissue paper, lies a mask of black lace, still a little warm, as if somebody had just taken it off. Under it are a pair of long satin gloves, a door key on a green ribbon, and a card. *Katendrecht, third floor. Forty thousand people are expecting you. You go on at midnight.*
+
+You've never been to Rotterdam. The lace fits as if it had been waiting for you. You turn the card over. The back is in another hand, very small and very tidy.
+
+*They'll tell you everything. Whatever comes in, do not look to your left.*
+
+? The key's already turning. On the desk, in the dark, a small red light goes on.
+* Tie on the mask before you look round the room. [thrill+3]
+    Sensible. The camera was already running.
+* Look to your left at once. [exposure+3]
+    There's a lamp. There's a pair of green curtains, and one of them hangs a little.
+* Lean in to the microphone and breathe. [leverage+2]
+    Somewhere a counter jumps from nothing to nine hundred.
+
+:: echo_menno {if end=open_bridge or end=bell or ally=menno}
+~ clip
+!buzz
+< {end=bell ? At half past one I heard a spoon against a glass. It took eight seconds. I have written it in the log as a vessel. | They have sent me the regulations back. Somebody has put in a tenth paper clip.}
+< I bought a new keyboard. I miss the n.
+* > What does the log say about me? [thrill+3]
+    < One line for every night. *Light on, 23:58. Light off, 01:31. All well.*
+    < It is four hundred and thirty-one lines long. I counted themm.
+* > Has anybody asked for me? [leverage+3]
+    < A woman with a very quiet car. She wanted to know from which window one sees yours best.
+    < I told her that the bridge was closed.
+* > Go to bed, Menno. [reputation+2]
+    < In a minute.
+    < It is still possible that you will say something.
+
+:: echo_onzin {if end=banned or end=nineteen or end=percent}
+~ onzin
+!buzz
+< {end=banned ? im banned for life so this message does not exist | zero stars}
+< {end=percent ? hello. its me. i sat in front of your new blinds for an hour. you cant see ANYTHING. i hate it | the coat has been in a magazine}
+* > What do you want? [thrill+2]
+    < somebody bought the old lamp. off the street, where you put it out
+    < paid 400 for it. cash. asked which window it came from
+    < i said it was mine
+* > Dare you to say something nice. [thrill+4]
+    < ok
+    < wait
+    < your left hand
+    < thats it. thats the whole thing
+* Leave him unread. [exposure-2]
+    Three minutes. Then your street door rings, twice, by somebody who wasn't brought up at all.
+
+:: echo_quist {if end=final_stop or end=own_face or end=lights_out or end=nineteen}
+~ buurman
+!buzz
+< Good evening, neighbour. {end=final_stop ? Your forty per cent has been transferred. I have rounded it down, out of habit. | I am writing from a tram. I am told that it is good for me.}
+< I thought you should know that I have been outbid. Somebody else is collecting now. They do not take per cent.
+* > What do they take? [leverage+4]
+    < Everything, I believe. They asked me for your real first name.
+    < I said that I had never known it. It was the most expensive sentence of my career.
+* > Why tell me? [reputation+2]
+    < Because one ought to be warned by somebody with manners.
+* > Which stop are you at? [thrill+3]
+    < Mine.
+    < I had to stand up. The whole tram did.
+
+:: echo_mena {if end=own_face or end=nineteen or end=open_bridge or end=banned or end=percent}
+~ mena
+!buzz
+< {name}!! It is Mena from downstairs. I am learning to type
+< {end=percent ? I heard you last night. You did not laugh one time. I will bring soup, and I will not ring first. | The whole street has kept the curtains. The postman walks in a circle}
+< There is a man here with a question. About the Widow of Pernis!!
+* > What did you tell him? [leverage+3]
+    < That she is dead. Very sad. I cried a little, I was GOOD
+* > What kind of man? [thrill+3]
+    < Tall. He can dance.
+    < I will find out who sent him. It may take all night
+* > Mena, what did she do with the anchor? [thrill+4]
+    < Ah.
+    < Come down and bring a bottle. This one I don't put in writing
+
+:: echo_jikke {if met_jikke}
+~ jikke
+!buzz
+< 1 min. Then I have to work.
+< I got a parcel. A pocket watch. No sender. It runs backwards.
+< Inside the lid is your name. The real one. {jikke_live ? I said sorry to you with my own mouth. So I'm telling you with it too. Call me. | I still owe you ten per cent. This is it.}
+* > Does it tick? [thrill+3]
+    < Yes. Eleven seconds slow. Somebody has been listening to me again.
+* > Who engraves a thing like that? [leverage+4]
+    < Somebody patient. He signed it. People always sign it.
+    < It says: *Is she still brave?*
+* > Throw it in the harbour. [reputation+3]
+    < I did.
+    < It came back. By tram.

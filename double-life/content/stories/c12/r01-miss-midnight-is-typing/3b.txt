@@ -1,0 +1,358 @@
+== 3 | Zero Stars | bar | mena smile
+
+:: b3_door @stars
+mena (smile): No mask. Good. But not one word in there, {name}. Your face they don't know. Your mouth they have at home.
+
+She has walked you to the door of the Fat Gull to make sure that you go in. Through the steamed-up window comes your own voice. It's last night's show, the best bits, on the radio above the fryer, and Ria behind the counter is moving her lips to it.
+
+!hide
+The Fat Gull is four metres of counter, six stools and a snack wall, twenty little lit windows with a croquette behind each of them. You've never before felt so much for a croquette.
+
+~ onzin
+!buzz
+< im here
+< you get one guess. wronng and the lamp goes
+> And if I'm right?
+< you wont be
+
+"What'll it be, love?" says Ria, and the whole queue turns round to hear.
+
+? Forty thousand people know your voice, and at least one of them is holding a tray.
+* Order a kapsalon in mime. [thrill+4]
+    That's chips, then kebab, then cheese, then salad as an apology. It takes both arms and, towards the end, your hips. Somebody claps.
+* Order in the voice of the tram. [thrill+9, exposure+5, tram_order]
+    "One kapsalon, please. Mind the step."
+    Four grown adults move back behind a line that isn't there. "You're good, love," says Ria. "But I'll tell you who does it better," and she points her tongs at the radio. At you.
+* Order in your own voice, and see who stops chewing. [exposure+8, leverage+7]
+    "One kapsalon, please. Lots of garlic." Three people stop chewing. Two of them look at the radio, and at you, and decide that it can't be. The third goes on chewing much too hard.
+
+-> b3_guess
+
+:: b3_guess @stars
+Three customers with a phone in front of them. A docker with a swallow tattooed on his neck. A woman in white clogs with a crossword. And a man in a floor-length coat the colour of good mustard, who's photographing his own sleeve.
+
+~ onzin
+< tick tock
+< nice lobsters
+
+You look down. You did change. You changed everything except the socks.
+
+?12 He can see you. You've got one guess, and a kapsalon getting cold.
+* The docker. [met_joost]
+    You put a finger on his tray. He goes red right down to the swallow.
+    "I'm only Joost," he whispers. "I drive the night run to Basel. You're the reason that I'm not in a ditch." He gives you his last bitterbal. It's a wonderful moment, and you've lost.
+* The woman with the crossword. [met_an]
+    "Eight letters," she says, without looking up. "*Middle of the dark.* I filled it in when you walked past. You breathe exactly the same, dear." It's the night nurse. You would like to hug her. You've lost.
+* The coat. [guessed, leverage+6]
+    You walk over, take the phone out of his hand, and type it in yourself. *zero stars*. In your own pocket, something buzzes.
+* Wait. He'll give himself away.
+    He doesn't. The seconds go by. Then a chip lands on your shoulder, from the left, thrown by an expert.
+
+-> b3_coat
+
+:: b3_coat @stars
+!show delano smirk
+delano (smirk): Zero stars. For the sauce, I mean. You I'm still deciding.
+
+{guessed ? He takes his phone back from you with something like respect. | He has won, and he wears it like the coat.} Delano Wijngaarde, thirty-three, a voice like a brass band in a stairwell. He looks you up and down, and frowns.
+
+delano (calm): You're small. On the curtain you're three metres.
+
+me: On the *what*?
+
+{asked_lamp ? "You wanted to know what it is with me and your lamp," he says, and puts down his fork. "Come. Bring the chips." | He puts down his fork. "You really don't know," he says, quite slowly. "Come. Bring the chips."}
+
+!bg harbour
+The quay is cold and smells of diesel. He takes you by the shoulders and turns you round, and there, above the roofs, on the third floor, is a bright green window. You left the lamp on, and a coat stand at the desk in your spare mask, so that the man at the tram stop would have something to look at. It's quite convincing. You can count the *hooks*.
+
+me: Oh no.
+
+delano (calm): Every night. Every glove. From here to the hotel ship.
+
+He isn't smiling at all any more.
+
+delano (angry): A year I've been telling you! What did you think, that I collect lamps? I can't write it out. *Dear madam, we can all see you.* They'd come with folding chairs! So I'm rude. I'm very good at rude.
+
+me: You could have written to me privately.
+
+delano (cold): You blocked me in March.
+
+? For a year the whole harbour has watched you take off your gloves. You wait for the shame. Something a good deal warmer turns up instead.
+* "And? Did *you* look?" [thrill+8]
+    delano (soft): I'm rude. I'm not dead.
+    He says it to the water, and it's the first quiet thing that has come out of him all evening. {stood_there ? "And on Thursday, lamps out, you stood there for a whole minute. There's a *moon*, genius." | {straight ? "And on Thursday, when you finally straightened that curtain? I nearly clapped." | "And on Thursday, that left curtain. I nearly swam over and did it myself."}}
+* "Who else knows that it's me?" [leverage+6, who_knows]
+    delano (worried): One too many. Somebody got asked, and somebody answered. Don't look at me like that. I can't tell you who. He cries.
+* Finish his chips, slowly, looking him in the eye. [thrill+5, reputation+2]
+    It's the only revenge at hand. He lets you have every one of them except the last. That one he holds up in front of your mouth for a moment, and then he eats it himself.
+
+Down at the tram stop a small blue light goes on. A white cuff. A pair of good shoes, side by side.
+
+delano (cold): And *that* one is new.
+
+-> b4_dare
+
+== 4 | Ten Steps | street | delano smirk
+
+:: b4_dare @stars
+It's four minutes to midnight, and you are a long way from your chair.
+
+me: I have a show.
+
+delano (smirk): You've got a phone. You've got legs.
+
+He nods across the street. The man in the grey suit has put on a pair of big black headphones. He's looking up at your green window, waiting for you to begin.
+
+delano (smirk): Dare you. Do it from here. Right behind him.
+
+It's the stupidest idea you've ever heard. It's also, you realise, perfectly safe for exactly eight seconds at a time. He'll get you late, in both ears, with his eyes on the wrong window.
+
+? {~Delano holds out his hand, palm up, like a man asking for a dance.|Delano has already started to count you down on his fingers.}
+* Take the dare. Ten steps behind him. [thrill+9, exposure+5, steps=ten]
+    You pick your spot. You tie on the lace, you hold the phone like a very full glass, and you press the red button.
+* Take it, and halve it. Five steps. [thrill+12, exposure+8, steps=five]
+    delano (shocked): I said *ten*!
+    But you're already walking. At five steps you can read the label in the collar of his coat. You press the red button.
+* "You do number one. I'll hold the phone." [leverage+4, delano_reads]
+    delano (worried): Me? I've got no voice prepared.
+    He has, it turns out. He does number one as a lonely widower from Schiedam. He's good, and by the second sentence he knows it, and you have to get the phone back by force.
+
+-> b4_live
+
+:: b4_live @stars
+~ live
+< frietje_met: is she OUTSIDE
+< nachtzuster_an: I hear a gull
+< {boat ? tugboat_ina: it's the BOAT | tugboat_ina: that's my harbour. THAT'S MY HARBOUR}
+< buurman: €3,00. Do close the window, neighbour. You will catch cold.
+
+He types it right in front of you. You watch his thumbs do it. Then he looks up at the third floor with such polite concern that you nearly tell him you're fine.
+
+You read about a man who has been pretending to like his brother-in-law since 1998. You whisper it at the back of a grey collar. Up on the green curtain your coat stand is giving the performance of its life. Delano walks beside you on tiptoe, all coat, shaking with laughter.
+
+!sound engine
+Then a ship sounds its horn.
+
+It's the lowest note in Rotterdam. It goes through the street, through your phone and out into the world, and in eight seconds it will go off again inside his headphones. He'll do the sum. He's exactly the type.
+
+?8 Eight. Seven. Six.
+* Pull the big coat around both of you and kiss Delano. [thrill+12, kissed_delano]
+    You've got a phone in one hand and his lapel in the other. It's meant to be camouflage. It's camouflage for about three seconds. After that it's just a very good idea, in a warm coat that smells of chips and expensive soap.
+* Cut the stream. [leverage+7]
+    Your thumb is faster than the horn. In his headphones there's suddenly nothing at all. He taps the left ear. He taps the right one. You're so proud of yourself that you forget to hide.
+* Walk straight past him, humming. [thrill+9, exposure+6]
+    Phone in your pocket, nose in the air, three falling notes. You pass so close that you brush his sleeve. He flinches as if you'd said his name.
+* Stand there like a lamp post. [exposure+5]
+    It's a plan. It's a very bad plan, but it's the one you get if you don't make another.
+
+He turns round.
+
+!show quist calm, delano worried
+quist (calm): Good evening. Please do not let me disturb you.
+
+It's a beautiful voice. Before you know what you're doing, both of you have taken one step back from the kerb.
+
+Then he has forgotten you. Two people in a street, nobody. He's already on the telephone.
+
+quist (calm): Tomorrow at midnight. Bring the long lens. Green curtains, third floor... No. She has no idea who told me.
+
+Next to you Delano has gone completely quiet. You've known him for two hours, and you already know that this can't be good.
+
+delano (worried): You're cold. Come on. I know a place with a heater.
+
+-> b5_desk
+
+== 5 | One Desk | bridge | delano worried, menno shocked
+
+:: b5_desk @stars
+It's the glass cabin on the harbour bridge. You had it in your opera glasses last night, two heads, one magnificent sleeve. You're standing next to the sleeve.
+
+In the warm light a man in a grey cardigan gets up so fast that his chair goes on without him.
+
+menno (shocked): You brought her *here*?
+
+{kissed_delano ? He looks at Delano's mouth. It is wearing your lipstick. | He looks at you, and at Delano, and at the rule book.}
+
+delano (calm): She was cold.
+
+There's one desk. There's one laptop on it. And on the laptop, side by side, neat as a pair of shoes, are two windows. In the left one it says *Please stay indoors tonight*, not sent yet, signed in as paperclip. In the right one it says *zero st*, signed in as onzin010.
+
+One keyboard. The n has a sticking plaster on it.
+
+!clue desk
+me: Fourteen months. You've been fighting in my chat from the same *table*.
+
+delano (smile): Two chairs, though. You should hear us when there's only one biscuit.
+
+menno (worried): I'm Menno. Hello. I only ever banned him until he had finished his coffee.
+
+me: So who sold me?
+
+Delano studies the ceiling. The man in the cardigan takes off his glasses, and without them he looks about as well protected as an egg.
+
+menno (sad): *Green curtains, third floor.* Four hundred euros. I'm number four.
+
+{asked_four ? "I told her," says Delano to the ceiling. "Everybody knows a number four." | {who_knows ? *He cries*, Delano said on the quay. You can see that he wasn't exaggerating. | He stands there and waits for the umbrella.}}
+
+{if advice=tell}
+menno (sad): You said, put your coat on. I got as far as the sleeves.
+{elif advice=money}
+menno (sad): You said, give it back. He wouldn't take it. He said that a sale was a sale.
+{else}
+menno (sad): You said, never tell. I lasted until just now.
+{/if}
+
+? paperclip. Fourteen months. He has sold you, and he has wished you good night every single time.
+* "And what did you buy with it?" [mic]
+    menno (soft): Something to talk into.
+    The box with no sender. You've thanked it at the start of every show, out loud, for nine weeks, and he sat here with one ear full of it and couldn't say *you're welcome*.
+* Do the damp voice. Very gently. [thrill+3]
+    me: *What do I do?*
+    Delano makes a noise like a kettle. A second later, horribly, helplessly, so does Menno. When it's over he wipes his eyes, and he couldn't tell you which kind it was.
+* Sit down at the laptop and ban them both. [leverage+6]
+    It takes two clicks. *paperclip has been removed. onzin010 has been removed.* You let them listen to how quiet that is.
+    delano (worried): For how long?
+    me: Until you've made it up to me. You've got till midnight tomorrow.
+
+-> b5_plan
+
+:: b5_plan @stars
+Through the glass you can see it from here. One green square in a dark street.
+
+delano (intense): That's all he's got. Four words, one window.
+
+menno (worried): And a photographer, with a lens as long as my arm.
+
+{whispered ? "On Thursday, in the dark, the nurse wrote that she missed being looked at," you say to Delano. "And you typed *same*." He becomes very busy with a cuff. "Sticky keyboard," he says. | Delano has hung his coat round your shoulders. He's done it without a single remark, and Menno is staring at him as if the bridge had opened by itself.}
+
+? You look at the green square until it begins to look like an idea.
+* "How many third floors are there in my street?" [thrill+4] -> b6_market
+* "What if he gets his photograph, and it's Delano?" [thrill+6] -> b6_decoy
+* "Let him come. I'll show them my face myself." [ally=delano] -> f_promise
+
+== 6 | Nineteen Curtains | market | mena smile, delano calm
+
+:: b6_market @stars
+Nineteen. There are nineteen third floors in your street, and on Saturday morning there's a man at the Afrikaander market who has just sold sixty metres of the same green cloth and would like to marry somebody.
+
+{knows_widow ? "The Widow will carry the pins," says Mena, with her mouth full of them. | "I know a woman who can sew," says Mena, and goes a little pink. "Up in Pernis."}
+
+Now you have to go from door to door. Without the mask. And you can't do it without opening your mouth.
+
+The baker's wife comes to the door with flour up to her elbows. You say good morning, and you watch your voice arrive.
+
+? She has gone whiter than the flour. You're the only person alive who knows about the ducks.
+* "I've never told a soul, and I never will. May I hang up a curtain?" [reputation+8]
+    She looks past you at the cloth, and at Mena, and then she looks at your face for quite some time.
+    "So *that's* you," says the baker's wife. "Come in. Mind the dough."
+* Hum three falling notes, and put a finger to your lips. [thrill+5]
+    She starts to giggle. She can't stop. She has to sit down on the stairs. Then she takes twelve metres of green off your arm and goes to do the even numbers herself.
+* "Number three? Eleven times, and he still hasn't noticed?" [leverage+6, named_door]
+    "Twelve," she whispers, and holds the door open wide, quickly, before you can say it any louder. It works. You promise yourself not to do it like that again. By the fourth house they're opening before you have rung.
+
+-> b6_night
+
+:: b6_night @stars
+!bg street
+!show quist calm
+Midnight. He's standing at the tram stop with his folder, his photographer and eleven newspapers on the line. He raises one finger.
+
+At number nine, on the third floor, a lamp goes on behind green curtains. And on the curtain, as crisp as the queen on a stamp, a woman in a lace mask lifts her hand.
+
+Then at number eleven. Then at thirteen. Then across the road, and all the way down to the water, nineteen lamps, nineteen green curtains, nineteen ladies in lace. One has a parrot on her shoulder. {met_joost ? One has a swallow on her neck. | {met_an ? One is certainly wearing white clogs. | One is holding a rolling pin.}} Two are brothers and have never been seen to wave before.
+
+~ live
+< nachtzuster_an: good evening, this is Miss Midnight
+< frietje_met: no, I'M Miss Midnight
+< bob_uit_dordt: I'm in Dordrecht but I've hung up a towel
+
+quist (shocked): Which one is she?
+
+"You tell me," says the photographer, and lowers his arm's length of lens. "You're the one with the four words."
+
+{photo_quist ? On every phone in the street there's one more picture tonight. A bench, a bit of bridge, a man with a copper moustache. *Seen this face?* He sees it. He lifts the red folder and holds it up in front of his own. | He opens the red folder, and looks at the page with your two empty lines, and closes it again.}
+
+You are standing {steps=five ? five | ten} steps behind him, with your own face on. He turns round. He looks straight at you, as he did on Friday, and sees a woman in a street.
+
+me: Please do not let me disturb you.
+
+You do it in the voice. In *his* voice, {tram_order ? the one that moved four people back from a counter, | warm and patient,} word for word. He looks down at his shoes for a long time. Then he puts a finger in each ear and starts to walk.
+
+!show delano soft
+delano (soft): One star.
+
+me: *One?*
+
+delano (smile): I've got to leave myself somewhere to go.
+
+Above your heads, one of the nineteen ladies takes off a glove{named_door ? , a little stiffly, with flour on it. | , and drops it on the baker.} The whole street applauds. It isn't even you.
+
+!end nineteen
+
+== 6 | The Face of Miss Midnight | apartment | delano smile
+
+:: b6_decoy @stars
+Nobody has ever been so ready to have his photograph taken.
+
+Delano sits in your chair in your mask, your left glove and the coat. He has had his eyebrows done. You're on the floor behind the desk with the microphone in your lap and your shoulder against his knee, because he is only going to move his lips. {delano_reads ? After the widower from Schiedam you have made that a condition. | He finds that a waste.}
+
+delano (worried): Is this my good side?
+
+me: You're a shadow.
+
+delano (worried): A shadow of *which side*?
+
+? One minute. Below, in the street, a long lens is looking for its focus.
+* Tell him he's beautiful. [thrill+5]
+    It was meant to be a joke. It comes out of the dark behind the desk without its joke on. The knee against your shoulder holds very still.
+* Rehearse the kiss that he's going to blow. [thrill+6, rehearsed]
+    He does it left-handed. He does it with a wink. The third one he does downwards, over the edge of the desk, and nobody says anything for a while.
+* "If this goes wrong, you're the one they'll chase." [reputation+4]
+    delano (smile): Finally.
+
+Midnight. You reach up and pull the green curtains wide open, both of them, for the first time in fourteen months. And there in the light, for one long lens and eleven newspapers, sits Miss Midnight. Broad shoulders, short beard, blowing a kiss{rehearsed ? . Left-handed, with a wink. | .}
+
+~ live
+< frietje_met: WHO IS THAT
+< nachtzuster_an: I KNEW it. I knew it. no I didn't
+< buurman: That is not her.
+< bob_uit_dordt: don't be rude. she's beautiful
+
+By one o'clock it's on every front page that has a website. You couldn't sell the truth now if you gave a discount.
+
+!show quist cold
+Down at the tram stop a red folder closes with a snap.
+
+!show delano smile
+Delano comes back from his second doorstep interview, still in the mask, and shuts the door behind him. The stream is still running. You climb out from under the desk, and there isn't really room for two.
+
+? Four thousand people can hear you not saying anything.
+* Ban him. For life. Live. [thrill+9, leverage+4]
+    me: onzin010, you've been a pest for one whole year. You're banned for life.
+    *Click.*
+    < nachtzuster_an: NOOO
+    < frietje_met: he was the best part
+    delano (shocked): For *life*?
+    me: You won't need to type it any more. You can say it to my face.
+    He takes his time about it. When he does say something, it's against your mouth, and it isn't a number.
+* "Number nine is yours. Read it yourself." [thrill+6]
+    There is no number nine. He holds the empty sheet up to the lamp.
+    delano (soft): *I've been watching a window for a year. I give it zero stars, because if I gave it what it's worth, everybody would want to come.*
+    He isn't doing a voice. You ban him for life on the spot, for lying, and your hand is still on the mouse when his closes over it.
+* Shake his hand, and thank him for the loan of his face. [reputation+5]
+    It's a very long handshake. Neither of you seems to know how one gets out of it. "onzin010 is banned for life," you tell the microphone, to have something to say. "He's no longer needed at a distance."
+
+~ live
+< clip: I believe that this part is private.
+
+me: Good night, everybody.
+
+You reach past him and close the laptop. Four thousand people go dark in the middle of a breath.
+
+delano (smile): Rude.
+
+me: I learned from the best.
+
+What happens after that gets no stars at all, because nobody sees it. For once you don't mind.
+
+!end banned

@@ -1,0 +1,119 @@
+== 6 | Face Night | apartment | mena worried
+
+:: f_promise
+{if ally=menno}
+You run home across the bridge. The man with the folder steps aside for you and even touches his hat, because he thinks you're going to fetch a pen. When he begins to understand, he has to run too, with a photographer and a tripod, as far as the tram stop. Behind you, in the cabin, somebody has sat down at the levers and is waiting to be needed.
+{elif ally=delano}
+Saturday lasts about a year. Delano has spent the whole of it in your flat, pointing out what's wrong with it. At eleven he kissed your hand, said "terrible curtains", and went off to stand next to a certain photographer and get in his light.
+{else}
+{has_folder ? You come up the stairs three at a time, with everybody's face under your coat and only your own still missing. | You typed it on the bench, right in front of him, with your thumb, and pressed send, and walked home. He had his fingers in his ears. It must have reached him quite slowly.} Jikke is sitting on your windowsill with a stopwatch. "Six minutes," she says{forgave_jikke ? , and very nearly smiles. | .}
+{/if}
+
+By five to midnight it's standing at the top of your channel in capital letters. TONIGHT. MY FACE.
+
+~ live
+< tugboat_ina: 11,480 of us. ELEVEN THOUSAND
+< bob_uit_dordt: I've put a tie on
+< {ally=delano ? trucker_joost: I've pulled over. hazard lights and everything | onzin: dont}
+< clip: Thank you for coming. Please keep the aisles free.
+
+Mena stands behind the camera with a powder puff. She has powdered you, and the desk, and the microphone.
+
+mena (worried): {name}. Once it's out, it's out. I know. I was on posters.
+
+{knows_widow ? "And the Widow?" you ask. "The Widow never showed hers," says Mena. "Some nights she's glad. Some nights she would like to be asked to dance." | She looks as if she'd like to tell you something about the Widow of Pernis. She powders the lamp instead.}
+
+~ buurman
+!buzz
+< You are bluffing, neighbour. You have too much to lose. Everybody has. It is what I live on.
+
+? Midnight. The red light goes on. Eleven thousand people hold their breath, and you've always liked that sound.
+* Begin with the gloves. [thrill+8, slow_face]
+    One. Then the other. {glove ? They've seen it before. They've talked of nothing else since Thursday. | You have never taken off both of them, not on the air.} If this is the last time that anybody looks at Miss Midnight, then they're going to look properly.
+* Tell them about the four words. [reputation+6, told_four]
+    "Somebody sold my window this week," you say. "The man who bought it is standing underneath, waiting for me to be frightened."
+    < trucker_joost: which street. I have a truck
+    < nachtzuster_an: I'm a nurse. I know where all the bones are
+* Talk to him. Only to him. [leverage+7, spoke_to_him]
+    "Good evening, neighbour," you say, and nothing else for five long seconds, and eleven thousand people turn round to see who is standing behind them.
+    < frietje_met: WHO'S THE NEIGHBOUR
+
+Then you put both hands behind your head, and find the ribbon.
+
+? One bow is holding up the mask. On your left is the lamp, and under the window is a man with a very long lens.
+* "Lamps out, everybody. All of you." [thrill+8] -> f_dark
+* Leave the lamp on. Pull the ribbon. [exposure+12] -> f_lamp
+* "Do you really want to know? Honestly." [trust+1]
+    Nobody types. It's the first time you've ever seen that box empty.
+    {if exposure>=45}
+    < bob_uit_dordt: only if you'd like to be known
+    You find that you've been waiting for somebody to put it like that.
+    -> f_lamp
+    {else}
+    < nachtzuster_an: I don't think so. I tell you things
+    < lonely_in_overschie: please stay dark
+    You nod. A promise is a promise, though. You reach for the lamp.
+    -> f_dark
+    {/if}
+
+:: f_dark
+me: One minute. You know how it goes. You put yours out, and I'll keep my word.
+
+!sound click
+You count to eight.
+
+And Rotterdam goes out. It takes your whole street, both sides. It takes the quay, and the hotel ship, deck by deck, and a tower on the other bank, in patches, like somebody closing their eyes against their will. {ally=menno ? One after another the lamps on the harbour bridge go out as well, all forty of them, and that breaks every rule with a paper clip on it. | Out on the bridge the glass cabin goes dark so fast that it must have had its finger on the switch.}
+
+Down at the tram stop stands a man with a lens as long as an arm, and nothing to point it at. Green curtains, third floor. Which third floor? Which green?
+
+You pull the ribbon. The lace comes away, and the air is cool on your whole face at once. You lean in towards the camera, closer than you've ever been.
+
+me: There. That's my face. Every one of you has now seen exactly as much of it as the gentleman who paid for it.
+
+For eight seconds there's nothing at all. Then you hear it, and it doesn't come from the phone. It comes through the window, from across the road and from down on the quay, out of the dark, a laugh, and then another, and then hands. Real ones. Hundreds of them.
+
+~ live
+< BUURMAN has left the room.
+< bob_uit_dordt: you look lovely
+< {told_four ? trucker_joost: tell the neighbour I've parked on his foot | trucker_joost: best face I ever saw. drove straight past it}
+< onzin: one star
+< onzin: ok two
+
+Somebody takes hold of your hand in the dark. You know every ring on it. {spoke_to_him ? "He's going," Mena whispers at the window. "He's walking. There's a tram standing right there, and he's walking." | "Look at that," Mena whispers. "They're all on the balconies, and not one of them has a face."}
+
+You keep them there rather longer than a minute. You've never been looked at so hard in your life.
+
+!end lights_out
+
+:: f_lamp
+You leave the lamp on.
+
+The ribbon takes its time. Then there's no lace. There's you, at a desk, in a good black top and lobsters, with nothing in front of you, and it's very bright in here, has it always been so bright?
+
+For eight seconds nobody says a word. It's only the delay. They're the longest eight seconds you have ever done.
+
+~ live
+< frietje_met: oh
+< frietje_met: hello
+< nachtzuster_an: I KNOW you. you let me go first in the supermarket
+< bob_uit_dordt: this is terrible. now I'll have to shave
+
+me: My name is {name}. I live in this street. I know what half of you have done. I've never told anybody, and I'm not going to start now.
+
+You get up, and push back the green curtains, {straight ? the straight one and the other one, | even the one that hangs a little,} and open the window as far as it will go. Down at the tram stop a man with a copper moustache is looking up at you with something in his hands that he'd have to give away for nothing.
+
+{slow_face ? You throw him a glove. It takes three floors to get there. He catches it, which surprises you both. | You wave. He was very well brought up. He can't help it, he raises his hat.}
+
+Across the road the baker's wife has come to her window with flour on her arms. She looks at you. Everything she has ever told you goes over her face, one thing after the other, with the ducks at the end. Then she lays a finger on her lips, and grins.
+
+~ clip
+!buzz
+< Miss Midnight, there are four hundred new messages.
+< I have not removed any of them.
+< It is a very good facce.
+
+In the morning your bread is free. The next night there are nineteen thousand of them, and you've no mask on, and you wonder whether anybody will ever tell you anything again.
+
+Number one comes in at one minute past twelve. "*I've never told this to anybody*," you read. "*But you look like someone who would laugh in the right place.*"
+
+!end own_face
