@@ -1,0 +1,63 @@
+:: hook
+There's a new wall. It's in your street.
+
+It wasn't there last night. You pull up the blind, with your toothbrush in your mouth, and there's a man hanging on a rope in front of the house opposite, and he's smoothing something down with the flat of his hand. It's only one letter so far. It's as high as a bus.
+
+It's an *S*.
+
+He turns round to you on his rope. He looks at you. He looks at the paper under his arm, and then at you again, and then he covers it up, quite slowly, with his body.
+
+? You've got foam on your chin.
+* Open the window. "What's it going to say?" [thrill+5, exposure+3]
+    "I'd rather not read that out," he calls across.
+* Count the rolls that are still in his bucket. [leverage+5]
+    There are ten of them. Your name would fit. So would something worse.
+* Close the blind. Put on lipstick. Open it again. [thrill+4, reputation+3]
+    By then it's already an *S* and an *H*.
+
+:: echo_cassio {if end=one_letter or end=panel_seventeen or end=other_half or end=marquee}
+~ cassio
+< {end=one_letter or end=panel_seventeen ? i fund somthing on a wal. it has yor name in it. i red it 3 times to be shur | (voice message, 0:07) "There's something on a wall in the harbour. Somebody read it out to me. It's got your name in it."}
+* > What does it say? [leverage+6]
+    < {end=one_letter or end=panel_seventeen ? it says she owes me | (voice message, 0:03) "It says, she owes me."}
+* > Can you take it down? [reputation+4, exposure-5]
+    < {end=one_letter or end=panel_seventeen ? alredy did. i kept the comma | (voice message, 0:04) "I'm hanging in front of it already."}
+* > Hang something next to it. [thrill+7]
+    < {end=one_letter or end=panel_seventeen ? what | (voice message, 0:02) "What?"}
+    > Come and get it.
+
+:: echo_jussara {if end=third_prize or end=other_half or end=nobody_saw}
+~ jussara
+< {end=third_prize ? its 4:20 theres a man on the line who asks for YOU. not for nobody. for {name} | its 4:20. are you awake too. you dont have to answer}
+* > {end=third_prize ? What does he sound like? | I'm awake.} [leverage+5]
+    < {end=third_prize ? like somebody whos reading it off a piece of paper | well then there are two of us}
+* > What did you have for supper? [reputation+5]
+    < {end=third_prize ? dont change the subject. fish | fish. it was a bit much}
+* > Tell him Nobody's home. [thrill+5, leverage+2]
+    < ha
+    < {end=third_prize ? he says thats what he was hoping | youre getting better again}
+
+:: echo_prado {if end=row_nine or end=nobody_saw or end=marquee or end=one_letter}
+~ please
+< Good evening. Somebody has asked me for your address. He was extremely polite about it
+< Please be careful with polite people. I ought to know
+* > What did you tell him? [leverage+6]
+    < That Nobody lives there
+    < He did not laugh
+* > What does he want? [leverage+4, thrill+4]
+    < The same as I did. That something should not have happened
+* > Good night, Benedito. [reputation+5]
+    < Good night. It is a long time since anybody used the whole of it
+
+:: echo_ivone {if end=one_letter or end=row_nine or end=marquee or end=panel_seventeen or end=third_prize}
+You come home, and somebody's leaned a ladder against your house. At the top, on your balcony, stands a paper bag. It's still warm.
+
+There's an iron letter in it, among the popcorn. It's an *L*. There's a note with it. *I was given one of these every night this week. They were lying outside the box office. I've got a B, an E, a W, an A, an R. I thought that you ought to have the first one. I. T.*
+
+? You count them up on your fingers. *B, E, W, A, R.*
+* Wait for the last letter. Tonight, behind the box office. [thrill+7, leverage+4]
+    It's got to be an E. It isn't. It's a question mark.
+* Put the L up on your own front door. [reputation+5]
+    It could stand for anything. In the morning there's an *I* next to it, and an *E*.
+* Eat the popcorn first. Then think. [leverage+5, reputation+2]
+    It's salted. You think better with that.
