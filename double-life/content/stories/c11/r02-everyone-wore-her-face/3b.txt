@@ -3,7 +3,9 @@
 :: d4_mirror @double
 "Sit down," says your mouth. "Not like that. *You* sit down as if the chair belonged to somebody else."
 !show agata smile
+{compared ? "You were quite good, down there," says she. "For the provinces." | {soldlooks ? There's a ten-euro note still sticking to your bare shoulder. She picks it off. | You sit down on the edge. Your wet dress is clinging to your knees.}}
 She's sitting in front of the mirror, under eleven bulbs. The mask's lying beside her, among the powder. And underneath it there's *you*. No: she's forty-one, she's got quite different bones, there isn't a single feature that would be right. But she's doing it with her muscles. She's holding up your face from inside like a tent.
+"He's blackmailing you with the tape," says she. "I know. He tried it on me as well. I've got no secrets that anybody would pay for."
 agata: Agata Siracusa, says she. In between it's another voice, deep, a bit hoarse. "Municipal Theatre. Twenty-two years of second maid. He wrote to me, the host. Six weeks, very well paid. *You are to be found.* Do you understand? Yellow Gloves is looking for you. So he's supposed to find *me*."
 !clue walk
 "You're my decoy."
@@ -19,6 +21,9 @@ You see yourselves in the glass, side by side. One's calm, luminous, she's got y
 * "Take her *off*. I'd like to see the second maid." [reputation+17, ag+2, takeoff]
     She's startled. It takes a while. First the eyebrows come down, then the mouth lets go, that brightness slides away like a cloth off a piece of furniture. There's a tired, clever, quite plain woman sitting there with greasepaint on her collar. She's covered herself up with both her hands. You know that gesture.
     "Don't look like that," says Agata Siracusa in her own voice. "There's nothing *there*." The bulbs are humming. "There's somebody with a mole on her nose," you say. "She's just been rude to me for ten minutes. I like her better." "Oh," she says behind her fingers. She's gone red. It isn't yours, it's in quite other places.
+* "You've got the *recording*. You've been listening to me through the straws." [exposure+15, leverage+13, ag+1, heardtape]
+    "Every evening," says she. "It was the best rehearsal material I've ever had." And she leans back, closes your eyes, and *does* it. All of it. Minute twenty-two, with the whistling in the nose, with that little cracked laugh in the middle, *and then a minute longer*, word for word, under eleven bulbs. You'd never heard it from outside.
+    You've pulled up your knees and have got your arms round them, you're scarlet down to your toes. She doesn't leave out anything. At the end she opens one eye. "You always stop at the same place," says Agata. "You say, *but they'd only laugh*. (She's looking at you in the mirror, both of you.) I've tried it out for you, darling. In a red dress. In Cefalù. They *didn't* laugh."
 !heart off
 -> d4_offer
 
@@ -27,8 +32,13 @@ You see yourselves in the glass, side by side. One's calm, luminous, she's got y
 {lessons ? You're standing differently. You can't get out of it any more. | {takeoff ? She's put your face back on, but it's a bit crooked now. | *It's all just lying there.*}}
 ~ corrado
 < I see two of you by the stage door. Which one's got the ankle?
-~ host
+~ saverio
 < He's asking everybody. Agata, it's time. Let him find you
+~ corrado
+< One of you's lying to me. I've got the tape, I've got the truth in your own voice. Shall I publish it?
+~ corrado
+< The real one's to come to the landing. Otherwise the whole house will hear minute 22. I've had the loudspeakers turned up
+{atfirst ? *She doesn't use it.* It's been going round in your head since then. | {heardtape ? *They didn't laugh.* You'd like to ask her what they did instead. | You catch yourself sitting up straight.}}
 agata: That's my cue, says Agata. She's got up. She's looking at herself in the glass, at you, at the clock. "I'll go out there. I'll be you. He'll drag me on to the staircase, two hundred people are going to scream, *she's real!* (She's running her tongue over her lips.) I've been waiting for that for twenty-two years. And then I think: afterwards I'm to say *ha ha*, and take it off?"
 !heart
 She's holding out a white cloak to you, and a mask. It'd be so simple. You'd be nobody. She'd be you, up there in the light, with everybody's eyes on her, she'd do it so *well*.
@@ -42,6 +52,9 @@ She's holding out a white cloak to you, and a mask. It'd be so simple. You'd be 
 * "What do you know about me that I *don't*?" [reputation+17, leverage+13, askknow]
     She's sat down again. She's thinking, she counts it off on your fingers. "You sing while you're on the telephone, if they've put you on hold. You say *I don't mind* when you do. If somebody pays you a compliment you look behind you. (She's hesitating.) There's a man who sells keys at the flea market. He puts the pretty ones aside for you. He's been doing that for a year. You think it's *luck*."
     You've got to sit down. It's getting hot behind your eyes. "I had to watch you for six weeks, darling," says she. "It was like reading somebody's diary who doesn't know she's *writing* one."
+* "*Both* of us go. Side by side. And we'll swap on every step." [thrill+18, leverage+15, ag+1, bothgo]
+    You practise it in the corridor. Left foot you, right foot she. You finish her sentence, she finishes your gesture; by the third door you no longer know who'd started it. Then you walk past the buffet, arm in arm, one in white and one in wet green, with one face on her and one on you, and they're dropping their forks.
+    "Which of them's *that*?" You blush. She blushes on the *same side*. "It's catching!" screams an aunt. They've closed in, they turn you round, you and her and you, somebody's holding a candle to four bare shoulders. It's dreadful, and there are two of you. You hadn't known how much difference that makes.
 !heart off
 -> d5_stairs
 
@@ -51,8 +64,10 @@ She's holding out a white cloak to you, and a mask. It'd be so simple. You'd be 
 He's had them both brought out on to the landing.
 !show agata intense, corrado smirk
 You're standing on the left. She's on the right. Below you there's the ballroom, white up to the walls, with upturned faces. All of them have got their eyes shut, all of them are staring.
+He's holding the recording in his other hand, up in the air, so that you both know what a lie will cost.
 corrado: Two finalists, says Corrado Vento. He's walking up and down in front of you with his candlestick. "One of them's real. The hall's to decide. Ask them something, my friends! Make them *do* something!"
 {secondmaid ? You've still got the apron on. "The *maid*?" someone's calling, disappointed. | {crossedout ? She's got a black stroke across her brow. She's wearing it like an invention. | *You look behind you.* You've just done it.}}
+{bothgo ? You're still breathing in step. | {askknow ? *She sings if they've put her on hold.* It was all just lying there. | Your bare feet have left wet prints on the marble. Everyone can see how they're trembling.}}
 A judge wants to hear you laugh. An aunt wants to see you blush. Somebody at the back shouts, "Have them *cry*!" She does it all. It's glorious. She laughs, with a squeak; she blushes on demand, from left to right. You're standing there with your hands hanging down. You can't do it. You've never yet blushed on *purpose*.
 !heart
 "The left one's *weak*," says someone. "The left one's only standing there." "She isn't even *trying*." You feel it, how they're writing you off, two hundred of them, bench by bench. You're about to lose to yourself.
@@ -66,6 +81,9 @@ A judge wants to hear you laugh. An aunt wants to see you blush. Somebody at the
 * Turn your back on the hall. "Then take *her*. She's better at it. I'm tired." [reputation+18, exposure+12, turnedback]
     You sit down on the top step. It's cold, that marble, right through the silk. Your burnt shoulder's to two hundred people. "*That's* it," says a small voice somewhere at the bottom. It's the porter. "That's what she did when she came. She sat down on the kerb and took a stone out of her shoe. I'd noticed that."
     They're all looking at your back. You can feel it bending, vertebra by vertebra; you're so sick of being looked at, and it can be *seen*. Agata isn't moving. "I'd never have thought of that," she says after a while. "To simply *stop*."
+* "*Our* turn. What have *you* got under there, Your Honour? Off with it. Then I'll cry for you." [leverage+20, thrill+16, askjudge]
+    There's a gasp. You're pointing down there, with your bare arm, at one white face among two hundred. "You'd like to see somebody cry. So would I. One tear for one *nose*." "That isn't in the rules," says the judge. "Neither am I," you say. They've turned round to him.
+    All of a sudden he's standing there in a small circle, and they've lifted their candles, they're curious, it needn't be *you*. "Come on!" "Just the *chin*!" He's backing away, he's stumbled over his cloak, he's holding his mask on tight with both his hands. "It's *different* with me!" shrieks the judge. "I'm somebody!" It's got very quiet. "Yes," you say. "That's what it feels like."
 !heart off
 -> d5_choose
 
@@ -73,6 +91,7 @@ A judge wants to hear you laugh. An aunt wants to see you blush. Somebody at the
 !sound applause
 {showedsecret ? *Oh, really?* somebody's saying to somebody, down there, quite softly. No one's laughing. | {servedolive ? "The *tray*!" they're still calling. She's put her hands over her ears. | You're still sitting there. The marble's got warm.}}
 !show agata sad, corrado cold
+{askjudge ? The judge has gone to stand behind a pillar. He's still holding on to his chin. | {turnedback ? They can see the burn on your shoulder. Nobody's holding a candle to it any more. | You're shaking.}}
 corrado: The *vote*, says Corrado Vento. "Who's for the right one?"
 A hundred and forty arms, white, like a field of asparagus.
 corrado: Then that's settled, says he, and has taken hold of Agata Siracusa's wrist. He's bending down to her ankle. "And now the *key*, my dear."
@@ -95,6 +114,7 @@ She's been chosen. She's shining. She's you, right down to the toes, and there's
 She did it for forty minutes. You sat in the second row, on the aisle, in an apron, and watched.
 !heart
 He'd got his key. She'd let him have it, after he'd asked for it three times and she'd said "*no*" three times, each of them different; at the last one the notary was weeping. He'd rushed off with it to the chapel. No one had looked after him.
+He'd wanted to play the tape as well, out of spite; she'd held out her hand for it, before everybody, and said, "Oh, *please* do." She'd stood there in the light, barefoot, with bare shoulders, and had spoken it along with you, blushing, trembling, up to the last word. He'd got nothing left to threaten with. You'd sat there and been watched by nobody, and had burned from your knees up to your hair.
 They'd wanted to go on seeing *her*. "What does she have for breakfast?" they were calling. "Show us how she wakes up!" She was sitting on the top step in sea green, with her back bare, showed them. She was showing them you. How you're waiting for the tram. How you say *I don't mind*.
 They were laughing. Then they'd stopped laughing.
 You'd never seen that. You'd thought it was a mess. She was walking along the edge of the stairs, by herself, in the rain that wasn't there, and hopped over a puddle. It was so brave. You were sitting there with your hand over your mouth, and that thing next to your eye.
@@ -128,6 +148,7 @@ It isn't quite right yet. You've seen it done better.
 You went down the stairs, one of two hundred. A judge held the door open for you. "After you," he said to your face.
 !heart
 It was dark in there and smelled of chalk. You'd got two slits to look through. You saw your own feet, wet and bare, under a white hem.
+The dictating machine was in your sleeve. You'd taken it off him in passing, he'd been looking at ankles. You knew the truth that was on it, you didn't need to have it played to you.
 They'd be looking for a green dress. They'd be looking for a bare back, a face, for something that blushes. You blushed as much as you liked. No one's got anything from it.
 The street was full of them. They'd come out to have a smoke. They were leaning against the walls and sitting on the kerb, there was one on a moped. And over there, on the other side, under the lamp, there was somebody coming slowly towards you, in yellow gloves.
 ? He was looking into each of them. He lifted his candle.

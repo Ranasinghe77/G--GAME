@@ -1,11 +1,13 @@
 == 4 | The Chapel | chapel | corrado calm
 
 :: k4_chapel @key
+{letplay ? *Next time it'll be a whole minute.* You listen at the door before you go in. | {cutcable ? You've still got that plug in your fist. | You've come barefoot. You didn't want him to hear that you were running.}}
 A hundred candles, a black marble floor, and on the altar steps, in the first pew, along the walls, there you are again. He's had it set up here. It's the first one. It isn't a mask, it's a whole *head*, with a neck and with both shoulders, it's looking at the ceiling with its eyes shut.
 !show corrado calm
 corrado: Sit down, says Corrado Vento. He's taken off his mask and hung it over a candlestick. He's forty-five, he's got a pleasant, tired face, one would ask him for directions. "I hope that I haven't embarrassed you too much. I *had* to be sure about the shoulder."
 !clue imprint
 He's laid his yellow finger in the hollow of your plaster neck. There's a little shape there, very sharp. It's got a bow like a clover leaf and three teeth.
+"You're blackmailing me with my own *voice*," you say. "That's my one real secret, and you're using it as a crowbar." "Yes," says he. "I'd have preferred to pay."
 corrado: Four euros, he says. "I'd have paid you forty thousand. You'd only have had to be *looking*."
 !heart
 You're sitting in a cold pew with your bare back against the wood. He's looking at the hem of your dress.
@@ -20,6 +22,9 @@ You're sitting in a cold pew with your bare back against the wood. He's looking 
 * "You told them it was *painted*. Out there. You covered up for me." [reputation+15, leverage+14, coveredup]
     "I don't like to share," says he. Then he's thinking about it. "No. That isn't it. (He's looking at that white thing.) I've had her standing at my place for two months. In my study. I eat my supper there. She doesn't say anything. She's got her eyes shut, one can tell her everything. And then you were standing there tonight, and you'd got gooseflesh. I hadn't reckoned with *gooseflesh*."
     You don't know what to do with your bare arms. You'd come in here to be afraid of a man. He's told your head all of his secrets. It's standing there, it looks as though it might *repeat* them.
+* "Your head there is *breathing*." It whistles. Go up to it. Put your ear to its lips. [exposure+16, thrill+15, headspeaks]
+    He's put the machine inside it. It's coming out of your own white mouth, very low, he's been listening to it over supper: *I'd like them all to look.* You're standing in a chapel, wet and bare-shouldered, nose to nose with yourself, and she's telling you to your face what you want. *In a red dress. With nothing at all underneath.* You press your hand over her lips.
+    It goes on underneath, muffled. "You can't gag her," says Corrado Vento. "I've tried. I've had to ask her to *lower her voice*, on account of the neighbours." He's been speaking kindly. You feel it down to the backs of your knees. There's a stranger here who's had your worst minute for his supper for two months, with bread and a glass of red, and *knows it by heart*.
 !heart off
 -> k4_cupboard
 
@@ -28,8 +33,13 @@ You're sitting in a cold pew with your bare back against the wood. He's looking 
 {showedankle ? You've let the hem down again. He's still looking at the place. | {coveredup ? "What did you *tell* it?" you ask. He's gone and straightened a candle. | *Paper.* Nobody has three locksmiths in for paper.}}
 ~ gaspare
 < Porter here. If you are where I think you are, signorina: the old gentleman was fond of saying that a lock's only a very stubborn listener
-~ host
+~ saverio
 < Don't give it to him. He'll have the house then. He'll have Gaspare put out in the street, he's never liked his chestnuts
+{headspeaks ? She's still whispering in there, on the altar steps, to nobody. | {askopen ? *Threw the key out of the window. Into a cart.* | Your shoulder's burning. You feel his candle on it.}}
+~ gaspare
+< He's lied to me for six years, signorina, and I've known it. Don't trust him with your name
+~ corrado
+< I'm writing this to you although I'm standing beside you, so that you've got it in black and white: if you pull your foot away, I'll play all forty minutes
 The sacristy. It smells of mice and wax. The cupboard's as tall as a man, it's black, it's got iron bands. He's lighting the way for you. You're the one who's got to kneel down: the chain's short, it won't come off, you've got to put your *foot* up to the lock.
 !heart
 So there you are, sitting on the stone floor, in a thin green dress, with one bare leg up in the air like a flamingo and your ankle against an iron door. He's holding the candlestick. "A bit further to the left," says Corrado Vento. It couldn't be more ridiculous.
@@ -45,6 +55,9 @@ So there you are, sitting on the stone floor, in a thin green dress, with one ba
     He's knelt down. He's taken off both of the gloves and put them in his pocket. He's got burn scars on his fingertips, from wax, from sealing. He's holding your heel like something which belongs to a customer. "I was a restorer," says he.
     "I've glued noses back on to saints. I'd so *liked* this house. When the old man was dying I thought, they'll sell it to a hotel." You turn. It creaks. "And so you forged it." "So I *completed* it," says Corrado Vento. His thumb's lying on your ankle bone. He hasn't noticed it. You've noticed it. It's quite quiet in there, between you, like in a clock.
     !clue will
+* "I'm not sitting on that floor. *You* kneel. I'll stand on your shoulders." [leverage+18, thrill+16, onshoulders]
+    He's looked at his trousers. He's looked at the lock. Then he's really knelt down, Corrado Vento, a man with four houses, he's bent his neck. You climb up in your bare feet, one on the left and one on the right, holding on to a wooden saint. Your ankle's level with the keyhole, and he's got the hem of a wet dress in his face.
+    "I can't *see* anything," says he from underneath. "That's the idea," you say. "Say something nice to it. You've been so good at talking to me when I couldn't answer." There's a pause. "You're *heavy*," says he, muffled. "She never was." "That's the blood," you say, and turn the key with your foot.
 !heart off
 -> k5_paper
 
@@ -53,6 +66,7 @@ So there you are, sitting on the stone floor, in a thin green dress, with one ba
 :: k5_paper @key
 !bg ballroom
 !show corrado worried, gaspare sad
+{onshoulders ? He's got two dusty footprints on his shoulders, a left one and a right one. Everybody's looking at them. | {stopturn ? *You've got my neck on your ankle.* | Everyone's staring at your bare feet, they're black with dust.}}
 It's one page. You're standing on the landing with it, because there's light there. Two hundred of you are standing below, and have been told that there'll be a prize-giving.
 {gotinfirst ? It's got warm in your neckline. A corner's been scratching you there. | {holdleg ? He's forgotten to put his gloves on again. | "*You've got my neck on your ankle.*" You've got it in your hand by now.}}
 *I leave the house*, it says, in a hand like a storm, *to the one who has always known me when I came in, even when I'd had my hat on and was drunk. To Gaspare, my porter, who has been my dear friend for thirty years, and to whom I never once said so in front of other people. I was a coward. He's got the best eyes in Palermo.*
@@ -70,19 +84,27 @@ He's shaking his head at you, very slightly. *Don't. Please.* He's got his hand 
 * Keep it. Fold it up small. "There's nothing on it. A laundry list." [thrill+15, leverage+17, keptpaper]
     A groan of disappointment. The porter has shut his eyes. "Thank you," he says without any sound. And Corrado Vento's looking at you, you, with that bit of paper in your fist; and something's dawning in his pleasant face: he's got a forged one, you've got a real one, he can't prove anything and you can prove *everything*.
     "What's it to cost?" asks he softly. You're feeling it under your fingers. It's got an edge as sharp as a knife. For the first time tonight nobody's looking at your back. They're both looking at your *hand*, and hold their breath. It's a rather nice change.
+* Read it out. Slowly. Up to *the one who has always known me*. Then stop. Look at *Vento*. [leverage+20, thrill+15, madehimsweat]
+    "To whom?" they're calling. "To *whom*?" "I'm not sure that I can make it out," you say. "It might be a V." You take your time. You let them turn round to him, one after another. He's without a mask, he's the only one apart from you, and for the first time this evening you're watching how that looks on somebody *else*: it begins above the collar.
+    It's climbing. "He's going *red*!" says the aunt, fascinated. "Has he got gas as well?" They've lifted their candles to him. He's standing there with his hands hanging down. There's nowhere for him to put his eyes. "Minute twenty-two, Signor Vento," you say softly. "Would you care for an ice?"
 !heart off
 -> k5_choose
 
 :: k5_choose @key
 {askgaspare ? "So that I'd *know*," he's saying once more. | {ventoreads ? He's given you back the page. He's folded it the way that it had been. | It's rustling in your fist.}}
 !show corrado sad, gaspare worried
+{madehimsweat ? He's still scarlet. He's dabbing at it with a yellow glove. | {keptpaper ? You're holding it so tight that it's going damp. | You've gone hot and cold.}}
+~ corrado
+< My silence for your silence. You know that I forged it, I know what you confessed to a bucket of plaster. That's a fair deal
+~ corrado
+< I've still got my thumb on the button. One word about the signature, and they'll all hear what you'd be wearing
 Three minutes to midnight. They're becoming impatient. "The *prize*!" "Who's the *real* one?" They're pushing up the stairs. Their hoods are slipping, sweat's dripping from under your chin. Everybody's looking at you again: at the one without an edge.
 !heart
-You've got a house in your hand, a forger beside you and a mark on your shoulder. Two hundred people want to know who you are.
+You've got proof in your hand, he's got proof in his. It's blackmail against blackmail, with a lemon in between. You've got a house in your hand, a forger beside you and a mark on your shoulder. Two hundred people want to know who you are.
 ? It'd be only polite to give them something.
 * "I'd like to compete. In the category *Best Mask*." [thrill+24, leverage+22, exposure+16, bold] -> z_prize
     "Signorina," says Corrado Vento, "you *haven't got one on*." "Shh," you say.
-* "I've got the original's neck, I've got the mould, I've got both of you. What does one *earn* with a face like that?" [leverage+29, thrill+14] -> k6_face
+* "I've got the mould, and I've got both of you. What does one *earn* with a face like that?" [leverage+29, thrill+14] -> k6_face
     He's looked at you. He's a restorer. He knows when something's about to be damaged.
 * Bend down to the plaster head. It's standing there by the balustrade. Put your ear to its *mouth*. [thrill+20, leverage+15] -> x_groove
     It's cool. Somewhere in there, very far back, it's *March*.
@@ -93,6 +115,7 @@ You've got a house in your hand, a forger beside you and a mark on your shoulder
 
 :: k6_face @key
 !pause
+The recording was the first thing that you'd locked away, and the forged will was the second. You knew by then what a secret's worth. Vento paid with his silence, and with work; he apologised to the plaster before he started, each morning, and you'd watch him through the glass until his shoulders shook.
 It started with the two hundred. They hadn't wanted to give them back.
 !heart
 "My husband looked at me," a lady had written. "For the first time since the war with his mother. Could I *keep* it?" You'd thought it over. You'd got the mould. You'd got a restorer who owed you his neck. *Nineteen euros ninety*, you said.
@@ -139,6 +162,10 @@ So there you stood, {name}, sea green, barefoot, torn. Everything that you'd got
 * Bend down. Offer it to them. "Would you like to *feel* it? One finger each." [reputation+26, exposure+15, thrill+17]
     It was your own idea, that made it something else. They queued up. They pulled their gloves off for it. The aunt laid a fingertip on your cheekbone, she'd got one herself, just the same, out of gypsum; she felt hers, and then yours. "It gives *way*," she said, taken aback. A bishop with a bandaged finger. A judge.
     There was one with a crack who'd shut his eyes before he did it. He'd only touched the place under your ear where it was beating. "*Four and one off*," said he. When the last of them was through it had gone midnight. Nobody was laughing. You'd got two hundred fingerprints on your face, and it was glowing like a lamp.
+* "Mr Vento's got a recording. Play it, please. From minute *twenty-two*. I'll speak along." [thrill+28, exposure+20, leverage+24, bold]
+    He'd still got the button under his thumb. He'd been going to threaten you with it. He'd pressed it from pure astonishment. *I'd like them all to look*, said the loudspeakers, and you said it along with them, out loud, up on that table. *I'd like to come into a room, and have them stop talking.* They had. *I'd stand there till I couldn't bear it.* You couldn't.
+    Your knees were going, it was pouring over you hot from the crown of your head, there was nothing left of you that wasn't lit up. *And then a minute longer.* The tape had run on into its rustling. You stood there. Someone had taken out his watch.
+    No one was laughing, no one looked away. "*Sixty*," said the porter hoarsely. You breathed out. "But they'd only laugh," you said, quite by yourself. That was the last sentence on it. And *that's* when they did, and it was warm, and it was with you.
 !heart off
 !pause
 "First prize," said Gaspare Tuzzo. His voice was trembling. "*Anything in this house.*" You looked at the tray. It had one card on it, in a very good hand.

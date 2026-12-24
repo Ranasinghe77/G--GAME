@@ -22,6 +22,9 @@ You'd sold it last March, for three hundred euros: an hour under wet plaster, wi
     You've got one foot out on the pavement already. The street's empty, there's a cat, a moped. And over there beneath the lamp there's somebody else, on the far side, in a white cloak. She's got your face on. She's standing the way you stand, with the weight on the left leg and one hand on the hip.
     You take your hand down from your hip. *She* takes hers down. She's half a second late. "That's two hundred, then," the porter's muttering behind you, "or no." The rain's starting. It runs down your naked back. Inside there's music at least.
     !clue walk
+* Take the mask off the next one who comes along. "*Mine*, I think." [thrill+15, leverage+12, tookmask]
+    It comes away with a smack. Beneath it there's a district judge, seventy, with a red ring round his mouth, blinking like something that's been dug up. "Oh," says he. He's put both of his hands in front of his face. "Please. Not in the *light*." The staircase has drawn in its breath.
+    You're standing there with your own cheek in your hand, it's damp on the inside, and he's ducking and turning away as if you'd pulled down his trousers. "How can you stand it?" he whispers through his fingers. "Like *that*? With everybody looking?" You give it back to him. You hadn't known until then that you were naked.
 !heart off
 -> a1_hall
 
@@ -31,6 +34,7 @@ You'd sold it last March, for three hundred euros: an hour under wet plaster, wi
 The ballroom's as big as a station. A thousand candles, forty mirrors gone blind with age, and in them, from wall to wall, *you*.
 You're dancing with yourself. You're leaning on the buffet and eating pistachios through a slit beneath your nose. One of you's very fat. One's got a cough and one's got a moustache peeping out at the sides. Two of you are kissing in a window niche, or rather they're clicking.
 !clue eyes
+{tookmask ? The judge has got here before you. He's told them about it. | {saidme ? "She says that it's *her*," they're passing on, enchanted. | You've left your courage hanging on the banisters.}}
 They've noticed you by now. It goes through the hall like a wind through washing. One after another they come floating up. They form a circle. It's a very quiet one.
 "May one *touch* it?" asks a deep voice from under your cheekbones. She's holding a candlestick up to your face, so close that your eyelashes curl. "What's it made of? Wax?
 ? How do you get it so *warm*?"
@@ -43,6 +47,9 @@ They've noticed you by now. It goes through the hall like a wind through washing
 * Say nothing. Hold still. Look out from behind your own face. [leverage+15, heldstill]
     It's a trick that you know from being afraid. You go in. You stand right at the back and look out through two holes. *Thank God, it isn't me*, you think. *It's only what I've come as.* They walk round you with their candles. "The left ear isn't quite right," one of them's saying, "the real one's got a smaller ear."
     You hold your breath. "And she's more *vulgar* round the mouth, the real one. They've flattered her." There's something burning in your eyes. Someone's discovered it straight away. "*Tears!*" shouts she. "Come here, all of you! It can do *tears*!"
+* "Five euros for a look. Ten for a *closer* look. Form a queue." [leverage+15, exposure+14, thrill+12, soldlooks]
+    You'd meant it to shame them. They're delighted. They're getting out their purses. You're standing on a footstool with your chin up, and they come by one at a time, and each has his ten euros' worth: one has you open your mouth. One wants to see behind your ears. A lady walks right round you and says to her husband, "The back's by a different artist."
+    They're sticking the notes under the strap of your dress because you haven't got any pockets, and with every note your face gets a shade darker, and with every shade they pay *more*. It comes to a hundred and thirty euros. You've counted. In March you'd got three hundred for the whole of it.
 -> a2_wine
 
 == 2 | A Marvellous Likeness | ballroom | saverio calm
@@ -54,7 +61,7 @@ They've noticed you by now. It goes through the hall like a wind through washing
 < It was me who took your cast, last March. FOSCA. Go to the cloakroom, take a cloak, take a mask, put them ON. You're the only one in the house who's naked
 !show saverio calm
 Someone's standing in front of you. It's a tall you. There's a crack running down the plaster, from the closed left eye to the corner of the mouth, as if you'd once wept there and hadn't been able to stop.
-saverio: Would you pour me some wine? asks he.
+saverio: Would you pour me some wine? asks he. {heldstill ? You come out again, from right at the back, up to the two holes. | You've still got candle heat on your cheek.}
 {playedmask ? "Watch out, there's a man in there," someone shouts after him. | {saidskin ? The lady with the candle's still explaining your collarbone to somebody. | You've still got water in your eyes. It's caused a small queue.}} There's a carafe. There's a glass. He's holding it out to you. He isn't looking at your face; he'd be the first one tonight. He's looking at your *hands*.
 !clue hands
 !heart
@@ -69,6 +76,9 @@ He's asked two others before you. You've seen it: they'd poured it for him, he'd
 * "Pour it yourself. I'm not the *maid*." [reputation+13, pouryourself]
     "*Oooh*," say you, from all sides. The cracked one's stood there with his empty glass. He's put his head on one side. He's listening after your voice as one listens to a coin that's been dropped. "Say that again," says he. "Which part?" "The part with the *maid*."
     You don't. You feel your ears glow. He bows, he turns round; and he's bumped straight into the porter, and says to him, "Pardon me, signora." There's laughter. He hasn't laughed. His shoulders have gone up under the white cloth, like somebody who's been caught at something.
+* Give him your hand instead of the glass. Palm up. "*Read* it, then. Aloud." [exposure+14, thrill+13, sv+2, readhand]
+    He's taken off his glove. He's going over it with one fingertip, very slowly, the whole circle's bending over. "She bites her nails," says he. "She's washed them for tonight, and it was no use. She was holding on to something until just now, a railing. She's damp here, that's fear. (His finger has stopped at your wrist.) And *here* she's enjoying it."
+    There's a murmur. "It says that in a *hand*?" It says it in your pulse, everybody can see it hopping, right there under his thumb. You'd let forty of them hold a candle to your face. Nobody'd found out anything. You pull your hand back, and it's hot right up to the shoulder.
 !heart off
 -> a2_fosca
 
@@ -80,6 +90,7 @@ fosca: Two hundred, says Fosca Lentini. "He'd ordered two hundred. In linen and 
 fosca: It was all by post. (She's kneading her hands.) And then the other one came. In person. With yellow gloves. He'd seen one of them drying in the window, and he wanted to have the *original*. The first one. With the neck. "I'd got three months' rent."
 !clue two
 She's taken hold of your chin, as one takes hold of a jug. She's turning you to the light. It's how she'd looked at you in March as well: like something that one could get right.
+{soldlooks ? She's found a ten-euro note under your strap. She's looked at it, and hasn't asked. | You can feel her breath on your throat, it smells of plaster and brandy.}
 ~ corrado
 < Which of you is she? I'm asking everyone. It's the game of the evening. There's a prize
 {askhands ? *Four beats and one off.* "Was there somebody behind the curtain in March?" you ask. She's turned away much too quickly. | {poured ? You've got wine on your chin. She's wiping it off with her thumb, absently. | *Pardon me, signora.* To a porter with a beard.}}
@@ -96,6 +107,46 @@ She's taken hold of your chin, as one takes hold of a jug. She's turning you to 
 * "You sold my *head*. Twice. And you've come here to warn me because of the *rent*?" [thrill+15, reputation+11, bold, scoldedfosca]
     You've got loud. The curtain's thin. "I've brought it with me!" she's hissing. "The three months! I want to buy it back!" She's got a bundle of notes in her hand, they're white with plaster. "He laughed at me! And they're all *me*, out there, I mean *you*, I don't even know which of them he is!"
     Then she's stopped. The curtain has moved. In the gap, one above another, there are four calm white faces with their eyes shut. "Don't mind us," says the uppermost one. "It's just that it's so *well* acted."
+* "You went for cigarettes. I was lying there for forty minutes. Did I *say* anything?" [leverage+14, exposure+11, askrecord]
+    She's stopped wiping. She's looking at a point next to your ear. "I've got a dictating machine," says Fosca. "For my notes. It was on the shelf. It was *running*." You hear the music from a long way off. You'd thought that you were alone. With straws in your nose, under three centimetres of plaster, one says things to oneself.
+    You remember about half of it. The half's enough. "I only listened to it *once*," says she. "It was beautiful. I had to sit down. (She's gone as red as a brick.) He took it along. He said, it belongs *with* the head." You've put your bare arms round yourself. It's no use at all. It isn't your skin that's undressed.
+!heart off
+-> a2_task
+
+:: a2_task
+!sound chip
+{readhand ? *And here she's enjoying it.* You've put that hand behind your back. | {pouryourself ? "Not the *maid*," they're still telling each other. | The orchestra's playing something for people who don't have to be anybody.}}
+{saidkey ? You're walking with tiny steps. If you take a big one it flashes. | {scoldedfosca ? Fosca's put the notes back into her blouse. She's crying plaster. | It's gone eleven.}}
+The orchestra breaks off in the middle of a bar. Something's crackling in the loudspeakers up beneath the ceiling. And then somebody's *breathing*. It whistles a bit, as if through two straws.
+"*I'd like them all to look*," says your voice, muffled, over the heads of two hundred people. "*Just once. I'd like to come into a room, and*."
+Click.
+It's so still that one can hear the wax dripping. You know what comes after the *and*.
+{askrecord ? *It belongs with the head.* He hasn't wasted any time. | You were lying under plaster. You'd thought you were alone in the world.}
+~ corrado
+< That was four seconds. I've got forty minutes, {name}. The best place is minute 22, that's where you say what you'd be wearing. And who's to watch
+~ corrado
+< Climb up on the buffet. Between the lobster and the lemons. Hang the label round your neck, and stand there till I've finished my ice cream
+~ corrado
+< This is a threat, {name}, I'd like us to be honest. I know your name, I know your secret, I've got the proof on tape
+~ corrado
+< That's the price of my silence for one hour. If you refuse I'll play on from the "and"
+!heart
+They're all looking round for whose voice that was. Two hundred white faces with closed eyes; and one that's burning. "How *sad*," somebody's saying. "How *filthy*," says somebody else hopefully.
+? You've got as long as it takes a man to pick up a spoon.
+* Climb up. Hang it round your neck. Read what it *says*. [exposure+19, thrill+16, tableposed]
+    PLEASE TOUCH WITH THE EYES ONLY. You're standing barefoot in crushed ice between a lobster and a pyramid of lemons, at the height of a chandelier, and everybody's coming. They've got their plates with them. They're helping themselves to shrimps between your ankles, they're looking up along you, past the wet hem, the label, and chewing. "Is she a *dish*?" "She's going off, look, she's quite red."
+    Somebody's garnished your big toe with parsley. By the third pillar a yellow glove's scraping out a little silver bowl, spoonful by spoonful. He's having a second helping. The worst of it is what your own voice had said: *I'd like them all to look.* They're doing it. You're standing in the middle of your wish, with your teeth chattering, and you haven't quite got the courage to say that you'd meant it *differently*.
+* Finish the sentence yourself. *Aloud*. Up to the full stop. [thrill+20, reputation+16, exposure+15, bold, saidaloud]
+    "*And have them stop talking*," you say. It's come out as a croak. You try again. "And I'd stand there. I'd stand there till I couldn't bear it any more. And then a minute *longer*." You're holding on to a chair. It's running up you in waves, from the soles of your feet. They've turned round, all two hundred. They've *stopped talking*.
+    "In a red dress," you say, "with nothing at all underneath, and nobody'd know it except for me. (You can hardly hear yourself.) Until I tell them." You count to sixty. Nobody's coughed. At the third pillar somebody's put down his spoon. He's still got his forty minutes. It's just that he hasn't got minute twenty-two any more.
+* > Go on, then. Play it. [thrill+15, leverage+13, exposure+12, letplay]
+    He plays it. He plays seven more seconds. "*Have them stop talking. And I'd stand there till I couldn't bear it*." Click. A sigh goes through the hall, somebody's clutched his heart, two of you are giggling behind your hands. "Who *is* that?" "Some poor *thing*."
+    You're eating an olive. You're the only one who's chewing. It isn't an olive, it's a candle end. "She must be terribly lonely," says a bishop to you, quite confidentially. "Dreadfully," you say. Your ears are on fire. "And terribly *vain*." "That too," you say.
+    ~ corrado
+    < You've gone red enough to read by. Next time it'll be a whole minute
+* The cable. It runs along the skirting board. Follow it. On your *knees*. [leverage+17, exposure+13, cutcable]
+    You crawl. There's no other way, it goes underneath the buffet, through forty pairs of legs, behind a palm tree. "Is that part of it?" they're asking above you. Somebody lifts his foot politely. Your bare back's got crumbs on it, there's ice water dripping down your neck. You've found a plug, you pull it out with your teeth because your hands are shaking so.
+    The loudspeakers go *plop*. You come out on the other side, on all fours, with dust on your chin and a cable in your mouth, exactly in front of a pair of very good shoes. He's bent down to you. He's holding out a spoonful of lemon ice. "*Brava*," says Corrado Vento. "I've got a second copy, of course."
 !heart off
 -> a2_double
 
@@ -105,6 +156,8 @@ Out in the courtyard there's a fountain, and beside it there's *somebody walking
 You see her through the window. She's got one of the white cloaks on, and your face, like all the rest. But the others walk like a notary, like a bishop, like somebody's aunt. This one is walking like *you*. She swings her left arm more. She steps over the wet place with a small hop, as you do. She throws back the hood and laughs, and through the pane you hear your own laugh, the ugly one, with the squeak.
 !clue walk
 {turnedhome ? That's the one from across the road. She's been practising. | {wentup ? You'd thought that you'd had enough of being looked at. It's worse to be *known*. | *Everybody's said that tonight.* She'd said it better, you'll bet.}}
+~ corrado
+< You paid. Good. One pays, and one pays again, that's how blackmail works. I've sent for the porter's tray
 ~ agata
 < You hold your head too far forward when you're frightened. Look, I'm doing it NOW. Everybody's looking at you, {name}. Back straight
 ~ agata
@@ -122,18 +175,25 @@ A dozen guests have gathered round her, out there. "That's *her*!" they're calli
     You read it, with your bare back against the cold window. Red's running up you from the hem to the parting. There's nothing in that message which isn't true. You've been stared at all evening. But nobody's ever looked at you as thoroughly as that.
 * Copy *her*. The arm. The hop. The head. [thrill+14, leverage+12, copiedher]
     You try it, up there at the window. You swing your left arm. You do the hop. It looks terrible. It looks like somebody who's imitating *you*; and they're holding their sides, down there by the fountain. "That's how one does it when one's only read about it!" someone's calling. She's looking up. She isn't laughing. She's raised two fingers, quite slowly, to that place next to the eye where you've got a wrinkle if you're about to cry. She's pointing to it. She's *right*. It's there.
+* Run down. Stand *next* to her. "Then compare us. Properly. In the rain." [thrill+17, exposure+15, compared]
+    They're enchanted. They draw up in two rows beneath the arcades. You've got to walk side by side, to the fountain and back, she in white, you in a rag that's stuck to you by the third step like wet paper. "The left one's more *natural*." "The green one's overdoing it. Look at those shoulders! No one's as frightened as that."
+    "And that *shivering*, that's straight out of the theatre." A countess has walked round you with her lorgnette, right round, and tapped your bare spine with it as one taps a melon. "A good copy," says she. "For the provinces." Beside you your double's looking straight ahead. "Don't cry now," she says without moving her lips. "*I* do that at the end."
+    !clue walk
 !heart off
 -> a3_card
 
 == 3 | The Left Shoulder | ballroom | gaspare worried, corrado calm
 
 :: a3_card
+{tableposed ? There's still parsley between your toes. Two of you have asked whether you'd be coming back with the dessert. | {saidaloud ? They're looking at your hem. All of them are looking at your hem, and wondering. | {cutcable ? You've got the taste of copper on your tongue. | "*Poor thing*," they're still saying to one another. They say it to you as well.}}}
 A gong. The porter's come out on to the landing. He's holding a silver tray, on which people have been putting their cards all evening, and he's reading out what's lying on top. He does that with everything, even with the laundry list.
 !show gaspare worried, corrado calm
 gaspare: *The host announces*, reads Gaspare Tuzzo. "*One of us is real. Whoever finds her before midnight may ask for anything in this house.*" (He's turned the card over. He's frowning.) "*She has a mark on her left shoulder blade. From the plaster. It was too hot. It's as big as a coin. Therefore: left shoulders, please.*"
 Two hundred of you give a sigh of delight.
-~ host
-< I didn't write that. I never wrote that card. Cover your back. PLEASE
+~ corrado
+< That card's my next demand. Show it or hide it. If you hide it they'll know that you've got something to hide
+~ saverio
+< I didn't write that. That card's a forgery. Cover your back. PLEASE
 !clue count
 Then the rustling begins. They're unhooking their cloaks. In front of you, behind you, by the light of a thousand candles, two hundred left shoulders are coming out, hairy ones, powdered ones, one with an anchor. They're laughing. For them it's a *game*. They hold candles to each other's backs. You're the only one who's got nothing to unhook. Yours has been bare the whole time.
 {laughed ? *The squeak comes a bit earlier.* | {copiedher ? That wrinkle beside your eye's come back. You can feel it. | *Because people look.* Yes. They do.}}
@@ -149,17 +209,25 @@ You feel for the wall with your shoulder blades, and there isn't one. A pair of 
 * A handful of rouge from the powder table. Eleven strangers' shoulders. *Give everybody one*. [leverage+18, thrill+12, dabbed]
     You go along the row, quite cheerfully, with your thumb. "You've got something there. You as well." *Dab.* A judge, *dab*, a bishop, two countesses, they're squealing, it's cold. By the time the yellow gloves come along there are fourteen genuine ones standing there. "I'm *real*!"
     "No, I am! She's just authenticated me!" He goes from one to the other with his candle. He rubs, it's coming off. He gets to you, he rubs. It *hurts*. It isn't coming off. You smile at him with all the teeth that you've got. "Waterproof," you say. Your bare back's running with sweat. He's sniffing at his thumb. He's thinking.
+* "My back's been bare all evening. Anyone who's only noticed it *now* can go home." [reputation+17, leverage+11, refusedback]
+    You've said it loudly. You've stayed where you are, with your shoulder blades against a pillar and your arms folded. A hush, and then a pleased sort of growl: she's *refusing*! "But everybody's got to!" "That's against the rules!" They've formed a half circle, two hundred bare left shoulders, and yours is the only one that isn't being shown.
+    That makes it the only one of any interest. It's burning against that pillar like a stove plate. "I could *ask* you," says the yellow glove gently. "You could," you say. "I'd say no a second time. I'm getting rather good at it." He bows. He's looking at your fists, at your scarlet throat. "Copies," says Corrado Vento slowly, "don't usually mind."
 !heart off
 -> a3_choose
 
 :: a3_choose
 !sound thunder
+{refusedback ? "The one who *refused*," they're whispering. "What's she hiding?" | {dabbed ? Fourteen of you are quarrelling about who's genuine. | Your shoulder's burning as if it were March.}} {askagata ? *People DO look. It's heaven.* | You're shaking.}
 A window's blown open, half of the candles are out. When the light has settled again there's a gap in the row. The yellow gloves have gone. So's the cracked one. Down in the courtyard your double's walking through the rain, and she's got half the hall in tow.
 ~ corrado
-< I'm in the chapel. Bring the key, {name}, then I'll tell them that you were a very good copy, and you may go home. If you don't bring it, I'll tell them that you're the REAL one. There are two hundred of them. They've been promised anything in the house
+< I'm in the chapel. Bring me the key, {name}. If you do, you were a very good copy, and may go home
+~ corrado
+< That's the deal: the key for the tape, and my silence for nothing
+~ corrado
+< If you don't, I'll tell them that you're the REAL one, and at midnight all forty minutes will be played. With the lights up. And with you on the landing
 ~ agata
 < Come to the dressing room behind the stage. I'll show you how it's done. Being you. You're making such a mess of it
-~ host
+~ saverio
 < Winter garden. No light, forgive me. It's easier for me like that
 {showedmark ? *What a lovely ankle.* | {waxed ? The wax is cracking each time you breathe. | You've still got rouge on your thumb.}} They've begun to look at each other again, and then at you. "What about *that* one?" somebody's asking. "Has anybody *checked* that one?"
 !heart
