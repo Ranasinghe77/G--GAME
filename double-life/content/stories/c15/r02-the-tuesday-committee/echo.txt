@@ -1,0 +1,74 @@
+:: hook
+There's a card on your doormat. It's cream, it's got a gold edge, and it smells of magnolias.
+
+*The Tuesday Committee would be charmed to look you over. Four o'clock. There will be pie.*
+
+You ask at the corner shop. "Oh, that's a *book* club," says the man, and he's suddenly got a lot to do with the lettuces.
+
+You ask the woman with the flowers. "They're nine," she says. "They're dears." She thinks about it. "Don't lock your knees," she adds, and gives you a gardenia for nothing.
+
+You ask the policeman on Monterey Square. He looks at the card. Then he takes off his cap to you, very slowly, as one does when a hearse goes by.
+
+It's ninety-four degrees. You've got one dress that you'd call good. You're standing in front of a white house, on the top step, and behind nine sets of curtains something's moving.
+
+? You've still got your hand in the air, and haven't rung yet. The door's opening already.
+* "Good afternoon. I'm here for the book." [reputation+4]
+    "Aren't you *sweet*," says a lady with a cake fork. She's not looking at your face.
+* "Which of you saw me on St Patrick's Day?" [leverage+5]
+    There's a giggle, from inside. "Honey," says someone, "it'd be quicker to ask who *didn't*."
+* Wipe your shoes. Take a deep breath. In you go. [thrill+5]
+    "Oh, you won't be needing the *shoes*," says the voice.
+
+:: echo_octavia {if end=spoon or end=quorum or end=doily or end=mayor or end=recipe}
+~ octavia
+< A card has come, dear. Gold edge. It is our own stationery. We did not send it.
+< It is addressed to you.
+* > What does it say? [leverage+6]
+    < "We'd be charmed to look her over."
+    < There is a door number on it and it's YOURS
+* > Send one back. In capitals. [thrill+6]
+    < Dorothea is typing.
+    < She has asked if she may put in a semicolon. She's trembling with pleasure
+* > Did Cato nod? [reputation+4, leverage+3]
+    < He has not touched his tea
+
+:: echo_tolliver {if end=tour or end=lastcall}
+~ tolliver
+< Had a fella on the two o'clock who didn't look at one single house. He looked at who was looking at you
+< He got on at seven and off at seven
+* > What was he like? [leverage+6]
+    < Like somebody who's paid by the hour
+    < He took notes on his cuff
+* > Tell him the one about 1858. [thrill+6]
+    < I did. He corrected me on the DATE
+    < Nobody has ever done that. I made it up
+* > Ring the bell if he comes back. [reputation+4]
+    < I've been ringing it since four
+    < Folks think it's a parade
+
+:: echo_hyacinth {if end=spoon or end=quorum or end=tour or end=cage or end=recipe}
+~ hyacinth
+< Honey it's me. I've had an offer. I'm not taking it!! I'm telling you FIRST, see how good I am
+< Four thousand for what you're afraid of
+* > What did you tell him? [leverage+6]
+    < I laughed. I couldn't stop
+    < Then I asked for six
+* > Sell him something. Spiders. [thrill+6]
+    < Oh I'll say OYSTERS
+    < He'll never look at a menu again
+* > Proud of you, Hyacinth. [reputation+5]
+    < I've got a SOFA now
+    < I'm sitting on it and I'm crying, it's so soft
+
+:: echo_ambrose {if end=cage or end=mayor or end=lastcall or end=doily}
+~ ambrose
+< I thought that I ought to warn you. I know what it looks like when somebody's collecting pages.
+< A gentleman came for a hat. He asked whether I still had the film with the rain.
+* > Have you? [leverage+6]
+    < I burned it. I held it by the corner. I burned my thumb.
+    < He said that it didn't matter. He's got another angle
+* > What hat did he buy? [thrill+5, leverage+2]
+    < He tried on eleven and looked at none of them in the mirror.
+    < He was looking at your window. It's across the street, you know
+* > Curtsey to him next time. [thrill+6]
+    < I did. He wrote it down.
