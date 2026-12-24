@@ -1,0 +1,64 @@
+:: hook
+"You've got a bit of green," says the barman, "just *there*."
+
+He's pointing at his own hair. You put your hand up. It's in your eyebrows, too, and behind your ear. It's November, it's midnight, you've been in this city for nine days. An hour ago you climbed up a ladder in Hosier Lane, and painted a bird over a rude word, and somebody whistled at you out of the dark, and you ran.
+
+You've just come back past it. There was something written underneath, in a different hand. It was still wet.
+
+*BET YOU WOULDN'T.*
+
+"Wouldn't *what*?" you say to the barman. You're laughing. You're quite out of breath. "That's all it says! Somebody's *seen* me!"
+
+There's a big man with freckles sitting at the end of the counter. He's choking on his lemonade.
+
+? The barman's put a bowl of peanuts down in front of you. "So what're you going to do?" he asks.
+* "Go back. Write *BET I WOULD*." [thrill+6]
+    "*Good*," says the big man. It's the first thing that he's said. He's gone red.
+* "Find out who that is." [leverage+5]
+    The barman's dropped a glass. "It could be *anyone*," says he.
+* "Eat your peanuts, first of all. I'm starving." [reputation+4]
+    They've pushed over a second bowl.
+
+:: echo_angus {if end=left or end=wall or end=buff or end=under}
+~ angus
+< Angus. There's a new one. In Hosier. It's not us
+* > What's on it? [leverage+7]
+    < Your window
+    < From inside
+* > Does it drip? [thrill+6]
+    < No
+* > Come over, please. [reputation+5]
+    < Yeah
+    < I'm downstairs
+
+:: echo_lachie {if end=wall or end=left or end=buff or end=ladder}
+~ lachie
+< {name} mate it's Lachie. A bloke came in. Ordered a lemonade. YOUR lemonade. With the two straws
+< I said nobody drinks that and he goes, one person does
+* > What did he look like? [leverage+7]
+    < That's what's doing my head in. I've been painting faces for 15 years. I got home and tried to draw him and I drew the STOOL
+* > Did he pay? [thrill+6]
+    < He left the exact money. With the tip that YOU always leave
+* > Ban him. [reputation+5]
+    < Mate I'm not even sure he was in
+
+:: echo_cho {if end=face or end=ladder or end=crown}
+~ cho
+< Wendy Cho. I was scrubbing a wall in your street. There was chalk on it. At 1.68 metres. That's the height of your eyes
+* > What did it say? [leverage+7]
+    < Nothing. It's a line. There's one at your knee and one at your hip as well. Somebody's been taking your measurements off the wall when you lean on it
+* > Did you scrub it off? [reputation+5]
+    < I moved it. Four centimetres to the left
+    < He'll be so confused
+* > Paint him something. In your own hand. [thrill+7]
+    < A flower. With thorns
+
+:: echo_ambler {if end=poster or end=crown or end=wall or end=under}
+~ ambler
+< Clifford Ambler. I had a request for the crane footage. I told the gentleman that it had been destroyed. He said that he knew that. He'd only wanted to correct a mistake in it
+* > What mistake? [leverage+7]
+    < "It was fifteen occasions, not fourteen"
+* > There was no fifteenth. [thrill+6]
+    < That is what I said. He said, "Not yet"
+* > Why are you telling me this? [reputation+5]
+    < I sold a great many views in my life. I never asked who was looking
