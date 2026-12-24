@@ -1,0 +1,86 @@
+:: hook
+It comes in the post without a sender. It's a square of white cloth with four safety pins in it, and a number in black. *17.*
+
+You haven't thought about that number for a year. That's a lie. You think about it whenever anybody claps.
+
+There's a card pinned to the back, in lovely old-fashioned handwriting. *The Copa de la Orilla begins on Thursday. One has taken the liberty of putting your name down. You'll be number eight this time. One thought that it would come as a relief.*
+
+You danced one summer in Montevideo, with a beautiful man who was always late, and you came third. You've told everybody that. There's something else, and you haven't told anybody. It took you eight counts not to say it.
+
+There's a ticket waiting for you at the airport. It's been paid for.
+
+? Whoever's written this knows how you stood, and for how long.
+* Go. People don't pay for your ticket unless they're afraid that you won't come. [leverage+3]
+    You pack two pairs of shoes and a red dress. You leave the medal in the drawer, and then you go back for it.
+* Pin the number inside your dress, where only you will know. [thrill+3]
+    It scratches with every breath. By the time you land you're walking like somebody with a secret, and three men have carried your bag.
+* Ring your partner. [reputation+2]
+    He picks up on the ninth ring. "Almost there," says Lautaro. You haven't told him where yet.
+
+:: echo_itziar {if end=silence or end=shoes or end=floor or end=ferry}
+~ itziar
+< {name}. Stand up straight. I can tell from the way you type.
+< I have had a letter. Good paper, no name. It says, "One knows what the drummer has got on tape."
+* > What has he got on tape? [leverage+4]
+    < Four years of my feet. And one night of two men on a loading ramp, talking about a number.
+    < He is only now listening to it. He has gone quite grey.
+* > Did you say yes? [reputation+3]
+    < On the four hundred and first.
+    < He still says it at the second turn. I look at him now. It is extremely bad for my balance.
+* > Come and dance, then. [thrill+3]
+    < I was going to say the same to you. There is an old theatre with a very loud floor, and somebody has bought every seat in it. One person.
+    < Bring the other shoes.
+
+:: echo_wash {if end=drum or end=chairs or end=floor or end=silence or end=ferry}
+~ wash
+< tac. tac tac. tac
+< youre in the paper here. its your back. id know it anywhere
+* > You could just say you miss me. [thrill+4]
+    < i did. twice. its in the rhythm
+    < 2nd one was the long gap
+* > How's your father? [reputation+3]
+    < {asked_father or page_one or told_wash ? somebody pushed a page under his door. old school exercise book. his name on it | somebody pushed a page under his door. his name on it. he wont say what its about}
+    < he walks past the theatre now. he doesnt go in. he walks past slow
+* > What's wrong? That was only three knocks. [leverage+4]
+    < somebodys been in the sound box
+    < they left all the good gear. they took thursday, last june & the one where you stop for 8. just you walking. who steals that
+
+:: echo_fermin {if end=book or end=item or end=chairs or end=shoes}
+~ fermin
+< Esteemed señorita {name}. I am writing to you from Colonia, where there is a river, and a niece, and nothing whatever to do.
+* > What do you want? [leverage+3]
+    < To be thanked. No, forgive me. An old habit.
+    < I had a letter this morning. It was in my own handwriting, señorita, and I had not written it.
+* > How's the medal? [reputation+4]
+    < I sent it back. There is a clean place on the wall. I find that I look at it more than I did before.
+    < Somebody has asked my niece whether I ever kept a second book. I did not. I beg you to believe that I did not.
+* Don't answer. [thrill+2]
+    < Quite right. You were always so good at that.
+    < But if anyone should offer you a present before the spring, do count your fingers.
+
+:: echo_magela {if end=item or end=book or end=chairs or end=silence}
+~ magela
+< EXT. ANYWHERE. DAY. You, walking. Me, ringing. Pick up.
+* > I'm not crying for you, Magela. [thrill+3]
+    < I know, darling. I've got it in writing from nobody.
+    < Listen. A man wants to buy the tape of that night. All of it. Not you. The AUDIENCE.
+* > Did they take back the truck? [reputation+2]
+    < They took back the truck. I'm producing from a bench.
+    < I've still got one camera, and somebody's been filming me with a better one. Two days now. CUT TO: me, waving.
+* > Who's paying you this time? [leverage+4]
+    < Nobody! That's the awful part! They just send me the time and a place, and there's always something there.
+    < Tomorrow's says 22:40. And there's a name on it. Guess who's the mouth.
+
+:: echo_lautaro {if end=ferry or end=drum or end=item or end=floor}
+~ lautaro
+< i was early today
+< *10 min early. nobody was there. its horrible, is that what i do to people
+* > Every day for two years. [thrill+2]
+    < sorry
+    < *i brought you half of something. its gone cold. im eating yours
+* > What have you done, Lautaro? [leverage+4]
+    < nothing!! *nothing yet
+    < 2 men with short sleeves were asking for couple 8. they werent angry. they want us to do it again. the FALLING
+* > Tie your tie. [reputation+3]
+    < its tied
+    < *it was tied. somebody else did it. shes in the next room & she knows your name. i didnt tell her your name
