@@ -1,0 +1,60 @@
+:: hook
+"Your phone, please. Your watch. Anything that glows."
+
+You're standing in front of an iron door, in the cellar of a gallery, at eleven at night, in an evening gown with a very long gap at the back. She's a small silver-haired woman in an apron. She's asked you to turn round. She's had a look at the gap. She's nodded, like somebody who's checking a lamp.
+
+"It's only an hour or two," says she. "You'll stand in the dark. I'll take thirty-six pictures. What you do in between nobody'll see."
+
+Up there it's getting loud. They're queuing right down to the street: furs, chains, glasses. A gentleman's leaning over the banister to see what you look like from behind.
+
+"*Nobody?*" you ask.
+
+She's put her hand on her breast pocket. She does it as others touch wood.
+
+? The door's open by a hand's breadth. There's nothing behind it. It's not black. It simply stops there.
+* Go in. Backwards. So that you're looking at the light to the end. [thrill+6]
+    The gentleman on the stairs has dropped his programme.
+* "What are you *really* looking for?" [leverage+6]
+    She's smiled for the first time. It isn't a nice one. "Faces," says she.
+* Hold on to the door for a moment. Listen. [reputation+5]
+    There's breathing in there. You're the last one, then. You don't count. One doesn't count at such a moment.
+
+:: echo_jarek {if end=nolight or end=allclear or end=shaft or end=thirtysix}
+~ jarek
+< It's Jarek, my phone's writing this for me. I was tuning at a house today. The gentleman never said a word. I noticed him by the hole in the echo
+* > Like in the bunker? [thrill+7]
+    < No. That one was hiding. This one stood quite still so that I'd notice him
+* > What did he want tuned? [leverage+7]
+    < Only one note. An A, a bit flat. He asked me to leave it like that. He said "That's exactly how she is when she's cold"
+* > Don't go there again. [reputation+6]
+    < There was nobody living there. I felt the furniture. It was all yours
+
+:: echo_henrike {if end=print or end=white or end=thirtysix or end=allclear}
+~ henrike
+< FALK, PASSPORT PHOTOS. EXCUSE THE CAPITALS. A MAN CAME IN. HE SAT DOWN, I LOOKED THROUGH THE CAMERA AND THE CHAIR WAS EMPTY
+* > And without the camera? [thrill+6]
+    < THERE HE SAT. VERY FRIENDLY. HE SAID "TAKE YOUR TIME. I'M NOT FOR THE PICTURE"
+* > What did he come for, then? [leverage+7]
+    < HE WANTED TO PAY FOR YOURS. IN ADVANCE. FOR THE NEXT FORTY YEARS
+* > Give him his money back. [reputation+6]
+    < I WANTED TO. I'VE GOT THE NOTES HERE. SOMEBODY HAS DRAWN ON EACH OF THEM, QUITE SMALL. IT'S YOU, SCRATCHING
+
+:: echo_marlene {if end=green or end=negative or end=white or end=nolight}
+~ marlene
+< Marlene Voss. I've got a new engagement. I'm supposed to be you. On a small stage. For one person
+* > WHO'S paying? [leverage+7]
+    < I don't know. He sits in the dark. He corrects me. "She puts the cup down more quietly than that"
+* > Don't do it. [reputation+6]
+    < I've stopped. He applauded. He said, "You're right. Nobody can"
+* > Is he any good, as a director? [thrill+6]
+    < He's terrifying. He's right about everything
+
+:: echo_five {if end=shaft or end=print or end=green or end=negative}
+~ five
+< i'm not allowed to write to you. i only wanted to say something. there was somebody else in that bunker. behind ME
+* > How do you know? [leverage+7]
+    < i went through the tapes. at 3:12 there's a hand on my shoulder. it's moving me half a step to the left. so that i've got a better view of you
+* > You're lying. [reputation+5]
+    < i thought it was the wall
+* > What did he look like? [thrill+7]
+    < he's looking right into the camera. he's got his finger on his lips. he's smiling as if we were both doing you a favour
