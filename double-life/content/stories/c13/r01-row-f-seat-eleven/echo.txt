@@ -1,0 +1,77 @@
+:: hook
+It is a theatre ticket, and it's been folded into a glove. One glove, white, very long, with twenty-two pearl buttons, delivered to the wrong flat by somebody who didn't wait. *Row F, Seat 11*, says the ticket, and the price is in a currency you've never held. Across it a rubber stamp has printed one word in two alphabets. The second one you can read. CLOSED.
+
+On the back there's a line in pencil. *Wanted: one woman, able to sit.* And under it, in a different hand: *She can't. I dare her.*
+
+There is a plane to Tbilisi at six in the morning. You notice that you have already put the glove on.
+
+? The buttons take you eleven minutes.
+* Do them all up. If you're going, you're going properly. [thrill+3]
+    At the last one you could swear that somebody, somewhere, stops holding their breath.
+* Sit down on the edge of the bed, and practise. [reputation+3]
+    You last four minutes. Then your nose itches. It's going to be a very long hour.
+* Write underneath, *How much?*, and slide it back under the door. [leverage+3]
+    It is back in ten seconds. *Twice what we say*, it says.
+
+:: echo_erekle {if end=seat_twelve or end=left_glove or end=audience or end=curtain_call or end=salt_road or end=one_lari}
+!buzz
+~ erekle
+< {end=one_lari ? I have a room above a swimming pool now. | A woman walked across a hotel lobby today in hard heels comma}
+< {end=one_lari ? In the evenings it creaks. I thought that you should be the one to know. | and for four steps I thought that it was you.}
+* > What gave her away? [thrill+3]
+    < Both her earrings were the same.
+* > Who's typing this for you? [leverage+3]
+    < A machine. It is very discreet full stop. It thinks your name is a kind of cheese.
+* > Close your eyes and count to eleven. [thrill+4, exposure+2]
+    < They are always
+    < Oh. I see. Very well.
+    Exactly eleven seconds later:
+    < What am I listening for?
+
+:: echo_eteri {if end=curtain_call or end=first_word or end=audience or end=second_tinatin or end=salt_road}
+~ eteri
+< {end=second_tinatin ? They tell me it's Milan on the ninth. The cushion's very nice. | They have given me a dressing room. It's got a door with my name on it.}
+< {end=second_tinatin ? I've been practising something. It's eleven seconds long. | I can't get used to going in through the front.}
+* > What do you need? [reputation+3]
+    < Someone to talk to who'll let me finish my own
+    < You see? You were going to say it.
+* > Sip of air, Eteri. Then come in. [thrill+3]
+    < That is MY line.
+    < {end=second_tinatin ? I notice that you've learned to say it like Tinatin did. | Thank you, though.}
+* > Is anybody sitting in the box? [leverage+3]
+    < There was a man asking for you there last night. Good coat. A different one. I told him that you'd gone to the seaside.
+
+:: echo_zaza {if end=second_tinatin or end=one_lari or end=audience or end=salt_road or end=seat_twelve}
+~ zaza
+< {end=second_tinatin ? Beautiful lady! Our star! A small matter. Someone has written to the newspaper that you can't sing. | Beautiful lady. I write from a very small room. It is not private and it has no number.}
+* > Is it warm in there? [leverage+4]
+    < Ha. I still like her. God help me, I still like her very much.
+    < Listen. A woman came to see me. She asked only about you, and she took no notes.
+* > What do you want, Zaza? [leverage+3]
+    < Nothing. I want to give you something, for once. There was a second copy. I didn't make it. Think about who had the machine.
+* Answer with the tip of your nose. [thrill+4]
+    > no
+    < Always the expensive word.
+
+:: echo_pikria
+~ pikria
+< its pikria from the pins
+< somebody came to the wardrobe today and asked for your measurements
+< i said i didnt have them. i have them
+< they wanted something made in green!!
+* > What kind of somebody? [leverage+3]
+    < very polite. shoes like mirrors. she paid in advance and the name she gave was yours
+* > Is it REALLY green this time? [thrill+3]
+    < ...
+    < its green under the lights
+* > Make it. Make it with pockets. [exposure+3]
+    < I LOVE YOU. ok. sleeves??
+
+:: echo_gogita {if end=curtain_call or end=first_word or end=left_glove or end=one_lari or end=audience}
+A parcel comes, tied up with electrical wire. Inside is a small transistor radio with a cracked case, and a note in square capitals. *IT DOESN'T PLAY HER ANY MORE. I DON'T NEED IT. TURN IT ON AT ELEVEN.*
+* Turn it on at eleven. [thrill+4]
+    There is a hiss, and in the hiss a creak, once, like a seat taking somebody's weight. Then nothing whatever, for an hour. You listen to all of it.
+* Turn it on now. [leverage+3]
+    A woman is reading out numbers, slowly, in a voice with no country. The fourth one is the number of your house.
+* Put it in a drawer, under the scarves. [reputation+3]
+    At eleven o'clock the drawer clears its throat.

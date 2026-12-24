@@ -1,0 +1,395 @@
+== 3 | Private Room Six | baths | zaza smile
+
+:: z3_steam @buyer
+At one in the morning the baths smell of eggs and marble. The attendant takes your phone away from you and puts it in a bucket, with somebody else's.
+
+Private room six is a domed cell of wet tile, with a hot pool in the floor. Beside the pool, fully dressed, in a linen suit, a tie and a straw hat, sits a broad man going silver, with a briefcase on his knees. His beautiful camel coat hangs on a nail and drips.
+
+zaza (smile): The lady in red! Sit, sit. You'll forgive the temperature. There isn't a microphone in the world that survives in here. My father did all his business in this room, and he died solvent.
+zaza: There's only one house rule. We talk. Whoever gets up first because of the heat pays for the evening.
+
+? It must be forty-five degrees. You are in your winter coat.
+* Keep the coat on, do up the top button, and sit down. [leverage+6, coat_on]
+    zaza (smile): Oh, that's good. That's very good.
+    It's an idiotic thing to do. You do it with a straight back. Within a minute there's a river in each of your sleeves.
+* Take the coat off, slowly, as if it had twenty-two buttons. [thrill+6, exposure+4, coat_off]
+    It has five. You make them last. Underneath you have a plain black dress and an expression. He takes off his hat to the pair of them.
+* Sit on the edge of the pool and put your bare feet in. [thrill+5]
+    It feels like signing something. He looks at your feet, and then at your face, to see whether it has changed. It hasn't. It would like to.
+
+zaza (calm): So. Four hundred a night, for sitting on a chair. I asked myself, is it love? Is it madness? And then I asked myself the better question. What does he *say* to you?
+
+"He says thank you for wearing the green."
+
+Zaza puts back his head and laughs, and a moment later the dome laughs too.
+
+zaza (smile): And you didn't wonder? Dear lady. He's as blind as that wall. Two years now, and he hides it like a gambling debt. He could have had a donkey on that stage, so long as it wore heels.
+
+!heart
+The little brass caps. *I have never heard it done so well.* The hand that arrived a moment late. You keep your face exactly where it is, which in this heat is an achievement.
+
+You think about a man who has listened to you swallow. You find that you like him rather better than you did, and that you like the linen suit rather less.
+
+zaza: That's worth a thousand to anybody. I make you a present of it, so you'll know what sort of person I am.
+
+!heart off
+-> z3_deal
+
+:: z3_deal @buyer
+He mops his neck. He has gone the colour of ham, and he talks business.
+
+zaza (calm): On Friday he signs the house over to me. Midnight, on the stage, he wants it like that, he's sentimental. Now, a blind man needs somebody to put his finger on the line. He's stopped trusting Pikria. I believe that he'd trust you.
+zaza: Five thousand. You put his finger where I tell you. And until then you tell me what goes on in there at night. What he wants. Who comes.
+
+"Why would he sell to you at all?"
+
+zaza (smirk): Because I know a song about his mother.
+
+He says it lightly, and he watches you over the handkerchief. *Who comes.* It was the last thing on the list, and it's the only one he leaned on. There is a hole in what this man knows. It's about the size of a prompter's box.
+
+? The sweat is running into his eyes. He waits for you.
+* "Five thousand. Half of it now." [leverage+5, took_deal]
+    He counts it out onto the marble, damp, note by note. It's surprisingly easy to pick up.
+* "Ten. And I decide what I tell you." [leverage+8, took_deal]
+    zaza (smile): You should have been a lawyer.
+    zaza: You should have been *my* lawyer.
+    He counts out the half of it, damp, note by note, onto the marble.
+* "There's a voice under the stage. A woman's." [leverage-3, exposure+5, sold_whisper]
+    It's out before you have had a proper look at it. He goes on smiling, and behind the smile somebody gets up and shuts a window.
+    zaza (cold): Is there? How very interesting. I sent her to the seaside.
+    He counts out two thousand five hundred, damp, note by note. He doesn't haggle at all. That is how you find out what it was worth.
+* "No, thank you. But do go on. I'm not at all hot." [reputation+6, refused_deal]
+    zaza (smile): No?
+    "No to the money," you say. "I'd love some tea."
+
+-> z3_bag
+
+:: z3_bag @buyer
+It is he who gets up. It happens quite suddenly, in the middle of a sentence about square metres. He turns grey under the red. He says, "One moment," with enormous dignity, and walks out through the bead curtain, and you hear a bucket of cold water being emptied over a lawyer.
+
+The briefcase is still on the bench.
+
+?8 You have about as long as it takes to fill a second bucket.
+* Open it, and read whatever is on top. [leverage+9, saw_line]
+    It's a contract for the sale of the Salt Opera to a hotel company with a palm tree on its letterhead. Paid in advance. The date is the second of September.
+    Under it stands *Erekle Javakheli*, small and tidy, lying exactly on the dotted line, like a cup on a shelf.
+    You think about that. *Exactly* on the line.
+    !clue line
+* Put in your hand, take the first sheet you touch, and fold it into your shoe. [thrill+7, leverage+6, has_letter]
+    You read it later, under a street lamp, damp at the folds. There is a palm tree at the top. *We remain a little surprised that, eleven weeks after our payment for the theatre, we have still not been able to enter it.*
+    Eleven weeks ago. He's sold a house that he hasn't got.
+* Get up, very quietly, and look for the exit. [exposure+4]
+    You are halfway to the bead curtain when he comes back through it, streaming, with his tie over his shoulder.
+    zaza (smile): Aha! She got up!
+    "You got up first," you tell him. "I was looking for your body."
+* Leave it alone, and fold your hands. [reputation+4]
+    He comes back with his hair flat and his dignity on crooked. He looks at the case. He looks at you.
+    zaza (soft): You didn't look.
+    "Should I have?"
+    zaza (smile): Anyone else would. You and I are going to get on.
+
+He pays for the room, both teas and the bucket. In the lane he kisses your hand and wishes you good luck with your salt. It takes you as far as your own front door to notice that you never told him about the salt.
+
+-> z4_salt
+
+== 4 | Three in the House | stage | erekle calm
+
+:: z4_salt @buyer
+On the third night the stage is white from wing to wing. Your feet are bare. And you've never played to such a good house.
+
+In row F there is a man who can't see you, listening to every grain. In the royal box, where the curtain is not quite closed, you can see a pair of cufflinks. Zaza has come to inspect his investment. And somewhere under the floor there is a third person, whom neither of them has mentioned to the other. {sold_whisper ? One of them knows about her, though. He knows because you told him. | You are the only one who knows that all three of them are here.}
+
+You wait, with one foot in the air. The entire building waits with you.
+
+? Everybody wants the first step. Whom is it for?
+* For the man who can only hear it. [trust+2]
+    You put the foot down from the heel to the last toe, so slowly that he gets all of it, in order. Halfway across you stop, on one leg, and simply don't come down. He doesn't breathe until you do.
+* For the cufflinks. Give them the back, the shoulder, the slow look. [exposure+6, leverage+5]
+    You let the dress do the talking. In the royal box a cufflink stops halfway to a chin. He's no longer counting square metres. A man who is looking at your back isn't looking at your face, and just now that suits you.
+* For whoever is under the floor. [thrill+5]
+    You walk straight to the prompter's box, stop with your toes against the hood, and lift your hem by two centimetres, as a gentleman lifts his hat.
+    From somewhere below comes a sound very like a laugh with a hand over it.
+
+At midnight Erekle thanks you. And then he goes on talking, which he has never done.
+
+erekle (worried): You walked differently tonight. Like somebody who's carrying something, and doesn't want it to rattle.
+
+?
+* "I went to see Zaza Tsulaia last night." [trust+2, confessed]
+    The seat creaks. He takes some time.
+    erekle (calm): Thank you. I could smell the baths on you. I had been hoping that you would say it first.
+* "It's the salt. It stings." [trust-1, lied_erekle]
+    erekle (soft): Of course. Forgive me.
+    You wish that he hadn't said the second part.
+* "You can't have seen that." [leverage+4]
+    It's a long way from the lamp to row F. The words take their time getting there.
+    erekle (sad): No. I can't. Did he tell you, or did you work it out by yourself?
+    "He told me. He was very proud of it."
+    erekle: I would rather have heard it from you. But that isn't a thing one can ask for, is it?
+
+-> z4_pikria
+
+:: z4_pikria @buyer
+!bg dressing-room
+!show pikria sad
+Pikria is sitting on the floor of the dressing room with her back against the wigs, and she isn't holding a single pin.
+
+pikria (sad): It's me. I'm the one who tells him things. That you wear the red. What's in the envelope. That there'd be salt.
+pikria: I'd sold the green one, you see. In March, for the rent, to a mezzo in Kutaisi. He found out. And then he went and bought up all my debts, every one of them, like a box of old shoes.
+
+She holds out her phone to you, so that you can scroll through it yourself.
+
+~ pikria
+< zaza: And tonight?
+< she came at half past ten. she wore the red. he was happy
+< zaza: Who else?
+< nobody. mice
+
+*Nobody. Mice.* You read the line again.
+
+"You never told him about the tea," you say.
+
+pikria (cold): I'm a thief and a gossip. I'm not an *animal*.
+
+{if sold_whisper}
+It goes very quiet among the wigs.
+"I did," you say. "I told him there was a woman under the stage."
+pikria (shocked): You told... Oh, you *stupid*... She trusted him once already. He'll have her out on the pavement by Friday!
+{else}
+"So he doesn't know that she's there."
+pikria (worried): He thinks she's in Batumi. He bought her the ticket himself. If he knew that she'd never left, he'd have her out on the pavement by Friday.
+{/if}
+
+? "Who is she?" you ask. Pikria looks at the floor, and then at the door, and shakes her head.
+* Help her up, and pin a pin back on her. [reputation+4]
+    You put it in her collar, where it belongs. She wipes her nose on the back of a glove from *Tosca*.
+    pikria (soft): I'll do whatever you want. I'd even do it for nothing.
+* "You're going to go on writing to him. But I'll tell you what." [leverage+7, turned_pikria]
+    She thinks about it. You see the gossip in her sit up and take an interest.
+    pikria (smile): Lies?
+    "Only the first word," you say. "He'll do the rest by himself."
+* "You stitched me up in the wrong dress and never said a thing." [leverage+3]
+    pikria (sad): You said it was red. I nearly kissed you. Nobody had said it was red in *weeks*.
+
+-> z4_mouth
+
+:: z4_mouth @buyer
+!bg stage
+!show erekle intense, zaza worried
+The fourth night. This time his message is very short.
+
+!buzz
+~ erekle
+< Please open your mouth as if you were going to sing full stop. And then do not.
+
+So there's only the lamp, and the trodden salt, and you, with your ribs full of air and your lips apart. You happen to be looking at the royal box. And there you see something you hadn't expected.
+
+Zaza Tsulaia is terrified.
+
+He has come right out between the curtains. His knuckles are white on the plush. He's staring at your mouth like a man who's watching a lit match go past a petrol pump. He is afraid that somebody is going to *sing*.
+
+Nobody does. But from the floor, on a tiny sip of air, comes a voice like a thread.
+
+"That coat. Don't you trust that coat. I did."
+
+!pause 1
+!bg dressing-room
+!show eteri cold
+When you get back to your dressing room there is an old lady in your chair. She has white hair, round spectacles, a grey cardigan done up on the wrong buttons, and a stage hammer in her lap.
+
+eteri (cold): Is he gone? {tongue ? You're the one with the tongue. | {hummed ? You're the one who hums flat. | You're the one who sits badly.}} Lock the door.
+
+She tells it in about four minutes, and she lets you finish most of the sentences. A star who lost her voice in her third season. A prompter who had one. Four hundred and six nights. The famous record is hers. And after the star's funeral, where they played it, a gentleman in a camel coat had bought her dinner, and wept, and asked if he might borrow the only tape that proved it.
+
+eteri (sad): It was trout. I sold them both for a trout.
+
+!sound knock
+The door wasn't locked after all.
+
+erekle (soft): *Kalbatono* Eteri?
+
+He is standing there with one hand on the frame, and he has turned his face precisely to her chair. You look from the one to the other. The chair, the glove, the salt, the open mouth. It's like watching a key go in. You never were the show. You were the lamp that he put in the window, so that she would come home.
+
+? Nobody in the room is breathing properly.
+* Take the hammer out of her lap and give her your hand instead. [trust+1]
+    Her fingers are like cold twigs. They hold on.
+* "She's here, Erekle. She's on your left. She's pretending to be a coat stand." [thrill+3]
+    eteri (cold): I am *not*.
+    He laughs aloud. It's a dreadful, rusty, happy noise, and it does what no apology could have.
+* Go and stand outside for exactly one minute. [reputation+5]
+    You count it on the stage clock. You can hear nothing through the door, and then you can hear two people blowing their noses.
+
+-> z4_plan
+
+:: z4_plan @buyer
+!show erekle calm, eteri calm, pikria worried
+!bg backstage
+So there are five of you round Gogita's little stove, passing one spoon.
+
+"He sold the house in September," you tell them. {saw_line ? "I've seen the paper. It's got Erekle's name at the bottom of it, lying exactly on the line." | {has_letter ? "I've got a letter with a palm tree on it. They paid him for it eleven weeks ago." | "He's bringing the hotel people on Friday, and Pikria's seen the letters. They've already paid."}}
+
+erekle (cold): {saw_line ? I haven't signed anything exactly on a line in two years. | I have signed nothing. Not in September. Not at all.}
+
+"No. So he did it for you."
+
+pikria (worried): But if we go to the police he plays the tape.
+eteri (sad): And if we don't, he's got the house.
+
+"Then we need him to say it," you tell them. "Himself. Out loud. In front of people. And he never talks where there might be ears."
+
+Nobody has an answer to that. It's Gogita who clears his throat, in the end, a little like the clock.
+
+gogita (calm): Of course, there *is* F eleven.
+
+They all look at him.
+
+gogita: It works the other way about as well. I was up a ladder once, on the stage, doing the lamps, and there was a couple in F eleven having a row in whispers. I got every word. I could have told you what they'd had for lunch.
+
+? You'll need people behind that curtain. Who?
+* "The gentlemen with the palm tree. It's their money." [leverage+5, aud=palm]
+    pikria (smile): I'll write to them. I'll tell them it's a tradition.
+* "The notary. And a policeman, a big one." [reputation+5, aud=law]
+    gogita (smile): My cousin's in the traffic police. Would four do?
+* "Everybody. We'll sell tickets." [thrill+7, exposure+5, aud=town]
+    erekle (shocked): On the *stage*?
+    "Bring your own chair," you say. "And no shoes."
+
+erekle (soft): And who is going to bring him to sit in it?
+
+He asks it quite lightly. But they all turn and look at you, and you feel it on your skin like the lamp.
+
+-> z5_foyer
+
+== 5 | The Fifth Night | opera | zaza smile
+
+:: z5_foyer @buyer
+He arrives at five to eleven with a ribbon, a gold pen and a breath mint.
+
+zaza (smile): So quiet! Where's the boy?
+
+"Dressing," you say. "He wants it to be beautiful."
+
+{turned_pikria ? "Pikria writes that he has cried all day," says Zaza, with great sympathy. You wrote that one yourself. You're rather proud of the spelling. | "Pikria writes that he's quite calm," says Zaza. "Good. Good. I hate a scene."}
+
+The part about dressing is true enough. He's standing at the top of the foyer stairs, by himself, in a white shirt, with one hand on the rail, and he has heard every word of it. He turns his face to the sound of your left earring. He doesn't say anything. He's leaving it to you.
+
+zaza (soft): There's the other half in my pocket, dear lady. {refused_deal ? You said no in the steam. People say all sorts of things in steam. | {took_deal ? As we agreed. | You've earned it.}} You take him by the arm, up onto the stage, to the little table. You put his finger on the line. One minute, and we're all rich.
+
+The curtain is down. The little table is standing in front of it, with a lamp. The best seat in the house is sixty steps away, in row F.
+
+? You are holding the trust of two men, one in each hand. They weigh much the same.
+* Take Zaza's arm, and lead him down to row F. [reputation+5] -> z5_seat
+* Take Zaza's arm, and ask for the rest of the money first. [leverage+7, paid_up] -> z5_seat
+* Go up the stairs, take Erekle's hand, and lead him to the line. [reputation-10, betrayed] -> z5_line
+
+:: z5_seat @buyer
+!show zaza smirk
+{if paid_up}
+He counts it into your evening bag. It's a very fat bag when he has finished. He seems happier for it. He's a man who feels safe with people he has paid.
+{/if}
+
+"He'd like you to have his place," you tell him. "For the last night. As a sort of present."
+
+zaza (smile): F eleven! He's never let anybody.
+
+He sits. It creaks. {coat_on ? "You're the only person who ever sat in room six with her top button done up," he says. "I thought then, that one's worth having." | {coat_off ? "Five buttons," he says, settling himself. "I counted. I've told my barber about it." | "You put your feet in that water and never turned a hair," he says. "I thought then, that one's worth having."}}
+
+You take seat twelve, which has the good springs, and in front of you both lies the big dark curtain. The house is empty. You can feel him enjoy it.
+
+Behind that curtain, in the pitch dark, on kitchen chairs, in their socks, sit {aud=palm ? four gentlemen from a hotel company, with their shoes on their knees | {aud=law ? a notary with a cold, and four traffic policemen | a hundred and sixty inhabitants of Sololaki, including both of your taxi drivers and a baker}}. And Eteri. And Gogita, with his hand on the rope.
+
+He has to say it here. And he has to whisper. A man who speaks up is making a speech, but a man who whispers thinks that he's among friends.
+
+You lean over until your shoulder is nearly touching his.
+
+? He smells of hazelnuts and victory.
+* "It must have been so difficult," you murmur. "All that, on your own." [thrill+4]
+    zaza (soft): My dear. Nobody has any *idea*.
+* "You know what I think? I think you've just been lucky." [leverage+5]
+    It goes in like a pin into a cushion. He actually sits up.
+    zaza (cold): Lucky? Dear lady. *Lucky?*
+* Say nothing. Take off your left glove, one button at a time, and look at him. [thrill+8, exposure+4]
+    He watches the first six. By the tenth his voice has gone down by itself to where you want it.
+    zaza (soft): You're a remarkable woman. I'd like you to know who you're dealing with.
+
+And he tells you. He tells it beautifully, in a warm bass whisper, to your ear, and to the worst seat in the house. How he'd found the hotel people. How they'd wanted to pay in September, so what was he to do, let them get away? How a blind man can't very well complain about a signature.
+
+zaza (smile): I practised it for a week. It's a better one than his.
+"And the tape?" you breathe.
+zaza (soft): In this pocket. There's only the one. A weepy old prompter gave it to me, for a plate of trout.
+
+Behind the curtain somebody {aud=law ? sneezes | {aud=town ? gasps, and is hushed | drops a shoe}}.
+
+!heart
+zaza (cold): What was that?
+
+?7 He has turned his head. He is listening, for the first time in his life, to where he's sitting.
+* "Mice," you whisper. "Go on. What did you do with the money?" [leverage+6]
+    zaza (calm): The money? It's gone, naturally. It was gone by October. That's why he *has* to sign.
+    That is the last thing you needed. You raise one hand into the light, and close it.
+* Put one finger on his lips. [thrill+7]
+    He is so surprised that he lets you. He looks at the finger. For four or five seconds the most careful man in the city sits in the dark with a woman's finger on his mouth, waiting for whatever comes next.
+    What comes next is the curtain.
+* "That," you say aloud, "was your audience." [exposure+6, thrill+6]
+    You have always wanted to say something like that in a theatre.
+* Freeze.
+    He is half out of the seat. It creaks. And that seat, on that stage, is as good as a gunshot, and Gogita has had his hand on the rope for a very long time.
+
+-> z5_curtain
+
+:: z5_curtain @buyer
+!heart off
+!bg stage
+!show zaza shocked, eteri calm, erekle calm
+It goes up fast, sticks a metre from the top, and there they all are.
+
+{aud=palm ? Four gentlemen in their socks | {aud=law ? A notary and four large policemen, in their socks | A hundred and sixty people on kitchen chairs, in their socks}}, in rows, with candles, looking at one man in an empty house.
+
+You know what that does to the skin. You've had five nights of it. But nobody told Zaza Tsulaia that he'd be on, and he hasn't dressed for it, and there's nowhere at all to put his hands. He stands up. The seat creaks. Every head tilts a little to one side, to hear it better.
+
+{aud=palm ? "Mr Tsulaia," says one of the four, quite politely, "we should like our deposit." | {aud=law ? "I have it all down," says the notary, through her handkerchief. "I'd only ask how you spell *trout*." | "Louder!" shouts the baker, from the third row.}}
+
+zaza (angry): Very well! Then I'll *play* it! Tomorrow morning, on the radio! You can all hear what she was, your nightingale, your postage stamp...
+
+He has got the tape out of his pocket and he's holding it up over his head. His hand is shaking.
+
+eteri (cold): Don't trouble the radio.
+
+She puts down her hammer. She walks to the front of the stage in her felt slippers, looks out over the lamp at three hundred and eighty empty seats, and takes a small sip of air through her teeth.
+
+You've heard it in two taxis, a bakery and a lift. You've never heard it. It is sixty-one years old, it has a crack in it, and it goes through the stage, and the candles, and everybody sitting there, and it comes out on the other side of them as something else.
+
+Nobody is looking at Zaza any more. He is standing in the aisle with his arm still up. Erekle is standing in the wings with his eyes closed.
+
+And nobody at all is looking at you.
+
+? The briefcase is on the floor between your feet. The tape is a metre from your hand.
+* Take the tape out of his fingers, walk up the steps, and give it to her. [reputation+8, gave_tape] -> z6_audience
+* Pick up the briefcase, very gently, and go out by the lane. [thrill+8, leverage+5] -> z6_salt
+* Sit down again, in seat twelve, and simply listen. [thrill+4] -> z6_audience
+
+:: z5_line @buyer
+!show erekle soft, zaza smile
+You go up the foyer stairs and you take his hand. It's warm. He lets you.
+
+erekle (soft): I'd know those earrings anywhere.
+
+You lead him through the pass door and up onto the stage. You're very good at walking slowly by now. In front of the curtain there's the table, the lamp, the pen. Behind it, in the dark, are {aud=palm ? four gentlemen in their socks, waiting to hear a confession | {aud=law ? a notary and four policemen, waiting to hear a confession | a hundred and sixty people, waiting to hear a confession}}. What they hear is a chair being drawn out.
+
+zaza (soft): Just here, dear boy.
+
+? He turns his face up to you. He's waiting for you to tell him where he is.
+* Put his finger on the line. [reputation-8, leverage+8]
+    It takes no strength at all. You could do it with a glove on. You are doing it with a glove on.
+* "It's just a paper, Erekle," you say. "It'll soon be over." [exposure+4]
+    You hear yourself. There's a voice that people use. You hadn't known that you had it.
+* Put his finger on the line, and don't look at his face. [reputation-6]
+    You look at the lamp instead. So you miss the moment when he understands it. You only hear it. He swallows.
+
+He signs. It begins too high and it finishes in the margin.
+
+erekle (calm): Thank you for wearing the green.
+
+He says it very politely, to the place where you were standing a moment ago.
+
+-> x6_lari
