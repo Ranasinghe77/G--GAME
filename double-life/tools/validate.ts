@@ -122,7 +122,7 @@ export function check(f: Found, opts: { index?: IndexEntry[]; plays?: number } =
       else {
         const p = PEOPLE.find(x => x.id === c.art)!;
         if (Math.abs(p.age - c.age) > 12) warn(`story.txt  ${c.name} is ${c.age} but ${c.art} looks about ${p.age}`);
-        if (usedArt.has(c.art)) err(`story.txt  ${c.art} is used for both ${usedArt.get(c.art)} and ${c.id}`);
+        if (usedArt.has(c.art) && !c.alias) err(`story.txt  ${c.art} is used for both ${usedArt.get(c.art)} and ${c.id}`);
         usedArt.set(c.art, c.id);
       }
     }

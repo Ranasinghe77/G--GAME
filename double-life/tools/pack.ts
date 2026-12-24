@@ -36,7 +36,7 @@ for (const f of findStories()) {
   list.push({
     id: story.id, v, cat: story.cat, title: story.title, tagline: story.tagline, themes: story.themes, mood: story.mood, setting: story.setting,
     words: e.words, bg: c0.bg, show: c0.show,
-    cast: story.cast.filter(c => c.art !== '-').map(c => [c.id, c.name, c.art, c.outfit, c.role]),
+    cast: story.cast.filter(c => c.art !== '-' && !c.alias).map(c => [c.id, c.name, c.art, c.outfit, c.role]),
     endings: story.endings.map(x => [x.id, x.title, x.kind, x.hidden ? 1 : 0, x.text]),
     routes: story.routes.map(r => [r.id, r.title, r.text]),
     clues: story.clues.length, chapters: story.chapters.length,

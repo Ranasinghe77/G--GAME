@@ -83,6 +83,10 @@ export function parseStory(id: string, header: SourceFile, chapters: SourceFile[
       if (c.length < 6) { bad(at, `cast line needs: id | Name | age | art | outfit | role | motive | secret`); continue; }
       const m: Cast = { id: c[0], name: c[1], age: Number(c[2]), art: c[3], outfit: c[4], role: c[5], motive: c[6], secret: c[7] };
       if (!/^[a-z][a-z0-9_]*$/.test(m.id) || m.id === 'me') bad(at, `cast id "${m.id}" must be lower case and not "me"`);
+      if (m.art.startsWith('=')) { // the same person under another name
+        const same = story.cast.find(x => x.id === m.art.slice(1));
+        if (same) { m.alias = same.id; m.art = same.art; } else bad(at, `"${m.art}" is not in the list above`);
+      }
       if (story.cast.some(x => x.id === m.id)) bad(at, `duplicate cast id "${m.id}"`);
       if (!Number.isFinite(m.age)) bad(at, `cast age "${c[2]}" is not a number`);
       if (m.art !== '-' && !OUTFITS.includes(m.outfit as never)) bad(at, `unknown outfit "${m.outfit}" (use ${OUTFITS.join(', ')})`);

@@ -21,7 +21,9 @@ export interface Cast {
   outfit: string;
   role: string;
   motive?: string;
-  secret?: string;
+  secret?: string; 
+  /** the same person under another name; kept out of the lists, because that is a twist */
+  alias?: string;
 }
 
 export interface Clue { id: string; title: string; text: string }
