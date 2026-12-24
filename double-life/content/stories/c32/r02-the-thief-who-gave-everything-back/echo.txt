@@ -1,0 +1,56 @@
+:: hook
+It's February, and raining, and somebody's singing in a cellar.
+
+You've come down fourteen steps to get out of the wet. You only wanted one. That was four ginjinhas ago. You're sitting at the little table by the kitchen with your chin in your hand, and your winter coat's dripping on the floor.
+
+"This one's about a woman who has everything locked up," says the lady with the shawl, "and then she's lost the key." A hundred people sigh.
+
+There's a man at your table. There wasn't another chair. He's peeling a lemon in one long curl, and he isn't looking at you. He's got a face as if he'd like to apologise for something.
+
+? "What do you *do*?" you ask him. You wouldn't normally. You'll never see him again, it doesn't matter.
+* "Something with your hands," you guess. [leverage+5]
+    "I give things back," says he.
+* "Wait. Don't tell me. You break hearts." [thrill+6]
+    He's cut himself on the lemon knife.
+* Say nothing. Look at how he does that with the lemon. [reputation+4]
+    It hasn't got one single break in it. He lays it down beside your glass.
+
+:: echo_valentim {if end=cup or end=ferry or end=peel or end=commission}
+~ valentim
+< It's V, {name}. I was in your flat. I beg your pardon, habit. I wanted to leave you a lemon. Somebody's been there who's better than me
+* > What did he take? [leverage+7]
+    < Nothing. He's put something back that had never been gone. There's a photograph hanging on your wall. It's YOU looking at the empty wall
+* > Is the coffee warm? [thrill+7]
+    < It's still pouring
+* > Stay there. I'm coming. [reputation+5]
+    < Don't. I think he's writing down that I'm here
+
+:: echo_odete {if end=aloud or end=blank or end=house}
+~ odete
+< This is Odete. Someone's left a manuscript at my door. A hundred and ninety pages. It's about you. It's very well typed
+* > Who's it by? [leverage+7]
+    < There's no name. But it's got everything in it that you never wrote down
+* > How does it end? [thrill+7]
+    < The last chapter's missing. It says "to be supplied by the lady"
+* > Burn it. [reputation+5]
+    < I tried to. He'd made a carbon copy
+
+:: echo_amadeu {if end=character or end=house or end=aloud or end=blank}
+~ amadeu
+< Amadeu Lobo. I've had an offer for you. For the rights. All of them, "including those in what she hasn't done yet"
+* > From whom? [leverage+7]
+    < He signs himself Reader
+* > What's he paying? [thrill+6]
+    < He asked me what I'd sold it for the first time. And then he wept. I've never seen anybody haggle like that
+* > I'm not for sale. [reputation+6]
+    < That is what he wanted me to ask you. He was so pleased
+
+:: echo_herculano {if end=blank or end=aloud or end=ferry or end=peel}
+~ herculano
+< Madam! This is the tram! There's a gentleman who rides with me every day from the first stop to the last. He never gets out. He always stands where YOU stand
+* > What does he look like? [leverage+7]
+    < I can't see him in the mirror. I can only see that nobody else stands there
+* > Does he say anything? [thrill+6]
+    < He asked me if you hold on with the left or with the right
+* > Throw him off. [reputation+5]
+    < I rang the bell. The whole tram got off. He was still holding the strap
