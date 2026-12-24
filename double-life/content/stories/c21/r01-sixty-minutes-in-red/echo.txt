@@ -1,0 +1,64 @@
+:: hook
+It's a quiet street. It's so quiet that you can hear the traffic lights clicking. There's a vending machine at the corner. It's the only thing awake.
+
+*HELLO, {name}*, it says.
+
+You stop. You go back two steps. It says *HOT TEA* now, and *COLD TEA*, and *CORN SOUP*. You've been up too long.
+
+Something falls down behind the flap. It isn't a can. It's a little box, with a sleeve sticking out of it. The sleeve's red.
+
+*BOTH ARMS*, says the machine. *AND IT STARTS.*
+
+? Your heart's already started, whatever you do.
+* Put in one arm. [thrill+5]
+    Every window in the street turns pink.
+* "Who's there?" [leverage+4]
+    *SOMEBODY WHO CAN'T GET OUT*, it says. And then very quickly, *HOT TEA. COLD TEA.*
+* Buy a corn soup first. [reputation+4]
+    It gives you two. It seems to be nervous.
+
+:: echo_haruki {if end=breath or end=last_fare or end=double_red or end=stop or end=green}
+~ haruki
+< there is a vending machine 40 metres to your left
+< i just thought you looked cold
+* > Are you watching me? [leverage+4]
+    < no
+    < only the machine. it has a very small world
+* > Coffee. With milk. [thrill+4]
+    < already falling
+* > I need every light on this street to go out. In one minute. [leverage+7, thrill+4]
+    < for how long
+    < never mind. ill count your steps
+
+:: echo_mio {if end=stop or end=encore or end=green or end=ten_million or end=breath}
+~ mio
+< {end=ten_million ? do you still have his coat. i would like to have it, i think. not to wear | i was on a bus today and i told myself to hold tight}
+* > {end=ten_million ? It's in the wardrobe. It's still wet. | And did you?} [reputation+4]
+    < {end=ten_million ? it never rained in that wardrobe {name} | of course. i have a very convincing voice}
+* > Can you be somebody else on the phone for me? Just for one minute? [leverage+6]
+    < who do you need
+    < i do a very good speaking clock
+* > Tell me a number. Any number. [thrill+4]
+    < {end=ten_million ? 4017 | nine. always nine}
+
+:: echo_goro {if end=last_fare or end=breath or end=green}
+~ goro
+< Good evening, miss. {end=last_fare ? The nurse has taken away my cap. I have a second one. | They have given me a desk. It does not go anywhere.}
+* > Where may I take you, Mr Tachibana? [reputation+5]
+    < I don't know. That is a very good beginning.
+* > Somebody's following my taxi. [leverage+6, thrill+3]
+    < Third lane. Then nothing for four seconds. Then left, where there is no left.
+    < They always cut that out.
+* > Sing me something. [thrill+3, reputation+2]
+    < It is after ten. I shall hum.
+
+:: echo_jun {if end=double_red or end=ten_million or end=encore or end=stop}
+~ jun
+< {end=ten_million ? i saw you on a poster. i didnt tear it down. i thought you should know that i thought about it | they have offered me a detective. he gets shot in part 1. ive said only if nobody tells me when}
+* > {end=ten_million ? You ran. I saw it. | Do you still eat while you ride?} [reputation+4]
+    < {end=ten_million ? it was the only thing i ever did without a script. i was late | only buns}
+* > How do I look as if something was difficult? [leverage+5]
+    < breathe through your mouth. look at your shoes. then look up as if youd just remembered someone
+* > I need a second one of me. Tonight. In red. [thrill+7, leverage+4]
+    < still have the coat
+    < tell me where to run

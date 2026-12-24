@@ -1,0 +1,310 @@
+== 1 | 60:00 | crossroads | aoi calm
+
+:: c1_start
+Your name is on a vending machine.
+It's raining, it's eleven at night, and between the hot coffee and the cold tea it says in red letters, *HELLO, {name}.* You look behind you. There's nobody there. There's another vending machine. *HELLO, {name}*, it says.
+Two minutes ago you had one arm in a coat.
+It had been lying outside your door, in a box with no sender. It was red. Red like a siren. There'd been a card. *BOTH ARMS, AND IT STARTS.*
+You'd laughed. You'd put in the other arm.
+!buzz
+~ screen
+< 60:00
+< 59:59
+The whole street's red all at once. Every window, every screen, every puddle. There's only one thing that isn't. It's a woman, six storeys high, on the side of a department store, with a black bob and a very long neck. She's looking down at you as if you were late.
+? Everything else is counting.
+* Take it off. Quickly. [leverage+4, reputation+2, tried_off]
+    One arm out. The street goes dark. It's *so* dark. Somebody says "Oh!", under an umbrella, really disappointed. You put your arm back in. It's ridiculous, how good that feels.
+* Turn round once. See what it does. [thrill+7, exposure+5]
+    It swings. The street swings with it. Eleven taxis and a noodle shop go *whoosh*. You've got a train made of light.
+* Ask the machine. "What do you want?" [thrill+4, leverage+3]
+    It thinks. Something falls down behind the flap. It's a hot can. It's coffee, with milk, the way you like it.
+-> c1_street
+
+:: c1_street
+~ screen
+< 6 DARES. 60 MINUTES. 10,000,000 YEN.
+< ONE WORD FOR EACH DARE YOU DARE.
+< RUN, {name}.
+You sneeze. It's the rain.
+< BLESS YOU
+!clue eyes
+You stand quite still. You're looking into a camera. It's as small as a lentil, and it's just above the hot tea.
+? It isn't *only* a game that can see you. It's a very polite one.
+* Blow it a kiss. [thrill+7, exposure+4, ha+1]
+    There's a pause. There's a tiny flicker in the red. Something else drops down. It's another coffee.
+* "Who's there?" Quite softly. [leverage+6, ha+2]
+    Nothing. The letters stay as they are. Only the *N* in your name blinks. Three times short.
+* Put your hand over it. [leverage+5]
+    *I CAN STILL HEAR YOU*, says the one next to it. It's not an ad. Ads don't say that.
+* Run. There are ten million yen. [thrill+6]
+    You've never run in anything so beautiful. People are jumping out of the way, and they're *smiling*.
+*57:40.*
+There's an arrow on the asphalt, a red one, it's running along in front of you. It's coming out of a lamp post.
+-> c1_rules
+
+:: c1_rules
+There's a noodle shop at the corner, it's got eleven televisions in it, and all eleven are talking to you. There are some men in there with steam on their glasses. They've got their chopsticks in the air.
+~ screen
+< RULE 1. THE COAT STAYS ON.
+< RULE 2. NOBODY MAY HELP YOU.
+< RULE 3. IF YOU REFUSE A DARE, THE GAME IS OVER.
+"And if I do it?" you ask the televisions.
+~ screen
+< THEN IT GOES ON
+It's quite a small shop. Somebody says something, and somebody else puts a thousand yen down next to his soup. They're betting on you, with their mouths full.
+? There's one more line. It's right at the bottom, tiny, it's running past like the name of the man who did the sandwiches. *rule 7 the clock does what it is told, if anyone thinks of telling it.*
+* Read it again. Out loud. [leverage+8, rule7]
+    The cook wipes his hands. "That wasn't there yesterday," he says. "They've been testing it all week. It only had six."
+* Put a thousand yen of your own next to theirs. "On me." [thrill+8, reputation+5]
+    They bow, over their bowls, all of them, quite solemnly. "At what odds?" asks the cook. He's thinking about it. He's giving you an egg.
+* "What happens to me, if I lose?" [leverage+5]
+    < NOTHING
+    < NOTHING HAPPENS TO *YOU*
+    It's a funny way to put it.
+* Bow to the cook. Run. [thrill+6, reputation+3]
+    "Five minutes, and you'll be soaked!" he shouts after you. He's wrong. It's a very good coat.
+-> c1_cross
+
+:: c1_cross
+!sound crowd
+You know this crossing. Everybody knows it. Five streets, eleven screens, three thousand people, every two minutes. When it goes green they all go at once.
+~ screen
+< DARE 1
+< THE MIDDLE. GREEN. DO NOT MOVE.
+< UNTIL IT IS RED AGAIN.
+There's an X in the middle. It's red, it's painted with light. You're standing at the kerb with your toes on the edge, and there are three thousand people round you, breathing.
+!heart
+?8 *Green.* They're all going. It's like a wave.
+* Go. Right into the middle. Stand still. Arms out. [thrill+10, exposure+9, cross=arms]
+    They come from five sides. They break on you like water. Umbrellas, faces, briefcases, a bride. Not one of them touches you. Eleven screens have got your face on them, six storeys high, with your mouth open.
+* Go. Stand still. Close your eyes. [thrill+9, exposure+6, cross=shut]
+    There are only the sounds. Three thousand pairs of shoes. The rain. And then somebody whispers, very close, "*Ganbatte*," and is gone. Hang in there.
+* Go. Stand still. Look *up*. [thrill+7, leverage+5, cross=up]
+    There's you, eleven times. And between two of the yous there's a black tower with not one light in it. No. There's *one*. It's going on and off.
+    !clue window
+* Too late. You're being carried along. [thrill+5, exposure+4, cross=late]
+    They take you with them, as far as the noodle shop. You fight your way back, against all three thousand. You get to the X on the last flash of green. "*Sorry*," you say, "sorry, sorry, sorry."
+*Red.*
+You're standing alone, in the middle of the biggest crossing in the world, in a red coat. It's quite silent for one second. Then all four sides start to clap.
+!heart off
+{cross=arms ? Somebody's put a flower into your open hand. You didn't notice who. | {cross=shut ? You open your eyes. | {cross=up ? You've got rain in your eyes. | You've still got somebody's umbrella.}}}
+~ screen
+< DARE 1 DONE
+< YOU ARE VERY GOOD AT THIS
+< air
+!clue air
+? It's one word. It's come all by itself, and it's in small letters.
+* Write it on your arm, with your lipstick. [leverage+7, wrote]
+    *air*. It looks good, next to your pulse. There's room for five more.
+* Say it out loud. "Air." [thrill+4]
+    There's a man under an umbrella, he bows slightly. "Perfume," he says. He's pointing up behind you.
+* > Air what? [leverage+5, ha+1]
+    < 54:31
+    < DARE 2 AT THE STATION
+You turn round. It's a whole house front. It's a woman's neck, twenty metres of it, and one drop. *AIR. BY KISARAGI. AT MIDNIGHT.*
+!clue perfume
+So that's what it is. It's an advertisement. You ought to have known. You feel a bit let down. {tried_off ? You think of how dark it had been, when you'd had one arm out. | You think of the coffee, with milk.} {~You've still got ten million yen to win.|And there are five more dares.}
+-> c2_start
+
+== 2 | 48:00 | train | jun smirk
+
+:: c2_start
+!sound train
+The station. The barriers open by themselves when they see the coat. And there's your coat. It's standing on the other platform, across two sets of rails, and there's somebody else in it.
+You've got to go down an escalator first. It's a hundred metres long. There's a clock hanging over the platforms. It's an old round one, with hands. You look at it because you're looking at everything. *23:11.*
+~ screen
+< 48:02
+!clue fast
+? There's something not quite right about that. You haven't got time for it.
+* Work it out. On the escalator. [leverage+8, saw_fast]
+    It's eleven minutes past eleven. There ought to be forty-nine left. There are forty-eight. The red clock's a minute fast. It'll be at zero, and it won't be midnight yet.
+* Take two steps at a time. [thrill+5]
+    The coat's flying. A guard salutes you. He doesn't know why, either.
+* Look for the camera. Tap on your wrist. [leverage+5, ha+1]
+    There's one on every pillar. The next one's screen goes black for a moment. Then it says *YES*. Then it says *48:00* again, as if nothing had happened.
+-> c2_station
+
+:: c2_station
+The same red. The same cut. He's got shaved sides, and a tattoo going up into his ear, and he's eating a bun. He isn't out of breath. He lifts the bun, and waves with it.
+!clue second
+jun: How many words have you got? (He's calling across. It echoes.)
+? There's a train coming in. You've got four seconds.
+* "How many have *you*?" [leverage+6, ju+1]
+    jun: *Words?* he says. (For a moment he looks confused.) I'm only getting *numbers*.
+* "None of your business!" [thrill+5]
+    jun: That's right! (He's delighted.) Hate me! It's better television!
+* "I've got a better coat." [thrill+7, ju+1]
+    He looks down at himself. He looks at you. "It's how you *wear* it," he admits. And then there's a train between you.
+When it's gone he's gone, too. There's only the bun, on a bench.
+-> c2_train
+
+:: c2_train
+!hide
+!show aoi calm
+You've jumped into the last carriage. It's packed. They're all looking at their phones, and every phone's red, and it's got *you* on it, from above, with your parting. Nobody's looking up. They're much too polite. Only their ears are glowing.
+There's a screen over the door. It's her again, the one with the neck. She's sitting in an armchair. *AOI KISARAGI*, it says, *LIVE FROM THE NORTH SQUARE*.
+aoi: At midnight, she's saying, this city's going to breathe in. All at the same time. I've been working on that for three years. (She's smiling, without using anything above her mouth.) Nothing's been left to chance.
+There's somebody behind her. He's got black hair falling into his face, and a jumper with a hole at the elbow. He's bending down, he's saying something in her ear, he looks as if it was urgent. She doesn't turn her head. She lifts one finger. It means *later*.
+*RECORDED 22:25*, it says in the corner.
+? It's only on for a moment. Then it's you again, eleven thousand times, with rain in your eyelashes.
+* Look at the man. Remember him. [leverage+8, saw_him, ha+1]
+    He's looking straight into the camera. People who work with cameras never do that.
+* Turn round to the whole carriage. "Who's betting against me?" [thrill+8, exposure+5, reputation+4]
+    It's deathly quiet. Then a hand goes up, quite slowly. It belongs to a nun. She blushes. She takes it down again.
+* Hold on to the strap, and practise not moving. [reputation+4, leverage+4]
+    It isn't easy. An old man gets up, he offers you his seat, with both hands. "You've got a long night ahead of you," he says. He's got a thousand yen on you, he says.
+!hide
+~ screen
+< DARE 2
+< KARAOKE KOKORO. BOX 9. SING WITH A STRANGER.
+< ALL THE WAY TO THE LAST NOTE. NO MATTER WHAT.
+-> c2_box
+
+:: c2_box
+!bg dressing-room
+!show mio smile
+Box 9's as big as a wardrobe, with a sofa in it, and a glitter ball. There's a woman lying on the sofa, in a silver dress, eating crisps. She's got a fringe down to her eyelashes.
+mio: *Forty-three minutes, twelve seconds*, she says.
+You stop dead in the doorway. It's *the voice*. You've been hearing it from every loudspeaker since eleven o'clock.
+mio: That's me, says Mio Hanamura. (She waves with a crisp.) I'm the numbers. I'm also *mind the gap*, and *your washing's done*. Nobody's ever asked me to do a song.
+? There's a microphone. There are two. It's already playing the first bars.
+* "Then let's do one. You take the top part." [reputation+8, thrill+5, mi+2]
+    Nobody's ever said *that* to her, either. She sits up. She's got crumbs on her chin.
+* Turn it up. Get up on the sofa. [thrill+9, exposure+6, mi+1]
+    It's a very old one, about a train, and a man who's not on it. The sofa's got springs. You're singing on them, both of you, back to back.
+* "What happens if I stop?" [leverage+6, mi+1]
+    mio: Don't know. (She's looking up at the little screen, all of a sudden quite thoughtful.) It's *his* game. I only did the words.
+And then, at the second chorus, the light goes out. There's a bang on the door. And another one. Somebody's shouting, with a very official voice. The floor's shaking a bit. "*All the way to the last note*," you think.
+!heart
+?8 She's looking at you, in the dark, with the microphone at her mouth. She's still singing. Her voice is shaking.
+* Take her hand. Go on singing. [thrill+8, reputation+7, mi+2]
+    She's holding on so tight that the ring hurts. You get to the last chorus, you get to the last note, and you hold it, you hold it, it's longer than you've got breath.
+* Sing at the *door*. [thrill+9, leverage+4]
+    You put everything into it. The banging stops. After a while somebody joins in, outside. It's a bass.
+* Sing it softer, and softer. Listen. [leverage+8, mi+1]
+    It isn't the police. It's only someone from the next box. "*Encore!*" he's shouting.
+!heart off
+The light comes on. You're lying on the floor, both of you, laughing, and the glitter ball's going round.
+~ screen
+< DARE 2 DONE
+< ends
+mio: That's funny. (She's reading it over your shoulder. She's stopped laughing.) That's not one of mine.
+!clue list
+mio: I was in that studio for eleven days. I did four hundred words for him. *Win*, and *shoe*, and *shine*, and *yes*. (She counts them off on her fingers.) I never did *ends*.
+? *air. ends.* {wrote ? You add it to your arm. | You can't make anything of it.} She's got her head on one side, as if she'd heard a wrong note.
+* "Who's *him*?" [leverage+7, mi+1, asked_him]
+    mio: The sound man. Haruki. {saw_him ? Black hair, and a hole in his jumper. (You've seen him. He'd bent down to that neck, and nobody'd listened.) | Black hair, and a hole in his jumper.} (She's smiling a bit.) He always brought me coffee with milk. He said that numbers were lonely, too.
+* "Perhaps they've changed it." [reputation+2]
+    mio: They never change anything. It takes three signatures to change a *comma*. (She's looking at the red numbers.) That's what he always says.
+* "Give me your number. In case there's another one." [leverage+8, mi+1, has_mio]
+    She writes it into your palm. She does the seven the way that she says it, with a little curl.
+*39:50.* You've got to go.
+-> c3_start
+
+== 3 | 38:00 | street | mio worried
+
+:: c3_start
+"Thirty-eight!" shouts somebody, over your head. It's Mio, she's hanging out of the window of the karaoke place with her crisps. "That's not the recording! That's *me*!"
+!hide
+~ screen
+< DARE 3
+< THE THIRD TAXI. DO NOT STOP IT.
+< GET IN ANYWAY.
+!sound engine
+*Anyway.*
+It's the wide street, with four lanes. The rain's coming down like glass beads. One taxi. It's yellow. It goes past. Two. It's green. It goes past. And three. It's black, and it's old, and it's polished, and it isn't slowing down at all.
+?8 It's doing about thirty. There's a door. It's opening by itself, as they do here. It's coming up to you like a wing.
+* Run alongside it, and jump. [thrill+12, exposure+5, jumped]
+    Three steps, four. The coat's flying. For one moment both your feet are in the air. Then you've got your face in a white lace cushion.
+* Step out in front of it, and look at the driver. [thrill+9, leverage+6]
+    It gets quite big. You can count the raindrops on the bonnet. It stops one hand's breadth from your knees. *DO NOT STOP IT*, it had said. But you didn't. You just stood there.
+* The light's turning red. Wait for it. Walk. [leverage+8]
+    It isn't stopping for you, it's stopping for the light. You get in. You sit down. You do up your seat belt. Behind you somebody's still panting, he'd been betting on a jump.
+-> c3_taxi
+
+:: c3_taxi
+!bg car
+!show goro calm
+It's quiet inside. It smells of peppermint. There's a man sitting in front with grey hair, in a uniform cap and white gloves, and he looks at you in the mirror as if people jumped into his car every night.
+goro: Good evening, he says. (He turns down the radio.) Tachibana. Where may I take you?
+? There's a little screen in the back of his seat. *36:20*, it says. And you're dripping onto his lace.
+* "I don't know. I'm sorry about the cushion." [reputation+7, go+2]
+    goro: That's a very good beginning, says Mr Tachibana. (He sets the meter to zero.) The best ones never know.
+* "Wherever the clock says." [thrill+4, go+1]
+    He looks at it. "It doesn't say where, miss," he says. "It only says how long."
+* "Have you ever been in a hurry in your life?" [thrill+6, go+1]
+    goro: Once, he says. (He smiles, very slightly.) I was in films. I drove the ones that explode.
+The city runs down the windows. There's a photograph on the dashboard, of the same car, new, and of the same man, with black hair. Next to it there's a form. It's got a stamp on it, with today's date.
+!clue window
+goro: What's that supposed to be? he asks after a while. (He's looking up, through the windscreen.) That's the third time I've gone past it. The North Tower's empty. They've sent everyone home, for the party. And there's somebody up there who can't leave the light switch alone.
+You lean forward. It's black, it goes up for ever. And right at the top, on the fortieth, there's one small window. Long. Short. Dark.
+-> c3_lights
+
+:: c3_lights
+goro: There's an old rule in this trade, says Mr Tachibana. (There's a red light. He's stopped so gently that the peppermints haven't moved.) At a red light the passenger may ask one question. And the driver's got to tell the truth. At the next one it's the other way round.
+"Is that a game?"
+goro: It's a very long night, otherwise.
+? It'll turn green in about twenty seconds. You've got a man in white gloves, and one question.
+* "What was the best fare that you ever had?" [reputation+7, go+1]
+    goro: A lady with a birdcage, he says at once. (He's looking in the mirror, not at you, a good way behind you.) She said, *Drive till he sings.* We got as far as Nagoya.
+* "What do you think I'm doing here?" [leverage+7, go+1]
+    goro: Winning something. (He considers it.) Or finding something. From the back one can't tell. It's the same speed.
+* "Would you dare to break a rule?" [thrill+7, go+1]
+    goro: I've been waiting for somebody to ask me that since 1994, says Mr Tachibana. It goes green. He doesn't drive off at once. For him that's practically a crime.
+And then there's the next one. It's his turn. You can see his eyes in the mirror, they're quite friendly.
+goro: If that thing there weren't counting, he asks. Would you be running?
+? The wipers go. *35:10*, it says, over the lace.
+* "Yes." [thrill+6]
+    goro: Then you don't need it, says Mr Tachibana.
+* "No. I think I'd be asleep." [reputation+6, go+1]
+    goro: That's the truth, he says, quite pleased. (He turns up the heating for you a little.) People usually say yes.
+* "Who's it counting *for*, do you think?" [leverage+8]
+    He doesn't answer that. He's looking up, through the windscreen, and the light's been green for quite a while.
+~ screen
+< DARE 3 DONE
+< twelve
+? *air. ends. twelve.* The red numbers are running on, over the lace, over his gloves.
+* "Midnight," you say. "Air ends at midnight." It's an awful slogan. [leverage+7, half_way]
+    goro: That would put me off buying it, says Mr Tachibana.
+* Breathe on the window. Write it down with your finger. [leverage+6, wrote]
+    Three words, on black glass. The light in the tower's just behind the *air*. On. Off. On.
+* "What does it say on that form?" [reputation+7, go+2, form]
+    goro: That I've been driving for thirty-one years, he says. (He's got his eyes on the road.) And that I'll stop at midnight. It's a good time. One's not in anybody's way.
+-> c3_words
+
+:: c3_words
+*32:15.*
+And then your phone's going off. It isn't red. It's an ordinary number.
+!buzz
+~ mio
+< its mio. {has_mio ? you gave me yours too, i looked | i got your number from the box. dont be cross}
+< i cant stop thinking. ive got the list here
+< air isnt on it either
+> It's the perfume.
+< the perfume is KAZE. on my list. they changed the name on wednesday
+< because haruki said air was better
+< he only ever fights for things if theres a reason
+~ screen
+< DARE 4 IN TEN MINUTES
+< REST, {name}. YOU ARE DOING SO WELL.
+{asked_him ? *Coffee with milk*, she'd said, when you'd asked who *he* was. You'd had two cans of it from a machine. | You've still got that can in your pocket. It's coffee, with milk. It's how you like it. You've never told a machine how you like it.}
+You read them both once more, the ones from Mio, and the ones from the city. Something's bothering you, as a stone in your shoe does. It takes a moment. One's in capitals. One isn't. And everything that you've ever got from the city was in capitals, except for *air*, and *ends*, and *twelve*.
+? There's something crawling up your spine, under all that red. Who are you going to ask?
+* > Mio: Where is he now? [leverage+8, mi+1]
+    < thats the thing
+    < he isnt picking up. he always picks up. he says silence is only bad mixing
+* > The screen: Who are you? [leverage+7, thrill+5, ha+2]
+    There's nothing. Then the *I* in *DOING* goes out. Then the *S*. Then the whole thing jumps back to 31:40, and it's perfect again, as though somebody'd smoothed it down with his hand.
+* "Mr Tachibana. If you were locked in somewhere, how would you call for help?" [leverage+9, half_way, go+1]
+    He takes his time. He stops at a yellow light. "With whatever I'd got," he says.
+There's a knock on the window. You jump so high that you hit your head. It's a red sleeve. It's him, with the tattoo, on a motorbike, right next to you, with rain in his face. He's grinning. He's holding up a scrap of paper against the glass.
+!show jun smirk
+*I KNOW WHAT DARE 6 IS*, it says.
+?12 It's going green. The taxi's humming. Your phone's buzzing. *30:00*, says the city, in Mio's voice.
+* "Follow that light," you say to Goro. "The one on the fortieth." -> t4_start
+    goro: Ah, says Mr Tachibana. (He takes off his cap. He lays it on the seat next to him, very neatly.) That kind of a fare.
+* Open the door. Get on the bike behind the other coat. -> j4_start
+    jun: *Yes!* he shouts. The rain hits you in the face. "Hold on to the red one!" he shouts. You don't know which one he means.
+* > Mio: Don't move. I'm coming to you. -> v4_start
+    < im always here
+    < thats rather the problem
