@@ -1,0 +1,167 @@
+== 1 | Good Evening, Gordon | train | conrad calm
+
+:: start
+!set lies=0
+It is 11:38 p.m., it is minus nine, and you are wearing eleven thousand green sequins under a parka when a number you've never seen calls you Gordon.
+
+~ y
+!buzz
+< Good evening, Gordon.
+< Dare 1: get a stranger's left glove before midnight.
+< Prize: a hot coffee, already paid.
+< Price: yours. Same hand.
+< Reply Y to play.
+
+You look round the streetcar in case there's a Gordon on it, patting his pockets.
+
+Quick inventory. The Queen car, eastbound, standing at a red light with its doors shut. One man asleep with his cheek on the glass. One long ad over the seats, in which a city councillor with magnificent teeth says NO EASY MONEY. One sticker about the free wifi, to which you gave your name and number at Strachan Avenue in exchange for half a map. One you, running on three espressos and a shrimp.
+
+And across the aisle, holding on to the yellow pole as though somebody had asked him to mind it, one man in a long black coat. And gloves.
+
+{run>=2 ? You have the strongest feeling that you've been Gordon before. | You should ignore it. Sensible people would ignore it. Sensible people are in bed.}
+
+? Somewhere in this city a man called Gordon is missing the best text of his life.
+* > Y [thrill+6]
+    One letter. It goes off with a small whoosh, and you feel it in the backs of your knees.
+    < Time is 11:39, Gordon.
+* > Wrong number, I'm not Gordon. But Y. [reputation+4, not_gordon]
+    The dots come up. The dots go away. The light stays red, and the dots come up again.
+    < Who is this please
+    > {name}. Is that a problem?
+    < No.
+    < Thank you, {name}. Time is 11:39.
+* > Gordon speaking. Y. [thrill+8, lies+1, gordon]
+    You have no idea how a Gordon texts. With confidence, you decide. He owns a boat.
+    < Noted. Time is 11:39, Gordon.
+* > What happens if I say N? [leverage+4]
+    < Nothing happens. That is what N is for.
+    You admire that for one entire second, which is a long time on three espressos. Then you send the other letter.
+    > Y
+    < Time is 11:39, Gordon.
+
+-> ch1_ask
+
+:: ch1_ask
+The light goes green. "Hold on, please," says the driver over the speaker, and the car rolls, and everything that hangs swings gently to the left.
+
+So. Him. Mid-thirties, very tall, black hair combed straight back, and a face so well behaved that you can't get a thing out of it. The right glove is black. The left one is brown. And he has moved it. A minute ago that hand was up by his shoulder. Now it's at the height of your eyes, out in the aisle, all on its own, as if he'd put it in a shop window.
+
+He looks at the clock. He looks at you. He looks at the clock.
+
+? Twenty-one minutes to get one glove off one man.
+* "I've been dared to get your left glove. By text. I don't know who by." [reputation+4, told_conrad]
+    He listens to that right to the end, which most people wouldn't.
+    conrad (smile): Thank you. That was very clear.
+    And he holds out the hand, palm up, and lets you get on with it.
+* "Good evening, sir. Glove Office. Random inspection." [thrill+6, inspector]
+    conrad (calm): I wasn't aware that there was an office.
+    "Nobody is, sir, until it's too late. That's a black one. That's a brown one. I'm going to have to take the brown one in."
+    He gives it serious thought. He's working so hard at not smiling that it makes him look unwell. Then he undoes the little button at the wrist.
+* "If the next light's red, I get your glove. If it's green, you get my seat." [thrill+8, bet_light]
+    conrad (calm): The next light is Spadina. Spadina is always red.
+    "Then what are you waiting for?"
+    You both turn and watch it come up out of the snow. It's red. It's so red. He starts on the little finger without being asked.
+* Say nothing at all. Take hold of one brown fingertip, and pull. [thrill+11, exposure+4]
+    He could move his hand. You'd like that on the record. You do the index finger, and then the middle one, and he just stands there and lets you, with his lips a little apart, like someone who's having his pocket picked and wants to see how it's done.
+
+It's warm. You hadn't thought about that part. It's brown leather, two sizes too big, and it's full of him right down to the fingertips, and you hang on to the pole with it on and feel as if you'd been told something private.
+
+conrad (worried): If anybody asks, say I put up a fight.
+He tells this to the window, a bit too fast, as if he'd learned it by heart on the way here.
+conrad: It would sound better.
+
+-> ch1_trade
+
+:: ch1_trade
+*Price: yours. Same hand.* Fair enough. The trouble is that you came out tonight in green satin, because whoever heard of a fish in mittens, and yours starts at the fingertips and stops a good way above the elbow.
+
+You let the parka drop off that shoulder. The ceiling lights find the sequins, and all at once the whole car is swimming in little green dots. The sleeping man gets one on each eyelid.
+
+conrad (shocked): Oh.
+
+? There's a way to take off a long glove.
+* Slowly. Down from the elbow, one finger at a time, and never once look at your own hand. [thrill+10, exposure+6, slow_glove]
+    You look at him instead. He tries the window. He tries the ad. By the ring finger he has given up on both and is simply watching, with the concentration of a man who will be asked questions about it later.
+* Hold out your arm. "Your turn. I did yours." [thrill+9, gave_arm]
+    He rolls it down as if it might go off. His bare fingers are warm, and when they get to the inside of your wrist they stop there for about a block.
+    He does the whole thing with his left hand. The right one stays in its glove and in his pocket from start to finish, which seems to you an odd way to undress an arm.
+* With your teeth. It's 11:48. [thrill+6]
+    It takes four seconds and it's nobody's idea of elegant. He laughs, once, through his nose, and then looks round as if somebody else had done it.
+
+He folds the satin in three and puts it in his breast pocket, where other men keep a handkerchief. An inch of it shows over the black. It's the only colour on him, and it's yours.
+
+conrad (calm): Pike?
+"Sorry?"
+conrad (worried): The costume. The bars along the side. That's *Esox lucius*. That's a northern pike. Forgive me. I look at things.
+
+The Great Lakes Gala, *come as something from the water*. Three hundred guests, four hours. You were told five times what a lovely mermaid you made, and once that you were a very sexy lettuce. You had the fins done specially. And now him.
+
+? What do you say to the only person who got it?
+* "You're the first one tonight who's looked properly." [conrad_trust+1]
+    conrad (soft): It's more or less all I do.
+    He says it quite sadly, for a man who's just won something.
+* "And the other glove?" [leverage+4, asked_right]
+    conrad (cold): No.
+    It comes out so fast that it surprises you both. His right hand goes deeper into its pocket.
+    conrad (worried): I beg your pardon. No. That one stays on.
+* "Marry me." [thrill+5, proposed]
+    conrad (calm): I'd want to see the rest of the fish.
+    Then he hears it. He goes the colour of a stop light, from the collar up, and seriously considers pulling the cord.
+
+-> ch1_report
+
+:: ch1_report
+Red light. The car stops, and your phone goes off.
+
+~ y
+!buzz
+< 11:51. Do you have it?
+< How did you get it?
+
+? He's studying a closed mattress shop as though he might be tested on it.
+* > Yes. {told_conrad ? I told him I'd been dared, and he gave it to me | {inspector ? I said I was from the Glove Office | {bet_light ? I won it on a red light | I just took it, one finger at a time}}}. [reputation+3, true_one]
+    < Thank you.
+    It comes back so quickly that somebody must have been sitting there with a thumb in the air.
+* > Yes. He put up a fight. [thrill+3, lies+1, used_lie]
+    He's right, you know. It does sound better.
+    < Noted.
+* > Yes. Does it matter how? [leverage+4]
+    < It is the only thing we ask.
+    You read that one twice. Then you tell them, roughly, and they say thank you, roughly, and it's still 11:51.
+
+< Your coffee is at the Night Heron. This stop.
+< Sit next to the yellow coat.
+
+You look at the man in the black coat. He's looking at you, and he gets caught at it, and this time he leaves it that way for a second.
+
+conrad (soft): Mind the step. It's icy.
+
+-> ch1_spare
+
+:: ch1_spare
+!sound door
+!bg street
+!hide
+You're out. The cold comes straight through a stranger's glove and has a look at your fingers. Behind you the doors fold shut, and the car stands there with all its lights on like an aquarium that contains one sleeping man and one who's wide awake.
+
+He has his phone out. He types something with his thumb, nothing long. He puts the phone away. Then he reaches inside his coat, takes out a left glove, a brown one, and puts it on.
+
+He had brought a spare.
+
+!clue spare
+
+?8 The car's already rolling.
+* Bang on the glass with his own glove. [thrill+6, banged]
+    He looks up. He sees your hand. He sees his own hand. You get to watch that well-behaved face fall down an entire flight of stairs. His mouth makes one word, and you're fairly sure the word is *sorry*.
+* Take his picture. [leverage+7, exposure+2, has_pic]
+    Got him. Black coat, green satin, and one brown glove too many. It's a bit blurred. So are you, by now.
+* Blow him a kiss. Left-handed. [thrill+8, blew_kiss]
+    He puts up his hand, without thinking, and catches it. Then he stands there with his fist shut, being carried off towards the east, obviously wondering what one does with it next.
+* Stand on the kerb with your mouth open.
+    The snow gets in. The car goes off down Queen Street, ringing its bell at nobody. You had about nine good remarks ready, and they all arrive now, together, too late.
+
+One glove, you think. Who comes out with one glove, ready to lose, and another to replace it?
+
+Midnight strikes somewhere. {~It's the clock on Old City Hall, and it's two minutes slow.|A church you can't see gets through ten of the twelve and gives up.|Four different clocks do it, and no two of them agree.}
+
+-> c2_heron

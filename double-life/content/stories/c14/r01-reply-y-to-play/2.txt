@@ -1,0 +1,243 @@
+== 2 | The Yellow Coat | pharmacy | desmond calm
+
+:: c2_heron
+The Night Heron has been open without a break since 1961, and there's a sign in the window to explain why: WE LOST THE KEY. Nine stools. One pie case. A light so bright that you can hear it.
+
+The man behind the counter is built like a door, and nobody has ever managed to hurry him. Shaved head, full beard, one gold ring in one ear, a cardigan under the apron. He looks at your left hand, which is brown leather. He looks at your right hand, which is green satin to above the elbow.
+
+desmond (calm): Left glove.
+There's a coffee in front of an empty stool. You haven't sat down yet. You haven't said a word.
+desmond (calm): That's paid.
+
+? It smells like the answer to something.
+* "Paid by who?" [leverage+3]
+    desmond (calm): Gordon.
+    "And is there a Gordon?"
+    He wipes a piece of counter that's already clean.
+    desmond (smile): There's a tab.
+* "{gordon ? That'll be me. Gordon. | I think this belongs to somebody called Gordon.}" [thrill+3]
+    desmond (smile): {gordon ? Sure you are. You're the fourth this month. | Lot of people think that. Drink it while it's hot.}
+* Drink it first, ask later. [thrill+4]
+    It's so hot and so good that you have to hold on to the edge. That's number four. You can feel your eyelashes.
+
+Then he does a funny thing. He takes a little square of paper, pencils a number on it, and pins it to the cork board behind him, at the end of a row. There are a great many rows. Yours is 212.
+
+desmond (calm): Cream's on your left.
+
+-> c2_yellow
+
+:: c2_yellow
+!show bernadette cold
+The yellow coat is on the last stool. It's the yellow of things that need to be found by helicopter. Over it there's a copper-coloured bob that has slid down a bit on one side, and a pair of dark glasses, at five past midnight, in December. She's eating a butter tart with a knife and fork. With her free hand she's holding her handbag out over the next stool, by the strap, in mid-air.
+
+~ y
+!buzz
+< Dare 2: carry the yellow lady's handbag to the glass bridge over Queen Street. Do not open it.
+< Prize: a key.
+< Price: you will want to.
+
+bernadette (cold): You've taken your time.
+Then she hears herself, and on comes a smile, the whole width of it.
+bernadette (smile): I mean to say, good evening.
+
+? The bag's still in the air. Her arm has begun to shake.
+* "I've been told to carry that for you." [reputation+3]
+    bernadette (smile): Have you? How wonderful. What this city needs is more people who carry things.
+    You could put that on the side of a bus. You have the odd idea that somebody has.
+* "Don't I know those teeth?" [leverage+6, spotted_teeth]
+    The smile goes out.
+    bernadette (cold): I have one of those faces.
+    "It isn't the face. I've been sitting under those teeth. Tonight."
+    bernadette (worried): A lot of people have teeth.
+* "I love the hair. Does she know you've got it?" [thrill+5, teased_wig]
+    bernadette (calm): It's my cousin's.
+    She gives it a push back up over her ear. It's worse there.
+* Lift the strap off her fingers and put it over your own shoulder. [thrill+5]
+    She rubs her elbow with the purest relief you've seen on a human being all evening.
+
+bernadette (calm): Now, let me be absolutely clear. It isn't locked. People are curious, and I for one would never judge a person for that. And if it should happen to come open on the way, I would simply tell them that it came open on the way.
+
+She says it very smoothly, and there's that feeling again, the one from the streetcar, of having something small put into your hand with a ribbon round it.
+
+!clue ready
+
+desmond (calm): Road's slippy. Go easy.
+He's put a lid on your coffee. He is not looking at either of you, and he's doing it quite loudly.
+
+-> c2_walk
+
+:: c2_walk
+!bg street
+!hide
+Queen Street, twelve minutes past midnight, eleven blocks to go. A salt truck. A shop that only sells buttons, with a couple outside it having the last third of an argument. You've got a coffee in the green hand and a stranger's handbag in the brown one, and the bag weighs about as much as a sleeping cat.
+
+It buzzes. You stop dead. It buzzes again, and then four times very fast, like a phone when several people all have something to say at once.
+
+? Eleven blocks. One gold clasp. Nobody looking.
+* Open it. [thrill+5, exposure+2, opened_bag]
+    The clasp goes off like a starting pistol.
+    One envelope of twenties, as thick as a club sandwich. One tin badge that says NO EASY MONEY. One phone, all lit up, with a message on it from somebody who only owns capital letters.
+    *IS SHE AT THE BAG YET. CYRIL*
+    You shut it again. You walk on, rather faster. *She*, you think, at University Avenue. Hang on. *She* is you.
+* Carry it as if it ticked, and leave the clasp alone. [reputation+4, kept_shut]
+    It's amazing how interesting a bag can get. By University Avenue you've come up with nineteen things that might be in it, and four of them are alive.
+    You keep your thumb where it is. You're a bit impressed, to be honest. You didn't know you were like this.
+* Hold it up against a street light and give it a good shake. [leverage+4, shook_bag]
+    Paper. A fat lot of paper, all cut to one size. Something tinny, rolling about, a lid or a badge. Then the phone goes off again right against your ear, and you very nearly throw the entire business under the salt truck.
+* > What's in the bag? [leverage+3, asked_bag]
+    Nothing, for two whole blocks. Then:
+    < What do you think is in the bag
+    > Money. Or a head.
+    < Thank you.
+    < It is not a head.
+
+-> c2_cyril
+
+:: c2_cyril
+!show cyril smile
+The side door of the shopping centre is on the latch. Beside a dead escalator sits a man on a folding stool, with a thermos, like someone who has come to fish through a hole in the floor. White beard, round glasses, a sweater that somebody must have loved him to knit. A brown felt hat.
+
+cyril (smile): Here she is now. And look at the get-up on you, my love. What are ye at all, a mermaid?
+"Pike."
+cyril (shocked): A *pike*. Go on. I'm a cod man myself.
+
+He takes the bag from you, stands it on his knees and folds his hands on top of it. All of a sudden he looks a good deal like a judge.
+
+cyril (calm): Now then. Did ye look?
+
+? He asks it so kindly that you nearly miss how much he wants to know.
+* "{opened_bag ? Yes. There's a pile of money in there, and some man called Cyril wants to know if I'm at the bag yet. | No. And I want it written down that it nearly killed me.}" [reputation+4, true_two]
+    He takes off his glasses. He gives them a wipe, though there's nothing on them.
+    cyril (soft): {opened_bag ? Is that right. He sounds like an awful man. | Well now.}
+    cyril (soft): Isn't that something. And at this hour.
+* "{opened_bag ? No. Never touched it. | Of course I looked. Who wouldn't?}" [thrill+3, lies+1]
+    {opened_bag ? Level voice, open face, eyes front. You're really very good at it. | And that's not even true. You've just confessed to something you didn't do, because it sounded more fun than being good.}
+    cyril (calm): Right you are, my love.
+    He looks at his boots.
+* "It might have come open on the way." [thrill+2, lies+1]
+    {opened_bag ? The yellow coat was right, it slides out as if it had been oiled. | It didn't, but you'd like to know what he does with the ribbon and the bow.}
+    cyril (sad): They're awful loose, them clasps.
+    It has the sound of a thing he's said a great many times.
+
+cyril (calm): Sure, it's all only luck in the end.
+On the word *luck* his hand goes up, touches the brim of the hat, and comes down again. You don't think he knows he does it.
+
+!clue hat
+
+~ y
+!buzz
+< Dare 2. {true_two ? Thank you. | Noted.}
+
+You've started to notice the way it answers. Sometimes it's *Thank you*. Sometimes it's *Noted*. You couldn't say yet what you have to do to get which.
+
+!clue noted
+
+He puts a key in your palm and closes your fingers over it, and then he's up and folding his stool.
+
+cyril (smile): That's for the bridge. Ye've nine minutes. And I've a car to catch.
+cyril (soft): Do it right, would ye? Hardly anybody does it right.
+
+-> c2_bridge
+
+:: c2_bridge
+!bg elevator
+!hide
+!sound lock
+~ y
+< Dare 3: the glass bridge. Coat off. Dance until the streetcar goes under.
+< Prize: a partner.
+< Price: everybody sees.
+
+It hangs three floors up, straight across Queen Street, glass walls and a glass roof with the snow blowing along underneath. By day half the city carries its shopping over it. By night it's locked, and it's black.
+
+You take one step, and every light in it comes on.
+
+Sensors. You've worked it out inside a minute. Stand still, count to twenty, and the bridge goes dark with you in it. Move, and you're the brightest thing in downtown Toronto, right over the road, with the bars just letting out.
+
+You hang your parka on the door handle.
+
+? 12:41. Eleven thousand sequins and nobody here to tell you not to.
+* Dance. Big. Use the whole bridge. [thrill+12, exposure+9, danced]
+    There's no music, so you take the crossing signal, which goes *cuckoo*. You do the entire length in turns, with your arms out, one brown hand and one green, and the light bouncing off you and running all over the snow.
+    A taxi stops. The salt truck stops. The argument from the button shop comes round the corner, looks up, stops, and takes hold of its own hand.
+* Start with your back to them. Let them wait for it. [thrill+10, exposure+6, danced]
+    Shoulders first, slowly, facing the wrong way, until somebody down there whistles. Then you let them have the profile. Then you let them have the pike.
+    By the time you've come all the way round there are thirty people on the pavement with their heads tipped back and snow landing in their mouths.
+* Walk. From one end to the other, slowly, as if there were somebody worth it on the far side. [thrill+7, exposure+4, walked_it]
+    No steps, no arms. You just walk, and the lights go with you, one after the other. It turns out to be a lot harder than dancing. There's nothing to hide behind.
+    A taxi dips its headlamps at you, once, very politely.
+* Stand in the middle, count to twenty, and let it go dark. [reputation+3, stood_dark]
+    You're not a wind-up toy. You stand there in the black with one palm on the cold glass and you look at them instead, all those small bright people going home through the snow with no idea that you're here.
+    It's lovely. It is not, strictly speaking, dancing.
+
+-> c2_partner
+
+:: c2_partner
+!sound knock
+Two knocks on the glass, at the far end. That's how you'd knock on the kitchen door of a person you knew was in.
+
+!clue knock
+
+!show everett smile
+The lights over there come on, and a man strolls out of them with his hands in his pockets. Dinner jacket, no coat. Fair hair with the snow melting in it. The face of somebody who's been forgiven for a great deal. And in his breast pocket, folded in three, a brown left glove.
+
+everett (smile): Question one. Mermaid?
+"Pike."
+everett (smile): Question two. Did they tell you there'd be another one of us?
+
+So that's your prize. He's Everett, he says. He's on dare three, the same as you. He got his glove off the tall sad one by explaining that he was a surgeon and had left his own in a patient.
+
+everett (smirk): And when they ask if you danced till the streetcar came, you say yes. Everybody says yes. It's practically the password.
+
+? He holds out his hand. Over your heads the lights are counting to twenty.
+* Take it, and lead. [thrill+8, exposure+4, led]
+    He follows beautifully, half a beat behind, and he lets you walk him backwards the whole way over Queen Street. You wonder how often he's needed people to think that they were the ones driving.
+* Take it, and let him lead. [thrill+8, exposure+4, followed]
+    He's good. He's so good that he can talk while he does it, about the couple under the lamp post, and what she's going to say next. She says it. You laugh, and he turns you out on the end of his arm so that the street can have the benefit.
+* "Go on, then. Show me yours first." [leverage+5, exposure+2, made_him_dance]
+    everett (shocked): What, on my own?
+    He gives you sixteen bars of tap. It's a disaster, and he sells it so hard that a woman down on the pavement throws him a mitten.
+* Stay where you are, and see what he does in the dark. [reputation+3, watched_him]
+    The lights go out. He goes quiet. After a bit he breathes on the glass and rubs a round hole in the mist with his sleeve, at exactly the right height, without having to feel for it.
+
+-> c2_tram
+
+:: c2_tram
+!sound train
+And here it comes. The bell first. Then the streetcar slides out of the snow from the Yonge Street side, with its number on its forehead, 4417, and pulls up at the red light just short of the bridge.
+
+It's lit from end to end, and you're looking straight down into it. The driver's cap. The yellow poles. And right behind the driver, on the long bench, three people in a row.
+
+Black coat, with an inch of green satin at the pocket. Yellow coat. Brown felt hat.
+
+They're sharing a thermos. They're all looking up at you through the glass, and not one of them is surprised. They've got the faces people have when the curtain goes up. The one in the black coat half lifts his hand and then thinks better of it.
+
+Three heads go down. Three thumbs begin to move. One second. Two.
+
+~ y
+!buzz
+< Dare 3. Did you dance until we went under?
+
+*We.*
+
+Oh, you think. Oh, that's very good. The man who'd brought a spare. The handbag that got messages about you. The judge at the bottom of the escalator. You haven't met one stranger tonight. The only stranger in this has been you. Somebody dared them as well, and the thing they were dared to do was you.
+
+? Everett's reading over your shoulder. "Say yes," he says. "Trust me."
+* > {danced ? Yes. Every second of it. | {walked_it ? I didn't dance. I walked across, slowly. It counted for me. | No. I stood in the dark and looked at your street.}} [reputation+4, true_three]
+    < Thank you.
+    everett (shocked): You just *told* them that?
+    He looks at you as if you'd paid for something with a real coin.
+* > {danced ? Yes! I did the splits. Twice. | Yes. The whole time. They cheered.} [thrill+3, lies+1]
+    < Noted.
+    everett (smile): See? Doesn't hurt a bit.
+* > Who's WE? [leverage+7, asked_we]
+    Down in the car, three people look at each other. The yellow one puts her hand over her eyes.
+    < That is a fair thing to ask.
+    < Ask it again later please.
+
+That red light lasts about a minute, and you've used up half. Everything's standing still, the car, the taxi, the snow. Beside you there's a man who's humming. Under you there's a man with your glove. And in your hand there's somebody you can't see at all.
+
+? Dare 4 will be along any second. Unless you get in first.
+* Snatch up the parka and run for that streetcar. Somebody down there owes you a conversation. [thrill+6] -> a3_doors
+* Stay up here. The other player knows a good deal more than he's said. [leverage+3] -> b3_two
+* > No. My turn. Dare 4 is mine. [thrill+8, leverage+5] -> d3_mine

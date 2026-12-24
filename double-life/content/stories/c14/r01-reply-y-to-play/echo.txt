@@ -1,0 +1,79 @@
+:: hook
+There's a streetcar transfer inside your glove. You didn't put it there. It's thin as a petal, it's stamped for a city you've never lived in, and it's good for one ride, eastbound, tonight.
+
+You turn it over. On the back somebody has written a number in pencil, 212, and under it, in the same neat hand: *Wear something that can be seen from three floors up.*
+
+There's a costume rental on the corner that never seems to be open. It's open. There's one thing on the rail. It's green, it weighs as much as a sleeping dog, and it's got fins.
+
+? It comes with a pair of gloves. Long ones.
+* Put on both of them. [thrill+3]
+    "You'll only be needing the right," says the man at the counter, and he looks as if he'd like to have that back.
+* Ask who it's reserved for. [leverage+3]
+    He runs a finger down the book. "Gordon," he says.
+* Leave the money on the counter, and don't give a name. [exposure-2]
+    There's no change. There's a coffee, though. It's paid.
+
+At 11:31 a streetcar pulls up in front of you, though you hadn't put out your hand. "Hold on, please," says somebody. You step up into the light.
+
+:: echo_conrad {if end=pair or end=void or end=seven}
+~ conrad
+< {end=void ? It has come off. It took four days, not three. | It is Friday, 10:30 p.m. I am not looking at any balls.}
+< {end=void ? I had told you three. I am sorry about that as well. | I find that I do not know what to do with my eyes.}
+* > Look at something green. [thrill+3]
+    < I have it here on the desk. It does not fit me. I have tried.
+* > Do you still have a spare? [leverage+2]
+    < Three. It is a sensible number.
+    < I only ever really needed the one that was missing.
+* > Somebody's asking me about lottery tickets, Conrad. [exposure-3]
+    < A man with a notebook came here too. I told him that I had put up a fight.
+    < He wrote it down. He believed me. It has been a wonderful day.
+
+:: echo_everett {if end=seat or end=copy or end=expired or end=wrong}
+~ everett
+< Question one. Are you awake
+< Question two. Are you wearing anything that reflects
+* > Yes and yes. What have you done? [thrill+4]
+    < Nothing! It's snowing on the bridge and it's {~2:10|1:55|2:40} in the morning and I've got the keys now
+    < Officially. There's a cap
+* > Did you put me in the log? [reputation+3]
+    < First line. Every night. "Nobody danced." It's getting embarrassing, fish
+* > {end=copy ? Did you ever tell them who you are? | What did you steal today?} [leverage+3]
+    < {end=copy ? I went on Friday. I sat in the gap. I said three sugars | One spoon. I gave it back}
+    < {end=copy ? It took them about a second | I'm told that's how it starts}
+
+:: echo_halyna
+~ y
+< Red light. Forty seconds. I have one question.
+* > Go. [thrill+2]
+    < Someone got on tonight and gave me your name for his own. A man. Good shoes.
+    < I said Noted.
+* > Is it a dare? [thrill+4]
+    < No. It is a warning. I am out of dares.
+    < He asked every person on my car where the fish went. Cyril sent him to Mississauga.
+* > You're supposed to be watching the road. [reputation+3]
+    < It is RED.
+    < You are the only one who ever checks. Hold on please.
+
+:: echo_cyril {if end=seven or end=expired or end=gordon or end=void}
+~ cyril
+< THIS IS CYRIL. I HAVE AN ADDRESS NOW. THERES A DOOR ON IT AND EVERYTHING
+* > Cyril, that's wonderful. Do you sleep there? [reputation+3]
+    < NOT YET. ITS VERY QUIET. IT DONT GO ANYWHERE. CYRIL
+* > Where's the hat? [leverage+2]
+    < ON ME HEAD. THERES NOTHING IN IT. FEELS AWFUL LIGHT
+    < SEVEN TO TWO YOULL COME AND SEE ME. CYRIL
+* > {end=gordon ? Good evening, Gordon. | I bet you a coffee I can guess what's in the fridge.} [thrill+3]
+    < {end=gordon ? I KNOW THATS YOU MY LOVE. YOU SPELL BETTER THAN HAL. CYRIL | GO ON. ITS COD. YOU WIN. ITS ALWAYS COD. CYRIL}
+
+:: echo_desmond {if end=seven or end=gordon or end=wrong or end=seat}
+~ desmond
+< Yours is on the counter. Been there since midnight.
+< I keep warming it.
+* > I'm in another city. [exposure-2]
+    < I know. I said it's paid. I didn't say it was near.
+* > How's the front door? [reputation+3]
+    < Went through one today. City Hall. Said my name. Lady said how do you spell that.
+    < I could have kissed her.
+* > Pour it out, I'll have a fresh one. [thrill+3]
+    < Can't. Somebody was in here asking for it. Said he was Gordon.
+    < First one I ever saw who looked like he meant it. You mind yourself.
