@@ -1,0 +1,75 @@
+:: hook
+It comes in a glass. You've only been in this hotel bar for ten minutes, and you ordered something else. There's a napkin under it, folded very small, and inside the napkin there's an olive.
+
+*1 gentleman, linen jacket,* it says, in neat square capitals. *1 bar stool, next to his. Until 2.*
+
+You ask the barman who sent it. He says that the lady paid cash, counted it twice, and left in the rain. You turn the napkin over.
+
+*Paid in 1 envelope. It has your crown in it.*
+
+You never told anybody about the crown. You put the olive down again, very carefully, as if it might go off. The address is a corner in New Orleans. They've named the storm already.
+
+? Under the address there's one line more. *Dry shoes will give you away.*
+* Take the good ones anyhow. Let them give you away. [thrill+4]
+    You've never been able to resist an entrance. You're only an hour early.
+* Read the list again, and count what's missing. [leverage+3]
+    One gentleman, one stool, one envelope. It doesn't say one lady. Whoever wrote this had already counted you in.
+* Eat the olive. [reputation+2]
+    It's a very good olive. You have a feeling that you've just agreed to something.
+
+:: echo_prosper {if end=halves or end=the_pit or end=high_water or end=last_olive or end=whole_jar}
+~ prosper
+< evening ma'am. it's raining here. thought of you
+< {guess=writer ? i've started that book. you were wrong. you're chapter one | somebody sat down on your stool tonight. i charged them for it}
+* > Guess what I'm wearing. [thrill+4]
+    < no ma'am. i quit guessing
+    < i'm asking
+* > Is that all you wanted to say? [leverage+3]
+    < no. a man came in and bought me a tea. he wanted to know what you're afraid of
+    < i told him olives
+    < he wrote it down {name}. be careful
+* Send him a picture of your dry shoes. [thrill+3, reputation+2]
+    It takes him four minutes.
+    < that's the best thing anybody ever sent me
+    < i'm not going to write it down
+
+:: echo_zelie {if end=one_drawer or end=two_oh_one or end=last_olive or end=high_water or end=whole_jar}
+~ lagniappe
+< 1 lady. 1 evening. 1 thing I need done.
+< {end=one_drawer ? You owe this bar 39 drawers. I'm willing to start with 1. | {end=two_oh_one ? You owe me 2 minutes. | Paid in beans.}}
+* > What's the thing? [leverage+4]
+    < 1 bar in Mobile. 1 man with a window. It's catching.
+    < He has bought 40 drawers.
+* > You still text like a bar tab. [thrill+2]
+    < 1 joke. Received.
+    < Come anyhow.
+* > Who's asking? Zenobia or Zelie? [reputation+3]
+    The dots come up, and they stay up for a good long while.
+    < Zelie, baby. It's always been Zelie that was asking.
+
+:: echo_octave
+~ octave
+< Be it known that the undersigned is learning to go for walks.
+< {forfeit=story ? I have purchased new socks. They match. I find I miss the others. | {end=the_chair ? I trust that the chair is comfortable. It does get into one's back. | I have been as far as the river. It is much larger than one thinks.}}
+* > Seen anything good? [thrill+3]
+    < A lady in a lit window, on the fourth floor, on her own, dancing. I looked at my shoes. It was harder than I can say.
+    < Then I noticed that somebody else was not looking at his.
+* > What do you want, Mr. Delery? [leverage+4]
+    < To give you a card back. It came by mail. It has your name on it, and I did not write it. The hand is new.
+* > Do you miss it? [reputation+3]
+    < Every night, from eleven until two.
+    < I am told it gets easier if one is asked to dinner.
+
+:: echo_lavinia {if end=last_olive or end=whole_jar or end=two_oh_one or end=halves}
+~ lavinia
+< This is Lavinia Soulet. Don't be tiresome and pretend you can't place me.
+< It's nearly Carnival. They have asked me to be Queen again. I've said yes. I have also bought a full tank of gas.
+* > Can I wave? Is that what you're asking? [thrill+5]
+    < I'm asking if you own gloves.
+    < All the buttons, this time. I've counted.
+* > Do it yourself, Lavinia. It's lovely up there. [reputation+4]
+    < I was so afraid that you'd say that.
+    < Then you'll have to stand where I can see you. I shan't know which way to look.
+* > What does it pay? [leverage+3]
+    < Four hours of being adored by strangers. I'd have thought that you'd pay ME.
+    < There's one condition. Someone has written to say that he knows there will be two of us.

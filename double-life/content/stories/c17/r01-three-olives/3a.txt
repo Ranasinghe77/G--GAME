@@ -1,0 +1,297 @@
+== 3 | The Best Seat on Piety Street | windows | prosper intense
+
+:: w3_glass @window
+You look at the window, and what you see in it is yourselves. The glass is black as a stage before the curtain, and there you both are in the middle of it, lit from above, down to the last eyelash.
+
+One lamp in this whole room, and it hangs over two stools. Blinds that have been up every night for eleven years. You never did ask why.
+
+!sound thunder
+The lightning comes, and for one white second you can see right through yourself. A house across the street. A gallery. A dark window on it, and in the window two round lenses, dead level, pointing at your mouth.
+
+!clue glint
+
+prosper (calm): Don't look. Laugh like I said something.
+
+You laugh. You're good at it. He reaches under the bar.
+
+~ prosper
+< don't look left
+< he reads lips. glass or hand in front of your mouth when you mean it
+> Who does?
+< the notary. every night from eleven to two. then he closes the shutters and goes in the back and writes everybody down
+> In the back?
+< cabinet out of an old pharmacy. forty drawers. you're in one. so am i
+
+You lift your drink, slow, like a woman with nothing on her mind. Forty drawers in the back. One old man at the front. And a dripping lady who goes out with a dog, and a brother who isn't there any more, and a piano that has made the very same mistake all night long.
+
+me: She didn't hire us to mind each other.
+prosper (soft): No, ma'am. She bought a show.
+
+He's going to sit up there just as long as there's something to look at. You've been looked at all your life, sugar, and mostly you gave it away. This is the first time anybody's hired it by the hour.
+
+? An hour and a quarter to fill, and the best seat on Piety Street is taken. How do you open?
+* Turn his hand over and read his palm, with nice clear lips. [thrill+7, exposure+6, opened=palm]
+    me: You're going to meet a woman in a storm.
+    prosper (smile): That's not much of a trick.
+    me: It says you'll lose everything you've got to her. It says Tuesday.
+    Your finger is still on the line. His hand has gone very quiet, the way a dog does when you find the spot.
+* Tell the window a terrible secret. A brand-new one. [exposure+8, leverage+4, opened=lie]
+    me: I put him under the fig tree. And I'll say this for him, the figs were never better.
+    Prosper gets his tea down the wrong pipe. Up there in the dark, you just know, somebody's reaching for a pencil.
+* Turn your back on the glass, and leave it turned. [leverage+8, opened=back]
+    There's nothing pulls at a man like a back. You cross your legs, you talk to the bottles, and you let your bare shoulder blades do the acting. You give it one minute. It takes forty seconds.
+
+-> w3_phone
+
+:: w3_phone @window
+!sound ring
+This time Zenobia picks it up. She listens. Then she hands you the receiver across the bar on the end of its cord, like something she found in the sink.
+
+!call octave
+{if opened=back}
+octave (smile): Good evening, chère. You turned round. I had just begun to enjoy your consonants.
+{elif opened=lie}
+octave (smile): Good evening, chère. Under the *fig tree*. I have waited forty years for somebody to say that in my window.
+{else}
+octave (smile): Good evening, chère. A Tuesday. How very exact of you. In my line one does love a date.
+{/if}
+
+He has a voice like an old, good desk.
+
+octave (calm): I am a man with a window, and it is a long night. One hundred dollars for every true thing that you two say to each other in it. I shall know if it is not true. Mr. Guidry always did have a gift for making people comfortable.
+
+? The cord's just long enough. Prosper is looking into his tea like there was print in it.
+* "What do you do with them? All those true things?" [leverage+5]
+    octave (calm): I keep them dry.
+    me: And if they'd rather be wet?
+    octave (smile): Nobody has ever asked them.
+* "Double it, and I'll dance for you." [thrill+9, exposure+7, danced_for]
+    octave (smile): You are not one bit afraid of me. Do you know how refreshing that is? Treble it.
+* "You first. One true thing about you." [reputation+6, asked_truth]
+    The line hums. You can hear his rain in it as well as your own.
+    octave (sad): Nobody has sat in my front parlor since last Carnival. They send it by mail now.
+    He sounds more surprised at that than you are.
+!hangup
+
+You hand back the receiver, and you blow a kiss to the glass. Now he's leaning in. You can feel it from here.
+
+-> w4_dance
+
+== 4 | Lip Service | bar | prosper soft
+
+:: w4_dance @window
+Five past one. {danced_for ? You promised the man a dance, so you give him one. | There's only so much a person can do on a stool.} There are eight boards of floor between the stools and the window, and you and Prosper Guidry use about three of them.
+
+He holds you like something he's been asked to look after. Your cheek comes up right beside his collar, and it's there that you find it out, the both of you, in the same slow turn. There's one single place on this street that a man with opera glasses can't read, and it's the inside of somebody's neck.
+
+prosper (soft): Now we can talk.
+
+? Your mouth is against his collar. Whatever you say there, nobody else will ever have it.
+* "How did you know about the button?" [leverage+7, asked_button]
+    He comes down half a beat late. In a man who dances like that, it's as good as a dropped tray.
+    prosper (sad): Ask me that again at two.
+* "What's in *your* drawer?" [reputation+4, asked_drawer]
+    prosper (sad): My name. On a paper that took a man's house away. It's a real good likeness of my hand. I never wrote it.
+    me: So say so.
+    prosper (soft): Who'd take my word? You don't know what I did for a living.
+* Not a thing. Lay your cheek there, and stay. [thrill+11]
+    You go once round like that, and once again. He's warm, and he's thinking so hard that you can feel it in his jaw.
+    prosper (soft): He's up there waiting for our lips to move.
+    me: Let him wait.
+
+Then, over his shoulder, you see it. Across the street, way in the back of that dark house, there's a light. It's small and it's moving. It drops, it rolls, it goes out. Up at the window the two little moons swing away.
+
+He heard something. He's turning round.
+
+?8 You have about as long as it takes an old man to get up out of a deep chair.
+* Slap Prosper. It has to carry clear across a street. [thrill+7, exposure+6, act=slap]
+    It sounds like a plank coming down. The brother drops his matchsticks.
+    prosper (shocked): What was *that* for?
+    me: I'll think of something. Look sorry.
+    He does. He looks so sorry, and so quickly, that you wonder what you've hit.
+* Kiss him. [thrill+12, exposure+8, act=kiss]
+    You don't give him any notice. For one second he's as stiff as a hymn book. Then his hat hits the floor, and his hand comes up and stops in the air beside your face, and *then* it touches.
+    You did it for the window. You'd like that noted. It's only that somewhere along in there you quit counting.
+* Up on the bar, under the lamp, and give him the Queen's wave. [exposure+11, act=wave]
+    You're standing on me before you know it, in your stocking feet, one arm up. Elbow, elbow, wrist, wrist. You throw him a rose that isn't there. It's four hours of Carnival in about four seconds, and it comes back to you like a hymn.
+
+The moons swing back. Both of them. They hold very still.
+
+-> w4_read
+
+:: w4_read @window
+!sound click
+That's when the storm gets the transformer. Dauphine Street goes, then Burgundy, then every light from here to the river, one block after another, like somebody walking home and shutting doors.
+
+Zenobia doesn't cuss. She gives the little crank on the side of the piano a few turns on her way by, and she takes down every candle in the house and sets them out along the window sill, thirty-one of them, and lights them all. And now you're it, sugar. {told_crown ? You told him that's how it felt, up on that float. The only lit window in the whole world. Well, here it is again. | There's one lit window left in the whole parish, and you're standing in it.}
+
+!sound ring
+The old telephone never did need the power company.
+
+!call octave
+octave (intense): {act=wave ? That wave. I have that wave. I have a photograph of it, with the mask pushed up. | Turn your left wrist to the light, chère. Yes. I thought so. I have a photograph of that wrist.}
+octave (smile): *Belladonna.* That is the label on your drawer. I do like to keep to the Latin. And has he told you yet how he came by your button?
+me: He reads faces.
+octave (smile): Mr. Guidry? He couldn't read a stop sign. He sat in bars for me. Six years. He bought people drinks, he let them talk, and he wrote it all down in his nice clear hand. Every drawer I own has him in it.
+
+The candles lean over, all thirty-one, and stand up again.
+
+octave (calm): He isn't reading you, chère. He has *read* you. He carried your page up my stairs.
+
+{showed_him ? *I wouldn't answer that,* he'd told you, with his arm coming off the back of your stool. Now you know why. | You don't turn your head.} You look at the glass, and the man beside you in the glass shuts his eyes.
+
+octave (smile): That was for nothing, that one. A present. Now do let me see your face.
+!hangup
+
+-> w5_quarrel
+
+== 5 | A Quarrel With a Smile On | bar | prosper sad
+
+:: w5_quarrel @window
+So that's his ticket. He's paid three hundred dollars and he's told one true thing, and what he wants for it is to see what your face does next.
+
+You smile. You smile like a bishop's wife with a bee in her glove.
+
+? You can be as mad as you please. You've got every right. Only it mustn't show from across the street.
+* Behind your glass, through your teeth. "Six *years*." [leverage+6]
+    prosper (sad): Six and a half.
+    He says it behind his hand, as if he was thinking about supper.
+    me: I told you what it felt like, up there. And you nodded. You had it on a *card*.
+    prosper (sad): The card didn't have that on it. The card just said gloves.
+* By text, from two feet off, batting your eyes at him. [thrill+6]
+    > You read me off a card
+    < yes ma'am
+    > You let me think I was easy to see
+    < i let you think i was good
+* Throw the drink in his face. The man has paid for a show. [thrill+8, exposure+6]
+    It's a fine clean throw. The ice goes over his shoulder. He stands there with gin running off his chin and he doesn't even wipe it.
+    prosper (calm): I had that coming.
+    me: You had the bottle coming.
+
+He takes his time with a bar napkin, and he talks into it while he's wiping.
+
+prosper (sad): I thought it was only talk. Then a man on Dauphine lost his house, over a thing he'd told me about his brother one night on a stool like this. I went up those stairs to quit. {asked_drawer ? And Octave showed me that paper I told you about. | And Octave showed me a paper with my own name at the bottom, that I never signed.} Quit all you like, he said.
+me: And me?
+prosper (soft): Six weeks back I got a look at the new cards. Yours said, *Waved four hours. Told nobody.* I must've read that ten times. I thought, there's a woman had the best night of her life, and she's got no one to tell it to.
+
+He puts the napkin down. It's a wreck.
+
+prosper (soft): I'd have sat on this stool for nothing.
+
+? Twenty-five past one. In the glass he's waiting for you, and up there somebody's waiting for the pair of you.
+* "You could have just said hello." [thrill+6, reputation+3, warm]
+    prosper (soft): I did. You had dry shoes on.
+    That's a real smile you've got now. It gets away from you. You hope it's too small to be seen from the gallery.
+* "How many houses, Prosper?" [leverage+6, asked_houses]
+    prosper (sad): Eleven people. Three houses.
+    He tells you the names. He doesn't have to stop and think, not one time. Whatever else he put on cards, he's been carrying these around loose.
+* Take the hat off his knee and put it on. [thrill+5, exposure+3, took_hat]
+    You don't say you forgive him. You haven't decided. But a man can't look his best, hatless and wet, with a woman beside him who looks better in it than he does.
+    prosper (smile): That's the only one I've got.
+    me: I know. I read it off your card.
+
+-> w6_two
+
+== 6 | The Last Olive | bar | prosper soft, zenobia calm
+
+:: w6_two @window
+Ten minutes to two. They come in at the back, one at a time, wet to the knee and looking at nothing. First the lady with her dog, then the missing Arceneaux. The piano stops all by itself, with a rattle like dry beans, and nobody ever saw a man cross a room as quick as Telemaque Rideau, with a full pillowcase over his shoulder, to sit himself down at it.
+
+He puts his hands on the keys. And there's a wrong note, sugar, and it's a brand-new one. I never heard anything so pretty.
+
+telemaque (calm): Thirty-six. There's the bottom row to go. I need ten minutes more.
+zenobia (calm): You heard the man. Keep on.
+
+She takes the envelope from behind Saint Expedite, turns her back on you and turns round again. It's a good deal fatter than it was.
+
+zenobia (calm): Your picture's in there. So's his page. One envelope. And whoever eats that olive walks out with the two of them.
+
+{asked_envelope ? *Something one of us is going to want pretty badly,* he'd told you. He'd had no notion how badly. | You hadn't thought of that. Neither had he, you can see it.} All night long you'd figured you were playing for your own secret. You were playing for each other's.
+
+The candles are down to the last inch. {turned_olive ? The olive sits on its napkin and looks at him. You'd turned it that way yourself, two hours back. | The olive sits on its napkin like the last person at a party.}
+
+? Up on the gallery the moons are still shining. There are ten minutes left of being looked at.
+* "You've got a third secret, and I know it." [thrill+8, leverage+5] -> w7_halves
+* "Your turn. Tell me my third one again. The *real* third one." [reputation+5] -> w7_pit
+* "I've been stared at enough for one night." Get up. [reputation-4] -> w7_early
+* "Zenobia. Bring me the whole jar." [leverage+8, reputation+5] {if told_crown and clue_closes} -> h7_jar
+
+:: w7_halves @window
+me: You'd have done this for nothing. You as good as said it. But you've never in your life been the one that got *listened* to. That's what you came for.
+
+{warm ? He looks at you like you'd gone and said hello. | He doesn't look away, and that's an answer.} Zenobia nods. This time she waits for him to do it first.
+
+zenobia (calm): To the lady. That's game.
+
+You pick it up. You bite it exactly in half, and you hold out the other half to him, over the bar, in front of God and the notary public.
+
+prosper (soft): Is that allowed?
+zenobia (calm): Nobody ever tried it.
+
+He eats it out of your fingers. He's very careful about it, and he isn't careful at all. {act=kiss ? "Was that for the window too?" he asks you, after. "What window?" you say. | Somewhere above you a pair of opera glasses gets put down on a sill, gently, like a man leaving before the end of somebody else's song.}
+
+!sound train
+The clock over the saint strikes two. Across the street the shutters close, one, two, three, four. A lamp goes on in the back of that house. Then it's quiet for a good long while. And then, right through the wind, you can hear an old man pulling out drawers, one after another, and there's nothing in any one of them.
+
+!bg street
+!show prosper smile
+There's a pirogue tied to the stop sign. {lied_cab ? "There's that cab you took," says Prosper. | It belongs to somebody's cousin.} You sit down on my front step with your feet in Piety Street and you open the envelope between you. You give him his page. He gives you your picture. You're laughing in it, with the mask pushed up, looking like the only lit window in town.
+
+{asked_button ? "It's two o'clock," you say. "You told me to ask you again. How did you know about my button?" And he says, "I read it. And then I came to see for myself." | "There's no last line on yours," he says. "I looked."} He folds his page into a little boat, and he sets it on the water, and you both watch it go round the corner.
+
+me: So. Do you want to hear about it? From the beginning?
+prosper (soft): Yes, ma'am. I'd like that.
+
+You'll wonder how I know all this. You had your elbows on me the whole night, sugar. I've been standing on this corner since 1891, and I never yet told anybody. I'm only telling you.
+
+!end halves
+
+:: w7_pit @window
+He looks at you for a long time, and he isn't reading off anything.
+
+prosper (soft): You don't mind being looked at. You love it. But you've been looked at by two hundred thousand people, and by that old man, and by me, and what you'd give your eyeteeth for is to have one of them *know* you, after.
+
+It's very quiet. Even the storm has the manners to hold off. You feel the nod coming before Zenobia makes it.
+
+zenobia (soft): To the gentleman. That's game.
+
+{took_hat ? You take off his hat and set it on his head yourself. You have to stand close for that. | He picks up his hat and looks inside it, as if there might be some instructions.} He eats the olive. He lays the pit in the middle of the napkin, neat as a period. Then he takes down the envelope with your crown in it and his bad name, and he stands there holding you in one hand.
+
+prosper (sad): I'm not supposed to leave with you, {name}. That was in the contract.
+me: That was in mine, too.
+
+The clock strikes. The shutters close across the way. The door opens and lets in a yard of rain, and he goes out into it, up to his shins, and he doesn't turn around. You know that because you're watching. It's a new thing for you, being the one at the window.
+
+You sit there till it gets light. Nobody looks at you at all.
+
+It comes in the mail nine days later, with no name on the back. It's your picture, the mask pushed up, all those roses. The corner where the card had been pinned has been cut away, clean. And there's one small thing more, wrapped in a bar napkin. An olive pit.
+
+*I never read the end,* it says on the napkin. *P.*
+
+It's got no address. But the napkin's one of mine. And I'm open tonight until, well. As long as anybody likes.
+
+!end the_pit
+
+:: w7_early @window
+It isn't temper. You want that understood. You're tired, and your face aches, and you'd like to be just nobody for a minute, in the dark, where it's cool. You pick up your bag. You step out of the light.
+
+prosper (shocked): Sit down. {name}, please. It's eight minutes.
+
+But it's a lit window with an empty stool in it. And a man on his own at a bar, looking worried, is no kind of show.
+
+Up on the gallery the moons go down. They don't come up again.
+
+!sound glass
+What you hear next comes from the back of that house. A shout. Something heavy going down a flight of stairs, and it's only the pillowcase, thank God, but it's followed by a man. Then every shutter over there flies open at once, and there stands Octave Delery with a lamp in his hand, looking straight across at us, and he has never looked happier.
+
+He has the bottom row. It turns out that that's where he keeps the negatives.
+
+It's in the paper by Friday. *THE QUEEN WAS NOBODY.* There you are with the mask pushed up. Two hundred thousand people know exactly who waved at them, and every one will tell you that they had their suspicions. You always did want them to know. You'd wanted to be the one to say it, that's all.
+
+{asked_houses ? Prosper reads eleven names aloud to a judge that month, and then he reads out his own. | Prosper's paper comes out the same week. He doesn't argue with it.} Telemaque has a bad hip and a court date. Zenobia pulls the blinds down, and I haven't seen the street since.
+
+The envelope's still up there with the saint. Nobody ate the olive. It's gotten very small. Sometimes one of the brothers comes in and looks at it, and looks at the clock, and holds up two fingers.
+
+Two minutes. That's all he'd have needed.
+
+!end two_oh_one

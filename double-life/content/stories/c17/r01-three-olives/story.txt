@@ -1,0 +1,47 @@
+title: Three Olives
+tagline: He gets a guess, you get a guess, and nobody in this bar is going home before two.
+themes: dares, blackmail
+mood: slow, flirtatious, stormy
+setting: The High Ground, a corner bar on Piety Street in New Orleans, one night of a tropical storm, from twenty to twelve until two o'clock
+premise: A stranger lays three olives on a napkin and offers her a duel of secrets with a sealed envelope as the prize. He has been hired to keep her on that stool until two, and she has been hired to keep him on his. The two of them are the show in a lit window, put there so that the neighbourhood blackmailer across the street keeps looking at the front of the bar while the regulars empty his back room.
+opening: A man on the next bar stool squares up three olives on a paper napkin with one fingertip and says he will tell her three things she has not told a soul.
+meters: thrill 25, exposure 15, reputation 60, leverage 10
+
+[cast]
+prosper | Prosper Guidry | 37 | m04 | open | the stranger on the next stool who guesses secrets, and is very seldom wrong | wants one page out of a cabinet across the street | he used to fill that cabinet, and he has read her page
+zenobia | Zenobia Picou | 53 | w08 | knit | owner, bartender and referee of The High Ground | wants forty drawers empty before two o'clock | Zenobia was her sister, and she has signed with a dead woman's name for nineteen years
+octave | Octave Delery | 61 | m27 | suit | the notary across the street, who has not gone out for a year | to know everything about everybody and never be asked a thing | his commission lapsed long ago and his handsome stamp is worth nothing
+telemaque | Telemaque Rideau | 55 | m23 | street | the piano player with eleven tunes | to open one last lock and be done | the piano plays by itself, and he used to open safes
+lavinia | Lavinia Soulet | 40 | w06 | coat | a wet lady with a small dry dog | to stay Queen of Carnival in the photographs | she ran away from her own parade, and she pays for it with other people's names
+lagniappe | Lagniappe | 30 | - | - | a number without a face that pays by the item | two o'clock | counts like somebody writing a bar tab
+
+[routes]
+window | The Best Seat on Piety Street | Somebody is watching the two of you. You decide to be worth it.
+across | Forty Drawers | The piano is playing, and nobody is playing it. You go to see where he went.
+referee | The Woman Who Nods | The bartender knows the answers before you give them. You ask her how.
+
+[clues]
+button | One missing button | He knew that your left glove had lost a button. That is not a thing that can be read in a face.
+nod | She nods first | Zenobia nods before anybody has answered. A referee can only do that if she knew already.
+closes | Closes at two | No bar in this city has to close. This one always does, on the stroke of two, and it was not Zenobia who picked the hour.
+glint | Two small moons | Across the street, behind a dark window, two round lenses catch the lightning.
+wrong_note | The same wrong note | The piano trips over the same note in the same bar, every time round. People make new mistakes.
+tab | Paid by the item | 1 gentleman. 1 stool. Until 2. Whoever hired you counts like somebody writing a bar tab.
+stamp | A handsome seal | The notary's stamp has a pelican on it, and a date. The date is a long time ago.
+
+[twists]
+c2_hired | He was hired to keep her on her stool until two, and so was she, to keep him on his | planted: c1_shoes, c1_phones
+w3_glass | They are the show. The notary has to stay at his front window while the regulars empty his back room | planted: c2_dare, c2_neighbour
+w4_read | Prosper does not read faces. He has read her page, because he used to fill that cabinet himself | planted: c1_crown, c2_read
+r5_octave | The man she really has to keep in the bar until two is the notary himself | planted: c2_neighbour, r3_kitchen
+r7_stamp | His commission lapsed in 1999, so every paper in the forty drawers is worthless | planted: r3_kitchen, r6_last
+
+[endings]
+halves | Halves | romance | Stay in the light until two, and share.
+the_pit | The Pit | bittersweet | Let him have the last one.
+two_oh_one | Two Minutes Early | ruin | Get tired of being looked at at exactly the wrong moment.
+high_water | High Water | freedom | Forty drawers, one gallery, and the street has turned into a river.
+the_chair | The Good Chair | power | He offers you his seat. It is still warm.
+one_drawer | One Drawer | escape | Take what is yours, and nothing else, and see who looks at you.
+last_olive | The Last Olive | triumph | Read the date on the seal, and keep the right man talking.
+*whole_jar | The Whole Jar | freedom | Three was never going to be enough. Own up early, and ask why she closes.

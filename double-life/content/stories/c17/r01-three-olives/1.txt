@@ -1,0 +1,132 @@
+== 1 | Three Olives | bar | prosper smile, zenobia calm
+
+:: start
+"I'll tell you three things about yourself," says the man on the next stool, "that you never told a soul."
+
+He lays three olives on a paper napkin, one, two, three, and squares them up with the tip of his finger. He does it slow. Outside, the storm has got hold of Piety Street and is shaking it for loose change.
+
+prosper (smile): Every secret of yours I guess by closing time, I eat one. Every secret of mine you guess, you do.
+me: And a wrong guess?
+prosper (calm): Costs a dare. The other party picks it.
+zenobia (calm): And I say what counts.
+
+That's the bartender. She has silver in her hair, a towel on her shoulder and forearms like a deckhand, and she doesn't look up from the glass she is drying.
+
+prosper (smile): And whoever eats the last olive walks out of here with *that*.
+
+He means the brown envelope on the top shelf. It's leaning on a plaster Saint Expedite, who looks after folks in a hurry.
+
+{if run>=2}
+You've sat on that stool before, haven't you? I never forget a pair of elbows. We'll say no more about it.
+{/if}
+Now, I ought to tell you something, sugar. You walked in here tonight with three secrets. I know all three, and I'm going to tell you two. The third one would only show on your face, and this is a man who reads faces.
+
+? It's nineteen minutes to twelve. He waits for you to answer, and you never saw anybody wait so well.
+* Move your stool six inches closer to his. [thrill+7, exposure+2, closer]
+    It takes its time about it and complains the whole way. Everybody in the place gets to hear six inches being crossed.
+    prosper (soft): I'd have come to you.
+    me: I know. I couldn't wait to see it.
+* "What's in the envelope?" [leverage+5, asked_envelope]
+    He looks up at the shelf. So does the bartender. They both look about half a second too long, like people passing a house where something happened.
+    prosper (calm): Something one of us is going to want pretty badly by two o'clock.
+* Turn the middle olive round, so that it looks at him. [thrill+4, leverage+3, turned_olive]
+    prosper (smile): Now why'd you do that?
+    me: If I'm going to be stared at, somebody ought to stare back.
+    The bartender's towel stops for one turn, and goes on.
+* "Whoever heard of a bar in this town with a closing time?" [leverage+4]
+    It's a fair question. You can drink till Tuesday in New Orleans, if you've a mind to.
+    zenobia (cold): Two sharp. Every night for eleven years.
+    me: Who picked two?
+    zenobia (cold): Wasn't me.
+    !clue closes
+
+-> c1_shoes
+
+:: c1_shoes
+The place is called The High Ground, seeing as it sits eleven inches above the street. In this city that's as good as a title. There's a long bar, a big front window with the blinds up and one lamp, and the lamp hangs right over the two of you.
+
+It's a poor night for trade. The Arceneaux brothers are playing bourré for matchsticks. A lady in a dripping raincoat has a small dry dog on her lap. Way at the back, behind the raised lid of the upright, Telemaque Rideau is walking a slow blues up and down.
+
+You look at the clock over the saint. A moment later so does he. That's the fourth time tonight you've both done that, and each of you has now noticed the other one doing it.
+
+Then he looks down at your shoes.
+
+prosper (calm): It's been raining since nine. There's water over the curb out there. And you, ma'am, have got dry shoes.
+
+? You put your elbows on the bar. Most people do, when they need a second.
+* "I took a cab." [lied_cab]
+    zenobia (calm): Baby, there hasn't been a cab since the bridge closed.
+    It isn't even midnight yet, and there you sit, caught in your first lie by a woman drying a glass. You give her your nicest smile. She has seen nicer, and she lets you know it.
+* Put one of them up on the rail of his stool. Let him look. [thrill+8, exposure+5]
+    me: They're good shoes. Take your time.
+    He takes it. He starts at the heel and he's in no hurry to arrive anywhere, and by the time he does he has plain forgotten what he was asking.
+* "And you've got a wet hat and a dry collar." [leverage+7, noticed_hat]
+    He takes the hat off his knee and studies it like it had testified against him.
+    prosper (smile): So we were neither of us born yesterday.
+    me: Nor come in ten minutes ago.
+
+prosper (soft): Relax. That wasn't my guess. That was just me saying good evening.
+
+He was an inch away from it, though. From the third one, I mean. You reach for your glass, and I'm proud to say the ice doesn't make a sound.
+
+-> c1_crown
+
+:: c1_crown
+He takes a sip. He lets the blues go round one more time, and you hear it trip over a note near the end. Then he turns all the way round to face you, which nobody has done properly in quite a while.
+
+prosper (intense): You've worn a crown.
+
+You don't say one word.
+
+prosper (soft): Last Carnival. A float as high as a house and two hundred thousand people hollering for the Queen. And there she is, in a gold mask, throwing roses, waving like she was born up there. Only it wasn't the Queen of anything. It was you.
+
+Well. That's the first of your three, so I may as well tell it right.
+
+You were cutting through an alley behind the float den with a go-cup in your hand. A woman in white satin came out of a side door, running, pulling off her gloves. She looked at you as if she was buying a horse. *Can you wave?* she said. That was all the dare there was, and all the instructions. You waved for four hours. It was the best night of your life, and you've never been able to tell anybody, on account of whose crown it was.
+
+prosper (soft): In somebody else's gloves. Little pearl buttons up the wrist, and one of them gone off the left.
+
+? The lamp is warm on your bare arms. He looks pleased with himself, and pretty close to sorry about it.
+* Tell him what it was like. Quietly, so he has to lean in. [thrill+9, exposure+5, told_crown]
+    me: Like being the only lit window in the whole world. They were all looking. Every one of them. And not one single person knew that it was me.
+    He has come in so close that you can feel him forget to breathe.
+    prosper (soft): Didn't you want them to?
+    me: Every minute.
+* "That's a pretty story. Who sold it to you?" [leverage+7, asked_source]
+    prosper (calm): Your left hand. You hold it like it's still got the glove on.
+    It's a good answer. It comes out smooth as a church fan, and you wonder how many times he's used it.
+* Look at the bartender. "Does that count?" [leverage+5, asked_ref]
+    zenobia (calm): It counts.
+    And right after, you think, hold on. She'd nodded already. She nodded before you ever turned your head.
+* "I've never been near a parade in my life." [reputation-3, denied_crown]
+    zenobia (cold): Don't you lie on my bar. A lie costs the same as a wrong guess.
+    prosper (smile): I'll put the dare on her tab.
+
+He picks up the first olive and eats it like a man with all night and nowhere better to be.
+
+zenobia (calm): One to the gentleman.
+
+It takes a while to get to you, the way cold water takes a while to find the hole in a boot. The crown, sure. A crown might show in how a woman holds her head. But a *button*? You look at your bare left wrist. There isn't a face on this earth that can say button.
+
+!clue button
+
+-> c1_phones
+
+:: c1_phones
+!buzz
+Under the bar your phone lights up against your knee. You read it. You type back one word. You turn it face down on your lap, and your face doesn't do a thing.
+
+I'm not telling you who that was. I said there'd be one I'd keep back, and I'm keeping it.
+
+What I will tell you is this. Right beside the napkin, his phone lights up too. Same second. He reads it, he types back one word, and he turns it over. His face doesn't do a thing either. You never saw two people so busy not noticing.
+
+!sound thunder
+The lights go brown, think it over, and come back.
+
+prosper (smile): {denied_crown ? You owe me a dare, and I'm a patient man. | Well, I've had my supper.} Your turn, sugar. What am I?
+
+And then the old telephone on the wall behind the bar begins to ring. It's black and it's heavy, and it's older than anybody in the room. Zenobia doesn't answer it. The brothers don't look up. The lady in the raincoat puts one hand over her little dog's ears.
+
+Not one of them turns to look at that phone. That's how you can tell they've all heard it.
+
+-> c2_read

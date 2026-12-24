@@ -1,0 +1,89 @@
+== 7 | The Whole Jar | bar | zenobia shocked, prosper soft
+
+:: h7_jar
+zenobia (shocked): The whole what?
+me: The jar, Zenobia. All of them.
+
+It's a gallon jar. She gets it out from under the sink and sets it down on me with both hands, and it rings like a church.
+
+me: Three was never going to do it. He's got forty drawers. So here's how we're going to play now. You don't guess. You say your *own*. You say it out loud, and you eat one, and after that there isn't a soul on this street that can sell it to anybody.
+
+{if clue_stamp}
+The old man has stopped with one galosh in the air.
+{else}
+You say it straight at that big black window, with your lips nice and clear, so there'll be no mistake about it.
+{/if}
+
+Nobody moves. The rain goes round the building once, looking for a way in. So you climb up on your stool, under the lamp, since that's what it's for.
+
+me: My name's {name}. Last Carnival, for four hours, I was the Queen. That was me. I waved at two hundred thousand people, and I loved every minute, and I've been dying to tell somebody ever since.
+
+You eat an olive. It's very quiet. You look round at the faces, and what you feel isn't fear, sugar. It's a corset coming undone.
+
+? Somebody has to be second. That's harder than first.
+* Look at Prosper, and hold out the jar. [leverage+7, second=prosper]
+    prosper (sad): I used to sit right here and get you all to talk. Then I went over there and wrote it down. All of it. That was me.
+    He waits for somebody to hit him. The brother gets up, walks over, looks at him a good long while, and passes him an olive.
+* Look at Zenobia. Don't say one word. [reputation+7, second=zelie]
+    It takes her longer than anybody. She folds the towel, and she folds it again.
+    zenobia (soft): My name's Zelie. Zenobia was my sister. She's been dead for nineteen years, and I miss her every time I sign the light bill.
+* Put it down in the middle of the floor and wait. [thrill+6, second=room]
+    It's the brother. "I got an ace in my shoe," he says, much too loud. "Since 1988." The other Arceneaux has just walked in at the back door, wet to the hip. He puts his hand down slowly into his own left boot. And he takes out an ace.
+
+And that's the cork out.
+
+{if second=prosper}
+Zenobia folds her towel, and folds it again. Her name's Zelie, she says. Zenobia was her sister, and nineteen years is a long time to answer to somebody you miss.
+{elif second=zelie}
+Prosper stands up next. He used to get them all to talk, right on this stool, he says, and then he'd go across the street and put it on a card. Somebody passes him an olive.
+{else}
+Prosper tells them what he did with six years of other people's evenings, and waits to be hit. Zenobia tells them that she isn't Zenobia. She's Zelie, and it was her sister's name, and her sister's lease. Somebody passes an olive to the both of them.
+{/if}
+
+After that they hardly wait for each other to finish. The lady in the raincoat stands up straight, with violets coming off her like steam, and says that *she* was the Queen, and she ran off to the Gulf in her satin and never waved at a thing. {clue_stamp ? She holds up one long white glove while she says it, and she waves it, at you. | She sees your face. You see hers. *Can you wave,* says her mouth, without any sound, and you both start laughing and can't stop.}
+
+Telemaque Rideau has come in with a wet pillowcase on his shoulder. He's heard the last three. He sets it down.
+
+telemaque (sad): I can't play the piano.
+
+You never heard such a gasp in your life. They'd all of them known about the safes.
+
+{if clue_stamp}
+!show octave sad, zenobia soft
+And then there's nobody left but the one. He's standing there in the middle of my floor in one galosh, and they've all turned round to him, and there's not one of them who's afraid. You hold out the jar.
+{else}
+!sound ring
+The wall phone rings, and you take it off the hook, and you hold it up to the room, so that he can hear them laughing. After a while it says *click*. It's three minutes past two, and nobody noticed. Those shutters never closed.
+!sound door
+!show octave sad, zenobia soft
+He's on the doorstep, shaking out his umbrella. White suit, black galoshes. He hasn't been out of that house in a year.
+octave (worried): I could not make out the last one. It was the rain.
+me: {asked_truth ? You said that nobody sits in your front parlor any more. You'd better come and sit in ours. | You'd better come in, then. But you'll have to bring one of your own.}
+You hold out the jar.
+{/if}
+
+It takes him a very long time. He fishes one out with two fingers, like a man picking up a contact lens.
+
+octave (sad): My stamp is no good. It has not been any good since 1999.
+
+You could've knocked the whole bar down with a feather, and I ought to know. Then somebody at the back begins to laugh, and it's Zelie.
+
+There's a pillowcase full of paper on the floor, and it's worth nothing now to anybody, twice over. They use it to soak up the wet by the door. She gets up on a beer crate, and she reaches up over Saint Expedite, and she takes down the clock.
+
+zenobia (calm): Two was *his* hour. I never liked it.
+
+You get your picture out of all that. You prop it in the front window yourself, under the lamp, looking out. Mask up, laughing, roses all over. Let them look.
+
+It's a good while later that Prosper Guidry sits down next to you. There's one left in the jar. You both study it.
+
+prosper (soft): I don't have one thing left to guess with.
+me: Good. Then you could try asking.
+prosper (smile): What do you do on Thursdays?
+
+You leave the olive where it is. Somebody else will come in out of the rain one of these nights, and they'll need it.
+
+Well, and since we're all at it. You had your elbows on me the whole night, sugar, and you never did wonder who was doing the talking. I've been standing on this corner since 1891. And I've got one, too, that I never told a soul. It says eleven inches on the sign. It used to be fourteen. I'm going down a little every year.
+
+There. I feel better already.
+
+!end whole_jar

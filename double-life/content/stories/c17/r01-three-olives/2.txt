@@ -1,0 +1,160 @@
+== 2 | What Are You? | bar | prosper calm, zenobia cold
+
+:: c2_read
+It rings nine times. You count them. Then it quits, and the rain comes back up like the sound in a picture house.
+
+me: Wrong number?
+zenobia (cold): Right number. Wrong man.
+
+It is five past midnight. Prosper Guidry has told you his name by now, and you have told him yours, and he's said it over once to himself, {name}, as if he wanted to see how it would keep.
+
+? A man is a room like any other. You have to start with one wall.
+* His hands. [leverage+4, read=hands]
+    They're clean, and they're idle, and on the second finger of the right one there's a groove. You've seen that groove before, on people who do a great deal of writing. Not signing. Writing down.
+* His glass. [leverage+4, read=glass]
+    He has been at that bourbon for one solid hour. You pick it up and take a sip without asking. It's cold tea. A man who drinks cold tea in a bar at midnight is a man at work.
+* His eyes, in the mirror behind the bottles. [leverage+3, thrill+3, read=mirror]
+    Every time the street door rattles, he looks at the clock first and at the door second. People who are waiting for somebody do it the other way about.
+* Zenobia's slate, with the tabs in chalk. [leverage+5, read=slate]
+    *Arceneaux, 4 beer. Lady, 1 rye, 1 saucer water. Linen jacket, 1 tea, 1 stool, the one beside hers.*
+    So he'd paid for that stool. You had thought it was the last dry one.
+
+prosper (calm): Take your time.
+me: I'm deciding how rude to be.
+
+? You get to be wrong a few times in this life. You may as well be wrong with some style.
+* "You're married, and she thinks you're in Baton Rouge." [thrill+3, guess=married]
+    prosper (sad): I was asked once. She came to her senses before I did.
+* "You're a gambler. You owe somebody, and he's not a patient man." [leverage+3, guess=gambler]
+    prosper (calm): I never owed money in my life. Money'd be easy.
+* "You're writing a book, and I'm chapter six." [reputation+3, guess=writer]
+    Something in him sits up. But it lies right down again.
+    prosper (smile): You'd be the whole book.
+
+zenobia (calm): Wrong.
+
+She says it just like that. Didn't ask him, didn't look at him.
+
+prosper (smile): Then the lady owes me a dare. You see that stop sign on the corner? I'd like for you to go out and shake hands with it.
+
+-> c2_dare
+
+:: c2_dare
+!sound rain
+Everybody in the bar turns round for this. Even the dog. There's twenty yards of black water between my front step and that sign, and the wind is taking the leaves off the oaks in handfuls.
+
+?10 Zenobia is holding the door open with her hip. She gives it a count of ten before the floor gets wet.
+* Shoes in one hand, chin up, and out. [thrill+11, exposure+8, dare=bold]
+    !bg street
+    The rain hits you all at once, warm as a bath. You wade out to the middle of Piety Street like you were expected there. You shake hands with the stop sign, you ask after its mother, and you curtsy to the window, where five faces and a dog are lined up behind the glass. Behind them, the blues goes right on.
+    Lightning. And across the street, up behind one black window on the gallery, two small round moons light up side by side, and go out.
+    !clue glint
+* Take his hat. If you go, it goes. [thrill+8, leverage+5, dare=hat]
+    !bg street
+    You're halfway across when the wind tries for it. You clap a hand down, and there's something stiff under the band. A bar slip, folded small. *1 lady. 1 stool. Until 2.* You read it by lightning with one arm around a stop sign.
+    You give him the hat back at the door. You don't mention the slip. You only smile at him, and he has no idea what a good hand you're holding.
+* "I don't do weather. Pick me another." [reputation+4, dare=sing]
+    prosper (smile): Then sing.
+    You walk to the back and lean on the piano. You sing two verses of something about a man and a levee, and the brothers put down their matchsticks. It's only when you reach the end that you look over the lid. Telemaque Rideau has both hands folded in his lap. He gives you a wink. The music goes right on, and it trips over the same note in the same bar as before.
+    !clue wrong_note
+
+!bg bar
+{dare=sing ? You come back to your stool to real applause, from nine hands and a paw. | Zenobia hands you a towel. You sit down again and drip on the floor like a queen.} The big window looks out at the dark. The lamp looks at you.
+
+-> c2_neighbour
+
+:: c2_neighbour
+~ octave
+!buzz
+< Be it known that the lady under the lamp has excellent carriage.
+< One hundred dollars if she would kindly speak more clearly. The rain makes it difficult.
+< Yr. neighbour, O. Delery, Notary Public.
+
+You read it twice. Zenobia reads it once, upside down, and sets a glass on the bar a good deal harder than it deserves.
+
+? There's a clean, dry, courteous stranger in your phone. He writes as if he had pressed the words first.
+* > Then come over here and listen. [thrill+6, exposure+4, invited]
+    < I do not go out. I have not been out in a year. People come to me.
+* > How did you get this number? [leverage+6, asked_number]
+    < It was on your card.
+    > What card?
+    < Everyone has a card.
+* Show it to the man beside you. [leverage+4, showed_him]
+    He reads the name before he reads the message. Then he takes his arm off the back of your stool, very gently, like you'd move away from a sleeping dog.
+    prosper (calm): I wouldn't answer that.
+    me: Friend of yours?
+    prosper (cold): No, ma'am.
+* Turn it face down and finish your drink. [reputation+5]
+    It buzzes again, against the wood. And again. It's got the patience of a dripping tap.
+
+me: Who's O. Delery?
+zenobia (cold): He's across the way. He stamps things. Half this parish has sat in that man's front parlor and sworn to something.
+me: And the other half?
+zenobia (cold): Pays him every month not to read it out.
+
+The lady in the raincoat gets up. The dog needs to go out, she says, in *this*, and off she goes. One of the brothers has gone too, you couldn't say when. There's a whole lot of coming and going, for a room with nobody in it.
+
+-> c2_hired
+
+:: c2_hired
+!show prosper intense
+It's twenty to one. You look at the clock, and in the mirror you see him look. And it all lines up for you like bottles on a shelf.
+
+{if read=glass}
+The cold tea, in a bourbon glass.
+{elif read=hands}
+The groove in that finger. Somebody pays that man by the page.
+{elif read=slate}
+The stool beside his, bought and paid for.
+{else}
+A man who checks the time whenever a door opens.
+{/if}
+{noticed_hat ? And a collar as dry as your own shoes. | And five times now that you've both looked up at the same clock.}
+
+? You know what he is. It only remains to say so.
+* "Somebody's paying you to keep me on this stool." [leverage+7]
+    You say it out loud, over the rain, in a perfectly friendly voice.
+* Lean over and put it in his ear, one word at a time. [thrill+9]
+    Somebody. Is paying you. To keep me here. His collar smells of cedar and hard rain. You take a good deal longer over it than eight words need.
+* Write it on a napkin and slide it across. [leverage+5, reputation+3]
+    *YOU'RE BEING PAID TO KEEP ME HERE.* He reads it. He turns the napkin over, to see if there's a kinder side.
+
+prosper (calm): Till when?
+me: Two o'clock.
+
+Zenobia nods. He hasn't opened his mouth, he hasn't so much as blinked, and that woman nods.
+
+!clue nod
+
+zenobia (calm): One to the lady.
+
+You take your olive. It tastes of salt and gin, and of being right. That leaves one on the napkin, all alone in the middle.
+
+prosper (soft): I never could stand being ahead. {name}, I'd be a poor sort of man if I didn't say it back to you.
+me: Say what back?
+prosper (soft): So are you.
+
+Well. I did say that I'd only tell you two.
+
+~ lagniappe
+< 1 gentleman, linen jacket. 1 bar stool, next to his. Until 2.
+< Paid in 1 envelope, top shelf. It has your crown in it.
+< Do not leave with him. Do not tell him.
+
+That came last week, from a number with no face, and you scroll up and lay it on the bar where he can read it. He laughs, without any sound. Then he lays his own down next to it. *1 lady. 1 bar stool, next to hers. Until 2. Paid in 1 envelope, top shelf. It has your page in it.*
+
+!clue tab
+
+me: Does he get the last olive for that?
+zenobia (calm): He'd have to claim it.
+
+He looks at it. He moves it back to the middle with one finger.
+
+prosper (intense): I eat that, the game's over. And it looks to me like neither one of us gets to leave.
+
+So there you sit, the pair of you. Two people paid by the same hand to keep hold of each other. And if he was minding you, sugar, and you were minding him, then who on God's earth was minding the rest of it?
+
+? You both turn your heads at the same time. Where do you look?
+* At the big black window, and the lamp above it. [exposure+4] -> w3_glass
+* At the piano, where nothing has changed in an hour. [leverage+4] -> a3_piano
+* At the woman who nodded. [reputation+3] -> r3_kitchen
