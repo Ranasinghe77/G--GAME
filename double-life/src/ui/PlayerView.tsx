@@ -59,7 +59,7 @@ const Line = memo(function Line({ e, who, onClue }: { e: Entry; who?: Contact; o
     case 'act': return <p className="act"><Rich t={e.t} /></p>;
     case 'say': return e.who === 'me'
       ? <div className="line me"><p><Rich t={e.t} /></p></div>
-      : <div className="line"><b style={{ color: hue(e.who ?? '') }}>{who?.name}</b><p><Rich t={e.t} /></p></div>;
+      : <div className="line"><b style={{ color: hue(e.who ?? '') }}>{who?.name}</b><p>{e.t.split(/(\([^()]{3,}\))/).map((x, i) => (i % 2 ? <span className="aside" key={i}><Rich t={x.slice(1, -1)} /></span> : <Rich t={x} key={i} />))}</p></div>;
     case 'missed': return <div className="event miss"><Icon n="call" s={16} /> Missed call: {who?.name}</div>;
     case 'call': return <div className="event"><Icon n="call" s={16} /> On the phone with {who?.name}</div>;
     case 'hang': return <div className="event"><Icon n="call" s={16} /> Call ended</div>;

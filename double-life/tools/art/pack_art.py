@@ -1,9 +1,9 @@
 """Paints every render and packs the pictures for the app: python3 pack_art.py heads|bodies|places|sheet|all [ids...]
 Each person becomes one picture: the calm head, then only the parts of the face that change with the mood, then the ball mask."""
-import json, os, sys, cv2, numpy as np
+import json, os, sys, time, cv2, numpy as np
 from concurrent.futures import ProcessPoolExecutor
 import paint as P
-SRC = os.environ.get('RENDERS', '/opt/figures/out'); ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '../..')); OUT = ROOT + '/public/art'; META = os.environ.get('META', '/opt/figures/meta')
+SRC = os.environ.get('RENDERS', '/opt/figures/out'); ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '../..')); OUT = ROOT + '/public/art'; META = os.environ.get('META', '/opt/figures/meta'); PLACES = os.environ.get('PLACES', '/opt/figures/places')
 W, H = 720, 900; EX = ['smile', 'smirk', 'cold', 'angry', 'worried', 'shocked', 'soft', 'sad', 'intense']
 G = {'m': {'slim': 'slim', 'tall': 'slim', 'athletic': 'athletic', 'broad': 'broad', 'soft': 'broad'}, 'w': {'slim': 'slim', 'tall': 'slim', 'petite': 'slim', 'athletic': 'athletic', 'curvy': 'curvy', 'soft': 'curvy'}}
 PEOPLE = {p['id']: p for p in json.load(open('/opt/figures/cache/people.json'))}
@@ -52,6 +52,16 @@ def one_body(key):
     n = write(f'{OUT}/b/{key}.webp', out.clip(0, 1), 74); m = np.dstack([un(s), un(c2), un(me)])[y0 // 2:][:h2]; m = np.round(m.clip(0, 1) * 15) / 15
     n += write(f'{OUT}/b/{key}m.webp', m, 101); return key, n
 
+def newer(out, srcs):
+    """true if a picture must be packed (again): missing, or older than one of its renders; renders written this minute wait for the next round"""
+    if time.time() - max(os.path.getmtime(x) for x in srcs) < 45: return False
+    return not os.path.exists(out) or os.path.getmtime(out) < max(os.path.getmtime(x) for x in srcs)
+
+def one_place(pid):
+    import places as L
+    im = L.paint(PLACES, pid); big = cv2.resize(im, (720, 960), interpolation=cv2.INTER_AREA); n = write(f'{OUT}/bg/{pid}.webp', big, 80)
+    return pid, n + write(f'{OUT}/bs/{pid}.webp', cv2.resize(im, (180, 240), interpolation=cv2.INTER_AREA), 62)
+
 def sheet():
     ids = [i for i in PEOPLE if os.path.exists(f'{META}/{i}.npy')]; cols = 10; rows = (len(ids) + cols - 1) // cols; S = np.zeros((rows * 150, cols * 150, 4), np.float32); people = {}
     for n, i in enumerate(ids):
@@ -63,7 +73,9 @@ if __name__ == '__main__':
     what = sys.argv[1] if len(sys.argv) > 1 else 'all'; only = sys.argv[2:]
     with ProcessPoolExecutor(int(os.environ.get('JOBS', 3))) as ex:
         if what in ('heads', 'all'):
-            ids = [i for i in PEOPLE if (not only or i in only) and all(os.path.exists(f'{SRC}/{i}_{e}.rgba1.exr') for e in EX + ['calm', 'mask'])]; t = [s for _, s in ex.map(one_head, ids)]; print('heads', len(t), sum(t) // 1024, 'KB')
+            ids = [i for i in PEOPLE if (not only or i in only) and all(os.path.exists(f'{SRC}/{i}_{e}.rgba1.exr') for e in EX + ['calm', 'mask'])]; ids = [i for i in ids if only or not os.path.exists(f'{META}/{i}.npy') or newer(f'{OUT}/p/{i}.webp', [f'{SRC}/{i}_{e}.rgba1.exr' for e in EX + ['calm', 'mask']])]; t = [s for _, s in ex.map(one_head, ids)]; print('heads', len(t), sum(t) // 1024, 'KB')
         if what in ('bodies', 'all'):
-            ks = sorted(f[:-10] for f in os.listdir(SRC) if f.endswith('.rgba1.exr') and f.count('_') == 3); ks = [k for k in ks if not only or k in only]; t = [s for _, s in ex.map(one_body, ks)]; print('bodies', len(t), sum(t) // 1024, 'KB')
+            ks = sorted(f[:-10] for f in os.listdir(SRC) if f.endswith('.rgba1.exr') and f.count('_') == 3); ks = [k for k in ks if (k in only if only else newer(f'{OUT}/b/{k}m.webp', [f'{SRC}/{k}.rgba1.exr']))]; t = [s for _, s in ex.map(one_body, ks)]; print('bodies', len(t), sum(t) // 1024, 'KB')
+        if what in ('places', 'all'):
+            ks = sorted(f[:-10] for f in os.listdir(PLACES) if f.endswith('.z0001.exr')); ks = [k for k in ks if (k in only if only else newer(f'{OUT}/bs/{k}.webp', [f'{PLACES}/{k}.z0001.exr']))]; t = [s for _, s in ex.map(one_place, ks)]; print('places', len(t), sum(t) // 1024, 'KB')
     sheet()
