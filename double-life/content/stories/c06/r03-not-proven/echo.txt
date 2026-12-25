@@ -1,0 +1,64 @@
+:: hook
+"One pound?" you ask.
+
+"A month," says the woman with the flour on her cheek. "I like to have somebody nice up there. It's got wonderful light."
+
+It has. It comes from the front, through one big window, and there's nothing in front of that but a lane, and a hotel that's shut for the winter. You could hand the milk across.
+
+"Is there anybody living there?"
+
+"Not a soul," says she. "From Monday there'll be some people in. They won't disturb you. They aren't allowed to."
+
+She's looking at you, very kindly, with her head on one side. She's shut one eye.
+
+There aren't any curtains. They're at the cleaner's, says she.
+
+You put your case down in the middle of the room. You take off your coat. You go to the window, in your jersey, and breathe on the pane.
+
+? Over there, on the third floor, one of the panes has misted *over* as well. It's between the seventh and the eighth. It's only painted on.
+* Draw something in yours. A small face. [thrill+7]
+    When you look again there's one over there, too. It's looking the other way.
+* Count the windows. [leverage+6]
+    You get to *sixteen*. The woman with the flour says it's fifteen.
+* "Is it damp, over there?" [reputation+6]
+    "It's only that one," says she. "It drips a bit. One gets fond of it."
+
+:: echo_hamish {if end=eightnights or end=notproven or end=blindwindow}
+~ hamish
+< It's Hamish. Page 131. There's something written in the margin that isn't mine
+* > What does it say? [thrill+7]
+    < "I hope that you will forgive me for having read over your shoulder. There was a wall in between." There IS a wall in between
+* > Is he right about the bees? [leverage+7]
+    < He's corrected two things. And at the end of the chapter he's put, "She has just dropped something. I think it was the lid." That was YESTERDAY
+* > Leave him the book. [reputation+6]
+    < I put it on the sill of the blind one. It was gone in the morning. There was a receipt, {name}. For eleven days, one book, "and the company"
+
+:: echo_ailsa {if end=bench or end=curtains or end=rooftops or end=fiftyfirst}
+~ ailsa
+< Kerr. I've been through the attendance fees for the jury. They paid out sixteen
+* > Weren't there fifteen? [thrill+7]
+    < There were. But number sixteen's signed for it every day. Two pounds ten. And every day he's paid it straight back in. "For lamp oil. I did not use any."
+* > Did you ever see him? [leverage+7]
+    < Twenty-six years ago I let somebody in out of the rain. He asked if he might wait. I'd clean forgotten to ask what FOR
+* > Bring him tea. [reputation+6]
+    < I do. I put it down outside the door without a number. This morning there was something on the saucer, {name}. It was a coat stand's arm. Mended
+
+:: echo_dougal {if end=fiftyfirst or end=newtenant or end=curtains}
+~ dougal
+< Sinclair, Saughton. One is allowed one message a month. I have had a letter. I have never had one before
+* > From whom? [thrill+7]
+    < It is on blotting paper. It says, "Dear Sir. I believe that nobody has ever written to you to ask how you are." It does not go on. There is just a great deal of space
+* > And how are you? [leverage+7]
+    < I have been sitting in front of it for nine days. I know the watermark of every mill in Europe. I do not know what to PUT
+* > Start with "Dear". [reputation+6]
+    < One would have to have somebody. (Later.) I have written "Dear Umbrella", {name}. I hope that is not forward
+
+:: echo_kirsty {if end=rooftops or end=bench or end=newtenant or end=notproven or end=eightnights}
+~ kirsty
+< It's Kirsty, love. They let us bake on Wednesdays. There's one who comes to collect them who isn't on the list
+* > What's he like? [thrill+7]
+    < I've only got his back. I've got such a feeling for people, you know that. I looked at him and I thought, now, what's HIS secret? And there wasn't one. There was just a sort of draught
+* > What does he take? [leverage+7]
+    < Plain. No butter. He said, "The others may be wanted." I'd got my thumb on the plate and he said, very politely, "It does come off, I believe. In the rain."
+* > Put your hand out of the window. [reputation+6]
+    < I did. I held it out there for an hour, {name}. It's gone lilac
