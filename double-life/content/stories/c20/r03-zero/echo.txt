@@ -1,0 +1,62 @@
+:: hook
+It's half past nine. You've still got forty thousand more than you have.
+
+Somebody's just explained that to you: one signs here, and then one's got it. It's quite customary. You've got a glass in your hand, it's your second.
+
+There's snow falling past nine tall windows. The road's been shut since eight. A hundred people in evening dress are standing round a green table, and there's a lamp hanging over it, so low that it looks as if there were something lying there.
+
+There isn't anything there. It's only a light place.
+
+You came with fifty euros and a dress with a slit in it. You've turned them into three hundred, into a thousand, you've no idea how. You've got hot ears. They've begun to look at you.
+
+You like that. You've always liked it.
+
+"Black," you say.
+
+? The lady in the black dress is holding out the pen to you. "Just your name," says she.
+* Sign. With a flourish. [thrill+8]
+    "What lovely handwriting," says she. She's looking at your knees.
+* "What does it say in the small print?" [leverage+6]
+    "Only the customary," says she. There's something damp on the page, quite far down. It's blue.
+* Look round first. There's a draught. [reputation+6]
+    There's somebody in the doorway, shaking the snow out of an umbrella. He's looked at the *pen*. He's gone out again to ask about work.
+
+:: echo_ulrich {if end=handsoff or end=lastspin or end=evens or end=zero}
+~ ulrich
+< It's Ulrich. I spun it eleven times tonight. Honestly, with nothing on my hands. It was zero nine times
+* > You stroked it. [thrill+7]
+    < I sat on them, {name}. Hartmut spun it
+* > Who'd bet? [leverage+7]
+    < Nobody. There's only that wet ring on the cloth. We've tried soap
+* > Perhaps it's found out where it's comfortable. [reputation+6]
+    < That's what he said. The gentleman in the coat. "One gets into the way of it." He'd asked if he might put a cushion there
+
+:: echo_wiebke {if end=saalchef or end=bank or end=chipped or end=evens}
+~ wiebke
+< Sommer here. I am writing without a letterhead. I've got a kiosk. There is a bell on the door
+* > How's business? [thrill+7]
+    < One customer comes every morning at six. He buys yesterday's paper. He says that today's would be presumptuous
+* > Does he pay? [leverage+7]
+    < With a mother-of-pearl button, {name}. I give him change. He puts it in the tin for the roof
+* > What does he do with it? [reputation+6]
+    < He holds it over the step when it rains. So that people don't slip. It's a very small step. He's a very wet man
+
+:: echo_selma {if end=bank or end=sleigh or end=zero or end=lastspin}
+~ selma
+< Selma Arendt. That's my real name, by the way. I've played cards with your gentleman. On the stairs. For matches
+* > And? [thrill+7]
+    < He had four kings. He folded. I asked him why. "You looked as though you could do with one," he said
+* > He's bluffing. [leverage+7]
+    < I've been lying for a living for twenty years, {name}. He can't do it. He blushes. It's like looking at a stove
+* > Did you win, then? [reputation+6]
+    < I've got his matches. They're wet, every one. I rang up my sister with my hands still damp. She picked up
+
+:: echo_hartmut {if end=sleigh or end=handsoff or end=saalchef or end=chipped}
+~ hartmut
+< Quast! They've kept the factory open! All hundred and sixty! Somebody's bought four tonnes of smoked sausage
+* > Who? [thrill+7]
+    < It's signed with a drop of water. They're to be handed out at the station on cold nights. "With mustard, if that is no trouble"
+* > Have you seen him? [leverage+7]
+    < Only from behind. He was standing in the smokehouse, {name}, right in the thick of it. He was steaming. He said it's the first time he'd been dry since March
+* > Does he smell of it now? [reputation+6]
+    < Of beech. I told him that it's a lovely smell. He's cried. So have I. It's the smoke, you know

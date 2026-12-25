@@ -1,0 +1,43 @@
+title: Zero
+tagline: You've bet more than you had. There's an old paragraph for that. Do take a seat. On the table, please.
+themes: exhibitionism, dares, blackmail
+mood: elegant, dry, breathless, dangerous
+setting: the casino at Falkenbad in the Black Forest, snowed in, statutes from 1872, one night from ten o'clock until the sun comes over the fir trees
+premise: Whoever can't cover a stake becomes one. It's in the statutes, nobody's ever struck it out. So you're sitting on green cloth under a low lamp, in what hasn't yet been turned into chips, and a hundred people in evening dress are playing for you. The winner has you for an hour and may ask for one forfeit. If it's zero the hour belongs to you. The croupier never lifts his eyes. The house has got your signature, your things and a film. And every single time, somebody puts one wet chip on zero.
+opening: Faites vos jeux, says the man with the white gloves, and somebody puts five hundred on your left knee.
+meters: thrill 50, exposure 50, reputation 45, leverage 5
+
+[cast]
+ulrich | Ulrich Lang | 39 | - | - | croupier, white gloves, a voice like a closing door, never looks up | wants never to touch that ball again after tonight | can put it wherever he likes, and has been doing so
+wiebke | Wiebke Sommer | 46 | - | - | floor manager, black dress, the statutes under her arm | wants the casino to live until the thaw | has got the key to a vault with nothing in it
+hartmut | Hartmut Quast | 55 | - | - | sausage manufacturer, wins loudly, sweats | wants people to stop smelling the smokehouse on him | has mortgaged the factory, down to the last hook
+selma | Selma Arendt | 41 | - | - | plays in long gloves, small sums, never blinks | wants to win one thing that can say no to her | has been banned from eleven casinos, under eleven names
+unknown | The House | 46 | - | - | writes on headed paper, even by telephone | requests, regrets, reminds | has got nothing left to pay with but you
+
+[routes]
+croupier | White Gloves | He's never looked at you. He's the only one, and it shows.
+house | The Vault | There's a staircase behind the cash desk. It smells of nothing.
+table | The Other Side of the Cloth | You've been a stake all night. Try being a player.
+
+[clues]
+paragraph | Paragraph seven | The stake is not a person within the meaning of the house rules.
+nine | Paragraph nine | Somebody's spilt ink on it. A very long time ago, or this afternoon.
+gloves | The third finger | He strokes the rim with it before he lets go. Always the same finger.
+cash | Nobody's cashed in | They win all night, and nobody ever gets any money.
+chip | One wet chip | It's always on zero. It's never the same person standing there.
+film | The eye in the lamp | Over the table there's a lens. It isn't looking at the cards.
+
+[twists]
+u5_finger | The croupier can put the ball where he likes. He's been choosing who wins you all night | planted: j1_stake, j2_layout
+h5_vault | The bank's empty. There's not a chip in the room that's covered, and you're the only thing of value they've got | planted: j1_shoes, j3_dinner
+t5_nine | Paragraph nine. If zero falls on the last spin, the stake owns the bank | planted: j1_shoes, j2_layout
+
+[endings]
+bank | The Bank | triumph | Read what's under the ink.
+handsoff | Bare Hands | romance | He's got to take off the gloves for it.
+saalchef | The House | power | Somebody has got to say it: faites vos jeux.
+evens | Quits | freedom | You came with fifty euros and a dress.
+sleigh | Snow Chains | escape | Eleven people have won a car tonight. Nobody's asked where they are.
+lastspin | The Last Spin | bittersweet | It's a very old wheel. It's never done anybody any harm by itself.
+chipped | Small Change | ruin | You've got a value now. It's printed on you.
+*zero | One on Zero | mystery | Who was betting on YOU?
