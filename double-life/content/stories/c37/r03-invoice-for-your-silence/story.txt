@@ -1,0 +1,43 @@
+title: Invoice for Your Silence
+tagline: He sends bills. You're ordering him a coffin.
+themes: blackmail, exhibitionism
+mood: exuberant, macabre, warm
+setting: Accra in the hot weeks before the rains, a workshop where coffins are built in the shape of fish and shoes, a cloth market, a minibus called NO HURRY IN LIFE
+premise: In the first rain of the year, at three in the morning, you washed your hair on the roof of a parked minibus. It drove off. Half of Accra saw you go by. Somebody took a photograph, and ever since you've been getting invoices on good paper with a carbon copy: for silence, payable in public. Today you're being carried through the market in a fish. But the man who built the fish will build anything that one orders. And you've got an order for him, in the shape of your blackmailer's secret. All you need to know is what it looks like.
+opening: You're being carried through the market in a fish.
+meters: thrill 45, exposure 55, reputation 60, leverage 5
+
+[cast]
+kojo | Kojo Tetteh | 36 | - | - | builds coffins in any shape, sawdust in his eyebrows, asks questions with his hands | wants to build one that makes somebody want to live longer | has something standing in the loft under a sheet
+quaye | Emmanuel Quaye | 61 | - | - | "the Auditor", grey suit, briefcase, a very fine handwriting | wants his twenty cedis and his dignity | hasn't been to the office for a long time
+esi | Esi Bonsu | 58 | - | - | queen of the cloth market, reads people by their patterns | wants to keep the peace, and to keep it quiet | has a drawer full of paid invoices
+comfort | Comfort Adjei | 44 | - | - | events, launches and farewells, gold sunglasses, two telephones | wants a crowd | orders a great deal of carbon paper
+yaw | Yaw Darko | 33 | - | - | drives the minibus, sings the stops | wants to apologise and never finds the right moment | heard somebody singing on his roof and drove slower
+unknown | Accounts Department | 40 | - | - | invoices, numbered, with terms of payment | wants prompt payment | has never met the other one who signs like that
+
+[routes]
+shop | The Workshop | If one wants to build a secret, one's got to know how a person lies in it.
+town | The Cloth Market | Everybody here pays. Nobody's angry. Ask why.
+books | The Carbon Copy | Two invoices, one signature, and one of them's lying.
+
+[clues]
+case | The briefcase | He never lets go of it. When he puts it down it sounds as though there were one mango in it.
+eyes | Lowered eyes | When he comes round the corner the whole street looks at its shoes.
+hand | Two hands | The small invoices are written with a fountain pen. The big ones only look like it.
+sheet | The sheet in the loft | There's a finished one that nobody's ever fetched.
+delay | Order 411 | One order in Kojo's book has been put off, month after month, by somebody with an umbrella.
+
+[twists]
+k5_own | He ordered his own first. It's been standing in the loft for eleven years, in the shape of his secret | planted: p1_order, p2_auditor
+e5_known | The whole town has known for years. They pay so that he can eat | planted: p2_auditor, p3_bus
+c5_hands | The cruel invoices aren't his. There are two blackmailers with one signature | planted: p2_cloth, p3_bus
+
+[endings]
+lid | Room for Two | romance | Ask the carpenter to try it out himself.
+case | Paid in Full | triumph | Carry it past his house after all. But not empty.
+bill | Final Demand | power | Now you write one.
+roof | No Hurry in Life | freedom | It's going to rain tonight.
+canoe | One Canoe, Seaworthy | escape | He builds them properly. They float.
+receipt | Twenty Cedis | bittersweet | Somebody's got to pay him on the first of the month.
+column | Accounts Department | ruin | You've such a good handwriting.
+*notyet | Not Yet | mystery | Who keeps on putting off order 411?

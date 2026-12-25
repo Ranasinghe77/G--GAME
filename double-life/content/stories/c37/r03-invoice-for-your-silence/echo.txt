@@ -1,0 +1,59 @@
+:: hook
+It hasn't rained in Accra since October. The city's holding its breath, and you're lying on a hotel bed, holding yours.
+
+It's three in the morning. The fan's given up. There's a smell of dust and mangoes.
+
+And then you hear it. It's coming from the sea, over the tin roofs, district after district, like a very large audience that's getting to its feet.
+
+You're down the stairs before you've thought of anything. The lorry park's empty. There's one minibus standing there in the dark, green, with a ladder at the back. NO HURRY IN LIFE, it says over the windscreen.
+
+You've got a cake of soap in your hand. You don't know why. You'll know in a *minute*.
+
+The first drop hits you between the eyes. It's as big as an egg. There's nobody here.
+? There's only somebody at the bus stop, far off, holding an umbrella over a dog.
+* Up the ladder. Shirt off on the third rung. [thrill+8]
+    You sing. You sing so loudly that you don't hear the engine.
+* First ask the bus. "Do you mind?" [reputation+7]
+    It's got a dent, it looks like a smile. "No hurry," it says, literally.
+* Look round once more. All the windows. One balcony's got a light on it, gold. [leverage+7]
+    It goes out. "Good night," you call. Click, says something.
+
+:: echo_kojo {if end=lid or end=canoe or end=notyet or end=column}
+~ kojo
+< It's Kojo. There's an order here that I don't understand. A gentleman wants a bench, half a metre long. For one person who's expecting somebody
+* > Build it a bit longer. [thrill+7]
+    < I have. He went pale, {name}. He asked whether one could take it in again if nobody comes
+* > And what did you say? [leverage+7]
+    < Wood works. It gets wider by itself, if one sits on it
+* > What did he pay with? [reputation+6]
+    < A wet twenty. It had a carbon copy
+
+:: echo_quaye {if end=receipt or end=case or end=bill or end=column}
+~ quaye
+< Quaye, Audit. A reminder, {name}. I have checked my books and found that somebody's been paying your account in advance. Every month. In coins
+* > Who? [thrill+7]
+    < He signs with a drop of water. It's smudged. I don't accept that, strictly speaking
+* > Then you owe me something. [leverage+7]
+    < I'm aware of that. I've sent you a mango
+* > Are you well, Mr Quaye? [reputation+6]
+    < They look at me now, on the street. It's very tiring. I shouldn't like to miss it
+
+:: echo_esi {if end=case or end=roof or end=receipt or end=lid}
+~ esi
+< Esi Bonsu. I've had a new pattern printed. Small umbrellas, quite far apart. People keep asking what it's called
+* > And what's it called? [thrill+7]
+    < "He Was There, He Didn't Want to Disturb." It's sold out, {name}
+* > Who designed it? [leverage+7]
+    < He only wanted to buy a handkerchief. He'd cried on my counter. It made such a lovely repeat
+* > Keep three yards for me. [reputation+6]
+    < They've been lying here since Monday. He's paid
+
+:: echo_yaw {if end=roof or end=bill or end=canoe or end=notyet}
+~ yaw
+< Yaw here. There's somebody on my roof
+* > Is he singing? [thrill+7]
+    < No. He's sitting quite straight and holding something up. When I stop he gets down, bows and says: "I was only keeping the place dry for her." Then he gets up again
+* > Drive a bit slower. [leverage+7]
+    < I'm driving at walking pace, {name}. We've been overtaken by a hen
+* > Say hello to him. [reputation+6]
+    < I knocked on the ceiling. There was a knock back. Very polite. Two short ones and a drip
