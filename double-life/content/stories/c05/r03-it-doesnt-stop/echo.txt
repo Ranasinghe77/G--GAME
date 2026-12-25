@@ -1,0 +1,64 @@
+:: hook
+You're trying on the dress. It came by messenger, in a flat box, with a card in it from somebody called van Loon. *It's got to catch the light.*
+
+It's silver. It's as long as the width of a hand. You've turned round in front of the wardrobe three times, and each time you've thought that the rest of it must've got caught somewhere.
+
+"You only have to stand there," she'd said on the telephone. "You go up, you go down. You don't have to do a thing. They'll look at you, that's all."
+
+You sit down. That's no good. You stand up again.
+
+There's a noise in your building, it's the old lift. It's got a wheel in it that's been screaming for two years. You've written to the landlord. At night you lie there and wait for it.
+
+You wait.
+
+It's going up. You can see the light through the pane in the door, moving past. It goes up to the fifth, it stops, it comes down again.
+
+There isn't a sound.
+
+? You go out on the landing, in silver, barefoot. It smells of oil. On the banister there's a clean *handkerchief*.
+* Ring for the lift. [thrill+7]
+    It comes at once. It's empty. There's a folding stool in it, it's still warm.
+* "Thank you!" Down the stairwell. [reputation+6]
+    Two floors down somebody drops something. It sounds like an umbrella.
+* Read what's embroidered in the corner. [leverage+6]
+    It's just one letter, in grey. It's been *unpicked*.
+
+:: echo_bram {if end=fourseconds or end=halfround or end=twentyseconds}
+~ bram
+< Visser here. Somebody's been at my wheel. It's running like butter
+* > Is that bad? [thrill+7]
+    < It's PERFECT. That's what's bad. I've been trying to get that noise out for eleven years. He's done it with a feather
+* > Have you seen him? [leverage+7]
+    < Only his back. I said, what are you doing up here? He said, "I am just leaving." He'd got a sandwich half eaten. That man had been there since Thursday
+* > Leave him a lamp. [reputation+6]
+    < I did. He'd put his handkerchief over it. There was a note. "It is so nice and dark for her," {name}. I've taken out the bulb
+
+:: echo_anouk {if end=underfoot or end=stepout or end=topcabin}
+~ anouk
+< bakker. i'm going through the pictures from that night. 1,140 of them. there's one person who's never looking at you
+* > Who? [thrill+7]
+    < first floor, behind the pillar. back of a head. wet collar. in EVERY one. seven hundred people looking up, and he's looking at the wall
+* > Perhaps he's shy. [leverage+7]
+    < i enlarged it. he's holding up a little mirror. i thought, aha, got you. it isn't pointing at you. it's pointing at the chain
+* > Print it for me. [reputation+6]
+    < done. i went down and asked at the cloakroom. they said he'd left something for the lady in silver, {name}. it's a pair of socks. thick ones. with rubber dots underneath
+
+:: echo_saskia {if end=underfoot or end=twelvemore or end=stepout or end=overtop}
+~ saskia
+< Darling, van Loon. I've got an entry in the visitors' book that I don't understand
+* > What does it say? [thrill+7]
+    < Everybody's written "MARVELLOUS" and "THOSE LEGS". And there's one who's written, very small: "She was cold from ten past eight."
+* > Is it signed? [leverage+7]
+    < There's a drop of water on it. I thought it was the roof. I had the roof seen to. There's nothing wrong with the roof
+* > He was right. [reputation+6]
+    < I know he was, {name}. I'd got a stole in the cupboard the whole evening. I didn't bring it as it'd have covered you up. It's gone, by the way. There's money on the hook. Too much
+
+:: echo_willem {if end=overtop or end=topcabin or end=twentyseconds or end=halfround}
+~ willem
+< Koopman speaking. My dear, I've been round again. Alone. I wanted to think of my wife
+* > And? [thrill+7]
+    < It got dark at the top and I said, "Johanna, that's where you hit your head." And somebody said, "I have put a cushion there." Just like that
+* > Were you frightened? [leverage+7]
+    < Not at all. I felt for it. It was there. It's velvet. I asked whom I had the honour of thanking. He said, "Oh, I am only passing through."
+* > What did you say to him? [reputation+6]
+    < I said that one can't pass through there, it's a dead end, there's only the wheel. "Yes," said he, "that is what makes it so quiet." I think he's hoping that you'll come by, {name}
