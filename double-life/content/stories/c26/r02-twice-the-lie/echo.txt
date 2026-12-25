@@ -1,0 +1,56 @@
+:: hook
+"What a *lovely* evening," you'd said this afternoon to the woman at the counter, and it had been a lie.
+
+You were standing in the laundry, forty degrees, forty shirts. You'd got rubber gloves on. You were so tired. There was a window there, and one could see a strip of sea in it, as wide as a ribbon.
+
+"And have you got any *plans*?" the customer had asked, without looking up. She was counting her change.
+
+There was steam everywhere. There was somebody standing behind her, or there was a coat hanging on the rail there, one couldn't see that so well.
+
+? You'd wiped your forehead with your elbow. You'd got nothing planned. You'd got half a cucumber.
+* "I'm going *swimming*. At night. In something *gold*." [thrill+6]
+    You'd bought it in the sale, it'd been lying in a drawer for two years. "Oh," said the customer. The coat on the rail had given a sort of a start.
+* "I've been invited. To the *villa*. The white one." [leverage+6]
+    She'd looked up then. For the first time. It'd felt like sunshine. Behind her somebody'd very quietly turned a hat round in his hands.
+* "No," you'd said. "*Nothing*." [reputation+5]
+    "Ah, well," said the customer. She'd gone. There was a collar stud lying on the counter, and beneath it, on a laundry ticket: *That is a pity.*
+
+:: echo_facundo {if end=engaged or end=everyone or end=small or end=late}
+~ facundo
+< Facundo Rey. Someone's broken into my place. Into MINE. He's opened the safe and hasn't taken anything
+* > What did he do, then? [leverage+7]
+    < Oiled the hinge. And he's put something in. It's a box of matches, and it says "In case she should be sitting in the dark"
+* > How did he crack it? [thrill+7]
+    < He didn't. There's a slip. "I knocked. It opened. I am dreadfully sorry"
+* > You're lying. [reputation+6]
+    < {name}, I'm RED. I'm standing here all by myself and I'm red
+
+:: echo_mercedes {if end=late or end=everyone or end=republic or end=believer}
+~ mercedes
+< Ulloa, deceased. Somebody's corrected the spelling mistake on my stone. In eleven years nobody ever noticed it
+* > With a chisel? [thrill+7]
+    < With a nail file, my dear. It must have taken him weeks. And there are fresh flowers. "With apologies, I had come to the wrong day"
+* > Which day is the right one? [leverage+7]
+    < He asks that as well. He'd like to know if one congratulates or condoles
+* > Tell him you're alive. [reputation+6]
+    < I did. I left a note. There's a second one under it now: "I am so very glad. I shall not mention it"
+
+:: echo_paloma {if end=celeste or end=everyone or end=republic or end=unbelieved}
+~ paloma
+< Paloma. I sang in the harbour bar yesterday. There was a chair in the front row with a RESERVED card on it. In your name
+* > I wasn't there. [thrill+7]
+    < I know. But every time I got to the second verse there was somebody humming who'd got it wrong in the third line. Like you
+* > Who reserved it? [leverage+7]
+    < The landlord says, a gentleman. He'd paid for two and stood outside in the street. He didn't like to sit next to an empty chair, he said, it might be coming
+* > Next time I'll come. [reputation+6]
+    < He's already reserved next time
+
+:: echo_renata {if end=small or end=believer or end=engaged or end=celeste}
+~ renata
+< Renata Blanco, formerly notary. I've received a contract. It's the first honest one I've ever read. It's between "the undersigned" and you
+* > What does it say? [leverage+7]
+    < "The undersigned undertakes to be there. No consideration is required." That's all. It's got eleven pages of apologies attached
+* > Is it valid? [thrill+7]
+    < He hasn't signed it. There's a blot there where he'd started to. It's legally a blot. I've stamped it all the same
+* > Tear it up. [reputation+6]
+    < I'm drunk, but I'm not a monster

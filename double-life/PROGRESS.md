@@ -2,8 +2,8 @@
 
 Written by `tools/finish.sh` after every story. A new session can resume from here.
 
-- Finished stories: **77** (goal 1,000, then 2,000)
-- Words in finished stories: **1,188,196** (counted by `tools/validate.ts`, player-visible text only)
+- Finished stories: **78** (goal 1,000, then 2,000)
+- Words in finished stories: **1,206,990** (counted by `tools/validate.ts`, player-visible text only)
 - Shortest story: 12,098 words. Longest: 20,896 words.
 
 ## Newest instructions of the player (24 December)
@@ -47,7 +47,7 @@ Written by `tools/finish.sh` after every story. A new session can resume from he
 | 23 | Swapped identities | dares | 2 | 33,527 | 01 02 |
 | 24 | Sneaking in where she shouldn't be | dares | 2 | 33,115 | 01 02 |
 | 25 | Couples' dares | dares | 2 | 32,528 | 01 02 |
-| 26 | Double or nothing | dares | 1 | 17,591 | 01 |
+| 26 | Double or nothing | dares | 2 | 36,385 | 01 02 |
 | 27 | "I know what you did" | blackmail | 2 | 30,765 | 01 02 |
 | 28 | Someone saw her | blackmail | 2 | 27,225 | 01 02 |
 | 29 | The lost phone | blackmail | 2 | 27,834 | 01 02 |
