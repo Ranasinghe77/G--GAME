@@ -1,0 +1,60 @@
+:: hook
+"And what do *you* do?" asks a man on the nineteenth floor. He's got a cube of cheese on a stick.
+
+You're wearing a silver dress, size eight. It's ninety-nine degrees. You've been holding in your stomach since nine o'clock. You don't know a soul here, someone'd put the invitation under your door, with no sender, it'd been slightly damp.
+
+"I'm just going to get some *air*," you say.
+
+There's no air on the nineteenth, or on the twentieth. There's an elevator with a sign on it. There's a staircase, it goes up. On each landing somebody's put down a saucer with a candle, not many, just enough so that one doesn't trip.
+
+At the top there's a door. It's got a chain on it. The padlock's lying next to it on a clean handkerchief.
+
+*It is kept very clean,* it says on a slip of paper. *Two metres ten. I have tested it with my elbow.*
+
+? You push open the door. Four fat wooden rockets are standing there under the *stars*.
+* *Dress* off. Up the *ladder*. [thrill+7]
+    You hang it on a rung. The wood's still warm. You can already smell the *water*.
+* The *slip*. *Whose* elbow? [leverage+6]
+    You turn it over. *Do take the lantern,* it says there. *It can be a little dark, being by* oneself.
+* *Knock* on the tank first. In *case*. [reputation+6]
+    *Knock.* It's full, one can hear that. There's a silence. Then, from the stairs, very faint: "*Please*. Go *ahead*."
+
+:: echo_lorraine {if end=flood or end=house or end=signed or end=show}
+~ lorraine
+< Battle, 14C as was. Honey, I've been through my old programmes. There's something you ought to know. Every opening night, 1971 to 1982, same thing
+* > What same thing? [thrill+7]
+    < One seat paid for, in the back row, behind the pillar. You can't see a THING from there. I'd always thought, what kind of a fool buys that
+* > Perhaps he wanted to hear it. [reputation+6]
+    < That's what the usher said. He'd counted the kicks by the floorboards. He sent a note once. "The third from the left is favouring her ankle." It was me. It was broken
+* > Have you still got it? [leverage+7]
+    < The note? It's in the tin, dear. There were two things in that tin. You only ever asked about the ONE
+
+:: echo_nico {if end=hot or end=back or end=flood or end=bucket}
+~ nico
+< Farrell. Super. There's a noise in the riser. I've been listening to it for a week
+* > What kind of noise? [thrill+7]
+    < Every night at eleven. Somebody says good evening to the pipe. Quite politely. Then he waits. Then he says "Not at all"
+* > Who's he talking to? [leverage+7]
+    < I put my ear on it. He's asking the water how it is. I do that. I thought I was the only one
+* > Say something back. [reputation+6]
+    < I did. I said, "She's doing fine." It was quiet for so long that I thought I'd blown a fuse. Then the pipe got warm. All the way up
+
+:: echo_ivy {if end=house or end=hydrant or end=show or end=hot}
+~ ivy
+< Okoro here. I've quit. I'm sorting my files. Four thousand contracts. Somebody's read them
+* > All of them? [thrill+7]
+    < There are pencil marks in the margins. Always next to the small print. "This sentence is not kind." "He will not understand this." "Please ask her again"
+* > Since when? [leverage+7]
+    < Since my very first. Eleven years, {name}. I'd always thought that it was my own bad conscience. It's got such neat HANDWRITING
+* > What's on the last one? [reputation+6]
+    < On yours? The receipt for the ladder? "She was crying. The ladder was heavy. I ought to have offered." And then a drop. I've had it tested. It's rain
+
+:: echo_otis {if end=back or end=signed or end=hydrant or end=bucket}
+~ otis
+< Bird, trumpet. Somebody's been leaving sheet music in my hat
+* > What kind? [thrill+7]
+    < Just one tune. It's the one you were humming at eleven. He's written it out by ear. Got every note, and where you breathe
+* > Can you play it? [reputation+6]
+    < I play it last thing every night. There's one bar at the end he's left open. I hold it as long as I can. Then there's a drip. Right on the beat
+* > Leave the bar open. [leverage+7]
+    < Wouldn't dream of filling it. I've never played with a rain man before, {name}. He's got better time than my DRUMMER

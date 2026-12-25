@@ -2,8 +2,8 @@
 
 Written by `tools/finish.sh` after every story. A new session can resume from here.
 
-- Finished stories: **86** (goal 1,000, then 2,000)
-- Words in finished stories: **1,360,819** (counted by `tools/validate.ts`, player-visible text only)
+- Finished stories: **87** (goal 1,000, then 2,000)
+- Words in finished stories: **1,380,286** (counted by `tools/validate.ts`, player-visible text only)
 - Shortest story: 12,098 words. Longest: 20,896 words.
 
 ## Newest instructions of the player (24 December)
@@ -24,7 +24,7 @@ Written by `tools/finish.sh` after every story. A new session can resume from he
 |---|---|---|---|---|---|
 | 1 | Open curtains | exhibitionism | 3 | 54,727 | 01 02 03 |
 | 2 | Hotel balconies | exhibitionism | 3 | 46,515 | 01 02 03 |
-| 3 | Rooftop nights | exhibitionism | 2 | 27,070 | 01 02 |
+| 3 | Rooftop nights | exhibitionism | 3 | 46,537 | 01 02 03 |
 | 4 | Daring dresses | exhibitionism | 2 | 29,284 | 01 02 |
 | 5 | Glass elevators | exhibitionism | 2 | 28,598 | 01 02 |
 | 6 | The watcher across the street | exhibitionism | 2 | 28,328 | 01 02 |
