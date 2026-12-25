@@ -1,0 +1,64 @@
+:: hook
+It's eleven nights ago. It's the first time.
+
+You've missed the last tram. You're standing behind the bus stop at the Saint Ilona Baths, with your back to a wall, and the wall's warm.
+
+You put your hand on it. You put your cheek on it. On the other side there's something breathing.
+
+It's five minutes to midnight, it's minus nine, and there isn't a soul about. There's white smoke coming over the top of the wall. It smells of iron and of eggs and of somewhere very deep.
+
+There's a crate standing there. There's a tree. You're only going to have a look.
+
+From up there one can see a courtyard with yellow arcades, a gold cross, a lion. And a cloud, as big as a church, that's lying on the snow and is quite alone.
+
+You've got nothing with you. No costume, no towel.
+
+You look to the left. You look to the right.
+
+? There *is* one, funnily enough. It's hanging on the hook by cabin nine. It's clean. It's got no name on it.
+* "Hello?" Quite softly. [reputation+6]
+    A drop falls. "Do," says the gutter. You must have imagined that.
+* Coat, jersey, boots. Everything. Nine steps. [thrill+8]
+    You've never run so bare in all your life. Nobody's seen it. That's what you think.
+* Feel the towel first. [leverage+6]
+    It's *warm*. You look at it for a while. "Pipes," you tell yourself.
+
+:: echo_balint {if end=thirtyseven or end=cold or end=noon}
+~ balint
+< Balint. I've borrowed the camera back from the fox man. Only for an hour. I wanted to look at the niche
+* > And? [thrill+7]
+    < It's blue. There's somebody standing there who's as cold as the wall. Only the hands are red. And there's something square and yellow between them
+* > What did you do? [leverage+7]
+    < I put a second pipe in. Just a short one, at the height of the shoulders. I didn't say what for
+* > Did he use it? [reputation+6]
+    < There was a note on it this morning, {name}. "How very thoughtful. I had been wondering what one leans on." It's the first time that a boiler's written to me
+
+:: echo_sandor {if end=rook or end=cold or end=noon or end=towel}
+~ sandor
+< Vig. We've found out who's been moving the black king when we weren't looking
+* > Who? [thrill+7]
+    < The silent one saw a grey glove. It put him one square further from the draught
+* > That's against the rules. [leverage+7]
+    < That's what I said. He'd left a forfeit for it. A forint. And he stood up. In his coat. In the frost. For two hours
+* > Let him play. [reputation+6]
+    < I asked. He says he'd rather mind the clock, {name}. We haven't got a clock. "I know," he said. "That is why I do it"
+
+:: echo_ilona {if end=valve or end=towel or end=blue or end=thirtyseven}
+~ ilona
+< Ilona here. I was wiping down number nine. On the inside of the door there's something that isn't mine
+* > In chalk? [thrill+7]
+    < In water. It doesn't dry. "00:02 in. Dances on the step." That's what I wrote! And underneath: "Quite well, I thought"
+* > Wipe it off. [leverage+7]
+    < I did. It came back. Now it says "Forgive me. I shall not mention it again"
+* > Write something back. [reputation+6]
+    < I put, "Cabin eleven's free." In the morning there was a peppermint on the bench, {name}. It was wet. I ate it
+
+:: echo_marton {if end=danube or end=blue or end=valve or end=rook}
+~ marton
+< Revesz. There is a shower here, on Tuesdays. Twelve men. I have been standing behind the door
+* > For how long? [thrill+7]
+    < Forty minutes. In my shoes. And then somebody said behind me, "Would you care to hold this? It is only as far as the third step." It was an umbrella
+* > Did you go in? [leverage+7]
+    < One can hardly hold an umbrella and a towel. I had to decide. Nobody laughed, {name}. It was eleven degrees. It was wonderful
+* > And your scar? [reputation+6]
+    < They asked. I told them. The one next to me has got one from an iron. 11°. I have never been so warm
