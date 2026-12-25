@@ -1,0 +1,60 @@
+:: hook
+You run the last fifty metres barefoot, with your shoes in your hand and somebody's alarm tag knocking against your back.
+
+The bus station's all diesel and shouting. *Mombasa, Mombasa, MOMBASA!* At the counter there's a queue. At the counter there's one ticket left.
+
+"Nine A, window," says the clerk. "You're lucky. There were two. The gentleman just now took the other one."
+
+"What gentleman?"
+
+He leans out and looks along the platform. It's crowded with hens, mattresses, grandmothers. "Funny," says he. "He'd asked if there was a seat where one *can't* see row nine from. I said there's only the one behind the toilet. He was so *pleased*."
+
+Behind you somebody shouts something about a dress.
+
+? You've got money for the ticket, or for an egg. "Well?" asks the clerk.
+* "The *ticket*. Quickly." [thrill+6]
+    He stamps it. There's an egg lying on the counter next to it, in a paper napkin. It's still hot. "That isn't from *me*," says the clerk.
+* "What did he *look* like?" [leverage+6]
+    The clerk thinks. He goes on thinking. "Wet," says he.
+* "Is it a *quiet* bus?" [reputation+5]
+    The clerk's laughed so much that he had to sit down.
+
+:: echo_baraka {if end=court or end=scales or end=elephants or end=sea}
+~ baraka
+< Good evening. Otieno, the auditor. I've checked the passenger list of that night once more. I can't sleep when something doesn't add up
+* > What doesn't? [thrill+7]
+    < Somebody was lying next to me on the roof as far as Athi River. I'd had my eyes shut. I'd thought it was a suitcase
+* > Were you cold up there? [reputation+6]
+    < That's just it. I had a blanket. I never brought a blanket
+* > Leave it, Baraka. [leverage+7]
+    < I can't. It's got a label in it. "For the gentleman. He's holding on so bravely." And underneath: "She'll be wanting it from kilometre 260 on"
+
+:: echo_kamau {if end=collar or end=badge or end=seat45}
+~ kamau
+< Gitau here. A parcel's come to chambers. It's my shirt. The one with the monkey
+* > The MONKEY sent it back? [thrill+7]
+    < Washed and ironed. There's a note: "I could not catch him until Thursday. The top button is new"
+* > Who's it from? [leverage+7]
+    < Unsigned. Whoever it is has sewn on the button better than I ever could. And he's let it out a bit at the collar
+* > Wear it tomorrow. [reputation+6]
+    < I'm wearing it. {name}, there's something in the breast pocket. A bus ticket. Return
+
+:: echo_njeri {if end=horn or end=elephants or end=scales or end=badge}
+~ njeri
+< Captain. I've had the bus cleaned. Behind the last row they found forty-one sweet papers. All folded. Into little birds
+* > Mama Peris's sweets? [leverage+7]
+    < Hers. He'd never eaten one of them. The sweets are lying next to them in a bag. "Not safe", it says on it
+* > Who sits there? [thrill+7]
+    < Nobody. I've looked in the mirror for six years. But when I brake hard, somebody back there says "I beg your pardon"
+* > Leave the birds there. [reputation+6]
+    < I have. They're all facing row nine. One of them's got its wing over its eyes
+
+:: echo_tito {if end=court or end=collar or end=horn or end=sea or end=seat45}
+~ tito
+< It's Tito! I didn't sell anything! I swear! But somebody's BOUGHT something
+* > What, Tito? [thrill+7]
+    < All the lists. Every one I ever sold. He's bought them back, from everybody. He gave me the pile and a radio
+* > What did he say? [leverage+7]
+    < "A name is not luggage." I didn't understand it. I've been thinking about it the whole day. I'm not even jumping
+* > Have you burned them? [reputation+6]
+    < Yes! All but one. He'd cut something out of that. Row nine, window. There's a neat little hole
