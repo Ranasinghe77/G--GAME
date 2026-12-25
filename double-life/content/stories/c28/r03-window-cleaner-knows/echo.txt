@@ -1,0 +1,60 @@
+:: hook
+You're standing in a fountain. It's champagne, it's up to your knees. Four hundred people in evening dress are holding their glasses and are looking at you.
+
+"I'd only wanted to *look* at it," you say.
+
+That's half past eleven. It's the anniversary ball of the Thalheim Bank. You've got an invitation, it was in the pocket of a coat that wasn't yours, and you'd thought, *why not*.
+
+You climb out. You drip across the marble. The lift doors open for you before you've pressed anything. It's empty in there, there's just a small puddle, and the button for the forty-fourth floor's already lit.
+
+On the mirror somebody's stuck a slip of paper.
+
+*It is quiet up there,* it says. *There is a very large window. I have seen to it that the door is not locked. I do hope that you will like the view.*
+
+? The doors are closing. You smell of grapes and are laughing *already*.
+* Take off the *wet* shoes. *Up*. [thrill+7]
+    It goes so quickly that your ears pop. You're humming something about a *goat*.
+* "And who are *you*?" Into the *mirror*. [leverage+6]
+    It steams up. *Nobody of importance,* it says there. *Mind the* step.
+* *Fold* up the slip. Put it *in*. [reputation+6]
+    There isn't much dry left on you. It goes under the strap. In the morning the ink has printed off on your skin: *do hope*.
+
+:: echo_emre {if end=streaks or end=wind or end=rope}
+~ emre
+< Yildiz. I've got a pane here that I haven't cleaned. It's clean
+* > Which one? [thrill+7]
+    < Forty-four, outside. Every quarter to twelve. There's no rope there. I've looked. It's been done with a pocket handkerchief
+* > Did he write anything? [leverage+7]
+    < In the corner. It's backwards. He's not very good at it. "SHE PREFERS IT WITHOUT STREAKS"
+* > Lend him a squeegee. [reputation+6]
+    < I left one out for him. It was hanging there in the morning, dried and oiled. He'd tied a small sleeve round the handle, so that it isn't cold
+
+:: echo_sibylle {if end=whole or end=board or end=suspect or end=blinds}
+~ sibylle
+< Roth. I've got nine hundred cameras and one umbrella on them. Always from behind
+* > Where is he now? [thrill+7]
+    < In the lift. He goes up and down. He holds the door for people. They say thank you to nobody at all
+* > Turn camera 9 round. [leverage+7]
+    < I've done that. It showed me a sheet of paper. "Dear Mrs Roth, the dolphin is very well drawn." I've been wearing short sleeves since then
+* > Let him ride. [reputation+6]
+    < I've put a stool in there for him. Unofficially. It's not on any list, {name}. I've switched it off
+
+:: echo_greta {if end=wind or end=anon or end=suspect or end=whole}
+~ greta
+< Hahn here. The bridge club's five of us. There have been six cups on the table since April
+* > Who's the sixth? [thrill+7]
+    < We'd thought it was the fuse man. He glues the corners. He's got such patient gloves on
+* > Did he say anything? [leverage+7]
+    < Only once. We were stuck on page 90. "Perhaps the gentleman was sad," he said. And there was the strip, under the biscuit tin
+* > Does he play bridge? [reputation+6]
+    < Terribly. He always lets one win. If one looks at him he puts his cards down and says he's got to see about the weather
+
+:: echo_jonas {if end=streaks or end=rope or end=board or end=anon or end=blinds}
+~ jonas
+< its jonas. weird question. did you send me an umbrella
+* > No. Why? [thrill+7]
+    < came in the post. black. note says "for the next time that it is very loud". i opened it in the office. you cant hear ANYTHING under there
+* > Keep it. [reputation+6]
+    < i sat under it for an hour. i cried a bit. when i came out someone had done my expenses
+* > From when's the postmark? [leverage+7]
+    < the day i lost the 90 mil. three years ago. says "delayed, recipient was laughing"
