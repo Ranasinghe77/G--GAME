@@ -1,0 +1,60 @@
+:: hook
+"It's a very *open* house," says the lady at the agency. She's laughing at something.
+
+It's three weeks ago. You're standing in Tromsø at a counter, you've got wet feet and forty kroner. Fourteen pages are lying in front of you. *Heating included*, it says there, you've read that three times.
+
+"And there's nobody there?" you ask. "No neighbours?"
+
+"Not a soul," says she. "You can do whatever you *like*."
+
+It sounds so lovely that you've got to shut your eyes. There's a man standing at the next counter, he's buying a ticket for a cruise, you can only see his back. "Which side would you like?" the clerk's asking him. "Starboard's got the view." He's bending down to the hole in the glass, one can hardly understand him.
+
+"*Port*?" says the clerk. "But there's nothing *there*."
+
+? "Sign here, dear," says the lady. "On the back of the taxi's fine as well."
+* "Is there anything I ought to *know*?" [leverage+6]
+    "Page eleven's a bit long," says she quickly. At the next counter somebody's dropped all his change.
+* "*Whatever* I like? Even *singing*?" [thrill+6]
+    "They'd love it," says the lady. She bites her lip. "The *walls*, I mean."
+* "Do I get a *key*?" [reputation+5]
+    She looks at you as if you'd asked for a horse. A ticket's lying on the counter beside you. *612*, it says. Someone's written underneath, very small, *I shall be on the other side.*
+
+:: echo_halvor {if end=pilot or end=frost or end=snowman or end=port}
+~ halvor
+< Lund. Went through the narrows with a tanker tonight. Loaded on one side, by mistake. Should've listed by six degrees
+* > And? [thrill+7]
+    < Dead straight. I walked right round her. On port deck there was a puddle with an umbrella in it
+* > Did you say anything to him? [reputation+6]
+    < I said "Good evening". He'd been asleep, I think. The ship jumped
+* > Give him some soup. [leverage+7]
+    < I'd put a mug there. When I came back it had been washed up. There was a fish bone lying next to it, in the shape of a T. And a Y
+
+:: echo_sindre {if end=boring or end=cabin or end=shaken}
+~ sindre
+< Sindre. I've had a letter to the editor. About the third night. Somebody's corrected my text. In pencil, eleven pages
+* > What did he correct? [leverage+7]
+    < "She is hoping that somebody is watching." He's crossed out "watching". He's written "there"
+* > Is he right? [exposure+6]
+    < {name}, I've been sitting in front of that for two hours. It's only the one word. I hate him
+* > Tell him he can write it himself. [thrill+7]
+    < I did. He says he couldn't possibly. He says he hadn't been looking
+
+:: echo_ingrid {if end=maker or end=shaken or end=snowman or end=frost}
+~ ingrid
+< Ingrid. A globe's come back. Somebody's exchanged it. There's something new in it that I didn't make
+* > What? [thrill+7]
+    < A second pair of footprints. In the snow, next to yours. They stop three paces away and turn round
+* > Can one get into those? They're sealed. [leverage+7]
+    < I know. I've looked at it under the lens. Whoever it was wiped his feet first
+* > Send it to me. [reputation+6]
+    < It's on its way. I've packed it in wool. There was a slip in it already: "This side up, please. She gets dizzy"
+
+:: echo_vibeke {if end=cabin or end=boring or end=pilot or end=port}
+~ vibeke
+< Stang, architect. Somebody's commissioned a house from me. I don't understand the drawing
+* > What does it look like? [thrill+7]
+    < There are no windows. Then there's one, it's been added in pencil. "For her, so that she can see out. I should be glad to stand somewhere else"
+* > Will you build it? [leverage+7]
+    < I've already started. It's the first thing I've ever drawn that I'd like to sleep in
+* > How's he paying? [reputation+6]
+    < In advance. In buttons and one ticket for a cruise. Port side
