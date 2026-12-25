@@ -18,7 +18,7 @@ Written by `tools/finish.sh` after every story. A new session can resume from he
 - `content/drafts/c26/r03-double-room-double-rate` is an unfinished draft and is not counted. It fails two checks: too little blackmail (0.9 theme words per 100, needs 1.0) and the chapter "Folio four: fixed assets" is too mild (16 per 1,000, needs 17). Fix those, move the folder to `content/stories/c26/`, then run `tools/finish.sh`.
 - After that: c39 and c40 in round 3 (premises in `content/seeds/r03.md`), then release 0.8.0, code 54, at 120 stories.
 - `release/Folio.apk` is version 0.7.0 with the first 100 stories. Stories 101 to 117 are not in it.
-- GitHub refused every push from this session (HTTP 403), see `BLOCKERS.md`.
+- Everything is on GitHub since 25 December 2026, on `main` and on `claude/youthful-tesla-cse53y`. Earlier pushes were refused (HTTP 403) until the Claude GitHub App was installed on the account that owns the repository.
 
 ## How to resume
 
