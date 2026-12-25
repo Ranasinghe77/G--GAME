@@ -1,0 +1,63 @@
+:: hook
+There's an advertisement in the window of the job centre in Blackpool, between *Donkeys, seasonal* and *Rock, lettering of*.
+
+*THEATRE AT THE END OF THE PIER SEEKS MERMAID. Must be able to sing about shoes. Some draught.*
+
+It's the second of January, there's sleet, you've got nine pounds. You go in.
+
+"There's just one thing," says the woman behind the counter. She's reading from the card. "It says, *Must not mind being looked at.*"
+
+"By how many?" you ask.
+
+"Six hundred. If it's full." She's turning the card over. "It hasn't been full since 2013."
+
+You think of six hundred red seats. You think of one single light. Something's running down your back, it's warm, it's got no business there on a day like this.
+
+"And has anything ever happened there?" you ask. The woman looks out of the window. One can see the pier.
+? There's a man in a *camel* coat on it with a bicycle.
+* "I'll take it." Sign straight away. [thrill+8]
+    There's a thud behind you. It's a gentleman, he's fallen over the Donkeys. "*Would you not rather* think *about it?*" he asks from the *floor*.
+* "What's it pay?" [leverage+7]
+    "It says *a share of the ice cream*," she reads. You know a bad deal when you see one. You like ice cream.
+* Practise. There. In front of the counter. One verse. [reputation+7]
+    There are eleven unemployed people there. They laugh about the shoes. You'll remember that later.
+
+:: echo_declan {if end=brake or end=tide or end=lamps or end=tram}
+~ declan
+< Declan. Sorry to bother you. There was a man fell off the stage door steps today
+* > Was he hurt? [thrill+7]
+    < He asked if anybody'd been looking. I said I had. He was that pleased, {name}, he did it again
+* > Did you catch him? [leverage+7]
+    < Yes. He apologised. I apologised. It took about ten minutes
+* > Put some chalk on the steps. [reputation+6]
+    < I did. He's rubbed it off. He says it's the only place he's any good
+
+:: echo_thelma {if end=drop or end=lamps or end=second or end=tram}
+~ thelma
+< Thelma Ormerod speaking. Is this on? I've had a parcel. It's a hat. It's burnt
+* > Who's it from? [thrill+7]
+    < There's a note. "I am so sorry that it did not work in 1971." I've got it on. It suits me
+* > What did you write back? [leverage+7]
+    < That it HAD. I took my hands down that night because something smelt of smoke, {name}. I'd clean forgotten
+* > Oh, Thelma. [reputation+6]
+    < Don't you "oh Thelma" me. I've got eyelashes on
+
+:: echo_orla {if end=crank or end=tide or end=drop or end=second}
+~ orla
+< Bickerstaff, Licensing. I have a form here that somebody has filled in himself. "Accident, applied for"
+* > For when? [thrill+7]
+    < "Whenever the lady next needs one." I've no box for it
+* > Draw one. [leverage+7]
+    < I have. It's got rounded corners. I stamped it at once and then the stamp fell on my foot, {name}. He was so impressed
+* > What are you wearing? [reputation+6]
+    < That is not a matter for the council. (The Thursday. With nothing under the jacket.)
+
+:: echo_hask {if end=crank or end=brake or end=twenty or end=drop}
+~ hask
+< MR HASK HERE. I MEAN: Hask here. I'm learning to do it in small letters
+* > What do you want? [thrill+7]
+    < Nothing. That's what's so strange. I slipped on the promenade and a gentleman threw himself down next to me. We lay there, {name}
+* > Did you take a picture? [leverage+7]
+    < I haven't got a camera any more. I looked at him. He'd got quite a nice face. It was going "o"
+* > And you? [reputation+6]
+    < He said mine did, too. He said it wasn't bad at all. He gave me his handkerchief, it was wet

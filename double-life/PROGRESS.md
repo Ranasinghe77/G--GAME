@@ -2,9 +2,9 @@
 
 Written by `tools/finish.sh` after every story. A new session can resume from here.
 
-- Finished stories: **107** (goal 1,000, then 2,000)
-- Words in finished stories: **1,826,301** (counted by `tools/validate.ts`, player-visible text only)
-- Shortest story: 12,098 words. Longest: 26,200 words.
+- Finished stories: **108** (goal 1,000, then 2,000)
+- Words in finished stories: **1,853,021** (counted by `tools/validate.ts`, player-visible text only)
+- Shortest story: 12,098 words. Longest: 26,720 words.
 
 ## Newest instructions of the player (24 December)
 
@@ -31,7 +31,7 @@ Written by `tools/finish.sh` after every story. A new session can resume from he
 | 7 | Midnight swims | exhibitionism | 3 | 58,674 | 01 02 03 |
 | 8 | Modelling for an artist | exhibitionism | 3 | 52,483 | 01 02 03 |
 | 9 | Private photo shoots | exhibitionism | 3 | 59,208 | 01 02 03 |
-| 10 | Burlesque nights | exhibitionism | 2 | 35,019 | 01 02 |
+| 10 | Burlesque nights | exhibitionism | 3 | 61,739 | 01 02 03 |
 | 11 | Masked balls | exhibitionism | 2 | 32,930 | 01 02 |
 | 12 | A secret online persona | exhibitionism | 2 | 32,183 | 01 02 |
 | 13 | A private show for one | exhibitionism | 2 | 37,749 | 01 02 |
