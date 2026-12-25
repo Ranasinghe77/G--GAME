@@ -1,0 +1,56 @@
+:: hook
+"It isn't a *real* contract," says the man on the quay. He's got a briefcase that weighs nothing. "It's more of an understanding."
+
+It's two weeks ago. Your bag's standing between your feet. There's an envelope on it, with one single photocopied line, blue ink, your slant. You'd read it on the plane until you'd felt sick.
+
+"Thirteen nights," says he. "It's a respectable house. You'll be looked at a great deal. You like that, I understand. (He's sweating.) I haven't read it! I was only *told*."
+
+The ferry's hooting. People are pushing past you. Somebody's bumped into the notary, so gently that he's hardly noticed it, and his pen's fallen in the harbour.
+
+? "Dear me," says Saviour Borg and looks after it. "Now you can't *sign*."
+* "I've got one of my own. It's *blue*." [thrill+6]
+    You sign on his back. It's a pity about the other one. There are rings on the water, and something like a sigh.
+* "Who was *that*, just now?" [leverage+6]
+    "Who?" asks the notary. There's a wet glove lying on the bollard, it's laid flat, it looks like someone who'd wanted to raise his *hand*.
+* "And if I say *no*?" [reputation+5]
+    "Then he'll read it out on Sunday," says he unhappily. Behind you somebody's coughed. It'd almost sounded like a *word*.
+
+:: echo_doris {if end=house or end=curtain or end=clock or end=fourteenth}
+~ doris
+< Doris here. I've been going through my notebooks. All 30 years. There's a man who sat in the 4th row every night and I never wrote down what he looks like
+* > What DID you write? [leverage+7]
+    < "Chair empty. Hat on it." 13 times, {name}. And then once: "Chair empty. Hat turned away, she's changing"
+* > Perhaps the chair was just empty. [reputation+6]
+    < That's what I thought. But it was always folded up afterwards. Nobody here folds up his chair
+* > Did he ever win? [thrill+7]
+    < Twice. I found the cards. He'd put a bean on the winning number and hadn't said anything. "Did not like to shout"
+
+:: echo_etienne {if end=fourteenth or end=house or end=gozo or end=ash or end=number}
+~ etienne
+< Etienne. There's a third clock on the church. A small one. It wasn't there yesterday
+* > What time does it say? [thrill+7]
+    < None. It's got no hands. There's a card on it: "For Miss {name}. Please take as long as you like"
+* > Did you oil it? [reputation+6]
+    < Obviously I oiled it. Somebody'd already oiled it. It was a very good job. I'm quite annoyed
+* > Take it down, people will talk. [leverage+7]
+    < I had the ladder up. The whole street came out and shouted at me. In my underpants, it was six o'clock
+
+:: echo_ramona {if end=ash or end=gozo or end=guest or end=curtain}
+~ ramona
+< Ramona. Someone's paid off the bar. All of it. In lire. They went out of circulation in 2008
+* > Who pays in LIRE? [leverage+7]
+    < Somebody who's been saving for a long time. There's a note with it. "For the umbrella. I ought to have been the one to hold it"
+* > Are they still worth anything? [reputation+6]
+    < The man at the bank laughed. Then he read the note and went to fetch his own wallet
+* > What did he drink? [thrill+7]
+    < Water. He'd left a tip that was bigger than the glass. And he'd wiped the ring off the table. With his sleeve, it's still wet
+
+:: echo_saviour {if end=number or end=clock or end=guest or end=house}
+~ saviour
+< Borg, notary. My briefcase is suddenly heavy. I'm afraid to open it
+* > Open it. [thrill+7]
+    < It's a will. A real one. Somebody leaves you "everything I have". There's a list. It's one line long
+* > What's on the list? [leverage+7]
+    < "1 (one) chair, folding. Good view. I shall not be needing it if she would rather I did not look"
+* > Is it signed? [reputation+6]
+    < In pencil. With a question mark. I've certified it. It's the first true thing I've ever carried
