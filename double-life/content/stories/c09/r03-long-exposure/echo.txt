@@ -1,0 +1,68 @@
+:: hook
+Three weeks earlier. It's a studio in a side lane, there's a wardrobe standing in it. There's a man sitting on the floor in front of the wardrobe, he's looking into it as one looks into a well.
+
+"I'm looking for somebody who can hold still," says Idriss Lahlou.
+
+"How long for?"
+
+He thinks about it. Outside a tram's going by, and another. "How long have you got?" he asks.
+
+You've never been able to hold still. You talk with your hands. You jiggle your foot. Somebody once told you that you can't even sleep in one place.
+
+"And what do I wear for it?" you ask.
+
+"The thing is," says he slowly. "Cloth moves. There's always a bit of wind."
+
+It takes a moment till you've understood it.
+
+"In the studio?" you ask.
+
+"No," says *he*.
+
+? He's looking past you out of the window. There's a fountain out there. It's Saturday, there are about *nine hundred* people round it.
+* "What'll they all think?" [reputation+6]
+    "They won't be on it," says he. As if that'd be an *answer*. It's the best one that you've ever been given.
+* Try it out. Now. Stand still for one minute. [leverage+6]
+    You last nineteen seconds. There's a draught, there's somebody at the window, a hat. "Pardon," he says and shuts it from the *outside*.
+* "When?" You've got a warm neck already. [thrill+8]
+    "Tuesday," says Idriss. Somebody outside's asking somebody where one can get a large quantity of bread.
+
+:: echo_idriss {if end=shutter or end=light or end=walking or end=still}
+~ idriss
+< Idriss. Somebody has ordered a portrait. He was very embarrassed. He'd like not to be on it
+* > How does one photograph that? [thrill+7]
+    < He asked how long he'd have to move for. I said eight hours. He's walking up and down in there. He says "do carry on"
+* > What does he want it for? [leverage+7]
+    < "For a lady's hall," he said. "One would not wish to take up any space." I'm making it large, {name}. It'll be the emptiest thing I've ever done
+* > Did he pay? [reputation+6]
+    < With a roll. It was still warm
+
+:: echo_nabil {if end=contempt or end=light or end=walking or end=pigeon}
+~ nabil
+< Filali, letters. A client dictated one to me today. It took him two hours. It has got one sentence
+* > What does it say? [thrill+7]
+    < "Please do not get up." I asked whether it was for you. He said that one couldn't possibly send it
+* > Did you look at him properly? [leverage+7]
+    < Of course. For a long time. I do that now. He went pink from the ears down, {name}. I believe that nobody had ever done it before. He thanked me
+* > What did you do with the letter? [reputation+6]
+    < He asked me to file it. I have put it under "17:00"
+
+:: echo_zineb {if end=evidence or end=tuesday or end=contempt or end=still}
+~ zineb
+< Tazi. They let us write on Sundays. A stranger has sent me a parcel. Two hundred and four pieces of sea glass, sorted by colour
+* > How lovely. Any letter with it? [thrill+7]
+    < "I believe that these are yours." He'd found them on the beach. ALL OF THEM. One after the other. He really thinks I'd lost them
+* > What are you going to make of it? [leverage+7]
+    < Something for a woman who's got nothing on, {name}. He's asked for something with sleeves
+* > Did you write back? [reputation+6]
+    < I sent him my red shoes. For the wet. He's returned one. "In case you would like to hop"
+
+:: echo_hamid {if end=tuesday or end=shutter or end=evidence or end=pigeon}
+~ hamid
+< Ouazzani, table four. There's a gentleman who orders two coffees every day and only drinks the one
+* > And the second? [thrill+7]
+    < It's for whoever's serving. He says they look as if they'd been standing for a long time
+* > Is he on the square every day? [leverage+7]
+    < By the lamp post. With a bag. The pigeons are so fat now that they walk, {name}
+* > Sit down with him, Hamid. [reputation+6]
+    < I have. We don't talk. We both look at the straw. It's the best table in the house
