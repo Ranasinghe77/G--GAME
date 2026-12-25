@@ -1,0 +1,62 @@
+:: hook
+It's too hot to sleep. It's too hot to lie down. You're standing in front of the open refrigerator in your black dress, the one without a back, and hold your bare arms in.
+
+In the house opposite somebody else is standing in front of a refrigerator. You put your hand to your neck. He puts his hand to his neck. It's a coincidence, that's how people are, in January.
+
+You think of that dinner sometimes. The ninth of March. Eleven seconds, and a whole government. You've never told a soul. You've read all about it, you've got the cuttings, they're under the cutlery.
+
+*WHOSE HANDS?* it'd said in one of them.
+
+You look at yours. They're quite ordinary.
+
+There's a sound from the stairwell. Someone's been going past your door, very quietly. When you open it, there's a glass of iced water standing on the mat, on a folded napkin.
+
+*You had begun to pour one,* it says on it, in pencil, *and then the telephone rang.*
+
+? That'd been *yesterday*. You look up the stairs, you look down the *stairs*.
+* *Drink* it. All in *one* go. [thrill+7]
+    Somewhere two floors down somebody breathes out, as if *he'd* been *thirsty*.
+* *Fold* the napkin *small*. *Keep* it. [leverage+6]
+    You put it under the cutlery, with the others. It taps against something, *twice*.
+* "*Good* *night*?" Down into the *dark*. [reputation+6]
+    It takes a while. "*Good,*" says the stairwell. And after half a beat, "*Night.*"
+
+:: echo_benicio {if end=copyme or end=solo or end=late or end=again}
+~ benicio
+< Paz. I need your eyes. I've got a pupil here that I can't read
+* > You can read everybody. [thrill+7]
+    < Not this one. He's booked a lesson. He's standing in the corner with his face to the wall and says he'd like to learn how one says hello
+* > Then show him. [reputation+6]
+    < I did. He does it perfectly. The hand, the smile, everything. But only with his back to one. I said, now turn round. He said, "That is the advanced course"
+* > What does his body say? [leverage+7]
+    < That's just it, {name}. Every movement he's got belongs to somebody else and was left lying about. There's one of yours. It's a wave. From a bus
+
+:: echo_evaristo {if end=witnesses or end=late or end=eightyfirst}
+~ evaristo
+< Señorita, Luna here. Forgive the hour. Something's happened that's never happened to me in forty-six years
+* > What? [thrill+7]
+    < Somebody was earlier than me. I was going to open the door for a lady. It was already open. There was a wet umbrella holding it
+* > Did you see him? [leverage+7]
+    < I turned round quickly, to catch him. He'd turned round quickly before that. We stood back to back, señorita. For quite some time. Very comfortable
+* > What did you do? [reputation+6]
+    < I said, "After you." He said, "After you." We're still standing there, more or less. Mirta's bringing us chairs
+
+:: echo_mirta {if end=voice or end=witnesses or end=walkout or end=solo}
+~ mirta
+< Lobo. I've got a complaint. About the game last night
+* > Who's complaining? [thrill+7]
+    < The one who was the Voice. She says there was a hole in the echo. 79 all night, and I'd counted 80
+* > Who was missing? [leverage+7]
+    < One by the window. He'd stopped when she started to cry. He didn't do it. He put his hands over his ears and turned round and counted the bottles, so as not to
+* > That's against the rules. [reputation+6]
+    < I know. I've sent him the bill. He's paid with a note: "I would rather owe it." I've hung it over the till, {name}. Next to rule five
+
+:: echo_irupe {if end=voice or end=copyme or end=walkout or end=eightyfirst or end=again}
+~ irupe
+< its irupe. do you know that feeling when your shadow does something you didnt do
+* > No? [thrill+7]
+    < i was dancing on the roof. alone. i nearly fell. i put my arm out. and the shadow had ALREADY put its arm out
+* > There was somebody behind you. [leverage+7]
+    < with a parasol. facing the chimney. he said "excuse me, that was a precaution." then he said the third step was very fine and hed only heard it
+* > What did you say? [reputation+6]
+    < i taught it to him. the third step. he does it like a wardrobe. he was so happy {name} he did it all the way down the fire ESCAPE
