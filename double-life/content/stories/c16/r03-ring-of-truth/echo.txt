@@ -1,0 +1,60 @@
+:: hook
+The bus stops in the rain, and the driver says, "Carrow. Are you getting off this time?"
+
+You've been here before. In May, in June. You'd got as far as the stop with the bent sign, had looked out, and had stayed in your seat. You've got a beer mat in your bag, an empty one, from the Anchor Bar. You've got a newspaper cutting that you know by heart.
+
+*One star. I have seen washing with more courage.*
+
+You didn't write that. You're almost sure.
+
+On the seat next to you there's an umbrella. It hadn't been there when you'd got on. It's black, it's dripping, it's rolled up very neatly. There's a label on the handle, as if for a parcel.
+
+*It is going to rain until Sunday,* it says. *I should be glad if you would take this. I have another. (This is not true.)*
+
+? The doors hiss. Out there somebody's beating a *drum*.
+* *Get* out. *Leave* the umbrella. [thrill+7]
+    He'll need it more than you. You're wet to the skin after four steps, and *grin*.
+* Read the *label* again. Both *sides*. [leverage+6]
+    *There are eight metres,* it says on the back. *I have measured them. One can always go* out *by the lane.* You've no idea what that's supposed to *mean*.
+* "To *whom* does this *belong*?" [reputation+6]
+    The driver looks in his mirror. "The gentleman got off at the last stop," says he. "He said that he'd rather *walk*."
+
+:: echo_cillian {if end=slack or end=ferry or end=gap}
+~ cillian
+< daly. somebodys been at my knots
+* > Loosened them? [thrill+7]
+    < tightened. every one. half a turn. its better than mine. there was a glove under the last one so the rope wouldnt chafe
+* > Leave a lamp out for him. [reputation+6]
+    < did that. in the morning it was full of oil and there was a note. "i did not go up. i only stood at the bottom with my arms out. it seemed the least one could do"
+* > Since when has he been doing it? [leverage+7]
+    < asked him that. on a bit of chalk. he wrote LAST SUMMER. he wrote I WAS TOO FAR TO THE LEFT. hes sorry about the wrist {name}
+
+:: echo_moira {if end=correction or end=nettle or end=fourstars}
+~ moira
+< Quirke. I've had a letter to the editor. It's thirty-one years old. It was behind the fryer
+* > What's in it? [thrill+7]
+    < "Dear Madam, I liked your first issue very much. There was a sentence about a gull. Please do not take it out next time." I'd taken it OUT
+* > Is there a name on it? [leverage+7]
+    < Just a wet spot. I've found the others. One for each year. They're all about what's been cut. He's got the whole lot, {name}. He must be fishing it out of the bin
+* > Print them. [reputation+6]
+    < I'm setting it now. It's a full page. There isn't one point on the end anywhere. I've cried into the K's
+
+:: echo_fergus {if end=ringmaster or end=barefoot or end=ferry}
+~ fergus
+< Rea here. Would you ever do me a favour and look in the hat
+* > It's empty. You said so yourself. [thrill+7]
+    < Under the label. I felt it when I was drying it. There's a bit of paper sewn in. Not my stitching. I can't sew
+* > What does it say? [leverage+7]
+    < "He does not know anything. Please be kind to him. He was a very good bank clerk." That's been in there four summers. Right on top of my head
+* > And were you? [reputation+6]
+    < I was. I never once got it wrong by a penny. Nobody'd ever said. I've gone back, love. There's an umbrella in the stand here every wet Monday, and nobody at the counter
+
+:: echo_pip {if end=correction or end=slack or end=barefoot or end=gap or end=nettle or end=ringmaster}
+~ pip
+< pip here. question. can you tell who somebody is if youve only ever seen his shoes. upside down
+* > What sort of shoes? [thrill+7]
+    < black. wet. resoled about ten times. always at the back. always pointing AWAY from the stage. everyone elses point at me
+* > Then he's watching the audience? [leverage+7]
+    < no. i looked. hes got his eyes shut. he claps when my joints click. i think hes listening if it HURTS
+* > Tell him it doesn't. [reputation+6]
+    < i did a whole show to the shoes. said it into the floor. they stood there. then they turned round. only a bit. like a clock. ive never had a better review
