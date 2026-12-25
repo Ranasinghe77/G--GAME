@@ -1,0 +1,62 @@
+:: hook
+You're running across the bridge at four in the morning with one shoe on. *Clack*, pad, *clack*, pad. The new year is two hours old, you've got salt in your hair and a hiccup.
+
+Behind you there's a place in the lagoon where there used to be a yacht.
+
+You stop in the middle. You look back. You've never felt so well, and there's nobody you can tell.
+
+Down there on the water there's something small and round and black. It's an umbrella. It's open, it's floating upside down like a saucer, and it's got a teacup in it.
+
+You blink. A hand comes up from below, takes the cup, tips it out very carefully over the side, and takes it down again.
+
+It comes up once more. It's full. It tips it out.
+
+You really must stop drinking champagne.
+
+? "*Happy New Year!*" you shout from the bridge.
+* *Wave*. With the *shoe*. [thrill+6]
+    The hand stops. It hesitates. It waves back, with the cup.
+* "Can I *help*?" [reputation+6]
+    There are bubbles. They come up in a very orderly row. It looks like *not at all*.
+* Go *home*. Tell *nobody*. [leverage+5]
+    You sleep until noon. When you wake up there's a sound in your ears, quite regular. *Glup. Glup.* Like somebody who's still *counting*.
+
+:: echo_emeka {if end=leading or end=shoe or end=sink}
+~ emeka
+< Nwosu. I've been going through the file. Somebody's added a page. It isn't in capitals
+* > What does it say? [thrill+7]
+    < "Exhibit N. One teacup. Handle broken on the 40,000th. Repaired." It's signed with a drop of water
+* > Is it evidence? [leverage+7]
+    < I've asked myself that for three hours. I think that it's an apology for being late
+* > File it under B. For bailing. [reputation+6]
+    < I had. This morning it was under your name. With a paper clip in the shape of a comma
+
+:: echo_femi {if end=contempt or end=season or end=canoe}
+~ femi
+< It's Femi! Last night there was somebody in the cage after the show. I'd switched the lights off already
+* > Who? [thrill+7]
+    < I only heard him. He said "I did it." Then he waited. Then he said "Alone." Then he went, so quietly
+* > What did he do? [leverage+7]
+    < He never said. But this morning the leak in the roof's gone. The one from 1961
+* > Did you clap? [reputation+6]
+    < I didn't dare to. I coughed. There was a very small "Thank you" from the fire door
+
+:: echo_ngozi {if end=deadwoman or end=sink or end=canoe or end=shoe or end=thirteen}
+~ ngozi
+< Nwosu, books. I've got to ask you something. When I came out through that hole in the boat somebody gave me a push
+* > It was dark. A fish? [thrill+7]
+    < Fish don't say "Excuse me"
+* > What else did he say? [leverage+7]
+    < "Mind your head. She is about to hit the high note." I'd forgotten it till today, {name}
+* > He's all right. I think. [reputation+6]
+    < I put a bag of chips on the jetty for him. They'd been sorted this morning. Three on the left, one on the right. And one crumb with a note: "I did not know the answer to this"
+
+:: echo_balogun {if end=contempt or end=season or end=leading or end=deadwoman or end=thirteen}
+~ balogun
+< My dear lady, Balogun. A bouquet has been left at the stage door. For the thirteenth chair
+* > Who sends flowers to a CHAIR? [thrill+7]
+    < There's a card. "It was very patient with me. I am afraid that I dripped"
+* > And for you? [reputation+6]
+    < A criticism. Eleven pages. He's noticed that I beat time with the wrong hand in season four. No one has EVER noticed that
+* > What does he say about me? [leverage+7]
+    < Only one line. "I closed my eyes during the knees." I've got to sit down
