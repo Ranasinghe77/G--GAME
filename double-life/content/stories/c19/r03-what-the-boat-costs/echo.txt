@@ -1,0 +1,62 @@
+:: hook
+There's a wreck lying at the quay in Bergen, third berth from the fish market. Two men are betting on it, and one woman's eating prawns out of a paper bag.
+
+"She's not moved for eleven years," says one of the men. "He turns that crank every spring. It's a sort of illness."
+
+The skipper's got oil up to his elbows. He's looking at you over the engine hatch, and only one half of his mouth's laughing. "And you?" he asks. "What d'you say?"
+
+"Not before midnight," you say. "Not before Christmas."
+
+"What d'you bet?"
+
+There was once a figurehead at the front there. There's still the nail. There's still a photograph in the wheelhouse window: a woman in a sheet, chin up, wet through, one shoulder bare.
+
+It's ten o'clock. It's as light as noon. You've got prawn on your chin, two hundred people round you, and a truly excellent idea.
+
+? Next to the bollard somebody in a wet coat is standing with his back to you, looking at a bus timetable.
+* "HER. I bet you her." Point at the photograph. [thrill+8]
+    It's gone quiet along the whole quay. Somebody's whistled.
+* Try the nail first. Lean back against it. [exposure+7]
+    It fits, between the shoulders. That ought to have made you think.
+* "Where's that bus going?" [reputation+6]
+    "Ahead," says the coat, very politely.
+
+:: echo_magnus {if end=notwood or end=remorse or end=underway or end=goodwood}
+~ magnus
+< Magnus here. We came in last night in a fog you could lean on. I threw the line at where I thought the quay was
+* > And? [thrill+7]
+    < And somebody'd got it. I heard him say "thank you". HE said it to ME
+* > Did you see him? [leverage+7]
+    < Two shoes. Next to them there was a second pair, much smaller, in chalk, on the stones. Bare feet. It said "reserved"
+* > Ask him in for tea. [reputation+6]
+    < I put the kettle on. It was ready when he'd left, {name}. The cup was washed up, and he'd taken the wobble out of the lid. Leif's furious
+
+:: echo_solveig {if end=page214 or end=steamer or end=line}
+~ solveig
+< Tangen. I've been through the column "line taken by". It's been filled in since 1911
+* > By the same person? [thrill+7]
+    < By the same PENCIL. I've had it looked at. It's a very hard one. They haven't made it since the war
+* > What does it say there, as a name? [leverage+7]
+    < It doesn't say a name. It says "with pleasure". Eleven thousand four hundred times
+* > Stamp it. [reputation+6]
+    < I have. It takes up a whole evening. This morning there was a new ink pad on my desk, {name}. It was damp from underneath. It's rain
+
+:: echo_gudrun {if end=eighteen or end=goodwood or end=remorse or end=page214}
+~ gudrun
+< Gudrun. Got a berth in Hammerfest. There's a fellow on the quay who won't look at the figurehead
+* > Which way does he look? [thrill+7]
+    < Out to sea. I said, she's behind you, man. He said, "I know. I am keeping an eye on where she would like to go"
+* > Is he wearing gloves? [leverage+7]
+    < Grey. With darns. I know my darning, {name}, that's sailmaker's stitch. Somebody's shown him who'd only just learnt it herself
+* > Give him some tobacco. [reputation+6]
+    < He doesn't smoke. He took a match. He said, "One never knows who may be coming in late"
+
+:: echo_bjarne {if end=notwood or end=eighteen or end=underway or end=steamer or end=line}
+~ bjarne
+< Leif Hauge, cell nine. We've got a band. Three men and a bucket. We've got an audience of one
+* > Who? [thrill+7]
+    < He stands outside the wall, under an umbrella. You can only hear the drops on it. He comes in on the third beat. LATE. Exactly right
+* > Is it raining, over there? [leverage+7]
+    < That's what I asked the guard. He says it hasn't rained for a week
+* > Leave him half a second. [reputation+6]
+    < I did, {name}. I held it as long as I could. And in the middle of it, quite quietly, somebody said "after you"
