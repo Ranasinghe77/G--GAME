@@ -1,0 +1,57 @@
+:: hook
+There's a hot spring on the Faroe Islands that's in no guidebook. A woman in the shop has told you about it. "Tuesdays," she said. "There's nobody there on Tuesdays."
+
+It's as big as a bed. There's steam standing over it. All round there's grass, there's a sky like a wet slate, there's one sheep.
+
+You've put your things on a stone. You're lying in there up to your chin and are singing.
+
+A small speaker's hanging on the fence, somebody's forgotten it there. *Good evening, dear islands*, it says. It's a wonderful voice. *Tomorrow will be bright, with a chance of being* seen.
+
+Had he said that? You've sat up. You're bare to the waist, there's a wind on your wet shoulders. The sheep's stopped chewing. It's rather a *white* one.
+? And there's something humming, behind the bend. It sounds like a coach.
+* Go on singing. Louder. Arms up. [thrill+8]
+    It's got forty-four windows. They all say *good morning*.
+* Look the sheep in the eye. "Do I know you?" [leverage+7]
+    It's bleated. It was a beautiful bleat. It smelt of cedar.
+* Under water, right up to your nose. [reputation+7]
+    There's a small bit of fog that's come running. It's a bit late.
+
+:: echo_hogni {if end=visibility or end=outlook or end=wind or end=fog}
+~ hogni
+< Hogni. It blew tonight. No fog. I wrote down the reason
+* > What reason? [thrill+7]
+    < Somebody'd asked it to. Very politely. He wanted you to know that it's quiet here
+* > Did you see him? [leverage+7]
+    < Saw a hat. Then an umbrella. Then nothing, in a hat, {name}
+* > How are you, Hogni? [reputation+6]
+    < Good. (That took me an hour. There's been a cup too many on the hook since Tuesday. It's always wet.)
+
+:: echo_marjun {if end=forty or end=wind or end=gale or end=low}
+~ marjun
+< Marjun here. We counted the sheep again. Forty-one. I looked under the last one
+* > Who was it? [thrill+7]
+    < There was nobody in it, my dear. Just a fleece, propped up on an umbrella. It was keeping the dew off somebody's place
+* > Whose place? [leverage+7]
+    < Yours, {name}. The grass is still flat there. He's combing it
+* > Let him stay. [reputation+6]
+    < I've put him on the list. Under occupation he's written "weather, light"
+
+:: echo_olavur {if end=position or end=gale or end=visibility or end=low}
+~ olavur
+< Olavur, 61 north. There's somebody else on the wavelength. He never says anything. He only turns the page when you turn the page
+* > How do you know it's a page? [thrill+7]
+    < It's wet, {name}. It sticks. Then he says "I beg your pardon" to the page
+* > Give him his own frequency. [leverage+7]
+    < I offered. He said that he wouldn't know what to put on it
+* > Wish him a good night. [reputation+6]
+    < He said "over". Then, a good while later: "and out. If that's all right"
+
+:: echo_heini {if end=outlook or end=forty or end=position or end=fog}
+~ heini
+< Heini Patursson. I got the weather wrong again tonight. I'd said rain. There was one place where it didn't. Two metres wide
+* > Where? [thrill+7]
+    < Above your balcony, I'm told. I've had it checked. There's a form for it
+* > What reason did he give? [leverage+7]
+    < "She's hung out her washing, {name} forgets." It's been approved until October
+* > Then forecast it. [reputation+6]
+    < I've put it in: "Dry, in one place." The horn didn't object
