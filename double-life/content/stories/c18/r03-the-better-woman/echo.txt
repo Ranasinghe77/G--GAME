@@ -1,0 +1,62 @@
+:: hook
+It's six in the evening. You're standing in front of the refrigerator in a white jacket and eating cold rice out of a saucepan.
+
+There's a drawing on the door. Somebody's cut it out of the newspaper and has pushed it through your letter box. It's you. There are arrows. *NORTH. COAST. INTERIOR. DEEP SOUTH.*
+
+You look down at yourself. You've never thought of your left knee as a *region*.
+
+In an hour and a half you're on. You do up the top button, you undo it. You do it up. You practise a sentence about frost.
+
+The telephone's humming. *They've put out chairs!!* writes Pieter.
+
+There's a letter on the mat, too, it's got a stamp on it. The ink's run.
+
+*Dear Madam,* it says. *You said yesterday that it would be fine today. I have been out since eight. It is. I just wanted somebody to have told* you.
+
+? You go to the window. Down in the street there's a man with his back to you, in the bright sun, with an umbrella. It's shut.
+* Wave. [thrill+7]
+    He doesn't turn round. But he lifts his hat. To the sun.
+* "It might turn, later!" [leverage+6]
+    He opens it at once.
+* Pin the letter up. Over the drawing. [reputation+6]
+    It covers you nearly completely. There's only a bit of *coast* left over.
+
+:: echo_themba {if end=coat or end=offair or end=drizzle}
+~ themba
+< 1019, light southerly. Hello. There's somebody up here
+* > Who? [thrill+7]
+    < He's standing next to the mast with his back to the hut. He asked whether he might hold the string of the balloon for a while. He's got gloves on. It's 24 degrees
+* > What does he want? [leverage+7]
+    < He asked where the weather's MADE. I said, it isn't made. He was very moved
+* > Give him cocoa. [reputation+6]
+    < I did. He asked if that was the cup of the lady with the drizzle. I said yes. He's drinking out of the other side, {name}. He's got it round the wrong way so as not to be a nuisance
+
+:: echo_zanele {if end=better or end=repeat or end=lowpressure}
+~ zanele
+< My sweet. There's something lying on my doorstep. It's a crate with geraniums in it. Four
+* > Is there a card? [thrill+7]
+    < "Dear Madam, I am going away for a few days. You mentioned that there would be no frost." I never said that. It was in 2011
+* > Water them. [reputation+6]
+    < I'm standing here in my slip with a can, my sweet. I've got ANKLES. They've put out a flower. It's green
+* > Did you see him? [leverage+7]
+    < Only his umbrella, going round the corner. I called out, it's going to rain on Thursday! And do you know, he stopped. He said, "Thank you. I had been wondering." I haven't had such a nice audience in sixteen years, {name}
+
+:: echo_pieter {if end=lowpressure or end=sevenday or end=swept}
+~ pieter
+< My angel, a strange thing!! We're looking at the ratings!!
+* > How are they? [thrill+7]
+    < Eleven million!! But there's a second column. "Sets switched on with the picture covered." There's ONE. For sixteen years!!
+* > Where is it? [leverage+7]
+    < We've got the address! It's a shop window! He's hung his coat over it from the outside. The shopkeeper says he comes every evening and stands there with his ear against it
+* > And what's he waiting for? [reputation+6]
+    < We asked him!! He said, "For the bit at the end, where she says good night. I always say it back." Christa's gone and lain down, {name}
+
+:: echo_nandi {if end=offair or end=swept or end=better or end=coat or end=repeat}
+~ nandi
+< It's Nandi. Somebody's handed in a cardigan. Grey. Leather elbows
+* > Mine? It blew away! [thrill+7]
+    < That's what I thought. It's been washed. It's been darned at the left cuff. Love, I've been sewing for forty years, I've never seen a darn like that. It's as if he'd been apologising to the wool
+* > Did he leave a name? [leverage+7]
+    < "For the lady who was cold at 19:31 on eleven consecutive Thursdays." He'd kept a LIST
+* > Keep it for me. [reputation+6]
+    < It's on your hook. There's something in the pocket, {name}. It's a barometer, a tiny one. It's stuck on FAIR. I tapped it. It won't move
