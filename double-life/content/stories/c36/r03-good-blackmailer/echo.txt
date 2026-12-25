@@ -1,0 +1,58 @@
+:: hook
+In the bathroom of room 1404 there's a notice. *IN THE EVENT OF HEAT*, it says in four languages, *PLEASE REMAIN CALM.*
+
+It's three in the morning. It's forty degrees. You've been remaining calm since eleven.
+
+You're lying on the tiles because the bed's too hot. You've got a shirt on, that's all, it's too much. The tap says *kkhhh*. Nothing comes out.
+
+And then you hear it, very far down, through fourteen floors of concrete: a babbling.
+
+There's a fountain in this hotel. You'd seen it on arrival. It's as big as a small lake, with a golden ring. It must be completely empty down there. Nobody could possibly be *up*.
+
+? You open the door by a crack. The corridor's red and silent. A very old lady in slippers is asleep behind a samovar. Is she asleep?
+* Take the stairs. Barefoot. Fourteen floors. "Only my feet," you say to yourself. [thrill+8]
+    You're humming. You don't notice that. Somewhere there's a smell of wet wool.
+* Take the lift. Look in the mirror on the way. [leverage+7]
+    There's a roster stuck up in there. It's got two columns, and a *gap*. You read it because there's nothing else to read.
+* Knock on the samovar. "May one go down there?" [reputation+7]
+    "It isn't forbidden," says she without opening her eyes. "Nobody's ever asked. Mind your feet."
+
+:: echo_timur {if end=same or end=eight or end=metro or end=fourth}
+~ timur
+< GOOD MORNING. Sorry. Good morning, {name}. Saidov. There was a gentleman here who asked for Form 12
+* > You've still got some? [thrill+7]
+    < One. He filled it in under "Nature of the shame" and wrote: none, thank God, but may I sit here for a bit?
+* > And did you let him? [leverage+7]
+    < I looked it up. It isn't forbidden. I gave him half the flatbread. He's folded the form into a boat for me
+* > How's your chin? [reputation+6]
+    < Cold. She kisses it on the way past
+
+:: echo_malika {if end=same or end=eight or end=order or end=elbows}
+~ malika
+< it's me. there's somebody sitting in our kitchen. he says he's come about the biscuits
+* > What about them? [thrill+7]
+    < he'd counted. it was always seven. he'd wondered who the seventh was for. I said, for whoever's up. he went red as a beetroot, {name}
+* > Did he have it? [leverage+7]
+    < he's had it wrapped. he says he knows somebody. I should look in your letter box if I were you
+* > Say hello to him. [reputation+6]
+    < I did. he said no. then he said yes. he's practising
+
+:: echo_anvar {if end=lens or end=melons or end=metro or end=elbows}
+~ anvar
+< It's Anvar. I've been enlarging the wedding from June. There's somebody at the back holding an umbrella over the cake
+* > Is it raining? [thrill+7]
+    < No. It's indoors. He's looking at the camera and pointing at something. I made it larger. He's pointing at you, {name}. You were laughing
+* > Send it to me. [leverage+7]
+    < I've handed it in. You know where
+* > And where were YOU? [reputation+6]
+    < In the picture. On the left. I've got one eye shut
+
+:: echo_zarina {if end=order or end=fourth or end=lens or end=melons}
+~ zarina
+< Karimova. Somebody's put a card in the drawer that I didn't write. It's under "Kindness". I haven't got a "Kindness"
+* > What's on it? [thrill+7]
+    < A wet ring. As if somebody'd put a cup down. And "returned two spoons, with apologies"
+* > Then make one. [leverage+7]
+    < I've had to. There were eleven by evening. It's going to need a bigger drawer, {name}
+* > How are your feet? [reputation+6]
+    < In the fountain. Don't tell anybody. Oh, tell them
