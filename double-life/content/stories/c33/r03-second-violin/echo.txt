@@ -1,0 +1,62 @@
+:: hook
+It's three weeks ago. It's the number four tram, seat eleven.
+
+It's ten to midnight. You've played well. You've got the window open and your shoes off. There's a warm wind coming in, it smells of lime trees, and next to you, on the empty seat, there's a black case. It's from 1751. You've put your hand on it, one does that.
+
+There's somebody sitting at the back who's looking at your bare shoulders, you can see it in the pane.
+
+You like that. It's been a good evening.
+
+You hum. You're always a hair too early.
+
+"Main Street," says the voice from the ceiling.
+
+You jump up. Shoes, bag, jacket. The doors are already hissing.
+
+? You're standing on the platform. You've got everything. You look at your hands, first the one, then the other.
+* Run after it. [thrill+8]
+    You run as far as the *bridge*. It's got two red lights at the back. They look at you like eyes.
+* Stand quite still. It'll come round again. [reputation+6]
+    It does. It takes fifty minutes. Seat eleven's warm. Somebody's left a wet patch on the floor, and a note: "*A gentleman ran after* you. *I ran after the* gentleman."
+* Look who else got off. [leverage+6]
+    There's one with an umbrella, he's *coughing*. And across the street there's a grey suit under a lamp. It's counting something.
+
+:: echo_anton {if end=unison or end=bridge or end=breath or end=fermata}
+~ anton
+< Anton. There was somebody sitting in the kitchen when I got home. On the inside chair
+* > Who? [thrill+7]
+    < He'd turned the page. I'd left it lying open at bar eighty-nine and he'd been wondering how it went on. "I hope I was not too late," he said
+* > What did you do? [leverage+7]
+    < I said that one's got to be a bit late, {name}. It's a question of who looks at you
+* > Is he gone? [reputation+6]
+    < There's a grey glove on the stand. It's holding the page down. The window's open and nothing's rustling
+
+:: echo_beate {if end=fourteen or end=lullaby or end=encore or end=breath}
+~ beate
+< Beate Lorenz here. Somebody's brought me an umbrella to repair. He said a rib had gone out of tune
+* > And? [thrill+7]
+    < He's right. It's an A. I've strung it for him, it was the only way. When it rains now it plays very softly
+* > Did you sign it? [leverage+7]
+    < He'd asked me to! In big letters, on the outside. He said, "One ought to know whom to thank." I had to go out into the yard for a bit
+* > What did he pay? [reputation+6]
+    < Ninety euros, {name}. In wet coins. And he'd counted out one more. For the cat
+
+:: echo_alistair {if end=fermata or end=downstream or end=bridge or end=encore}
+~ alistair
+< Finch. I conducted yesterday. In front of two hundred. It itched like the devil
+* > Were you sick? [thrill+7]
+    < Before the second verse. There was a bucket ready, with a sprig of mint in it. Nobody admits to having put it there
+* > Did you look round? [leverage+7]
+    < I did. There was one in the last row who was looking at the ceiling, {name}, with all his might. So that there'd be one fewer
+* > That's him. [reputation+6]
+    < I thought as much. He'd left before the applause. He'd clapped in the porch, I heard it. With his gloves on. So as not to startle me
+
+:: echo_dieter {if end=downstream or end=unison or end=fourteen or end=lullaby}
+~ dieter
+< Kolb. I am allowed one message a week. There are four hundred and eleven of us here. I have counted
+* > What do you want? [thrill+7]
+    < There is a choir. I sing in the back row. On the first evening I was the only one who had an audience. One man, on the visitors' bench, with an umbrella
+* > What did he say? [leverage+7]
+    < He asked whether there was a note that I was afraid of. I said, the rest. He said, "Shall I hold it with you?"
+* > And did he? [reputation+6]
+    < Four beats, {name}. It is very quiet in there. I had never been in one. I had only ever counted them
