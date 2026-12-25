@@ -1,0 +1,64 @@
+:: hook
+Twenty minutes earlier. A pub under the arcade, a low ceiling, everybody's shouting.
+
+You've got a beer in front of you as dark as a well, and opposite there's a man with wet trousers. He's explaining to you what you wouldn't dare to do.
+
+"She's called the Shame," he says. "Two hundred years. Nobody. Not even the mad ones."
+
+"And what happens then?"
+
+"Then they come."
+
+He says it as if he wanted to say something else. He keeps looking over at the door. There's somebody sitting there with a straw hat on, at this hour, and he's drinking lemonade.
+
+It's eighty metres. It's three hundred and sixty-six steps. You've got an evening dress on that isn't made for that sort of thing.
+
+Somewhere up there it clicks.
+
+? They're all looking at you. It's got a bit quieter round the table.
+* Drink up. Turn the glass upside down. "What do I get if I do?" [thrill+8]
+    "*Everybody's* attention," says the skipper. He doesn't look as if he'd be happy about it.
+* "Which of you's tried it? Hands up." Look round. [leverage+6]
+    Nobody. Only right at the back, by the coats, there's one grey glove that's gone up a little and quickly come *down* again.
+* Go to the window. Look up at her. [reputation+6]
+    There's a light on. There's somebody walking up and down behind the slats. He's stopped. As if he'd been waiting for you.
+
+:: echo_cornelis {if end=longtune or end=timeless or end=second or end=clapper}
+~ cornelis
+< Cornelis. (He's written that at four and sent it at five.) Somebody's sitting on the stairs. Step three hundred. He listens
+* > What do you play for him? [thrill+7]
+    < He asked for the pause. The one after the two notes. He said it was beautifully done
+* > Does he ever come up? [leverage+7]
+    < I invited him. He said he wouldn't like to be in the way of the echo. I've left a chair there, {name}. It's always a bit wet
+* > Is he all right? His shoulder? [reputation+6]
+    < He's got a scarf round it. Green. I think you lost it on the bridge. He says that it's being returned as soon as it's well again
+
+:: echo_marieke {if end=written or end=onestroke or end=hourly or end=timeless}
+~ marieke
+< Claes. Somebody has ordered a handkerchief. With a border. He wants no pattern in it whatsoever
+* > What did you say? [thrill+7]
+    < That I can't. Every hole says something. He thought about that. "Then perhaps," he said, "it could say *after you*"
+* > Who's it for? [leverage+7]
+    < For a lady who blushes, {name}. It's to be kept cool. He asked whether lace minds being kept in a wet pocket
+* > Did you look at him? [reputation+6]
+    < Yes. I look up now. He went quite pink. So did I. It was a very nice minute
+
+:: echo_thijs {if end=clapper or end=rope or end=second or end=onestroke}
+~ thijs
+< Thijs here!! I've got a passenger. Last tour, every night. Sits at the front. Always buys TWO tickets
+* > Who's the other one for? [thrill+7]
+    < I asked!! He said "in case somebody would like to stretch out"
+* > What does he do on the boat? [leverage+7]
+    < Before every bridge he says "mind your head". Quietly. There's nobody there, {name}. I've started ducking
+* > Say hello to him from me. [reputation+6]
+    < Did. He stood up. IN A BOAT. Took his hat off. There's a dent in it like you wouldn't believe. We nearly went over
+
+:: echo_lode {if end=hourly or end=written or end=rope or end=longtune}
+~ lode
+< Vermeulen, waffles. I had to write to somebody. A gentleman has given me back a ticket. Row C, seat 14
+* > He wants his money back? [thrill+7]
+    < On the contrary. He'd like to pay for it again. "I did not look," he says, "so I took up a seat for nothing"
+* > What did you do with it? [leverage+7]
+    < I've hung it up over the waffle iron. When I'm about to have an idea, {name}, I look at it. It passes
+* > Is he still there? [reputation+6]
+    < He's helping. He holds the umbrella over the queue. He never says who he's waiting for. He just asks that I keep one warm
