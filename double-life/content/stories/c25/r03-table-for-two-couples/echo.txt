@@ -1,0 +1,59 @@
+:: hook
+There's a restaurant in Valparaiso that has got no door. One rings at a banister.
+
+You're standing at the foot of a staircase with one hundred and sixty-one steps. You've got your green dress on, the one with the low back. It's never been anywhere. It's still got a pin in it from the shop.
+
+"Good evening," says the waiter. He's got a pencil on a string. "Two people? I'll put you with another couple. It's more amusing."
+
+There are seven landings, seven lights. Somebody up there's laughing already.
+
+He's looking at your shoes. "You'd better leave those here," says he. "One always *loses* them."
+
+It's been raining. The steps are gleaming like the back of a fish. You put a bare foot on the first one and wait for it to slide away.
+? It doesn't. It's quite rough. That's odd.
+* Leave the shoes. And run, up to the first light. [thrill+8]
+    You take two at a time. There's something crunching.
+* "Is that dangerous, what's on the menu?" [leverage+7]
+    "Only the bread," says the waiter and writes something down.
+* Take your partner's hand. "If I want to go, we'll go." [reputation+7]
+    "*Really?*" asks he. He's felt for something in his inside *pocket*.
+
+:: echo_joaquin {if end=own or end=bike or end=house or end=sand}
+~ joaquin
+< It's Joaquin. I'm restoring an old plan of the staircase. There's a line on it that nobody can explain. Yellow, on the right-hand side, all the way up
+* > How old is it? [thrill+7]
+    < From this February. It keeps coming through the paper, {name}. I've cleaned it three times
+* > Leave it in. [leverage+7]
+    < I have. In the legend I've written: "Safe to walk"
+* > What does it smell of? [reputation+6]
+    < Of wet coat. My assistant said good evening to it
+
+:: echo_violeta {if end=four or end=bill or end=tip or end=house}
+~ violeta
+< Violeta here. There's a gentleman who books the smallest table every Friday. He orders for two and says that he's been held up
+* > But he's there himself? [thrill+7]
+    < Yes. He says it was the other one who's been held up, {name}. He never eats before she comes. He dries the banister
+* > Bring him something warm. [leverage+7]
+    < He asked whether one could keep it warm for later. For her. He'd brought a lid
+* > Sit down with him. [reputation+6]
+    < Octavio did. They were silent for two hours. He came back and said it was the best conversation of his life
+
+:: echo_baltazar {if end=four or end=steps or end=tip or end=sand}
+~ baltazar
+< Baltazar. I've brought in a ship tonight, there was one passenger too many on the list. Black coat, bucket. He'd come for sand
+* > From where? [thrill+7]
+    < From everywhere. He's got it in little bags, with dates on. He says that every staircase needs a different sort, {name}
+* > Ten thousand that he's coming here. [leverage+7]
+    < I'm not betting on that one. I'd only lose
+* > Did you ask him to stay for dinner? [reputation+6]
+    < Yes! He wept. He had to be off, though. He'd heard it was going to rain where you are
+
+:: echo_amparo {if end=bill or end=steps or end=own or end=bike}
+~ amparo
+< Amparo. I've put a new course on the board: "Somebody Who Goes Ahead". Nobody's ordered it yet
+* > What does one get? [thrill+7]
+    < You don't notice it until you're home, love. Then you notice that nothing's happened to you, {name}
+* > What does it cost? [leverage+7]
+    < He'd already paid. In wet coins. For the next hundred years
+* > Whose idea was it? [reputation+6]
+    < He'd written it on a napkin and put it back in the drawer. And ironed the drawer
