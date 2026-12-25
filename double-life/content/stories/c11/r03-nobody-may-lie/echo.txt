@@ -1,0 +1,61 @@
+:: hook
+It's snowing over Salzburg. In the carriage there's a box on your knees, tied with a red ribbon. *To be put on before the castle gate*, it says on the lid.
+
+It's a face in there. It's white, it's of porcelain, it's as light as an eggshell. It's looking at the ceiling with two holes.
+
+"Everybody up there wears one of those," says the coachman through the little window. "It's got something to do with the truth. My wife wouldn't let me go."
+
+You put it on. It's cool. There's a tiny wire lying at your temple, one hardly feels it. In the window there's nobody any more but a gown, a pair of bare shoulders, a white oval.
+
+You smile. It *doesn't*.
+
+It's odd how safe one feels at once.
+
+There's a second box lying on the opposite seat, quite small, wet. *In case you should get* cold, it says on it in a very neat hand.
+? There's one single brass token inside. What's that for?
+* Put it in your glove. "One can always use something brass." [thrill+8]
+    The coachman's looked round. "I've had nobody else in here today," he says. The seat's damp.
+* Say something true, as a test. "I'm not in the least nervous." [leverage+7]
+    It gets *warm*. There's a rosy glow on the snow outside. "Have you got a lamp in there?" asks the coachman.
+* Undo the top hook of your gown. They ought to have something to look at. [exposure+7]
+    You're a bit frightened, and rather hot. The porcelain hums. It's as if it'd recognised something.
+
+:: echo_korbinian {if end=green or end=hour or end=fountain or end=blush}
+~ korbinian
+< Thurn. There's somebody in my garden, {name}. He's standing under the third dolphin with an umbrella. It's the only dry spot. He's offered it to a duck
+* > What colour is he? [thrill+7]
+    < I asked him. He said: "I believe, red." Then he asked what colour I was. Nobody's ever wanted to know that
+* > What did you tell him? [leverage+7]
+    < Grey, but cheerful. He's written it down
+* > Ask him in. [reputation+6]
+    < I have. He's sitting in the kitchen. He sounds like somebody who's got something in his left pocket
+
+:: echo_vinzenz {if end=ribbon or end=salt or end=red or end=eight}
+~ vinzenz
+< Moser. I've had an order. One ribbon, one evening, no name given. He held on to the wire and thought of something for four hours
+* > What came out? [thrill+7]
+    < White. All of it. And right at the end one red thread. I asked him what that was. He said: "She'd turned round"
+* > What did you charge him? [leverage+7]
+    < Nothing. I kept a yard. Don't tell him, {name}
+* > And what do you think of, when you test it? [reputation+6]
+    < Guess. It's coral
+
+:: echo_ottilie {if end=blush or end=red or end=salt or end=hour}
+~ ottilie
+< This is Ottilie von Rehm. I had a visitor today. He'd come to the wrong prison. He'd brought me a pear
+* > Were you pleased? [thrill+7]
+    < I had to look that up. Yes! It was in the throat. He was so frightened of me that he dropped the pear, and I laughed, {name}. It's a very loud noise
+* > What did he want? [leverage+7]
+    < To know if it's warm enough here. No one's ever asked me that for nothing
+* > Did you say thank you? [reputation+6]
+    < Twice. The second time I meant it
+
+:: echo_amalie {if end=ribbon or end=green or end=fountain or end=eight}
+~ amalie
+< Pokorny, cloakroom. There's a coat here that nobody's collected. It's got your name in the collar. It isn't yours
+* > Whose is it? [thrill+7]
+    < It's drenched. There's a note: "In case she comes by and it rains." It's been hanging next to the stove since Sunday
+* > Then I'll come by. [leverage+7]
+    < Bring something true. He's put one down already, but he says that it doesn't count, {name}, because it's always the same
+* > And what is it? [reputation+6]
+    < I'm the cloakroom. I don't talk
