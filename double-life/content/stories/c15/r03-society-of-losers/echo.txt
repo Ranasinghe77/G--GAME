@@ -1,0 +1,62 @@
+:: hook
+There's a card between the bills. It's got a black edge, like for a funeral.
+
+*The Honourable Society of Losers,* it says, *has the pleasure of condoling with you.*
+
+You've been living in Krakow for seven months, on the fourth floor, with your hood up. You came here since nobody knows you here. On the first morning the baker had looked at you, and had looked again. "Say it," he'd said, beaming. "Say *no*."
+
+*You have failed in front of eleven million people,* you read. *We are full of admiration. Would you care to do it again?*
+
+You laugh. It's the first time since May. It sounds like a door that somebody's painted shut.
+
+You turn the card over. There's a drop of water on it. Underneath, in pencil, in a completely different hand, somebody's written something, very small, right at the edge.
+
+*I thought it was a very good question.*
+
+? You look out of the window. Down there in the rain there's an umbrella. It's just going round the *corner*.
+* > I'm in. [thrill+7]
+    You put the card in your glove. It's burning like a *stove*.
+* *Which* question? [leverage+6]
+    You run down the four flights in your socks. There's nobody there. There's half a sandwich on the letter box, with egg, wrapped in paper. *In case,* it says.
+* Put it up on the *mirror*. *Both* sides. [reputation+6]
+    It takes you some time to find out how one does that. In the end you *turn* it round every morning.
+
+:: echo_zofia {if end=errata or end=excellent or end=upper or end=notable}
+~ zofia
+< Lis. I've been going through the old minutes. There's something in the margins. Everywhere. In pencil
+* > What sort of thing? [thrill+7]
+    < Corrections. 1957, the trapeze artist: "She did not slip. She let go in order to wave." He's right, there's a photo
+* > How did he get at the book? [leverage+7]
+    < It's never left the cellar. But the inkwell's always full. I've never filled it. In eleven years I'd never wondered about that
+* > And on my page? [reputation+6]
+    < Only one word's been crossed out. "Miss". And then he's crossed out "No". There's nothing left but a very neat gap. I think he's waiting for you to fill it in
+
+:: echo_bogdan {if end=dacapo or end=interval or end=excellent}
+~ bogdan
+< Bogdan. I've broken a vase again. But it was standing on the floor in the evening. Whole
+* > Glued? [thrill+7]
+    < One can't see anything. There's only a note. "Bar 211, the second oboe is unhappy. The vase was nobody's fault"
+* > Is she? The oboe? [reputation+6]
+    < I asked her. She cried for an hour. Nobody'd noticed. I'd looked at her a hundred times
+* > So he comes to the rehearsals. [leverage+7]
+    < There's one chair that I'm not allowed to sit on. It's always a bit damp. When it goes well it creaks. {name}, it's got better taste than Vienna
+
+:: echo_mirek {if end=first or end=dues or end=errata or end=notable}
+~ mirek
+< Sowa, Implausible Claims. I've got a file here that won't close
+* > Which one? [thrill+7]
+    < Someone's been paying premiums since 1951. Tiny ones. "Event: that they stop laughing. Sum insured: one umbrella"
+* > Has he ever claimed? [leverage+7]
+    < Never. I've looked. But yesterday a form came. "Event has occurred. Payment not required. I only wished to let somebody know"
+* > Put it in the drawer. [reputation+6]
+    < I've framed it. And cut myself on the glass. Properly. You'd have been proud
+
+:: echo_danuta {if end=first or end=dacapo or end=interval or end=dues or end=upper}
+~ danuta
+< Wilk, soup. There's always one plate too few in the evening and one too many in the morning. Washed
+* > Who's eating with you? [thrill+7]
+    < He sits on the coal. I've put a cushion there. He's written to me about 1988. After all this time
+* > What does he write? [leverage+7]
+    < "I was underneath, by the drain. From below it did not look like a belly-flop. It looked like somebody embracing something." I had to sit down on the potatoes
+* > Give him the dumplings. [reputation+6]
+    < He gets the dumplings. He leaves the bacon on the rim, in a row. I think it's for YOU
