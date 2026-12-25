@@ -1,0 +1,60 @@
+:: hook
+It's ten in the morning. You're standing in somebody else's vestry in somebody else's underskirt. There are four aunts round you with their hands on their hips.
+
+"She's run off," says the fat one. "In the dress. With the *train*."
+
+"This one's got the size," says the thin one. She's walking round you. She's tugging at the tulle, there and there, she's holding her hand behind it. She's looking at her hand. One can see all five fingers.
+
+"It's dark in the church," says the fat one.
+
+Calogero's sitting on the windowsill with his hat on his knee. He's asked you for it, as a favour. He's never asked for a favour before. He's looking out of the window the whole time.
+
+You smooth it down. It doesn't make any difference.
+
+? On the chair there's something that wasn't there before: a safety pin. It's lying on a grey glove.
+* Take the pin. Fasten the worst place. [thrill+7]
+    It fits. It's *warm*, as if somebody'd been holding it for a long time.
+* "Whose glove's that?" [leverage+6]
+    The aunts look. There's no glove there. There's a wet patch.
+* Put it back. "Somebody'll be needing it." [reputation+6]
+    When you turn round once more, there are *two*.
+
+:: echo_calogero {if end=twothieves or end=barefoot or end=malta or end=donna}
+~ calogero
+< Treasure. Somebody's picked MY pocket
+* > YOURS? That's impossible! [thrill+7]
+    < In sixty-six years it's happened to me twice. Once was you. This one put something IN. A new handkerchief. Ironed
+* > Did you see him? [leverage+7]
+    < I turned round quick as lightning. There was a back. It said "I do beg your pardon" and walked into a lamp post. It begged that one's pardon as well
+* > Shake hands with him. [reputation+6]
+    < I held out mine. He thought about it. He's got holes in his gloves, {name}, in all ten fingers. I said, I know that. I said, who was it for? And do you know, he hummed. The one with the cat
+
+:: echo_santino {if end=sheet or end=halfday or end=fourhundredone}
+~ santino
+< It's Santino. There's something hanging on our line. It isn't ours
+* > What is it? [thrill+7]
+    < A sheet. Snow white. It's got a monogram on it. It's yours. I mean YOUR letters. We haven't got anything with your letters on it
+* > Is there a note? [leverage+7]
+    < "I noticed that you had only the one, and that it had been written on." How does he KNOW that? The curtains were shut!
+* > He'll have heard the laughing. [reputation+6]
+    < There's a corner darned already. In advance. He's written next to it, "For later." I had to sit down on the washing basket, {name}
+
+:: echo_ornella {if end=donna or end=nextwedding or end=twothieves or end=sheet}
+~ ornella
+< Greco. I've gone through the guest list again. The sum doesn't come out
+* > How much is missing? [thrill+7]
+    < Nothing's missing. There's too much. One button, one olive stone, and eleven small pieces of blotting paper. I've never in my life had TOO MUCH
+* > What does it say on them? [leverage+7]
+    < They're debts. He owes. Whom, for what? I've never met anybody who owes something and hasn't been ASKED for it
+* > Put it down under assets. [reputation+6]
+    < I've opened a page for it. I don't know what to write at the top, {name}. For the time being it says "Umbrella"
+
+:: echo_gaetano {if end=barefoot or end=malta or end=halfday or end=nextwedding or end=fourhundredone}
+~ gaetano
+< Don Gaetano here. I hear badly but I've got a man in the confessional
+* > What's he confessing? [thrill+7]
+    < That he was at a wedding without an invitation. He ate one olive. I said, my son, that's not a sin. He said, "It was the last one."
+* > And his penance? [leverage+7]
+    < I said, turn round for once and look somebody in the face. It's been quiet in there for two hours. I think he's working on it
+* > Let him off. [reputation+6]
+    < I did. I'm looking at San Cono, {name}, and there's an umbrella hanging on his arm. It's dripping. It says PLING when it hits the tin. I'd never noticed that it can do that
