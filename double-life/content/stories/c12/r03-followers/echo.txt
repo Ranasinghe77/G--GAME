@@ -1,0 +1,59 @@
+:: hook
+There's a way of pressing a shirt so that nobody can tell who's had it on. Yoke first, then the collar. You've learnt that from a video.
+
+It's January. The ironing board's standing in the kitchen on the thirty-eighth floor. You've bought a paper fan for sixty pesos at the bus station. You're holding it up in front of your face, and with the other hand you're looking for a button.
+
+*Go live?* it asks.
+
+You've got an evening gown on. You're going to iron it. You've thought about what that *means*.
+
+There's a number up in the right-hand corner. It says 0. Your heart's beating as if it said everybody.
+
+Then it's jumped. It says 1. Somebody's there. You can feel it, right down your bare arms.
+? Somewhere in the city there's a person who's looking at you, now, and you don't know who.
+* "Good evening. You're the first one." Fan up, zip down. [thrill+8]
+    There's nobody writing anything. But the one stays. He stays till the end.
+* "Would you mind looking away for a second?" [reputation+7]
+    The number's turned to 0. It waits. It turns back to 1, and it's got something shy about it.
+* Look into the lens for a long time. Try to see through it. [leverage+7]
+    There's only a little green light. It looks back.
+
+:: echo_tala {if end=one or end=faces or end=nosignal or end=live}
+~ tala
+< It's Tala. TALA REYES-LIM. I'm reading out names tonight, and there's one on the list that's only a wet patch
+* > Read it out anyway. [thrill+7]
+    < I tried. It went "drip". Four hundred people said good evening back
+* > Did he write anything? [leverage+7]
+    < "Please don't trouble about me, {name} comes first." He'd got a stamp on it. On an E-MAIL
+* > Put him right at the end, on his own. [reputation+6]
+    < That's where he'd put himself
+
+:: echo_efren {if end=one or end=bay or end=live or end=no}
+~ efren
+< Efren here. Somebody's returned a pair of bowling shoes from 1979. Size 38. They were polished. There was a note in them
+* > What does it say? [thrill+7]
+    < "They fitted her very well. I only wanted to be sure that nobody else puts his feet in them"
+* > Did you see him? [leverage+7]
+    < Only from behind, {name}. He bowled one. With both hands. He apologised to the gutter
+* > Keep them for me. [reputation+6]
+    < They've got their own hook. He'd brought that along as well
+
+:: echo_crisanto {if end=low or end=faces or end=nosignal or end=no}
+~ crisanto
+< Villaluz. I've been ironing pillowcases, {name}. There's been one too many since Tuesday. It isn't ours. It has got a small umbrella embroidered on it
+* > What do you do with it? [thrill+7]
+    < I iron it. It's always wet again the next day
+* > Put it on the best bed. [leverage+7]
+    < I did. In the morning it was lying on the floor, folded, and somebody'd slept on the chair next to it. Sitting up
+* > Ask him what he'd like. [reputation+6]
+    < I put up two boxes. Yes and No. He's drawn a third one. "Only if it's convenient"
+
+:: echo_cora {if end=night or end=low or end=bay or end=no}
+~ cora
+< It's Corazon, dear. There's a gentleman who rings the sleep line every night at five. He doesn't want to sleep. He'd like to know whether everyone else has got through
+* > And if one of them can't? [thrill+7]
+    < Then he hums. It's terribly flat, {name}. They're asleep within a minute
+* > Does he ask after me? [leverage+7]
+    < Never. He only asks whether it's quiet on the thirty-eighth floor. When I say yes he says "thank goodness" and hangs up
+* > Tell him that he may sleep, too. [reputation+6]
+    < I told him. He said: "Presently." I could hear rain. It hasn't rained since Sunday
