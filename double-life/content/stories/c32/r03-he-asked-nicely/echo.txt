@@ -1,0 +1,62 @@
+:: hook
+It came through the letter box on a Tuesday, on a plain card.
+
+*I bet you wouldn't last forty hours.*
+
+There was a ticket with it, for Ostend. You'd laughed. You hadn't even wondered whose handwriting it was. You packed the dress with no back to it.
+
+Now you're standing in the foyer of the Kursaal, it's five to eight, and the storm's throwing gravel at the doors. There are eighty people in a queue with numbers on their backs. There's a lady with a top hat full of slips of paper.
+
+"Don't look, precious," says she. "Just put your hand in and take what comes."
+
+You put your hand in. There are only two left in there. They feel exactly alike, only one of them's damp.
+
+A few steps further on there's a man with brown eyes and ink on his cuff, who's reading a library book. He's as pale as a sheet. He turns over a page, and his lips are moving. *One must be firm*, it looks like.
+
+? Next to the pillar somebody's shaking out a wet *umbrella*, with his back to everybody.
+* The dry one. [thrill+7]
+    *Seventeen.* The man with the book has looked up. He's dropped it.
+* The damp one first. Only to read it. [leverage+7]
+    There's no number on it. *In case*, it says, *you should get tired*. You put it *back*.
+* "What's he reading there?" [reputation+6]
+    "Something with law in it," says the lady with the hat. "He's been stuck on chapter nine since noon."
+
+:: echo_lucian {if end=lastcouple or end=ticket or end=partner or end=silver}
+~ lucian
+< Lucian here, if I may. Somebody has returned the library book. With the missing page
+* > What does it say? [thrill+7]
+    < It's blank. But it's wet. And somebody's written underneath, very small, "Or one could simply ask"
+* > Who had it? [leverage+7]
+    < The librarian says that a gentleman borrowed it in 1951 "to see how it is NOT done". He'd paid the fine. In stamps
+* > Ask me something. [reputation+6]
+    < Would you, {name}? (Later.) I'm so sorry, I forgot to say what. I was only so pleased that you'd said yes
+
+:: echo_delphine {if end=silver or end=solo or end=sable or end=shortleg}
+~ delphine
+< Delphine, precious. I've been counting the takings. There's a thousand and one tickets and a thousand people
+* > Where was he sitting? [thrill+7]
+    < He wasn't. He'd paid standing. For forty hours. And he sent one single dedication, on Friday, and it bounced
+* > To whom? [leverage+7]
+    < To YOU, {name}. The band was full of mine, there wasn't any room. It said, "Your left shoe is undone. (No reply needed.)"
+* > You're not writing "please" again. [reputation+6]
+    < Please. Please. I'm practising. He's sent me a card for it. "It gets easier," it says. It smells of rain
+
+:: echo_cem {if end=shortleg or end=solo or end=breakwater or end=partner}
+~ cem
+< It's Cem. I've gone through the plasters. Seven are missing. The ones with the stars
+* > I used them. [thrill+7]
+    < Today there were seven new ones on my desk. Home-made. With tiny umbrellas on. They stick better than ours
+* > What was his pulse, again? [leverage+7]
+    < Sixty-two. All night. And then once a hundred and thirty, Saturday at 13:20. I've looked it up, {name}. That was when you were asleep and they'd put the lamp on you
+* > And mine? [reputation+6]
+    < Cause known, I think. I've just rubbed it out twice. I'm a bad liar in pencil
+
+:: echo_joost {if end=breakwater or end=sable or end=lastcouple or end=ticket}
+~ joost
+< Vercammen, cell four. They've got heating here. I don't use it. Somebody's sent me gloves
+* > What sort? [thrill+7]
+    < Grey. Darned. There's a slip of paper in the left one. "They were my own. They have held somebody"
+* > Are they warm? [leverage+7]
+    < They're wet. I put them on to spite him. I haven't been cold since Tuesday. I don't understand it
+* > Wear them out. [reputation+6]
+    < I've swept the corridor in them, {name}. By myself. Nobody'd asked me. My mother used to hum when she did that
