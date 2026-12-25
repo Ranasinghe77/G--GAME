@@ -1,0 +1,64 @@
+:: hook
+You're ironing it. It's Thursday, it's half past eleven at night, the window's open. It's a small black suit, there's hardly anything there to iron.
+
+On the radio they're talking about you. "What kind of a woman does that?" asks a man. "She must be quite without feeling." You put the iron down on its end.
+
+You've got the piece of paper on the refrigerator, with numbers on it. Forty of them have been crossed off. Next to the forty-first there's nothing.
+
+The coat's hanging on its hook. It looks like somebody who's waiting for a bus.
+
+You think of the oranges. You'd bumped into a woman on Tuesday, she'd had white gloves on. You'd said sorry. She'd looked at you as if you'd slapped her.
+
+Something's knocking against the pane, quite softly. It's a branch, or it isn't.
+
+On the windowsill there's a shoe. It's a man's, a left one, size 44. It's been cleaned. There's a label on the lace.
+
+*Last Friday,* it says. *It would have been the ear. I thought that you might be missing it, since you turned your head and looked* for *it.*
+
+? You lean out. It's three floors. There's rain, there's a *lamp*.
+* *Put* it with the *others*. [thrill+7]
+    There are six by now, in the wardrobe. You'd thought that it was the *neighbours*.
+* "*Who's* *there*? *Boo!*" Into the *dark*. [reputation+6]
+    There's a pause. "*Thank you,*" says something down there. It sounds quite *overcome*.
+* *Write* *forty-one*. *Now*. [leverage+6]
+    The pen's on the paper. *I'm ashamed because.* It's rained on it. When it's dry there's only the *because*.
+
+:: echo_emiliano {if end=bothatonce or end=maskoff or end=cushioned}
+~ emiliano
+< it's me. there's somebody on the five. he gets in when i get in
+* > What does he look like? [thrill+7]
+    < couldn't tell you. he stands with his nose to the timetable. he's got an umbrella that's more plaster than umbrella
+* > Does he say anything? [leverage+7]
+    < i said good morning. he said "it is always very full, isn't it." there were three of us. i think he meant it kindly
+* > Give him a seat. [reputation+6]
+    < i did. he put his hat on it. so that it'd be free at the second door, when you get in. it's been free every day since, {name}, have you never wondered
+
+:: echo_remedios {if end=halo or end=ropes or end=maskoff or end=size}
+~ remedios
+< Remedios here. God bl. No. DAMN you. There. How was that?
+* > Getting better. [thrill+7]
+    < I've been practising on the ice cream. I've got a customer. He buys two and only eats one. He leaves the other one on seat eleven
+* > For whom? [leverage+7]
+    < I asked. He said, "For whoever does not come." I had to go and sit in the freezer for a bit
+* > Did you swear at him? [reputation+6]
+    < I tried. I said, you old, and then I couldn't think of anything. He said, "Umbrella?" very helpfully. So now I call him that, {name}. He's so PROUD
+
+:: echo_consuelo {if end=maskoff or end=size or end=ropes or end=barefaced or end=rematch}
+~ consuelo
+< Nava. Somebody's been for a fitting. After dark. I'm not easily shocked
+* > What did he want? [thrill+7]
+    < A mask. I said, what of? He said, "Of nobody in particular." I said, sit down, eyes shut. They were shut already
+* > And did you do the plaster? [leverage+7]
+    < I did. I lifted it off and there was nothing in it, love. Quite smooth. Like an egg. Only at the bottom there was a bit of a dent. I had to look for my glasses
+* > What sort of a dent? [reputation+6]
+    < A smile. He'd held it the whole twenty minutes. He asked if it had COME OUT. I've put it on shelf fourteen, {name}, next to where you were
+
+:: echo_fausto {if end=barefaced or end=halo or end=rematch or end=bothatonce or end=cushioned}
+~ fausto
+< BELTRAN! I've been robbed! Somebody's broken in at the arena
+* > What's gone? [thrill+7]
+    < Nothing! That's the thing! He's mended the ROOF! It's been leaking since Easter. There's a sort of patch on it. From underneath it looks like half an umbrella
+* > Which half? [leverage+7]
+    < The good one. It's right over the stool. I've got the watchman's report. "Person on the roof, back turned, said he would not be long"
+* > What'll you do about it? [reputation+6]
+    < I've cried, naturally. And then I went to the edge and called down into the street, is anyone cold? I don't know what made me do it, {name}. I've got NINE rings
