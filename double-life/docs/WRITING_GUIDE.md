@@ -276,3 +276,7 @@ The format example is `content/stories/c01/r01-dont-stop-now/`: read `story.txt`
 ### Backgrounds
 
 `hotel-room` `hotel-corridor` `hotel-lobby` `balcony` `rooftop` `rooftop-bar` `elevator` `lift` `stairwell` `bar` `speakeasy` `club` `casino` `card-room` `ballroom` `masquerade` `stage` `backstage` `dressing-room` `art-studio` `photo-studio` `gallery` `museum` `library` `archive` `office` `boardroom` `penthouse` `apartment` `windows` `courtyard` `street` `alley` `market` `bridge` `harbour` `yacht` `ferry` `beach` `pool` `baths` `lake` `garden` `maze` `greenhouse` `vineyard` `terrace` `mansion` `dining-room` `kitchen` `cellar` `vault` `car` `garage` `train` `station` `airport` `attic` `cabin` `snow` `desert` `opera` `control-room` `radio` `fairground` `racetrack` `atelier` `auction` `cinema` `chapel` `lighthouse` `clocktower` `tower-office` `crossroads` `police` `hospital` `laundry` `pharmacy` `houseboat` `castle`
+
+## Italics
+
+One stressed word now and then, never several in a sentence, none in reply buttons. `tools/story/calm.py <folder>` takes out the rest and is run by `finish.sh`.

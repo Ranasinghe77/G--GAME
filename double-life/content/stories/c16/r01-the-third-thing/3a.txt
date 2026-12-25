@@ -63,7 +63,7 @@ halvard: Does that hurt? (It does. It hurts like anything.) That's good. That's 
 Then he sits down on the floor, against the wall. He puts his arms round his knees.
 eirik: I'm not Halvard. (It's quite a different voice, all of a sudden. It's got a harbour in it.) Halvard died in April. It was his heart. I'm Eirik. Eirik Sand. I live next door. I *lived* next door.
 {if asked_who}
-"*Was*," you say. "In the loft. You said that he *was* the best man you knew." He nods. {saw_label ? "And you had to look at your own label." He puts his hand over his eyes. |}
+"Was," you say. "In the loft. You said that he was the best man you knew." He nods. {saw_label ? "And you had to look at your own label." He puts his hand over his eyes. |}
 {elif saw_label}
 "You looked at the label," you say. "On your rucksack. When you signed." He goes red, even now, even here. "It's *his* rucksack," he says.
 {else}
@@ -73,7 +73,7 @@ eirik: He promised somebody that he'd come here. Six winters ago. And I promised
 ? The stones are ticking. There's a bit of green in the little window.
 * "And what was it like?" [thrill+7, ha+2]
     eirik: Terrible. (He thinks.) Until about ten past eight. Then somebody {glass_kiss ? kissed a hole in a window | said that the silliest thing she'd ever done was come here, or something like that}, and I was glad that I'd got a name to hide behind.
-* "She knows. She's known since you said *sixty*." [leverage+7]
+* "She knows. She's known since you said sixty." [leverage+7]
     eirik: She can't. She never saw his face. (He's gone pale.) They'd only ever *written*. She was going to know him by the lantern.
 * "You've got to tell her." [reputation+7]
     eirik: I know that, {name}. I've known it for eleven hours. (He lets his head fall back against the boards.) I'm not a coward, you know. I work on a lifeboat. I'm only afraid of *that*.
@@ -103,13 +103,13 @@ He's got it by heart. He goes on, to the end of the page, with his eyes on the s
 You take the letter out of his hand. You look at the writing. Then you look at the note in the hut's log book, over the shelf, *Wood fetched, E. S.*, from tonight. He was the last to write in it.
 It's the same K.
 ? It takes you a moment.
-* "It's your *kettle*." [leverage+9, ha+1]
+* "It's your kettle." [leverage+9, ha+1]
     He opens his mouth, and shuts it again. "It's still not mended," he says.
 * "You wrote them. All sixty." [leverage+8, reputation+3]
     You can see that nobody's ever said it aloud. He looks round, as if there might be somebody behind him.
 * Give it back to him. "Say it without the letter." [thrill+9, ha+2]
     He does. He says it to you, and in the middle, at *because you would have*, he stops. It's got very quiet. "I wrote that," he says.
-eirik: He was a good man. He could build a bridge in his head, and it would *hold*. But he couldn't write *dear*. So he came over with a bottle, and he said, *You're good with words, Eirik, just the first one.* And she answered. (He's winding the wool round his finger.) And she was funny. She was so funny, {name}. I used to stand on the quay and wait for the post boat, for somebody else's letters.
+eirik: He was a good man. He could build a bridge in his head, and it would hold. But he couldn't write dear. So he came over with a bottle, and he said, *You're good with words, Eirik, just the first one.* And she answered. (He's winding the wool round his finger.) And she was funny. She was so funny, {name}. I used to stand on the quay and wait for the post boat, for somebody else's letters.
 ? There are sixty letters lying on the bench between you, and a woman up there in the house, with a needle.
 * "Do you love her?" [reputation+5, thrill+5]
     eirik: I loved writing to her. (He's thinking about it as if it was a sum.) I've never seen her. Isn't that odd? She's up there. I've been sitting in the same room with her for eleven hours, and I kept looking at *you*.
@@ -117,10 +117,10 @@ eirik: He was a good man. He could build a bridge in his head, and it would *hol
     He's silent for so long that you hear the fjord crack.
 * "You might have signed one of them." [leverage+4, reputation+4]
     eirik: I did. The last one. (He takes it out of his breast pocket. It's got a stamp on it, and no postmark.) It's never been posted.
-eirik: We came together, in January. Six years ago. I drove. I had to, there's a bridge. (He laughs a bit. It doesn't last.) And at that birch he stopped. We could see her. She was standing where you stood. In a *dress*. And he said, I can't. She'll want the man who wrote that. And I said, go on. And he said, *you* go. (It's hardly a voice any more.) We stood there for an hour. She was so close. I could have thrown a snowball at her. And I didn't go, either.
+eirik: We came together, in January. Six years ago. I drove. I had to, there's a bridge. (He laughs a bit. It doesn't last.) And at that birch he stopped. We could see her. She was standing where you stood. In a *dress*. And he said, I can't. She'll want the man who wrote that. And I said, go on. And he said, you go. (It's hardly a voice any more.) We stood there for an hour. She was so close. I could have thrown a snowball at her. And I didn't go, either.
 He'd refused the truth last night, and he'd refused the dare. Now he's done both.
 ? You can feel it in your feet, all of it, the line, the blue.
-* Take him by the collar. "She stood there for *four*." [thrill+6, leverage+5, reputation+2]
+* Take him by the collar. "She stood there for four." [thrill+6, leverage+5, reputation+2]
     eirik: I know. (He doesn't defend himself.) I've counted them.
 * Lay your head on his shoulder. [ha+2, thrill+6]
     He keeps quite still. "You oughtn't to," he says into your hair. "I was behind that tree."
@@ -156,7 +156,7 @@ It's two hundred metres.
 ? He's stopped at the tree. Of course he has.
 * "They may not be sent," you say. "You've got to want to." [reputation+7, thrill+5] -> s6_goes
     He looks at you. He looks at the sixty letters. And then he puts the last one into your hand, the one with the stamp.
-* Take his hand, and turn him round, away from the house. "She's waited for a letter. *I* waited for you." [thrill+10, ha+2] -> s6_you
+* Take his hand, and turn him round, away from the house. "She's waited for a letter. I waited for you." [thrill+10, ha+2] -> s6_you
     It isn't fair. You both know that. He's looking at your mouth.
 * "Truth or dare, Eirik Sand?" [thrill+8, leverage+4] -> s6_choice
     It's out before you know what you'd dare him to do.

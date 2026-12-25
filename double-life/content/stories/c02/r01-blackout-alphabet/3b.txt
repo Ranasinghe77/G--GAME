@@ -104,7 +104,7 @@ perpetua: Only this end of it. (She's looking at the bump in your mattress.) I w
     perpetua (sad): The ring was glass. (It takes her a long time.) I knew that. I wrote it down all the same.
 * "And what did you want to do with it, Doña Perpetua?" [leverage+6]
     perpetua: There's a barbecue on the roof. I'd imagined it to be quite simple.
-* "You sat there and gave me *ice*." [thrill+5, reputation+4]
+* "You sat there and gave me ice." [thrill+5, reputation+4]
     perpetua: You looked so alive. I thought, if somebody's dancing out there, nobody will hear me being afraid.
 * Look at Evaristo. He's looking at the book. Count the steps between them. [leverage+8, watch_ev]
     There are three. He's shifted his weight already. You've put your foot out before you'd thought about it.
@@ -145,10 +145,10 @@ Two big men on the other side of a thin door. Four people on this side, and ever
 < THE LAUNDRY SHAFT IS ON THE LEFT
 < {knows_ul ? SHE KNOWS | TELL HER}
 ? It's a quarter to twelve.
-* Throw the book to Zunilda. "Left. The shaft. *Go!*" And run after her. [thrill+9, zu+2] -> r6_laundry
+* Throw the book to Zunilda. "Left. The shaft. Go!" And run after her. [thrill+9, zu+2] -> r6_laundry
 * "Fifty-fifty? No. All of it. And you'll carry my suitcase." [leverage+9, reputation-6, thrill+5] -> r6_book
 * "Will you give me your word that nobody's going to be hurt?" Hold it out to Evaristo. [reputation-3, leverage-8] -> r6_taken
-* "Doña Perpetua. They always want to know what's in the wall. What's *on* it?" {if turned_frame and asked_frames} [leverage+9] -> x_letter
+* "Doña Perpetua. They always want to know what's in the wall. What's on it?" {if turned_frame and asked_frames} [leverage+9] -> x_letter
 
 :: r6_laundry @room
 !bg stairwell
@@ -205,8 +205,8 @@ zunilda: He put you *in here*. You're the *lamp*! Don't you understand? You're w
     evaristo: And I'm keeping it. Nobody's hurt. (He's writing.) You'd be amazed how rarely it's necessary.
 * Reach for the book. [thrill+4, exposure+3]
     It's shut. He's got his elbow on it. The two big men are standing in the room, and they're embarrassed, and they stay.
-* Run out on the balcony. *HELP*, that's only four letters. [thrill+5, exposure+5]
-    You've got to *P* when there's a *tock*. Everything goes white. Both towers, the street, the sky. Nobody can see a torch any more.
+* Run out on the balcony. HELP, that's only four letters. [thrill+5, exposure+5]
+    You've got to P when there's a tock. Everything goes white. Both towers, the street, the sky. Nobody can see a torch any more.
 At eight o'clock in the morning the bank arrives, and is received by a charming young man in a fresh jacket. The new owners keep him on. He knows the house so well, they say.
 evaristo: Nineteen-oh-seven stays reserved. (He's put a key down in front of you.) People have been asking. Whether there's going to be another evening like that.
 He turns the book round, so that you can read it. It's the first page of a new volume. It's got a *1* on it, and underneath that, in lovely round letters, it's got you. *{name}. Balcony. Four hours. Two hundred witnesses.* There's a column next to it, for the ticks.

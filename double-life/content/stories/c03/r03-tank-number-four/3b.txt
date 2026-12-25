@@ -12,20 +12,20 @@ preston: Ladies and gentlemen, the Oracle! cries Preston Hale. He's got a robe o
 < Well done. (He's typing with his free hand, behind his back.) Now stand there for one minute and smile. The photo's as good as deleted. The robe's right here, {name}. Say please
 !heart
 He's looking past you while he says it. Everybody's looking at you, three hundred pairs of eyes, warm, wet, greedy, polite. Only he's looking up, at the tank. A man in overalls is just climbing up there with a crowbar. That's what it was *for*.
-? You're standing in the ice like a bottle, your teeth are chattering, and you've got exactly one minute in which nobody's going to look at *anything* else.
-* Take your *arms* down. *Both*. "Has *anybody* got a *light*?" [exposure+24, thrill+22, bold, loweredarms]
+? You're standing in the ice like a bottle, your teeth are chattering, and you've got exactly one minute in which nobody's going to look at anything else.
+* Take your arms down. Both. "Has anybody got a light?" [exposure+24, thrill+22, bold, loweredarms]
     You let them drop. It's the longest movement of your life. You feel the night on you, everywhere, ninety-nine degrees above and ice below, and three hundred gazes that no longer know where they're to go. For that's the funny thing. As long as you were holding something shut they were all tugging at it with their eyes. Now it's open, and they look at your *face*.
-    "No?" you say. A lighter snaps in the third row, the hand's trembling, it belongs to an old gentleman. You haven't got a cigarette. You bend down and light one of the lanterns, and hold it up. It shines on the ladder at tank four, on a pair of overalls, on a *crowbar*. "What's *he* looking for?" you ask three hundred *people*.
+    "No?" you say. A lighter snaps in the third row, the hand's trembling, it belongs to an old gentleman. You haven't got a cigarette. You bend down and light one of the lanterns, and hold it up. It shines on the ladder at tank four, on a pair of overalls, on a crowbar. "What's he looking for?" you ask three hundred people.
     !clue tin
-* "*Please*." *Take* it. And put it round the *waiter*. [reputation+17, thrill+18, bold, gaverobe]
+* "Please." Take it. And put it round the waiter. [reputation+17, thrill+18, bold, gaverobe]
     Preston Hale's holding the robe by the hanger, he's smiling with all his teeth. "*Please*," you say, nicely. He's satisfied, he hands it over. There's a waiter standing next to you who's been staring at his shoes so desperately that he's got tears in his eyes. He's soaked. You hang it round him. "You're cold," you tell him. "*You're* not?" says he.
-    "Oh, *I*," you say, blue-lipped, bare, scarlet, with your chin up, "I'm an *art installation*." It begins with the women. It isn't applause at first, they just come closer, one takes off her wrap, one her shawl; they aren't giving them to you. They're putting them down on the ground, in front of the ice tub, one next to the other, so that you'd got something to walk on. Preston Hale's still holding the *hanger*.
-* The *champagne*. *Magnum*. *Shake* it. *Aim*. [thrill+22, leverage+15, shotcork]
+    "Oh, I," you say, blue-lipped, bare, scarlet, with your chin up, "I'm an *art installation*." It begins with the women. It isn't applause at first, they just come closer, one takes off her wrap, one her shawl; they aren't giving them to you. They're putting them down on the ground, in front of the ice tub, one next to the other, so that you'd got something to walk on. Preston Hale's still holding the *hanger*.
+* The champagne. Magnum. Shake it. Aim. [thrill+22, leverage+15, shotcork]
     You need both hands for it. So be it. *PLOPP.* It hits the man with the crowbar on the backside, at eleven metres. He yelps, he slides down four rungs. The rest of it goes over the white dinner jacket. You keep your thumb on it. You walk after him, barefoot, bare as a peeled egg, with a foaming magnum on your hip like a fireman, and he walks backwards right through his own party.
-    "That's a *Dom Pérignon*!" cries somebody in pain. "It's a *'96*!" cries someone else. "Then *drink*!" you say and turn round. They open their mouths! Three hundred bankers, brokers and dentists. You water them like a flower bed. The towers are singing. It's only when the bottle's empty that you notice what you're looking like. You put it in *front* of you. It's a bit *narrow*.
-* The *lawyer*. "*That's* my dress. I'd like it *back*. *Now*." [reputation+18, leverage+17, bold, reclaimeddress]
+    "That's a *Dom Pérignon*!" cries somebody in pain. "It's a '96!" cries someone else. "Then drink!" you say and turn round. They open their mouths! Three hundred bankers, brokers and dentists. You water them like a flower bed. The towers are singing. It's only when the bottle's empty that you notice what you're looking like. You put it in front of you. It's a bit narrow.
+* The lawyer. "That's my dress. I'd like it back. Now." [reputation+18, leverage+17, bold, reclaimeddress]
     She's looked at you for quite some time. Then Ivy Okoro puts down her folder, her flask, she turns her back on you. "The zipper sticks," says she. "I know," you say. And you stand there in front of three hundred people and nine towers, an undressed woman undoing another one, with wet fingers. She steps out of it. She's got a petticoat on underneath, an awful one, with a darn.
-    "Sauce," says she and shrugs, "on mine." You put it on. It's still warm from her. It's got one hole more than it had. In the left cup there's a slip of paper, you feel it when you breathe in, you pull it out in front of everybody. It's a receipt. *Ladder removal, one woman, one dress. $200. P. Hale.* "I never throw *anything* away," says Ivy *Okoro*.
+    "Sauce," says she and shrugs, "on mine." You put it on. It's still warm from her. It's got one hole more than it had. In the left cup there's a slip of paper, you feel it when you breathe in, you pull it out in front of everybody. It's a receipt. *Ladder removal, one woman, one dress. $200. P. Hale.* "I never throw anything away," says Ivy Okoro.
     !clue dress
 !heart off
 -> g4_house
@@ -34,7 +34,7 @@ He's looking past you while he says it. Everybody's looking at you, three hundre
 !show lorraine smile, preston cold
 !sound applause
 {loweredarms ? Somebody's put a tablecloth round you. You didn't ask. You've got a lantern in your hand and won't give it back. | {gaverobe ? You're walking on silk. They've found something for you, it's a sash, a hat and a very long pair of gloves. | {shotcork ? You've got a tablecloth on. You smell like New Year's Eve. | {reclaimeddress ? You've got a dress on. You'd forgotten how much *lighter* one is with one's own zipper stuck. | They've put a tablecloth round you.}}}}
-lorraine: Well, that was a *landing*, says an old lady with opera glasses. She's taken your arm. She's seventy-eight, she's got the calves of a colt. "Battle. 14C. I did eleven years of high kicks two blocks from here. I know a good entrance."
+lorraine: Well, that was a landing, says an old lady with opera glasses. She's taken your arm. She's seventy-eight, she's got the calves of a colt. "Battle. 14C. I did eleven years of high kicks two blocks from here. I know a good entrance."
 She steers you to the railing, where the forty are standing. They've dressed up. They've got pens in their hands.
 lorraine: They'd like to ask you something, honey, says she. "They think that you're the Oracle."
 "Should we sign?" asks a man with a hearing aid.
@@ -42,20 +42,20 @@ lorraine: They'd like to ask you something, honey, says she. "They think that yo
 ~ unknown
 < Tell them YES. One word, {name}. They'll believe you, you've been up there in the dark. Then you get everything. The photo, all copies, and two hundred thousand. Otherwise I'll tell them what I really know about you: that you weren't even invited
 !heart
-They're looking at you, forty of them. It's a look you haven't had tonight, it isn't on your skin, it goes further in, it hurts more. Behind them's the railing, and behind that, all of New York with its feet up. "Two hundred *thousand*," says a voice in your bare ear, very low, for he's standing right behind you by now. "Do you know what they'll do with that old *barrel*? They'll make *planters* out of it."
+They're looking at you, forty of them. It's a look you haven't had tonight, it isn't on your skin, it goes further in, it hurts more. Behind them's the railing, and behind that, all of New York with its feet up. "Two hundred *thousand*," says a voice in your bare ear, very low, for he's standing right behind you by now. "Do you know what they'll do with that old barrel? They'll make planters out of it."
 ? They're waiting. You're sticky. You're nobody's *oracle*.
-* "I'm not *anybody*. I crashed a party on *nineteen*. I was *hot*." [reputation+24, exposure+15, bold, confessedcrash]
+* "I'm not anybody. I crashed a party on nineteen. I was hot." [reputation+24, exposure+15, bold, confessedcrash]
     It's so quiet that the ice settles. You've gone red, more than ever before tonight, it's much worse than without the tablecloth. "I don't know anything," you say. "I sat in the dark and made my voice deep. I was scared. Somebody'd got a photo of me, and I'd have told you anything he wanted, about ten minutes ago."
-    The man with the hearing aid's turned it up. "*Who's* got a photo?" "The one who'd like you to *sign*," you say. They look over your shoulder, all forty of them, very slowly. "I was hot, too," says the hearing aid. He's looking at his pen. "I've been hot since *June*. He'd had the air shut off. He said it was the *pipes*." He's put the cap back *on*.
-* "What did he *promise* you? *Each* of you. *Loud*." [leverage+23, reputation+15, askedpromise]
-    "Forty thousand," says a woman in blue. "Forty?" says the one next to her. "He'd told me *thirty*, and that I shouldn't tell anyone." "*Twenty-two*." "A year's *parking*." "I haven't got a *car*." It's getting louder. They've lived next to each other for thirty years and have never talked about it, one doesn't, one says good morning.
-    You're standing in the middle of them with your bare shoulders and a tablecloth, and turn from one to the next like the hand of a clock. "He told me that I was the last one," says someone, very small. "That you'd all signed already. That they were *waiting* for me." There are eleven who'd been the *last* one. Preston Hale has his joke ready. He's got his mouth open. It isn't *coming*.
-* "*Dance* with me first, Mr *Hale*. Then I'll *tell* them." [thrill+21, exposure+17, dancedhale]
+    The man with the hearing aid's turned it up. "*Who's* got a photo?" "The one who'd like you to sign," you say. They look over your shoulder, all forty of them, very slowly. "I was hot, too," says the hearing aid. He's looking at his pen. "I've been hot since *June*. He'd had the air shut off. He said it was the pipes." He's put the cap back on.
+* "What did he promise you? Each of you. Loud." [leverage+23, reputation+15, askedpromise]
+    "Forty thousand," says a woman in blue. "Forty?" says the one next to her. "He'd told me *thirty*, and that I shouldn't tell anyone." "Twenty-two." "A year's parking." "I haven't got a car." It's getting louder. They've lived next to each other for thirty years and have never talked about it, one doesn't, one says good morning.
+    You're standing in the middle of them with your bare shoulders and a tablecloth, and turn from one to the next like the hand of a clock. "He told me that I was the last one," says someone, very small. "That you'd all signed already. That they were *waiting* for me." There are eleven who'd been the last one. Preston Hale has his joke ready. He's got his mouth open. It isn't coming.
+* "Dance with me first, Mr Hale. Then I'll tell them." [thrill+21, exposure+17, dancedhale]
     He's a good dancer. He's got one dry hand on your bare back. "You're smarter than you look," says he against your cheek. "What do I look like?" "*Wet*." He's laughing, everyone's watching you, Otis Bird's playing something slow and very low. You lay your head on his shoulder. You go through his jacket with two fingers. There's a phone, there's a key as big as a hand, it says *4* on it.
-    And there's something else. It's a photograph, an old one, with a deckle edge: a man in overalls, a woman, a coffee can on a boiler. "What was that like?" you ask. "Down there?" He misses a step. It's the first one. "*Loud*," says Preston Hale. "It was always so loud. One heard you *bathing*." He's looking at you as if *you'd* been in his *jacket*.
-* *Climb* on the *bar*. *Tablecloth* off. "*That's* what it looks like when somebody's got *nothing*. Do you *want* that?" [exposure+25, reputation+19, thrill+14, bold, showednothing]
+    And there's something else. It's a photograph, an old one, with a deckle edge: a man in overalls, a woman, a coffee can on a boiler. "What was that like?" you ask. "Down there?" He misses a step. It's the first one. "*Loud*," says Preston Hale. "It was always so loud. One heard you bathing." He's looking at you as if you'd been in his jacket.
+* Climb on the bar. Tablecloth off. "That's what it looks like when somebody's got nothing. Do you want that?" [exposure+25, reputation+19, thrill+14, bold, showednothing]
     You hadn't planned it like that. You're standing up there between lemons and olives, as you got out of the tank, with goosebumps and your ribs going up and down. The towers want to cheer. It gets stuck. "I had a dress when I came," you say. "I had a ladder. It took him one minute, because I wasn't paying attention. It was so *hot*, and I was floating, and I was thinking about nothing."
-    You look at the forty of them. You'd like to cover yourself, everything in you wants to. You keep your arms where they are. "You've got a kitchen. You've got a chair by the window. He's got his hand on your *plug*." Lorraine Battle has taken off her glasses. "*Shoulders* back," she says hoarsely. A pen's fallen into the *ice*.
+    You look at the forty of them. You'd like to cover yourself, everything in you wants to. You keep your arms where they are. "You've got a kitchen. You've got a chair by the window. He's got his hand on your *plug*." Lorraine Battle has taken off her glasses. "Shoulders back," she says hoarsely. A pen's fallen into the ice.
 !heart off
 -> g5_crowbar
 
@@ -68,7 +68,7 @@ They're looking at you, forty of them. It's a look you haven't had tonight, it i
 {confessedcrash ? None of them's signed. They're standing round you like a fence with hearing aids. | {askedpromise ? The forty of them are still doing sums. It adds up to something ugly. | {dancedhale ? You've got a key in your tablecloth. It's cold, it's lying right against your stomach. | {showednothing ? Lorraine's put her own shawl round you. It's got sequins missing. | It's a tobacco tin.}}}}
 "Boss?" says the man. "Was it *this*?"
 !clue tin
-And three hundred people can see it on him, how it goes right through him, from his hair to his patent leather shoes. No one's ever looked at *you* like that tonight.
+And three hundred people can see it on him, how it goes right through him, from his hair to his patent leather shoes. No one's ever looked at you like that tonight.
 Everybody's staring at him, and you're standing there with your bare wet shoulders, still blushing, and for the first time in three hours not one of them's looking at you. It'd never been about you. You were the band. You were the shrimp. You were what one *looks* at.
 lorraine: That's mine, says Lorraine Battle. "I put that there in '77. When his father wanted to burn it."
 !buzz
@@ -79,40 +79,40 @@ lorraine: That's mine, says Lorraine Battle. "I put that there in '77. When his 
 !heart
 Now they know how that feels. You can see it running through them, from one to the next: three hundred hands go to a collar, a neckline, a fly. They've gone quite white. They've been laughing about your knees since eleven o'clock. The man with the crowbar's holding the tin out over the edge, over twenty-two floors, he doesn't know whom to give it to.
 ? They're trembling, they're scarlet, they're holding on to their straps and their shame. And you're the only person on that roof who's got nothing *left*.
-* "*Send* them. *Go* on. *I'll* go first. *Everybody*: it doesn't *hurt*." [reputation+27, thrill+24, exposure+18, bold, wentfirst]
-    You let the thing drop, the tablecloth, the shawl. You're standing there. "*There*," you say. "It's cold for about a minute. Then somebody'd like to know if you want some shrimp." No one laughs. Someone's sobbed. It's the waiter who's the first, he's undone his bow tie, only that, he's put it on the bar as if it weighed a ton.
-    "He's got me *singing*," says the bass. "In the tub. *Ballads*." "He's got me crying," says a broker. They look at each other. It's as if somebody'd opened a window in a sickroom. "Press *send*, Preston!" calls the woman in blue. "I've got *good legs*!" He's got his thumb on it. It's a very small screen. One can see from here how it *trembles*.
-* The *tin*. *Run*. *Jump*. Straight *through* the buffet. [thrill+28, exposure+20, leverage+15, bold, jumpedtin]
+* "Send them. Go on. I'll go first. Everybody: it doesn't hurt." [reputation+27, thrill+24, exposure+18, bold, wentfirst]
+    You let the thing drop, the tablecloth, the shawl. You're standing there. "There," you say. "It's cold for about a minute. Then somebody'd like to know if you want some shrimp." No one laughs. Someone's sobbed. It's the waiter who's the first, he's undone his bow tie, only that, he's put it on the bar as if it weighed a ton.
+    "He's got me singing," says the bass. "In the tub. Ballads." "He's got me crying," says a broker. They look at each other. It's as if somebody'd opened a window in a sickroom. "Press *send*, Preston!" calls the woman in blue. "I've got *good legs*!" He's got his thumb on it. It's a very small screen. One can see from here how it trembles.
+* The tin. Run. Jump. Straight through the buffet. [thrill+28, exposure+20, leverage+15, bold, jumpedtin]
     You take the bar as a springboard. You fly past the lanterns without any clothes to speak of, over two rows of heads, one hears a great "*Ooooh*", it comes from nine sides, and get hold of an iron leg, an ankle, an overall. The man yells. He lets go of it, naturally.
-    The tin's turning over in the air, in the light, it's falling past the edge; you're hanging head down over Eighty-Eighth Street with your knees hooked round a pipe, bare, upside down, and stretch until something in your shoulder says *crack*. *Clack.* You've got it. You're holding it by the lid. "*Bravo!*" somebody calls, a hundred metres down there, from a taxi. You swing. The whole blood of your body's in your ears. "Would somebody," you say, "be so *kind*."
-* The *key*, the *valve*, the *roof* light: "*Otis!* Something *loud*!" And under *cover* of that: *swap*. [leverage+28, thrill+18, swappedtin]
+    The tin's turning over in the air, in the light, it's falling past the edge; you're hanging head down over Eighty-Eighth Street with your knees hooked round a pipe, bare, upside down, and stretch until something in your shoulder says crack. Clack. You've got it. You're holding it by the lid. "*Bravo!*" somebody calls, a hundred metres down there, from a taxi. You swing. The whole blood of your body's in your ears. "Would somebody," you say, "be so *kind*."
+* The key, the valve, the roof light: "Otis! Something loud!" And under cover of that: swap. [leverage+28, thrill+18, swappedtin]
     He's got one left, he's been saving it. It goes up like a skyscraper. All heads fly up, three hundred of them, for as long as one can hold one's breath at fifty-eight. That's the thing about looking. You've learned it from the wrong end. You take the shortbread off the coffee table, you're up the ladder and down again, bare heels, not a sound; and when the trumpet breaks off, the man with the crowbar's holding a tin.
-    It's got a Scottish castle on it. Preston Hale tears it out of his hand. He opens it. He looks into it for a very long time. "*Shortbread*," says he. You're standing at the railing between forty people, in a tablecloth, you've got an old lady's arm round your bare shoulders, and are reading her something *aloud*.
-* "He's *right*. I haven't been *invited*. Has *he*? *Who* does this house *belong* to?" [leverage+24, reputation+22, bold, askedowner]
+    It's got a Scottish castle on it. Preston Hale tears it out of his hand. He opens it. He looks into it for a very long time. "*Shortbread*," says he. You're standing at the railing between forty people, in a tablecloth, you've got an old lady's arm round your bare shoulders, and are reading her something aloud.
+* "He's right. I haven't been invited. Has he? Who does this house belong to?" [leverage+24, reputation+22, bold, askedowner]
     "Me," says he. "Since yesterday it's theirs." He's nodding at two men in grey. "Show me the paper," says one of the grey ones, he's had a bad feeling for an hour. Lorraine Battle's taken the tin. No one stops her. She's got a way of walking. She breaks the wax with a cake knife. She puts on the glasses of the man with the hearing aid, and reads, and it gets quieter from word to word.
-    "*To whoever shall be living there. In equal shares. For ever.*" "Forty," somebody says. "Forty-*one*," says Lorraine Battle. She's looking at a man with a hat and a trumpet, who's trying to make himself small. "He's had tank *two* since the winter. You think I'm *deaf*?" The two in grey have shut their *briefcases*.
+    "*To whoever shall be living there. In equal shares. For ever.*" "Forty," somebody says. "Forty-*one*," says Lorraine Battle. She's looking at a man with a hat and a trumpet, who's trying to make himself small. "He's had tank two since the winter. You think I'm deaf?" The two in grey have shut their *briefcases*.
 !heart off
 -> g5_choose
 
 :: g5_choose @party
 !show preston worried, ivy smile
 {wentfirst ? They're standing round without ties, without wraps, without shoes. It's a completely different party. | {jumpedtin ? They've hauled you in by your feet. You're upright again. The world isn't, quite. | {swappedtin ? He's eating a piece of shortbread. He doesn't seem to notice. | {askedowner ? *Forty-one.* Otis Bird's taken off his hat. He's looking for somewhere to put it. | It's two in the morning.}}}}
-*Tick*, goes the tank behind you. *Tick.* It's nearly dry.
-ivy: The deed's good, says Ivy Okoro. She's read it four times, she's quite pale. "It's *beautiful*. There's only one condition. *That the water be kept clean.* Somebody's got to do it, they've got to put in a name. The one with the *valve*. It's in the small print. (She swallows.) Whoever's got the valve decides who's *living* here."
+Tick, goes the tank behind you. *Tick.* It's nearly dry.
+ivy: The deed's good, says Ivy Okoro. She's read it four times, she's quite pale. "It's *beautiful*. There's only one condition. *That the water be kept clean.* Somebody's got to do it, they've got to put in a name. The one with the valve. It's in the small print. (She swallows.) Whoever's got the valve decides who's *living* here."
 ~ unknown
 < I'll delete all the photos. I'll forget your name. That's my last deal, I haven't got anything else to threaten you with
 ~ unknown
 < Two hundred thousand, {name}. Three. I'll get it somehow. Or take the key and be somebody. You know what it's like at the bottom. Don't you want to know what it's like with your hand on the PLUG?
 !heart
 It's a wheel, it's red, it's as big as a dinner plate. Forty people look at you. They're so tired. They've put down their pens and don't know what to do with their hands. "You did it," says the man with the hearing aid. "You do it. You were *in* there." You've got a tablecloth on. It's an odd feeling.
-? For three hours somebody up there has been deciding how much of you there is to be *seen*.
-* The *key*. The *wheel*. "*Give* it to me." [leverage+30, thrill+20, bold] -> g6_house
+? For three hours somebody up there has been deciding how much of you there is to be seen.
+* The key. The wheel. "Give it to me." [leverage+30, thrill+20, bold] -> g6_house
     It's heavy. It fits into your hand as if it'd been *waiting* there.
-* The *three hundred thousand*. For *each* of them. And you *sign* for it. [leverage+20, reputation-6] -> z_signed
-    "*Each?*" says Preston Hale. Then he's got his *pen* out.
-* "I'm *hot*. I'd like to be shown the *pool*." To the men in *grey*. [thrill+12, exposure+14] -> z_show
-    They look at one another. "On the *sixtieth*?" says the taller one. "It's got a glass *floor*."
-* {if lanternout or saidno or askeddress or swappedarms} "*One* moment. Why isn't it *empty*? It's been running since *eleven*." [thrill+20, leverage+15] -> x_bucket
+* The *three hundred thousand*. For each of them. And you sign for it. [leverage+20, reputation-6] -> z_signed
+    "*Each?*" says Preston Hale. Then he's got his pen out.
+* "I'm hot. I'd like to be shown the pool." To the men in grey. [thrill+12, exposure+14] -> z_show
+    They look at one another. "On the *sixtieth*?" says the taller one. "It's got a glass floor."
+* {if lanternout or saidno or askeddress or swappedarms} "One moment. Why isn't it empty? It's been running since eleven." [thrill+20, leverage+15] -> x_bucket
     They all look at the tank. It ought to have been dry an hour ago. On the back ladder there's a small wet *sound*.
 
 == 6 | On the House | roof | lorraine soft, preston sad
@@ -126,15 +126,15 @@ It'd been such a hot summer again. The city'd put out a notice that one should s
 You'd sat there in a buttoned shirt while the whole house sweated, bare-shouldered, barefoot, and everybody had said please. Mrs Battle in 14C had been taking a bath every evening. *Every* evening. One hears that, up there. It runs right past you.
 You'd gone and stood by the wheel. It was red, it was cool. You'd only wanted to rest your hand on it. Down there on the fourteenth floor somebody'd been singing, quite contentedly, with her feet on the edge of the tub. You'd known just how much was in it. You'd known it down to the centimetre. "One's got to draw the line somewhere," you'd said out loud.
 ? It'd been so quiet up there that you'd heard your own *voice*.
-* *Turn* it. Only ten *centimetres*. So that she *knows*. [leverage+34, thrill+8, exposure+4]
+* Turn it. Only ten centimetres. So that she knows. [leverage+34, thrill+8, exposure+4]
     *Glug.* The singing'd stopped. You'd had to laugh, it was such a funny little silence. "*Hello?*" someone had called up the pipe. "Honey? The water's going *down*." You'd put your ear to the iron. You could see it in front of you, how it crept down over her, the shoulders, the knees, and how she'd reach for the towel.
-    "It's in the rules, Mrs Battle," you'd said into the pipe, deep, from inside. It'd boomed. For a moment you'd not known where you'd heard that voice before. On the balconies all round, a thousand people had looked across, and then they'd quite quickly looked somewhere else. It'd been the first time that no one had *waved*. You'd rubbed your bare arms. It'd been ninety-nine *degrees*.
-* The *wheel*. Take it *off*. *Throw* it. As *far* as you can. [reputation+31, thrill+26, bold]
+    "It's in the rules, Mrs Battle," you'd said into the pipe, deep, from inside. It'd boomed. For a moment you'd not known where you'd heard that voice before. On the balconies all round, a thousand people had looked across, and then they'd quite quickly looked somewhere else. It'd been the first time that no one had *waved*. You'd rubbed your bare arms. It'd been ninety-nine degrees.
+* The wheel. Take it off. Throw it. As far as you can. [reputation+31, thrill+26, bold]
     It'd been rusted on. You'd hung on to it with your whole weight, you'd braced your bare feet against the pipe, it'd squealed like a pig, and then you'd been sitting on your behind with a red wheel in your lap. You'd got up on the railing. "*HEADS!*" you'd yelled. It'd flown well.
-    It'd flown over Eighty-Eighth Street like a flying saucer, it'd glinted, a thousand people had followed it with their heads, and then there'd been a *plonk*, from the river. It'd been quiet. Then somewhere below you a tap had been turned on. Then a second one. Then the entire house had started to sing, all the pipes, from the cellar up. "*Thank* you, dear," someone had called up from the drain. "Do you want to come *down*? There's room for *two*."
-* *Down* to *14C*. *Barefoot*. *Knock*. "How do you *do* that? With the *singing*?" [reputation+27, exposure+21, thrill+16]
-    She'd opened up in her bathrobe with foam on her chin. She'd looked at you, at your list, at the pencil behind your ear. "You're dry as a *bone*, honey," said Lorraine Battle. "When were you last *in*?" You'd not been able to say. She'd got seven tubs in there, still, side by side, she'd never got round to giving them back. They were all full.
-    There'd been the woman in blue, the hearing aid with his eyes shut, Ivy Okoro with a cucumber. They'd made room. You'd stood there. It'd been harder than at the tank, it really had, with nobody chanting. You'd put down the list. Then you'd let the other things fall on top of it, and had got in, up to your chin. "Well?" somebody'd asked. "*Ah*," you'd *said*.
+    It'd flown over Eighty-Eighth Street like a flying saucer, it'd glinted, a thousand people had followed it with their heads, and then there'd been a *plonk*, from the river. It'd been quiet. Then somewhere below you a tap had been turned on. Then a second one. Then the entire house had started to sing, all the pipes, from the cellar up. "Thank you, dear," someone had called up from the drain. "Do you want to come down? There's room for two."
+* Down to 14C. Barefoot. Knock. "How do you do that? With the singing?" [reputation+27, exposure+21, thrill+16]
+    She'd opened up in her bathrobe with foam on her chin. She'd looked at you, at your list, at the pencil behind your ear. "You're dry as a *bone*, honey," said Lorraine Battle. "When were you last in?" You'd not been able to say. She'd got seven tubs in there, still, side by side, she'd never got round to giving them back. They were all full.
+    There'd been the woman in blue, the hearing aid with his eyes shut, Ivy Okoro with a cucumber. They'd made room. You'd stood there. It'd been harder than at the tank, it really had, with nobody chanting. You'd put down the list. Then you'd let the other things fall on top of it, and had got in, up to your chin. "Well?" somebody'd asked. "Ah," you'd said.
 !heart off
 !pause
 !hide
@@ -145,5 +145,5 @@ At midnight they put out the lanterns. Then one of them's got to go up. They dra
 "*WHO DISTURBS MY SLEEP?*" booms the tank in the end.
 They all put back their heads.
 No one goes near the planks. It's a rule, it's the only one. They stand there with their drinks and look very hard at the *moon*.
-"We'd just like to know if you're all *right*," you call up.
+"We'd just like to know if you're all right," you call up.
 !end house

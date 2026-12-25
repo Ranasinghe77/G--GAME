@@ -30,7 +30,7 @@ tove: Oh no. (She looks at the bird. She looks at Torvald.) Oh no, please.
 {if to_knows}
 "Warmer," you say to her, quite softly. "You said that people are pleased to see the police."
 {/if}
-tove: *Truth.* (She's shut her eyes.) I'm a bailiff. I'm not on holiday. I've been trying to give that man an envelope since Tuesday, and every time he tells me a *story*.
+tove: *Truth.* (She's shut her eyes.) I'm a bailiff. I'm not on holiday. I've been trying to give that man an envelope since Tuesday, and every time he tells me a story.
 You could hear a sock drop. Torvald Krogh's still smiling. It's just that there's nobody behind it any more.
 ? You've got the next card in your hand. It could be a truth. It could be a dare. It's lying between a man and his wife.
 * Deal it to Torvald. "I dare you to open it." [thrill+8, leverage+6]
@@ -41,8 +41,8 @@ You could hear a sock drop. Torvald Krogh's still smiling. It's just that there'
     They both look at it. It's not the raven. It's only a fox with a lantern. It's Torvald who picks it up, in the end.
 torvald: They're gone. (It's quite a small voice. You wouldn't have thought that he owned one.) The ships. All eleven. In August. I was going to tell you at Christmas. And then you'd got that dress on.
 ragna: I've known since August, you great ox. I open the *post*.
-torvald: You *knew*? You let me go on about the whale?
-ragna: I *like* the whale.
+torvald: You knew? You let me go on about the whale?
+ragna: I like the whale.
 There's a pause. It might go either way. Then he starts to laugh, and it isn't the foghorn. It's something quite different, it's wet, and he's got his face in her diamonds.
 tove: I'm supposed to seize those, says Tove, and blows her nose. {to>=2 ? You filled my glass, {name}. I ought to have known. | } (She looks at you, over her handkerchief.) Glass isn't on the list.
 ? It's half past twelve. The room's got warmer, and the wood's no nearer.
@@ -64,9 +64,9 @@ mikkel: I haven't been on a pair of skis for two years. (He says it to the card.
 ? Nobody's laughing. You've got a pack of cards in your hand, and it turns out that it's loaded.
 * "Then I dare you to be bored. For ten minutes. With us." [reputation+8, mi+2]
     He sits there. He doesn't know what to do with his hands. After four minutes Ragna gives him her wool to hold. After ten he's asleep, sitting up, with his mouth open, like a proper person.
-* "Four hundred thousand people, and you tell *us*." [reputation+6, mi+1]
+* "Four hundred thousand people, and you tell us." [reputation+6, mi+1]
     mikkel: You can't press *like*, he says. (He looks round.) That's quite nice, actually.
-* "Now you deal one to *me*." [thrill+8, dealt_me]
+* "Now you deal one to me." [thrill+8, dealt_me]
     He draws for a long time. It's a dare. "Dance," says Mikkel. "With the one that you trust least."
 {if dealt_me}
 You get up. You go round the table, past Torvald, past the woman with the green finger. You hold out your hand to the shy one.
@@ -109,9 +109,9 @@ sunniva: Truth. (She folds her hands.) It's my house. My grandfather built it. I
     She takes the phone out of her mending. She lays it on the table, next to the card. "It's so much easier with feathers," says Sunniva.
 * "You stood out there yourself." [reputation+7, su+2]
     sunniva: Four hours. (She smooths the sock.) I had on a green dress. I'd sewn it for it. I thought: I'll know him by the lantern.
-* "And what were *we* supposed to be? The audience?" [leverage+6, thrill+4]
+* "And what were we supposed to be? The audience?" [leverage+6, thrill+4]
     ragna: Oh, hush, my dear. (But she's sat up.) We've all been worse things.
-sunniva: I only wanted to see if he'd go. And if one of you would *want* to. (She's looking into the red.) I've been wondering for six winters whether that's a thing that people do. I thought, if one of them gets up, just one, then it wasn't me. Then it was only *him*.
+sunniva: I only wanted to see if he'd go. And if one of you would *want* to. (She's looking into the red.) I've been wondering for six winters whether that's a thing that people do. I thought, if one of them gets up, just one, then it wasn't me. Then it was only him.
 Nobody has got an answer to that. {ra>=2 ? Ragna's put down her cards. She gets up, in all her glass, and goes round the table, and sits down on the arm of that chair. She doesn't say a word. | The fire falls in on itself.}
 Then there's a chair scraping. It's the shy one.
 -> d5_name
@@ -153,7 +153,7 @@ You're sitting in front of the stove, with the box on your knees. You're putting
 > Is that good or bad?
 < I don't know. I never thought about what comes after
 ? She's typing that upstairs, and he's most likely looking over her shoulder. What do you do with it?
-* Keep it in the box. "It needs somebody who knows when *not* to deal it." [leverage+10, thrill+5] -> d6_house
+* Keep it in the box. "It needs somebody who knows when not to deal it." [leverage+10, thrill+5] -> d6_house
     There's a creak on the stairs. It's not the seventh. She must have been listening.
 * {if saw_boots and ra>=2} Read it out once more, slowly. There's something that it doesn't say. [reputation+9, thrill+6] -> x_seven
     *Go out, as you are.* You count the boots in the hall. You count the people. You start to smile.

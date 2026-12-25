@@ -12,7 +12,7 @@ And at the ferry office the clerk looks up from his fan and sighs. "It's still T
 ? You've got a stitch, and she has got a head start, your dress and your name.
 * Stop running. Think. Where would you go with two loaves of bread? [leverage+7, bread_trail]
     The white one was already started. You look down. There's a crumb on the third step. There is another on the fifth. God bless a greedy woman.
-* Take off your sandals and *run*. [thrill+8, exposure+3]
+* Take off your sandals and run. [thrill+8, exposure+3]
     You go over a wall, through somebody's washing, and past a goat that has clearly seen all of this before. Yellow, at a corner. Yellow, behind a fig tree. A door bangs.
 * Text her. [thrill+5]
     ~ number
@@ -41,7 +41,7 @@ He's standing so as to block your view of the corridor. He's not built for it. {
     jerko (worried): I can't answer that.
     "You mean that you won't."
     jerko: I mean if I open my mouth, it will be the truth. It's a defect. I've had it all my life.
-* "The court *says* she's dead. What do *you* say?" [leverage+7]
+* "The court says she's dead. What do you say?" [leverage+7]
     {doc_stops ? He remembers you noticing, last night, by the fig tree. He shuts his eyes. | He looks at the ceiling. It isn't any help.}
     jerko: I gave the court the temperature of the water. It was correct to one decimal place.
 * Hold out your wrist. "I've been running. You'd better check that." [thrill+7, pulse]
@@ -79,7 +79,7 @@ smilja: The court says no.
 * "Five rings. You got to the bell. What happened then?" [leverage+7]
     She stops chewing.
     smilja (cold): Good. Somebody can count.
-* "You dressed me up as your *ghost*." [leverage+5, angry_smilja]
+* "You dressed me up as your ghost." [leverage+5, angry_smilja]
     smilja: Yes.
     smilja (sad): I'm sorry about that. I've had nobody to be polite to except him, and he does enough for two.
 
@@ -176,7 +176,7 @@ smilja (angry): She held my *chin* up. When I was learning. She'd one hand under
     smilja (sad): Eleven?
 * Say nothing. Put the blanket round her, and hold on to both ends. [reputation+4, trust+1]
     She's all elbows. It takes a while. Then she's crying so hard that the tunnel does it with her, a whole platoon of women crying, away into the rock.
-* "You heard *left*, Smilja. You knew it as soon as you heard it." [leverage+5]
+* "You heard left, Smilja. You knew it as soon as you heard it." [leverage+5]
     smilja: Yes.
     smilja (sad): I think I knew it when I saw the g.
 
@@ -211,7 +211,7 @@ It's Wednesday. Tonight's the third night. Outside in the bay the sea's as flat 
 There's a ferry ticket on the stove, propped against the peaches. Half past five tomorrow morning. One passenger, in your name.
 
 ? Smilja's looking at the ticket. You're looking at Smilja.
-* "Come back tonight. Not for him. In front of *everyone*, and say it before he can." [leverage+8, thrill+5] -> c6_alive
+* "Come back tonight. Not for him. In front of everyone, and say it before he can." [leverage+8, thrill+5] -> c6_alive
 * "Use the ticket. Be me. I'll be you for a day." [exposure+6, reputation-4] -> c6_swap
 * "Dinka's never been last. Not in thirty-nine years. What if nobody were polite?" {if read_log} [thrill+9] -> x_plan
 * "First tell Frane. You owe him eleven days." [reputation+6, frane_clear, told_frane] -> c6_frane

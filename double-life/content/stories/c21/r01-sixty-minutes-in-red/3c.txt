@@ -13,7 +13,7 @@ mio: I can hear myself, says Mio Hanamura. (She points up. *Twenty-nine minutes,
 ~ screen
 < DARE 4
 < TAKE THE MICROPHONE FROM SOMEBODY WHO DOES NOT WANT TO GIVE IT TO YOU
-mio: Oh, she says. Oh, that's *clever*. (She's got hold of your hand.) He's not asking for *you*. He's asking for *us*.
+mio: Oh, she says. Oh, that's *clever*. (She's got hold of your hand.) He's not asking for you. He's asking for us.
 -> v4_radio
 
 :: v4_radio @voice
@@ -32,7 +32,7 @@ He's broadcasting live. To every screen.
 < DARE 4 DONE
 < north
 mio: *Air ends twelve north*. (She's reading it off your arm, half aloud, into an open microphone.) The whole city's just heard it. A woman under an umbrella stops walking.
-mio: North, she says again. The North *Tower*. That's where they've put the machines. He showed me. It's cold in there, and there's a light switch, and he said... (She's clapped her hand over her mouth.) He said that you can't hear a *thing*.
+mio: North, she says again. The North *Tower*. That's where they've put the machines. He showed me. It's cold in there, and there's a light switch, and he said... (She's clapped her hand over her mouth.) He said that you can't hear a thing.
 !clue window
 -> v5_start
 
@@ -42,7 +42,7 @@ mio: North, she says again. The North *Tower*. That's where they've put the mach
 There's a phone on the desk, it's got a list next to it. Mio's finger's going down it. *Machine room. Fire test, annual. Gas. 00:00.* She's reading it out, she can't help it, she reads everything out. She does it in the voice that she uses for *mind the gap*.
 mio: It takes the air out, she says. (It's ghastly. It sounds so friendly.) *Please make sure that nobody is in the room.*
 "Eighteen minutes," you say. {saw_fast ? "Seventeen, perhaps. No. It's fast, isn't it? He's put it a minute fast. He's saved himself one." | "Look at the clock on the wall. The red one's fast. He's put it a minute fast."}
-mio: That's so *like* him! She's crying and laughing. "He always comes a minute early! To *everything*!"
+mio: That's so *like* him! She's crying and laughing. "He always comes a minute early! To everything!"
 ? There's a whole desk of sliders in front of you, and twenty-six million people who are listening to two women breathing.
 * "Then we'll stop the clock. You're the clock." [leverage+10, mi+2]
     She looks at you. She looks at the red light. "I've never said *stop*," says Mio slowly. "They made me say *four hundred words*. That one wasn't on the list."
@@ -60,12 +60,12 @@ aoi: Why has it stopped being Teddy? she says, without moving her lips. It's com
 * "This is your clock speaking." [thrill+10, leverage+7, clockvoice]
     You do it in Mio's voice. You're not bad at it. There's a tiny jolt in that perfect neck.
 * "You shut a door at half past ten." [leverage+11, thrill+5]
-    aoi: That's a matter between me and... (She breaks off.) He wanted to take a *word* back, she says. On the last evening! He said, *You can't call it Air. I've been reading about the fire system.* I thought that he was being *difficult*.
+    aoi: That's a matter between me and... (She breaks off.) He wanted to take a *word* back, she says. On the last evening! He said, *You can't call it Air. I've been reading about the fire system.* I thought that he was being difficult.
 * Let Mio do it. [reputation+8, mi+3]
     mio: Ms Kisaragi? It's me. The numbers. (She's gone quite calm.) You've never asked me what I think, but I think you've left somebody in the cupboard.
 She's not moving. Behind her it says *14:20*. She's got three hundred journalists in front of her.
 aoi: He went *home*, says the little speaker. I heard the door.
-"You heard it *shut*," you say.
+"You heard it shut," you say.
 ~ screen
 < DARE 5
 < ASK HER WHAT SHE IS AFRAID OF
@@ -75,7 +75,7 @@ aoi: He went *home*, says the little speaker. I heard the door.
     It's quiet for a very long time. "That nobody'll come," says the most powerful woman in Tokyo. "To anything. Ever. That's why there's always a *clock*."
 * "He's got fourteen minutes. You've got one." [leverage+10, thrill+6]
     You can hear her breathing. It's got faster. It's the first thing about her that isn't perfect, and it suits her.
-* Turn up the slider. Let the *square* hear her answer. [leverage+9, exposure+6, reputation-3, public]
+* Turn up the slider. Let the square hear her answer. [leverage+9, exposure+6, reputation-3, public]
     She doesn't notice. "I *locked* it," she's saying. "I was so angry. I turned the key, and I thought, *let him sit there, and think about it*." It's coming down on three hundred journalists, from forty loudspeakers.
 -> v6_start
 
@@ -89,7 +89,7 @@ mio: She's got to get from there to there, says Mio. (She's measuring it with he
 * "Mio. What do they do when you say *mind the gap*?" [leverage+10, mi+2] -> v6_stop
     mio: They step back. (She's staring at you.) They all step *back*.
 * "What's the one word that they've never let you say?" [reputation+8, mi+2] -> v6_stop
-    mio: *Stop*, says Mio. (She says it as if she'd got a sweet in her mouth, and didn't know yet what it tasted of.)
+    mio: Stop, says Mio. (She says it as if she'd got a sweet in her mouth, and didn't know yet what it tasted of.)
 * "Let's give them something better to look at." Pull up your sleeves. [thrill+11, mi+1] -> v6_encore
     You look down at your red coat. You look at her silver dress. There's a balcony, it's got a railing, and it's right over the square.
 * {if saw_fast and wrote and ha>=4} Look at your arm. Read it to the end. There's still a word missing. [leverage+9, reputation+7] -> x_green
@@ -106,12 +106,12 @@ mio: *The lift in the North Tower goes directly to forty. The light is green. Th
 *03:10. 03:09.* She's in. There are no more cameras. There's only that number.
 ? Mio's looking at you. She's got her finger on the red button. Her lips are white.
 * "Say it." [thrill+10, mi+2]
-    mio: What if it doesn't listen to me? It's a *machine*. "It's *you*," you say.
+    mio: What if it doesn't listen to me? It's a machine. "It's you," you say.
 * Say it together. [reputation+9, thrill+7, mi+2]
     You count to three with your fingers, because you mustn't do it out loud.
 * {clockvoice ? "I can do your voice. I've done it once already." | "I'll do it, if you can't."} [leverage+7]
     mio: No, says Mio Hanamura. (She sits up very straight.) No. That's *my* clock.
-mio: *Stop.*
+mio: Stop.
 It isn't loud. It's how you'd say it to somebody that you like, who's just about to step off the kerb.
 *02:41*, says the city. *02:41.*
 There are eleven thousand clocks. There's not one of them moving.
@@ -125,7 +125,7 @@ Something's crackling in the little speaker. There's somebody panting. There's a
     She thinks about it. She leans forward. "*Good evening*," says Mio, to twenty-six million people. "*I'm Mio. How are you?*"
 * Turn off the light in the booth. Listen to it. [thrill+6, mi+1]
     It's so quiet. You can hear the rain on Tokyo. You'd never have thought that it had a sound of its own.
-* "Do *I* get to say one?" [thrill+8, leverage+5]
+* "Do I get to say one?" [thrill+8, leverage+5]
     She moves over. You've got the microphone. You'd got so much to say, all evening. "Bless you," you say.
 There's a new list. She wrote it herself. It's got four hundred words on it, and the first one's *stop*. They say that it's the safest city in the world, since then. Sometimes, late at night, between two trains, it asks you how your day's been.
 You've got a key to the booth. It's in case somebody important's *alive*.
@@ -138,7 +138,7 @@ mio: I've never been *seen*, says Mio. She's got hold of the drainpipe. {name}, 
 ? She's twenty-eight. She's been talking to ten million people a day for six years. Not one of them's ever turned round.
 * "They'll never get over the boots." [thrill+9, mi+2]
     She looks down. She starts to giggle. It's going out over all the loudspeakers, there's an open microphone in your sleeve, and down there they're all looking for where it's coming from.
-* Point down. "That one there. With the hat. Sing it to *him*." [reputation+8, mi+2]
+* Point down. "That one there. With the hat. Sing it to him." [reputation+8, mi+2]
     It's a fat man in a rain hat. He'll tell his grand-nephews about it.
 * Climb up on the railing, in all your red. Give them the first line. [thrill+12, exposure+9]
     Twenty thousand umbrellas tip backwards. It's like a field of flowers opening. There's a gap in it, all of a sudden, right through the middle, since they've all turned to *you*.
@@ -175,7 +175,7 @@ You've got to stand up for it. {ha>=6 ? You look into the lentil, over the red l
     It's quite quiet. It isn't as you'd say it to a crowd. It's as you'd say it to one person, in a dark kitchen, at three in the morning.
 * "My name's {name}. I need your help. It isn't a game." [reputation+12, leverage+6]
     And you can feel it. It's as if twenty-six million people had put down their cups.
-* "*DARE 6*," says Mio, in *the* voice. "*Everybody.*" [thrill+10, mi+3]
+* "*DARE 6*," says Mio, in the voice. "Everybody." [thrill+10, mi+3]
     She's got goose pimples on her arms. "I've always wanted to say that," she whispers.
 You tell them. It takes forty seconds. The window on the fortieth. Midnight. There's a lady who's got the key, and she's got to get through, and she can't run faster than the lights.
 mio: *When it goes green*, says Mio, over all the roofs, over all the bridges, on every platform. *When it goes green, please. Do not go.*
@@ -187,27 +187,27 @@ Nobody goes.
 Nobody. Not one shoe. There are three thousand people standing at the kerb, with their toes on the edge. It's the same at the next one. It's the same at all of them. The trains are standing in the stations with their doors open. The taxis have switched off their engines. There's a city of twenty-six million people, and it's holding its breath, because somebody hasn't got any.
 And through the middle of it, over all that empty, shining, red asphalt, there's one single woman running, in her stockings.
 ?10 She's getting slower. She's got her hand on her side.
-* "*Ganbatte*," you whisper into the microphone. [reputation+12, thrill+7]
+* "Ganbatte," you whisper into the microphone. [reputation+12, thrill+7]
     There's a second of silence. And then it comes back. Three thousand voices. Twenty thousand. It's running along beside her from street to street, it's carrying her, *ganbatte, ganbatte*, hang in there.
-* Turn off the clock. Give her *steps*. "One. Two. One. Two." [leverage+9, reputation+8]
+* Turn off the clock. Give her steps. "One. Two. One. Two." [leverage+9, reputation+8]
     They're clapping it. The whole of Tokyo's clapping it. She's running on it as if it was a floor.
-* Send Goro. "The third taxi, please. *Don't* stop it." [thrill+11, leverage+7]
+* Send Goro. "The third taxi, please. Don't stop it." [thrill+11, leverage+7]
     There's one engine starting, in all that silence. It's black, and old, and polished. The door opens like a wing. She doesn't even break her stride.
 There were two minutes and eleven seconds left when she turned the key. She'd got a very good speech ready. She sat down on the floor instead, and held on to his jumper.
 !heart off
 !bg rooftop
 !show haruki soft, mio smile
 You're all sitting on a roof, with noodles. It's nearly two. They haven't gone home down there. They're standing about at the crossings, and talking to each other, it's stopped raining, and nobody seems to want to be the first to go.
-haruki: I only needed *one*, he keeps saying. (He's got a blanket on. He's got a noodle in his hair.) One person who doesn't take it off. I'd never thought of asking *everybody*. (He's looking at you.) It's a terrible design mistake.
+haruki: I only needed *one*, he keeps saying. (He's got a blanket on. He's got a noodle in his hair.) One person who doesn't take it off. I'd never thought of asking everybody. (He's looking at you.) It's a terrible design mistake.
 "What was the sixth word?" you ask him.
 ? He's gone red. He takes your arm, and Mio hands him the lipstick.
 * Let him write it. [thrill+8, ha+3]
     It tickles. He's got very neat handwriting. *please*, it says, just under your elbow. He's looking at it. "You didn't need that one at all," says Haruki.
-* "No. Say it. I've only ever *read* you." [reputation+8, ha+3]
+* "No. Say it. I've only ever read you." [reputation+8, ha+3]
     He opens his mouth. He's a man who's run a whole city this evening. "Please," he says, and it's so quiet that you've got to come quite close.
 * Guess it. [leverage+6, ha+2]
-    "*Coffee*," you say. "With *milk*." He laughs so much that they've got to pat him on the back. He's still not got all of his air back.
-There's no perfume called *Air*. She called it *Green*. It doesn't smell of anything much. It smells a bit of rain. It's on the twenty-fourth of October that they do it, every year, at eleven minutes to twelve. It isn't in any calendar, nobody's organised it. The lights go green, and for one minute nobody goes.
+    "Coffee," you say. "With milk." He laughs so much that they've got to pat him on the back. He's still not got all of his air back.
+There's no perfume called Air. She called it Green. It doesn't smell of anything much. It smells a bit of rain. It's on the twenty-fourth of October that they do it, every year, at eleven minutes to twelve. It isn't in any calendar, nobody's organised it. The lights go green, and for one minute nobody goes.
 There's a red coat hanging behind your door. You've never worn it again.
 You sneeze, sometimes, in the street.
 And somewhere a vending machine says *bless you*.

@@ -39,11 +39,11 @@ He's a broad man in a long coat, and he's wearing a black patch over one eye. Th
 xaver: That's petrol, says Xaver.
 attila: When we've got it, the man's saying, quite softly. (It carries, in a courtyard.) Then you'll start with the wedding dresses. They burn best. By nine there'll be nothing left here for anyone to audit.
 ? Eleven hundred dresses. Thirty ladies without heads. The curtain that you'd hidden behind. You can feel Xaver next to you, he's gone quite cold.
-* "Does *she* know about that?" [leverage+8]
+* "Does she know about that?" [leverage+8]
     xaver: She'd throw herself in front of it, he says. She knows every one of them by its first *name*.
 * "How good is your paste, goldsmith?" [thrill+9, leverage+6, xa+1]
     He looks at you. He looks at what you're wearing. "By daylight?" he says. "Perfect. By night..." He swallows. "He'll have a lighter with him. They always do."
-* "Then we'll have to sell it to him. *Now*." [thrill+8, leverage+7]
+* "Then we'll have to sell it to him. Now." [thrill+8, leverage+7]
     xaver: *We*, he repeats. He says it as other people try on a hat.
 "What does a flame do?" you ask.
 xaver: The real ones are black, until there's fire behind them. Mine are always red. (He's biting his lip, he's already thinking with his fingers.) Soot. If I smoke the foil from the back, they'll be black as well. And if he holds a flame behind them, it burns off. For five seconds you'd see the red coming up, exactly as it ought to. Five. Perhaps six. After that you'd see that it's a Christmas bauble.
@@ -83,7 +83,7 @@ attila: A real garnet's dead, until there's a fire behind it, he says next to yo
 One.
 Two.
 ?7 Three. There's a smell of candles. It's starting to burn off.
-* Lean your head back, against his shoulder. "And what do *you* see?" [thrill+12, leverage+9, sees]
+* Lean your head back, against his shoulder. "And what do you see?" [thrill+12, leverage+9, sees]
     He doesn't answer. The flame's trembling. *He'd asked*, you think. *He asks every time.* There's a red lantern swinging in this yard, he'd walked straight past it, he'd said, *mind the green one*. He's got one eye. And it can't see red.
 * Blow it out. [leverage+7, thrill+8]
     It's dark. "I've got a neck, as well," you say. "I'd like to keep it." You can hear him breathing. And then, right by your ear, a very small, dry laugh.
@@ -93,7 +93,7 @@ Two.
 "It's the one," says his man. "No question, boss."
 attila: No question, repeats Attila Nemeth. (He's put the lighter away. He's rather hoarse.) Then take it off, signorina, and we'll get on with our evening.
 ? The one with the can has started to unscrew it. There's a wedding dress from 1810 on the first floor, right behind the window.
-* {sees ? "All those red stones, Herr Nemeth. And you can't see red." | "You've never told me what *you* see, Herr Nemeth."} [leverage+14, thrill+8] -> s5_deal
+* {sees ? "All those red stones, Herr Nemeth. And you can't see red." | "You've never told me what you see, Herr Nemeth."} [leverage+14, thrill+8] -> s5_deal
     There's a pause. It's got a whole life in it. "Who else knows that?" he asks, without moving his lips.
 * "Double or nothing." [thrill+11, leverage+6] -> s5_deal
     attila: I beg your pardon? "I'll toss you for it. If I win, you leave the can here." He's looking at you as if you'd spoken to him in the language of his grandmother.
@@ -125,8 +125,8 @@ xaver: I was *standing up*, he says. On the *top*! Did you see that? (He's got t
 :: s6_start @smith
 It's twenty to five. You've got a roof in an envelope. You've got one collar left, and it's false, and there's an empty case.
 And there's still something about it that isn't quite as it should be.
-{told_him ? "And he *knew*?" Xaver's been asking that since the courtyard. "He knew that it was mine, and he *took* it?" | "He never said a word about the foil," Xaver keeps saying.}
-xaver: She'll have what she needs, he says. (You're walking through the rooms, side by side, and it's so quiet, without the buckets.) I put mine in the case. The auditors come, they say *ahh*, and go. She pays for the roof. It'd all be in order. (He's stopped in front of the brass plate.) Only that it isn't there. The real one. Somebody's got it, and he's *said* nothing. For two years. That isn't what a thief does.
+{told_him ? "And he *knew*?" Xaver's been asking that since the courtyard. "He knew that it was mine, and he took it?" | "He never said a word about the foil," Xaver keeps saying.}
+xaver: She'll have what she needs, he says. (You're walking through the rooms, side by side, and it's so quiet, without the buckets.) I put mine in the case. The auditors come, they say *ahh*, and go. She pays for the roof. It'd all be in order. (He's stopped in front of the brass plate.) Only that it isn't there. The real one. Somebody's got it, and he's said nothing. For two years. That isn't what a thief does.
 {honest ? "I was dared to put it back," you say. "*It.* I haven't had it on yet." | "I haven't had it on yet," you say. "I took a photo of a Christmas bauble."}
 On the edge of case fourteen there's a sheet of paper lying. It hadn't been there before.
 *It is generally found that people look for a thing where it is valuable. One would only have to look, for once, where it has been forgotten.*
@@ -158,7 +158,7 @@ xaver: I can't see anything, he says. It's just *dark*. He sounds like somebody 
 One photograph. He took it. You can only see the garnets, and a bit of his sleeve.
 {xa>=12 ? You can still feel where his hands had been. | You can still feel the weight of it.} You put it back. You're the only ones who know what it cost. You press the case shut with your hips, both of you, at the same time, it goes *clack*. The brass plate's quite right, by the way. They're as black as currants.
 The roof was finished in June. It was an anonymous donor. She's never found out who'd mended the first hole, she only says that it's the one place that's *signed*. There's an X there, and an R, and after that somebody's scratched something with a hairpin.
-xaver: You could've written your *name*, he says. {name}, he says, trying it out. (You're sitting in the place with the dumplings. It's open until four.)
+xaver: You could've written your name, he says. {name}, he says, trying it out. (You're sitting in the place with the dumplings. It's open until four.)
 "I did," you say. "It's under the crack. You'd have to go up there and look."
 He puts down his fork. He's turned a bit pale. And then, very slowly, he puts on his jacket.
 !end seventh

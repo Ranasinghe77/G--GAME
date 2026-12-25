@@ -6,6 +6,7 @@ DIR="${1:?usage: tools/finish.sh content/stories/cNN/rNN-slug}"
 DIR="${DIR%/}"
 exec 9>/tmp/double-life-finish.lock
 flock 9
+python3 tools/story/calm.py "$DIR"
 node tools/finish.ts "$DIR" || exit 1
 TITLE="$(sed -n 's/^title: *//p' "$DIR/story.txt" | head -1)"
 ID="$(echo "$DIR" | sed -E 's#.*/(c[0-9]{2})/(r[0-9]{2})-.*#\1\2#')"

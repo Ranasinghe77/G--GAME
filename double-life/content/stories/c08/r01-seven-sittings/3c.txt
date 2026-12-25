@@ -12,10 +12,10 @@ There's a scream. It isn't yours. There's a man in a cardigan standing behind a 
 nalin: Don't come any nearer! I've got a *bat*!
 ? He's holding it the wrong way round.
 * "I'm from upstairs. I'm the one who sits still." [reputation+6]
-    The bat comes down. "The lady in the *window*," he says, reverently. "My wife's put a chair out on the pavement."
+    The bat comes down. "The lady in the window," he says, reverently. "My wife's put a chair out on the pavement."
 * "And you're the one who goes home at six." [leverage+7]
     nalin: I do go home at six. (He swallows.) I come back at eight. I sit here in the dark, and listen to somebody robbing me.
-* Hold up the lamp under your chin. "*Whooo*." [thrill+6, reputation+2]
+* Hold up the lamp under your chin. "Whooo." [thrill+6, reputation+2]
     He's laughing before he's finished screaming. After that you're friends. It's as quick as that, sometimes.
 * Put your finger to your lips. Point upwards. [leverage+6, thrill+4]
     *Tk. Tk. Tk.* You both put your heads back. There's plaster on his glasses, as fine as flour.
@@ -86,11 +86,11 @@ wout: You sit in the window. Like every week. So that she feels safe.
 !show nalin sad
 !hide wout
 He's caught up with you on the stairs. He's got his bat with him again, he's holding on to it. {saw_nalin ? "You saw it," he says. "The spoon." | "I don't take sugar," he says, out of nowhere. "I was *stirring*. Anyone could have seen it."}
-nalin: There can't be any light put on. Please. Not on *Tuesday*. (He's looking over his shoulder.) If he catches her he'll have the stones. If he's got the stones he'll have them tested. And they're glass.
+nalin: There can't be any light put on. Please. Not on Tuesday. (He's looking over his shoulder.) If he catches her he'll have the stones. If he's got the stones he'll have them tested. And they're glass.
 "All of them?"
-nalin: They came to me as glass! From Mr Stalpaert, with a certificate, with a *handshake*! He'd sold the real ones years ago. I put one on the wheel, and it cracked like a boiled sweet. Do you know what happens to a diamond cutter who bought *glass*? So I wrote down, *stolen*. (He's crying, very neatly, he takes his glasses off for it.) And on the Tuesday after that somebody came, and really stole them. I thought that I'd gone mad. I thought: *be quicker, please.*
+nalin: They came to me as glass! From Mr Stalpaert, with a certificate, with a *handshake*! He'd sold the real ones years ago. I put one on the wheel, and it cracked like a boiled sweet. Do you know what happens to a diamond cutter who bought glass? So I wrote down, stolen. (He's crying, very neatly, he takes his glasses off for it.) And on the Tuesday after that somebody came, and really stole them. I thought that I'd gone mad. I thought: *be quicker, please.*
 ? A thief who's stealing glass. A cutter who's praying for her. An investigator who's drawn it all in three colours. And somebody who can't tell which three.
-* "Does anybody in this house do anything *real*?" [thrill+6, reputation+4]
+* "Does anybody in this house do anything real?" [thrill+6, reputation+4]
     nalin: Joris. (He thinks about it.) And you. You really sat there.
 * "She doesn't know it. She's crawling about in the dust for glass." [reputation+7, leverage+5, pity]
     You both look up at the ceiling. It's Thursday. It's quite quiet.
@@ -136,7 +136,7 @@ And you're the only one who can see the clock.
 It's one minute to nine. *At nine*, it said in the margin this time, *do nothing. Just be looked at. You do it so well.*
 ? You've got a platform, a street, and a very good voice.
 * Get up. Pull up the boards, with the crowbar that's behind the stove. [thrill+9, exposure+6, leverage+7] -> b7_glass
-* Three knocks with your heel. Then one word, through the floor: "*Run*." [reputation+5, thrill+7] -> b7_run
+* Three knocks with your heel. Then one word, through the floor: "Run." [reputation+5, thrill+7] -> b7_run
 * Sit still. As agreed. It's nothing to do with you. [leverage-7, reputation-4] -> b7_still
 * Lift the lamp to the picture. "Joris, there's something on it that you ought to know about." {if letters>=1 and n>=2} [leverage+9, thrill+7] -> x_vermilion
 
@@ -148,7 +148,7 @@ ghislaine: Well. (She sneezes.) That's what I look like from *up here*.
 You hold out your hand to her. The baker's wife has dropped her knitting. There are two of them, in the window. There's one in red, and one in grey, and they've got the same back.
 ? "GOOD EVENING!" you call down, and open both halves of the window. "It's the last sitting. Everybody's coming up!"
 * Make them all stand on the platform. Nalin first. [leverage+8, reputation+5]
-    nalin: They're glass! (It bursts out of him, over all those heads.) I bought *glass*! And I said they were stolen, and it was a lie, and then it was *true*!
+    nalin: They're glass! (It bursts out of him, over all those heads.) I bought *glass*! And I said they were stolen, and it was a lie, and then it was true!
 * "Claessens. You first. You've been standing out there the longest." [reputation+7, wout+1]
     He gets up on it. He's very straight. "I made her a drawing," he says to the street. "I'd do it again." He looks as if that was the most dreadful part of it.
 * "Madame first. They're glass, Ghislaine. All thirty-one." [reputation+6, leverage+6]
@@ -170,11 +170,11 @@ You don't get changed. You're down the back stairs before the tram bell's stoppe
 She's in the yard, on all fours, among the dustbins. She's lost a boot. She looks up at a red dress, her own, with a stranger in it.
 ghislaine: Why?
 ? There's shouting in the house. She's got a car at the corner. You've got about a minute.
-* "I wanted to know what you'd *do*." [thrill+8, leverage+4]
+* "I wanted to know what you'd do." [thrill+8, leverage+4]
     She laughs so much that she's got to hold on to a dustbin.
 * {pity ? "Because they're glass, Ghislaine. He sold the real ones years ago." | "Because somebody ought to tell you. They're glass."} [reputation+8]
     She doesn't believe you. Then she breathes on one. She sits there in the dirt, and watches it not clearing, and says quite softly, "The *swine*."
-* Pull her up. "Later. *Drive*." [thrill+7, reputation+3]
+* Pull her up. "Later. Drive." [thrill+7, reputation+3]
     She can drive, it turns out. She drives as she writes, upright, and with no margin.
 !bg train
 The night train leaves at 23:12. You've got one evening gown between you, one boiler suit, three shoes, and nineteen bits of glass. She falls asleep before Mechelen, with her head on your bare shoulder. It's the left one.
@@ -229,7 +229,7 @@ There's a lady with silver hair, in the light, she's clever and bored and wonder
 It's her handwriting. He's got it down to the last hook. He never could paint anything that wasn't in the letter.
 ? The judge has put on her glasses. She's reading it out loud, for the record, very slowly. The tram driver has gone crimson.
 * Put up your left hand. Take out the hairpin. Don't turn round. [thrill+10, exposure+6]
-    "*That's* her," whispers the baker's wife. "That was never Madame. That's the *one*!"
+    "*That's* her," whispers the baker's wife. "That was never Madame. That's the one!"
 * Look at Ghislaine. [leverage+7, reputation+3]
     She's gone up close to it. She puts out a finger, and doesn't quite touch the red. Then she begins to laugh, quite helplessly, like someone who's been beaten at her own game by the furniture.
 * Look at Joris. He's sitting there in his good jumper, and beaming. [reputation+7, j+2]

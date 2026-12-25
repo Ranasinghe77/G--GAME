@@ -42,7 +42,7 @@ He has a short grey beard, and he wears a chain, like a mayor. Over the door beh
 * "What happens if I don't do the card?" [leverage+4]
     murdo: Then you go home. (He lets that sink in.) It's the worst thing that we can do to anybody.
 * "What does it say up there?" [leverage+5, asked_motto]
-    There's a silence. They're all looking at the ceiling. "*Courage*," says somebody. "*Friendship*," says somebody else. murdo's smile gets a tiny bit wider.
+    There's a silence. They're all looking at the ceiling. "Courage," says somebody. "Friendship," says somebody else. murdo's smile gets a tiny bit wider.
 * "Has anyone ever been hurt?" [reputation+4]
     murdo: In two centuries? A cow.
 * "Who wrote that card?" [leverage+5, asked_card]
@@ -156,7 +156,7 @@ It breaks out all at once. They clap, they whistle, they hold up their phones. I
 !show murdo smile, greer calm
 Four minutes to midnight. {win=plate ? You've gone back down with the tall woman beside you. She didn't say a word the whole way. | You've gone back down the forty steps on your own, dripping.} The little door was open. You didn't see anybody unlock it.
 They're banging on the table with their fists. The skull's jumping.
-murdo: *Seen!* And *applauded!* (He's got tears in his eyes. He really has.) Ladies and gentlemen, the Book!
+murdo: Seen! And applauded! (He's got tears in his eyes. He really has.) Ladies and gentlemen, the Book!
 It takes two of them to carry it. It's as big as a paving stone, with brass corners. He opens it at the ribbon, and turns back a few pages for you, so that you can see what company you're in.
 *1793. Rode a cow into the High Kirk during the second psalm.* *1846. Told the Provost.* *1921. Swam it.* And underneath each one there's a name, a date, and a place, in ink.
 ? You could look at it for a week. They're all watching you do it.
@@ -168,7 +168,7 @@ It takes two of them to carry it. It's as big as a paving stone, with brass corn
     "*1888*," you read. "*Kissed the hangman. He cried.*" There's a cheer. Someone blows his nose.
 * Look at the tall woman's face. [leverage+5, gr+1]
     She's not looking at the cow, or the hangman. She's looking at one page near the end, at its corner, the way that you'd look at a dog that's bitten you.
-* "And they all put their real *names*?" [leverage+5]
+* "And they all put their real names?" [leverage+5]
     murdo: What's a deed worth, if nobody's done it?
 -> c2_sign
 
@@ -196,7 +196,7 @@ murdo: *Welcome to the Society.* (He rings his bell.) And now, which House?
 !show greer smirk, lorn smile
 There are two. The Upper House sits on the dry side, on chairs. The Nether House sits on the barrels, with its feet in the water. It's been like that since 1791, he says, and there's a cup.
 greer: The Upper House does it *well*. (She holds out her hand to you, palm down, as if you were going to kiss it.) We plan. We've never been caught.
-lorn: The Nether House does it *first*. (He doesn't hold out anything. He just moves up a bit on his barrel.) We've been caught eleven times. You wouldn't believe the people you meet.
+lorn: The Nether House does it first. (He doesn't hold out anything. He just moves up a bit on his barrel.) We've been caught eleven times. You wouldn't believe the people you meet.
 ? They're both looking at you. It isn't unpleasant.
 * Take her hand. It's ice-cold. [house=owl, gr+1, reputation+5]
     greer: You're warm. (She sounds as though she'd found a fault in a contract.) That'll be useful.
@@ -307,7 +307,7 @@ There's a little white label on the inside. *£4.50.* And underneath it, in biro
 !show usher smile, murdo calm
 The honorary member has got up from his box. He's fifty, slim, grey at the temples, with a scarf that's worth more than the vault. He's standing over the Book, and he's turning the pages with a silver letter opener, so as not to touch them.
 !clue fond
-usher: Auberon Usher. I collect. (He doesn't look up.) Signatures. It's a harmless vice. I've got a Bonaparte and two murderers. But they've only ever signed for the postman. *These* people... (He sighs.) These people have signed for the *truth*.
+usher: Auberon Usher. I collect. (He doesn't look up.) Signatures. It's a harmless vice. I've got a Bonaparte and two murderers. But they've only ever signed for the postman. *These* people... (He sighs.) These people have signed for the truth.
 He's stopped at yours.
 {if real_sign}
 usher: *{name}.* What a lovely hand. So legible. You'd be surprised what people will pay, for legible.
@@ -336,7 +336,7 @@ It's a photograph of your page. {real_sign ? There's your name, quite sharp, and
 *A copy of this will be going to everyone in your telephone. Or not. £5,000, on St Andrew's Night, in the umbrella stand. The Society thanks you for your confession.*
 It's blackmail. It's even got a crest.
 ? You look round. There are eleven people talking about the rain.
-* "Well, *mine* is five thousand," you say, loudly. "What've you all got?" [thrill+7, reputation+8, spoke_up]
+* "Well, mine is five thousand," you say, loudly. "What've you all got?" [thrill+7, reputation+8, spoke_up]
     You've never heard a silence like it. A candle goes out, by itself.
 * Count the hands that are shaking. [leverage+7, counted]
     It's nine. The quiet man's aren't, he's looking at his watch. And Murdo's aren't. He's gone completely white, and he's holding on to the bell with both of them, so that it won't ring.
