@@ -1,0 +1,64 @@
+:: hook
+A messenger's standing outside your door. He's got a flat box with a ribbon round it and is wiping his neck.
+
+There's a dress in there. It's green silk, it's got a front, and where other dresses have got a back there's tissue paper.
+
+*You don't know me,* it says on the card. *I'm having a birthday dinner on Thursday, and there's one chair too many. I can't bear that. Would you be so kind? It's the fourth floor. You can't miss it. NAYLA KHOURY.*
+
+"Who's that?" you ask.
+
+"No idea," says the messenger. "She gave me an egg."
+
+You hold it up against yourself in front of the hall mirror. You turn round. You look over your shoulder. There's a great deal of you there.
+
+"Is that for a party?" asks he. He's got to look at the ceiling.
+
+"With my back to the wall," you say, "nobody'll *notice*."
+
+? It's going to be a very warm evening. There's a second card at the bottom of the box. It says: *Are you brave?* There's room for an answer.
+* *It depends who's looking.* [leverage+6]
+    You put it back in the box for the messenger. He's *read* it on the stairs. One hears him stop short.
+* Yes. [thrill+8]
+    It looks so short that you underline it. Then you've got to go and drink a glass of water.
+* *No. But I come anyway.* [reputation+7]
+    "That's the right one," says somebody. There's a gentleman on the landing. He's holding the lift for nobody. It hasn't worked for years.
+
+:: echo_ramzi {if end=helping or end=basket or end=seated or end=open}
+~ ramzi
+< Ramzi. There was someone at the hatch today. He'd like to order something that nobody else wants
+* > What did you give him? [thrill+7]
+    < The end of the bread. He said it was the best part, he'd always been too shy to ask. He ate it standing up, {name}
+* > Did he pay? [leverage+7]
+    < He's done the washing-up. All of it. Three hundred plates. I only noticed when I came to do it
+* > Tell him he can sit in the kitchen. [reputation+6]
+    < I did. He sat down on the flour. He got up and there was a white coat there. He was so proud of it
+
+:: echo_nayla {if end=brick or end=mortar or end=open or end=landing}
+~ nayla
+< Nayla. My bell rang. When I'd got to the door there wasn't anybody there. But the mat was wet
+* > Again? [thrill+7]
+    < Every first of the month. It used to be the worst day. Now I bake. Yesterday I called down the stairs: "I'm IN!" And somebody said "Oh, how nice"
+* > Leave something on the stairs for him. [leverage+7]
+    < An egg. This morning there was a cup standing there with the shell in it, washed. He'd drawn a face on it, {name}. It looks like you
+* > Stand behind the door and wait. [reputation+6]
+    < I'm doing that. I believe he's doing it as well
+
+:: echo_karim {if end=first or end=seated or end=brick or end=helping}
+~ karim
+< Sabbagh. They allow me one message a week. I have received a letter with no demand in it. I do not understand it
+* > What does it say? [thrill+7]
+    < "I hope that you are being looked at kindly." No sender. No sum. I have held it up to the light, {name}. I have had it X-rayed
+* > Perhaps it's only a letter. [leverage+7]
+    < That is what frightens me
+* > Are you being? [reputation+6]
+    < There is somebody on the bench in the yard on Sundays. He looks up at my window and lifts his hat. I went red last week. I did not know that I could do that by myself
+
+:: echo_wadad {if end=mortar or end=basket or end=first or end=landing}
+~ wadad
+< THIS IS WADAD. I'VE GOT MY FIELD GLASSES BACK. SOMEBODY'S CLEANED THEM
+* > Who? [thrill+7]
+    < A GENTLEMAN. HE SAID THE LENSES WERE THE WRONG WAY ROUND. NOW EVERYBODY'S QUITE NEAR, {name}. IT'S TERRIBLE. THEY'VE GOT FACES
+* > What can you see? [leverage+7]
+    < NAYLA'S LIGHT. AND HIM, ON THE CORNER. HE'S HOLDING AN UMBRELLA OVER A CAT. IT DOESN'T WANT IT
+* > Wadad, you can write in small letters. [reputation+6]
+    < is that better? it feels like whispering. i don't know what to do with my mouth
