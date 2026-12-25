@@ -1,0 +1,66 @@
+:: hook
+It's Friday, ten past nine in the evening. They've just put her up.
+
+You're sitting at the café with bare feet and an ice cream. You've earned it. You've stood on one leg for three weeks in a bed sheet, and now she's standing there.
+
+She's enormous. She's got a robe on that goes down to her toes. She's holding her chin just like you do when you're trying not to laugh.
+
+People are walking past and look up, and then they look at you.
+
+"Is that you?" somebody asks.
+
+"More or less," you say.
+
+You've got warm ears. It isn't unpleasant. It's as when somebody's reading out something that you've written.
+
+It's getting dark. They're putting up the chairs. The square's empty, there's just you and her.
+
+*Tk*, says something.
+
+? You look round. It came from over there, from below. It sounded like an ice cube in a glass.
+* Go over. Pat her on the foot. [reputation+6]
+    She's still warm. "Well done," you say. Behind the plinth there's somebody saying, very low: "*Thank* you. *She was a little* anxious."
+* Look up at the balcony. There was a glint. [leverage+6]
+    There's a doily moving. Somebody's got a very clean pair of white gloves on, for this time of night.
+* Pull the straps of your dress down. Just an inch. See whether she minds. [thrill+8]
+    She doesn't bat an eyelid. A shutter's banged, somewhere, and fourteen men by the fountain have all gone to tie their *shoelaces*.
+
+:: echo_amedeo {if end=softstone or end=seabed or end=sledge or end=prop}
+~ amedeo
+< Bassi. There's somebody up at the quarry. At the wall. At night
+* > What's he doing? [thrill+7]
+    < Dusting
+* > The whole wall? [leverage+7]
+    < A hundred and fifty. With a handkerchief. He shuts his eyes for it, {name}. He does it from memory
+* > Did you talk to him? [reputation+6]
+    < I said good evening. He said I'd got the foot right. Then neither of us said anything for two hours. It was a good talk
+
+:: echo_ettore {if end=both or end=plinth or end=prop or end=soapdish}
+~ ettore
+< Ettore. Someone's ordered a statue from me. He's paid in advance, in wet notes
+* > Of whom? [thrill+7]
+    < That's just it. "Of the space next to somebody," he said. "It need not be large"
+* > How does one carve that? [leverage+7]
+    < I've been thinking about it for a week, {name}. I've taken a block and I'm leaving things off. It's the best thing I've ever done
+* > What does he want it for? [reputation+6]
+    < For the bench at the tram stop. So that people sit a bit further over. He says that one never knows who's coming
+
+:: echo_ersilia {if end=figleaf or end=plinth or end=softstone or end=both}
+~ ersilia
+< Vanni. I have given up the telescope. I put it out for the dustmen
+* > Well done. [thrill+7]
+    < It was back on the balcony in the morning. Cleaned. Pointing upwards. There was a card. "Saturn is rather lovely this week"
+* > Did you look? [leverage+7]
+    < Until four. It has got nothing on but a ring, {name}. And nobody has ever complained
+* > And him? Have you seen him? [reputation+6]
+    < I could have. He was standing on the square. I looked at Saturn. I am rather proud of that
+
+:: echo_gaspare {if end=sledge or end=soapdish or end=figleaf or end=seabed}
+~ gaspare
+< Gaspare. I've got one soap left. Number two hundred. He won't let me sell it
+* > Who won't? [thrill+7]
+    < He comes in every evening and buys it. Four euros. And puts it back on the counter
+* > What does he say? [leverage+7]
+    < "I only wanted her to have been chosen." I ask you. I've been in business forty years
+* > What do you do with the money? [reputation+6]
+    < It's in a jar, {name}. He thought I might buy myself a rest. I've bought an umbrella stand. It's never empty, and there's never anything in it
