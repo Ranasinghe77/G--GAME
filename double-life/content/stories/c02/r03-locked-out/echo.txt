@@ -1,0 +1,58 @@
+:: hook
+You close the door of number twenty-two behind you without a sound, with your shoes in your hand. Half past five in the morning. The bed's made. There's a fig stone in your pocket.
+
+That's the thirty-fourth night. You know the stairs by heart: the fourth one creaks, the ninth one groans.
+
+On the landing there's a chair. There's always a chair there. This morning somebody's been sitting in it, the cushion's still sinking back. There's a small puddle under it, and on the armrest there's a card, *Do Not Disturb*, that somebody's turned round and written on.
+
+*Number 12 has the best mattress,* it says there. *I have lain on none of them, but I have listened.*
+
+You look up the stairs. You look down. There's a smell of rain, in August.
+
+? From below comes a noise of keys. It's coming *nearer*.
+* *Twelve*, then. [thrill+6]
+    The door's ajar. The light's been switched off in there, a second ago; the bulb's still *ticking*.
+* Put the *fig* on the chair. As a *thank you*. [reputation+6]
+    When you look round once more from the end of the corridor it's gone. There's the stone. It's been *polished*.
+* "*Who's there?*" [leverage+6]
+    There's a silence. "*Nobody,*" says the linen cupboard, very politely. "*Pray* go *on*."
+
+:: echo_ilario {if end=finish or end=mare or end=shade}
+~ ilario
+< Bandini here. I've got to tell you something about that room. There were ten notes under the door. I counted eleven
+* > What was the eleventh? [thrill+7]
+    < It didn't smell of almonds. It smelled of rain. "If you knock three times on the wall somebody will bring you water. Please do not turn round while drinking"
+* > Did you knock? [leverage+7]
+    < Yes! There was a glass on the bedside table. I'd been looking at the door the whole TIME
+* > And you're only telling me that now? [reputation+6]
+    < There was a PS. "She will be cross that I did not open the balcony door. It was the only one I could not reach without seeing"
+
+:: echo_ottavia {if end=bill or end=odds or end=shade or end=umbrella or end=season}
+~ ottavia
+< Grifoni. I've counted. I've got one towel TOO MANY
+* > Too many? [thrill+7]
+    < Four hundred and forty-one. It's black. It's got no letters on it. It's been ironed, better than mine
+* > Leave it in the pile. [reputation+6]
+    < I have. This morning there was one in the lost property as well. And a tip. For the CHAIR on the landing
+* > How long's he been staying with you? [leverage+7]
+    < I've looked it up. Since the first time I was one short. He's never taken a room. He's written under "Remarks": "The stairs are very comfortable"
+
+:: echo_sandro {if end=wards or end=mare or end=umbrella or end=finish}
+~ sandro
+< Tozzi, fire brigade. Official question. Did you have a second man on the ladder that day?
+* > No. Why? [thrill+7]
+    < Somebody was holding it at the bottom. I'd thought that it was a colleague. I've asked them all. None of them owns an umbrella
+* > What did he look like? [leverage+7]
+    < From behind. He'd got his face to the wall and he said, "Rung eleven is loose. I have my foot on it"
+* > Was it loose? [reputation+6]
+    < I've checked. It's come off in my hand. {name}, it'd been held for ten hours. There's the print of a shoe on it
+
+:: echo_fiamma {if end=wards or end=odds or end=season or end=bill}
+~ fiamma
+< Corsi. Something's not right with my mare. She keeps turning to the left
+* > But there's nothing there! [thrill+7]
+    < That's what I say! She puts her ear on it and stands quite still, like when somebody's telling her something
+* > What's he telling her? [leverage+7]
+    < How should I know! But there's a carrot there each morning. Cut into very small, very even slices. And a cloth, for her eye
+* > Let him. [reputation+6]
+    < I'd like to thank him, damn it. I went round there in the night with a lamp. "Please," somebody said. "She prefers it *dark*"
