@@ -1,0 +1,58 @@
+:: hook
+"That's the last one in your size," says the woman at the market stall.
+
+It's Sunday, late. Tomorrow it starts. You've got a hood on, sunglasses. The shirt's hanging at the very front, it's flapping in the wind: a woman from behind, running. *DID YOU SEE HER?*
+
+"Give it to me," you say.
+
+"It's funny," says the woman while she's wrapping it up. "Nobody ever asks what became of her."
+
+There's someone at the next stall who's trying on hats. You can only see the hat. It's enormous, black, it's got a fringe of little skulls, it's going to and fro in front of the mirror; one hears a murmuring. *Tremble. Tremble? I say, tremble.*
+
+? "Do you think that she's *all right*?" asks the woman. She's got the coin in her hand still.
+* "I think that she's *furious*." [thrill+6]
+    "Good," says she. The hat's stopped dead. "*Furious*," it repeats, as though it were writing it down.
+* "I think that she'd like to do it *again*. Properly." [exposure+6]
+    She laughs, she thinks you're joking. At the next stall somebody's paying, in very small change, for a hat which is much too big.
+* "I was *there*. It was a body stocking." [reputation+6]
+    "*Really?*" says the woman. There's a very quiet sound of relief. It didn't come from *her*.
+
+:: echo_kerwin {if end=ash or end=naked or end=code or end=robber}
+~ kerwin
+< It's Kerwin. Somebody's been working in here overnight. On your wing for next year
+* > What did they do to it? [leverage+7]
+    < Padded the fifth hook. With cotton wool. And there's a note tied on: "In case it should be cold against her"
+* > Does it still hold? [reputation+6]
+    < Better than before. I've hung on it myself. My father's hung on it. Eleven people have hung on it, {name}
+* > Leave the light on tonight. [thrill+7]
+    < I did. In the morning it was off. "So as not to waste any." He'd put a coin next to the switch
+
+:: echo_giselle {if end=point or end=twice or end=blue or end=naked}
+~ giselle
+< Pantin. Your fan has written to me. He'd like to know whether I'm REALLY sorry. He's enclosed a form
+* > What sort of form? [thrill+7]
+    < Three boxes. "Yes." "Very." "I would rather not say." And there's a fourth, he's drawn it in by hand. "It must have been hard for you, too"
+* > Which one did you tick? [leverage+7]
+    < None of your business. All of them. I needed a second sheet
+* > Throw it away. [reputation+6]
+    < It's got a return envelope with a stamp on. NOBODY's ever sent me a stamp
+
+:: echo_marva {if end=code or end=needle or end=ash or end=blue}
+~ marva
+< Marva. I found a shirt on the table this morning. A man's, very old, very clean. There's a slip on it: "If it would not be too much trouble"
+* > What does he want sewn on? [leverage+7]
+    < He's left that open. He says he's never known what's on his back. "I am told that there isn't one"
+* > And what do you see there? [thrill+7]
+    < I held it up to the lamp. I had to go out for a moment. Two gold, one green, darling. That's all I'm saying
+* > Sew on a pocket. [reputation+6]
+    < I did. When I looked again there was something in it. It's a mango. It's for YOU
+
+:: echo_winston {if end=needle or end=twice or end=robber or end=point}
+~ winston
+< Alleyne here. The former treasurer. I don't suppose you remember me
+* > I remember you, Winston. [reputation+7]
+    < Oh. (It's taken him four minutes to write that.) There's someone else, you know. He sits beside me here in the visitors' room. Nobody comes to see HIM either
+* > Who's sitting there? [thrill+7]
+    < I couldn't describe him to you. I thought, now I know what that's like. We play draughts. He always lets me win and then he apologises
+* > What do you want? [leverage+6]
+    < Nothing. He says one may simply write. He says you once said good evening to a hat
