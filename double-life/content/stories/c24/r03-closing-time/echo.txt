@@ -1,0 +1,62 @@
+:: hook
+*Ding, ding, ding*, says the bell in the aquarium of Genoa. *We're closing in ten minutes.*
+
+You're standing in front of the seahorses. They've linked tails, two and two. It's been one of those days.
+
+The handset round your neck crackles. You'd stopped listening to it at the sea bream.
+
+"*Don't go*," it says.
+
+It's a warm old voice, a bit short of breath. "*Everybody goes when they ring that bell. I dare you, {name}. Stay.*"
+
+You look round. There's a shoal of umbrellas moving towards the exit. An attendant's yawning. Nobody else seems to have heard anything.
+
+Behind the seahorses there's a curtain, and behind the curtain there's a gap, exactly as wide as you are.
+
+? The light goes *out*, row by row. It's blue in here now, quite blue. Ding. How does one decide a thing like that?
+* Into the gap. Hold your breath. [thrill+8]
+    There's a small stool in there. It's as if somebody'd known. It's damp.
+* "Who IS that?" Into the handset. [leverage+7]
+    "Later," says the voice. It's laughing. It needs a while to get its *breath* back.
+* Go to the exit. And turn round one metre before it. [exposure+7]
+    The door falls shut in front of your nose. Clunk. "*Seven o'clock*," says the *time lock*, more or less.
+
+:: echo_nando {if end=octopus or end=upright or end=grey or end=quiet}
+~ nando
+< It's Nando. Forty was full today. There was one who'd bought two tickets, {name}, and came in alone. He'd put the second one on the bench
+* > For whom? [thrill+7]
+    < I asked him. Out loud! He said: "In case she has time." I've put down a second cushion
+* > What did you write in the book? [leverage+7]
+    < A draught, with hopes
+* > You asked somebody something? [reputation+6]
+    < Yes. My knees shook, but he was shaking more. We held on to the same railing
+
+:: echo_iolanda {if end=condolence or end=guide or end=label or end=quiet}
+~ iolanda
+< Traverso. I still can't stand fish. There's a gentleman who's brought me a sandwich. He says that it's for "somebody who's got to be strong"
+* > Did you eat it? [thrill+7]
+    < It was tuna, {name}. I ate it. I cried. He held an umbrella between me and the bream so that they shouldn't see
+* > How's business? [leverage+7]
+    < People stay too long. I've had to order cushions
+* > And how are YOU? [reputation+6]
+    < Nobody asks me that. Hold on. I'm sitting down
+
+:: echo_tullio {if end=seagate or end=guide or end=label or end=grey}
+~ tullio
+< Grondona, from the bottom of the harbour. I've found something. It's a bottle, there's a note in it: "To the turtle. She sends her regards and is only prevented"
+* > Who's it from? [thrill+7]
+    < There's no name on it. The paper was dry. The bottle was wet on the inside, {name}. I've never seen that
+* > Throw it in again. [leverage+7]
+    < I did. I threw it properly this time
+* > Are you still singing? [reputation+6]
+    < Without the pot. The mussels open for it
+
+:: echo_costa {if end=condolence or end=seagate or end=octopus or end=upright}
+~ gualtiero
+< Costa. I'm not writing because I'm lonely, {name}. There's somebody standing at my window. He's looking in. He's waved
+* > What did you do? [thrill+7]
+    < I put my hand flat on the glass. He put his there as well. It had a grey glove on. I counted. Four seconds, and I hadn't gone anywhere
+* > Does it still itch, the finger? [leverage+7]
+    < On Mondays. I polish
+* > Ask him in. [reputation+6]
+    < He said he didn't want to disturb me. I said: please do
