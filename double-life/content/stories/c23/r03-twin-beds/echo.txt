@@ -1,0 +1,60 @@
+:: hook
+The letter's lying on the mat between two bills. It's cream-coloured, with a crest on it: two towers.
+
+*CONGRATULATIONS! You've won A WEEKEND FOR TWO in Osaka. The jury was particularly impressed by your photograph.*
+
+You can't remember having entered a competition. You can't remember a jury.
+
+You only remember one photograph that anyone could be impressed by. It's three years old. There's a bus shelter in it.
+
+It's got warm in the hall, all of a sudden. You're standing there on the mat with bare feet, and have a look over your shoulder. There's nobody there.
+
+*For two*, it says. *Please travel alone,* it says underneath, in much smaller print. *The second person will be provided.*
+
+? Who on earth has seen that picture? There's a form with it. There's a line there for the name, somebody's already filled it in, in very neat capitals.
+* Pack. "The horse sends its regards," you write on the form. [thrill+8]
+    You take the red shoes. They're a bit wide. You'll be glad of that.
+* Read the small print. All of it. With a magnifying glass. [leverage+7]
+    *Clause seven*, it says, *does not concern you*. That's an odd thing to put in *writing*.
+* Ring the number at the bottom. "Which photograph, please?" [reputation+7]
+    There's a deep, soft voice. "*I should* also *very much like to know that,*" it says. "*I shall come* along."
+
+:: echo_rin {if end=bride or end=both or end=canal or end=layer}
+~ rin
+< It's me. I mean, it's Rin. There was a lady at our factory today who applied for the position of "somebody else"
+* > Which hat? [thrill+7]
+    < A rain hat. She said she had references. They were all from you, {name}. They were glowing. She blushed while I read them
+* > Did you take her on? [leverage+7]
+    < For Thursdays. She sits in my chair with a very straight back. The board hasn't noticed. I'm in the cinema
+* > What did you have to eat? [reputation+6]
+    < Noodles. With my elbows ON the table
+
+:: echo_hachi {if end=sign or end=bear or end=both or end=third}
+~ hachi
+< Mori, luggage. There's a gentleman here with a suitcase. He says it's too heavy. There's nothing in it
+* > What does it weigh? [thrill+7]
+    < Fourteen pounds. I put it on the scales twice. He says he always takes a bit of worry along for you, {name}, in case that you've got none left
+* > Take something out. [leverage+7]
+    < I did. We looked at it together. It was only small. He went off almost whistling
+* > And what do I weigh? [reputation+6]
+    < I'd have to see you
+
+:: echo_fumiko {if end=curtains or end=sign or end=bride or end=canal}
+~ fumiko
+< This is Fumiko Amagi. I have taken a course in the telephone. A person came to my window today with a ladder
+* > At eight? [thrill+7]
+    < At one minute to. He'd got an umbrella and he was holding it over the lady next door until she'd found her dressing gown. Then he fell into the azaleas
+* > Did you squeeze first? [leverage+7]
+    < I didn't pull at ANYTHING, {name}. There was a loose thread hanging out of his coat. I was very strong
+* > How are you, Aunt? [reputation+6]
+    < Bare-legged. It's spring
+
+:: echo_takuma {if end=curtains or end=layer or end=bear or end=third}
+~ takuma
+< good evening. this is takuma amagi. i'm at the night desk. i have no capitals any more, i've had the key taken out
+* > What's the matter? [thrill+7]
+    < somebody has handed in a photograph. he found it in a machine and turned it over at once. he says it belongs to you, {name}, and that he counted to sixty with his eyes shut
+* > Have you looked? [leverage+7]
+    < no. i put it in the safe. then i put the safe in the other safe
+* > Was the rice warm today? [reputation+6]
+    < yes. thank you. nobody's ever asked me that
