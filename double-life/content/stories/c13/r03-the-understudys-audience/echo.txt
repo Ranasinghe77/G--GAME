@@ -1,0 +1,59 @@
+:: hook
+An empty rehearsal room in Leipzig, four in the afternoon. A camera on a tripod, a red light. One chair. Nobody's sitting in it.
+
+"*Begin whenever you like,*" says a voice from a loudspeaker. "*Pretend that there's somebody there.*"
+
+You've got a speech. It isn't yours. You found it on a tram, line eleven, in a small brown notebook with sloping T's.
+
+*I'd like to come in somewhere and have somebody look up.*
+
+You do it standing. You do it on your knees. "*More,*" says the loudspeaker. "*You've still got something on.*"
+
+You look at that chair. It's quite an ordinary one, with a crack in the seat. It's ridiculous how much it's staring. You're blushing in front of a piece of furniture. Your hand's on your zip.
+? Somewhere in the building a doorbell's *ringing*.
+* Go on. For the chair. Everything. [thrill+8]
+    You did it for two hours. You got the part. The chair was very moved.
+* "Who's THERE?" [leverage+7]
+    It crackled. "*(She asks who's there,)*" said the loudspeaker. One could hear a pencil.
+* "No. That's enough of it." [reputation+7]
+    Somebody'd left a *coat* over the back of it. It wasn't there before. It was damp.
+
+:: echo_tilo {if end=houselights or end=forest or end=leaves or end=run}
+~ tilo
+< Tilo here. I've got a line tonight. "Dinner is served." Somebody's sent flowers to the wings. They're wet
+* > Who from? [thrill+7]
+    < No name, {name}. Just "to the gentleman who looked at the ceiling". It's in a jam jar. He's apologised for the jar
+* > Did you see him? [leverage+7]
+    < I saw a hood on the hook. Underneath it there was a hat. I said good evening. The hook said good evening
+* > Break a leg. [reputation+6]
+    < Something went "crack" when I read that. Then a voice said "excuse me, that was celery"
+
+:: echo_theda {if end=again or end=sentence or end=closing or end=noises}
+~ nadel
+< Theda. There was a coat in the wardrobe this morning, for mending. It's got eleven pockets. There's a bell in every one of them
+* > Whose coat? [thrill+7]
+    < He wouldn't say. He'd put a note on it: "Only if you're not too busy, {name}'s dress comes first"
+* > What's wrong with it? [leverage+7]
+    < Nothing. It wants a button. I think he only wanted somebody to ask him in
+* > Sew it on twice. [reputation+6]
+    < I've sewn a hot-water bottle into the lining. We'll see what he does with that
+
+:: echo_albrecht {if end=sentence or end=closing or end=leaves or end=again}
+~ albrecht
+< Rehm. I sold the armchair. The dentist rings me up. He says that it's always wet on Thursdays
+* > Who sits in it? [thrill+7]
+    < Nobody. He's never got an appointment. He gives up his turn to everybody who's afraid
+* > What does he say? [leverage+7]
+    < "Do go ahead. I'm only waiting for a word." Then he asked after you, {name}. I'd have liked to ring a bell
+* > Ask him where he's been. [reputation+6]
+    < I did! He was so startled that he told me. It took two hours. He's been everywhere where you've been
+
+:: echo_gernot {if end=houselights or end=forest or end=noises or end=run}
+~ gernot
+< Halm. I'm writing again. Only small things. Weather, gardens. It keeps coming out in brackets: (He's standing under your window)
+* > Who? [thrill+7]
+    < I don't know, I only write it. (He's got an umbrella. He isn't looking up. He's making the sound of a quiet night)
+* > And what do I do? [leverage+7]
+    < That's what's odd, {name}. There's nothing there. It's a blank. I think that it's meant for you
+* > Leave him out of it. [reputation+6]
+    < I've crossed him out. The paper got wet. Now he's on the next page as well
