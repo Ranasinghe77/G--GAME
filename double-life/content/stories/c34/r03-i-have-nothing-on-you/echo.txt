@@ -1,0 +1,64 @@
+:: hook
+A quarter to nine. The pier.
+
+You're running. The ferry's got its lights on, it's still quite near, there's black water in between and it's getting wider.
+
+"WAIT!" you shout.
+
+There's a man on deck who's waving back. He's got a friendly face. He's standing next to a red-and-white suitcase, that's yours.
+
+The wind's picking up the plastic chairs one after the other and has a look at them.
+
+Behind you somebody says, "*There will be another one.*"
+
+"When?" you ask without turning round.
+
+There's no answer. There's something coming along the side of the pier. It's green, it's as high as a house, and it's in no hurry at all.
+
+? You've got about three seconds.
+* Hold on to the chain. Shut your eyes. [reputation+6]
+    When you open them you've got no dress on worth mentioning, and there's somebody's umbrella handle hooked into your belt. It's let go at once.
+* Turn round. Who said that? [leverage+6]
+    A hat. A wet sleeve. He's put himself between you and the wave. It's not much use. He'd tried.
+* Arms out. "COME ON, THEN!" [thrill+8]
+    It comes. On the ferry they're applauding. You've lost everything but your voice.
+
+:: echo_jasper {if end=allin or end=honest or end=first or end=chips}
+~ jasper
+< Harrow. I played somebody last night. Grey gloves. I've never had anything like it
+* > Couldn't you read him? [thrill+7]
+    < Like a poster. Every card. He says "oh dear" when it's bad and "oh dear" when it's good, for my sake
+* > Did you win? [leverage+7]
+    < That's it, {name}. He had four queens and folded. He thought I looked tired
+* > What did he play for? [reputation+6]
+    < Your towel. It's got to go back, he says. It said "please". He's taken the ferry with it himself
+
+:: echo_mei {if end=smallprint or end=locker or end=honest or end=belt}
+~ mei
+< Ieong, left luggage. Somebody has rented locker 50. Next to yours. For ever. He paid in very small coins
+* > What's in it? [thrill+7]
+    < Nothing. I looked. He says that he only wants to know that somebody's next door
+* > Does he come often? [leverage+7]
+    < Every evening. He knocks on 49, {name}. Twice, softly. Then he says "good night" and goes
+* > Sew him something. From me. [reputation+6]
+    < I have. In the lining, where he won't notice. He noticed. He wears the coat inside out now. It's raining
+
+:: echo_perpetua {if end=eye or end=chips or end=belt or end=locker}
+~ perpetua
+< XAVIER. There's a stowaway. He bought a ticket, but he's hiding all the same
+* > Where is he? [thrill+7]
+    < In the lifeboat. He says one doesn't like to take up a seat. I told him there are 300 free
+* > What did he say to that? [leverage+7]
+    < "Somebody may come running at the last moment." Now I wait two minutes at every departure, {name}. FORTY YEARS I've been punctual
+* > Has anybody come? [reputation+6]
+    < Every single time. How does he KNOW that
+
+:: echo_valdemar {if end=smallprint or end=eye or end=allin or end=first}
+~ valdemar
+< Reis. They allow me one message a week. I have received a letter. A real one. With a stamp
+* > From whom? [thrill+7]
+    < It is not signed. "I know that it was your birthday," it says. "I am so sorry that I am late"
+* > That's a threat? [leverage+7]
+    < I thought so, too, from habit. But there was a cake in it, {name}. Somewhat wet. With one candle
+* > And did you write back? [reputation+6]
+    < Yes. In small letters. I have asked for his name. He replied that it was not important, but that Tuesdays suit him
