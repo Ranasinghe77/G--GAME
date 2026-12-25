@@ -1,0 +1,41 @@
+title: Double Room, Double Rate
+tagline: Every item on your bill can be tossed for, double or nothing. Tonight it's your dress. It was nothing.
+themes: dares, blackmail, exhibitionism
+mood: airy, amoral, very polite
+setting: the Hotel Hasard, eighty-eight rooms on a cliff above the harbour of Monaco, in May; a lobby with a framed bill in it, under a picture lamp
+premise: You only came in to use the telephone. They asked for a name, and you gave one that sounded expensive. That was six days ago. At the Hotel Hasard one doesn't pay, one tosses a coin: heads, and the item's struck off; tails, and it's doubled. Now you owe a small country. Your bill hangs in the lobby in a gold frame, and everybody reads it before dinner. It's got everything on it. It's even got the blushes. And somebody who signs himself "The Management" would like to post it to your real address, open, as a postcard.
+opening: It comes down tails, and so your dress is cancelled.
+meters: thrill 45, exposure 50, reputation 55, leverage 5
+
+[cast]
+zeno | Zeno Carbone | 37 | - | - | night porter, sleeves rolled up, never tosses the coin himself | wants to see somebody check out | has been paying half of your bill since the first night
+leocadie | Leocadie Vautrin | 61 | - | - | owns the hotel, a cigarette holder without a cigarette, laughs like a till | wants never to be bored again | hasn't got a single paid bill in the house
+florian | Florian Desrosiers | 45 | - | - | room twelve, white suit, always wins | wants the hotel, with everything that's in it | can't afford to win any more
+yvette | Yvette Pons | 43 | - | - | chambermaid, counts under her breath, a calculator in her apron | wants to find the second set of books | hasn't made a bed properly in her life
+unknown | The Management | 40 | - | - | writes "Dear guest", regrets everything, forgives nothing | wants you to stay | isn't the management
+
+[routes]
+porter | The Night Desk | He's got eighty-eight keys, and not one of them's yours.
+room | Room Twelve | He's never lost a toss. Stand next to him, and see what it costs.
+books | The Back Office | Somebody's got to add it all up. She's got a calculator.
+
+[clues]
+coin | The coin | It's worn quite smooth on one side. On the other somebody's scratched something out.
+half | The half | You've worked it out on a napkin. You ought to owe twice as much.
+winners | The winners | They sit in the corner by the palm. They've won everything, and none of them's laughing.
+form | The notepaper | It's got the crest of the hotel on it, from before the war. There's a pad of it in room twelve.
+rubber | The eraser | Each time that you refuse there's a line missing from the bill. There are crumbs under the frame.
+
+[twists]
+a5_ledger | The night porter's been paying half of your bill with his wages, since the first evening | planted: p1_dress, p2_keys
+c5_books | The hotel lives on its winners. Nobody's ever collected a single debt | planted: p1_dinner, p3_double
+
+[endings]
+disturb | Do Not Disturb | romance | There's a sign for that. Hang it on the outside.
+twelve | Tails, Tails, Tails | triumph | Let him win. Again and again. Let him win everything.
+tariff | The Tariff | power | Looking costs. Not you. Them.
+checkout | Checked Out | freedom | The front door's never been locked.
+swan | By Sea | escape | There's a pedal boat in the shape of a swan.
+last | Closed for the Season | bittersweet | Toss once more with her, for nothing at all.
+stay | Extended Stay | ruin | We're delighted that you've decided to remain with us.
+*eraser | Errors Excepted | mystery | Somebody's been doing your sums with an eraser.

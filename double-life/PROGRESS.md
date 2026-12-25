@@ -11,6 +11,15 @@ Written by `tools/finish.sh` after every story. A new session can resume from he
 - The first round was far too mild. From round 2 on every chapter puts her on display and it costs her something: rules in chapters 4 and 5 of the guide, checked by the validator. Hard limits unchanged. Round 1 gets sharpened later.
 - All drawn art is deleted, none is ever made again. Only existing 3D, cartoon or anime pictures from the internet may be used, never photographs (`DECISIONS.md`, 12). Stories come first.
 
+## Stopped here on 25 December 2026, at the owner's request
+
+- Writing stopped in this session. The work continues in Claude Duet.
+- A fresh run of `node tools/validate.ts --all`: 117 stories pass, 2,090,121 words.
+- `content/drafts/c26/r03-double-room-double-rate` is an unfinished draft and is not counted. It fails two checks: too little blackmail (0.9 theme words per 100, needs 1.0) and the chapter "Folio four: fixed assets" is too mild (16 per 1,000, needs 17). Fix those, move the folder to `content/stories/c26/`, then run `tools/finish.sh`.
+- After that: c39 and c40 in round 3 (premises in `content/seeds/r03.md`), then release 0.8.0, code 54, at 120 stories.
+- `release/Folio.apk` is version 0.7.0 with the first 100 stories. Stories 101 to 117 are not in it.
+- GitHub refused every push from this session (HTTP 403), see `BLOCKERS.md`.
+
 ## How to resume
 
 1. Read `docs/WRITING_GUIDE.md`. Premises that are not written yet are in `content/seeds/`.
