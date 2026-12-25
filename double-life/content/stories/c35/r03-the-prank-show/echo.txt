@@ -1,0 +1,62 @@
+:: hook
+Day one. You don't know that it's called that.
+
+There's a woman sitting at the next table with three pencils in her hair. She's been looking at you for a while, over a cold coffee. You've just dropped your ice cream into your handbag. You looked in at it. You said, "Well, you've got it nice and cool in there."
+
+"Excuse me," says she. "Do you often have bad luck?"
+
+"It comes and goes," you say.
+
+"And do you mind if people see?"
+
+You think about it. You lick your thumb. It's a hot day, half of Los Angeles is going by. "It depends how they look," you say.
+
+She's writing something down. She's got shadows under her eyes, and her hand isn't quite steady. She's crossed it out and written it again.
+
+? "Then I wish you a lovely *September*," says she and gets up. She's left her paper napkin there. It says: HER. And underneath it: *I'M SORRY*.
+* "You've forgotten something!" Run after her. [reputation+7]
+    She's walking faster. She's got her hands over her ears, as if there were tubas somewhere.
+* Put it in with the ice cream. Not your business. [leverage+5]
+    It'll come to light again. On a Tuesday, on Melrose. It'll be the only thing you've got on *you*.
+* Look round. You've got such a tingling between your shoulders. [thrill+8]
+    There's nobody there. There's only a gentleman in the department store opposite. He's buying a yellow towel. He's asking whether they'd got it in larger.
+
+:: echo_marlon {if end=character or end=scenery or end=track or end=towels}
+~ marlon
+< Marlon. There was one man in the audience tonight. He cried in the wrong place. I was playing a man who can't find his keys
+* > Did it put you off? [thrill+7]
+    < It was the best thing that's ever happened to me. He came round afterwards. He'd found a key, {name}, and wanted to know if that was it
+* > What did he say about you? [leverage+7]
+    < "I believed that you did not know." I've had it framed
+* > Was he wet? [reputation+6]
+    < It hadn't rained. I didn't ask. I lent him a moustache for the way home. For the warmth
+
+:: echo_winnie {if end=cut or end=unsigned or end=towels or end=scenery}
+~ winnie
+< Winnie. We've had another letter about page forty. "It was a little short this week"
+* > Make it longer. [thrill+7]
+    < I did. A whole minute. The switchboard rang and it was somebody who only wanted to say thank you and then didn't hang up. We both listened for a while
+* > What does one hear in it? [leverage+7]
+    < Rain. An iron, I think. I slept nine hours, {name}
+* > Did you put tubas under it? [reputation+6]
+    < That isn't funny. (It is.)
+
+:: echo_gus {if end=laugh or end=had or end=cut or end=unsigned}
+~ gus
+< Pacheco here. Ines and me found a tape on the doormat. No name on it. It's a man, he's trying to laugh
+* > What does it sound like? [thrill+7]
+    < Like somebody opening an umbrella indoors. He'd done four goes at it. At the end he says "I do beg your pardon"
+* > What are you going to do with it? [leverage+7]
+    < Ines laughed so much at it that I've recorded HER. I've put it out on the mat for him. It was gone in the morning, {name}. The mat was dry for once
+* > Keep it. [reputation+6]
+    < It's got its own box. It's marked "Gentleman, first attempts"
+
+:: echo_dex {if end=had or end=track or end=character or end=laugh}
+~ dex
+< Calloway. There's a fellow who comes in and buys one flower. He always asks if it minds
+* > What do you tell him? [thrill+7]
+    < I haven't got a line for that. I said, "I don't know." It just came out. He was delighted
+* > Does he know who you are? [leverage+7]
+    < He said, "You had a dog." That was all, {name}. Nineteen years on air. He asked me what sort of ears
+* > Who's the flower for? [reputation+6]
+    < He puts it down somewhere where somebody's got to go past. I followed him once. I'm not good at it. He held the door open for me
