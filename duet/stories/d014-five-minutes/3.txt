@@ -1,0 +1,73 @@
+== 3 | The Red Light | comedy-cellar-late
+
+:: red_light
+At the back of the room, over the bar, a small red bulb comes on. That is the light that means your five minutes are up.
+You look at it. The room looks at you looking at it.
+In the front row, Imogen has put her glass down and taken a small notebook out of her pocket and is writing something in it.
+{if imogen_lap}
+You can feel her writing. You are still sitting on her.
+{/if}
+ambrose: That's the light, love. That's your five. Any last words?
+? The red light is on. A hundred and twenty strangers are waiting for your last line.
+* "Same time next Tuesday. Same costume." [promised_return] -> booked_end
+* Turn to Imogen. "Your turn. Get up here." -> heckler_end
+* Take a bow, and walk off, not through the curtain, but through the audience and up the stairs. -> stairs_end
+
+:: booked_end
+The room stands up. Not all of it, at first. Then all of it.
+You stand in the spotlight in the costume from the trunk with the microphone in your hand and a hundred and twenty strangers on their feet in a basement under a bakery, banging the tables, and you think you might cry, and you don't, because you are a professional now, apparently.
+Afterwards, in the corridor behind the curtain, Imogen finds you.
+imogen: I book comedians for the television. Late-night slots. I come to the Cellar every Tuesday and heckle every single one of them, because the ones who can answer me are the ones who can do it on air.
+imogen: You answered me. You answered me in a mermaid tail.
+{if leotard}
+She has the leotard's feathers in her hair. She doesn't seem to know.
+{elif robe}
+She hands you a business card and looks at GENTLEMAN JIM on your back and laughs again.
+{else}
+She looks down at the tail and laughs again.
+{/if}
+imogen: Six weeks' time. Five minutes on the late show. In whatever the trunk gives you.
+frankie: She has never asked me. In two years. Not once.
+frankie: I'm so proud of you I could be sick.
+On the night you do the late show, Ambrose brings the trunk to the studio himself.
+!end booked
+
+:: heckler_end
+You hold the microphone out to her.
+The room realises what you are doing before she does, and makes a noise like a stadium. Imogen Rook, who has heckled every open mic at the Cellar for six years, who made the cat man cry, stands up in the front row, and looks at the microphone, and looks at you.
+imogen: I don't do this.
+You tell her, in the microphone, that nobody did, until tonight. You tell her there's a trunk.
+? The room is chanting her name. Ambrose has opened the trunk again.
+* Choose her costume for her: the one you didn't pick. [chose_for_her]
+    You go to the trunk and pull out whichever of the three you didn't wear, and hold it up, and the room screams, and she covers her face.
+    She puts it on. In the corridor, behind the too-short curtain. The front row watches her ankles.
+* Let the room choose her costume, by cheering. [room_chose]
+    Ambrose holds things up one by one. A sailor's hat. A pair of angel wings. A wedding dress. The room cheers loudest for the wedding dress, and she puts it on over her black polo neck, and looks magnificent and furious.
+* Give her your own costume, right there on the stage, and stand beside her in whatever you're wearing under it. [gave_costume]
+    The room goes silent. You do it behind Ambrose, who holds his velvet jacket up as a screen, and the front row sees everything that happens around the edges of the jacket and nothing in the middle. You come out from behind it in your own underwear and the jacket, and she comes out in your costume.
+Imogen does five minutes.
+They are the best five minutes anybody has done at the Cellar all year. She does them about heckling, and about the cat man, and about you, and she is cruel and sharp and very, very funny, and when the red light comes on, she bows to you before she bows to the room.
+imogen: Six years I've sat in that chair. Nobody ever gave me the microphone.
+You never see her heckle at the Cellar again. She does the open mic instead, every Tuesday, in whatever the trunk gives her.
+!end heckler
+
+:: stairs_end
+{if stood_up or drank or frankie_beside}
+You give the microphone back to Ambrose, and you bow to the room, once, very low, so that the costume does whatever the costume does when you bow. And then you walk off the front of the stage, through the audience, through the packed chairs, a hundred and twenty people turning to watch you go past them in the dark.
+{else}
+You shake your head one last time, and you get up, and you walk to the stairs, and a hundred and twenty people watch you go.
+{/if}
+The twelve stone steps up to the bakery smell of bread. At the top there is a door to Wren Street.
+? Behind you, the whole room has gone quiet, waiting to see what you'll do.
+* Go out of the door into the street, just as you are. [out_street]
+    You go out into Wren Street at ten o'clock at night. It is raining slightly. A bus goes past. A couple under an umbrella stop and stare.
+    You walk to the end of the street and back, in the rain, and when you come back down the steps the whole Cellar is on its feet.
+* Turn round at the top of the stairs and say your last line from there. [last_line_stairs]
+    You turn round on the top step. Everybody is looking up at you. You tell them that this was always the plan, and the exit is the punchline, and you'll see them next Tuesday, and you close the door behind you on the loudest laugh of the night.
+* Sit down on the top step and watch the next act from there. [sat_steps]
+    You sit down on the top step with your knees up and your chin on your hands and watch the next comedian, a man in a black T-shirt who is very nervous, and when he dies, you heckle him, kindly, and save him.
+Frankie comes up the stairs at closing time with your jeans and your jumper over her arm.
+frankie: That's the first time anybody has ever walked out of the Cellar and been cheered for it.
+frankie: You're coming back next week. Ambrose has put you on the list.
+You go back next week. You go back every Tuesday. Ambrose keeps the trunk locked for you, and lets you choose.
+!end stairs

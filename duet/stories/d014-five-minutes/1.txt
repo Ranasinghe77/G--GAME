@@ -1,0 +1,75 @@
+== 1 | The List | comedy-cellar
+
+:: cellar
+The Cellar is under a bakery on Wren Street, down twelve stone steps that smell of bread, in a vaulted brick basement with one small stage at the far end, one spotlight, and a hundred and twenty chairs packed so close that you have to sit sideways.
+It is Tuesday. Tuesday is open mic. Twelve comedians, five minutes each. Ten of them are men in black T-shirts. One of them is Frankie, your oldest friend, who has done the Cellar every Tuesday for two years and is, she tells everyone, almost good.
+You came to watch her. You are wearing jeans and a jumper and you are sitting at the back with a glass of wine, which is the safest seat in any room, and the one you always choose.
+You have watched Frankie do this for two years. You know all her jokes. You know which ones work on a Tuesday and which ones only work on a Friday, and every single time, on the walk home, you have said the same thing to her: one day I'll do it. One day I'll get up there. And every single time, she has said: you won't. And you have laughed, because she was right.
+Then the host, a big bald man in a velvet jacket with a clipboard, reads out the next name, and it is yours.
+ambrose: Is she here? First-timer. Come on down, love.
+A hundred and twenty heads turn round to look for you. Frankie, beside you, is suddenly very interested in her drink.
+frankie: I put you on the list. Three weeks ago. You always say you'd do it.
+frankie: You always say it, every time we come.
+? The spotlight on the empty stage is waiting. A hundred and twenty strangers are looking at you.
+* Stand up. "Fine. I'm coming." [stood_up]
+    The room cheers. They always cheer the first-timers, Frankie told you once. It's what they do afterwards that counts.
+* Stay sitting and shake your head. -> refused_first
+* Stand up, drink the whole glass of wine in one go, and hand Frankie the glass. [drank]
+    The room watches you drink it. When you put the glass down empty, it cheers louder than it did for your name.
+-> trunk
+
+:: refused_first
+You shake your head. The room goes ooooh.
+ambrose: Shy. They're always shy. And then they're always magnificent. Come on.
+He starts a chant. The room picks it up. Your name, over and over, a hundred and twenty people, banging the tables.
+Frankie puts her hand on your arm.
+frankie: You can say no. Really. I'll go up and tell them you've got a headache. I'll tell them it's my fault.
+frankie: But you've wanted this since we were nineteen.
+? The chant is getting louder. Ambrose is holding the microphone out towards the back of the room.
+* Stand up after all. [stood_up]
+    The room explodes.
+* Shake your head again and point at the stairs. -> stairs_end
+* Tell Frankie she has to come up and stand beside you while you do it. [frankie_beside]
+    frankie: That's not how it works.
+    ambrose: It is tonight.
+-> trunk
+
+:: trunk
+At the side of the stage, in the shadows, there is an old wooden trunk with a brass lock, painted with the words FIRST TIMERS. Ambrose opens it.
+ambrose: House rule, for the new ones. You don't go on in your own clothes. You go on in whatever I pull out of the trunk. It takes your mind off your nerves.
+ambrose: It takes everybody else's mind off your jokes.
+He puts his arm into the trunk up to the shoulder and rummages, slowly, looking at the ceiling, while the room drums on the tables.
+He pulls out three things and holds them up.
+A sequinned leotard, silver, from a magic act that played the Cellar in some other decade, with a long tail of feathers at the back.
+A boxer's silk robe, red, with GENTLEMAN JIM on the back, and nothing to go under it but whatever you have on under your jumper.
+A mermaid's tail, green and sparkling, to the floor, with a shell top that might once have fitted a smaller mermaid.
+ambrose: Pick one. The room votes if you can't.
+? The room is already shouting for all three.
+* The magician's leotard, feathers and all. [leotard]
+    The room roars. You change in the corridor behind the stage, which has a curtain instead of a door, and the curtain is too short, and the front row can see your ankles, and then your bare ankles, and then the feathers.
+* The boxing robe, over whatever you've got on underneath. [robe]
+    You take your jeans and jumper off in the corridor behind the curtain, and put the red silk robe on over your underwear, and tie the belt as tight as it goes. It comes to mid-thigh. GENTLEMAN JIM, it says, on your back.
+* The mermaid's tail and the shell top. [mermaid]
+    The tail goes on like a sleeping bag. The shell top goes on like a shell top that was made for a much smaller mermaid. You can't walk in the tail. You will have to shuffle to the stage, in front of everyone, in tiny steps.
+-> waiting
+
+:: waiting
+There is one comedian on before you. He does five minutes about his cat, and they are not good minutes, and you stand behind the curtain in the corridor listening to the room not laugh, in a costume from the trunk, with your heart going like a drum.
+{if leotard}
+The feathers tickle the backs of your knees. Every time you move, the sequins rattle.
+{elif robe}
+The silk robe is cold, and every time somebody walks past in the corridor, the draught finds the gap at the front.
+{else}
+You can't sit down in the mermaid's tail. You lean against the wall like a fish on a slab.
+{/if}
+Frankie squeezes in beside you.
+frankie: Three things. One: the first line is everything. Two: if they heckle you, you answer. Never ignore it. Three: tell them something true. They can always tell.
+frankie: And the woman in the front row in the black polo neck. Imogen. She heckles everybody. She made the cat man cry last month. Don't let her.
+? The cat man is wrapping up. You have about forty seconds to decide on your first line.
+* Plan to start with the costume. Make them laugh at it before they can. [costume_line]
+    frankie: Good. Own it. Always own it.
+* Plan to start with Frankie, and how she tricked you. [frankie_line]
+    frankie: Oh no. Oh, that's good. That's very good. I hate it.
+* Plan nothing. Walk on and see what comes out. [no_plan]
+    frankie: That's either brilliant or the worst idea I've ever heard.
+-> walk_on
