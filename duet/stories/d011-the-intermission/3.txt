@@ -1,0 +1,110 @@
+== 3 | The Second Feature | drive-in-late
+
+:: rows
+{if uniform or own_dress_tray}
+You walk the rows with a tray of hot dogs and popcorn and bottles of fizzy orange, car to car, window to window.
+{if uniform}
+Every car rolls its window down for the usherette. In the red jacket and the very short skirt, bending to every window with the tray, you sell everything you have in four rows, and go back for more, and sell that too. A man in a pickup buys six hot dogs he will never eat. A woman in a sports car buys a box of popcorn and asks for change in a kiss on the cheek.
+{else}
+You keep to the beam. Each time you step into it to cross an aisle, the screen shows a woman with a tray, in a dress made of nothing, twenty metres high, and the field honks, and every car you visit already has its money out.
+{/if}
+{else}
+You go back to the front row with your hot dog and climb onto the bonnet of the convertible again, back in the beam, back on the screen, and eat it there, in front of four hundred cars, in small bites, with great dignity.
+{/if}
+walt: Five minutes, ladies and gentlemen. Five minutes to the second feature.
+walt: And I'd like a word with our guest. If she'd care to come up to the booth.
+? The booth is on the roof of the snack bar, up an iron staircase. The second film starts in five minutes.
+* Go up to the booth. -> booth
+* Stay out in the field. There's one more thing you want to do in the beam. -> last_light
+* Keep going round the rows with the tray, until the film starts. -> usherette
+
+:: last_light
+You go back down the aisle to the front, and stand in the beam on the grass right under the screen, where the shadow is smallest and sharpest.
+odette: What are you doing?
+walt: The guest is back at the front, ladies and gentlemen. I believe she has something in mind.
+? Four hundred cars are waiting. The screen is white. The film starts in three minutes.
+* Write your name on the screen in the air with your finger, one letter at a time, in shadow. [wrote_name]
+    You lift one arm into the beam. On the screen a black finger the size of a tree writes your name across the white, letter by letter, backwards so that it reads the right way from the cars, and the field reads it out loud, letter by letter, like a crowd at a spelling bee.
+* Stand perfectly still, arms out, like a cross, and let them look as long as they want. [arms_out]
+    You stand with your arms out in the light. You don't move. You don't wave. You let four hundred cars look at a twenty-metre shadow of a woman in a dress that hides nothing, standing perfectly still, for as long as they want to look, and the horns go quiet, one by one, until the whole field is silent.
+* Lie down on the grass under the screen so that the shadow lies down too, like a woman in bed. [lay_down]
+    The shadow lies down along the bottom of the screen, on its side, one knee up, head on one hand, a giant woman stretched out across the bottom of the picture as if she were waiting for somebody, and the field makes a sound you didn't know cars could make.
+-> shadow_end
+
+:: shadow_end
+Walt starts the second film with you still in the beam.
+The opening titles come up over your shadow, the names of the stars in big gold letters, and there you are in the middle of them, twenty metres high, in black, with the film's own title written across your waist.
+The field won't let him go on. They honk until he stops the projector. He runs the titles again, from the start, and you stand in them again, and they honk again, and he runs them a third time, and then you step out of the beam and the screen is just a film, and four hundred cars give you one long last horn.
+{if wrote_name}
+Your name stays in the town for years after that night. People say it the way they say the names of storms.
+{elif arms_out}
+For years afterwards, people in the town talk about the night the screen went quiet.
+{else}
+For years afterwards, the drive-in's posters have a shadow lying along the bottom of them, one knee up, and nobody who wasn't there knows why.
+{/if}
+odette: Petrol's on me. Petrol's on me forever.
+!end shadow
+
+:: usherette
+You go round the rows until the film starts, and then you keep going.
+{if uniform}
+In the red jacket and the very short skirt, in the dark between the cars, with only the light off the screen to see by, you are a red shape bending to every open window, and the cars call for you by flashing their sidelights, one after another, like little lighthouses.
+{else}
+In your own white dress, out of the beam now, you are only a pale shape going from car to car in the dark, and they call for you by flashing their sidelights, one after another, like little lighthouses.
+{/if}
+? A car at the far end of row twenty is flashing its sidelights. It is the man in the van, who asked you to come closer.
+* Go, and sell him the last hot dog. [last_hotdog]
+    He buys it. His wife buys the tray. She wants to frame it.
+* Go, and ask if you can watch the rest of the film from the bonnet. [watched_van]
+    They let you. You sit on the warm bonnet of a stranger's van in an usherette's tray strap, eating the last popcorn, and watch the second film with four hundred cars.
+* Ignore him, and go back to the snack bar to sell more. [more_stock]
+    Jolene hands you another full tray before you are through the door. You sell that too.
+Jolene finds you at the end of the night sitting on the counter with your shoes off and the empty tray in your lap.
+jolene: Most I've taken on a Saturday in twelve years. More than double.
+jolene: Uniform's yours. So's the job, any Saturday you want it. You choose what you wear. I'll choose the menu.
+You come back every Saturday that summer. The field learns to flash its sidelights for you. By August, people are driving in from three towns away to buy popcorn from the usherette, and some of them never watch the films at all.
+!end tray
+
+:: booth
+The booth is tiny and hot and full of noise: two huge old projectors side by side, purring, with reels of film as big as cartwheels turning on top of them, and a window looking out over all four hundred cars to the screen.
+Walt is a small man with white hair in a long ponytail and a cardigan with holes in the elbows. He shakes your hand without getting up.
+walt: Forty years. Every Saturday. Every intermission, I've filmed the field from this window, on an old camera. Just the field. The cars, the people, whatever happens in front of the screen.
+walt: Nobody ever knew. I've never shown anybody.
+Through the booth window, the field is laid out below you like a map: the rows of cars in their curves, the lit screen, and in the beam, the dust and the moths turning slowly over everybody's heads. From up here you can see straight down into every open car. From up here, you realise, he has seen everything you did tonight, from the start, framed exactly like a film.
+He points at the floor under the desk. There is a box. It is full of small reels of film in tins, with dates written on the lids in pen.
+{if eager or asked_short}
+odette: He's my uncle. I told him what you were going to do. I didn't know about the box.
+Odette has come up the stairs behind you. She is staring at the tins.
+{/if}
+? The second film is about to start. He is looking at you, waiting.
+* "Show me one." [show_me]
+    He picks a tin out of the box without looking at the date, threads it into a small projector on the desk, and points it at the wall of the booth.
+* "Why are you telling me?" [why_me]
+    walt: Because you're the first one in forty years who walked into my light on purpose.
+    He threads a reel into the little projector on the desk and points it at the wall.
+* "Show me tonight's." [tonight]
+    walt: Tonight's isn't developed yet. I'll show you the one that's like it.
+    He threads a reel into the little projector on the desk and points it at the wall.
+-> reel_end
+
+:: reel_end
+The film on the wall of the booth is black and white, flickering, with no sound.
+It is the same field. The same screen, white for an intermission. The same rows of cars, but older cars, with fins. And in front of the screen, in the beam, there is a woman.
+She is about your age. She is wearing a short light dress, and she is standing on the bonnet of a car in the front row with her arms out, and her shadow is twenty metres high on the screen behind her, and every car in the field is flashing its lights.
+The date on the tin is thirty-eight years ago.
+walt: She did it every Saturday for a summer. Then she stopped coming. I never knew her name.
+{if eager or asked_short}
+Odette makes a small sound behind you.
+odette: That's my mother. That's my mother's car. That's the car we came in.
+She is looking at the red convertible on the wall, in black and white, thirty-eight years younger. Then she looks out of the booth window at the red convertible in the front row, where you climbed out of it an hour ago.
+{/if}
+? The box is full of tins. There are dates on all of them.
+* Take the tins down to the field and ask Walt to show them all on the big screen, now, before the second film. [big_screen]
+    He looks at you for a long time. Then he stops the second film before it has started and puts the first tin on the big projector, and four hundred cars watch, in silence, forty years of the people who sat in that field, and among them, every Saturday for one summer, a woman in a light dress on a red car with her arms out.
+* Ask him to keep filming. Every Saturday. And to put tonight's in the box with the others. [keep_filming]
+    walt: I was always going to.
+    He writes the date on a new tin and your name, which you tell him, and puts it at the top of the box.
+* Ask him if you can come back next Saturday and do it again, so that there are two summers in the box. [two_summers]
+    He nods. He doesn't say anything. He doesn't need to.
+The second film starts late, and nobody minds.
+!end reel
