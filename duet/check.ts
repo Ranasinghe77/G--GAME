@@ -6,4 +6,4 @@ import { fileURLToPath } from 'node:url';
 import { sideCheck } from '../double-life/tools/side-check.ts';
 
 const home = join(dirname(fileURLToPath(import.meta.url)), 'stories');
-sideCheck({ home, letter: 'd', usage: 'node duet/check.ts duet/stories/d001-short-title   or   --all', strict: false });
+sideCheck({ home, letter: 'd', usage: 'node duet/check.ts duet/stories/d001-short-title   or   --all', strict: false, heat: 0 });

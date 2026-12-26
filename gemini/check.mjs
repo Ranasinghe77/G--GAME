@@ -1184,6 +1184,8 @@ const LIMITS = {
 const EXPLICIT = /\b(nipples?|breasts|cock|cocks|dick|pussy|clit|clitoris|penis|vagina|genitals?|orgasms?|orgasmic|erections?|cum|cumming|ejaculat\w*|masturbat\w*|blowjob|handjob|fuck(?:ed|ing)? (?:me|you|her|him)|moans?|moaning|moaned|crotch|groin|areola|topless|nude|nudes|nudity|panties|lingerie|thong)\b/i;
 const VIOLENCE = /\b(rape[ds]?|rapist|raping|molest\w*|groped?|groping)\b/i;
 const MINORS = /\b(child|children|kid|kids|teen|teens|teenage|teenager|teenagers|schoolgirls?|schoolboys?|underage|toddler|infant|high school|little girl|little boy|young girl|young boy)\b/i;
+/** words of exposure and pressure, counted per 1000 words */
+const PRESSURE = /\b(star(?:e|es|ed|ing)|gaz(?:e|es|ed|ing)|laugh\w*|giggl\w*|whistl\w*|jeer\w*|blush\w*|humiliat\w*|asham\w*|shame\w*|embarrass\w*|bare|barefoot|strap\w*|hem|zip\w*|hook|hooks|thighs?|knees?|kneel\w*|knelt|shoulders?|skin|expos\w*|everyone|everybody|crowd|audience|watch\w*|spotlight|obey\w*|obedien\w*|orders?|ordered|beg|begs|begged|begging|please|sorry|apolog\w*|trembl\w*|shak(?:e|es|ing)|judg\w*|points?|pointed|pointing|priced?|bid|bids|bidding|sold|verdict|burn\w*|scarlet|goosebumps|gooseflesh|undress\w*|unbutton\w*|unhook\w*|cling\w*|clung|wet|soaked|slip\w*|naked\w*|on display|look at (?:you|her|me)|looking at (?:you|her)|looks at you|looked at you)\b/gi;
 /** phrase -> how often one story may use it */
 const TIRED = [
 	[
@@ -1623,7 +1625,6 @@ function check(f, opts = {}) {
 		const d = (body.match(LEX[th]) ?? []).length / Math.max(1, countWords(body)) * 100;
 		if (d < 1) err(`theme check: "${th}" is declared but the story is barely about it (${d.toFixed(1)} per 100 words)`);
 	}
-	const PRESSURE = /\b(star(?:e|es|ed|ing)|gaz(?:e|es|ed|ing)|laugh\w*|giggl\w*|whistl\w*|jeer\w*|blush\w*|humiliat\w*|asham\w*|shame\w*|embarrass\w*|bare|barefoot|strap\w*|hem|zip\w*|hook|hooks|thighs?|knees?|kneel\w*|knelt|shoulders?|skin|expos\w*|everyone|everybody|crowd|audience|watch\w*|spotlight|obey\w*|obedien\w*|orders?|ordered|beg|begs|begged|begging|please|sorry|apolog\w*|trembl\w*|shak(?:e|es|ing)|judg\w*|points?|pointed|pointing|priced?|bid|bids|bidding|sold|verdict|burn\w*|scarlet|goosebumps|gooseflesh|undress\w*|unbutton\w*|unhook\w*|cling\w*|clung|wet|soaked|slip\w*|naked\w*|on display|look at (?:you|her|me)|looking at (?:you|her)|looks at you|looked at you)\b/gi;
 	const heat = [];
 	for (const [c, t] of byChap) {
 		const n = (t.match(PRESSURE) ?? []).length / Math.max(1, countWords(t)) * 1e3;
@@ -1781,7 +1782,7 @@ const NEED = {
 	endings: 3,
 	cast: 3
 };
-function sideCheck({ home: HOME, letter, usage, strict }) {
+function sideCheck({ home: HOME, letter, usage, strict, heat }) {
 	const titleOf = (dir) => /^title:\s*(.*)$/m.exec(readFileSync(join(dir, "story.txt"), "utf8"))?.[1].trim().toLowerCase() ?? "";
 	const stories = () => readdirSync(HOME).sort().map((n) => join(HOME, n)).filter((d) => statSync(d).isDirectory());
 	function check(dir) {
@@ -1822,8 +1823,9 @@ function sideCheck({ home: HOME, letter, usage, strict }) {
 		const pictures = files.filter((n) => /\.(webp|png|jpe?g)$/i.test(n));
 		if (pictures.length && !files.includes("picture.txt")) err("picture.txt is missing: say where the picture comes from");
 		for (const p of pictures) if (statSync(join(dir, p)).size > 409600) err(`${p} is larger than 400 KB`);
+		const said = story.chapters.map(() => "");
 		let choices = 0, linked = true;
-		for (const [label, [block]] of Object.entries(story.nodes)) {
+		for (const [label, [block, chap]] of Object.entries(story.nodes)) {
 			const c = costs(story, block);
 			if (c.fall !== 1e400) {
 				linked = false;
@@ -1839,6 +1841,7 @@ function sideCheck({ home: HOME, letter, usage, strict }) {
 					choices++;
 					texts.push(...op[3].map((o) => o.t));
 				}
+				if (chap >= 0) said[chap] += ` ${texts.map(plain).join(" ")}`;
 				for (const t of texts.map(plain)) for (const [rule, why] of [
 					[EXPLICIT, "too explicit"],
 					[VIOLENCE, "not allowed"],
@@ -1879,6 +1882,11 @@ function sideCheck({ home: HOME, letter, usage, strict }) {
 				]
 			]) if (has < need) err(`only ${has} ${what}, needs ${need}`);
 		}
+		const heats = said.map((t) => (t.match(PRESSURE) ?? []).length / Math.max(1, countWords(t)) * 1e3);
+		if (process.argv.includes("--heat")) console.log(`heat ${name} ${heats.map((h) => h.toFixed(0)).join(" ")}`);
+		if (heat && !example) heats.forEach((h, i) => {
+			if (h < heat) err(`chapter "${story.chapters[i].title}" is too mild (${h.toFixed(0)} pressure words per 1000, needs ${heat}): add a scene from INTENSITY.md, do not just sprinkle words`);
+		});
 		if (!story.start) err("there is no scene");
 		else if (linked && !problems.length) play();
 		return {
@@ -1951,7 +1959,7 @@ function sideCheck({ home: HOME, letter, usage, strict }) {
 		return out;
 	}
 	const args = process.argv.slice(2);
-	const list = args.includes("--all") ? stories() : args.map((a) => resolve(a));
+	const list = args.includes("--all") ? stories() : args.filter((a) => !a.startsWith("--")).map((a) => resolve(a));
 	if (!list.length && !args.includes("--all")) {
 		console.error(`usage: ${usage}`);
 		process.exit(2);
@@ -1976,6 +1984,7 @@ sideCheck({
 	home: existsSync(own) ? own : join(here, "..", "..", "gemini", "stories"),
 	letter: "g",
 	usage: "node check.mjs stories/g001-short-title   or   --all",
-	strict: true
+	strict: true,
+	heat: 14
 });
 export {};

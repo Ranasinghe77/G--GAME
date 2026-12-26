@@ -28,16 +28,23 @@ The last command must print `gemini-stories`. If it prints anything else, stop a
 
 ## 3. For every story
 
-1. Take the next free number: `stories/g001-short-title/`, then `g002-...`, up to `g100-...`.
+1. Take the next free number: `stories/g001-short-title/`, then `g002-...`, and so on. **There is no upper limit** (three digits, so up to `g999`).
 2. Plan first: who wants what, who lies, what the secret is, how the endings differ.
 3. Write `story.txt`, then the chapters.
 4. Check it from inside the folder `gemini/`: `node check.mjs stories/g001-short-title`. Fix every mistake until it prints `PASS`. Never change the checker.
 5. Read the story once more as a player would. Do the replies lead where they promise? Does everybody know only what they can know?
 6. Commit: `git add stories/g001-short-title`, then `git commit -m "Gemini story g001: Title"`.
 
-Push after every 5 stories: `git push -u origin gemini-stories`.
+After every 5 stories, bring in changes to the instructions and push:
 
-**After the first 3 stories: push, stop, and wait for the owner's answer.** A story counts only when it prints `PASS`. Always report the real number.
+```bash
+git pull --no-rebase --no-edit origin gemini-stories
+git push -u origin gemini-stories
+```
+
+**Do not stop between stories and do not ask whether to go on.** Write one story after the other, as many as you can, until you run out of capacity or the owner stops you. If you have to stop, push what is finished. When you start again, look for the next free number and carry on.
+
+More stories never means weaker stories. Finish one properly, then begin the next. A story counts only when it prints `PASS`. Always report the real number.
 
 ## 4. What to write
 
@@ -48,6 +55,8 @@ Interactive stories for one adult reader. She is the heroine: 24, bold, clever, 
 - **blackmail**: somebody knows a secret and wants something for it
 
 ### Keep it spicy
+
+**Read [`INTENSITY.md`](INTENSITY.md) before every story.** It is the owner's order and stricter than the list below.
 
 The first attempt at this game was far too mild. The reader wants tension and a burning face. In every chapter there is one scene in which she stands in front of people and it costs her something. Good tools:
 

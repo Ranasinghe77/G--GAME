@@ -20,6 +20,9 @@ export const EXPLICIT = /\b(nipples?|breasts|cock|cocks|dick|pussy|clit|clitoris
 export const VIOLENCE = /\b(rape[ds]?|rapist|raping|molest\w*|groped?|groping)\b/i;
 export const MINORS = /\b(child|children|kid|kids|teen|teens|teenage|teenager|teenagers|schoolgirls?|schoolboys?|underage|toddler|infant|high school|little girl|little boy|young girl|young boy)\b/i;
 
+/** words of exposure and pressure, counted per 1000 words */
+export const PRESSURE = /\b(star(?:e|es|ed|ing)|gaz(?:e|es|ed|ing)|laugh\w*|giggl\w*|whistl\w*|jeer\w*|blush\w*|humiliat\w*|asham\w*|shame\w*|embarrass\w*|bare|barefoot|strap\w*|hem|zip\w*|hook|hooks|thighs?|knees?|kneel\w*|knelt|shoulders?|skin|expos\w*|everyone|everybody|crowd|audience|watch\w*|spotlight|obey\w*|obedien\w*|orders?|ordered|beg|begs|begged|begging|please|sorry|apolog\w*|trembl\w*|shak(?:e|es|ing)|judg\w*|points?|pointed|pointing|priced?|bid|bids|bidding|sold|verdict|burn\w*|scarlet|goosebumps|gooseflesh|undress\w*|unbutton\w*|unhook\w*|cling\w*|clung|wet|soaked|slip\w*|naked\w*|on display|look at (?:you|her|me)|looking at (?:you|her)|looks at you|looked at you)\b/gi;
+
 /** phrase -> how often one story may use it */
 const TIRED: [RegExp, number, string][] = [
   [/breath (?:that )?you (?:didn't|did not|hadn't) (?:know|realise|realize)/gi, 0, "a breath you didn't know you were holding"],
@@ -304,7 +307,6 @@ export function check(f: Found, opts: { index?: IndexEntry[]; plays?: number } =
     if (d < 1) err(`theme check: "${th}" is declared but the story is barely about it (${d.toFixed(1)} per 100 words)`);
   }
   // --- intensity: from round 2 on every chapter has to put her on display (guide, chapter 4) ---
-  const PRESSURE = /\b(star(?:e|es|ed|ing)|gaz(?:e|es|ed|ing)|laugh\w*|giggl\w*|whistl\w*|jeer\w*|blush\w*|humiliat\w*|asham\w*|shame\w*|embarrass\w*|bare|barefoot|strap\w*|hem|zip\w*|hook|hooks|thighs?|knees?|kneel\w*|knelt|shoulders?|skin|expos\w*|everyone|everybody|crowd|audience|watch\w*|spotlight|obey\w*|obedien\w*|orders?|ordered|beg|begs|begged|begging|please|sorry|apolog\w*|trembl\w*|shak(?:e|es|ing)|judg\w*|points?|pointed|pointing|priced?|bid|bids|bidding|sold|verdict|burn\w*|scarlet|goosebumps|gooseflesh|undress\w*|unbutton\w*|unhook\w*|cling\w*|clung|wet|soaked|slip\w*|naked\w*|on display|look at (?:you|her|me)|looking at (?:you|her)|looks at you|looked at you)\b/gi;
   const heat: string[] = [];
   for (const [c, t] of byChap) {
     const n = (t.match(PRESSURE) ?? []).length / Math.max(1, countWords(t)) * 1000;
