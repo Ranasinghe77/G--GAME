@@ -1,0 +1,77 @@
+== 3 | Coffee on the Rail | tbilisi-courtyard
+
+:: alley_landing
+Porcelain coffee cups clink sharp along the upstairs wooden balcony table while yellow vine leaves tremble softly in the cool evening breeze drifting up from the river gorge.
+
+Seven neighbors sit leaning forward across their wool shawls, whispering low behind raised palms as they wait to hear whether the young binder standing below under the glowing amber string bulbs breaks or hits back.
+
+Zurab Beridze stands centered on the top brick stair landing wearing his camel sweater, resting one palm carelessly on the gleaming copper master plate hook he pulled straight out of your ink tray while you were distracted.
+
+zurab: Last pause before I lock this courtyard shutter for the night, {name}. Either hand over the remaining thirty wet cotton sheets inside the cellar crate, or take the alley step right now while everybody up on the rail knows who tried shaming the councilor's sister at supper.
+
+{if fork_drawer}
+Inside your ink-stained apron pocket rustles the proof Dato handed up from drawer six: Zurab's Batumi gambling telegram demanding twelve hundred lari before dawn.
+{elif fork_bindery}
+Your inked fingers still feel the crisp fold of the council broker receipt offering fifteen hundred lari to whichever coward hands over the engraved copper plate.
+{else}
+Dust from the shattered clay saucer still clings bright across the hem of your sleeveless ivory blouse while seven pairs of neighbors' eyes watch down across the balcony wood.
+{/if}
+
+Beside the ceramic wine jug leans Nino Gelashvili — pale, upright, no longer ducking behind the potted fig. Behind the open cellar archway waits older Dato Kapanadze resting calm inked hands over his heavy cast-iron wrench.
+
+? Seven neighbors lean down over the painted rail while Zurab waves the copper plate overhead. Where do you force the showdown?
+* Climb up the creaking wooden courtyard stairs straight beside Zurab under the brightest bulb and make him face his own Batumi telegram before dessert finishes. [climbed_stairs] -> copper_stairs
+* Step aside into the deep wooden doorway beside Dato's cellar shutter and dare Zurab to open the crate in front of the alley watchers himself. [faced_shutter] -> shutter_corner
+* Call upward straight to Nino on the balcony bench to bring down her own fountain pen before anyone hands Zurab one more cotton sheet. [called_nino_rail] -> copper_stairs
+
+:: copper_stairs
+Every wooden tread groans loud beneath your bare soles as you climb up the painted staircase straight into the center glow of the string bulbs overhanging the supper table.
+
+Seven neighbors freeze mid-sip holding tiny brass coffee cups. The councilor's widowed sister lifts her horn-rimmed spectacles slightly higher up her nose, peering sharply at your ink-dotted sleeves and bare forearms glistening beneath the lantern glare.
+
+Zurab grins tight, lifting the gleaming copper plate half an inch higher toward the lamp like a trophy bought fair.
+
+zurab: Climbing straight onto the rail to beg for your thirty copies, {name}? Too late — tell the block yourself whose cartoon mocks city hall.
+
+You stop two feet short of his camel sweater, smelling walnut soup, wood smoke, and nervous sweat clinging beneath his polished collar. You do not duck away from a single stare around the crowded plank table.
+
+? Seven witnesses wait breathless around the balcony table while Zurab holds your engraved plate two inches past your knuckles. How do you strike back?
+* Pull Zurab's Batumi gambling telegram or council broker offer straight out into the amber bulb glare and read the fifteen-hundred-lari payout loud enough for every neighbor to copy down. [exposed_zurab_rail]
+    You hold the damp folded slip directly beside the councilor's sister's porcelain teacup.
+    "Read the coastal stamp aloud, Zurab. Funny how a nephew suddenly protects neighborhood honor right after Batumi card rooms wire a Monday deadline."
+    Every fork drops silent across the plank table. The councilor's sister rises stiffly beneath her black wool shawl, staring at Zurab with biting disgust before turning her gaze cleanly toward Nino.
+    "If my brother bought this plate through a debtor's broker, he can explain it at Sunday market himself."
+* Admit aloud before all seven guests that yes, you pulled thirty cotton sheets on your press — and watch Nino finally find her spine standing beside your shoulder. [admitted_print_rail]
+    "I ran the roller, inked the tray, and smudged both arms black saving plum trees down this street. Nobody pays me a coin to stay silent."
+    Nino steps sharply forward out of the doorway shadow, gripping your ink-stained wrist cleanly in front of every staring neighbor.
+    nino: And I wrote every single word on page four! Stop looking at {name} like a criminal!
+* Snatch the heavy copper plate hook neatly clear of Zurab's loose grip while he glances down at the stunned councilor's sister, tucking it fast behind your apron bib. [snatched_plate_rail]
+    Metal rings bright as you twist the master plate smoothly free of his unprepared thumb before stepping back safely beside Dato's looming doorway shoulder.
+
+The supper table erupts into astonished whispers, relieved chuckles, and quiet claps from the two bakery binders who realize who kept the block alive tonight. One by one, the guests gather coats and wool shawls, leaving four charged silhouettes alone between the cellar lamps and fading vine shadows.
+
+-> ink_dry_choice
+
+:: shutter_corner
+You refuse to play circus performer up inside the narrow balcony dining ring. You plant both feet on the worn red pavers beside the wooden cellar shutter, folding your ink-stained arms across your sleeveless blouse while Dato steps forward beside your hip. Cool brick chills your soles. Overhead, seven heads tip across the carved wooden rail to track every move down inside the lit yard.
+
+dato: Smart woman keeping my copper plate off that nephew's auction block. Let him walk down the stairs to collect his own trouble in the puddle by the drain.
+
+Zurab descends two slow steps waving the folded broker sheet, irritated that nobody cheered when he kept pointing upward toward the supper guests. His polished boots click loud on every plank. Behind him, two curious binders slip down along the stone wall to watch the cellar door glow brighter, whispering bets about whether you hand over the key or toss it down the well.
+
+zurab: Last warning, {name}. Unlock that crate of thirty sheets before I summon the council watch down the lane. You think one old printer saves you once my uncle reads your name on the summons?
+
+You stare back without blinking, noticing how his knuckles whiten around the copper edge whenever someone upstairs scrapes a chair. The tiny hanging padlock bolted beside the alley shutter glints silver in the lamp wash. One yank drops the heavy timber panel onto the brick stop, locking half of old Tbilisi's gossip out into the breeze while leaving you and both men shut beneath one yellow bulb.
+
+? Zurab stands three feet back beside the damp stone arch demanding the crate while Dato watches your hands. What do you do?
+* Demand Dato bring out drawer six's hidden envelope right here beside the shutter hinge so every neighbor sees both the handwritten poem and the Batumi wire. [opened_drawer_shutter]
+    Dato grins wide, reaching behind the shutter sill to drop the twine-bound bundle right under the bright bulb. Zurab turns chalk pale, stepping backward into the wet shadow of the vine trellis as two neighbors gasp aloud reading the card-room stamp. Even the baker's wife leans down over the balustrade asking for the exact sum printed inside the margin.
+* Sit down on the locked wooden pamphlet crate itself, dare Zurab to lift a twenty-four-year-old typographer off her own work in front of two bookbinders, and hold his glare steady. [sat_crate_shutter]
+    "Go ahead. Move me off my press box, broker. Tell your uncle tomorrow why two binders watched you bully a tenant over Batumi money while the whole courtyard held coffee cups above your head."
+    Zurab clenches both fists inside his camel sweater pockets, cornered by watching eyes and zero appetite for laying one hand on you. A low chuckle rolls down from the balcony rail, burning him hotter than any shout.
+* Offer Zurab one cold bargain: hand back the stolen brass plate hook right now, walk off this lane before coffee cools, and nobody upstairs ever sees the Batumi telegram. [bargained_shutter]
+    He swallows dry, staring up at the quiet balcony where the councilor's sister leans listening hard behind her black shawl, before dropping the hooked brass handle clinking loud across the stone pavers at your toes. He wipes his damp palms against his wool hem and mutters that you will regret buying one quiet night.
+
+When the two bookbinders drift back up the alley humming the plum-tree verse under their breath, dusk cools quiet around the courtyard stones. One last saucer clinks overhead, followed by the soft creak of Nino pushing back her bench.
+
+-> ink_dry_choice

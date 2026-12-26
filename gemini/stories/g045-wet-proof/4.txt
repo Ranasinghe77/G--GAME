@@ -1,0 +1,134 @@
+== 4 | Ink Dry | press-cellar
+
+:: ink_dry_choice
+Nine o'clock bell notes drift low across the steep Tbilisi valley as the last supper guests shuffle out past the painted street gate, carrying warm bread and whispers about plum trees into the crisp November night.
+
+Inside the courtyard, amber bulb strings sway above shattered terracotta crumbs and drying cotton sheets fluttering dark along hemp lines. Two late windows across the alley glow warm where neighbors lean on sills watching whether the cellar shutter drops shut or flares back wide.
+
+Dato Kapanadze wipes black press grease off his thick wrists with a flannel rag, eyeing his humbled nephew sitting stiff on the lowest brick stair beside the empty wine jug.
+
+Nino stands quiet beside the open cellar doorway holding her brass-handled jug empty at her hip, watching you without hiding behind a single fig leaf. Your sleeveless blouse still carries pale ink marks down your bare shoulders while cool night air raises goosebumps along your arms.
+
+{if kept_both_proofs}
+Inside your ink-dotted apron bib crinkle both secrets of the night: Nino's slanted handwriting and Zurab's Batumi telegram.
+{elif spared_nino_proof}
+You kept Nino's handwritten poem hidden inside drawer six while letting Zurab sweat over his own Batumi wire stamp.
+{/if}
+
+dato: Enough midnight speeches across my stones. Decide what happens to that engraved copper plate and those thirty pamphlets before I drop the wooden shutter bolt until morning. Everybody left watching wants to see whether you beg or stand tall.
+
+? Four people stand beneath swaying vine leaves while cool river wind dries the ink. How do you finish the night?
+* Lay Dato's drawer proof and Zurab's Batumi telegram across the iron press roller and force the broker off this courtyard for good. [pick_lead] {if fork_drawer or kept_both_proofs or spared_nino_proof or fork_bindery or exposed_zurab_rail or opened_drawer_shutter} -> end_lead_press
+* Carry all thirty fresh pamphlets out past the carved wooden gate, read the plum-tree lines once more down the lane, and leave both rivals arguing behind you. [pick_balcony_read] -> end_balcony_read
+* Step back down into the warm glowing cellar pressroom beside Nino once Dato locks the street gate and let the wet sheets hang quiet around you. [pick_drying_rack] -> end_drying_rack
+* Slide the engraved copper plate back behind the wooden shutter to save Nino's shop lease, swallowing the bitter taste of silence until spring. [pick_locked_shutter] -> end_locked_shutter
+
+:: end_lead_press
+You do not ask Zurab for permission to step past his damp shoes. You stride back down the stone entrance into Dato's warm cellar pressroom, unfold both the Batumi card-room telegram and the fifteen-hundred-lari council broker offer across the cast-iron roller bed, and switch the overhead brass lamp blazing bright over every stamped number.
+
+Dato follows two paces behind resting his heavy iron wrench against his leather apron belt. Behind him hovers Nino, arms crossed firm across her wool vest. A solitary neighbor leans over the upper courtyard balcony watching downward as bright cellar light pours onto the bricks, elbows propped along the carved railing so she misses nothing.
+
+"Read the bottom line aloud, Zurab. Twelve hundred lari owed to a Batumi card table before Monday morning, paid by selling your own uncle's copper plate behind the alley door. Say sorry to your uncle right here while everybody hears it."
+
+Zurab stares pale across the black inked bed, opening his mouth twice without finding one excuse left behind his collar. His polished broker act crumbles under three pairs of unflinching eyes. Heat darkens his skin as he lowers his gaze to the damp stone floor, shifting his weight from one leather heel to the other while ink smells thick and sweet between you.
+
+dato: Pack your camel sweater and your leather satchel before midnight, nephew. My keys hang behind drawer six now, and the copper plate stays right where honest typographers work. One more telegram to this address and I frame it beside the front doorbell for the baker's customers to read over coffee.
+
+? Zurab retreats up the wooden alley stairs clutching his empty satchel strap while Dato exhales in relief. What do you claim before the lamp dims?
+* Make Dato stamp your own initials onto the lower margin of page eight right beside Nino's verse so nobody hides behind anonymous ink again. [signed_page_eight]
+    Dato chuckles deep in his beard, handing you the fresh brass roller inked thick and ready. His pride warms the damp vault better than coal. You press the lead block firm against damp cotton, lifting it to reveal two dark initials standing proud beside the plum tree.
+    dato: Honest craft deserves bold print, {name}.
+* Tell Nino she owes you two fresh evenings of unpaid bookbinding help as penance for hiding behind her ceramic jug while you knelt on the bricks watching everybody stare. [owed_binding]
+    She laughs breathless and grateful, nodding once without trying to dodge a single hour.
+    nino: Bring wine and dry towels. I will stitch forty spines myself before I let you take another bruise alone.
+* Toss the crumpled Batumi telegram into the cold cast-iron coal stove and shut the iron grate for good. [burned_telegram]
+    Black ash curls upward as the cellar smells once more of cotton paper, warm linseed oil, and triumph. Nobody left inside this yard holds leverage over anybody else tonight.
+
+When you pull your thick wool coat across ink-dark sleeves at eleven, the entire carved-balcony courtyard feels warm, exposed to honest air, and yours.
+
+!end lead_press
+
+:: end_balcony_read
+You leave the wooden crate resting unlocked beside the warm cellar wall, scoop all thirty black-inked pamphlets into your ink-dotted canvas tote bag, and smile across the amber stones toward both Dato and your stunned balcony neighbor.
+
+"Keep the copper plate dry till spring, Dato. If Zurab wants market-garden satire off my press, he can buy a copy tomorrow morning on the corner steps for fifty tetri."
+
+Zurab leaps half a foot forward off the bottom stair waving one angry finger toward the open alley shutter.
+
+zurab: Take those pamphlets onto the street and the councilor closes this entire building by Friday!
+
+You pause inside the wide timber gate frame overlooking the steep cobblestone lane glittering with amber streetlamps down toward the river. Turning back with ink smudges still marking both bare forearms and shoulders, you raise one printed cotton page high under the hanging bulb and speak loud down the quiet night block while windows crack open overhead.
+
+"Who sells the plum tree to buy marble steps? Who locks the market gate while neighbors carry bread?"
+
+Two passing neighbors strolling arm in arm slow beneath the wooden balcony laughing delighted, staring openly at your bold stance under the spotlight bulb as one reaches for the fresh black-inked pamphlet you slide across her palm before continuing down the lane.
+
+? Cool river wind sweeps across your bare forearms as thirty fresh sheets glow inside your canvas bag. How do you walk down the Tbilisi hill?
+* Hand Nino the top spare proof right across the wooden gatepost so her corner bookshop carries the stack openly at sunrise. [gave_nino_stack]
+    She stares surprised at the ink smudged across your wrists before nodding fierce and proud back through the vine shadow.
+* Toss two teasing fingers upward toward Dato watching beside his bright cellar archway before vanishing into the hillside alley. [waved_dato_read]
+    He lifts his wire spectacles once in salute, humming back down toward his warm cast-iron press.
+* Walk down toward the glowing sulfur-bath plaza smiling wide as night wind dries every drop of black ink across your knuckles. [walked_hill_read]
+    Nobody locks a press whose printer refuses to whisper behind shutters.
+
+Dawn will smell of baked bread and fresh cotton ink across the entire market garden — unowned and fearless.
+
+!end balcony_read
+
+:: end_drying_rack
+Zurab realizes nobody left inside the vine-hung courtyard cares to barter over his Batumi debts anymore. Scowling behind his camel sweater collar, he snatches his damp leather satchel off the bindery bench, shoves past the alley shutter without wishing his uncle good night, and vanishes down the steep dark cobbles.
+
+Dato smiles beneath his gray mustache, drops the thick iron locking bolt across the wooden street gate, turns off the glaring overhead amber string, and retreats up his private back staircase promising fresh tea by breakfast.
+
+Only two brass cellar lamps, glowing lead-heater coils, and thirty damp cotton sheets fluttering dark along hemp drying racks remain inside the warm brick print shop.
+
+You stand leaning beside the cool edge of the iron ink roller peeling off the black-stained linen apron ties behind your waist while cool air touches your bare back and shoulders.
+
+Footsteps descend the cellar stairs without hesitation. Nino Gelashvili stops three feet back beside the hanging drying sheets wearing her dark wool vest, holding two tiny terracotta glasses gleaming amber with homemade peach brandy.
+
+nino: You stayed past midnight after I watched you kneel on cold red bricks during soup while everybody stared. You have far too much nerve for one tiny basement shop, {name}.
+
+"Mostly I stayed because someone still owes me an apology with both elbows inked black."
+
+A warm flush creeps across her jaw as she steps past the hanging cotton sheet until one handspan divides her wool sleeve from your bare forearm. She gazes close, unblinking, refusing to retreat into shadow.
+
+nino: I am sorry for leaving you alone under those bulbs tonight. Next pamphlet carries both our names right above the plum tree.
+
+? Warm linseed oil and peach brandy scent the quiet space beneath swaying black-inked cotton sheets. How do you meet her stare?
+* Lift one inked fingertip across her sleeve cuff, leaving one tiny black printer's mark beside her wrist button as a truce. [marked_nino_cuff]
+    She laughs breathless inside the hush, leaning closer until her warm shoulder rests against yours beneath the drying twine.
+* Tease her that she loses the copper plate hook next time she hides behind a potted fig while someone reads her poetry aloud. [teased_nino_press]
+    Her dark eyes brighten warm and ashamed right before the space between both your chins disappears.
+* Reach behind the brass ink tray to switch off the harsher wall lamp so only golden coal-stove glow washes across both your faces. [dimmed_cellar_lamp]
+    Shadows lengthen warm over lead type drawers and fresh cotton sheets while the steep city sleeps beyond the stone vault.
+
+Nino tilts her chin until her mouth brushes yours warm and slow beside the humming cast-iron press while thirty freshly printed sheets sway above you both into midnight hush.
+
+!end drying_rack
+
+:: end_locked_shutter
+You look up one last time at Nino standing exhausted beside her dark bookshop awning, think of Dato's seventy-year-old cast-iron press bolted into cellar concrete, and let your shoulders drop beneath your smudged apron ties.
+
+Fighting Zurab inside the alley tonight means city inspectors locking the timber gate by Friday morning — dragging two decent neighbors into a rich councilor's petty revenge while everybody down the street watches the padlock snap shut.
+
+You step across the worn cellar flagstones, lift the engraved copper master plate out from behind the blank newsprint stack, and lay it atop the cooling roller bed beside Zurab's outstretched fingers.
+
+"Take it. Keep the alley quiet, keep Dato's press unsealed, and keep Nino's shop lease untouched till winter clears. I paid my shame on the bricks already."
+
+Zurab freezes half a second in disbelief before greed smooths his tight brow back into that familiar slick grin. He wraps the heavy copper plate inside a brown parcel bag and slips it beneath his camel sweater arm, watching you blush under the bright bulb without gloating aloud.
+
+zurab: Sensible business, {name}. Shame about those plum-tree rhymes — they had nice rhythm.
+
+Behind the wooden drying rack, Nino closes her eyes in stinging silence without finding one syllable left to comfort either of you. Dato lowers his wire spectacles into his apron pocket, turning his back toward drawer six so he does not have to watch his nephew walk away carrying honest copper out into the night.
+
+? Cold wind brushes the empty timber tray as the alley door latches behind Zurab's departing heels. How do you close the workshop?
+* Fold one single wet proof page inside your coat pocket before wiping the roller bed clean — proof the poem existed even if the copper vanished. [kept_one_proof]
+    Ink smears across your thumb as you switch off the brass bulb, knowing spring grows sharper ink than winter shuts down.
+* Lay your stained cotton apron across the empty wooden stool and leave past Dato's unbolted door without expecting any thank you tonight. [left_apron_ruin]
+    Cool hillside air feels stark and solitary down the narrow brick lane, clean of borrowed lies.
+* Pause two seconds beside Nino's pale fingers gripping the stair rail and whisper that silence buys one winter — never two. [warned_nino_ruin]
+    She nods once, brittle and awake beneath the fading amber vine glow.
+
+Some fights end loudly across glowing balconies; some end behind bolted wooden shutters while ink dries cold in the dark.
+
+!end locked_shutter
