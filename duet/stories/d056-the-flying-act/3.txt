@@ -1,0 +1,42 @@
+== 3 | The Interval | circus-ring
+
+:: barnaby
+At the interval, Barnaby comes and finds you behind the ring curtain.
+He's a big round old man in his red tailcoat with his top hat under his arm and his white moustache waxed into points, and he smells of cigars and sawdust, and he looks at you for a long time, still in the spangled leotard, still chalky, still shaking.
+barnaby: Forty years I've run this circus. Forty years. I've never seen a crowd like that. Not for a lion. Not for a man shot out of a cannon.
+barnaby: Do you know why? Because you're not a flyer. They could see you weren't. They could see you were frightened. And they could see you do it anyway.
+barnaby: There's a second half. I want you in it. I want the flying act at the end, the finale, with everything Nadia thinks you can do. And something else. Something new. The tent's never seen.
+He holds up something he's been carrying under his arm. A piece of costume. A long cape of silver silk, attached to the back of a collar.
+barnaby: You go up in this. On the bar. And at the top of the swing, before you let go, you undo the collar. And the cape falls. Nine metres. Into the ring. Like a falling star.
+barnaby: Then the flying.
+? The ringmaster wants you in the finale, with a silver cape you drop from the trapeze.
+* Take the cape, and tell him yes. [took_cape]
+    You take the cape from him. It's light as breath. Barnaby nods, very slowly, and puts his top hat on, and says: Good. Good. I'll tell the band. And goes off through the curtain, and you hear him shouting at the band to learn something new in fifteen minutes.
+* Ask him why he's never done it before. [asked_why]
+    barnaby: Because Estrella wouldn't. She's a flyer. A real one. Flyers don't do tricks with capes. Flyers fly.
+    barnaby: You're not a flyer. You're something else. I don't know what yet. That's why I want you in the finale.
+* Ask him what the something new is. [asked_new]
+    barnaby: I don't know. That's what makes it new.
+    He laughs, a great booming laugh that makes the horses behind the curtain stamp.
+    barnaby: Nadia will think of something. She's got an idea. She won't tell me. She says it's yours to decide.
+-> nadia_idea
+
+:: nadia_idea
+Nadia's idea is the blindfold.
+She tells you in the caravan, with Estrella listening from the bed with her arm in a sling.
+nadia: The big trick. The one everybody wants. You swing from the bar, blindfolded. And I count. And on my hep you let go, without seeing anything, and I catch you.
+nadia: You've done it once with your eyes open. With your eyes shut, it's not about the trick any more. It's about whether you trust me.
+nadia: Estrella and I did it for ten years. She never once looked.
+Estrella, on the bed, says: It's the best feeling in the world. You can't see the crowd. You can only hear them. You don't know where you are. And then, hands.
+Nadia holds up a strip of black silk.
+? Your friend wants you to do the big trick blindfolded, trusting her to catch you.
+* Take the blindfold. [took_blindfold]
+    You take the strip of black silk. Nadia looks at it in your hand, and then at you, and swallows, and nods. Estrella, on the bed, says very quietly: Oh, good. Oh, good.
+* Ask Nadia if she's ever dropped anyone blindfolded. [asked_dropped]
+    nadia: Never. Not once. Not in a thousand catches.
+    nadia: I've never been as frightened as I am now, though.
+    She holds out the blindfold.
+* Tell her you'll do it with your eyes open, but you'll close them at the last second. [eyes_last]
+    nadia: The last second?
+    You nod. She thinks about it. Then she says: That's harder, actually. Because you'll see me coming. And you'll still have to shut them. And she puts the blindfold away and looks at you as if she's never seen you before.
+-> finale
