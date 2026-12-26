@@ -1,0 +1,93 @@
+== 3 | The Toast | dining-room
+
+:: the_toast
+The chandelier dims one click when the white cake rolls out behind the brass trolley. Every glass gets filled with cold dry sparkling wine. Twelve people turn their chairs inward until your back sits framed against the black glass window, lit up like a display mannequin against swirling snow.
+
+Benoit stands at the far end holding his glass high. His face has lost its earlier pink glow. He forces a tight smile toward his mother, who still keeps the manila envelope tucked flat inside her lap.
+
+benoit: Before we cut the cake, one brief toast from Fanny's oldest friend. Since {name} clearly has so much on her mind tonight.
+
+The jab is thin and petty. Half the cousins freeze mid-sip. Nobody claps. Nobody cheers.
+
+Olivier walks beside the edge of the oak table and taps his spoon once against a decanter. Not hard. Just loud enough to turn every remaining head in your direction.
+
+olivier: Ten seconds to start, {name}. Everybody is waiting.
+
+Your legs shake faint beneath the table edge. You rise anyway. Your bare shoulders shine cold beneath the chandelier glare. Behind your chair, frost coats the outside glass like white lace.
+
+{if split_cellar}
+Across the linen, Olivier watches you steady. {if kiss_risk}The space between his mouth and your throat an hour ago still burns fresh behind your collar.{elif snatched_phone}You remember Fanny's initials sitting above yours on his screen at 7:41 PM.{elif knelt_cellar}His palms warmed your bare arms when he pulled you off the cold stone.{/if}
+{elif split_hallway}
+Fanny sits beside Benoit with no scarf hiding her neck now. {if challenged_fanny}She meets your gaze across the candle flame and nods once, waiting for your cue.{elif wiped_fanny}Those three lines from Olivier's phone burn sharp behind your teeth: *Wait till soup.*{/if}
+{else}
+At the head of the table, Sylvie rests both elbows on the oak and does not blink once. She holds the mortgage envelope visible beside her water stem where Benoit can finally see the thick flap.
+{/if}
+
+You lift your glass. Twelve silent faces wait for you to trip, cry, or beg.
+
+? Every secret sits on this table. How do you give the toast?
+* Expose the whole setup: Fanny swapped the contact, and Olivier was in on it. [toast_expose_all]
+    Your voice shakes on the first three words. Then it steadies, clear and sharp across the silent room.
+    "Here is the truth nobody wants on the menu. I meant that voice note as a private joke about an arrogant man I met in Quebec City two years ago. Fanny asked for my phone in the cloakroom at seven forty-two, swapped the cab contact to Olivier, and watched him play five seconds at soup so her own mother-in-law would finally stop trusting the groom."
+    Every glass freezes in mid-air. Benoit snaps toward Fanny so fast his chair tilts backward with a bang.
+    benoit: You did what?
+    Fanny does not flinch. Her voice carries plain across the dead quiet.
+    fanny: Look at your own face right now, Benoit. That is why I did it.
+* Keep Fanny's part buried and take the full blame right on the chin. [toast_take_blame]
+    Your face turns red to the ears. You know what silence costs, and you pay it anyway.
+    "I owe this table one honest line. I wore this dress to prove I could still stand in front of people who scare me. I sent a reckless recording to the wrong phone, and I kept a silver lighter I had no right to keep."
+    You bow your head once, sharp and clean, under twelve watching stares.
+    Sylvie does not soften, not yet, though she raises her glass half an inch. Across the linen, Fanny hides her face behind her knuckles, ashamed for the first time all evening.
+* Turn the spotlight straight onto Benoit and let Sylvie draw her own blood. [toast_burn_benoit]
+    You lift your glass toward the far end where Benoit stands stiff in his dinner shirt.
+    "To the groom. May he tell his new wife why he left a silver lighter on a hotel nightstand in Quebec City while calling himself single. And may he tell his mother why her nephew keeps the restaurant's ledgers clean while he plays host."
+    Benoit slams his wine glass down so hard the stem snaps in half. Red wine pools dark across the white linen beside the cake knife.
+    benoit: Get out of my dining room. Right now.
+    Sylvie stands up from her end chair before he finishes yelling.
+    sylvie: Sit down, Benoit. Nobody throws a guest into a snowstorm because you broke your own glass.
+* Step onto your chair edge for five reckless seconds and ask Olivier to finish the toast. [toast_chair_dare]
+    One older cousin gasps aloud. You hook one heel across the oak seat, steady your bare back against the window glare, and raise your glass high above the candlelight.
+    "Since everyone enjoyed listening to my private phone, let us hear Olivier read his own last message from seven forty-four."
+    You drop back down to the floor with a crisp tap of your heels. The whole dining room burns with sudden tension. Olivier freezes with his fingers touching his waistcoat buttons. Slowly, he sets down his decanter and walks around the edge of the oak table until he stands right beside your empty chair.
+    olivier: I sent four words to Fanny. *She stepped onto the ledge.* I did not count on {name} making the rest of us look like cowards.
+
+The room splits right down the seam. Benoit shoves back his chair and pushes through the heavy kitchen door with dark fury on his face. Sylvie stands tall beside the spilled wine, unfolding the manila envelope across her flat palm.
+
+sylvie: Wait until the coffee clears, everybody. No one signs anything tonight until the air leaves this room.
+
+One by one, the cousins gather scarves and murmuring excuses. By eleven fifteen, the long table sits stripped down to wax drips, half-empty glasses, and cold linen.
+
+-> downstairs_turn
+
+:: downstairs_turn
+Only four people remain when the coatroom door clicks shut below the stairs.
+
+Wind drives white drifts tight against the brass street doors. Inside the vestibule, pale streetlamp glare cuts diagonally across wet marble tiles. Nobody reaches for a heavy coat yet.
+
+{if toast_expose_all}
+Fanny sits on the wooden bench twisting her engagement ring off her knuckle one slow turn at a time. She lays the thin gold band flat between two wet boot prints and stares up at you.
+fanny: You told the truth before I had the spine to do it. I owe you an apology you probably do not want.
+{elif toast_take_blame}
+Fanny catches your bare elbow under the stair rail. Her fingers tremble cold against your arm.
+fanny: Why did you protect me in front of twelve people? I lied to you before soup. I let your face burn all through dinner.
+{elif toast_burn_benoit}
+Sylvie taps the torn corner of the mortgage paper against her palm while Benoit's footsteps pace heavy behind the upstairs floorboard.
+sylvie: He thinks locking himself upstairs makes me forget Quebec City. It does not.
+{else}
+Olivier stands two feet from the heavy glass front door, dark overcoat draped across one arm. He watches your bare shoulders shiver under the dim foyer bulb.
+olivier: Twelve cousins think we planned a scandal together. You still have red marks down your neck from that chandelier.
+{/if}
+
+Then Sylvie speaks from the lowest marble step. She has folded her scarf neat across her throat and looks tired, smaller, sharp as glass.
+
+sylvie: The cab waits on the corner in twenty minutes. I am paying nobody's guilt tonight. Finish whatever you started inside this building before the doors lock at midnight.
+
+She turns and steps up into the dark stairwell toward her son.
+
+Only Olivier and Fanny remain beside the wet marble. One brass peg holds your coat. One steel gate leads back to the quiet freight lift. One iron handle opens straight out to the snowstorm on Saint-Laurent Boulevard.
+
+? Eleven forty. Everybody has heard enough. Where do you end this night?
+* Hand Fanny her freedom, turn to Sylvie's empty step, and pull Olivier into the freight lift. [end_pick_lift] -> ending_lift
+* Take Fanny's ring from the bench and carry the real ledger back upstairs to Sylvie. [end_pick_power] -> ending_power
+* Slip your coat on, leave the silver lighter on the radiator, and walk out alone. [end_pick_walk] -> ending_walk
+* Take one last look at Fanny, refuse to forgive her trick, and let the whole street keep the blame. [end_pick_ruin] -> ending_ruin

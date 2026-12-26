@@ -1,0 +1,223 @@
+== 2 | Cold Consommé | dining-room
+
+:: soup_course
+White porcelain hits the oak table in two neat rows. The candle flames lean toward the window draft every time a waiter passes behind your chair.
+
+{if path_lift}
+Your back still remembers the cold ridges of the freight lift wall. Two paces away, Olivier holds a heavy wine bottle like nothing happened between floors.
+{elif path_pantry}
+A faint pale smudge of flour still dusts the black fabric near your left hip. Fanny refuses to glance across the table at it.
+{elif path_table}
+Your napkin lies crumpled beside your knife where your hand trapped his phone. Sylvie has not touched her wine glass once since those two seconds bled through the linen.
+{else}
+Cold dampness still clings along the hem of your dress and your bare shoulders. {if stole_warmth}Olivier's dark wool vest hangs heavy around your collar while he pours red wine in his rolled shirtsleeves.{else}Goosebumps line your arms under the white glare of the chandelier.{/if}
+{/if}
+
+You try to eat. The broth tastes like salt and brass. Twelve people pretend to discuss the storm blocking Saint-Laurent Boulevard, except every time you shift in your chair, two pairs of eyes flicker toward your neck and snap back down to their bread plates.
+
+Then Benoit raises his glass. He smiles toward his mother first, then Fanny, then lets his gaze slide across to you.
+
+benoit: To old friends who travel through snow just to watch other people get married.
+
+A polite murmur runs down the oak board. Half the cousins lift their glasses. One older uncle laughs too loud into his sleeve.
+
+You smile back, sharp and quick, trying to reclaim the room before the silence swallows you.
+
+"And to grooms who keep every promise they make before dessert."
+
+The joke drops dead on the linen. Nobody laughs.
+
+Olivier stops beside the butter dish. He does not look angry. He sets his silver tray flat beside your empty bread plate, picks up his phone, and taps the glowing triangle beside your voice note.
+
+Five full seconds spill out across the quiet table before anyone can move a spoon.
+
+*"—want the groom across the table to stare at my bare back and lose his place during the toast. His silver lighter is sitting warm inside my clutch—"*
+
+The screen snaps dark.
+
+For a whole minute, the only sound inside the room is snow tapping the glass and a radiator knocking beside the fireplace.
+
+No one tries to save you. Not Fanny. Not Benoit. Not one of the cousins pretending to study their soup bowls.
+
+Your ears burn hot enough to sting. The heat climbs from your collar right behind your jaw until you know every guest down the oak board sees the flush spreading plain under the chandelier glare.
+
+sylvie: Well.
+
+Sylvie lays her napkin neatly beside her crystal glass. Her voice does not rise. That makes it worse.
+
+sylvie: Stand up a moment, {name}. I want to hear you say that again without the speaker.
+
+Two waiters freeze near the swinging kitchen door. A cousin at the far end lowers her fork. Your knees feel thin and unsteady beneath the tablecloth.
+
+? Your bluff just collapsed in front of twelve silent people. What do you do?
+* Stand up with hot cheeks and apologize plain to Fanny first. [stood_apologized]
+    You push your chair back. The oak legs shriek across the floor. Twelve heads tilt upward while your bare back faces the glass window.
+    "I sent that note to the wrong person. It was stupid and reckless, and I am sorry for bringing it to your table, Fanny."
+    Fanny stares at her wine glass without speaking a word. Sylvie lets three long seconds pass before she nods once, cold as ice.
+    sylvie: Sit back down. Eat nothing until you stop looking pleased with yourself.
+* Refuse to stand. Lay your clutch flat beside your soup bowl instead. [refused_stand]
+    You stay seated. Your hands tremble once against the leather clasp, then steady.
+    "I am not giving a speech while someone plays private audio at dinner. Ask your son about Quebec City if you want entertainment."
+    Benoit's chair jerks backward half an inch. His face drains gray.
+    benoit: She is drunk and making up stories for attention, Mom.
+    Sylvie looks at your bare shoulders, then at her son's shaking knuckles, and refuses to believe either of you.
+* Stand up, turn toward Olivier, and make him say how he got the file. [turned_table_ch2]
+    You rise tall even while heat floods your throat. You look dead across the candles at Olivier's dark vest.
+    "Funny how seven forty-six is the exact minute Fanny borrowed my unlocked phone. Tell your aunt who saved the cab number in my contacts."
+    Fanny's fork clatters loud against her porcelain plate. Everyone blinks at her scarf-wrapped throat. Olivier keeps his face blank, though his thumb taps twice against his silver cufflink.
+* Look straight down at Benoit and pull the silver lighter out onto the linen. [dropped_lighter]
+    You unclasp your clutch and click the heavy silver lighter down right beside the salt cellar. It spins once and lands engraved side up beneath the candle.
+    The whole table gasps. One cousin whispers aloud, "That has his initials on it."
+    Benoit stares at the dull silver rectangle like it might bite his hand. His mother rises slow from the end chair, fingers knotted on the table edge.
+
+The course drags on for twenty brutal minutes after that. Plates come and go in near silence. When someone passes the butter, they pass it around your chair instead of across it. Nobody asks you a single question about your job, your trip, or your coat.
+
+At last, Olivier clears your untouched fish plate and sets a small key beside your elbow under the rim of the linen. Nobody else notices it.
+
+olivier: Ten minutes before the toast. The table will pretend to breathe while the cake cools. Pick where you answer for the rest of that lighter.
+
+? Where do you go during the ten-minute break?
+* Follow the small key down the cold stone stairs into the wine cellar. [split_cellar] -> wine_cellar_order
+* Corner Fanny beside the cloakroom door while the bathroom line clears. [split_hallway] -> hallway_confrontation
+* Accept Sylvie's silent nod toward the narrow tea alcove behind the fireplace. [split_alcove] -> sylvie_alcove
+
+:: wine_cellar_order
+Stone steps spiral down beneath the kitchen heat into damp quiet. Racks of dusty bottles run floor to ceiling under low amber cage lights. The air smells of cork, wet lime, and old wood.
+
+Your thin heels click on the concrete. Halfway down the aisle, Olivier sits waiting on an overturned wooden crate with a corkscrew resting across his knee. He looks up when you turn the corner.
+
+olivier: You actually used the key. Half the room thought you would grab your coat and bolt into the snow.
+
+{if turned_table_ch2}
+olivier: And that line about Fanny borrowing your phone upstairs. That was sharp. Too sharp for your own good.
+{elif dropped_lighter}
+olivier: Dropping his lighter onto the linen was reckless. My aunt nearly cracked her wine stem.
+{elif stood_apologized}
+olivier: I heard you apologize upstairs. Your voice shook at the end. It almost made me put the phone back in my pocket.
+{else}
+olivier: You still refuse to blink even when your face turns pink. That is going to get you hurt before eleven.
+{/if}
+
+He stands and points two inches below your hem at a brass bottle key dropped beside the oak drain grate.
+
+olivier: Pick that up for me. And say what you came down here to ask before the cake goes out.
+
+You know he is testing whether you will bend after dinner. Your knees ache from the tension upstairs.
+
+? How do you play this alone in the cellar?
+* Kneel on the cold stone, pick up the key, and hold his gaze from the floor. [knelt_cellar]
+    You lower yourself onto one knee beside his polished shoes. Your bare back pulls cool air straight from the stone wall behind you. You curl your fingers around the cold brass and tip your chin upward until your face sits level with his knuckles.
+    He freezes. The smug control cracks wide open.
+    olivier: Stand up. Do not look at me like that down here.
+    He reaches down with both hands, not to push you, but to pull you upright by your elbows. His palms stay warm against your bare arms two beats longer than needed.
+* Kick the brass key back against the oak barrel and refuse to stoop. [kicked_key]
+    The key skitters loud across the damp concrete into the dark shadow beneath the Burgundy rack.
+    "Fetch your own hardware. Tell me why Fanny knows your phone number by heart, or I walk back up and ask her in front of Sylvie."
+    Olivier laughs once, short and humorless, leaning his spine back against the brick pillar.
+    olivier: You really do not know when to fold.
+* Step close until your breath warms his throat and ask what he owes Fanny. [kiss_risk]
+    You ignore the key on the stone. You walk right up inside his personal space until the brass buttons of his vest almost press against your collarbone.
+    "Nobody taps their glass twice the same way unless they share a habit. You and her. How long?"
+    His breath hitches audible in the quiet cellar. His hand lifts toward your cheek, hovering half an inch away, trembling faint before he stops himself.
+    olivier: Careful, {name}. If you stand one inch closer, I stop caring who signs the toast.
+* Demand his unlocked phone right now so you can read the message log. [snatched_phone]
+    You hold out your open palm. Flat and silent.
+    "Prove you got it by mistake. Show me who forwarded my contact to you at seven forty-two."
+    He goes dead still. For four long seconds, the cellar hums with the cooling unit overhead. Then he pulls the phone from his vest, unlocks the glass, and turns it toward your face.
+    Your own contact name does not appear first. Fanny's initials sit two lines above it. Time stamp: 7:41 PM.
+
+Whether he hands you the phone or keeps it hidden, the truth sits heavier than wine dust between you.
+
+olivier: Upstairs in three minutes. Sylvie has a mortgage envelope tucked inside her handbag. If Benoit keeps her trust tonight, Fanny loses her only clean exit.
+
+-> the_toast
+
+:: hallway_confrontation
+You push open the narrow door beside the coat pegs. Upstairs music stops. Cold slush from guests' boots shines dark along the pine floor.
+
+Fanny stands alone under the dim wall sconce, rubbing the side of her jaw above her thick wool scarf. When the door shuts behind you, she does not even pretend to look surprised.
+
+fanny: You took your time.
+
+Your face still burns from dinner. You cross your arms over your cold chest and stand right under the amber light so she cannot hide behind the coat rack.
+
+"Stop acting innocent, Fanny. You asked for my phone in the cloakroom before dinner. Then seven forty-six happened."
+
+Fanny exhales long through her nose. She unwraps the thick wool scarf one slow turn, revealing a neat silver chain hanging beneath her collar. On it swings a tiny brass key, identical to the cellar door latch upstairs.
+
+fanny: You still wear bold dresses to prove nobody scares you. I stopped being brave two years ago when my family borrowed money from Sylvie.
+
+{if path_pantry}
+fanny: You saw me behind the flour sacks earlier. You knew I was waiting for the room to turn ugly.
+{/if}
+
+You stare at her, stunned quiet. This is your old roommate. The woman who used to share burnt toast with you on Sunday mornings.
+
+"You used me as a match to burn down your own dinner."
+
+fanny: I needed Benoit to show his real face in front of his mother. Not behind closed doors where he charms everyone back to sleep. Your voice note just lit the wick faster.
+
+? You have Fanny alone beneath the coat sconce. How do you hit back?
+* "I am telling Sylvie right now that you swapped the contact on my phone." [threatened_fanny]
+    Fanny does not flinch. Her chin lifts half an inch.
+    fanny: Go ahead. Then Sylvie cancels the wedding, saves her money, and Benoit blames you instead of hitting the wall again tonight. Wait. Either way, I win.
+    The last word drops quiet and ugly between you. She looks tired, not cruel.
+* Ask flat out whether she loves Olivier instead of Benoit. [asked_olivier]
+    Her fingers tighten around the wool scarf until her knuckles turn chalk white.
+    fanny: He keeps the books clean and never raises his voice when a glass breaks. Do not pretend you did not notice how he stares at you down the table.
+    Her honesty surprises you into a sudden stinging blush.
+* Make her hand over her phone and delete your audio note off both clouds. [wiped_fanny]
+    She hesitates two seconds, then unlocks the glass and hands it to your fingers. You scroll fast. There is a neat three-line text from Olivier at 7:44 PM: *She stepped onto the ledge. Wait till soup.*
+    Your chest goes cold. It was never an accident from start to finish.
+* Tell her to take off the scarf and stop hiding behind borrowed nerve. [challenged_fanny]
+    You step closer until your bare shoulder touches her wool sleeve.
+    "If you want out, say it loud in front of twelve people. Stop making me pay your bill in front of strangers."
+    She stares hard at your face for four quiet seconds. Then she lets the scarf slip clean onto the bench beside her clutch.
+    fanny: Fine. If you do not sell me out during the toast, I will speak right after you.
+
+Down the hall, the kitchen timer chimes once. Three minutes before dessert.
+
+-> the_toast
+
+:: sylvie_alcove
+You walk past the heavy fireplace screen into the narrow tea alcove tucked behind the dining room curtains. Two armchairs face a small brass table holding porcelain cups and a thick manila envelope.
+
+Sylvie sits straight-backed with her hands folded across the envelope flap. She does not invite you to sit down. She lets you stand exposed under the harsh corner lamp while her gaze climbs your bare arms.
+
+sylvie: Sit? No. Stand where I can see your face. You embarrassed my family in front of ten cousins and two waiters.
+
+Her eyes stay cold and sharp. There is no anger in her tone, only arithmetic.
+
+sylvie: Twenty-five thousand dollars sits inside this mortgage addendum. Benoit signs it after dessert so the dining room stays open another five years. Tell me why I should sign one line after hearing that recording.
+
+{if dropped_lighter}
+sylvie: And do not insult me by pretending my son never met you before tonight. That silver lighter belonged to his grandfather.
+{elif turned_table_ch2}
+sylvie: You blamed Fanny before the bread cooled. That takes either nerve or desperation. Which is it?
+{/if}
+
+You feel hot behind both ears. Every inch of your composure is pinned under a forty-nine-year-old woman who has never blushed at a dinner table in her life.
+
+? What do you give Sylvie inside the alcove?
+* Tell her the honest truth about Quebec City and take your share of the heat. [told_sylvie_truth]
+    You do not hedge. You say Benoit met you at a hotel bar two summers ago, told you he was single, laughed at your dares, and never called back once he needed a respectable bride.
+    Sylvie pours black tea without spilling a drop.
+    sylvie: He always lied best when someone dared him.
+* Refuse to trash Benoit and ask her why she ignores the quiet man running the floor. [praised_olivier]
+    You lift your chin. You point toward the doorway where Olivier's silhouette passes carrying coffee saucers.
+    "If you want to know who keeps this place afloat without hiding matchbooks, ask your nephew why he keeps his coat off in a snowstorm."
+    Sylvie's eyes narrow sharp with sudden interest. Her thumb taps once on the thick envelope.
+* Admit you wore the dress to embarrass yourself as much as him, and stand firm. [owned_bluff]
+    "I like being looked at when I walk into a room. I do not like being lied to. Play the note again if you want, I am not hiding in the coatroom."
+    Sylvie studies your bare shoulders one long beat. The slightest crack widens at the corner of her mouth.
+    sylvie: At least you say what you are. Better than half this table.
+* Hand back the silent clue you caught earlier: ask about Fanny's scarf and Olivier's cufflink. [hinted_pair]
+    You drop your voice low enough that the curtain eats it.
+    "Look closer at who stopped checking the food when that audio played. Your son panicked. The bride smiled."
+    Sylvie stops pouring. Steam rises thin between the two porcelain cups while she stares straight through the fabric toward the dining room.
+
+Sylvie stands and slides the thick envelope beneath her black wool sleeve.
+
+sylvie: Cake is coming out. You get one glass in your hand, {name}. Say whatever you dare to say when everybody stands up.
+
+-> the_toast
