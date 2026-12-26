@@ -1,0 +1,85 @@
+== 2 | The Coat | depot-runway
+
+:: first_walk
+The light hits you like warm water.
+The runway is a long white strip down the middle of the tram shed, between the old rails, raised a metre off the floor. On both sides, people sit in rows on folding chairs, three hundred of them, in black, with their phones up. At the far end, in a pit below the runway, a photographer kneels with a camera as big as a cat.
+In the front row, right at the end, sits a woman with white hair cut short as a man's, a black suit and enormous glasses. She has a notebook on her knee and she is not writing in it.
+That is Vivienne Rask. Juno has told you about her for four years. She has sat at the end of this runway for thirty years and nobody has ever seen her smile.
+You walk.
+? The music is slow and heavy. Forty metres of white runway lie in front of you.
+* Walk slowly, a long stride, chin up, the coat swinging round your ankles. [slow_walk]
+    You walk as if the runway were the length of a city and you owned all of it. The coat swings. People lean forward on their chairs to see your face. By halfway, the whispering has stopped.
+* Walk fast and fierce, like a model who has somewhere better to be. [fierce_walk]
+    You stamp. The runway shakes. You come down it like weather, and the front row leans back in their chairs as you pass.
+* Stop halfway down and look at the audience on one side, then the other, as if you're choosing someone. [looked_round]
+    You stop. You turn your head to the left and look at a hundred and fifty faces, one at a time. Then to the right. A man in the second row drops his phone.
+    Then you walk on.
+At the end of the runway you stop.
+The photographer in the pit looks up at you through his camera, and through the camera, at the coat. Then he lowers it, very slightly, and looks at you over the top.
+felix: They told me to photograph the coat. They told me this look was about the coat.
+felix: Is it about the coat?
+-> coat_off
+
+:: coat_off
+Three hundred people are waiting for the coat to come off, because they have read the programme, and the programme says THREE LAYERS.
+Vivienne Rask is two metres away, at eye level with your knees. She has put her pen down.
+{if buttons}
+You have left the zip alone. There are twenty-two buttons, from the throat to the floor.
+{elif pinned}
+The zip has one safety pin holding it. It might go.
+{else}
+The zip is cut all the way. The coat is held on by its buttons.
+{/if}
+? Three hundred people are waiting for the first layer.
+* Undo the buttons one by one, from the top, taking your time. [slow_buttons]
+    You undo the first one. The room goes quiet. The second. The third. By the tenth, nobody in the whole tram shed is breathing, and the photographer has stopped taking pictures because he doesn't want to miss anything by blinking.
+    At the twenty-second button, you let the coat fall off your shoulders onto the runway, and the room makes the sound of three hundred people breathing out at once.
+* Pull the zip and let whatever happens, happen. [pulled_zip]
+    {if pinned}
+    The pin holds for a second, and then it doesn't. The zip gives way all the way down in one long tearing sound, and the coat falls open behind you and slides off your shoulders and away.
+    {elif torn}
+    There is nothing to pull. You reach back and the coat simply opens, from the collar to the floor, and falls off you like a curtain at the theatre.
+    {else}
+    The cut zip parts with a sound like a sheet tearing, all the way to the floor. The coat falls open behind you, and slides off.
+    {/if}
+    For a second you are standing in the black dress at the end of the runway with a red coat round your feet like a puddle, and the room doesn't know whether this was meant to happen.
+    You decide that it was. You step out of the coat, kick it neatly into the photographer's pit, and turn round.
+* Don't take it off. Turn and walk back up the runway in the coat, fully buttoned. -> buttoned_walk
+* Take it off, then step down off the end of the runway and keep walking, out through the crowd. -> street_walk
+-> dress_walk
+
+:: buttoned_walk
+You turn round without undoing a single button and walk back up the runway in the scarlet coat, buttoned to the throat.
+The room doesn't understand at first. Then it does, and there is a noise from three hundred people that is half protest and half laughter. A woman near the back actually shouts: Take it off!
+Backstage, Juno is staring at you through the gap in the curtain with both hands in her hair.
+juno: What are you doing? You're making them wait!
+? At the top of the runway the curtain is behind you. You can go through it, or you can turn round again.
+* Turn round at the curtain and walk the whole runway again, still in the coat. [teased_twice] -> buttoned_end
+* Go back through the curtain and let Juno decide. -> dress_walk
+* Turn round, and undo just the top button, and walk again. [one_button] -> buttoned_end
+
+:: dress_walk
+You walk back up the runway in the black dress.
+It is the shortest thing you have ever worn in public. The clasps at the shoulders sit cold against your skin, and with every step the hem rises and falls, and from the runway you can see exactly where three hundred pairs of eyes go each time it rises.
+{if slow_buttons}
+The applause starts halfway up. It doesn't stop.
+{elif pulled_zip}
+The audience has decided that the zip was a piece of theatre. They are clapping in time.
+{else}
+Behind the curtain, Juno had the coat off you in four seconds flat, button by furious button, and pushed you back out. You walk again, in the dress, and the room cheers because it thinks the delay was planned.
+{/if}
+At the top of the runway you turn, and come back down. The second walk is always harder than the first.
+On the way down you can pick out faces now that your eyes have got used to the light. A woman in a feathered hat with her hand pressed to her chest. Two young men in identical suits who have stopped filming and are simply watching. An old man in the third row, fast asleep, who wakes up as you pass him and decides at once that he will never sleep again. Vivienne Rask, at the end, with her pen in her hand and her face giving nothing away.
+And the photographer, kneeling in his pit, who has not lowered his camera once since the coat came off, and who is not, whatever anybody told him, photographing the coat. Now they know what you look like. Now they are waiting for the next thing.
+Halfway down, you feel it. One of the silver clasps at your shoulder is loose. Somebody has bent its pin.
+Cosima is standing at the side of the runway in the dark by the lighting desk, with her arms folded.
+? The clasp is going to give before you reach the end.
+* Keep walking as if nothing's wrong, and let the clasp give where it gives. [let_clasp]
+    It gives three metres from the end. The dress slips off one shoulder and stays there, held up by the other clasp and nothing else, and you walk the last three metres like that, one shoulder bare and the dress hanging at an angle, chin up.
+    The front row gets to its feet.
+* Hold the clasp shut with your hand, and turn the hand into part of the walk. [held_clasp]
+    You put your hand on your shoulder as if you meant to, as if the pose was always a woman holding her dress on. It looks deliberate. It looks better than deliberate. A man in the second row writes something down.
+* Stop dead, take both clasps off yourself, and hold the dress up against you with one arm. [took_clasps]
+    You stop in the middle of the runway. You open both clasps, in front of everybody, and catch the black dress against your front with your forearm. Then you walk on, holding it there, with the gold showing at the sides and the back.
+    Cosima's arms drop to her sides.
+-> end_of_runway

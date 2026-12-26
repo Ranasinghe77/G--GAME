@@ -1,0 +1,111 @@
+== 3 | The Gold | depot-runway-lights
+
+:: end_of_runway
+At the end of the runway you stop again, above the photographer's pit, in front of Vivienne Rask.
+She is looking at you through her enormous glasses. She has taken the cap off her pen. She has not written anything.
+{if let_clasp}
+The dress is off one shoulder, hanging by one clasp. Everybody is waiting for the other.
+{elif held_clasp}
+Your hand is on your shoulder. Everybody is waiting for you to take it away.
+{else}
+You are holding the black dress against you with one arm. Everybody can see the gold.
+{/if}
+Vivienne leans forward in her chair. She speaks so quietly that only you and the photographer can hear her.
+vivienne: In thirty years I have seen four thousand girls walk to this spot and take something off because a designer told them to. I can always tell. Their shoulders go up.
+vivienne: Yours haven't. Not once. I'd like to know why.
+You can't answer her. You don't know yourself. Something about three hundred people holding their breath for you, and how much you like it.
+Felix lowers his camera.
+felix: Last layer. That's what the programme says.
+felix: I'm not supposed to take this one. They told me the coat. Do you want me to stop?
+Up at the top of the runway, through the gap in the curtain, you can see Juno. She is not making any signs. She has both hands pressed flat against her mouth.
+{if asked_why}
+You asked her why this had to be the last look of the night. She didn't answer.
+{/if}
+? The music has run out. The tram shed is silent.
+* "Take every picture you can." Then let the dress go. -> gold_walk
+* Tell Felix to put the camera down, and walk back to the curtain still holding the dress. -> buttoned_end
+* Let the dress go, and step down off the end of the runway into the crowd. -> street_walk
+
+:: gold_walk
+You let the dress go.
+It slides down to the white runway and lies there in a black circle round your feet, and you step out of it, and you are standing in front of three hundred people in a gold bodysuit cut high at the hip and low at the back, under lights so bright you can feel them on your skin.
+Nobody makes a sound. Felix takes one picture. In the silence, the shutter sounds like a door closing.
+Then you turn and walk.
+? Forty metres of white runway back to the curtain, in gold.
+* Walk it slowly, the way you did the coat. Let them look at all of it. [gold_slow]
+    You walk the whole forty metres at the same long, slow stride you used in the coat, as if you were still wearing it, and you don't hurry once. Halfway, the clapping starts at the back, and comes forward row by row, and by the time you reach the curtain the whole shed is clapping.
+* Stop in the middle and turn all the way round, once, slowly, with your arms out. [turned_once]
+    You turn. The back of the bodysuit is cut almost to the base of your spine, and the people behind you see it for the first time, and somebody gasps, and somebody else laughs out of pure delight.
+    Then you walk on.
+* Dance the last ten metres. [danced]
+    The music has stopped, so you hum. You dance the last ten metres in gold, humming, and three hundred people start clapping in time to a song only you can hear.
+-> finale_end
+
+:: finale_end
+At the top of the runway, before you can go through the curtain, Juno comes out through it.
+She is not supposed to. Designers come out at the end, all together, in a line. She comes out alone, in jeans, with pins still stuck in her jumper, and walks straight to you, and holds your hand, and turns to face the room.
+juno: She wasn't a stand-in. I never had a model. I made this for her two years ago, when she told me she'd never dare.
+juno: She dared.
+Vivienne Rask stands up.
+She stands up, and three hundred people go quiet again, because nobody has ever seen her stand up at a show. She takes an envelope out of her jacket pocket. She holds it up so that everybody can see it is sealed. Then she tears it in half.
+And she smiles.
+{if took_clasps}
+Down at the side of the runway, by the lighting desk, Cosima is the first person on her feet to applaud. She doesn't look happy about it. She does it anyway.
+{elif let_clasp}
+Cosima has gone from the side of the runway. Later you find the bent clasp on the floor of the shed, and Juno keeps it in a frame.
+{/if}
+The next morning there is one picture on the front of every fashion page in the city: a woman in gold, mid-stride, on a white runway, with a black dress lying behind her like a shadow. Felix took it. He had been told to photograph only the coat.
+Juno wins the graduate prize. In her speech, she thanks you for being brave. You correct her: for being shown off.
+!end finale
+
+:: buttoned_end
+{if teased_twice}
+You walk the whole forty metres again, still buttoned to the throat in scarlet wool, and this time the room knows what you are doing.
+They shout. They stamp. A man stands on his chair. Somebody starts a slow handclap, and it spreads, and the whole tram shed claps in time as you walk, begging, and you don't undo a single button.
+{elif one_button}
+You walk the runway again with one button open at your throat, and three hundred people react to one button as if you had taken off the whole coat.
+{else}
+You walk back to the curtain holding the dress against you, with the gold showing at your back, and the room makes a noise of the purest frustration you have ever heard from a crowd.
+{/if}
+At the end of the runway you stop in front of Vivienne Rask.
+She looks at you for a long time, the way she has looked at ten thousand models, and then she does a thing that nobody in the room has ever seen her do. She laughs. She takes off her enormous glasses and wipes her eyes.
+vivienne: Thirty years. Thirty years they've taken everything off for me at the end of this runway, because they think I want to see it.
+vivienne: You are the first one who understood that I wanted to want to see it.
+? She holds out her hand, palm up. Three hundred people are waiting.
+* Undo one more button and put it in her hand. [button_gift]
+    You undo the button at your collarbone, twist it off its thread, and lay it in her palm. She closes her fingers round it as if it were a diamond.
+* Shake your head, smile, and walk away. [walked_away]
+    You walk away. Behind you, she laughs again, louder, and the room laughs with her.
+* Take her hand and pull her up onto the runway to walk with you. [walked_vivienne]
+    She comes. Nobody believes it. The head of school walks the runway in her black suit with the model in the red coat, arm in arm, all the way to the curtain.
+Juno wins the graduate prize for a look that nobody ever saw the end of. The newspapers print the coat. Three different shops order it. Every one of them asks whether it really comes with the gold underneath.
+Juno says that is for the wearer to decide.
+!end buttoned
+
+:: street_walk
+{if slow_buttons or pulled_zip}
+You step down off the end of the runway in the black dress, past the photographer's pit, past Vivienne Rask's knees, and into the aisle between the chairs.
+{else}
+You step down off the end of the runway with the dress held against you, past the photographer's pit, past Vivienne Rask's knees, and into the aisle between the chairs.
+{/if}
+Three hundred heads turn to follow you. The music has stopped. You can hear your own heels on the concrete.
+At the back of the tram shed are the big iron doors the trams used to come in through. They are open a crack for air. Beyond them, the street.
+felix: Where are you going?
+? He has climbed out of the pit with his camera and is following you up the aisle.
+* "Outside. Follow me if you want the picture." [led_felix]
+    He follows. So does the front row. So does the second.
+* Don't answer. Just walk. [silent]
+    You don't answer. The room gets up behind you, row by row, and follows, because there is nothing else to look at.
+* Turn round in the doorway and wave to Juno at the top of the runway, so she knows. [waved_juno]
+    She is standing in the curtain with her mouth open. Then she laughs, and runs down the runway after you, and jumps off the end.
+You push the iron doors open and step out onto the cobbles of Depot Street at nine o'clock on a Friday night, in a graduate's final look, with the lights of the city on you and a photographer walking backwards in front of you.
+The street is full. Friday night is always full. A tram stops. A queue outside a bar turns round. A man on a bicycle forgets to pedal and wobbles into a bin.
+{if took_clasps}
+You let the black dress go, there in the street, and walk on in gold, and the whole of Depot Street sees what the runway never got to.
+{else}
+You walk the length of Depot Street in the black dress, with the whole graduate show following behind you in a procession of folding chairs and phones.
+{/if}
+You walk to the end of the street and back, forty metres, exactly the length of the runway.
+The next day the school changes the rules for its graduate show. From now on, the runway goes out into the street, and the final look always walks it. They call it the Depot Walk.
+Juno is the first to ask you to do it again.
+!end street
