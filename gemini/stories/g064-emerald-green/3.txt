@@ -1,0 +1,43 @@
+== 3 | 3:55 PM: Chalk Board | chalk-board
+
+:: final_bowl
+Three-fifty-five afternoon sun shines golden low across Perth's emerald rooftop turf, lighting flying droplets bright whenever someone tips fresh lemon Pimms past white painted railings. Twenty-five cheering Sunday regulars ring tight along Rink Three's sunlit grass edges holding wooden markers and frosted cups high, hushed expectant for the final end.
+
+You stand poised right atop the white rubber mat holding one glossy mahogany bowl snug inside your palm — bold, steady, wholly unbothered beneath fiery glare. Whether your cream linen vest rests tossed confident beside the shaded bench exposing bare sun-warmed shoulders in fitted cobalt knit, or hangs wide open over sand chinos, zero tremor dims your focus.
+
+Thirty meters down velvet emerald grass shines the pale white jack resting serene against Bryony Fletcher's nearest green marker.
+
+bryony: Final bowl of Sunday, {name}. One inch short and that linen vest stays off right through Pimms rounds. Show Perth what you brought off the dunes.
+
+{if got_chalk_proof or questioned_chalk}
+Tucked warm right inside your pocket sits Marlene Kemp's honest pencil tally sheet proving this match actually stands eleven to eleven — zero lead left inside Bryony's loud chalk mark at all.
+{/if}
+
+Across beside the timber shed doorway leans Hamish Dawson resting tanned forearms calm along the sunny rail, dark eyes shining warm and electric across thirty glowing feet while keeping your lost silver wave anklet ready inside his rolled sleeve.
+
+? Twenty-five sunlit club regulars hush expectant around Rink Three while the white jack glows bright ahead, Bryony smirks beside her chalk tray, and Hamish smiles electric by the shed door. Where does your final turn go?
+* Pull Marlene Kemp's honest pencil tally sheet crisp out of your pocket exposing Bryony's tilted chalk loud, then deliver one fierce curve shot sweeping the white jack into victory to claim her vest and sailboat pass. [prep_sail_pass] -> end_sail_pass
+* Roll your smooth mahogany bowl calm down velvet grass straight toward the sunlit jack corner, stepping smiling radiant past cheering benches straight toward Hamish Dawson's waiting brass key ring. [prep_silver_anklet] {if saw_anklet or hamish_smile or shed_whisper or flirted_shed} -> end_silver_anklet
+* Toss your cream linen vest neat across the shaded wooden bench smiling dazzling in fitted cobalt knit, leaving both rigged chalk and sailboat passes behind as you breeze barefoot across sunny turf toward river breeze. [prep_river_swim] -> end_river_swim
+* Set your mahogany bowl gentle onto the painted grass mat keeping your cream vest buttoned cool, shaking Bryony's hand gracious so Sunday stays calm and friendly beneath blue sky. [prep_lemon_glass] -> end_lemon_glass
+
+:: roller_shade
+Cool dappled eucalyptus light filters rich across the open grassy rim beside Hamish Dawson's timber roller shed, ten sunlit paces clear of the loud buzzing benches surrounding Rink Three. Warm afternoon wind carries fresh salt spray straight off glittering blue Swan River sails drifting tall below the rooftop balustrade.
+
+Here beside the shady wooden post stand you and Hamish Dawson barely one arm-length close — bold cobalt knit gleaming vivid beneath golden edge light, bare shoulders radiating unguarded electric warmth against his rolled light-blue linen cuff.
+
+Between Hamish's sun-bronzed knuckles glints your lost silver wave anklet freed completely from heavy shed keys, gleaming bright like captured sea foam resting two inches above your wrist.
+
+hamish: Whole club waits on that white jack end, {name}. Zero rush from me — say one word and I fasten this silver right back above your ankle where it belongs.
+
+{if saw_anklet or hamish_smile or shed_whisper}
+Heat pulses sizzling thrilling right beneath your ribs. Two golden dawn swims on Cottesloe sand never cooled one degree — only burned hotter waiting for one bright afternoon fearless enough to step straight into open light together.
+{/if}
+
+Ten yards out across dazzling green grass, Bryony Fletcher bangs one wooden bowl noisy against the painted chalk ledge calling loud for your final shot before four o'clock bells chime across the river.
+
+? Warm dappled shade frames your silver wave anklet sparkling bright on Hamish's knuckles while twenty-five cheering bowlers wait out on blazing emerald turf. Which ending do you claim?
+* Step warm inside Hamish's waiting reach accepting your silver wave anklet radiant, drawing him grinning fearless out beneath cheering river sun to claim one bold overdue kiss beside Rink Three. [shade_pick_love] {if saw_anklet or hamish_smile or shed_whisper or flirted_shed} -> end_silver_anklet
+* Grab your glossy mahogany bowl winking bright back at Hamish before striding bold onto the sunlit mat to call out Bryony's tilted chalk tally and sink the winning shot for her sailboat pass. [shade_pick_power] -> end_sail_pass
+* Slip your cream linen vest draped smooth along the timber shed rail smiling radiant in cobalt ribbed knit, kissing Hamish's cheek playful once before strolling barefoot out toward sparkling Swan River grass unowned. [shade_pick_free] -> end_river_swim
+* Tuck your silver wave anklet neat inside your sand chino pocket thanking Hamish gentle with quiet warmth before gliding polite back to finish the charity end peaceful beside blue river sky. [shade_pick_bitter] -> end_lemon_glass
