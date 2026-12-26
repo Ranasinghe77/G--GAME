@@ -1,0 +1,79 @@
+== 3 | Midnight | club-gallery
+
+:: midnight_stairs
+At five to midnight, everybody in the Athenaeum moves into the entrance hall for the toast.
+It is the oldest tradition in the club. At midnight on the night of the Winter Ball, the youngest person present goes up the grand staircase to the gallery that runs round the top of the hall, and gives the toast to the club, from the rail, while two hundred people look up.
+The youngest person present tonight is you.
+Sir Hector clears his throat at the foot of the stairs. The orchestra has come out into the hall. Two hundred people in black tie are packed onto the marble floor, looking up at the gallery, and at you, at the bottom of the staircase, about to climb it.
+The staircase is open on both sides. As you go up it, everybody in the hall below will be looking up at you. In a jacket that stops at the middle of your thighs.
+{if left_tie}
+Without a bow tie.
+{/if}
+? Barnaby, the doorman, has come in from the steps and is standing at the foot of the staircase with his top hat in his hand.
+* Climb the stairs slowly, one step at a time, without holding the rail. [slow_climb]
+    You go up. Step by step, slowly, the way you came up the steps outside, with two hundred people watching from below, and you do not hurry, and you do not hold the jacket, and you do not look down.
+* Climb fast, and turn round on every landing to wave. [waved_landings]
+    You go up at a run and turn on the first landing to wave, and on the second, and each time the hall waves back and cheers, and by the gallery the hall is laughing.
+* Take Barnaby's arm and make him walk you up. [barnaby_arm]
+    barnaby: Madam, I'm the doorman.
+    You tell him he's the only man in the building who read the rules properly. He gives his top hat to Noa and gives you his arm and walks you up the staircase like a father at a wedding.
+-> gallery
+
+:: gallery
+The gallery runs all the way round the top of the hall. From the rail you can see the whole of the black and white floor below, and the two hundred faces turned up, and the chandeliers at the level of your eyes, and across the hall, in an armchair at the rail on the other side, Imelda Strand, with a glass of champagne, raising it to you.
+A footman hands you a glass. The hall goes quiet.
+Up here it is warm, and quiet, and very high. You can see the tops of two hundred heads. You can see the diamonds in the women's hair and the bald spots of the committee and the red of Sir Hector's waistcoat, and you can see that every one of them, every single face, is turned up to you, and that not one of them is thinking about the club.
+The clock in the hall begins to strike twelve.
+? Two hundred people are waiting for the toast. You have until the twelfth stroke.
+* Give the toast to the club. Raise the glass, and say it properly. -> toast_end
+* Give the toast to the dress code, and to the woman who wrote it. -> committee_end
+* Give the toast, drink it in one go, and then go down the quickest way: the banister. -> banister_end
+
+:: toast_end
+You raise the glass. You look down at all of them.
+You give the toast that has been given at midnight in the Athenaeum for a hundred and sixty years. Noa taught it to you in the car. Gentlemen and ladies of the Athenaeum, the club. And then you add a line of your own, which you didn't know you were going to say until you said it: and to everybody who reads the rules.
+The hall says the club and drinks. Then it hears the second line, and there is a moment, and then the hall laughs, and claps, and the clapping goes on.
+{if danced_hector or on_arm}
+Sir Hector, at the foot of the stairs, claps loudest. He has gone the colour of his waistcoat again, but for a different reason.
+{/if}
+{if left_tie}
+He still has your bow tie in his top pocket. He doesn't give it back. He wears it the next year, at the ball, and tells everybody he won it at cards.
+{/if}
+Noa turns the committee down that night, in front of all of them, in the hall, at ten past twelve. She does it in a speech that is all about you.
+Barnaby lets you out of the front door at two in the morning, and bows.
+barnaby: Correctly dressed, madam. Every inch.
+!end toast
+
+:: committee_end
+You raise the glass. You look across the hall at Imelda.
+You give the toast to the dress code of the Athenaeum Rooms, and to the woman who wrote it in nineteen seventy-four, after they tried to keep her out in trousers, and who made very sure it said exactly what a gentleman wears and nothing about what a gentleman doesn't.
+The hall turns to look at Imelda. Imelda stands up from her armchair, with her cane, and lifts her glass, and drinks with you, across the gallery.
+? Two hundred people are looking from you to her and back. Sir Hector has gone white.
+* Ask the hall to vote, there and then, to put Imelda's name on the dress code. [vote_name]
+    The hall votes by raising its glasses. It is not a close vote.
+* Ask Imelda to come round the gallery and stand at the rail with you. [stood_together]
+    She comes round the gallery at her own pace, with her cane, and every step of the way the hall waits, and when she gets to you she takes your arm, and the two of you stand at the rail of the Athenaeum together, a woman of eighty-two in green velvet and a woman of twenty-four in a dinner jacket.
+* Tell the hall that the dress code is perfect and must never be changed. [never_change]
+    The hall laughs. Then it realises you are serious. Then it realises you are right. Then it cheers.
+At the next committee meeting, under Any Other Business, a new member is proposed for the committee in Noa's place. It is you. Imelda proposes you. Barnaby, who is not on the committee, seconds it from the door, and nobody tells him he is not allowed.
+Your first act on the committee is to have a copy of the dress code framed and hung in the hall, beside the portraits, with a small brass plate: WRITTEN BY IMELDA STRAND, 1974. READ IT CAREFULLY.
+!end committee
+
+:: banister_end
+You raise the glass. You give the toast in four words: to the club, everybody. You drink it in one go, all of it, and hand the empty glass to the footman.
+Then you look at the banister.
+It is mahogany, a hundred and sixty years old, polished by a hundred and sixty years of hands, and it curves all the way down from the gallery to the marble floor in one long sweep, like a slide.
+{if asked_more}
+It doesn't say you can't come down the banisters. Imelda said so.
+{/if}
+? Two hundred people in the hall below have just realised what you're looking at.
+* Sit on it side-saddle, and go. [side_saddle]
+    You sit on the rail side-saddle, with your knees together and your heels together and one hand holding the jacket, and you let go, and you go down the grand staircase of the Athenaeum at a speed nobody has gone down it at before.
+* Lie along it on your front, arms out, like a woman who has had a very good night, and go. [madwoman]
+    You lie along the banister on your front, arms out in front of you, and go, and the jacket rides up, and two hundred people scream, and you shoot off the bottom like a cork and land on the marble on your feet, more or less.
+* Hand Noa your heels first, and go down barefoot, standing, surfing it. [surfed]
+    You kick off your heels over the rail. Noa catches one. Sir Hector catches the other. Then you climb up and stand on the banister, barefoot, arms out, and surf it, all the way down, and two hundred people part like the sea to let you off at the bottom.
+You land on the black and white marble in the middle of the hall. For a second nobody makes a sound.
+Then Imelda, up on the gallery, starts to clap, and the whole hall joins her, and the orchestra plays a fanfare, and you walk straight out of the front door into Lantern Square, past Barnaby, who holds it open for you.
+barnaby: It doesn't say anything about that either, madam. I've checked.
+!end banister
