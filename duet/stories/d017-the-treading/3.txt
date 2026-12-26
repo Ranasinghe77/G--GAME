@@ -1,0 +1,38 @@
+== 3 | The Stain | village-square
+
+:: juice
+They measure the juice by draining each vat through a tap at the bottom into big glass jars, one per team, lined up along the front of the stage so that the whole square can see.
+It takes a long time. The square waits. You stand on the stage beside your vat, dripping, red from your hair to your feet, in a dress that was white an hour ago, and you can't do anything about how you look, and three hundred people have nothing to do but look at you while the jars fill.
+The mayor tells the front row to step back from the stage, and then, looking at you, tells the second row to step back too.
+The jars fill. Ottavia's is tall and dark and full to the top. Yours is tall and dark and full to the top.
+{if climbed_in}
+Yours is full of the juice from Ottavia's vat, which you trod in. Hers is full of your juice, which she didn't. Nobody can work out whose is whose. Rinaldo says it doesn't matter.
+{/if}
+rinaldo: A tie. In fifty years, there has never been a tie.
+rinaldo: Then we count the joy.
+? He turns to the square, and raises his stick, and waits for them to tell him.
+* Wait, and let the square decide. [waited]
+    You stand still. You don't wave. You don't try. You let them look at you, stained and soaked, and decide.
+* Take a bow, deep, to the whole square. [bowed]
+    You bow. The red dress drips on the stage. Three hundred people roar.
+* Pull Ottavia out of her vat and make her bow with you. [bowed_together]
+    She comes. She holds your hand. You bow together, two women in red-stained white, and the square doesn't know who to cheer for, so it cheers for both of you, until the pigeons leave the church roof.
+-> verdict
+
+:: verdict
+The square decides. It takes about a second. It shouts your name, or what it thinks is your name, which is Sabine's grandmother's name, Maddalena, because you are wearing her dress.
+Rinaldo listens to it with his eyes shut, like a man listening to music.
+rinaldo: The joy has it. The festival wine this year comes from the Morel vineyard.
+Sabine sits down on the stage in the puddle of juice and puts her face in her hands. When she takes them away, she is crying. You know why, now. She told you last night, on the terrace, after the second bottle: the bank wants the vineyard, and the festival wine is the only order big enough to keep it another year.
+Ottavia, beside you, wipes her face with the back of her wrist and looks at you sideways.
+ottavia: Four years. Nobody has ever thrown grapes back.
+{if threw_back}
+She picks a grape skin off your shoulder and eats it.
+{/if}
+rinaldo: And now, the tradition. The winning treader is carried through the village on the harvest cart. Like that. Unwashed.
+rinaldo: So the whole valley can see what she did.
+? The harvest cart is a wooden wagon decorated with vines, pulled by a very old tractor, waiting at the edge of the square.
+* "Yes. Like this. Unwashed." -> cart
+* "Ottavia should ride it with me." [shared_cart] -> cart
+* Ask Sabine to come with you, and run instead, straight down the hill to the river. -> river_run
+* Ask the mayor for something else instead of the cart: to be there when the wine is made. -> cellar

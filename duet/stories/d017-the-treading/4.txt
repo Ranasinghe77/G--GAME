@@ -1,0 +1,88 @@
+== 4 | Evening | village-lanes
+
+:: cart
+They lift you up onto the cart. Four old men from the card table do it, one at each corner, with great ceremony, and set you down on a throne made of an upturned barrel with a cushion on it, among the vines and the baskets.
+{if shared_cart}
+Ottavia climbs up beside you. Her uncle the mayor looks at her for a long time, and then he smiles under the broom of his moustache, and nods.
+{/if}
+The old tractor coughs and moves off, and the band falls in behind it, and the whole square falls in behind the band.
+The route goes down every lane in San Calisto, round the church, past every house, and the houses have their windows open and their doors open and people standing on their steps, and every one of them sees you go past at walking pace, on a throne, in a red-soaked dress that clings to you like paint, with grape skins in your hair and juice drying on your arms in the sun.
+? A woman on a balcony throws a handful of flower petals. They stick to you.
+* Wave to every window like a queen on a coronation day. [queen_wave]
+    You wave from the wrist. The village waves back. Old women blow you kisses. A man on a roof fixing a tile stops fixing it and stands up and takes off his hat.
+* Stand up on the barrel and dance to the band all the way round. [cart_dance]
+    You stand on the barrel on a moving cart and dance. Every time the tractor goes over a cobble you nearly fall off, and every time, the crowd behind the cart gasps, and every time, you don't.
+* Throw grapes from the baskets to everybody you pass. [threw_grapes]
+    You throw grapes. Bunches of them. To the old women, to the man on the roof, to the priest on the church steps, who catches one and eats it and blesses you with the rest of the bunch.
+-> cart_end
+
+:: cart_end
+The cart goes round the whole village twice, because the crowd won't let it stop.
+At the bottom of the last lane, where the vines start, there is a bench outside the oldest house in San Calisto, and on it sits a very old woman in black with a stick, and when the cart comes past, she stands up.
+Sabine, running alongside the cart, goes white.
+sabine: That's my great-aunt. That's Maddalena's sister. She hasn't come down to the festival in fifty years.
+The old woman looks up at you on your throne, in her sister's dress, red to the collar.
+She says, in a voice that carries over the band: My sister looked exactly like that.
+And then, looking at the mayor: And he married me anyway.
+The mayor goes the colour of the wine.
+? The old woman holds up her hand to you.
+* Climb down off the cart and kiss her on both cheeks, stains and all. [kissed_aunt] -> queen_end
+* Lean down from the cart and pull her up onto the throne beside you. [pulled_aunt] -> queen_end
+* Take off the flower petals and put them in her hair. [petals] -> queen_end
+
+:: queen_end
+{if pulled_aunt}
+It takes four of you to get her up. When she is sitting beside you on the barrel, a woman of ninety in black, beside a woman of twenty-four in red, the whole crowd goes quiet, and then the band plays the slowest song it knows, and the cart goes round the village a third time, very slowly, so that everybody can see them both.
+{elif kissed_aunt}
+You climb down and kiss her, and leave a red print of your mouth on both her cheeks, and she laughs like a girl, and wipes neither of them off.
+{else}
+She takes the petals in her old hands and puts them in her own hair, and sits back down on her bench, smiling, and watches the cart go on.
+{/if}
+That night, at the long tables under the plane trees, they crown you Queen of the Harvest with a wreath of vine leaves, and you sit at the head of the table in the stained dress all evening, because nobody will let you change.
+The festival wine is bottled in November. The label has a drawing of a woman in a vat, in a dress that is half white and half red, with her arms in the air. The Morel vineyard stays in the family.
+sabine: You know the dress will never come clean.
+sabine: Grandmother would have loved that.
+!end queen
+
+:: river_run
+You take Sabine's hand and jump off the front of the stage and run.
+The square sees you go, and roars, and some of them follow. You run out of the square, past the church, down the steepest lane in the village, which is steps, between the houses, all the way down the hill, through the vines, barefoot, in a red-soaked dress, holding hands, with the band behind you trying to keep up and playing very badly while it runs.
+At the bottom of the hill is the river. It is green and slow and clear, and there is a little stone beach where the village swims in summer.
+? The river is in front of you. Half the village is coming down the hill behind.
+* Run straight in, dress and all, and go under. [ran_in] -> river_end
+* Wade in slowly up to your waist and wash the dress in the river, standing there, while they watch. [washed] -> river_end
+* Pull Sabine in with you, and Ottavia, who has followed you down. [pulled_both] -> river_end
+
+:: river_end
+{if ran_in}
+You go in at a run and dive, and the river closes over you, cold and green, and when you come up, the red has come out of you in a cloud, spreading through the water round you like ink.
+{elif washed}
+You wade out to your waist and stand there and wash the dress on you, the way women in the valley washed clothes in this river once, with your hands, slowly, and the red comes out of it into the water and drifts away downstream, and the whole village stands on the beach and watches the river turn pink.
+{else}
+You all go in, the three of you, holding hands, and come up screaming, and the river round you goes pink, and then red, and the village on the beach cheers as if you had won again.
+{/if}
+The dress never comes white again. It comes out of the river the colour of a rose, a faded red, with darker marks where the grapes hit you hardest, and you wear it back up the hill, wet, at the front of a procession of half the village.
+At the top, the mayor is waiting in the square, with his stick, with a towel.
+rinaldo: Fifty years ago I ran down to that river in my wedding suit. I never told anybody where I was going.
+rinaldo: Now I know why.
+The Morel wine wins the festival, and the vineyard stays. Every year after that, at the last Saturday of the harvest, somebody runs down to the river in a red-soaked dress, and the village follows, and they call it after you.
+!end river
+
+:: cellar
+Rinaldo looks at you for a long moment over his moustache. Then he laughs, and taps his stick on the stage twice.
+rinaldo: Nobody has ever asked that. Come.
+The wine is made in the cellar under the church, which the village has used for three hundred years: a long low vault of old brick, cool as a well, lit by bulbs on a wire, with great oak barrels down both sides and a stone press in the middle as big as a car.
+The jars from the stage are carried down the steps, and a crowd follows them, as many as will fit, sixty or seventy people pressed in among the barrels, with the band squeezed into a corner, still playing, quietly.
+You come down the steps last, in your stained dress, dripping on three hundred years of stone, and the cellar goes quiet.
+rinaldo: Tradition says that the wine is blessed by whoever made it. Usually it is a grandmother. This year it is you.
+rinaldo: You pour the first jar into the first barrel. Then the wine is yours, in a way.
+? The first jar is in your arms, heavy and cold. The barrel is open. Seventy people are watching in the low light.
+* Pour it slowly, and say a few words to the barrel, out loud, for the whole cellar to hear. [blessed]
+    You pour it slowly, and as you pour you tell the barrel, out loud, that it was trod by a stranger in a borrowed dress in front of three hundred people, and that it should taste like that. The cellar laughs, and then applauds, and the mayor writes what you said on the barrel in chalk.
+* Pour it with Sabine, both of you holding the jar, so the Morels bless it too. [with_sabine]
+    Sabine takes one side of the jar and you take the other, and you pour it together, and she is crying again, and so are half the cellar, and the band in the corner plays the song her grandmother used to sing.
+* Pour it, then dip your hand in the barrel and give everybody a taste from your fingers. [taste]
+    You pour. Then you dip your hand into the new wine and hold it out, and the mayor tastes it from your fingers first, solemnly, and then Sabine, and then the whole cellar queues, and you give seventy people a taste of the vintage off your own hand, in your red dress, in the candlelight, and nobody in San Calisto has ever seen anything like it.
+The wine is bottled in November. It sells out in a week, to restaurants in three cities, because a photograph from the cellar has gone round the whole country: a woman in a wine-red dress, lit by one bulb, with her hand held out over a barrel.
+The label says your name. The Morel vineyard is safe for ten years.
+!end vat
