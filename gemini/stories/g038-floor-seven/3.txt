@@ -40,25 +40,25 @@ Your face still holds faint stinging heat from the five brutal minutes downstair
 The clock clicks to **03:25:00**. Five minutes left. Every secret hangs bare under fluorescent glass.
 
 ? Three people stand trapped inside one glowing floor with five minutes ticking down. What do you force onto the console?
-* Swipe your wet thumb across the queued video file first, wipe Tuesday's clip dead, and step back toward the roof stair latch. [pick_roof] -> ending_roof
-* Hand Willem the notched cloned card log straight down the speaker and demand Marieke wipe your rushed report too. [pick_trade] -> ending_trade
+* Swipe your wet thumb across the queued video file first, wipe Tuesday's clip out, and step back toward the roof stair latch. [pick_roof] -> ending_roof
+* Hand Willem the notched cloned card log down the speaker and demand Marieke wipe your rushed report too. [pick_trade] {if noted_latch or split_desk or accused_jesse or bridged_line or demanded_timer_code or patched_floor_seven} -> ending_trade
 * Step beside Marieke by the drafting desk, switch the desk radio silent, and let Willem finish closing the lobby without you. [pick_mute] -> ending_mute
 * Refuse to trade Jesse, leave your own real payroll badge on the red sensor, and type your honest confession onto the 3:30 test screen. [pick_log] -> ending_log
 
 :: ending_roof
 You do not waste one breath arguing with Jesse's shaking jaw. You shoulder cleanly between him and the glass panel, enter the override digits before Marieke blocks your wrist, and smash the bright red **CLEAR QUEUE** bar.
 
-The Tuesday midnight clip blinks out. Zero seconds. Dead black screen.
+The Tuesday midnight clip blinks out. Zero seconds. Blank dark screen.
 
 {if demanded_timer_code}
 "Good thing you whispered six digits under the bus shelter, Jesse. Saved me guessing twice."
 {/if}
 
-Jesse drops hard onto the nearest drafting stool, burying his pale face behind both palms. Marieke raises one open hand slightly, stopping nothing, watching your bare back face the harbor glass with sharp unreadable quiet.
+Jesse drops hard onto the nearest drafting stool, burying his pale forehead behind both palms. Marieke raises one open hand slightly, stopping nothing, watching your bare back face the harbor glass in unreadable quiet.
 
 marieke: Where are you going at three thirty with rain still coming off the river?
 
-You cross flat across the wet tile toward the heavy steel door labeled **ROOF ACCESS — ALARMED**.
+You cross across the wet tile toward the heavy steel door labeled **ROOF ACCESS — ALARMED**.
 
 "Anywhere that does not lock me inside a bright glass box to teach me a lesson."
 
@@ -66,22 +66,22 @@ You cross flat across the wet tile toward the heavy steel door labeled **ROOF AC
 * Turn half round toward Jesse and drop his notched keycard into the wet trash bin beside his stool. [roof_trash]
     The plastic clicks hollow at the bottom of the metal can.
     "Buy your own pitch next month. Keep your hands off my badge."
-* Tell Marieke flat that you will fix the east-wing lighting check by noon Monday, not because she locked you up, but because your name goes on the beam. [roof_promise]
-    For the first time all night, Marieke lets out a faint breath that almost sounds like relief.
-    marieke: Clean work, {name}. I will leave the dry hoodie on your desk.
+* Tell Marieke outright that you will fix the east-wing lighting check by noon Monday, not because she locked you up, but because your name goes on the beam. [roof_promise]
+    For the first time all night, Marieke lets out a breath that almost sounds like relief.
+    marieke: Good work, {name}. I will leave the dry hoodie on your desk.
 * Push the steel bar wide open without saying another word and let the harbor wind howl cold across the drafting studio. [roof_walk]
-    Loose sketch sheets blow clear off the white oak tables behind you as you step onto the wet gravel skyway overlooking Rotterdam's glowing steel cranes.
+    Loose sketch sheets blow off the white oak tables behind you as you step onto the wet gravel skyway overlooking Rotterdam's glowing steel cranes.
 
-Wet night wind stings your burning ears and cools your throat in one clean rush. No desk, no speaker, no camera tracks your heels past the dark skylight. You breathe deep, laugh once against the rain, and vanish down the exterior fire ladder into the sleeping city.
+Wet night wind stings your skin and cools your lungs in one steady rush. No desk, no speaker, no camera tracks your heels past the dark skylight. You breathe deep, laugh once against the rain, and vanish down the exterior fire ladder into the sleeping city.
 
 !end roof_open
 
 :: ending_trade
-You walk flat past Jesse without glancing at his pleading face. You press the brass desk switch right beside Marieke's tablet and hold the talk bar down with your damp thumb.
+You walk right past Jesse without glancing at his pleading eyes. You press the brass desk switch beside Marieke's tablet and hold the talk bar down with your damp thumb.
 
 "Willem. Pull up security entry four from one forty-four AM right now. Check the silver notch on the gray plastic left on your scanner tray."
 
-Jesse lunges forward half a step, swearing sharp, before Marieke calmly catches his forearm with two firm fingers and stops him cold beside the drafting lamp.
+Jesse lunges forward half a step, swearing loud, before Marieke calmly catches his forearm with two firm fingers and stops him cold beside the drafting lamp.
 
 marieke: Do not touch her, Jesse. Stay on that stool until the supervisor confirms the serial match.
 
@@ -89,30 +89,30 @@ Static crackles loud down the speaker line. Papers shuffle brisk behind Willem's
 
 willem: Got it. Clone belongs to badge zero-eight-four. Jesse van Dijk. Wait a second. You sure you want that logged straight onto morning compliance, {name}?
 
-You stare cold right across the bright drafting table into Marieke's calm eyes.
+You stare right across the bright drafting table into Marieke's calm eyes.
 
-"Log it under one condition. Both files leave this tower clean. I file an amended east-wing lighting sheet with my own signature at eight AM, and Marieke wipes Tuesday's video plus tonight's lobby mat clip off the server before the clock hits three thirty."
+"Log it under one condition. Both files leave this tower scrubbed. I file an amended east-wing lighting sheet with my own signature at eight AM, and Marieke wipes Tuesday's video plus tonight's lobby mat clip off the server before the clock hits three thirty."
 
 Silence tightens across the glass studio for five slow ticks of the red timer. **03:28:11**.
 
-Jesse stares dead at the wet floor tiles between his boots, ears burning dark red, completely outplayed.
+Jesse stares at the wet floor tiles between his boots, completely outplayed.
 
 ? Marieke taps her fingers once against the silver tablet glass. What is your final demand before she presses Confirm?
 * Make her hit Delete on both video clips in front of your own eyes while Willem confirms on radio. [trade_watch]
-    She swipes three crisp times across the glowing bar. Zero thumbnails remain.
+    She swipes three quick times across the glowing bar. Zero thumbnails remain.
     willem: Server clear down here too. Morning cleaners never saw a thing beyond a wet architect.
 * Demand the senior partner's morning presentation slot be split cleanly under your own name, zero Jesse anywhere on the cover. [trade_slot]
     Marieke's mouth curves upward half an inch.
     marieke: Hard bargain for a woman wearing half her shirt buttons. Done. Be dressed dry by nine.
 * Force Jesse to apologize aloud into the lobby speaker right where the four cleaners heard you stand twenty minutes ago. [trade_apology]
-    You nod sharp toward the mic grille. Shaking and scarlet-eared, Jesse bends stiff over the console and says the four words plain into the static: *"I set her up."*
+    You nod toward the mic grille. Shaking and humiliated, Jesse bends stiff over the console and says the four words aloud into the static: *"I set her up."*
 
-The automated clock hits **03:30:00** and bathes the wide wet boulevard in pure clean blue logo light. Not one embarrassing frame leaks onto the glass. You walk toward the main lift holding every card on the floor.
+The automated clock hits **03:30:00** and bathes the wide wet boulevard in pure blue logo light. Not one embarrassing frame leaks onto the glass. You walk toward the main lift holding every card on the floor.
 
 !end glass_trade
 
 :: ending_mute
-You step beside Marieke under the blue drafting glare, ignoring Jesse's frantic muttering behind your back. You lift your thumb over the glowing red switch marked **LOCAL RADIO**, press once, and drop the static dead.
+You step beside Marieke under the blue drafting glare, ignoring Jesse's frantic muttering behind your back. You lift your thumb over the glowing red switch marked **LOCAL RADIO**, press once, and silence the static.
 
 Then you clear Tuesday's clip from the queue with two smooth taps.
 
@@ -120,11 +120,11 @@ Across the corridor, Jesse stares bewildered between the blank screen and Mariek
 
 jesse: Wait. What are you doing? Are you firing me tonight or not?
 
-Marieke picks up her crisp dark blazer from the back of the drafting chair, gestures toward the stairwell door with two calm fingers, and speaks softer than all night.
+Marieke picks up her dark wool blazer from the back of the drafting chair, gestures toward the stairwell door with two calm fingers, and speaks softer than all night.
 
 marieke: Go home, Jesse. Leave your badge on Willem's desk downstairs. We will speak Monday at ten.
 
-He hesitates one breath, sees zero mercy left inside her flat gaze, grabs his damp laptop bag, and hurries out past the stairwell buzzer. The fire door latches shut behind his wet soles.
+He hesitates one breath, sees zero mercy left inside her gaze, grabs his damp laptop bag, and hurries out past the stairwell buzzer. The fire door latches shut behind his wet soles.
 
 Willem's muffled radio clicks once through the outer corridor wall. Ten seconds later, the brutal white floodlights illuminating the seventh-floor facade blink dark, dropping the wet Rotterdam river view back into soft silver dusk.
 
@@ -132,11 +132,11 @@ Only the single blue lamp beside the drafting desk glows behind your bare should
 
 marieke: Everyone left. No cleaners. No tram stop watching upward. No more intercom.
 
-You turn slowly to face her inside the quiet studio. The damp shirt cools faintly against your collarbone while heat gathers warm behind your ears again.
+You turn slowly to face her inside the quiet studio. The damp shirt cools against your collarbone while heat gathers warm behind your collar again.
 
 "Tell me the truth before I leave, Marieke. Did you really stay inside this tower at two AM just for Jesse's card?"
 
-She steps close enough that faint rain scent lifts off her collar. One heartbeat lingers bright between your faces.
+She steps close enough that rain scent lifts off her collar. One heartbeat lingers bright between your faces.
 
 marieke: No. I stayed because I watched you refuse to hide behind the glass corner.
 
@@ -144,7 +144,7 @@ marieke: No. I stayed because I watched you refuse to hide behind the glass corn
 * Step the last inch closer and ask her to stop pretending she was worried about the lighting report. [mute_close]
     Her dark eyes soften clear under the desk glow. She touches her fingers light along the damp edge of your cuff, waiting for your move.
 * Tease her once aloud about owning a very quiet flat in Kralingen before tilting your chin upward. [mute_tease]
-    A real startled laugh breaks clean from her throat, wiping ten years of cool authority straight off her face.
+    A real startled laugh breaks from her chest, wiping ten years of cool authority straight off her brow.
 * Pull the desk lamp chain once yourself so only harbor neon shines pale across both your hands. [mute_dark]
     Rain taps calm against the towering glass while both shadows blend quiet against the drafting wall.
 
@@ -157,26 +157,26 @@ You shake your head once at Jesse's frantic excuses and twice at Marieke's calm 
 
 "Stop acting like I am going to trade my way out of my own mess by throwing someone else onto Willem's carpet."
 
-Marieke freezes half a step from the glass table. Jesse stares wide-eyed as you walk past the red console, unclip your own payroll badge from the wet hem of your skirt, and lay it flat over the amber scanner pad.
+Marieke freezes half a step from the glass table. Jesse stares wide-eyed as you walk past the red console, unclip your own payroll badge from the wet hem of your skirt, and lay it over the amber scanner pad.
 
 **03:28:40**.
 
-Your hands do not tremble anymore. You lean over the crisp white keyboard beside the lobby timer control, wipe Tuesday's silly rehearsal video dead clean, and replace it with four flat black-and-white lines queued directly onto the towering street-facing glass.
+Your hands do not tremble anymore. You lean over the white keyboard beside the lobby timer control, wipe Tuesday's silly rehearsal video out, and replace it with four stark black-and-white lines queued directly onto the towering street-facing glass.
 
 *EAST-WING LIGHTING REPORT — SIGNED INCOMPLETE BY {name}.*
 *RECHECKED AND WITHDRAWN BEFORE LAUNCH. 03:30 AM.*
 
-Marieke's breath catches sharp behind your shoulder.
+Marieke's breath catches behind your shoulder.
 
 marieke: Stop. Erase that right now. The early tram starts rolling past this glass at three thirty-five. Every partner walking in at eight sees your own name hung twelve feet high above the pavement.
 
-"Good. Better I hang my own mistake on the glass in plain print than beg behind closed blinds or let Jesse write the story for me."
+"Good. Better I hang my own mistake on the glass in bold print than beg behind closed blinds or let Jesse write the story for me."
 
-Your ears sting bright pink under the studio light. Shame sits raw and honest inside your ribs, yet for the first time since climbing through the wet courtyard fence, nothing feels borrowed or hidden.
+Your blush stings bright under the studio light. Shame sits honest inside your ribs, yet for the first time since climbing through the wet courtyard fence, nothing feels borrowed or hidden.
 
 ? One minute left before the red clock flips to zero. What do you leave beside your badge?
 * Hit **LOCK QUEUE** yourself so nobody inside this tower can erase your honest line before sunrise. [log_lock]
-    The screen blinks sharp green: **CONFIRMED — 03:30 TEST ACTIVE**.
+    The screen blinks bright green: **CONFIRMED — 03:30 TEST ACTIVE**.
     Even Jesse backs two silent steps toward the fire exit, stunned quiet by nerve he could never copy.
 * Turn right to Marieke and leave your office key tucked cleanly underneath her tablet corner. [log_key]
     "Fix the lighting beam honestly without me. I will find a smaller room with fewer glass walls."
