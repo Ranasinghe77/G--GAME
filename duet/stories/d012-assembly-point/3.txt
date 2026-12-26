@@ -1,0 +1,76 @@
+== 3 | Back In | hotel-square-dawn
+
+:: roll_call
+At twenty past four, Officer Okonjo climbs back onto the fountain with her megaphone.
+nell: Thank you for your patience. Floor six. Hands up, please.
+{if both_hands}
+You put both hands up. High. The silk robe does exactly what you knew it would do. It rises, and keeps rising, and six hundred people in the square, a bus full of strangers and a camera crew see a great deal more of two wet legs than they did before, and the cheer that goes up is louder than the alarm was.
+Officer Okonjo counts very slowly.
+{elif one_hand}
+You put one hand up and keep it there, and the robe, with one arm up, rises on one side only, at an angle, and you stand like that while she counts very slowly, and the people near you count with her, out loud.
+{else}
+You climb up onto the edge of the fountain next to her, in front of everybody, in the dragon robe, with your hair still damp, and you stand at her shoulder and put your hand up, and the square goes absolutely wild.
+nell: Ah. I wondered.
+{/if}
+nell: Thirty-one on floor six. Thank you.
+nell: Now. The alarm was set off by steam. A great deal of steam. From one room. There's a bath in that room that's still full, and still warm, and still smells of the hotel's very nice bath oil.
+nell: The room is 614.
+She looks straight at you.
+nell: I'm not going to say whose room it is. I'd just like the guest in room 614 to know that they cost the city two fire engines and an hour of six hundred people's sleep.
+? Six hundred people are looking at each other. Kirsten is looking at you.
+* Put your hand up again. "Room 614. It was me." -> own_up_end
+* Say nothing, and start the line back into the hotel. -> conga_end
+* Say nothing, and walk off across the square towards the fountain. -> fountain_end
+
+:: own_up_end
+You put your hand up again. On its own. In the silence.
+nell: Thank you.
+For a moment nobody in the square says anything. Then the night bus sounds its horn, one long blast. Then somebody from the kebab queue starts clapping. Then it spreads, the whole square, six hundred people in their pyjamas clapping the woman in the silk robe who set off the fire alarm with her bath.
+{if told_tv}
+The news van, which is still filming, gets all of it. The clip goes out again at five, with a caption: BATH SETS OFF ALARM. GUEST OWNS UP.
+{/if}
+? Officer Okonjo climbs down from the fountain and stands in front of you.
+* "I'm sorry. Is there a fine?" [asked_fine]
+    nell: There is. I'll waive it if you come and give the fire safety talk at the conference tomorrow. In that.
+* "Did you know it was me all along?" [asked_knew]
+    nell: From the first time I looked at you. You were the only one in the square who was wet.
+* Kiss her on the cheek. [kissed_nell]
+    She is wearing a helmet. It is quite hard to do. You manage it, and the square cheers it harder than anything all night.
+At nine the next morning you give your talk to four hundred people in the conference hall, and your first slide is a photo from the news van: you on the fountain in a black silk robe with a dragon on it, hand up, wet-haired, laughing.
+You get the only standing ovation of the conference. Mr Haddad, in the front row, stands up first.
+{if greeted_director}
+He comes up afterwards and tells you that nobody has ever said good morning to him on a fire escape before, and asks if you would like to run the sales team.
+{/if}
+!end own_up
+
+:: conga_end
+You don't say a word. You put your hands on Kirsten's shoulders, and you shout: Conga!
+It catches. People have been standing in the cold for an hour and a half in their nightclothes, and they will do anything. A man in a towel and a tie puts his hands on your shoulders. The director in the dressing gown with his initials on it puts his hands on his. The woman in the cucumber face mask, the night porters, the taxi driver, two people from the kebab queue who aren't even staying at the hotel.
+Laszlo holds the door.
+? Six hundred people in a line behind you, and the doors of the Grand Meridian ahead.
+* Lead them in through the front door and all the way round the lobby, past the reception desk. [lobby_round]
+    You conga six hundred people round the marble lobby of the Grand Meridian, under the chandelier, past the night porter on reception, who joins in.
+* Lead them round the fountain three times first, so that the bus and the news can see. [fountain_rounds]
+    Three times round the fountain, kicking, in a black silk robe that was not designed for kicking, at the front of six hundred people. The night bus films every lap. So does the news.
+* Lead them up the stairs. All six floors. [up_stairs]
+    You lead the conga up six flights of stone stairs, and nobody drops out, and on every landing the people whose floor it is peel off and wave goodbye to the line, until on the sixth floor there are thirty of you, and you conga down the corridor and stop at the door of 614.
+Nobody ever finds out whose room it was. Officer Okonjo winks at you as she leaves. At breakfast six hundred people talk about the woman in the dragon robe who led them home, and you sit at the end of a long table with your coffee and say nothing at all.
+kirsten: You're going to take that robe home, aren't you.
+You are.
+!end conga
+
+:: fountain_end
+You walk away from the crowd.
+Nobody stops you. You cross the cobbles barefoot, past the fire engines, past the statue, to the fountain at the far end of the square, the big one with the stone fish, and you sit on the edge of it, with your feet in the water.
+It is cold. You don't care. The sky over the roofs is going pale.
+? Behind you, the whole square is going back inside. Kirsten is standing at the door of the hotel, waving at you.
+* Wave her over, and when she comes, pull her in. [pulled_kirsten]
+    She comes. You pull her in. She goes in in her sheep pyjamas and comes up screaming, and you go in after her in the silk robe, and the two of you sit in the fountain up to your waists laughing until you can't breathe.
+* Stand up in the fountain in the robe and dance under the spout, alone. [danced_alone]
+    You stand up in the water and dance under the stone fish, and the silk robe is soaked through in a second and clings to every inch of you, and a few last people at the hotel door turn round and stop going in.
+* Lie back in the water and float, looking up at the sky going pink. [floated]
+    You float on your back in a city fountain at dawn in a stolen silk robe, with your hair spread out, and the sky turns pink over the Grand Meridian, and a man walking his dog stops on the far side of the square and watches you for a long time, and then claps, very quietly, and walks on.
+Laszlo comes out at six with two cups of coffee and a dry robe on a tray, the hotel's own white one this time.
+laszlo: Madam. With the compliments of the Grand Meridian. And the black one, if you would be so kind, belongs to a guest in 612 who would like it back.
+laszlo: She asked me to say that it has never looked so good.
+!end fountain
