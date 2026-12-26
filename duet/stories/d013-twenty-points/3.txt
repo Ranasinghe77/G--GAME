@@ -1,0 +1,97 @@
+== 3 | Midnight | river-night
+
+:: nineteen
+At twenty past eleven you have ninety-five points. Ronan's team has eighty-eight. There is one item left that will win it, and it is the one you read three times in the courtyard.
+Item nineteen: 30 POINTS. RIDE A PUNT DOWN THE RIVER PAST THE COLLEGE BOATHOUSE, STANDING UP, AS THE BALL ENDS.
+Tonight, at the college down the river, there is a summer ball. It ends at half past eleven with fireworks, and every guest, eight hundred of them in black tie and gowns, comes out onto the lawns on the riverbank to watch.
+mei: There are punts tied up at the bridge. You punt. I'll steer.
+mei: I can't punt. You'll have to steer as well.
+You have punted twice in your life, both times into a tree.
+? The punts are rocking at the bottom of the steps by the bridge. Somewhere downriver, the band at the ball is playing its last song.
+* Step onto the back of the punt and pick up the pole. -> punt
+* Read the list one more time first, all of it, including the back. -> envelope_check
+* Borrow the boatman's straw hat from his hut at the bridge first, for style, then step on. [hat] -> punt
+
+:: punt
+You step onto the flat back of the punt in your bare feet and pick up the long wooden pole, and push off, and the punt slides out into the black river under the bridge, and you don't fall in, which surprises everybody.
+The river is lit by the lights of the college on one side and the lanterns of the ball on the other. Round the bend, you can hear the ball. Then you can see it: eight hundred people on the lawns in dinner jackets and long dresses, with drinks, and the fireworks barge in the middle of the river, and the first rocket going up.
+They look up at the rocket. Then they look down at the river, at a punt coming round the bend, at a woman standing on the back of it with a pole in her hands, wet, glittering, barefoot, in whatever she is wearing.
+? Eight hundred people in evening dress are watching. The fireworks are going off over your head.
+* Punt past standing tall, as if it were the most normal thing in the world. [stood_tall]
+    You stand tall. You punt. Push, lift, push. The fireworks go off over you in red and gold, and you go past eight hundred people on the lawn at the pace of a slow walk, without looking at them once, and they cheer you the whole length of the lawn.
+    -> cup_end
+* Let go of the pole with one hand and wave to the ball. [waved_ball]
+    You wave. The punt wobbles. The pole sticks in the mud. For a long, long moment you hang on the end of the pole above the water with the punt sliding away from under you and eight hundred people screaming.
+    Then Mei grabs your ankle and pulls the punt back under you, and you come down onto it on your back, laughing, and the ball goes mad.
+    -> cup_end
+* Bow to the ball, from the back of the punt. [bowed]
+    You bow. It is the stupidest thing you could do on the back of a punt. You go in.
+-> river_end
+
+:: river_end
+The river is warm and black and full of reflected fireworks. You come up in the middle of it, with the pole floating beside you and Mei shrieking in the punt, and eight hundred people on the lawn applauding as if it were part of the show.
+{if hat}
+The boatman's straw hat floats away downriver on its own, slowly, in the light of the fireworks, like a little boat, and the ball cheers it all the way round the bend.
+{/if}
+You swim to the bank. Somebody from the ball, a woman in a silver gown, kneels on the grass and holds out her hand to pull you out. Somebody else puts a dinner jacket round your shoulders.
+Mei photographs it all.
+< 30. Plus 5 for the swim, which wasn't on the list. I'm going to put it on next year's.
+You don't get back to the courtyard by midnight. You get back at twenty past, in a stranger's dinner jacket, dripping, barefoot, with river weed in your hair, and you lose the cup on time to Ronan's team by four minutes.
+You don't care. The whole reunion is waiting for you in the courtyard, and when you come through the arch, sixty people who knew you at nineteen stand up on the grass they still aren't allowed to walk on and applaud you all the way to the hall.
+{if danced_ronan or told_secret}
+Ronan gives you the cup anyway, in front of everybody. He says it's the first one he ever earned, and he's giving it to the woman who taught him how.
+{/if}
+!end river
+
+:: envelope_check
+You take the list out of wherever you have been keeping it and turn it over. The back is blank.
+Then you look at the envelope it came in, which you have been carrying all night out of habit, and turn it inside out.
+Inside the envelope, in Thea's handwriting, very small, there is a twentieth item.
+20. 50 POINTS. COME BACK TO THE COURTYARD AND READ YOUR WHOLE NIGHT OUT LOUD, FROM THE STEPS OF THE HALL, IN WHATEVER YOU ARE WEARING WHEN YOU FIND THIS.
+mei: Nobody ever turns the envelope over.
+mei: Nobody.
+? Fifty points. And the whole reunion in the courtyard.
+* Run back to college and do it. -> envelope_end
+* Do the punt anyway. Thirty points is still enough to win. -> punt
+* Phone Ronan and tell him to look inside his envelope too. [told_ronan] -> envelope_end
+
+:: envelope_end
+You run back to college barefoot, in somebody else's clothes, with the glitter still on your back, and come through the arch at eleven fifty-two.
+The courtyard is full. All twelve teams are back. Thea is on the steps of the hall in her green coat. When you climb the steps and turn round to face them, she sits down and folds her hands.
+{if told_ronan}
+Ronan is beside you. He found his envelope's item too. His says the same as yours. He is shaking.
+{/if}
+? Sixty faces look up at you from the grass.
+* Tell them everything, every item, in order, as if it were a story. [told_all]
+    You tell it. The make-up. The fountain. The cinema queue. The shop window. The town hall steps. You tell it like a story, the way you would tell it to a friend at three in the morning, and you leave nothing out, and the courtyard laughs and gasps and claps in all the right places.
+* Show them instead: do the best bits again, here, on the steps. [reenacted]
+    You do the mannequin. You do the dance with the brides. You do the fountain, with a jug of water the porter brings you from the lodge, poured over your own head on the steps of the hall in front of sixty people and your old tutor.
+* Read them the glitter on your back, by turning round and asking them what it says. [read_back]
+    You turn round on the steps and show sixty people your back, and ask them what it says, and sixty people read it out loud together in the moonlight.
+    It says WINNER, with a star over the i.
+At midnight the bell rings. Thea gives you the cup with a hundred and forty-five points, the most anybody has ever scored, and kisses you on both cheeks.
+thea: I wrote the twentieth for you, you know. Six years ago you sat in my study and said you'd never dare. You were nineteen and you were afraid of everything.
+thea: Look at you.
+!end envelope
+
+:: cup_end
+At the end of the lawn, where the ball's garden meets the boathouse, you push the punt into the bank and jump off it onto the grass, and you do not fall in, and Mei photographs you standing on the bank with the pole held up like a spear and the last of the fireworks behind you.
+< 30. That's the best photo anybody has sent me in twenty years.
+mei: Midnight. We've got twenty-six minutes. It's a mile.
+You run. Barefoot, through the ball, past eight hundred people in evening dress who part for you like water and cheer you as you go, out through the ball's gate, along the river path, over the bridge, up the high street past Halloran's window, where the brides are still standing in the light.
+{if hat}
+You run the whole mile in the boatman's straw hat, holding it on with one hand.
+{/if}
+? The courtyard gate is at the top of the street. The bell tower clock says eleven fifty-eight.
+* Sprint the last hundred metres and dive through the arch. [dived]
+    You go through the arch on your knees, sliding across the stone, as the bell starts to ring.
+* Stop at the arch, catch your breath, and walk in slowly, as if you had all the time in the world. [walked_in]
+    You walk in through the arch at the pace of a woman arriving at a party, wet, barefoot, glittering, in somebody else's clothes, while the clock strikes, and the whole courtyard stands up.
+* Grab Mei's hand and cross the line together. [with_mei]
+    You cross under the arch together, holding hands, on the first stroke of midnight, the way you used to run back to college at nineteen before the gate was locked.
+The cup is yours. A hundred and twenty-five points, the second highest ever. Ronan shakes your hand and then, after a moment, hugs you, wet glitter and all, in front of sixty people.
+{if danced_ronan or told_secret}
+ronan: Next year I'm doing the dares myself. You'll see.
+{/if}
+Thea hands Mei the cup, because it was Mei's idea, and Mei hands it to you, because it was your night. You drink out of it in the courtyard in the moonlight, standing on the grass you are still not allowed to walk on.
+!end cup
