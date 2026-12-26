@@ -1,0 +1,183 @@
+== 2 | Shift Change | lobby-atrium
+
+:: atrium_drop
+The floor counter flips to **G** and the glass doors slide half open with a polite electronic chime.
+
+Bright white lobby spotlights blast across thirty yards of wet pale marble. Four night cleaners in blue coveralls roll heavy yellow mop carts through the revolving door just past the steel turnstiles, laughing soft among themselves about bus delays.
+
+The laughter dies clean on the first squeak of rubber wheels.
+
+{if fork_shaft}
+A dark streak of shaft grease cuts plain across your bare shoulder, and both shoes dangle wet from your left fingers.
+{elif fork_glass}
+Moisture fogs the lower glass behind you where your damp initials still gleam pale beneath the lobby glare.
+{elif fork_jesse}
+Your white knuckles grip Jesse's notched gray badge hard enough to print red grooves across your palm.
+{else}
+Willem watches straight from his high security desk holding the brass override switch still pinned down.
+{/if}
+
+You try to stride past the glass doors like you own the building at 2:30 AM.
+
+You do not make it past the turnstile.
+
+Twin red LED lights click hard across the waist-high glass arms. Your borrowed badge buzzes harsh and flat: **ACCESS DENIED**.
+
+Behind the tall curved desk, Willem Vermeer rests both elbows beside a steaming mug and leans toward the desktop mic. His voice booms wide off the pale marble ceiling so every single cleaner hears every word.
+
+willem: Hold it right there, {name}. Stand inside the mat where the ceiling lens sees you clearly.
+
+All four cleaners freeze holding their mop handles. One older woman in yellow gloves peers openly at your soaked silk shirt clinging tight over bare shoulders, then slides a slow side-glance toward her coworker. Nobody cracks a smile. That quiet pity burns worse than laughter.
+
+You push hard against the locked steel bar. It does not budge a millimeter.
+
+Your face turns fierce hot from collar to ears. Five full minutes tick across the red lobby wall clock while you stand trapped on the bright welcome mat with dripping wet hem, bare arms exposed under four fluorescent arcs, and no coat within fifty yards.
+
+willem: You do not clear that gate until you state into the desk mic why you climbed through the courtyard fence holding a cloned night badge. Say it clear enough for the shift log, {name}.
+
+? Four cleaners stand silent ten feet behind the glass waiting for you to break. What do you do?
+* Swallow your pride, lean into the cold brass mic, and confess aloud you came to pull down an embarrassing clip. [confess_atrium]
+    Your knees tremble faint on the wet tile. You bend close to the cold steel gooseneck mic while every cleaner stares dead at your bare back.
+    "I broke in after hours to wipe a reckless rehearsal video off the morning lobby screen before eight o'clock. It is my mistake. Now open the turnstile."
+    The room stays heavy and quiet for five sharp beats. One cleaner shakes his head once, pushes his mop bucket around the corner, and says nothing at all.
+    Your face burns hotter than it has burned all year when the glass bar finally clicks green.
+* Stand tall, refuse to beg Willem, and read the cloned badge serial number loud across the marble instead. [exposed_badge_lobby]
+    You lift the notched gray plastic right up under the lobby security camera.
+    "Read line four aloud on your own log, Willem. That is not my payroll badge. It belongs to Jesse van Dijk. I rushed one facade check last month, I did not clone a night card."
+    Willem blinks hard behind his monitors. Two cleaners stop walking and turn back to stare dead at the security desk instead of you.
+    willem: Clever twist. Still leaves you wet on my carpet after curfew.
+* Walk right past the yellow mop cart to the floor-to-ceiling front glass and knock twice facing the street shelter. [knocked_lobby_street]
+    You refuse to stand pinned beneath Willem's glare. You stride wide across the marble mat, bare shoulders lit crisp against the dark rain outside, and rap your knuckles sharp on the towering pane right across from the unmoving green bag.
+    willem: Get back off the showcase glass, {name}. The whole tram route can see right through you.
+    Your ears glow blazing red, yet the dark umbrella across the boulevard stumbles backward off the bench in plain view of the cleaning crew.
+* Flip Willem's own spare desk phone receiver open across the barrier glass and patch his voice directly through to Marieke's floor. [patched_floor_seven]
+    Before Willem grabs the cord, you slam the speaker line button on the visitor intercom beside the turnstile.
+    "Tell Floor Seven you are holding an architect wet in the lobby so the deputy partner stays dry upstairs, Willem."
+    A sharp burst of feedback cuts high across the atrium. Above the glass ceiling panel, Marieke's cold voice snaps down loud enough to rattle every yellow mop bucket.
+    marieke: Release the turnstile right now, Willem. Send her up to seven before the rest of the night shift clocks in.
+
+Willem finally snaps the red toggle green. The glass wing swings inward with a soft hiss.
+
+The four cleaners resume mopping wet footprints off the marble without lifting their heads again. Every footprint belongs to you.
+
+You stand between two exits now, damp and furious and wide awake. One lit lift climbs back up to **Floor Seven**, where Marieke is waiting behind the frosted drafting glass. One glass revolving door spins out into the cold rain toward **the tram shelter**, where Jesse's dark umbrella is starting to fold.
+
+? You survived five brutal minutes on the lobby mat. Where do you go right now?
+* Take the service elevator back up to Floor Seven and face Marieke in person. [split_seven] -> seventh_glass
+* Push out through the revolving door barefoot or damp-heeled and catch Jesse across the tram tracks. [split_street] -> street_shelter
+* Duck behind Willem's high curved desk while he signs a mop delivery by the side door and read the night camera log. [split_desk] -> desk_archive
+
+:: seventh_glass
+The service lift climbs silent to the seventh floor without pausing once. When the brushed steel doors slide open, cold blue drafting lamps hum across rows of empty white oak desks.
+
+Rain streaks diagonally down the towering glass wall overlooking the Maas bridges. Behind the half-drawn frosted glass partition of the main studio, a single woman stands holding a silver tablet against her dark wool blazer.
+
+Marieke Hofman. Thirty-six. Hair pinned neat without one stray strand from the storm. Her damp black umbrella rests upright inside the clear plastic stand beside the doorway.
+
+"Funny brick flat in Kralingen," you say dryly, stepping across the bare tile.
+
+Marieke turns without jumping. Her gaze drops sharp from your burning ears across your wet silk shirt clinging crooked at the second button, pausing briefly on your bare shivering shoulders before lifting calm to your eyes.
+
+marieke: Spare dry hoodie sits inside locker four if you want to stop dripping on my birch floor.
+
+"Keep it. You already watched me stand on that lobby mat for five minutes while four cleaners stared. Say what you want aloud without a speaker grille hiding your face."
+
+She sets the tablet flat on the glass drafting table. On screen sits two files side by side: your Tuesday midnight rehearsal clip, and your hurried facade lighting sign-off from three weeks ago.
+
+{if fork_shaft}
+marieke: You kicked a bolted steel stairwell door in bare heels. Most people cry before they reach floor three.
+{elif fork_glass}
+marieke: You stared down a stranger across sixty feet of wet glass and never blinked. That is why I stopped the timer at two thirty instead of calling the police.
+{/if}
+
+? Marieke holds both your mistakes flat on the lit table. How do you meet her stare?
+* Walk past her blazer, open locker four yourself, and pull on her oversized dry jacket before speaking again. [wore_marieke_jacket]
+    The dark wool hangs heavy past your thighs, smelling faintly of rain and black tea. Warmth rushes gratefully over your cold collarbone. Marieke watches you fasten the brass cuff button without saying a word, her cool mask softening half an inch.
+* Stand wet right beside the glass table and dare her to play Tuesday's rehearsal clip right in front of you. [dared_clip_seven]
+    "You wanted to humiliate me with a midnight video. Press play right now. Let me watch it with you standing two feet away."
+    Marieke taps the triangle once. Four loud seconds of your own laughing voice echo across the silent drafting studio before she shuts the glass dark with one sharp slap.
+    marieke: Enough. You look bold in that video, {name}. You look reckless in that report. I did not lock you in the lift for the video.
+* Ask straight why she covered for Willem's radio channel and never fired Jesse last month. [pressed_marieke]
+    She walks around the drafting table until only one foot separates her shoulder from yours.
+    marieke: Because Jesse only leaves footprints when he thinks nobody checks the stairwell camera. Tonight I caught both his cloned badge and your rushed math on the same clock.
+    Her honesty hits flat and clean, leaving zero room to duck.
+
+Behind your shoulder, the stairwell door buzzer chirps red. Someone just swiped up from the basement corridor. Footsteps splash quick and frantic across the far concrete landing.
+
+marieke: Look at the door glass. Your helpful colleague finally came inside to dry his umbrella.
+
+-> the_morning_switch
+
+:: street_shelter
+You shoulder hard into the heavy glass revolving door and burst back out into the cold Rotterdam rain.
+
+Wind whips stinging drops across your bare shoulders and plasters the damp silk tight against your chest. Water pools ice cold beneath your soles along the cracked sidewalk paving. Across two gleaming tram rails, the yellow shelter lamp throws a stark white square across the wet asphalt.
+
+Jesse freezes mid-step beneath the glass bus shelter, holding his green laptop bag flat across his hip and clutching a folded wet umbrella.
+
+"Walk two inches farther down that curb, Jesse, and I walk straight back to Willem with my bare feet and hand him your cloned card on video."
+
+Jesse whips round, face draining gray beneath the cold sodium glow. Rain drips fast off the collar of his dark raincoat.
+
+jesse: {name}, keep your voice down. You look wild standing out here with no jacket at two thirty.
+
+"You stood beneath this exact lamp watching the floodlights hit me sixty feet up in the glass box."
+
+He drops his umbrella tip onto the pavement with a sharp metal clack. For three brutal seconds, the rain between you drowns out the hum of the tower lobby behind your back.
+
+{if fork_jesse}
+"And you heard tram seven ring right behind your ear when I called your cell. Do not bother lying again."
+{/if}
+
+? The empty Rotterdam boulevard sits bright and exposed behind both of you. What do you do to Jesse right under the streetlamp?
+* Hold his notched gray keycard tight against your palm and demand his phone unlocking the lobby display timer. [demanded_timer_code]
+    You close the gap until wet rain sprays between both your chins.
+    "Hand over the override PIN right now, or I walk inside wet and tape this card flat to the senior partner's door before four AM."
+    Jesse shakes hard, glancing wildly up at the glowing seventh floor behind your shoulder. Slowly he mutters six digits under his breath: **4-9-2-0-1-7**.
+* Tell him to strip off his dry wool coat right here in front of the passing night bus and hand it over. [took_jesse_coat]
+    A late night bus rumbles slowly past the stop, two sleepy passengers staring right through the fogged windows at you and Jesse arguing beneath the bulb.
+    "Give me the coat, Jesse. You made me stand on Willem's mat soaking wet for five minutes. Turn around and take your turn freezing."
+    Blushing dark and furious, he drags the heavy dry coat off his damp shoulders and shoves it hard toward your trembling arms while the bus glides away.
+* Push past him without waiting for excuses and march him right back across the tracks into the lit tower entrance. [marched_jesse_in]
+    You hook two sharp fingers firmly into the strap of his battered green laptop bag and tug him forward across the gleaming rails.
+    "Up to seven. Right now. Let us see how brave you look explaining that badge notch to Marieke face to face."
+    He stumbles twice over the wet curb trying to keep pace while Willem watches through the front glass doors with jaw dropped wide.
+
+Back across the wide rain-slick boulevard, the seventh-floor studio window suddenly snaps blazing white against the black harbor sky. Two figures wait inside the glare: time to climb up and finish this clock before 3:30 AM.
+
+-> the_morning_switch
+
+:: desk_archive
+While Willem walks twenty feet down the marble hall to sign the supply driver's clipboard beside the side loading door, you slip fast around the low oak corner behind his curved security console.
+
+Three pale blue screens hum warm above an open metal drawer. Yellow sticky notes edge the keyboard frame. You crouch low beside his swivel chair, bare knees brushing cool laminate while your damp silk shirt clings tight across your ribs.
+
+Your heart ticks hard behind your collarbone. If Willem looks up toward the mirror above the revolving doors, he catches your reflection crouched beside his desk like a stray thief.
+
+The middle monitor shows a neat chronological table of tonight's badge taps:
+- `00:58 AM — M. HOFMAN — FLOOR 07 STUDIO`
+- `01:44 AM — CLONED CARD 084 — COURTYARD GATE`
+- `01:51 AM — CLONED CARD 084 — EXTERIOR LIFT`
+
+Right beneath the screen, a tiny thermal receipt printer spits one last white strip whenever a guard hits **PRINT LOG**. You reach carefully over the mug rim, tap the green glass icon once, and tear off the warm paper proof before slipping it neatly into your damp skirt band.
+
+A heavy boot scrapes marble ten yards away. Willem is walking back.
+
+willem: Wait a second. Who moved my clipboard?
+
+? Willem turns back toward the glass wall three seconds too early. How do you get clear of the desk?
+* Rise plain into view holding the printed sheet flat and dare him to explain line one: 00:58 AM. [faced_willem_log]
+    You stand up unhurried beside his swivel chair, bare shoulders shining pale in the blue monitor glare.
+    "No Kralingen flat, Willem. Marieke clocked onto Floor Seven fifty minutes before I climbed the hedge. Stop acting like I am the only trespasser on your log tonight."
+    Willem stops dead ten feet away holding his mug. Slowly, he looks at the warm slip in your palm, then down at the red flashing radio light sitting beside his keyboard.
+    willem: You got nerve, {name}. Go on up to seven. Take the service lift before I decide to tear that paper in half.
+* Duck low along the brass baseboard until you slip behind the yellow mop cart, letting the wet cleaners shield your exit toward the service lift. [slipped_cart]
+    Cold bleach smell hits your nose as you crouch tight behind the wringer bucket. One older cleaner glances straight down at your bare shoulder and wet heels — then turns her cart two inches left to block Willem's line of sight completely.
+    Her silent mercy stings your ears red faster than anger. You whisper one quick thank you before pressing the recessed lift button and sliding clear.
+* Leave the spare gray badge lying dead flat on top of Willem's open logbook as a trade for the printed strip, and walk steady toward the brass doors. [traded_badge_log]
+    "Keep the clone for morning compliance. I am taking the thermal print upstairs myself."
+    Willem stares after your wet heels clicking loud across the pale marble, shaking his head low under his breath without raising the radio to stop you.
+
+The service elevator rises smooth and dark toward Floor Seven while you clutch the warm paper proof tight against your palm. By 3:22 AM, nobody upstairs gets to lie about when they walked inside this building.
+
+-> the_morning_switch
