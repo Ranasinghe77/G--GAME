@@ -1,0 +1,139 @@
+== 3 | Zero Minutes | laundromat-row
+
+:: buzzer_end
+A loud bell buzzes three short times above **Drum Four**. The red door lock clicks green.
+
+Warm soapy steam rises across the bright fluorescent glass row while your clean hospital scrub trousers and uniform tunic slump damp at the bottom of the stainless steel drum. Midnight chimes once from a distant Antwerp church tower beyond the wet tram rails.
+
+Outside the front window, the two green-helmeted delivery riders pack their foil wrappers away and push their e-bikes back toward the glowing corner intersection. Rain eases to a fine silver mist across dark cobbles.
+
+{if rested_counter}
+Hendrik's thick gray striped bathrobe wraps snug down past your bare calves as you glide back toward the unlocked steel handle.
+{elif found_pawn_stub}
+Inside your palm sits the damp yellow proof Joren prayed nobody would pull out of his winter wool: **KLOOSTERSTRAAT PAWN #09.**
+{elif checked_stub_lien}
+Lien keeps her gaze locked downward onto her own tan raincoat buttons while refusing to shift one inch closer to her embarrassed brother.
+{/if}
+
+Joren Claes scoops his soggy gray overcoat off machine five without meeting Hendrik's stare across the newspaper wall. He lifts his chin stiff one last time, trying to salvage a shred of dignity before reaching the front brass door bar.
+
+joren: Grab your damp trousers and go home, {name}. Saturday's rehearsal dinner stays private. Neither of us mentions tonight again.
+
+? The unlocked door of Drum Four hangs open releasing warm lemon steam across the quiet tile floor. How do you close midnight?
+* Unfold Joren's yellow pawnshop receipt toward the bright overhead tube so Lien keeps every date, amount, and signature clear before Saturday arrives. [pick_pawn] {if found_pawn_stub or checked_stub_lien or fork_pocket or hinted_pawn_counter or dared_police_pocket or showed_hendrik_stub} -> end_pawn_stub
+* Pull your clean damp uniform off the steel drum, fold it beside Lien's warm coat once Joren storms out into the drizzle, and share the quiet midnight bench with her. [pick_night_fold] -> end_night_fold
+* Grab your wet trousers under one arm, nod toward Hendrik's striped bathrobe, and walk out barefoot in flip-flops onto the last tram unbothered. [pick_bus] -> end_bus_stop
+* Refuse to fight over pawn tickets one second longer; tuck your head low past the soap counter and step out into cold Antwerp rain while Joren keeps his loud bluff intact. [pick_quiet] -> end_quiet_exit
+
+:: end_pawn_stub
+You do not touch the front glass door. You step into Joren's path beside the coin machine holding the bright yellow thermal slip flat up under the sharpest fluorescent tube in Antwerp. Water drips steadily off the lower rim of the plastic detergent bin while outside the neon sign buzzes across glistening wet rails.
+
+"Wait until your sister takes one clear picture of ticket number nine, Joren. Six hundred forty euros paid out May fourteenth on Kloosterstraat under your own signature. Funny how a watch box went missing seven months after I moved out — right after you needed cash."
+
+Lien does not blink once. She pulls her phone out of her tan raincoat pocket, steps past her brother's shaking wool elbow, and snaps one loud photo down across the yellow receipt sitting inside your palm. The soft shutter click echoes loud across the stainless steel washers.
+
+Joren swings his wet overcoat behind his hip, red creeping up behind his jaw under Hendrik's dry chuckle from behind the soap counter.
+
+joren: Keep your damn photo! Half the guests never even checked that box!
+
+"They check it Saturday night," Lien says, slipping her phone back inside her zip pocket. "Good thing you caught your own tram before dinner. Stop shouting before the kebab shop closes."
+
+? Joren slams the glass door hard enough to rattle every brass bell chime along the row before vanishing into the drizzle. What do you do before stepping off?
+* Hand the yellow pawnshop stub back to Lien so she owns the final call at Saturday's table instead of turning it into your grudge. [gave_lien_stub]
+    Lien nods once with weary gratitude, wrapping her fingers warm around yours for half a second. Her eyes hold yours without looking down once toward your bare ankles.
+    "Good luck on Saturday. You deserve a quieter wedding than your brother brought tonight."
+* Toss two clean laundry tokens back over the wooden counter toward Hendrik's chipped coffee mug as a small tip for the bathrobe and the grin. [tipped_hendrik]
+    Hendrik raises his Flemish newspaper half an inch in steady midnight salute. Warm steam curls past his glasses from the kettle behind his stool.
+    hendrik: Come back Thursday with dry socks, nurse. Soap is on the house.
+* Smile bright toward the empty street window where the two delivery riders vanished and step outside into cool mist holding your dry uniform high like a flag. [walked_clean_pawn]
+    No neon tube inside Antwerp ever burns brighter than watching a bully trip over his own wet pocket.
+
+You catch the 12:18 night tram gliding silver across wet cobbles, humming beneath your breath with zero watch boxes weighing down your name.
+
+!end pawn_stub
+
+:: end_night_fold
+Ten seconds after Joren realizes nobody left behind the glass intends to laugh at his jokes anymore, he mutters one tight excuse about checking the corner parking meter, shoves through the jingling door, and disappears down the misty tram tracks.
+
+Only clicking from cooling steel drums and the rustle of Hendrik's folding newspaper break the midnight hush. Behind the counter, Hendrik nods toward his mop bucket, switches off the harsh street-facing tube strip, and leaves two warm amber lamps glowing low above the benches while he steps into the back broom closet to finish locking up.
+
+You pull your warm, clean hospital trousers and tunic out from Drum Four and lay them across the brushed chrome folding table. Soap-scented vapor rises into the softer amber bulbs and takes the sharp edge right off the long twelve-hour shift.
+
+Lien walks beside you holding her tan raincoat across one arm. Without her brother pacing loud behind her shoulder, she looks softer, smaller, tired. Her shoulders finally drop an inch out of that stiff bridal guard she wore through the door.
+
+lien: I am sorry he humiliated you in front of those riders on the bikes, {name}. You deserved a quiet wash after working twelve hours on your feet.
+
+"I have survived worse than blue soap powder on my flip-flops. Still — thanks for passing me that napkin when nobody else looked up."
+
+She lets out a warm laugh that clears the stiff fog between both your shoulders. Reaching beside your damp cuff, she helps you smooth one sleeve of your green scrub top down across the metal edge.
+
+lien: Wait five minutes before walking home in damp sneakers. My place sits two tram stops past the square — or stay right here on this bench till Hendrik flips the last bolt.
+
+? Warm amber light softens across the quiet folding table while midnight rain brushes the wide windowpane outside. How do you answer her?
+* Take her cold wrists off your folded scrub sleeve and ask her why she smiled back at you before her brother walked away. [held_lien_wrists]
+    A sudden pink warmth crosses her collar as she holds your gaze without dodging an inch.
+    lien: Because you refused to cry under the brightest bulb on the street.
+* Tease her once that folding hospital trousers at midnight beats rehearsing wedding seating charts with Joren yelling beside the soup bowls. [teased_lien_fold]
+    Her laugh rings genuine and free across the empty steel row, dissolving every ounce of awkward ex-history sitting between you.
+* Reach behind the wooden folding bench and pull Hendrik's warm spare striped bathrobe around both your shoulders while rain drums steady against the glass. [shared_robe_lien]
+    Warm cotton drapes across your ribs and hers alike as both shadows slide closer over the dry linen stacks.
+
+Lien tips her chin until her mouth brushes yours slow and unexpected inside the amber glow of the empty laundromat while cooling washers tick into midnight calm.
+
+!end night_fold
+
+:: end_bus_stop
+You do not ask permission from anyone blocking the change machine. You twist open the unlocked circular door of Drum Four, tug out your warm damp hospital scrubs folded across one forearm, and shake out one stray blue thread onto the rubber mat.
+
+Turning toward Hendrik behind the wooden soap counter, you double-check the warm knot of his striped gray bathrobe draped over your knotted t-shirt and athletic shorts.
+
+"Returning your robe clean Friday evening after shift, Hendrik. Keep the change from that token tray."
+
+Hendrik grins wide beneath his gray mustache and waves one newspaper corner.
+
+hendrik: Keep it dry till morning, nurse. Watch the curb step when tram eleven swings wide.
+
+Joren tries one last stiff sneer beside the umbrella rack, stepping half a foot forward as if to block the brass push bar.
+
+joren: Just walking off wearing a stranger's towel? Do not expect Saturday's guests to forget how messy you looked tonight.
+
+You push the glass door half open so damp midnight breeze swirls across his clean pressed cuffs.
+
+"Tell them I spent twenty-four minutes looking fearless in blue soap powder while you shouted at delivery riders through a window. Good luck fitting inside Saturday's suit."
+
+? The green headlights of tram eleven glide bright around the wet cobble bend thirty yards ahead. How do you take the night street?
+* Toss one wink back through the plate glass toward Lien standing tired beside the folding table before jogging across the wet tracks. [winked_lien_bus]
+    She catches the wink and bites back a sudden grateful smile as the glass door clicks shut behind your heels.
+* Hold the warm folded hospital uniform tucked neat beneath your chin and hop up the steel tram steps barefoot in rubber flip-flops like you own the entire line. [boarded_tram_bold]
+    Two late-night riders chuckle with genuine warmth as you drop onto the dry yellow seat waving off the rain.
+* Pause halfway across the glistening cobbles to flip your damp collar high against mist and laugh aloud at how tiny Joren looks standing alone under fluorescent tubes. [laughed_cobbles]
+    Steam rises pale off your warm uniform bundle while midnight tram bells ring cheerful toward home.
+
+Some nights need zero victory speeches — just dry slippers, an honest conscience, a warm striped bathrobe borrowed from a decent stranger, and the last yellow tram rolling down empty steel rails toward home.
+
+!end bus_stop
+
+:: end_quiet_exit
+You are exhausted past pride. Twelve hours on a noisy ward floor followed by twenty-four blazing fluorescent minutes with delivery riders grinning through glass leaves zero appetite for shouting matches over watches you never touched.
+
+You scoop your warm damp uniform trousers fast out of Drum Four, ball them inside your worn canvas tote bag, and keep your eyes fixed low on the black rubber mat running past Hendrik's counter.
+
+Joren leans back against machine five, smiling wide as you step around his wet wool elbow without firing one closing line back into the glare.
+
+joren: Smart choice staying quiet, {name}. Know your exit when everybody holds the guest list.
+
+Lien watches with dark, uncomfortable pity beside the blue dryer bench, clutching her tan handbag tight without speaking one syllable to stop him or defend your name.
+
+Outside beneath the damp awning, cold Antwerp drizzle hits your bare ankles and unhooked t-shirt shoulders. Behind you, the glass front door swings shut with one small *jingle*.
+
+? The empty tram stop glows pale green across glistening wet cobblestones. How do you vanish into midnight?
+* Stop two seconds beneath the awning lip to stare back once at Lien standing alone behind the glass — letting her carry the guilt home with her brother. [stared_lien_ruin]
+    She flinches half an inch away from the bright windowpane before ducking back behind machine two.
+* Pull the thin canvas strap tighter against your shivering shoulder and walk home down the quiet back canal lane without checking the tram timetable once. [walked_canal_ruin]
+    Cold rain rinses stray specks of blue detergent off your ankles as midnight bells fade behind dark brick roofs.
+* Pause at the dark kebab corner just long enough to wrap your damp uniform tunic dry around your shoulders before turning the final corner out of sight. [wrapped_tunic_ruin]
+    Nobody behind that bright glass window chased after you. Nobody apologized. Yet morning shift still waits at eight, and nobody else gets to claim your grit.
+
+Some nights you win the aisle; some nights you walk out dusted blue beneath cold mist and keep moving forward anyway.
+
+!end quiet_exit
