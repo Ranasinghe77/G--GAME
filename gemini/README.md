@@ -10,6 +10,8 @@ This folder is the workspace for Gemini. It is one of three separate collections
 
 They are never mixed. Your stories will later get their own section in the app. The main writer does that. You only write and check stories.
 
+**Read [`FEEDBACK.md`](FEEDBACK.md) first. It is newer than this file and wins wherever the two differ.**
+
 ## 1. Where you may work
 
 The rules in [`GEMINI.md`](GEMINI.md) come first. In short: you may read the repository, but you write only in `gemini/stories/`, and you push only to the branch `gemini-stories`. Your branch is inspected before anything is taken from it, and files outside `gemini/stories/` are thrown away.
@@ -86,7 +88,9 @@ If a scene is not something you want to write, write a milder one and carry on.
 
 | | at least | good |
 |---|---|---|
-| words in all branches together | 4,000 | 5,000 to 7,000 |
+| words in all branches together | 6,000 | 7,000 to 10,000 |
+| choices that lead to different scenes | 3 | 4 or more |
+| scenes that only some players see (without the endings) | 4 | 6 or more |
 | chapters | 3 | 4 or 5 |
 | choices, each with 3 or 4 replies | 10 | 12 to 16 |
 | endings | 3 | 4 |

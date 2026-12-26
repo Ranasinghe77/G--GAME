@@ -1777,6 +1777,7 @@ if (process.argv[1]?.endsWith("validate.ts")) {
 // tools/side-check.ts
 const NEED = {
 	words: 4e3,
+	strictWords: 6e3,
 	chapters: 3,
 	choices: 10,
 	endings: 3,
@@ -1819,6 +1820,8 @@ function sideCheck({ home: HOME, letter, usage, strict, heat }) {
 			if (basename(d).slice(0, 4) === name.slice(0, 4)) err(`the number ${name.slice(0, 4)} is used twice, also by ${basename(d)}`);
 			if (titleOf(d) === story.title.toLowerCase()) err(`story.txt  ${basename(d)} already has this title`);
 		}
+		const spine = /* @__PURE__ */ new Map();
+		if (strict && !example && !problems.length) craft(story).forEach(err);
 		if (strict && !example) copied(dir, chapters, story.cast.map((c) => c.name)).forEach(err);
 		const pictures = files.filter((n) => /\.(webp|png|jpe?g)$/i.test(n));
 		if (pictures.length && !files.includes("picture.txt")) err("picture.txt is missing: say where the picture comes from");
@@ -1858,7 +1861,7 @@ function sideCheck({ home: HOME, letter, usage, strict, heat }) {
 				[
 					"words",
 					words,
-					NEED.words
+					strict ? NEED.strictWords : NEED.words
 				],
 				[
 					"chapters",
@@ -1896,7 +1899,9 @@ function sideCheck({ home: HOME, letter, usage, strict, heat }) {
 		};
 		function play() {
 			const ends = /* @__PURE__ */ new Set(), seen = /* @__PURE__ */ new Set([story.nodes[story.start][0]]);
-			for (let n = 0; n < 1500; n++) {
+			const N = 1500;
+			for (let n = 0; n < N; n++) {
+				const here = /* @__PURE__ */ new Set([story.nodes[story.start][0]]);
 				const r = rng(n * 7919 + 17), run = new Run(story, {
 					name: "Robin",
 					seed: n + 1,
@@ -1904,6 +1909,7 @@ function sideCheck({ home: HOME, letter, usage, strict, heat }) {
 				});
 				run.trace = (b) => {
 					seen.add(b);
+					here.add(b);
 				};
 				try {
 					for (let step = 0;; step++) {
@@ -1911,6 +1917,7 @@ function sideCheck({ home: HOME, letter, usage, strict, heat }) {
 						const b = run.next();
 						if (b.k === "end") {
 							ends.add(b.id);
+							for (const [l, [x]] of Object.entries(story.nodes)) if (here.has(x)) spine.set(l, (spine.get(l) ?? 0) + 1);
 							break;
 						}
 						if ("t" in b && (!b.t || /[{}]|undefined|NaN/.test(b.t))) return err(`${where.get(run.s.nd)}  broken text: "${b.t.slice(0, 60)}"`);
@@ -1924,8 +1931,69 @@ function sideCheck({ home: HOME, letter, usage, strict, heat }) {
 				}
 			}
 			for (const e of story.endings) if (!ends.has(e.id)) err(`the ending "${e.id}" was never reached`);
+			const some = Object.entries(story.nodes).filter(([l, [b]]) => !story.blocks[b].some((o) => o[0] === "e") && (spine.get(l) ?? 0) < N).length;
+			if (strict && !example && some < 4) err(`every player sees the same scenes: only ${some} scenes (without the endings) depend on her choices, needs 4. Let choices lead to different events`);
 			for (const [l, [b]] of Object.entries(story.nodes)) if (!seen.has(b)) err(`${where.get(l)}  the scene "${l}" was never reached`);
 		}
+	}
+	/** Where a reply leads: the scene it jumps to, or '' if it falls through to the text below. */
+	const leadsTo = (story, block) => {
+		for (const o of story.blocks[block]) if (o[0] === "g" || o[0] === "e") return o[1];
+		return "";
+	};
+	/** Does the story really branch, and is it written with a light hand? Limits measured on the main stories and Duet's. */
+	function craft(story) {
+		const out = [];
+		let turns = 0, text = "";
+		for (const [b] of Object.values(story.nodes)) walk(story, b, (op) => {
+			text += ` ${plain(opText(op))}`;
+			if (op[0] !== "q") return;
+			text += ` ${op[3].map((o) => plain(o.t)).join(" ")}`;
+			if (new Set(op[3].map((o) => leadsTo(story, o.b))).size > 1) turns++;
+		});
+		if (turns < 3) out.push(`only ${turns} choices lead to different scenes, needs 3: a choice that changes one paragraph and then goes on the same way is not a choice`);
+		const per = (re) => (text.match(re) ?? []).length / Math.max(1, countWords(text)) * 1e3;
+		for (const [what, re, max] of [
+			[
+				"words ending in -ly",
+				/\b[a-z]{3,}ly\b/gi,
+				12
+			],
+			[
+				"exclamation marks",
+				/!/g,
+				8
+			],
+			[
+				"\"straight\"",
+				/\bstraight\b/gi,
+				3
+			],
+			[
+				"\"crimson\", \"scarlet\"",
+				/\b(?:crimson|scarlet)\b/gi,
+				1.5
+			]
+		]) if (per(re) > max) out.push(`${what}: ${per(re).toFixed(1)} per 1000 words, at most ${max}. Write plainly`);
+		return out;
+	}
+	/** The bare skeleton: scenes in order, their choices, and where every reply leads. */
+	function skeleton(dir) {
+		const read = (n) => ({
+			name: n,
+			text: readFileSync(join(dir, n), "utf8")
+		});
+		const names = readdirSync(dir).filter((n) => /^\d+[a-z0-9_-]*\.txt$/.test(n)).sort((a, b) => parseInt(a) - parseInt(b) || a.localeCompare(b));
+		const { story } = parseStory("x001", read("story.txt"), names.map(read));
+		const ids = Object.keys(story.nodes);
+		return ids.map((l) => {
+			let s = "";
+			walk(story, story.nodes[l][0], (op) => {
+				if (op[0] === "q") s += `q${op[3].map((o) => ids.indexOf(leadsTo(story, o.b))).join()}`;
+				if (op[0] === "g") s += `>${ids.indexOf(op[1])}`;
+			});
+			return s;
+		}).join("|");
 	}
 	/** Long sentences of a story, once each, and how many of them it says twice. */
 	function sentences(dir, names) {
@@ -1946,16 +2014,18 @@ function sideCheck({ home: HOME, letter, usage, strict, heat }) {
 		};
 	}
 	function copied(dir, names, cast) {
-		const out = [], mine = sentences(dir, names);
+		const out = [], mine = sentences(dir, names), bones = skeleton(dir), twins = [];
 		if (mine.twice.length > 4) out.push(`${mine.twice.length} long sentences are repeated inside the story, e.g. "${mine.twice[0].slice(0, 60)}"`);
 		for (const d of stories()) {
 			if (d === dir || !existsSync(join(d, "story.txt"))) continue;
+			if (skeleton(d) === bones) twins.push(basename(d).slice(0, 4));
 			const theirs = sentences(d, readdirSync(d).filter((n) => /^\d+[a-z0-9_-]*\.txt$/.test(n))).all;
 			const same = [...mine.all].filter((s) => theirs.has(s));
 			if (same.length > 2) out.push(`${same.length} long sentences are the same as in ${basename(d)}, e.g. "${same[0].slice(0, 60)}": write them new`);
 			const head = readFileSync(join(d, "story.txt"), "utf8");
 			for (const n of cast) if (/\s/.test(n) && head.includes(`| ${n} |`)) out.push(`story.txt  the name "${n}" is already used in ${basename(d)}`);
 		}
+		if (twins.length) out.push(`same skeleton as ${twins.slice(0, 5).join(", ")}${twins.length > 5 ? ` and ${twins.length - 5} more` : ""}: the same scenes and choices in the same order. Build this story differently`);
 		return out;
 	}
 	const args = process.argv.slice(2);
