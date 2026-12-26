@@ -1,0 +1,59 @@
+== 3 | The Iron Ring | porto-cellar
+
+:: ch3_entry
+The granite cellar hangs breathless around the damp wax disk gleaming bright red beneath Tiago's overhead hand torch. Zero jokes left now. Every single buyer along the arch stares straight from Celia's blotchy crimson neck directly over to your blazing poise.
+
+{if owned_text}
+Beatriz Neves still wears the sharpest amused curve at the corner of her painted mouth—delighted by the blunt honesty that burned Celia's trump card straight into ash.
+{elif spilled_spittoon}
+Two attendants hurry quietly behind the brass stand wiping faint ruby splashes off the iron rim while grinning proudly up toward your heels.
+{else}
+Warm crimson still glows softly behind your ears under the merciless cellar floodlight, yet not a single finger shakes along your cream silk sash.
+{/if}
+
+Estate Director Tiago Almeida steps squarely inside the glowing ring holding a heavy iron keyring jingling against his knuckles. He does not speak gently.
+
+tiago: Barrel Twelve opens at nine tomorrow morning for the London customs auditor. Your clerk initials sit stamped straight onto the original tag, Celia. Care to tell twenty buyers how it swam down the oak drain trough?
+
+Celia's polished facade cracks straight down the middle! She opens her mouth twice, trembling violently beneath twenty scorching stares, her damp altered ledger page suddenly dangling uselessly beside her knee.
+
+celia: Tiago, please—don't ruin my cellar license in front of London buyers! Let us talk upstairs behind the oak doors!
+
+? Every staring importer leans silently forward across the granite floor while Celia begs straight under the same harsh spotlight she aimed at your collarbone ten minutes ago.
+* "Funny—you didn't ask for quiet oak doors when you waved my audit page beside the spittoon, Celia. Read the real log line aloud right here." [forced_log]
+    Gasps ripple sharp through the cellar! Under Tiago's icy glare and twenty glowing phones, Celia forces out two brittle trembling syllables: *"Logged by... Celia Barros. Tuesday night."*
+    Wild whistling cheers shake dust off the upper vault arches!
+* Take the heavy altered ledger cleanly out of Celia's weak fingers and toss it neatly straight down into the silver spittoon beside the tasting gong! [trashed_ledger]
+    Clink—splash! Every single importer bursts into roaring applause as ruby port bleeds cleanly across Celia's forged signature!
+* Step quietly back off the glare rim, letting Tiago's icy judgment speak louder than cruelty: "Handle your sommelier downstairs, Tiago. Beatriz and I have a London contract waiting." [left_judgment]
+    Beatriz lets out one crisp, approving tap of her gloved knuckles against the barrel hoop: "Class beneath the glare—rare commodity."
+* Turn boldly straight toward the cooper kneeling quietly beside the cellar stairs—Rafael Costa—and raise the mud-dusted wax disk high in full light: "First give Rafael the tasting bonus he earned pulling the truth off that floor." [rewarded_rafael]
+    A huge roaring round of clapping rattles every glass stem across the vault while Rafael's face flames pure scarlet beneath the amber lamps!
+
+-> cellar_decision
+
+:: cellar_decision
+Beatriz Neves steps cleanly across the narrow stone gap between you and the oak cask, holding out a sleek leather contract folder stamped with London crest foil.
+
+beatriz: One hundred cases of Reserve 1998 ship on Thursday morning. Tiago just dropped Celia from the export desk—which leaves the exclusive cellar tasting wide open.
+
+Her cool dark eyes glint warmly straight up at your flushed face while twenty buyers watch silently behind her wool cape.
+
+beatriz: Stand right where you are, {name}, and tell this room how you want Thursday sealed.
+
+? Lantern glow pools warm across your silk hem and bare heels while Rafael waits silently by the heavy iron cellar doors.
+* Climb one nimble step straight back onto the oak cask, lift a clean crystal glass high toward the rafters, and smile fiercely across all twenty buyers. "Keep the lanterns bright, Tiago—I seal London right under the glare!" [ended_reserve]
+    Roaring cheers echo endlessly down the vaulted stone tunnels! Camera shutters explode across your blazing grin as Tiago slams the iron tasting gong once in triumph.
+    -> next_morning
+* Lift Tiago's heavy iron cellar keyring straight off the barrel rim and press it cleanly into your palm. "I sign London—and I hold the vault key so nobody touches a single wax tag again." [ended_cellar_key]
+    Tiago bursts out laughing loudly and drops one stiff respectful bow: "Fair bargain, boss."
+    -> next_morning
+* Slip the leather London contract calmly beneath your arm, gather your discarded heels off the stone tile, and step neatly straight past the applauding circle toward the Douro river steps. "See you Thursday morning, Beatriz. Tonight I want river breeze without a torch in my eyes." [ended_river_steps]
+    The entire ring parts silently in respectful admiration as you click effortlessly upward toward the cool moonlit courtyard.
+    -> next_morning
+* Glance cleanly past the applauding buyers straight toward Rafael holding the glowing wax disk beside the barrel arch—smiling softly through the warm flush still tingling at your ears. "Thursday morning is fine, Beatriz. Right now I owe the head cooper one quiet glass after closing." [ended_barrel_room]
+    Sharp playful whistles cut cleanly across the vault while Rafael drops his towel smiling wildly crimson beside the stairs!
+    -> next_morning
+
+:: next_morning
+-> ch4_entry
