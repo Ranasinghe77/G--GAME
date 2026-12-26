@@ -1,0 +1,45 @@
+== 4 | 12:20 AM: Curtain Line | velvet-line
+
+:: balcony_turn
+Forty crystal chandeliers shimmer blinding amber overhead as you climb two low marble steps beside the arched brass espresso bar overlooking Turin's entire gilded gallery floor. Twelve-twenty rain drums gentle high across curved wet skylights while every glossy evening guest pauses swirling pale gold prosecco to stare upward toward your glowing wine-red satin wrap dress.
+
+Your silk shawl drapes effortless past both bent elbows exposing warm bare shoulders across twelve feet of mirrored reflections. Not one ounce of panic dims your pulse now. Every stare across this room feels electric, earned, and completely yours.
+
+Paolo Esposito glides two paces left beneath the brightest chandelier cluster lifting his silver microphone slim between white knuckles. He glances triumphant from your bare shoulders to the folded café napkin clutched warm against his left cuff.
+
+paolo: Before our photographers depart into Turin rain, a brief word about jury honesty. Certain impatient newcomers forget who guards the integrity of our golden shortlist. Look closely at {name} standing bright beside the marble column — ask her yourself what scribbled confession sat buried beneath my November reading desk.
+
+A low shocked ripple rolls brisk across dark tuxedo lapels and satin gowns. Three morning reporters raise black notebooks instant while wine glasses halt halfway across white cloths.
+
+Heat flares sizzling bright beneath your wine-red bodice. Every gaze in the arcade nails you square to the brass rail. Yet right beneath your palm rests every tool needed to flip this gilded circus sideways inside ten seconds.
+
+Beside the corner counter, Federica Greco holds her slim bronze clutch ready tilted bright toward chandelier glare. Ten feet across the checkered floor stands Matteo De Luca watching you fierce, dark eyes blazing with unguarded devotion behind his olive-wool sleeve.
+
+? Reporters poise silver pens ready, forty guests hold hushed champagne stems, and Paolo raises your damp November napkin arrogant toward the glass dome. How do you face the final step?
+* Turn sparkling eyes straight toward Federica's raised bronze clutch preparing to flash Paolo's stolen Milan poster proof right across the center chandelier table. [prepped_poster_win] -> end_copied_poster
+* Smile defiant refusing every ounce of Paolo's circus, loosening nothing except the trailing silk shawl draped across your shoulders before turning cool toward the arched colonnade door. [prepped_arcade_free] -> end_satin_arcade
+* Meet Paolo's hard glare calm and proud keeping both Matteo's private prize and your own dignified silence unburned while lowering your voice courteous across the brass rail. [prepped_quiet_bitter] -> end_quiet_napkin
+* Catch Matteo's scorching gaze across ten feet of amber glow and slip warm past the curving golden curtain fold where both halves of your rainy napkin burn ready. [prepped_matteo_love] {if matteo_kiss or kept_napkin or darkroom_truth or saved_corner} -> end_silver_print
+
+:: matteo_booth
+One brisk step around the towering amber velvet fold closes forty glossy Turin guests behind thick golden cloth. Muffled chandelier chatter, clinking crystal stems, and gentle piano notes dim instantly into warm candlelit privacy smelling faintly of roasted coffee beans, rain-wet stone, and darkroom cedar.
+
+Three feet of shadowed marble separate you from Matteo De Luca beside the tall antique mirror curving behind the alcove bench. Out beyond the heavy drape, Paolo Esposito paces impatient tapping his silver microphone against champagne glass while reporters gather near the central carpet.
+
+In here under one low brass sconce, nobody watches except the reflection of wine-red satin glowing warm against dark wool.
+
+Matteo reaches inside his coat breast pocket without speaking one hurried word. Between warm knuckles he holds a jagged triangle of white café paper stained dark with blue fountain ink — the exact missing corner ripped clean off your November note.
+
+matteo: Kept it pinned above my drying rack eight solid months, {name}. Thought I lost you to polite jury dinners forever until you walked through that glass door wearing wine-red silk and zero fear.
+
+Your breath breaks ragged and hot inside the narrow alcove. Holding his warm dark gaze three inches from your mouth dissolves every careful wall you built since winter rain fell across his darkroom sink.
+
+Outside the velvet curtain, Paolo's smooth voice rings muffled through the brass microphone: "Give us two more minutes, Turin — looks like our bold junior reader slipped out back to fix her sash."
+
+Heat flares instant along your bare shoulders. Matteo's hand rises gentle beside your waist knot pausing respectful one inch away, letting every final move belong wholly to you.
+
+? Warm sconce gold bathes wine-red satin inside silent velvet folds while Paolo mocks loudly beyond the curtain and Matteo waits breathless holding the torn napkin corner. Which ending do you claim?
+* Step warm inside Matteo's arms pressing your mouth fearless against his beside the gilt mirror before stepping back through the amber curtain together while forty guests watch stunned. [chose_matteo_final] {if matteo_kiss or kept_napkin or darkroom_truth or saved_corner} -> end_silver_print
+* Sweep the amber drape wide open signaling Federica's raised bronze clutch across the marble bar to blow Paolo's stolen Milan poster proof wide open under forty chandeliers. [chose_poster_final] -> end_copied_poster
+* Smile serene slipping your matching silk shawl draped tidy over the gilded mirror hook, kiss Matteo's knuckles once light, and stride fearless out through Turin's rainy arcade unowned. [chose_arcade_final] -> end_satin_arcade
+* Press your palm warm over Matteo's napkin corner murmuring gentle to keep his winning print stainless while walking calm outside to resign neat from Paolo's spring jury. [chose_quiet_final] -> end_quiet_napkin

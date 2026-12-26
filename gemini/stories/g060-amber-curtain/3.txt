@@ -1,0 +1,51 @@
+== 3 | 12:05 AM: Glass Roof | glass-roof
+
+:: sash_walk
+Midnight chimes roll deep through Turin's rainy streets overhead as forty crystal chandeliers catch glistening dark raindrops arcing down the soaring glass gallery vault. Every glossy guest circles closer around the long marble center carpet waiting for the prize chairman's late toast.
+
+You stand right between two glowing champagne towers with matching wine-red silk shawl draped loose along both bare forearms — bold, radiant, wholly unguarded beneath glittering gold glare. Every step forward flashes rich satin reflection down twelve feet of antique mirrored wall while quiet admirers lean closer across silk gowns and dark tuxedo cuffs.
+
+Heat blooms fierce down across your shoulders and ribs. Every whisper feeds your pulse brighter instead of driving you timid toward coat racks.
+
+Paolo Esposito glides four strides across checkered marble holding his crumpled white napkin discreet beneath his ivory palm. Seeing half the center room watching your fearless walk, he mistakes luminous nerve for obedience and lifts his champagne glass smiling broad toward the press cluster.
+
+paolo: Look closely at that poise, Turin. Even a junior reader knows how to command amber glass when guided by the proper hand. Just two more paces beside the grand mirror, {name} — loosen that silk knot half an inch and give our prize photographer one humble toast before we retire the jury list forever.
+
+Behind his shoulder, Matteo De Luca cuts smooth through two clusters of standing editors to stop three feet from Paolo's sleeve. His dark gaze flashes fierce and protective right onto your bare arms before hardening cold against the jury chair's smug mouth.
+
+matteo: Keep your distance from her waist sash, Paolo. Nobody invited you to lecture {name} under my lights.
+
+A sudden thrilling hush sweeps round the marble carpet. Guests near the espresso machine freeze holding crystal stems halfway toward their lips. Beside the gilded brass register, Federica Greco slips her slim bronze clutch wide open one calm inch, gleaming card stock peeking visible beneath gold light.
+
+? Forty eyes gleam bright through mirrored reflections while Paolo waits smug holding his napkin and Matteo stands fierce three feet away beside the amber drape. Which turn takes the floor?
+* Glide confident beside Matteo letting your bare forearm brush his dark sleeve, murmuring warm that you came to claim both halves of your November story beneath the amber curtain. [walked_matteo_booth] -> matteo_booth
+* Turn radiant toward the glowing chandelier carpet refusing to loosen one thread of satin, daring Paolo aloud to explain why he tossed Matteo's winning print into his bin last winter. [challenged_balcony] -> balcony_turn
+* Signal bright toward Federica's bronze clutch standing beside the brass register while stepping calm toward the glowing center dais where Turin's press reporters hold white notepads. [called_federica_turn] -> balcony_turn
+* Slip cool behind the curving amber curtain pillar with Matteo matching your stride so you can trade one private breathless truth before midnight press crowds turn around. [slipped_velvet_turn] -> matteo_booth
+
+:: press_corner
+Brass espresso steam curls fragrant past the tall gilded cash register framing Turin's quiet press alcove. Three local art reporters lean easy against dark velvet benches sipping chilled prosecco while photographing gilded mirror arches and rain-streaked glass overhead.
+
+Federica Greco shifts smooth beside your bare elbow holding her slim bronze clutch tilted just enough so warm amber lamplight illuminates the folded glossy card tucked inside: a crisp timestamped photograph of Paolo Esposito's March Milan exhibition poster sitting beside a blown-up print of Matteo De Luca's winning staircase frame.
+
+The angle, puddle reflection, and iron handrail shadow match millimeter for millimeter.
+
+federica: Caught Paolo red-handed five months before tonight's ribbon. His glossy Milan sponsor paid double thinking nobody spotted where he lifted that rainy composition. The moment Matteo's November original surfaced inside his reading folder, Paolo panicked and tossed it straight down the steel bin hoping nobody fished it back out.
+
+Warm triumph floods sizzling across your bare shoulders. You glance sideways past two marble arches toward the center carpet where Paolo stands smiling smug beside the amber curtain, twirling your creased café napkin like a loaded pistol.
+
+{if kept_napkin or darkroom_truth or matteo_kiss}
+Better still, nestled snug inside your own satin wrist cuff waits Matteo's torn blue-ink corner — living proof he never forgot the storm-lit night you traded one reckless kiss beside his darkroom sink to save his work.
+{/if}
+
+Beside the marble column, Matteo slips quietly past the velvet edge spotting your bare wine-red shoulders bathed in glowing brass lamp reflection. His eyes widen hot with stunned recognition the instant Federica lowers her bronze clutch one slow inch.
+
+matteo: That is my November framing on Paolo's Milan banner. He copied my staircase down to the iron rail.
+
+federica: Midnight speech starts in five minutes, darlings. Pick how loudly you want amber glass ringing tonight.
+
+? Timestamped poster proof burns hot between Federica's gold rings while Matteo stares fierce across the marble counter and Paolo waits arrogant beneath the center chandeliers. How do you step toward the climax?
+* Step warm right inside Matteo's shadow nodding firm toward the quiet velvet alcove where both napkin halves wait to settle eight months of silent heat first. [moved_matteo_booth] -> matteo_booth
+* Slip the glossy Milan poster proof straight inside your palm smiling dazzling toward Turin's reporters, striding bold toward the raised center balcony under forty crystal lights. [moved_balcony_proof] -> balcony_turn
+* Leave the bronze card resting half-visible beside Federica's glass while inviting Matteo to stand square beside your wine-red wrap dress when Paolo raises his smug toast. [moved_balcony_pair] -> balcony_turn
+* Pull Matteo gently past the swinging velvet fold behind the espresso column where rain drums dark above private glass and zero reporters can listen. [moved_velvet_quiet] -> matteo_booth
