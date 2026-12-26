@@ -1,0 +1,157 @@
+== 4 | The Morning Glass | riverside-cafe
+
+:: ch4_entry
+Morning light hits the marble counter of the riverside café straight across the street from the museum. Three tables out on the stone terrace already have folded copies of the Lisbon architecture digest pinned beneath espresso saucers.
+
+The moment you push through the glass door, two baristas turn their heads together. One grins behind the steam wand and taps the sleeve of the other.
+
+Across the room, Bruno leans against the pastry cabinet in a clean linen shirt, off shift and thoroughly pleased with himself. He waves a tall tray glass like a semaphore flag.
+
+bruno: Good morning, Lisbon's favourite skywalk.
+
+He sets a white espresso cup down before you even pull out a stool—and beside it rests a tiny square of damp menu paper torn from last night's wine bucket.
+
+bruno: Figured you might want proof you outlasted Table Three. I kept your favourite slip dry.
+
+{if took_ines_slip}
+You touch the thick cream card from Table One still tucked safely in your pocket—*After midnight. Do not disappoint me.*
+{else}
+He slides a second, thicker cream card beside the saucer. On the back, written in crisp silver ink: *After midnight. Do not disappoint me.*
+bruno: Oh, and Table One left this inside the ice bucket for you. Said not to throw it out with the napkins.
+{/if}
+
+A man reading the digest two tables away recognizes your face over the rim of his sunglasses and lifts his cup slightly in quiet respect. You can feel the warm prickle climbing up your neck—smaller than last night's blazing scarlet, yet undeniably there. Even in daytime cotton, people remember.
+
+{if gave_shawl}
+bruno: The critic in the blue tie tipped me fifty euros at closing and asked if you ever sold that shawl. I told him you had better uses for the rail.
+{else}
+bruno: Half the kitchen staff spent midnight debating whether you ever dropped that wrap behind the pillar. Tomas insists you glued it to your elbows.
+{/if}
+
+{if ended_power}
+bruno: Also, my boss loved the amber spotlight stunt so much he asked me not to give the spare keycard back until the board cools off.
+{/if}
+
+Before you can swallow the first sip, the brass door chime rings behind you. Marta walks straight to the marble counter, sunglasses dark across her face, carrying a pale folder half as thick as last night's dossier.
+
+No crowd of forty this time. Only six morning patrons—every single one suddenly very quiet behind their newspapers.
+
+? Marta pulls out the stool beside you and drops the folder between your saucer and your wrist.
+* Slide the folder straight back across the marble without opening it. "Wrong café, Marta. Ines handles studio archive disputes." [refused_marta]
+    The spoon against the saucer behind you stops clinking. Somebody at the window bench lowers their paper half an inch to listen.
+    marta: Come on, {name}. Don't make me beg next to the pastry case.
+    "You didn't mind asking forty people to watch me sweat under white lamps," you reply evenly. "Keep talking."
+* Open the folder flat on the marble so the morning sun—and the terrace tables—can see the revision stamp. [opened_folder]
+    Marta flinches and slams two fingers onto the corner too late. Inside lies a single signed withdrawal letter transferring full credit for the Riverfront Pavilion back to your name.
+    marta: Read it quietly, please.
+    "Odd request from the person who handed Tomas a microphone."
+* "First buy Bruno a second coffee for lending you his apron pocket gossip all night."
+    Bruno bursts out laughing behind the pastry rack and drops a fresh spoon neatly beside Marta's elbow.
+    bruno: Make it a cortado, Marta. And double tips if you actually apologize.
+    Marta reaches stiffly into her blazer for a crumpled five-euro bill while the whole café quietly enjoys the show.
+* Laugh aloud and lift your cup. "Still checking if my heels are on?"
+    marta: Hard not to. Half the design press is running the terrace photograph above the fold this morning.
+    She flips open her phone for half a second—showing a crisp shot of you framed squarely inside the white circle of spotlight directly above her frozen podium. Your ears go hot all over again.
+
+-> ines_morning
+
+:: ines_morning
+The door chimes again, softer this time, and Ines Duarte steps inside without hurrying. She takes in Marta's rigid shoulders, Bruno's widening grin, and the quiet circle of terrace readers pretending not to listen.
+
+She ignores Marta's offered hand and pulls up the spare brass chair squarely between you and the sunlit window.
+
+ines: Morning, {name}. I see our morning briefing already drew a modest audience.
+
+She glances pointedly at the man in the blue sweater leaning close to his coffee pot two tables down, who instantly turns back to his croissant with blazing ears.
+
+marta: Ines, I brought the signed withdrawal letter. I want this settled cleanly before the press picks up the wrong angle.
+
+ines: Good. Because Tomas forwarded the draft metadata to the committee at eight this morning.
+
+Marta stands stiffly, clutching the strap of her bag. For once, there is no microphone, no spotlight, no dim dining room hiding the bright flush marching right up her collar.
+
+marta: We are done here.
+
+She nods once—short, tight, aimed nowhere—and pushes swiftly through the sunlit glass door out onto the riverside promenade. Three heads swivel cleanly to track her heels down the pavement.
+
+{if ines_ally}
+ines: Thank you for trusting me upstairs before the slides dropped. It made the margin stamp far easier to catch in front of the press.
+{elif ines_rivalry}
+ines: And before you ask—no, I did not bring my glasses solely to share another spotlight with you. Though you made the whole jury wake up at once.
+{else}
+ines: Now that Table Two has cleared the terrace, I have a simpler proposal for the morning.
+{/if}
+
+Ines lays a slim cream envelope beside Bruno's damp betting slip on the marble counter. Inside waits the signed Lisbon Prize contract—plus a single brass key tagged *Mezzanine B*.
+
+ines: The museum wants a lead architect for the permanent glass pavilion. And Tomas wants to know whether you prefer the curtains locked open or shut for the ribbon cutting.
+
+? Every patron within ten feet pretends to inspect their spoons while waiting for your final answer.
+* Take the contract and smile straight toward the sunlit terrace. "Keep the curtains open, Ines. Wait until they see it in daylight." -> end_ovation
+* Slip the brass mezzanine key off the table first. "I take the studio—and I keep the only switch to the blinds." -> end_keycard
+* Leave the brass key on the marble and stand up toward the open river breeze. "Send the contract to my desk. I am done performing before lunch." -> end_courtyard
+* Slide Ines's damp midnight slip right back toward her cup. "Before I sign, tell me what you actually wrote down after midnight." -> end_deal
+
+:: end_ovation
+You sign the cream contract right on the marble table, using the silver pen Ines slides across your wrist. Beside the window, Bruno strikes a palm smartly against his steel tray in mock gong applause.
+
+To your total mortification—and quiet, wicked delight—two architects seated outside on the stone terrace recognize your face, push back their chairs, and actually start clapping right into the Lisbon morning breeze.
+
+A cyclist slows down on the cobblestones to see what the applause is for. Your face burns pure scarlet all over again.
+
+ines: Get used to it, {name}. Starting next month, there are no curtains on the pavilion blueprints either.
+
+You tuck the pen back into your pocket, step out through the sunlit glass door into the open street, and refuse to hurry a single pace while every table turns to watch you walk away.
+
+!end ovation
+
+:: end_keycard
+You press your fingertip firmly onto the brass key tagged *Mezzanine B* and draw it squarely into your own palm before touching the contract pen.
+
+Ines studies your closed hand for two slow seconds, then laughs softly.
+
+ines: Of course. I should have known better than to leave a live switch on the counter near you.
+
+You glance across the sunlit café—at Bruno grinning behind the counter, at the two patrons suddenly straightening their backs when your gaze sweeps past their glasses.
+
+"Next gala," you tell Ines cleanly, "tell Tomas the dining tables sit under the spotlights and I bring the folding chair."
+
+She slides the ribbon key across her knuckles toward your clutch with a slow, respectful bow. For the first time since nine o'clock last night, nobody in Lisbon gets to look unless you decide to turn the lamp on.
+
+!end keycard
+
+:: end_courtyard
+You leave the brass key gleaming untouched beside your saucer and tuck the folded contract straight inside your canvas tote.
+
+"I won the glass bridge last night, Ines. I don't need to live on it."
+
+Ines tilts her head, amused rather than offended, and lifts her espresso cup toward you.
+
+ines: Smartest architect in the room. Take the afternoon off, {name}. Let Marta explain the draft to the committee by herself.
+
+You step cleanly past the marble counter, give Bruno a brisk wink, and push straight through the heavy glass door onto the broad riverside pavement. Cool salt wind hits your cheeks off the Tagus. Behind the window pane, half the café watches you turn toward the sunlit hills—free, blazing slightly at the ears, and smiling every step of the way up the street.
+
+!end courtyard
+
+:: end_deal
+You push the damp square of menu paper across the sunlit marble until it stops against the base of Ines's porcelain saucer.
+
+*After midnight. Do not disappoint me.*
+
+For once, the poised jury chair looks genuinely caught off guard. A faint flush touches her own collar as she reads her own silver handwriting under the bright morning glare.
+
+ines: I was curious whether you would keep it, {name}.
+
+"I kept the glass floor warm for three courses," you say quietly. "I thought I earned the rest of the story."
+
+She stands slowly, slides the brass key aside, and lets her hand brush cleanly across yours over the edge of the contract.
+
+ines: Come up to the empty gallery after closing tonight. No Tomas, no Marta, no betting bucket. Just two glasses and the city lights through the floor.
+
+You tilt your head, pulse steady and warm beneath your collarbone. "Lock the blinds or leave them open?"
+
+Her glasses glint in the morning sun as she steps toward the open door beside you.
+
+ines: Bring a jacket. We will decide on the stairs.
+
+!end deal
