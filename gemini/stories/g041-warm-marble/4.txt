@@ -1,0 +1,167 @@
+== 4 | Above the Mist | abbey-parapet
+
+:: parapet_settlement
+Fog wraps tight around the Bath abbey bells as nine o'clock chimes echo mellow across wet limestone roofs.
+
+Back inside the glowing courtyard, the sherry salon doors stand half ajar behind the upper terrace balustrade. Three of the wealthiest donors linger beside the warm stone rail smoking thin cheroots while Philippa Ashworth stands below by the western archway holding your missing leather invoice folder beside her dry black satchel.
+
+Edward leans calm against the copper sluice wheel on the east edge. Upstairs in the colonnade shadow behind the carved urn waits Tessa Aldridge, gloved hand resting quietly over her slim trench-coat pocket.
+
+{if dressed_quietly}
+Your dry wool dress and boots feel steady under the warm lamp glare — zero damp linen left to mock.
+{else}
+A rough gray blanket rests over your chilled shoulders above the clinging ivory wrap while sulfur steam swirls past your knees.
+{/if}
+
+Philippa spots you first and strides briskly forward across the wet stone paving, lowering her voice just enough so the donors peering from above catch only her clipped posture.
+
+philippa: Enough hide-and-seek in the boiler vault, {name}. Sign this withdrawal waiving your renovation claim on the manor tonight, and I lock the courtyard gate without mentioning that missing voucher to the press tomorrow. Refuse, and every donor up on that rail reads your initials beside an audit notice.
+
+Her gloved thumb taps the dry folded corner of the resignation sheet. She still thinks nobody else saw inside her satchel or beneath the third limestone block.
+
+Up above, the elderly gentleman with silver-rimmed glasses leans slightly closer over the damp stone rail to watch whether you yield or strike back.
+
+? Gaslight holds all four corners of the steaming Roman courtyard. How do you close this night?
+* Walk to the glowing center step and read page forty-two of Edward's drainage ledger aloud so every donor above hears Philippa's private transfer. [pick_ledger] -> end_ledger_read
+* Raise two fingers toward the carved urn upstairs and let Tessa step forward with the bank memo reference before Philippa reaches her satchel. [pick_press] {if met_tessa_press or kept_bank_memo} -> end_press_drop
+* Refuse to trade accusations inside the mist, collect your dry clothes or shawl, and walk out past the iron gate into Bath fog. [pick_fog] -> end_fog_walk
+* Agree to keep the mason's family out of Sunday gossip, leaving Philippa staring down at your untouched signature while you keep your own dignity. [pick_silence] -> end_stone_silence
+
+:: end_ledger_read
+You climb onto the damp center marble step — the exact bright spot where six donors stared down at your dripping hem an hour ago.
+
+Only now you hold the thick oiled leather ledger wide open between both hands.
+
+"Before anybody approves Tuesday's county trust report, listen close to page forty-two, dated January nineteenth."
+
+Your voice rings clear off the limestone vaulting. Every cheroot freezes above the stone balustrade. Philippa turns pale beneath her slate coat, stepping forward half a stride before Edward steps out beside the brass drain pipe to block her path.
+
+"Four thousand pounds transferred out of the north-roof masonry fund — not to the mason's yard, and not by my signature. Authorized by P. Ashworth into a private account under reference four-oh-nine."
+
+The woman in the green wool cape drops her sherry napkin onto the wet parapet rail.
+
+"Philippa! Tell me this instant that ledger is a forgery."
+
+Philippa opens her mouth twice, loses every ounce of clipped authority, and stares down into the drifting sulfur water without one line left to hide behind.
+
+? The older trustee lowers his silver glasses and waits for your next word. What do you claim?
+* Demand the board sign off on the mason's unpaid winter timber bill right here under the courtyard lamps before anybody goes home. [paid_mason]
+    Three donors nod without hesitating, pulling silver pens from breast pockets as Philippa retreats toward the iron gate without another glance backward.
+* Drop the heavy oiled ledger onto the dry marble beside Philippa's leather boots and let the trustees decide her punishment themselves. [dropped_ledger]
+    "Keep your tea terrace and your dry towels. Fix your own county audit before Monday."
+* Look upward toward Tessa standing behind the carved urn and tell her she can print the exact date as long as she leaves the mason's yard clear. [cleared_mason]
+    Tessa grins over the stone rail, capping her fountain pen with one crisp tap.
+
+When the iron garden latch swings wide toward the foggy lane, warm abbey chimes roll over your shoulders like applause nobody needed to clap aloud.
+
+!end ledger_read
+
+:: end_press_drop
+You do not waste one word lecturing Philippa yourself. You step aside off the warm lantern circle and raise two fingers upward toward the carved stone urn high along the west colonnade.
+
+Tessa Aldridge steps out from behind the pillar holding her open black leather notebook and clicking the silver recorder bright toward the gas lamps.
+
+tessa: Good evening, trustees. Tessa Aldridge, Bath Chronicle. Before anyone leaves tonight, would Chairwoman Ashworth care to confirm transfer reference four-oh-nine — paid January nineteenth into her private bank account?
+
+Every donor along the upper parapet stiffens at once. One older man near the corner drops his saucer over the stone ledge.
+
+Philippa wheels toward the garden gate clutching her leather satchel against her chest, only to discover Edward turning the heavy iron bolt inside its lock behind her heels.
+
+philippa: You cannot print private estate drafts! I have lawyers on Abbey Street!
+
+tessa: Wonderful. They can explain why four thousand pounds vanished from a public roof fund the exact week you blamed a twenty-four-year-old restorer in bath linen.
+
+? Philippa stands cornered beside the wet iron archway while Tessa waits with her pen poised. What final twist do you add?
+* Hand Tessa the exact withdrawal paper Philippa tried to make you sign so it sits right beside Monday's front-page headline. [gave_withdrawal]
+    "Photo number two for page three, Tessa. Keep the dry towel out of the shot."
+* Tell Philippa she may keep her lawyer on Abbey Street as long as she hands back the mason's money and your full fee before nine AM tomorrow. [settled_morning]
+    Her gloved hands shake hard over her satchel strap before she nods once, beaten hollow under the yellow mist.
+* Walk past her frozen shoulder carrying Edward's brass rod against your palm and unlock the garden latch yourself to send the press down the lane. [led_press_out]
+    Fog wraps cool and bright around the wet abbey pavement as footsteps scatter behind your heels.
+
+By dawn Monday, Bath reads every line over morning toast. Nobody inside the trust courtyard tries to hide a woman's towel again.
+
+!end press_drop
+
+:: end_fog_walk
+You look down once at Philippa's neat withdrawal sheet waving in the sulfur mist, then shake your head without raising your voice a single inch.
+
+"Keep your paper. Keep your dry towel. And keep your donor parade staring into an empty pool."
+
+You turn away from the western arch, collect your dry wool bundle or draw the heavy gray blanket snug around your shoulders, and march down the echoing flagstones past the iron gate.
+
+Edward steps forward ahead of Philippa's glare, lifting the heavy wrought-iron bar out of its socket so the fog-filled abbey alley yawns wide before your boots.
+
+philippa: Walk out that gate and I make sure every restoration firm in Somerset hears about tonight!
+
+You pause halfway across the wet stone threshold, turning back one brief heartbeat with salt mist clinging bright across your brow.
+
+"Tell them I stood five minutes in cold November fog without blinking while six board members watched a chairwoman hide behind a towel. Let us see who they hire next spring."
+
+? Cool night air sweeps along the cobbled lane outside the walls. How do you vanish into the fog?
+* Pause at the glowing abbey lantern corner to tuck Tessa's dry business card inside your pocket in case Monday turns ugly. [kept_tessa_card]
+    You have zero proof you will ever ring her desk — yet knowing the option sits warm beneath your thumb makes every step feel bold.
+* Walk past the darkened bakery windows smiling to yourself over the quiet absurdity of rich donors peering into Roman steam. [walked_smiling]
+    The bells chime quarter past nine above pale limestone roofs as cool mist hides your footsteps.
+* Turn once toward the open wrought-iron grille to wave two relaxed fingers toward Edward standing inside the amber arch. [waved_edward]
+    He lifts his brass measuring rod half an inch in steady salute before swinging the iron gate closed behind your back.
+
+Bath Abbey looms pale and silent against low clouds. Nobody owns the night lane except the person brave enough to walk off first.
+
+!end fog_walk
+
+:: end_stone_silence
+You stare across the warm green steam for four long seconds, thinking of the old stone mason's quiet workshop down by the river and the two apprentices counting on winter roof wages.
+
+If you drop reference four-oh-nine into Sunday's newspaper tonight, the county trust freezes every check for six months — dragging good people down right alongside Philippa.
+
+You walk over to Philippa's outstretched gloved hand, take the folded withdrawal slip from her fingers, and tear one neat strip down the blank margin without signing your name.
+
+"I am not giving you my signature, and I am not putting the mason's yard onto Monday's front page. Fix your private bank transfer before Friday, pay every penny the north roof owes, and pretend tonight never left this archway."
+
+Philippa goes still beneath her slate coat. For the first time all evening, something close to quiet shame flickers inside her stiff posture.
+
+philippa: Why on earth would you bury it after standing out there in front of those donors?
+
+"Because some people care more about keeping a roof standing than winning a loud fight in a towel."
+
+? Above the archway, the donors disperse back into the warm sherry salon. What lingers before you walk out?
+* Hand Edward a quick silent nod confirming he keeps the leather drainage book locked safe beneath the third slab in case Philippa breaks her word. [kept_insurance]
+    He taps his boot against the mossy seam beside the sluice wheel, understanding without one wasted syllable.
+* Drop the torn blank signature strip into the steaming pool water and watch the warm current drift it toward the copper drain. [dropped_paper]
+    Philippa stares down at the floating scrap without speaking another word.
+* Step past her dry white towel hanging over her arm and remind her that the iron latch works both ways next time she sends a polite letter. [last_warning]
+    She slips her glove tight over her knuckles and steps aside so you pass through the garden gate.
+
+Night mist softens the gaslights down the steep limestone street. It tastes bitter leaving the loudest card unplayed, yet your conscience walks home dry and unbroken beneath the abbey tower.
+
+!end stone_silence
+
+:: end_warm_steps
+By ten thirty, every donor carriage has rumbled down the cobbled street past the abbey square. Even Tessa tucked her black leather notebook inside her trench coat, nodding once toward your archway before slipping into the fog. Philippa disappeared through the side door in cold, furious silence after Edward pointed toward his iron gate bolt.
+
+Only sulfur steam, six dimmed gas lanterns, and gentle dripping echoing beneath the Roman colonnade remain.
+
+You sit resting on the top dry marble step wrapped warm inside the coarse wool blanket — or dry wool coat — kicking one bare toe through the curling heat lifting off the emerald water.
+
+Footsteps tap steady along the damp flagstones behind you. Edward Hollis drops two steaming ceramic mugs beside your hip, lowers his waxed canvas shoulders beside the mossy pillar, and eases down onto the stone bench one foot away.
+
+edward: Quietest this courtyard gets all week. Most people bolt for the high street once the gates clear.
+
+"Most people did not have a stone surveyor tossing them wool blankets behind a boiler pipe."
+
+He chuckles low, the sound warming off the pale arches. For three comfortable heartbeats, nobody mentions county audits, bank vouchers, or six staring donors on a parapet.
+
+edward: You know, {name}, I spent half the night worried I got you caught beside that bronze grate under the torchlight.
+
+? Warm mist brushes between your knees and his canvas sleeve. How do you close the quiet hour?
+* Scoot six inches closer along the dry marble ledge until your blanketed shoulder rests warm against his flannel sleeve. [leaned_edward]
+    He lets out a slow steady breath and drapes one careful arm across the back of the stone behind you without rushing a single inch.
+* Tease him about whether he taps his boot on loose limestone slabs for every woman who swims past his sluice gate after hours. [teased_edward]
+    His grin widens real and boyish across his weathered jaw before he shakes his head toward the dark water.
+* Lift one corner of the wool blanket toward his wet shoulders and offer him half the warm shelter against the Bath fog. [shared_blanket]
+    He hesitates half a heartbeat, then slides closer beneath the soft dark wool until amber lamplight holds both your shadows together over the steam.
+
+He tilts his chin until your lips meet warm and slow above the glowing Roman water, tasting of ginger cordial and cool night mist. Somewhere across the abbey roof, eleven quiet chimes drift through the fog as the lantern flames lower golden into dark peace.
+
+!end warm_steps

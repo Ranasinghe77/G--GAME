@@ -1,0 +1,66 @@
+== 3 | Beneath the Arches | stone-vault
+
+:: boiler_arch
+Heavy iron pipes hum warmth down the low vaulted brick tunnel tucked behind the eastern sluice door. Steam drips softly into a stone runoff trough while Edward Hollis pulls two wool blankets from a cedar shelf and hands the thickest one across your shoulders.
+
+The rough wool settles gratefully over your damp ivory shift. For the first time since the gate clicked shut, your fingers stop shivering.
+
+edward: Drink a sip of ginger cordial from the flask. Then tell me what Philippa dropped onto your head before those donors came out.
+
+{if found_drain_ledger}
+You pull the oiled leather drainage ledger out from behind your hip tie and lay it across the warm brick tool bench between you. Edward lets out a long breath, nodding once.
+edward: You found page forty-two already. Read that ink signature below the January payment.
+{elif peeked_satchel}
+You tell him fast about the open bank envelope peeking from Philippa's black satchel: *Transfer Reference 409 — Paid to Ashworth Private Account.* Edward sets the flask down hard on the stone shelf, eyes brightening with cold anger.
+{else}
+Edward crouches beside the copper boiler box, pulls out a slim brass envelope taped beneath the valve meter, and unfolds a damp carbon transfer slip toward your palm: *January 19 — Four thousand pounds — Authorized P. Ashworth.*
+{/if}
+
+edward: Her late husband never cheated the old mason's yard. Philippa moved four thousand out of the manor repair fund herself two days before the February audit and blamed your signature because you trusted his word on a Friday afternoon.
+
+Outside the heavy timber pipe door, soft leather heels click down the courtyard stairs toward the pool edge. Philippa is hunting for her missing satchel paper — or waiting to toss your cedar-bench clothes straight out into the damp lane.
+
+? Inside the steaming brick vault beside Edward, you have twenty minutes before the trust board reconvenes over sherry. What do you do?
+* Slip the carbon voucher safely inside your wool blanket and climb the side stairs to find the Bath Chronicle reporter in the changing vault. [went_tessa_vault] -> changing_vault
+* Ask Edward flat out to keep the iron boiler door bolted five minutes longer and tell him you did not mind standing wet beside him in the dark recess. [kept_bank_memo]
+    Edward pauses with his brass wrench resting beside the valve handle. For three slow beats, only warm steam sighs overhead between the pipe flanges.
+    edward: Six months I watched you measure hairline mortar above that pool while refusing to bow to the trust chair. I thought I was the only person in Bath who wanted to knock Philippa off that parapet.
+    He rests one warm dry palm lightly beside your shivering elbow, holding your gaze steady without rushing a single inch.
+    -> parapet_settlement
+* March back out through the east archway wearing the coarse wool blanket like a cloak and confront Philippa right before she opens the sherry salon doors. [confront_edward_path] -> parapet_settlement
+* Tell Edward to bolt the courtyard gate from the inside after the donors leave, and stay beside him on the heated marble steps. [stay_steam_edward] {if picked_grate or covered_edward} -> end_warm_steps
+
+:: changing_vault
+Dry oak benches and tall brass clothing pegs line the quiet Georgian changing vault tucked beneath the abbey terrace. Pale lantern glow filters down through frosted street-level skylights.
+
+Tessa Aldridge sits perched on the middle wooden bench flipping through her black leather notebook. She glances up as you pad barefoot across the stone mat clutching a damp towel or wool blanket around your shoulders.
+
+tessa: You survived Philippa's parapet parade without crying. Half the city council would have run home through the fog.
+
+She slides a slim steel recorder across the oak planks beside your wet heel.
+
+{if found_drain_ledger}
+You slap the oiled leather ledger down next to her pen. Tessa whistles under her breath, flipping fast to page forty-two.
+tessa: County trust voucher matched to a private Ashworth transfer? This drops on Monday's front page like a church bell.
+{elif kept_bank_memo}
+You share the exact bank reference Edward kept hidden under the copper valve meter. Tessa scribbles three brisk lines and snaps her pen cap home.
+{else}
+tessa: I pulled the land-registry file myself before dusk. Philippa sold her late husband's meadow lease to cover a private loan last winter. If you have even one paper matching her initials, I bury her budget claim before breakfast.
+{/if}
+
+You feel your shoulders loosen an inch for the first time since dusk. Still, one nagging doubt catches beneath your ribs: if Sunday's paper blows the whole trust wide open, the old mason who fixed the north roof might lose his winter contract along with Philippa's scandal.
+
+Outside in the stone passage, the wooden bench door clicks open — your own wool dress and leather boots hang right behind the brass latch, unlocked at last by Edward or the night porter.
+
+? Dry clothes wait six feet away, and Tessa's silver recorder blinks ready on the bench. What do you decide?
+* Give Tessa the full story right now and tell her to print Philippa's transfer reference under both your names before morning. [kept_bank_memo]
+    Tessa smiles fierce and wide, shaking your cold hand between both gloved palms.
+    tessa: First honest woman I met inside these Roman walls all year. Meet me beside the upper rail in five minutes.
+    -> parapet_settlement
+* Tell Tessa to hold off publishing the mason's name until you corner Philippa alone above the steaming pool and demand she repay the yard out of her own pocket. [protected_mason]
+    Tessa tilts her head, weighing the softer angle before tapping her notebook shut with quiet respect.
+    tessa: Fair bargain. I stay two paces behind the carved urn with my pen uncapped. Make her blink first.
+    -> parapet_settlement
+* Pull your dry wool dress off the brass hook without signing onto any headline feud, slip your boots on, and prepare to walk past the sherry parlor on your own terms. [dressed_quietly]
+    Warm dry wool settles down around your ribs and calves. You fasten the top button, tucking your wet linen shift inside the oak hamper like leaving an old dare behind.
+    -> parapet_settlement
