@@ -1,0 +1,66 @@
+== 2 | The Big Red One | gym-forecourt-engine
+
+:: engine_arrives
+At half past three there is a noise from the end of Mill Road like a whale clearing its throat, and the queue parts.
+It is a fire engine. A real one, red, twelve metres long, with ladders on the top and chrome on the front, and it is filthy. It is covered in mud from its wheels to its windows, as if it has been driven through a field on purpose, and it rolls onto the forecourt with its lights going round and its siren giving one short whoop, and stops.
+The driver's door opens. A big man in a white shirt with gold on the shoulders climbs down, looks at the forecourt, looks at the fire engine, looks at you.
+bram: Captain Kowalczyk. Station Four. Somebody rang and said there was a car wash.
+bram: I don't let anybody wash this engine. I've washed it myself every Sunday for eleven years.
+He looks at the mud on it.
+bram: But somebody drove it through a field this morning. I don't know who.
+Behind him, three firefighters are climbing down from the cab, grinning. Madeleine has the megaphone up to her mouth and is not saying anything, which is how you know it was her.
+maddie: Fire engine! Fire engine dare! Wash the whole thing, top to bottom, and the captain has to watch!
+? Twelve metres of muddy fire engine. A crowd that has stopped pretending to queue.
+* "Captain, hand me a ladder." [asked_ladder]
+    He looks at you for a long moment. Then he nods to one of his crew, who brings you a short ladder from the side of the engine, and you climb it with a bucket in one hand and the sponge in your teeth.
+* Climb up onto the engine itself, by the steps on the side, and start on the roof. [climbed_engine]
+    The steps are steep and slippery. You climb them in wet trainers with the whole of Mill Road watching your back, and when you stand up on the roof of the fire engine in your yellow swimsuit, the road cheers so loudly that a bus stops.
+* Ask the captain to help you. "It's your engine. Show me how you do it." [asked_bram]
+    He hesitates. Then he takes off his white shirt with the gold on the shoulders, folds it, puts it on the cab seat, and stands there in his vest with a sponge.
+    bram: Top down. Always top down. And never with the sun on it.
+    The sun is on it. He sighs.
+-> washing_engine
+
+:: washing_engine
+You wash the fire engine for forty minutes, and nobody on Mill Road goes home.
+It is like washing a building. The mud comes off in sheets. The water runs down the sides in brown rivers and across the forecourt and into the road, and the buses drive through it slowly so that the passengers can look.
+{if asked_bram}
+The captain works beside you, top down, in silence, and every time you get something wrong he takes the sponge off you and shows you, and gives it back, and you get it wrong again on purpose so that he has to show you again.
+{elif climbed_engine}
+You do the whole roof on your knees, sliding about on the wet red paint in your swimsuit, with your bucket chained to a ladder so it doesn't slide off, and every time you slide, the road gasps.
+{else}
+You do the sides from the ladder, moving it along metre by metre, and every time you reach up to do the top, the road watches you reach.
+{/if}
+Then the firefighters bring out the big hose.
+It is not a garden hose. It is a fire hose, flat and canvas and as thick as your arm, and the captain says you can't use it, and Madeleine says it's in the jar, and she pulls out a piece of paper and holds it up, and it is in her own handwriting.
+maddie: Rinse the engine with the fire hose. Captain holds it with you.
+? The captain is holding the brass nozzle. He is waiting to see what you'll do.
+* Hold it with him, and rinse the engine properly. [rinsed]
+    It takes both of you. The water comes out of the nozzle like a train, and the hose bucks in your arms, and the captain stands behind you with his arms round yours to hold it steady, and the two of you rinse the fire engine from front to back in a great white roar of water while Mill Road screams.
+    The mud is gone. The engine shines like a sweet.
+* Rinse the engine, and then turn it on the crowd. [sprayed_crowd]
+    You point it at the engine first, and then, before the captain can stop you, at the pavement, and the whole queue disappears in a cloud of spray, screaming with delight.
+    bram: That's a disciplinary offence. Do it again.
+* Point it straight up and let it come down on you like rain. [rain]
+    The water goes up thirty metres into the blue sky and comes down on the forecourt like a summer storm, and you stand in the middle of it with your arms out and your face up, and the captain, behind you, holds the hose and laughs for the first time.
+The engine is clean. The captain walks round it twice, slowly, and touches the chrome with one finger.
+bram: It's never been this clean. Not once in eleven years.
+-> celeste
+
+:: celeste
+At half past four the woman in the pink tracksuit crosses Mill Road, dodging the buses, and walks onto your forecourt.
+Up close she is older than she looked, with gold earrings and the brown arms of somebody who has worked outside her whole life. She has an envelope in one hand.
+celeste: Celeste Ambrose. I own the car wash. I've had four cars all afternoon. You've had ninety.
+The boxers go quiet. Madeleine lowers the megaphone. You wait for the shouting.
+celeste: I'm selling up. I've been trying to sell for two years. The buyer is sitting in a white van at the end of the road right now with a pair of binoculars, and he's been watching you since two o'clock.
+celeste: He rang me. He says he'll buy the business today, at the full price, if he can have you as well.
+celeste: I told him you don't come with the business. He said, ask her what she wants.
+? She holds out the envelope. The whole forecourt is listening.
+* "Tell him I'll do one Saturday a month for him. In this. For charity." [deal]
+    Celeste grins and goes back across the road to tell the van.
+* "Tell him I'm not for sale. But my dares are." [dares_for_sale]
+    You hold up the sweet jar. Celeste laughs so hard she has to sit on the step of the fire engine.
+* "Tell him to come over and get his own van washed first. By me." [van]
+    Celeste waves at the end of the road. A white van comes down Mill Road very slowly, indicates, and pulls onto your forecourt, and a small bald man in a suit gets out looking terrified.
+    You wash his van with him standing in front of it. You wash it lying on the bonnet. He pays fifty pounds and buys the business before you have finished the wheels.
+-> late_afternoon

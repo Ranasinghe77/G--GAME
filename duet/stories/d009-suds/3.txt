@@ -1,0 +1,83 @@
+== 3 | Six O'Clock | gym-forecourt-sunset
+
+:: late_afternoon
+By half past five the sun is low and the forecourt is gold, and the queue still goes back to the bus stop, and you have washed one hundred and four cars, one fire engine and a van.
+You are soaked through, sunburnt on the shoulders, with soap in your hair and a blister on your foot. Your yellow swimsuit has been wet and dried and wet again so many times that it has stopped being a colour and become a feeling.
+Madeleine shakes the cash box. It is too heavy to shake.
+maddie: One thousand six hundred. We need four hundred more by six.
+maddie: There's one dare left in the jar.
+She holds the jar upside down. A single folded paper falls out. She reads it, and goes pink, and reads it again.
+maddie: I didn't write this one. Somebody else put it in.
+maddie: It says: last car of the day. The washer rides on the roof through the drive-through at Ambrose Auto Wash. Brushes and all.
+Across the road, Celeste is standing at the entrance to her car wash, beside the big spinning brushes, waving.
+? The last car is a black convertible with its roof up. Its driver is the captain, who has borrowed it from one of his crew, and he is holding the door open.
+* Climb onto the roof of the convertible and ride it through the brushes. -> brushes
+* Ride the fire engine through Mill Road instead, and finish the day in style. -> engine_ride
+* Take the cash box across the road to Celeste and ask about her buyer. -> rival_end
+
+:: brushes
+You climb onto the roof of the black car. The captain gets into the driving seat and drives it, at walking pace, across four lanes of Mill Road, while every bus and car on the road stops to let you through.
+The whole queue follows you across the road on foot. So do the boxers. So do the firefighters.
+Celeste opens the entrance to her car wash with a key on a ribbon, like a woman opening a new bridge.
+celeste: Hold on tight, love. And close your mouth.
+? The brushes start to spin. They are as tall as you are and they are blue and they are coming.
+* Lie flat on the roof, hold on to the edges and let them do their worst. [flat]
+    The brushes hit you like being hugged by a hundred dogs. You are washed, from your trainers to your soapy hair, by a machine built for cars, while the whole road watches through the glass sides of the car wash, screaming.
+* Sit up in the middle of the roof with your arms in the air, like a ride at a funfair. [sat_up]
+    You sit up and scream, and the brushes go round you on all sides, and through the glass you can see two hundred faces with their mouths open.
+* Stand up, holding the aerial, and surf it. [surfed]
+    You stand on the roof of a moving car in a car wash in a yellow swimsuit, holding on to the aerial, and somehow you stay up. Somebody outside is filming. It is going to be seen a lot.
+At the other end, the hot air blowers come on, and you come out of Ambrose Auto Wash dry for the first time all day, with your hair standing up in every direction, into a wall of applause.
+-> takings_end
+
+:: takings_end
+The last four hundred pounds comes from the crowd outside the car wash, one note at a time, into the sweet jar.
+Madeleine counts it on the bonnet of the black convertible while two hundred people watch. When she gets to two thousand, she screams. When she gets to two thousand three hundred and ten, she has to sit down.
+{if deal}
+Celeste's buyer comes over from his van and puts in another hundred, and shakes your hand, and asks when your first Saturday is.
+{elif van}
+The little bald man who bought the business in the middle of your wash puts in another hundred and says he has never been so frightened in his life, and he means it as a compliment.
+{/if}
+{if rinsed or rain}
+The captain gives you his white shirt with the gold on the shoulders, because you are cold now that the sun is going, and you wear it over the yellow swimsuit to the hospital the next week to hand over the money. You don't give it back.
+{else}
+The captain gives you a ride home on the engine. He lets you work the siren once. Only once.
+{/if}
+On Monday there is a picture of you in the local paper on the roof of the fire engine, mid-scrub, with soap in your hair and two thousand three hundred and ten pounds written over the top in red.
+You never do Madeleine's spin class. She asks you to come back next June instead.
+!end takings
+
+:: engine_ride
+The captain looks at you. He looks at the fire engine, shining in the evening sun.
+bram: It's against every rule I have. Get up front.
+You don't get up front. You get up on top, on the roof between the ladders, in your swimsuit, and you hold on to the ladder rail, and the captain drives the fire engine off the forecourt and out onto Mill Road with its lights going round.
+{if climbed_engine}
+You know the roof already. You washed every inch of it on your knees.
+{/if}
+? The whole of Mill Road is waiting for you to go past.
+* Wave at every bus, every car, every window. [waved_road]
+    You wave at everybody. The buses flash their lights. The cars honk. The windows above the shops open and people lean out and wave back, and somebody throws a bunch of flowers that you catch.
+* Ask him to put the siren on. [siren]
+    He puts the siren on. Every dog on Mill Road starts howling. Every person on Mill Road stops to look at the fire engine, and the woman on top of it, in yellow, with her arms in the air.
+* Hold the bucket upside down over your head like a helmet. [bucket_helmet]
+    It is a ridiculous thing to do. It is the photo that the whole town shares.
+He drives you the whole length of Mill Road and back, at fifteen miles an hour, with the lights going round. At the fire station at the end, the whole of Station Four is standing outside to see, and they give you a round of applause and a crew T-shirt with your name already printed on the back.
+bram: It dried perfectly. The wind does it. I never thought of that.
+Madeleine counts the takings on the forecourt without you. Two thousand and forty pounds. She says it would have been more if you hadn't run off with the fire brigade, and you tell her it would have been less if you hadn't.
+!end engine
+
+:: rival_end
+You walk across Mill Road with the cash box under your arm, still in your swimsuit, and the buses stop for you without being asked.
+Celeste is waiting at the door of her car wash. The little bald man is there too, the buyer, standing beside her with his binoculars round his neck.
+celeste: Well. Have you thought about what you want?
+? The buyer is looking at you as if you were a bank.
+* "Buy her business. Then let me run the charity wash in it every Saturday, on your forecourt and ours." [two_washes]
+    He says yes before you have finished. Celeste kisses you on both cheeks.
+* "Give Celeste the full price. Then give the gym the same again." [doubled_price]
+    He goes pale. He looks at the queue, which is still there, all the way down the road. He says yes.
+* "Buy the gym's forecourt too. And give it back to us for one pound a year." [forecourt]
+    Madeleine, behind you, makes a noise like a kettle.
+Celeste sells her car wash that night. The buyer turns it into a café with a car wash out the back, and paints a big yellow swimsuit on the sign, which you object to in writing and secretly love.
+Every Saturday afternoon in summer, the charity wash is on both sides of Mill Road, and the dares are in a sweet jar on a table in the middle, and the queue goes past the bus stop. The hospital roof is mended in August.
+celeste: Thirty years I washed cars on this road in a tracksuit. You did it in an afternoon in yellow.
+!end rival
