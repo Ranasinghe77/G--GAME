@@ -1,0 +1,76 @@
+== 3 | Ten O'Clock | hotel-bar-glass
+
+:: rule_seven
+{if read_rules}
+It's rule seven. You find it together, at the bottom of the board, in gold letters that you can only read when Hollis holds his phone at an angle.
+{else}
+Hollis finds it himself, in the end, at the bottom of the old board by the stairs, in gold letters so faded that you have to hold a phone at an angle to read them.
+{/if}
+RULE SEVEN. THE HOTEL SHALL PROVIDE A SWIMMER FOR THE AQUARIUM BAR ON EVERY SATURDAY NIGHT IN THE SEASON, AT THE DISCRETION OF THE MANAGEMENT, AS IS THE CUSTOM.
+hollis: Nineteen sixty-eight. It was never taken off the board. It's still the custom. It's legal. It's practically compulsory.
+He goes down to the bar to tell the guest who complained. Through the water you watch him do it, and you watch the man's face, and you watch him put on his coat and leave, and the bar applaud him out.
+-> breath
+
+:: last_card
+You hang on the edge of the pool with your chin on your folded arms and the night air on your wet back, and look down through the blue at the gold lights of the bar, which is so full now that people are standing three deep behind the tables, and you think that you could stay in this water all night.
+romy: Ten minutes left. One more card.
+She holds it up. The handwriting is old and shaky, in fountain pen.
+romy: It's from August. The pianist. It says: Would the swimmer be so kind as to come down for the last song.
+romy: He's played in that bar for fifty years. He's retiring tonight. I didn't know.
+? The old man at the piano is looking up through the water at the surface, waiting.
+* Dive down and swim to the window by the piano, for his last song. -> pianist_end
+* Finish the hour at the window, the way you started, for everybody. -> window_end
+* Ask Romy if there's another way down to the bar. -> steps_end
+
+:: window_end
+You swim down for the last time and put your hand flat on the glass, the way you did at nine o'clock.
+This time a hundred and twenty people put their hands against it on the other side, all at once, all along the window, the whole bar, and the glass is covered in hands.
+{if pressed}
+You lie against it the way you did before, along the whole length of the window, and they keep their hands where they are, and for a long, silent moment you can see every one of them, and every one of them can see you.
+{elif dream_dance}
+You dance for them one last time, slowly, in front of all those hands.
+{/if}
+? Your breath is running out.
+* Stay down until the last possible second, then shoot up to the surface. [stayed_down]
+    You stay until your chest is burning, and then you push off the bottom and go up through the blue like a cork, and the last thing you see through the glass is a hundred and twenty people on their feet.
+* Blow one last kiss to the whole window, all along it, and go. [last_kiss]
+    You swim the length of the window blowing kisses, one at each table, and a stream of bubbles goes up along the glass behind you like a string of pearls.
+* Write THANK YOU on the glass with your finger, backwards, so they can read it. [thank_you]
+    The glass has fogged a little on your side from your breath. You write it backwards, letter by letter, running out of air, and the bar reads it out loud as you write.
+At ten o'clock, when you climb out, Hollis is waiting at the side of the pool with a towel that says GRAND MARINE in gold, and a glass of champagne, and a contract.
+hollis: Every Saturday. July and August. Rule seven. The custom.
+The bar takes four times as much as it did the Saturday before. By the end of the summer, there is a queue for the Aquarium Bar every weekend that goes down the sea front past the pier.
+!end window
+
+:: pianist_end
+You swim down to the end of the window where the piano stands, and stop in front of it, and hang there in the blue.
+August is very old and very thin, in a white dinner jacket, with long fingers. He looks up at you through the glass for a long moment. Then he begins to play.
+It is an old song, the kind that was old when he was young. Slow and sad and sweet.
+? He is playing it for you, and for somebody else.
+* Dance to it, slowly, close to the glass. [danced_for_him]
+    You dance, slowly, close to the glass, in the cream swimsuit with the gold belt, and through the water you can see him watching you as he plays, and he is crying, and he doesn't stop playing.
+* Press your hand to the glass over the piano, and keep it there for the whole song, coming up only to breathe. [held_glass]
+    You go up for air, and down again, and up, and down, and every time you come down you put your hand back on the glass in the same place, over the piano, and he looks up at it between the phrases, and keeps playing.
+* Sit on the bottom of the pool in front of the piano, cross-legged, as if you were sitting at his feet. [sat_bottom]
+    You let your air out and sink and sit on the tiles, cross-legged, right in front of the piano, as if you were sitting on a rug at somebody's feet listening to a story, and you stay as long as your breath lets you.
+When the song ends, the whole bar is silent.
+Romy finds out afterwards, from the hotel's old staff book. Fifty years ago a woman swam in the Aquarium Bar every Saturday night for one summer, in a cream swimsuit with a gold belt that she bought in the hotel shop, and the young pianist was in love with her, and she went away at the end of the summer and never came back.
+romy: She was my grandmother. He was in love with my grandmother.
+August comes up to the pool afterwards, slowly, on Romy's arm, for the first time in fifty years. He doesn't say anything. He kisses your wet hand and goes home.
+!end pianist
+
+:: steps_end
+romy: There is. Nobody uses it.
+At the very bottom of the deep end, in the corner, there is a little brass grille. Behind the grille, a short tunnel. At the end of the tunnel, a set of steps going up into a little round pool, no bigger than a bath, set into the floor of the bar itself, behind the piano, with a brass rail round it.
+It was built in nineteen sixty-eight, Romy says, so that the swimmer could come up into the bar at the end of the night. It hasn't been used since.
+? The grille is in the corner of the deep end. On the other side of it, the bar.
+* Swim through the tunnel and come up in the middle of the bar, out of the little pool, like a mermaid on a rock. [came_up]
+    You open the grille and swim through the short dark tunnel and come up, gasping, into gold light and the smell of cocktails, out of a little round pool in the floor behind the piano, in the middle of a hundred and twenty people.
+    They scream. Then they cheer. You climb out up the brass steps, dripping, in the cream swimsuit, onto the carpet of the Aquarium Bar.
+* Swim through it, come up in the little pool, and just sit on the edge of it, dripping, as if you'd always been there. [sat_edge]
+    You come up through the floor of the bar and sit on the brass rail of the little pool with your feet in the water and your hair dripping down your back, and look round at a hundred and twenty astonished people, and ask Romy for a drink.
+* Come up halfway, put your arms on the rim, and order a cocktail from the pool. [ordered]
+    You come up and fold your arms on the brass rim of the pool, with only your head and shoulders out of the water, and the bar crowds round, and you order the most complicated cocktail on the menu, and Romy makes it.
+The bar has never seen anything like it. Neither has Hollis, who comes down the stairs at a run.
+You stay in the bar for the rest of the night, wrapped in a towel, wet, in a swimsuit from nineteen seventy-five, being bought drinks by strangers, and August plays every song you ask for.
+!end steps
