@@ -1,0 +1,152 @@
+== 3 | Return Car | funicular-station
+
+:: funicular_return
+Five o'clock sunlight pours orange through the cracked timber slats of the **Ascensor Artillería** cabin as the wooden doors slide shut with a hollow clack.
+
+You are right back inside the exact creaking cage where the afternoon began — except now the bay blazes copper below the slanted floor planks, your yellow wrap hem carries tile dust and salt wind from the hills, and only four people share the cramped bench seat rocking upward along the steel cable.
+
+Ramón stands forward behind the brass brake handle, leaning comfortably against the front window frame while the timber car groans upward one foot per heartbeat. Beside the opposite slatted bench sits Paloma Salazar, tapping her silver camera lens against her knee while dangling the antique brass stopwatch across her wrist. Ignacio grips the overhead leather strap beside you, pale beneath his coastal tan.
+
+{if fork_steps}
+You still feel the sting of ten tourists watching you drop onto your knee after tripping on the painted piano step.
+{elif fork_pier}
+Your bruised shin throbs beneath the damp yellow hem where the fish-crate slat snapped under your boot.
+{else}
+The tiny grease print hidden along the edge of your route ticket presses warm against your fingers, proof nobody else inside this cabin expects yet.
+{/if}
+
+Paloma clicks the wooden bezel loud and lifts the glowing brass face up between your bench and Ignacio's knees.
+
+paloma: Five minutes and twelve seconds past the cutoff, {name}. You tripped down the stairs, you wasted daylight arguing, and I have three crisp frames ready for Sunday's column. Pay the forfeit right now: stand against the front harbor window until we clear the top landing, tell Ignacio aloud his tour is an amateur joke, and hand over your route ticket.
+
+The timber cable groans upward halfway along the cliff wall. Down below, passing harbor ferry whistles drift across the warm dusk air. There is no door to jump through at eighty feet above the tin roofs.
+
+Ignacio opens his mouth to step between you and the editor's camera.
+
+"Stop," you say calmly, shaking your head once toward his canvas bag. "You already staked your permit behind my back, Ignacio. Stay on the bench and let me finish this."
+
+Ignacio shrinks back half an inch against the slatted wall, ashamed and quiet.
+
+Now four pairs of eyes — three inside the moving box, one wide harbor bay twinkling beyond the slanted wood — wait to see whether you surrender the ride or turn the screw back onto Paloma's own wrist.
+
+? Two hundred feet left until the top wooden platform locks shut. What do you do inside the creaking cabin?
+* Demand Paloma hand over her stopwatch to Ramón right now so he pulls the bent wire clip out of the brass hinge in front of everybody. [expose_clip] {if caught_timer or noticed_timer_top or grabbed_timer_mural or called_timer_pier or marked_ticket_ramon} -> end_bay_turn
+* Pay the lost timer in full with zero excuses, stand steady against the harbor pane while her shutter clicks, and let her keep the empty brag. [accept_forfeit] -> end_forfeit_post
+* Toss the dusty paper ticket onto the slatted bench, tell both rivals you ran for yourself alone, and walk off the top landing first. [leave_top] -> end_hill_exit
+* Turn away from Paloma's lens toward Ignacio beside the leather strap and dare him to stay aboard for one quiet round trip back down after the bell. [pick_ignacio_car] -> end_cable_kiss
+
+:: end_bay_turn
+You step across the slanted floorboards before Paloma pulls her wrist backward, steady as a deckhand riding harbor swell.
+
+"Before I stand against one windowpane, Ramón, inspect the left hinge screw on that brass stopwatch. Tell the editor what else hides beneath her sun hat besides a camera."
+
+Paloma whips her arm tight behind her dark wool cardigan, flushed deep beneath her tinted glasses.
+
+paloma: Do not listen to a bruised runner clutching excuses, Ramón. Keep hauling the cable.
+
+Ramón taps the brass lever back one notch until the entire wooden cabin pauses halfway above the painted rooftops. Sunlight flashes gold off the harbor cranes. The silence inside the suspended car swells thick enough to cut with a bread knife.
+
+ramon: Funny thing about forty years on this track. My lever does not move upward while somebody hides a bent wire clip inside a borrowed race timer. Hand it across, Miss Salazar, before I ask the harbor board why you bought the café terrace lease above my roof.
+
+Paloma stares from Ramón's grease-stained cap toward Ignacio's stunned stare, then back at your outstretched palm. With zero exits eighty feet up a cliff wall, she drops the brass stopwatch into Ramón's waiting hand.
+
+Ramón clicks his thumbnail under the side bevel. A tiny curved sliver of shiny steel wire falls onto the slatted oak floor with a bright *ting*.
+
+Ignacio lets out a long breathless whistle, suddenly realizing how close he came to losing his entire hillside route to a rigged hinge.
+
+ignacio: Fifteen seconds every lap. And you owned the roof lease the whole afternoon.
+
+? The suspended cable car rocks gently above glittering tin roofs while Paloma shrinks tight against the wooden bench. What is your parting dare?
+* Hold Paloma's camera lens steady toward herself and snap one bright frame while she stares speechless at the wire clip on the boards. [shoot_paloma]
+    The rangefinder shutter clicks loud in the quiet timber box.
+    "Good lighting for Sunday's column. Caption it *Editor Fixes Her Own Clock*."
+* Make her write one binding line across the back of your dusty route ticket promising zero rent hike on Ramón's winch terrace before the car moves again. [sign_terrace]
+    She scribbles furiously with her gold pen against her knee, furious and beaten, handing the damp cardboard back without lifting her chin.
+* Toss the wire clip cleanly straight out through the timber louver slot into the evening bay wind and tell Ramón to pull us home. [toss_clip]
+    "Keep your own watch honest next season, Paloma. Next time I race downhill, you run the painted stairs beside me."
+
+Ramón grins wide and eases the lever forward. When the doors slide open onto the sunset platform, yellow harbor lamps glow bright below your shoes, and every ounce of the hill belongs completely to you.
+
+!end bay_turn
+
+:: end_forfeit_post
+You refuse to turn the last three minutes of sunset into a screaming match between two stubborn business rivals.
+
+"I lost your clock on the hill. I slipped, I bruised my shin, and I am not begging anyone for fifteen extra seconds back."
+
+You step neatly past Ignacio's outstretched hand and stand with your back toward the timber benches, letting the glowing orange pane frame your yellow wrap skirt while cool breeze ripples loose strands over your shoulders. Below the rattling floor grating, red tile roofs drop past painted balconies into bright cobalt water streaked with ferry wakes.
+
+Paloma blinks once, caught off balance by how little fight you give her camera. Slowly, she raises her silver rangefinder up to her eye and fires two quiet frames against the bright bay glass. The click sounds small inside the creaking wood.
+
+No crowd cheers. No magic hinge rescues your record. You stand there steady for thirty full seconds as the wooden car groans closer to the timber landing, paying the lost bet down to the last syllable without shrinking an inch. A tourist couple peering through the top landing gate stops talking when they spot you upright behind the salt-crusted glass, watching silently until the iron brake bites.
+
+When the slatted doors roll open onto the top deck, Paloma lowers her camera strap down around her shoulder and looks unexpectedly quiet. She taps the lens hood once against her knuckles before looking back up past Ignacio's canvas bag.
+
+paloma: Most people start yelling about luck before frame two clicks. You just stood there and looked right back at the glass. That ruins half the fun of trying to make somebody squirm.
+
+ignacio: {name}, listen. I will take care of the deposit myself. You owe nobody a second climb tonight. Keep your shin off those steps until it stops aching.
+
+? Sunset cools across the top railing overlooking the twinkling blue bay. How do you take the loss?
+* Smile dryly at Paloma and say she owes you one printed copy of the winning shot signed across the border. [signed_shot]
+    Her tight mouth breaks into one honest, surprised grin before she nods once. She pulls a small folded business card out of her linen pocket and taps it gently against your dusty ticket stub.
+    paloma: Fair price for a runner who stays upright at the end. Send your address Monday and I mail the glossy print first thing.
+* Leave the dusty yellow route ticket tucked carefully under Ramón's brass bell rope and walk down toward the city bus line. [left_bell]
+    You carry a bruised shin and a lost stopwatch down the hillside street, feeling oddly light beneath the cooling harbor sky. Behind you, salt air sweeps across the timber deck where three stubborn people still argue over the shadow of an old cable car.
+* Thank Ignacio gently for bringing you out into the sun even if he kept his own panic hidden too long. [forgave_ignacio]
+    He hangs his head briefly, humble and grateful, promising never to hide the real stakes behind a joke again. You tap his canvas strap once before heading down toward the blinking harbor lights.
+
+The evening air tastes of salt and woodsmoke as streetlights flicker bright across the steep hills. Losing the clock stung worse than the painted tiles, yet nobody inside that station saw you break.
+
+!end forfeit_post
+
+:: end_hill_exit
+You glance down once at the crumpled yellow ticket resting between your fingertips, then drop it softly across the wooden bench seat between Paloma's shiny loafers and Ignacio's canvas bag.
+
+"Keep your column, Paloma. Keep your permit escrow, Ignacio. I ran downhill because I wanted to see what this harbor looks like at five o'clock in the wind — not so two grown adults could trade me across a table."
+
+Ignacio's brow drops guiltily toward his boots. Paloma opens her mouth to snap back one sharp parting remark, pauses when Ramón chuckles knowingly behind his brass lever, and clicks her camera cap firmly back over the glass lens.
+
+The wooden doors groan wide open onto the warm sunset terrace.
+
+You walk off the slatted platform first without asking permission to keep the route ribbon tied around your wrist. Slipping the woven blue cord loose, you hang it gently on the rusty iron rail fluttering in the harbor gust.
+
+? The steep pastel lanes drop bright and empty beneath glowing amber string lights. What is your last look back?
+* Wave two playful fingers toward Ramón leaning out his ticket cage window and promise to buy him coffee next week off the clock. [wave_ramon]
+    Ramón tips his greasy cap high against the twilight sky, laughing warm across the empty benches.
+* Pause five seconds at the top stone stair looking straight across the painted roofs so neither rival forgets who actually stopped caring first. [top_pause]
+    Below your chin, ships flash green and red mast lamps across dark water while wind cools your arms cleanly.
+* Disappear smoothly around the corner bakery wall before the cabin finishes unloading, letting the sunset breeze swallow your yellow skirt whole. [vanish_alley]
+    Behind you, two muffled voices flare immediately into an argument over the terrace lease — already somebody else's noise.
+
+You breathe salt air deep down past your ribs, laughing quietly to yourself down the painted steps. Some bets feel best left swinging empty on a rusted iron rail.
+
+!end hill_exit
+
+:: end_cable_kiss
+When the slatted wooden doors slide open at the top landing, Paloma storms straight off past the turnstile muttering fiercely into her cell phone about her Sunday layout deadline. Ramón tips his oil cap quietly, winks once toward the timber seat, and steps outside onto the concrete pad to oil the outside wheel pin — pulling the wooden car gate halfway shut behind his shoulder for five private minutes.
+
+Only you and Ignacio remain inside the warm timber cabin suspended at the cliff edge while navy twilight drops over the sparkling harbor cranes.
+
+He lets go of the overhead leather strap, sighs heavily against the wall plank, and finally looks straight up from his dusty boots.
+
+ignacio: I am sorry for hiding my deposit bet behind a teasing dare, {name}. When you slipped on that painted landing, I felt lower than harbor mud for letting you take that laugh for me.
+
+You lean lightly against the opposite wooden sill where the bay wind blows cool against your damp skirt hem.
+
+"You owe me a real dinner at the bottom of the hill — not a press stunt, not a stopwatch, not another rival leaning through the rail."
+
+He crosses the three narrow wooden planks in two careful steps, pausing inches short of your waist bow while warm amber harbor bulbs blink awake down the curving hillside streets.
+
+ignacio: Deal. Except before Ramón hits the bell for the last run down, stop standing two feet back like you are still guarding that route ticket.
+
+? The timber cabin creaks gently in the sea breeze with nobody peering past the glass. How do you close the afternoon?
+* Take his canvas bag off his shoulder, drop it onto the bench, and pull him closer by the rolled cuff of his linen shirt. [pull_ignacio]
+    He laughs softly under his breath, steadying one warm palm carefully against your waist beside the yellow wrap bow.
+* Tease him aloud that he loses twenty seconds off the next kiss if he blinks once before sunset vanishes behind the ridge. [dare_ignacio_kiss]
+    His crooked grin returns completely genuine, dropping the last trace of tour-guide nerves between you.
+* Reach behind his shoulder to pull the wooden gate shutter fully closed so only amber crack light washes across both your faces. [shut_gate]
+    The faint click echoes sweet inside the cedar box while cool salt wind whistles harmless outside the timber roof.
+
+His mouth meets yours warm and slow above the glowing Valparaíso bay, smelling of lemon drops and sea air while far below the cliff, a last yellow ferry cuts silent through dark water and fades into twinkling dusk.
+
+!end cable_kiss
