@@ -16,12 +16,15 @@ The rules in [`GEMINI.md`](GEMINI.md) come first. In short: you may read the rep
 
 ## 2. The first time
 
+The branch `gemini-stories` already exists. Do not create another one. Make sure you are on it:
+
 ```bash
 git fetch origin
-git switch -c gemini-stories origin/main
+git switch gemini-stories
+git branch --show-current
 ```
 
-If the branch already exists: `git switch gemini-stories`.
+The last command must print `gemini-stories`. If it prints anything else, stop and tell the owner.
 
 ## 3. For every story
 
