@@ -1,0 +1,87 @@
+== 3 | The Finish | finish-arch
+
+:: ice_bath
+Obstacle ten is the ice bath.
+It is a big metal skip, the kind builders use, full to the brim with water and floating with ice cubes the size of bricks, on a little platform in a clearing, and there is a ladder up one side and a ladder down the other, and in between you have to go under. All the way under. A steward with a whistle checks.
+After the bog, it is almost a relief. Almost.
+There are spectators here too, a crowd of about fifty in the clearing with flasks, and a man with a camera on a pole for the live stream, and a sign nailed to a tree that says: SCREAM AS LOUD AS YOU LIKE. NOBODY CAN HEAR YOU. Which is a lie. Everybody can hear you.
+amara: Bonus dare. Nobody has to. Go under, come up, and sing the first line of the national anthem before you get out.
+? The ice is bobbing. The steward has his whistle in his mouth.
+* Climb up, go under, come up and sing it at the top of your voice. [sang]
+    You go under. The cold is like being hit by every car in the car park. You come up with ice in your hair and your mouth open, and what comes out is the first line of the anthem, at a pitch only dogs should hear, and fifty spectators in the clearing stand to attention with their flasks over their hearts.
+* Go under holding Amara's hand, and come up together, and sing it as a duet. [duet]
+    The two of you go under together, holding hands, two duchesses in an ice bath, and come up together, screaming the anthem in harmony that isn't harmony, and the steward blows his whistle in time.
+* Climb up and slide in backwards off the edge, like a seal off a rock. [seal]
+    You lie back on the rim of the skip and let go, and go in backwards in a ragged pink dress with your arms out, and the whole clearing gasps, and you come up spouting water like a whale, and you don't sing a note, and they applaud you anyway.
+You climb down the other ladder shaking so hard that your teeth are clicking. The satin is frozen stiff. Your fingers won't work. The live-stream man says the counter has passed thirty thousand.
+Obstacle eleven is a row of little bonfires to jump over, and after the ice bath they are the best thing you have ever seen. You jump every one, and on the last, the spectators all start chanting the name of the team.
+-> finish_field
+
+:: finish_field
+The last kilometre is a long downhill run across a field to the finish arch, a big inflatable thing with a clock on top, in front of the grandstand.
+You come out of the woods in what is left of your ballgown. You are barefoot. You are mud from the hair down. The satin, what there is of it, is stuck to you, and it is not doing much. The grandstand can see you coming from four hundred metres away.
+On the big screen, there you are again.
+dougie: And here they are! The Duchesses! Or what's left of them!
+Amara is beside you, in what's left of hers, holding your hand.
+amara: We're four hundred metres from the line. And Kasia's on her last lap. Look.
+Behind you, coming out of the woods at a sprint, a small figure in black. Kasia Wronska, on her second lap, ten minutes from the record, catching you.
+? The finish arch is ahead. The fastest woman in the race is behind.
+* Run for the line with everything you've got, and beat her to it. -> record_end
+* Stop, wait for the rest of the Duchesses, and cross together, arm in arm. -> welly_end
+* Stop, turn round, and hold out your hand to Kasia as she comes past. -> record_end
+
+:: record_end
+{if ran_with_kasia or made_her_smile}
+Kasia sees you. She knows you. She smiles again, a real one this time, all the way across her face.
+{/if}
+You run.
+Barefoot, down a muddy field, in rags, with the whole grandstand screaming, and behind you the fastest woman in the race, closing. You can hear her breathing. You can hear the crowd. You can hear Dougie on the tower shouting that he has never seen anything like it, that he has been doing this for twenty years, that a duchess is ahead of the leader.
+? Fifty metres from the line, she is level with you.
+* Grab her hand and cross the line together. [together]
+    You grab her hand. She lets you. You cross the line together, one in black, one in pink rags, both of you with your free arms in the air, and the clock on top of the arch says she has broken her own record by four seconds.
+* Keep going and beat her by a step. [beat_her]
+    You beat her by a step. Officially you haven't beaten her, because she is a lap ahead, and she has broken her own record anyway. But the grandstand doesn't care. On the big screen, a muddy duchess is crossing the line ahead of a four-times champion, and that is all that anybody will remember.
+* Let her go, and clap her past. [clapped]
+    You stop dead and clap. She goes past you, and across the line, and breaks the record, and then turns round under the arch and claps you in.
+Afterwards, at the finish, Kasia Wronska finds you in the crowd, wrapped in a foil blanket.
+kasia: Four years. Nobody's ever made me laugh on this course.
+kasia: Next year I'm running it in a ballgown. You'd better be there.
+She shakes your hand. It is the first time anybody has seen her laugh at a finish line, and the photo, the two of you laughing under the arch, goes up on the wall of the estate's tea room and stays there.
+!end record
+
+:: welly_end
+You stop. You turn round. You wait.
+The Duchesses come down the field one by one: Amara's sister in peach rags, her sister's girlfriend in lilac rags, and Amara, who has lost her whole skirt somewhere in the woods and is running in a white satin bodice and a pair of cycling shorts.
+You link arms. Four across. The grandstand gets to its feet.
+{if no_train}
+Behind you, the young steward with the beard comes running down the field with your train round his neck, and links on at the end.
+{/if}
+? Four duchesses, arm in arm, a hundred metres from the line.
+* Walk the last hundred metres slowly, like a royal procession, waving. [procession]
+    You walk it. Slowly. Waving. Barefoot in the mud, in rags, arm in arm, and the grandstand stands up and claps you all the way in as if you were coming down the aisle at a coronation. Kasia, behind you, goes past at a sprint and breaks the record, and nobody notices.
+* Run the last hundred metres, all four together, screaming. [screamed]
+    You run, four across, screaming, and you all fall over ten metres from the line and slide the rest of the way through the mud on your fronts, and cross the line in a pile.
+* Stop at the line and do one last curtsey before you cross it. [last_curtsey]
+    Four duchesses, covered in mud, in whatever is left of four ballgowns, curtsey together on the finish line in front of five hundred people. Then they step over it.
+The Golden Welly is an old rubber boot spray-painted gold, on a plinth made of a hay bale. Dougie climbs down from his tower to present it himself.
+dougie: Twenty years. Twenty years I've built that bog, and nobody in a ballgown has ever got through it. You got through it in less than a ballgown.
+The live stream raised four thousand pounds. Eleven thousand of the views, Amara says, were from your kiss on the camera.
+!end welly
+
+:: bog_end
+You get stuck in the middle.
+It is not on purpose, at first. The mud takes your legs to the tops of your thighs and holds on, like being hugged by the earth, and you can't go forward and you can't go back, and you stand there in the deepest part of the bog in a pink satin rag, laughing, while the rain comes down.
+Then you decide that you like it.
+? The spectators on both banks are watching to see what you'll do.
+* Wave them in. "The water's lovely." [waved_in]
+    They come in. Not all of them. A dozen of them, then two dozen, people in waterproofs who walked a mile to watch, wading into the bog to stand beside you, until the middle of the bog is full of laughing strangers stuck up to their thighs.
+* Hold court, like a duchess on a throne, and make the passing runners bow. [held_court]
+    You stand in the mud and every runner who comes through the bog has to bow to you to pass, and they do, every one of them, two hundred runners in a row, and the banks cheer every bow.
+* Lie back in it, arms out, and float. [floated]
+    You lie back in the black mud. It holds you up. You float in a peat bog in the rain in a ballgown, looking up at the trees, and the banks go quiet, and somebody says: Oh, that's beautiful, actually.
+Dougie comes down from his tower in the end, in waders, with a rope.
+dougie: Nobody's ever stayed in it before. People get through it, or they don't. Nobody's ever just stayed.
+dougie: You're welcome back any year you like. I'll keep a spot for you. Right in the middle.
+They pull you out with a tractor. You come out of the bog with a sound like a cork from a bottle, in a sports bra, running shorts and a coat of black peat from head to toe, and the banks give you the biggest cheer of the day.
+You never cross the finish line. The Bog Run names the middle of the bog after you.
+!end bog
