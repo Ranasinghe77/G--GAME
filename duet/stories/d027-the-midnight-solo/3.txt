@@ -1,0 +1,91 @@
+== 3 | The Clock | spotlight-ice
+
+:: clearing
+At five to midnight, they clear the ice.
+The DJ calls everybody off. Five thousand people crowd the rail, ten deep, and the balconies of the town hall are full, and people are sitting on the shoulders of other people, and on the roofs of the market stalls, and somebody has climbed a lamp post.
+The fairy lights over the rink go out. A single spotlight comes on, high up on the town hall, and makes a white circle in the middle of the empty black ice.
+It is so quiet now that you can hear the generator behind the hut, and a dog barking three streets away, and the hiss of the spotlight.
+The DJ reads your name from a card. Your real name. The crowd cheers, because they know you now: you're the woman in the silver dress who flew off the end of the chain.
+Anatoly opens the gate for you.
+anatoly: The clock strikes twelve times. Then the fireworks. You have the ice for as long as the clock is striking, and as long as you want after it.
+anatoly: The ice doesn't remember.
+On the far side of the rink, Sofia Brandt is standing at the rail in her white dress, with her arms folded, watching.
+? The spotlight is waiting. The clock's first stroke is a minute away.
+* Skate out into the light alone. -> solo
+* Skate to the rail where Sofia is standing, and hold out your hand. -> duet_end
+* Skate out, and at the first stroke, open the gate and call everybody on. -> crowd_end
+
+:: solo
+You skate out into the light.
+It is warm, the spotlight, after the cold of the dark ice, and it is so bright that you can't see a single face beyond the rail, only the dark, breathing, and you are glad.
+The silver dress catches it and throws it back at five thousand people in a thousand pieces. You glide to the middle of the circle and stop, with your arms down, and your head down, and wait.
+The clock strikes one.
+? You have twelve strokes. Your body remembers everything. So does your fear.
+* Start slow. Big edges, deep curves, the way you warmed up, years ago, before every competition. [slow_start]
+    You start slow. Long curves on one foot, leaning in, the skirt lifting, the spotlight following, and with each curve the crowd gets quieter, until by the fourth stroke there is no sound in the whole square but your blades.
+* Spin. Right away. A fast one, on the spot, arms in, until you blur. [spun]
+    You spin. In the middle of the spotlight, on one foot, faster and faster, arms pulling in, the silver dress flaring out, until you are a column of light, and five thousand people scream, and you come out of it on the fifth stroke and don't even wobble.
+* Skate straight at the far rail, at full speed, as if you were going to go through it. [charged]
+    You go at it full speed and turn at the last second and spray a wall of ice over the front row, and five thousand people gasp, and the front row cheers through the ice.
+-> triple
+
+:: triple
+On the ninth stroke, you know.
+You know where your body is going. You know what it wants. Three turns in the air. The jump you came down from wrong, three years ago, in front of a million people on television, and lay on the ice, and didn't get up for a long time.
+Your legs are going faster. You're turning backwards. The crowd doesn't know what's happening, but they can feel it, and the square goes silent.
+Anatoly, at the gate, takes off his hat.
+? The tenth stroke. You're going into it.
+* Go up. Three turns. Whatever happens. -> solo_end
+* Don't. Turn it into a spin instead, and finish on the twelfth stroke, standing, arms up. [didnt_jump] -> solo_end
+* Go up, and on the way, decide to do only two. [double] -> solo_end
+
+:: solo_end
+{if didnt_jump}
+You don't. At the last moment you turn the jump into a spin, and spin through the eleventh stroke and the twelfth, and come out of it with your arms up, standing, in the middle of the light, as the first firework goes up over the town hall.
+{elif double}
+You go up. Two turns. You land it. Clean. Not the triple. Not the jump that broke you. But clean, and standing, in front of five thousand people, and you know, landing it, that next time it will be three.
+{else}
+You go up.
+One. Two. Three.
+You come down on one foot. Clean. Standing. Arms out. The skirt settles. You glide.
+{/if}
+On the twelfth stroke, the first firework goes up over the town hall, and the square goes white with light, and five thousand people make a sound you will hear for the rest of your life.
+Juno is over the rail and on the ice in her boots before anyone can stop her, sliding, falling, getting up, falling again, and she reaches you and throws her arms round you in the middle of the spotlight, and the whole square sees her crying.
+juno: I owe everybody a round. I don't care. I don't care.
+Anatoly drives the ice machine out at one in the morning to clean the ice. He drives it round the spot where you landed, very carefully, and leaves it untouched.
+Sofia Brandt finds you at the hut. She doesn't say anything. She just hands you a card with a rink's name on it, and a time, next Tuesday, and on the back: Bring the dress.
+!end solo
+
+:: duet_end
+You skate across the black ice, out of the spotlight, to the far rail where Sofia Brandt is standing.
+You hold out your hand.
+She looks at it for a long time. Five thousand people are looking at the two of you, and nobody knows what's happening, and the clock is about to strike.
+sofia: I was on the podium. You were on a stretcher. I've thought about that every time I've stood on a podium since.
+She takes your hand and steps over the rail in her white dress, and the two of you skate back into the spotlight together.
+The clock strikes one.
+? You have twelve strokes, and a world medallist holding your hand.
+* Skate side by side, mirroring each other, the way pairs do. [mirrored]
+    You find each other's rhythm in four strokes. Side by side, the same edges, the same turns, arms out together, one in silver and one in white, and the crowd stops breathing.
+* Let her lead, and follow her exactly, the way you used to follow your coach. [followed]
+    She leads. You follow. Every turn she makes, you make a beat later, like an echo, and the spotlight follows both of you round the ice.
+* Spin together, holding hands, faster and faster, until you're one shape. [spun_together]
+    You hold both hands and lean back and spin, the two of you, faster and faster, until you are a blur of silver and white in the middle of the light.
+On the twelfth stroke, the fireworks go up, and the two of you stop in the middle of the ice with your arms round each other, and Sofia says, into your ear, so only you can hear: Come back.
+The photograph of the two of you, silver and white under the fireworks, is in every newspaper in the country on New Year's Day. Nobody knows who the woman in silver is. Juno tells everybody.
+!end duet
+
+:: crowd_end
+You skate out into the light. You glide to the middle. And on the first stroke of the clock, you turn round and skate back to the gate, and open it, and wave.
+Everybody. On. Now.
+The DJ looks at Anatoly. Anatoly looks at you. Then he takes off his hat and throws it in the air.
+? Five thousand people are looking at the open gate.
+* Grab Juno first, and pull her onto the ice. [grabbed_juno]
+    She comes on in her boots and falls over at once, and you pick her up, and she falls over again, and the crowd pours through the gate behind her.
+* Grab Anatoly, and make him skate with you. [grabbed_anatoly]
+    He hasn't skated in eleven years. He skates like a man who coached for twenty. The crowd cheers him all the way round.
+* Skate to the middle and hold out your arms to everybody, and let them come to you. [arms_out]
+    They come. Hundreds of them, through the gate, in boots and trainers and skates, sliding and falling and holding on to each other, until the whole rink is full of people round you in the spotlight.
+By the twelfth stroke there are a thousand people on the ice, holding hands, in a ring round the spotlight, with you in the middle in a silver dress, and when the fireworks go up over the town hall, a thousand people on the ice and four thousand at the rail count the last three seconds together.
+You skate until three in the morning. You teach Juno to stand up. You teach a man of seventy to go backwards. You do not do a single jump all night, and you don't need to.
+anatoly: That is the first midnight solo I have ever seen that everybody skated.
+!end crowd
