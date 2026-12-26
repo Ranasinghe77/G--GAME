@@ -1,0 +1,88 @@
+== 3 | The Finish | harbour-finish
+
+:: kestrel
+On the last lap, the Cormorant catches the Kestrel.
+Nobody believes it. The Kestrel is new and white and fast, and the Cormorant is a hundred years old, but the wind has gone round to where old boats like it, and the big red and white spinnaker you pulled up is full, and the gap closes, and closes, until the two yachts are side by side, a few metres apart, racing for the harbour.
+On the Kestrel, the grey-haired skipper looks across.
+morwenna: Tobias! You old devil! You've got a figurehead!
+She looks at you, at the front of the Cormorant, in your red swimsuit.
+morwenna: Thirty years ago, I sat on that bowsprit. I was your age. In a bathing suit. He made me ride it across the line, and the whole town saw, and I swore I'd beat him one day.
+morwenna: Today's the day, Tobias.
+Old Tobias, at the tiller, laughs out loud for the first time all day. He can't see her. He can hear her.
+? The finish is three hundred metres away. The two yachts are level.
+* Shout across to Morwenna that the Cormorant's figurehead is going to beat her. [taunted]
+    The crew of the Kestrel laughs. Morwenna laughs. Then she pulls her cap down and concentrates, and so does her crew, and so do you.
+* Blow Morwenna a kiss, for the bathing suit, thirty years ago. [kissed_morwenna]
+    She catches it. She actually reaches out and catches it, and puts it in her pocket, and grins at you.
+* Say nothing, and go out on the bowsprit. -> bowsprit
+-> bowsprit
+
+:: bowsprit
+You go out on the bowsprit.
+All the way out. To the very end, two metres out from the bow, over the water, where the spar narrows and there is nothing in front of you but the sea, and the harbour, and the wall.
+You sit astride it, with your knees gripping and one hand on the forestay, the wire that runs from the end of the bowsprit to the top of the mast. The bow wave is rushing a metre below your feet. Every swell lifts you up into the air and drops you down towards the water, and the spray comes up over you, cold, and the swimsuit is soaked, and the cap has gone, and you don't care.
+You are the most exposed person in the whole regatta. There is nothing between you and the town of Porthcarrow but a strip of red cloth and two metres of wet wood, and every swell lifts you higher in front of them like an offering.
+From here, you can see everything.
+The lighthouse. The yellow buoy. The line between them. And beyond it, the harbour wall, two thousand faces, all of them on their feet, all of them looking at the two yachts racing for the line, and at the woman on the end of the old one's bowsprit, in red.
+The loudspeaker on the yacht club terrace is shouting.
+? The line is a hundred metres away. The Kestrel is half a boat ahead.
+* Shout back to Pip and Tobias exactly where the line is, every second, all the way in. -> line_end
+* Stand up on the bowsprit, holding the forestay, and point at the line so everybody on the wall can see. -> line_end
+* Wait until the bow crosses the line, and let go, and jump. -> leap_end
+* Shout to Pip that you're coming back to take the helm. -> helm_end
+
+:: line_end
+{if will_call}
+You call it. You told Pip you would.
+{/if}
+You shout. Left. Left. Straight. The buoy's on your right, keep it on the right. Thirty metres. Twenty. Old Tobias, at the tiller, who can't see the line, steers by your voice, and so does Pip, with her hand on his, and the Cormorant goes for the gap between the lighthouse and the buoy like a horse for a gate.
+The Kestrel is half a boat ahead. Then a quarter. Then level.
+The wall is screaming. The loudspeaker is screaming. You are screaming.
+? Ten metres from the line, a swell lifts you up into the air.
+* Hold on with your knees and throw both arms up. [arms_up]
+    You throw your arms up as the swell lifts you, sitting on the end of the bowsprit with nothing but your knees holding you on, in front of two thousand people, and the bowsprit goes over the line half a metre in front of the Kestrel's bow.
+* Lean forward as far as you can along the bowsprit, as if you could pull the boat over the line yourself. [leaned_forward]
+    You lean forward along the spar, flat, reaching, your fingers out in front of you, and the end of the bowsprit and the end of your fingers cross the line together, a hand's width ahead of the Kestrel.
+* Shout one last word back to Tobias: NOW. [shouted_now]
+    You shout NOW and he pushes the tiller and the Cormorant swings the last half metre, and the bowsprit, with you on it, crosses the line first.
+The gun goes on the lighthouse. The Cormorant has won.
+The wall goes mad. People are throwing their hats into the harbour. The yacht club terrace is spraying champagne. And from the Kestrel, alongside, Morwenna Pascoe takes off her cap and bows to the old man at the Cormorant's tiller, who can't see her.
+Back on the quay, while two thousand people cheer, old Tobias holds your wet face in both his hands and looks at it very closely, as if he were trying to see it.
+tobias: You called it. You called every metre. I heard you.
+tobias: Pip. Pip, I know. I've always known. Thank you.
+!end line
+
+:: leap_end
+The bow crosses the line. The gun goes. You don't know who has won, and you don't care.
+You let go of the forestay, and you stand up on the end of the bowsprit for one second, in your red swimsuit, in front of the whole town, with your arms out.
+And you jump.
+? You are in the air off the end of the bowsprit, over the harbour.
+* Dive, head first, arms out like a swallow. [swallow]
+    You go in like a swallow, arms out, and come up in the middle of the harbour with the whole wall roaring, and the Cormorant sailing on past you, and Pip screaming with laughter at the stern.
+* Tuck into a ball and hit the water like a cannonball. [cannonball]
+    You hit the water with a splash that soaks the yacht club's own launch, and the loudspeaker says, very clearly, oh my word, and the wall cheers as if you had won the race all on your own.
+* Turn and fall in backwards, waving at the wall all the way down. [fell_waving]
+    You fall backwards off the end of the bowsprit, waving, and the wall waves back, and you go in with a splash, and come up still waving.
+They pull you out with a boathook, the way Pip said, to a standing ovation from the harbour wall, and drop you dripping onto the slipway in your swimsuit in front of two thousand people.
+It turns out that the Cormorant came second, by a nose. Nobody remembers that. What the town of Porthcarrow remembers is the woman who rode the old boat's bowsprit across the line and then dived off the end of it.
+morwenna: Thirty years. I always wanted to do that. I never had the nerve.
+The tradition of the Cormorant changes that year. The newest crew member rides the bowsprit across the line, and then jumps.
+!end leap
+
+:: helm_end
+You come back along the bowsprit at a crawl and drop onto the deck and run to the back of the boat, in your soaking swimsuit, past Pip, to the tiller.
+Old Tobias looks up at you, at the shape of you, against the sky.
+tobias: What are you doing? Who's on the bowsprit?
+You tell him nobody. You tell him you need him to trust you. You put your hand on the tiller beside his.
+? He can't see. He's holding the tiller. He's waiting for you to say something.
+* "I can see the line. Let me steer, and you tell me what to do with the wind." [shared_helm]
+    He doesn't say anything for a long moment. Then he takes his hand off the tiller, and puts it on your shoulder, and leaves it there, and tells you, in your ear, exactly what the wind is doing, and you steer.
+* "Pip, take his other hand. All three of us." [all_three]
+    Pip puts her hand on the tiller too. Three hands on one tiller, an old man who can't see, his granddaughter and a woman in a swimsuit, and the Cormorant goes for the line.
+* Put both his hands on the tiller under yours, and steer through him. [through_him]
+    You stand behind him with your arms round him and your hands over his on the tiller, and he steers, and you guide, and the whole wall sees an old man at the helm of a hundred-year-old yacht with a woman in red holding him.
+The Cormorant crosses the line a metre ahead of the Kestrel.
+It is the first time anybody but Tobias Trelawny has steered the Cormorant across a finish line in sixty years. The wall knows it. The yacht club knows it. When the gun goes, two thousand people are cheering a boat with nobody on its bowsprit and three people at its helm.
+tobias: Pip. Pip, I know about the summer. I've always known.
+tobias: Next year, she's skipper. And you're crew. On the bowsprit, mind.
+!end helm
