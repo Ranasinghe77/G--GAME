@@ -1,0 +1,69 @@
+== 3 | 8:25 PM: Table Talk | open-kitchen
+
+:: pass_showdown
+Orange pass flames roar high while Friday dinner climbs toward dessert peak. Beyond the wide brass rail, all forty linen tables shine golden behind clinking wine stems, low laughter, and warm candlelight reflecting bright off your sleeveless ivory tank dress and short white apron.
+
+Bastien stands stiff right beside the ringing brass bell clutching that damp blue discount cream carton half tucked inside his folded towel like a card player eyeing his final ace.
+
+{if exposed_wine_stove or threatened_bastien_stove or spotted_stain_pit}
+Beads of nervous sweat shine bright across Bastien's pale brow beneath the blinding hood lights. He knows his own Grand Cru shelf smells rotten tonight.
+{else}
+Cool smoke wraps across your bare shoulders while booth four's white tablecloth gleams clear across the open room.
+{/if}
+
+bastien: Last ticket before soufflé, {name}. Bring that blue carton over to booth four yourself or stand back while I show Monsieur Perrin who cut corners Tuesday night.
+
+? Forty pairs of candlelit eyes drift back toward the open steel pass while Bastien taps the brass bell twice. Where do you turn the room?
+* Step right beside the loud brass pass bell blocking his reach to the ticket wheel, daring him aloud to call Gilles over while you both empty every shelf underneath the stove. [pick_bell_track] -> brass_bell
+* Swing around the gleaming bronze rack directly toward the top of the stone cellar stairs where Cécile waits holding proof under amber lantern glow. [pick_cellar_track] -> cellar_stairs
+* Refuse both games beneath the hot bulbs, lift your fresh apple tart high onto both palms, and march straight down to booth four to face Gilles Perrin yourself. [pick_booth_direct] -> table_four_test
+
+:: brass_bell
+You step calm across wet tile until your bare shoulder glows blazing white right beneath the hottest brass pass lamp, planting one palm flat along the sizzling steel rail directly beside the service bell.
+
+Forty well-dressed diners stop chewing halfway through their wine sips to stare down the open counter at a twenty-four-year-old pastry apprentice facing Lyon's loudest sous-chef eye to eye without flinching.
+
+bastien: Move your elbow off my pass, {name}. Table one watches every slip you make.
+
+"Let them watch," you answer clear and steady, keeping your voice calm beneath sizzling copper pans. "Ask Monsieur Perrin to leave his chair two minutes right now. We can inspect my Tuesday cream box right beside those two resealed 1998 Burgundy bottles sitting beneath your towel pile."
+
+Every fork within fifteen feet halts midair! Even table one's smug lawyer drops his champagne flute two inches above the tablecloth staring fascinated through the open glass pass.
+
+Bastien turns chalk white beneath the glaring brass bulbs, lunging stiff toward the lower shelf hinge trying to kick the heavy glass bottles farther back into shadow before anybody glimpses their crooked red wax seals.
+
+? Blinding brass heat pours down onto your bare arms while forty hushed diners watch Bastien kick wildly beneath the sizzling stove shelf. How do you press the pass?
+* Drop calmly onto one poised knee right under the bright pass rail, haul one half-empty resealed bottle right into white glare, and hold its crooked plastic cork high for booth four to inspect from twenty feet away. [pulled_bottle_bell]
+    Gasps ripple crisp through Lyon's packed dining room! Gilles Perrin snaps his cream notebook shut with one loud clap and rises stern from booth four striding toward the steel line.
+* Slap the brass pass bell three defiant rapid chimes summoning every waiter in the bistro at once, asking loud whether anyone besides Bastien handles the cellar key after six. [rang_bell_all]
+    Four startled waiters freeze holding wine trays staring silently toward Bastien's stained apron hip while he sweats pale against the oven wall.
+* Keep your voice silk low smiling tight at Bastien alone while whispering that you give him ten seconds to drop Tuesday's carton into the trash before Gilles reaches the steel pass. [warned_bastien_bell]
+    His smug arrogance cracks wide open beneath hot glare as his fingers tremble hard around the soggy blue cardboard.
+
+Overhead, the brass ticket wheel hits 8:50 as booth four stands ready for the final course.
+
+-> table_four_test
+
+:: cellar_stairs
+You glide briskly past the sizzling pastry counter out into the narrow stone alcove crowning the oak cellar stairwell where Cécile Lefort waits half-framed in golden candle glow holding a silver ice bucket cradling two dark green Burgundy bottles.
+
+Warm restaurant heat rushes against cool cellar air raising goosebumps bright along your bare ivory shoulders. Through the arched doorway, booth four catches clear glimpses of both your white apron and Cécile's dark jacket gleaming beside the glass rack.
+
+cecile: Chevalier thinks you ducked out the back alley, {name}. Say the word and we carry both resealed bottles right down the main aisle between table one and Gilles's cream notebook.
+
+Footsteps pound fast behind the bronze rack as Bastien realizes his kitchen quieted without warning. He bursts into the arched cellar entry glaring furious between Cécile's silver ice bucket and your calm poised grin.
+
+bastien: Put my prep bottles down, Lefort. Nobody touches main-line stock without my signature!
+
+Cécile tilts one sleek dark eyebrow cool as winter, smiling razor sharp as she slides the two torn red wax seals visibly across the wet brass bucket rim right beside the bright hallway sconce.
+
+? Candlelight gleams off two crooked red wax seals while Bastien blocks the stone archway trembling furious and diners peek sideways through the open doors. How do you take the cellar stairs?
+* Lift one torn wax seal wrapper clear into the amber hall lamp and tell Bastien cold that Gilles already notices missing 1998 cases — ask whether he prefers stepping quiet off the line tonight or hearing the cellar count read aloud across table one. [got_wax_proof]
+    Bastien stops dead pale beneath the archway lamp, fury collapsing straight into raw panicked dread as he realizes both women hold every card on the table.
+* Hand the silver bucket bold to Cécile, step past Bastien's black cuff yourself without asking permission, and march right up to booth four announcing that tonight's dessert arrives with a surprise vintage pairing. [led_pairing_stairs]
+    Gasps echo bright past table two as Gilles Perrin looks up keen behind his horn-rimmed glasses, rising immediately to clear his table corner.
+* Catch Cécile's warm triumphant smile beneath the cellar arch and whisper fierce that honest sommeliers deserve the best booth after closing tonight. [backed_cecile_stairs]
+    Cécile glows warm in candlelight, bumping her silver ice bucket lightly past your forearm as both of you stride triumphant out into golden dining-room glare.
+
+Five minutes short of nine, silver dessert forks gleam bright beside booth four awaiting the final ruling.
+
+-> table_four_test
