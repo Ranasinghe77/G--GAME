@@ -1,0 +1,97 @@
+== 4 | Before Gdańsk | sleeper-corridor
+
+:: steward_pantry
+Warm tea and wool soap fill the tiny steel galley tucked beside the rear carriage accordion. Zofia latches the sliding latch shut behind your cardigan, pulls a thick navy railway blanket off the upper shelf, and drapes it around your cold bare shoulders.
+
+zofia: Bare feet on night-express carpet. Drink half a cup of mint tea before your teeth start clicking like the wheel joints.
+
+She presses a tin mug against your knuckles before reaching behind the coffee filter tin and pulling out one tiny bent sliver of dark gray steel.
+
+zofia: Found its twin wedged inside the corridor carpet twenty minutes outside Kraków. Piotr Zielinski leaned over your brass door track wearing thick brown gloves, pretending to check the room card. He already owes two galleries in Warsaw for a missing print sale — he never cared about Prague.
+
+Your breath warms against the tin rim. Every piece snaps together without leaving a single gap.
+
+zofia: Worse, that quiet man inside berth fourteen is not traveling for textiles. He flashed a museum insurance badge at the Kraków conductor before boarding.
+
+? Steam curls warm inside the cramped pantry three feet from Zofia's navy sleeve. What do you do before Bydgoszcz?
+* Tuck the bent steel pin fragment into your cardigan pocket as proof against Piotr when the train clears the river bridge. [kept_bent_pin]
+    "Keep that kettle hot till Gdańsk, Zofia. I intend to show Tomasz how Piotr earned his tweed overcoat."
+    Zofia grins beneath her steward cap, pressing her thumb against your hand holding the mug.
+    -> gdansk_dawn
+* Ask Zofia to bolt the service pantry latch and keep both of you out of Piotr's sight until sunrise clears the platform. [stayed_pantry_zofia]
+    She hesitates one heartbeat, studying how steady you hold her stare inside the swaying amber light.
+    zofia: My shift ends at six in Gdańsk. If you are still holding that blanket when we pass the harbor cranes, nobody is kicking you off my bench.
+    -> sleeper_truce_scene
+* Borrow a spare pair of wool slippers from the lost-property box, thank Zofia, and walk back down the hall to confront Tomasz inside berth fourteen. [went_fourteen_from_pantry]
+    Warm thick wool wraps around your frozen toes as you nod once and slide back through the swaying curtain.
+    -> berth_fourteen
+
+:: berth_fourteen
+The tiny amber-lit cabin smells of cedar pipe tobacco, fresh newsprint, and dark leather. Tomasz pushes his heavy suitcase under the lower bunk to give you space on the plush blue seat and hands over a folded dry wool scarf to cover your bare knees.
+
+tomasz: Sit. Stop shaking — you just survived four minutes inside that dining car without handing over the museum's print.
+
+He slides a slim silver badge case off his flannel shirt pocket and lets it rest beneath the swaying wall lamp: **NATIONAL ART INSURANCE — SPECIAL AUDIT**.
+
+tomasz: I boarded in Kraków to watch what happened if Piotr Zielinski tried forcing you off at Bydgoszcz. Half our senior couriers would have handed him the tube by Warsaw just to bury their own rushed Prague customs form.
+
+You swallow hard, staring down at your hands gripping the wool scarf.
+
+"You read my Prague copy too?"
+
+tomasz: Every word. Rushing a transit sheet under a shouting director is an administrative suspension, {name} — not a felony. Stealing an insured print with a bent lock pin and a private buyer's wire transfer lands Zielinski behind steel bars before breakfast.
+
+He pulls one crisp printed telegram receipt out from beneath his morning newspaper and points to the bottom line: **WIRE RECEIVED — 14,000 PLN — P. ZIELINSKI, BYDGOSZCZ DROP.**
+
+? Tomasz waits beside the frosted window as train wheels hammer faster toward the coast. How do you answer him?
+* Agree to cooperate, place the brass-capped print tube beside his briefcase, and hand him the bent-pin timeline for the Gdańsk magistrate. [allied_tomasz] -> gdansk_dawn
+* Refuse to give him the print tube before dawn — demand he sign a written waiver protecting your Prague suspension in exchange for catching Piotr red-handed. [bargained_tomasz]
+    Tomasz stares across the tiny swaying table for three slow beats, then bursts into a real admiring chuckle and uncaps his silver pen.
+    tomasz: Smartest courier I have audited in seven years. Write the sentence down yourself and I sign below the date.
+    -> gdansk_dawn
+* Ask him to leave the cabin door cracked two inches so you both catch Piotr creeping back toward berth twelve in five minutes. [trapped_piotr_bunk]
+    You switch off the dim yellow reading lamp, pulling the wool scarf higher up your chest in the rushing dark. Three minutes later, the sound of cautious tweed footsteps pauses outside the frosted glass.
+    -> gdansk_dawn
+
+:: pried_berth
+You drop down onto both knees on the patterned carpet outside berth twelve, shivering under the ceiling dome lamp while the swaying floor shifts beneath your bare soles.
+
+Drawing the heavy brass buckle tongue from your leather tube strap, you slide the thin metal edge upward inside the narrow brass slot beside the door handle.
+
+One click. Nothing moves.
+
+Cold wind hisses through the vestibule door down the hall. A passenger inside berth ten murmurs behind thick curtains.
+
+Then the brass buckle catches the tiny curved steel pin wedged inside the bolt groove. You twist steady against the resistance until a small silver sliver drops out onto your palm with a light *plink*.
+
+The frosted compartment door slides back six smooth inches. Inside hang your thick wool coat, dry socks, leather boots, and warm folded trousers — untouched on the cedar hook right where you left them!
+
+You scramble into warm dark trousers and leather boots, pull your heavy wool coat tight across your shoulders, and button the top collar clasp before slipping the tiny curved steel pin fragment inside your front pocket.
+
+Now nobody gets to stare down at bare ankles in thin silk again tonight.
+
+? Fully dressed and holding the bent lock pin Piotr left inside your jamb, where do you go before Gdańsk?
+* Stride straight back down the aisle to find Zofia in the warm pantry and hand her the pin before Piotr reaches the front carriage. [took_pin_pantry] -> steward_pantry
+* Knock twice firm on the frosted pane of berth fourteen and hold the bent steel pin right up to the amber glass for Tomasz to see. [took_pin_fourteen] -> berth_fourteen
+* Walk down to the glowing carriage vestibule holding the leather tube boldly visible so Piotr walks straight into your trap at Bydgoszcz. [waited_vestibule] -> gdansk_dawn
+
+:: gdansk_dawn
+Pale silver light breaks low over shipyard cranes and frost-rimed birch woods as the express slows down along the outer tracks approaching Gdańsk Główny. Fog curls across the wet iron switches while steel couplings groan through the undercarriage.
+
+Piotr Zielinski stands waiting near the brass sliding exit doors holding his tweed overcoat closed against the morning chill. Beside him wait both sleepy conductors, Zofia holding her brass kettle beside the towel hamper, and Tomasz Wozniak resting calm hands behind his briefcase handle.
+
+{if kept_bent_pin or pried_berth}
+Inside your pocket rests the tiny curved steel lock pin that jammed berth twelve outside Kraków. Its cold metal corner presses reassuring against your fingertips whenever you shift weight across the swaying floor.
+{/if}
+
+piotr: Last chance before the customs platform opens, {name}. Drop the leather tube beside my coat bag or watch me read your Prague transit declaration to the station inspector standing twenty feet beyond that glass. Stop stalling — half the sleeping car already knows you spent half the night roaming the aisle barefoot.
+
+Two businessmen lugging leather weekenders slow halfway down the narrow aisle, trading amused glances across their scarves while pretending to inspect their arrival tickets. Even the younger conductor taps his wristwatch nervously against his brass button rail, waiting to see who blinks before the station whistle sounds.
+
+Every passenger shuffling past with heavy bags leans over wool collars, sensing the tension coiling tight around the steel door track. Outside the frosted pane, bright yellow station lamps flash past one by one like footlights warming up before curtain call.
+
+? Brakes squeal loud as Gdańsk harbor lights flicker awake through morning fog. What do you lay down before the doors swing open?
+* Hand Tomasz the bent steel pin and expose Piotr's Bydgoszcz wire receipt loud enough for both conductors to detain him on arrival. [pick_museum] {if kept_bent_pin or allied_tomasz or bargained_tomasz or trapped_piotr_bunk or picked_lock_self or blamed_pin_dining or trusted_fourteen} -> museum_receipt_scene
+* Keep the leather tube tight under your elbow, push past Piotr's shoulder the instant the steel doors slide open, and vanish down the foggy platform before anyone reads a single sheet. [pick_escape] -> platform_exit_scene
+* Slip quietly back past Zofia's navy sleeve after the platform clears and hold her warm railway blanket tight till the steam train pulls into the siding. [pick_romance] -> sleeper_truce_scene
+* Hand Piotr the heavy leather tube to kill the Prague customs scandal forever and step alone off into cold coastal mist carrying nothing except your own silence. [pick_ruin] -> empty_tube_scene
