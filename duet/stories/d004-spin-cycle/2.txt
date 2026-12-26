@@ -1,0 +1,101 @@
+== 2 | Rinse | laundromat-window
+
+:: rinse
+Machine seven changes its tune, clunks, and starts to rinse. Thirty-one minutes to go.
+Dorota, the woman at the counter, comes out from behind it with a stack of folded sheets on her hip. She is small and square, with her reading glasses on a chain, and she looks at you for a long time over the top of them.
+dorota: Thirty years I've had this shop. Thirty years that boy has sat in my window talking to nobody.
+dorota: Now look at him.
+In the booth, Marlow is taking calls with two phones at once.
+dorota: The callers want to set you a dare. Each. He'll read them out. You can say no to any of them. It's my shop and I say so.
+~ ines
+< she's on my side. I can tell. she's got the face
+? On the speaker over the door, Marlow is reading out the first dare.
+* "Read them all out first. I'll pick." [picked]
+    marlow: She's choosing from a menu, Harbour Row. I respect that.
+    He reads them out. Go out to the vending machine across the road. Read the shipping forecast on the air. Dance in the window for the next tram. Swap towels with somebody.
+* "I'll do the first one, whatever it is." [first_dare]
+    marlow: Brave. Very brave. The first one is from Kofi, who works nights at the fish market. He says: go across the road to the drinks machine, and get him a can.
+* "No dares. I'm just waiting for my washing." [no_dares]
+    dorota: Good. Wait, then.
+    She pulls a plastic chair out into the exact middle of the window and puts it down with a bang.
+    dorota: Wait there.
+-> dare_menu
+
+:: dare_menu
+{if no_dares}
+You sit on the chair in the middle of the window. It is the most exposed seat in the whole street, and you can't do anything on it but sit and be looked at, and that turns out to be its own kind of dare.
+Two men walk past with a dog. They stop. The dog sits down. All three of them watch you watch them back.
+marlow: She's just sitting there, Harbour Row. In the window. Waiting. It's the most exciting thing I've ever described.
+{/if}
+? Marlow has four dares on a list taped to his window, and a pen behind his ear, ready to tick.
+* Go across the road to the drinks machine in the towel. -> vending
+* Take the microphone and read the shipping forecast on the air. -> forecast
+* Dance in the window for the next tram. -> tram_dance
+* Swap towels with Ines, right here in the window. -> swap
+
+:: vending
+The door of the Bright Side opens with a bell. The air outside is much colder than the air inside, and it smells of the sea.
+The drinks machine is across the road, outside a closed bakery, glowing blue. It is twelve steps away. There is a tram rail to cross, and a cobbled kerb, and you are barefoot.
+marlow: She's going out, Harbour Row. She is going out onto Harbour Row itself. In the towel.
+You hear him say it twice: once from the speaker over the laundromat door, and once, a split second later, from an open window three floors up across the road, where somebody is listening on an old radio.
+? Halfway across the road, the towel's split opens with every step.
+* Walk slowly and hold the towel with one hand, as if it's an evening gown. [gown_walk]
+    You walk as if there were a red carpet under your bare feet. The window three floors up whistles.
+* Run, holding the towel together with both hands. [ran]
+    You get there in five quick steps, and then you realise you need a hand free to work the machine.
+* Stop dead in the middle of the tram rails and bow to the open window. [bowed_rails]
+    The window three floors up applauds. Somebody in another window joins in. A light comes on in a fourth.
+You press the button. The can drops with a crash that echoes down the whole empty street, and you have to bend down to the little flap to get it out.
+You bend down. In a towel. In the middle of Harbour Row. The window three floors up goes quiet, very respectfully.
+When you get back inside, Marlow is reading out a message from Kofi at the fish market, who says he will collect the can himself, in person, and will be bringing his whole shift.
+-> spin
+
+:: forecast
+Marlow comes out of his booth for the first time, which is how you find out he is very tall, and holds the door open for you.
+marlow: It's a small booth. I'll stand outside. You sit in my chair.
+The chair is warm. The headphones are warm. The booth is glass on all four sides and sits right at the front of the window, so that you are now the closest thing to the street in the entire shop.
+He hands you a printed sheet. It is the shipping forecast, a long list of sea areas and wind strengths that sounds like a poem if you read it right.
+? The ON AIR light is red over your head.
+* Read it slowly and huskily, like a woman reading a love letter. [husky]
+    You read the names of seas in the lowest voice you have. Southwest, veering west. Moderate or rough. Occasionally very rough.
+    By the third sea area, two lines on the phone board are lit, and Marlow outside the booth has his forehead pressed against the glass.
+* Read it as fast as an auctioneer, without taking a breath. [fast_read]
+    You do the whole thing in forty seconds and come out red in the face and gasping, and the towel slips off one shoulder halfway through, and you have to fix it on the air while still reading.
+    marlow: That, Harbour Row, was the fastest forecast in the history of the sea.
+* Stop halfway and describe the view from the booth instead. [described_view]
+    You tell Harbour Row what you can see: the tram rails, the bakery, the drinks machine, three lit windows above it, a man and a dog. And a woman in a booth in a towel, reflected in the window, and she looks rather good.
+    marlow: She's describing herself now. I'm out of a job.
+When you come out of the booth, the phone board is flashing like a fruit machine, and Dorota is standing with her arms folded, smiling for the first time.
+-> spin
+
+:: tram_dance
+The number 4 is due at one-thirty. Bettina has promised to slow down.
+At one twenty-nine you stand in the middle of the window, and Marlow puts a song on, and turns it up through every speaker in the shop.
+The tram comes round the corner with its bell ringing. It is slowing down. It is barely moving. Every window of it is lit, and there are more people on it than there were on the last one, because Bettina has been telling them.
+? The tram crawls past the Bright Side window at walking speed.
+* Dance for them properly, arms up, the towel tucked as tight as it will go. [danced_tram]
+    You dance. With your arms over your head the towel is a gamble you are winning by about a centimetre. The tram goes past one window at a time, and in every window someone is cheering, and at the back somebody is holding up a scorecard made from a newspaper: a ten.
+* Dance with Ines, both of you pressed up to the glass. [danced_ines]
+    Ines puts down her chips, comes to the window and dances with you, in her coat, the way you used to dance at parties when you were both too young to know better. The tram rings its bell all the way past.
+* Do a slow, careful twirl, one hand on the knot of the towel. [twirl]
+    One twirl. Slow. The towel stays where it is, just. The tram gives you a long, appreciative ring of the bell, and somebody inside starts a round of applause that you can hear through the glass.
+-> spin
+
+:: swap
+Ines looks at you. You look at her coat.
+ines: That's not a towel. That's my good coat.
+marlow: It's on the list, Ines. Kofi from the fish market wrote it. A swap is a swap.
+ines: I don't know who Kofi is!
+It takes some persuading. In the end she takes the coat off and holds it out, and you take the towel off, and the swap happens in the corner by the dryers, where Dorota holds up a sheet between you and the window like a curtain.
+It is a short sheet. It is held up by a woman who is laughing too hard to hold it straight.
+? Now Ines is in the towel, and you are in her long coat, and she is furious.
+* Button the coat up to the neck and sit down, smug. [smug]
+    ines: You can't win a dare by getting warmer!
+    marlow: Harbour Row, our guest has acquired a coat. I'll take calls on whether that's allowed.
+    Three lines light up. All three say it isn't.
+* Give the coat back after a minute, because it's her dare too. [gave_back]
+    Ines snatches it, and the swap happens again behind the sheet. Dorota is still laughing. On the radio, Marlow describes the sheet.
+* Wear the coat, but unbuttoned, and stand in the window like that. [open_coat]
+    It is a long coat over nothing but your own nerve. You stand in the window holding it closed with one hand, and the street sees exactly how little holding it takes.
+    ines: Fine. That counts. That definitely counts.
+-> spin

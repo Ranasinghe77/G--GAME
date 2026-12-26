@@ -1,0 +1,151 @@
+== 3 | Dry | laundromat-street
+
+:: spin
+Machine seven gives a long shudder, spins until the whole floor hums, and stops. The little light says DONE.
+Your clothes come out in a damp red knot. They are clean. They are also soaking, and the dryers take coins, and you don't have any coins, because you don't have any pockets.
+{if smug or open_coat}
+Well. You have pockets now. They are Ines's pockets, and they are empty, because she took the coins out before she gave you the coat.
+{/if}
+Ines holds up four coins between her fingers.
+ines: Dryer's twenty minutes. Four coins. They're mine.
+ines: You can have them for one more dare. My dare. Not Kofi's, not the radio's. Mine.
+Outside the window, people are arriving. Kofi's shift from the fish market has come up the hill in their white wellingtons and rubber aprons, eight of them, and they are standing on the pavement with cups of coffee. The man with the dog is back. The three lit windows across the road have become five.
+marlow: Harbour Row, it's now a crowd. I can confirm it is a crowd. Somebody has brought a thermos.
+? Ines is grinning. Four coins glint between her fingers.
+* "Fine. Your dare. Name it." -> ines_dare
+* Snatch the coins out of her hand. [snatched] -> coins_chase
+* Ask Dorota whether a shop that's been open thirty years really has no spare coins. [asked_dorota] -> dorota_coins
+* Give up on the dryer. Take the wet dress, and go for the tram. -> tram_ride
+
+:: ines_dare
+Ines hops down off the folding table, comes over, and whispers it in your ear.
+Then she says it out loud, for the radio, because she wants it on the record.
+ines: Stand on the folding table in the window. For the whole twenty minutes the dryer runs. You can hold the towel. You can't sit down. You can't turn your back.
+{if smug or open_coat}
+ines: And you give me my coat back first, you thief.
+You give her the coat. Dorota holds up the short sheet again while you change back into the bath sheet, and the crowd outside cheers the sheet.
+{/if}
+The folding table is in the exact centre of the window, at the height of a stage.
+? The whole of Harbour Row is waiting to see what you do.
+* Climb up on the table and stand there, chin up, for twenty minutes. [stood] -> standing
+* Climb up, and make Ines climb up beside you. [both_up] -> standing
+* Shake your head. "I'll take the microphone instead." -> takeover
+
+:: coins_chase
+You grab. Ines is quicker than you, but you are angrier, and you catch her wrist by the soap powder shelf and peel her fingers open one by one.
+She is screaming with laughter. You are holding up your towel with your elbow. Two coins go into your hand. One rolls under machine twelve. One goes down the front of her jumper, where you are not going after it in front of eight men from the fish market.
+marlow: There has been a struggle at the Bright Side, Harbour Row. The towel has held. I repeat, the towel has held.
+? Two coins. Ten minutes of dryer. Not enough.
+* Get down on your knees and fish under machine twelve for the third. [knelt]
+    You kneel on the cold tiles, in the window, in a towel, with your arm under a washing machine up to the shoulder. Outside, eight men in rubber aprons go very, very quiet.
+    You find the coin. You also find a sock, a hairclip and a bus ticket from nineteen ninety-nine. You hold them all up to the window, and the fish market applauds.
+* Put two coins in for ten minutes and stand in front of the dryer the whole time. [ten_minutes] -> standing
+* Hand the coins back to Ines and laugh. "You win. Name your dare." -> ines_dare
+-> standing
+
+:: dorota_coins
+Dorota sighs, unlocks the drawer under the counter and takes out a coin bag the size of a cat.
+dorota: Thirty years, and nobody has ever asked me nicely before. They just shout at the machines.
+She counts four coins into your hand. Then she looks over your head at the window, at the crowd, at Marlow in his booth with both phones ringing.
+dorota: There. Now nobody can make you do anything. So the question is what you want to do.
+dorota: Because that boy's show finishes tonight, for good, and I think he'd like to go out with something.
+{if said_hello}
+She saw you say hello to Harbour Row. She liked it.
+{/if}
+? You have the coins. You don't owe anybody anything.
+* Put your clothes in the dryer and wait in the window anyway, because you want to. [chose_to_wait] -> standing
+* Go to the booth and ask Marlow what she meant. -> takeover
+* Take the coins, put the dryer on, and go out to talk to the crowd. [went_out] -> standing
+
+:: standing
+The dryer starts with a thump, and your red dress begins to turn behind its round window, and that is the clock you are on.
+{if stood or both_up}
+You stand on the folding table in the middle of the window, the highest thing in the shop, and the whole street can see you from head to bare toes.
+{if both_up}
+Ines stands beside you in her coat, holding your hand, because she has just realised that this is not a spectator sport.
+{/if}
+{elif went_out}
+You go out of the door into the cold and stand on the pavement among the fish market shift in your towel, and they make a ring round you as if you were a bonfire, and somebody gives you a cup of coffee.
+{else}
+You stand by the dryer in the window and watch your dress go round, and the street watches you.
+{/if}
+At first everybody is loud. Then, after a few minutes, it gets quiet in a way you didn't expect: the people outside settle in, like people at a fireworks show waiting for the next one, and just look. At you. Being looked at. Not doing anything.
+It is the strangest feeling of the night, and it is not a bad one.
+The number 4 comes past, slowly, and Bettina rings the bell twice.
+marlow: Harbour Row, she's still there. Eleven minutes left on dryer number three. I'm going to stop talking for a while and just let you listen to the dryer.
+He holds his microphone up to the dryer. For a whole minute, on the radio, there is nothing but the sound of your dress going round.
+? Somebody outside starts a countdown with eight minutes still to go.
+* Lead the countdown yourself, conducting the street with one hand. [conducted]
+    You hold the towel with one hand and conduct with the other. The street counts minutes, then half minutes, then seconds, and the fish market sings the last ten like a football crowd.
+* Don't move at all. Just stand there and let them watch you wait. [still]
+    You stand as still as a statue. Nobody outside says a word. When the dryer finally clicks, the silence breaks into the loudest cheer of the night.
+* Pull Marlow out of his booth to wait with you. -> takeover
+-> dry_end
+
+:: dry_end
+The dryer clicks off. The light says DONE.
+You open the round door, and the heat comes out at you, and your dress is in there, red, warm, and very slightly smaller than it was.
+Dorota holds up her short sheet in the corner. You get dressed behind it while she holds it at a height that is generous to nobody, and the crowd outside counts each piece.
+When you come out from behind the sheet in your hot red dress, the street goes wild. The fish market throws its hats in the air. The five windows across the road flash their lights on and off.
+{if conducted}
+Kofi presents you with his white rubber apron, signed by the whole shift.
+{/if}
+{if both_up}
+ines: Two hundred. I owe YOU two hundred. I don't even know how that happened.
+{else}
+ines: Fine. Fine! We're even. Last summer is forgiven. Never do anything like that again.
+ines: Do it again next Saturday.
+{/if}
+marlow: That's it, Harbour Row. Forty-eight minutes. One towel. One red dress. Good night from the Bright Side.
+He takes his headphones off. Every light on his phone board is lit.
+!end dry
+
+:: takeover
+Marlow opens the door of the booth for you, and his face is doing something complicated.
+marlow: She told you.
+marlow: The station's closing Night Lines. Tonight's the last one. Four years of talking to the window, and nine people listening, and I didn't want to tell them, because I didn't want anybody to be sad about something they'd never noticed.
+He looks at his board. All the lines are lit.
+marlow: And now look. Now look at that.
+? He holds out the headphones. He is offering you the chair.
+* Sit down in his chair, in the towel, and tell Harbour Row the truth about the show. [told_truth]
+    You put the headphones on and lean into the microphone and tell them. That this is the last Night Lines. That the man in the window has been talking to them for four years. That if they want it back, they should ring the station in the morning, all of them, and say so.
+    The lines keep lighting up after you have finished.
+* Take the microphone and announce that you will stay in the window every Saturday until the show is saved. [promised]
+    marlow: You can't promise that.
+    You already have. The fish market outside hears it on someone's phone and cheers so loudly that the window rattles.
+* Put the headphones on Marlow and push him out into the window to be looked at for once. [pushed_marlow]
+    Marlow stands in his own window in front of the whole street with his mug, a tall shy man nobody has ever seen, and you describe him to Harbour Row in great detail. He goes the colour of your dress.
+-> radio_end
+
+:: radio_end
+You do the rest of the show yourself, in a towel, with your bare feet up on the desk.
+{if told_truth or promised}
+You take every call. Bettina rings from the tram depot. Kofi rings from the pavement four metres away. A woman rings from a hospital where she works nights and says she has listened to Night Lines every Saturday for four years, alone in the staff room, and she has never once rung because she never thought anybody else was listening.
+{else}
+You take every call while Marlow stands in the window being stared at. Each caller asks to speak to him. Each time, you say he's busy being looked at.
+{/if}
+At three o'clock Dorota locks the door, puts the closed sign up, and does not turn the lights off.
+By Monday the station has had four hundred calls. By the end of the month Night Lines is back, two hours longer, with a new guest every Saturday who sits in the window of the Bright Side and answers the phone.
+It is usually you. Sometimes in a dress. Not always.
+marlow: Good morning, Harbour Row. You know who's in the window.
+!end radio
+
+:: tram_ride
+You pick your wet dress out of the machine, wring it into the sink, and walk out of the Bright Side into the cold with a dripping red bundle under one arm and a bath sheet round you.
+marlow: She's leaving, Harbour Row! She's out of the door! She's heading for the tram stop!
+The number 4 is coming down the hill. Its bell is already ringing.
+Bettina stops the tram in front of the stop and opens the doors with a hiss, and there are twenty people on board, and every one of them has been listening.
+? Twenty faces, twenty seats, and a tram that smells of warm wet wool.
+* Get on and walk the whole length of the tram to the back seat, slowly. [walked_aisle]
+    You walk the aisle. People pull their knees in to let you past and look up as you go. At the back, a man gives up his seat with a little bow.
+* Sit right at the front, next to Bettina, and wave at everybody you pass. [front_seat]
+    Bettina rings the bell at every corner for you, and you wave at every lit window from the front of the tram, a woman in a deckchair towel with a wet dress in her lap.
+* Ask Bettina if you can ring the bell yourself, all the way home. [rang_bell]
+    She lets you. You ring it at every stop and every corner, and the whole tram sings along.
+~ ines
+< you LEFT. you left the shop. you owe me two hundred
+< also I've never been so proud of anybody
+< marlow wants your number. so does a man called kofi
+> tell kofi he owes me a can
+At your stop, the whole tram gives you a round of applause. You step down onto the wet cobbles in your towel and bare feet and stand there waving as the number 4 pulls away, and Bettina rings the bell until she reaches the corner.
+!end tram
