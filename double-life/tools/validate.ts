@@ -16,9 +16,9 @@ export const LIMITS = {
   routes: 3, routeWords: 1500, routeChoices: 4, chat: 25, talk: 40, variants: 5, callbacks: 4,
 };
 
-const EXPLICIT = /\b(nipples?|breasts|cock|cocks|dick|pussy|clit|clitoris|penis|vagina|genitals?|orgasms?|orgasmic|erections?|cum|cumming|ejaculat\w*|masturbat\w*|blowjob|handjob|fuck(?:ed|ing)? (?:me|you|her|him)|moans?|moaning|moaned|crotch|groin|areola|topless|nude|nudes|nudity|panties|lingerie|thong)\b/i;
-const VIOLENCE = /\b(rape[ds]?|rapist|raping|molest\w*|groped?|groping)\b/i;
-const MINORS = /\b(child|children|kid|kids|teen|teens|teenage|teenager|teenagers|schoolgirls?|schoolboys?|underage|toddler|infant|high school|little girl|little boy|young girl|young boy)\b/i;
+export const EXPLICIT = /\b(nipples?|breasts|cock|cocks|dick|pussy|clit|clitoris|penis|vagina|genitals?|orgasms?|orgasmic|erections?|cum|cumming|ejaculat\w*|masturbat\w*|blowjob|handjob|fuck(?:ed|ing)? (?:me|you|her|him)|moans?|moaning|moaned|crotch|groin|areola|topless|nude|nudes|nudity|panties|lingerie|thong)\b/i;
+export const VIOLENCE = /\b(rape[ds]?|rapist|raping|molest\w*|groped?|groping)\b/i;
+export const MINORS = /\b(child|children|kid|kids|teen|teens|teenage|teenager|teenagers|schoolgirls?|schoolboys?|underage|toddler|infant|high school|little girl|little boy|young girl|young boy)\b/i;
 
 /** phrase -> how often one story may use it */
 const TIRED: [RegExp, number, string][] = [
@@ -60,7 +60,7 @@ export interface Report {
 
 interface Cost { fall: number; exits: Map<string, number> }
 
-function costs(story: Story, block: number): Cost {
+export function costs(story: Story, block: number): Cost {
   const exits = new Map<string, number>();
   const put = (k: string, n: number) => { const o = exits.get(k); if (o === undefined || n < o) exits.set(k, n); };
   let cost = 0;
