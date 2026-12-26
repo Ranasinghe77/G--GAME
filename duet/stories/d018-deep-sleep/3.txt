@@ -1,0 +1,112 @@
+== 3 | The Interval | theatre-wings
+
+:: interval
+Behind the curtain, the volunteers are led off into the wings to sit on a bench and "rest" until the second half. Valentin vanishes into his dressing room. The stag-party men open a can each.
+The woman in the sequinned waistcoat sits down on the bench next to you, crosses her legs, and looks at you.
+juniper: Juniper. I've worked with him for nine years.
+juniper: You're not under.
+She says it very quietly, without any expression at all.
+juniper: None of them are. Nobody ever has been. Not in nine years. He can't do it. He's never been able to do it. Everybody who comes up on that stage pretends, because it's more fun than not, and because six hundred people are watching, and because once you're up there you'd rather do the dance than be the one who didn't.
+juniper: But you're the best I've ever seen. You didn't break once.
+juniper: So I want to know. Are you going to tell them?
+? She is waiting for an answer. In ten minutes the curtain goes up.
+* "No. I'm going to finish it. Every command." [finishing]
+    juniper: Good. I'll make sure he gives you the best ones.
+* "What if I took over the second half?" [plotting]
+    Juniper looks at you for a long time. Then, for the first time all night, she smiles.
+    juniper: I've wanted somebody to do that for nine years.
+* "Does he know you know?" [asked_valentin]
+    juniper: He knows. He doesn't know I know he knows. It's a very long marriage.
+    juniper: Well. It's not a marriage. It feels like one.
+~ bea
+< you are going to make me cook for a WEEKEND aren't you
+< the invisible clothes. I nearly died. a man behind me fainted
+< are you actually under? tell me the truth
+? Bea's message is waiting on your phone.
+* > completely under. can't remember a thing. who is this
+    < I HATE YOU
+* > second half is going to be worse. stay in your seat [warned_bea]
+    < oh no
+    < oh YES
+* Don't answer. Stay in character, even backstage. [in_character]
+    You put the phone face down on the bench without reading the rest. Juniper sees, and nods once.
+-> second_half
+
+:: second_half
+The curtain goes up. The volunteers are back in their chairs. Valentin comes on in a different cape, white this time, lined with gold.
+valentin: Ladies and gentlemen, for the second half, one volunteer only.
+He looks along the row. Juniper, in the wings, catches his eye and nods at you. He nods back.
+valentin: The lady at the end. Who has been so very obedient.
+He brings your chair to the middle of the stage, under the light, and sits you in it, and stands behind you, and the rest of the volunteers are led off.
+valentin: When I snap, you will be the most beautiful woman in the world. And you will know it. And you will want everybody here to know it too.
+He snaps.
+? Six hundred people are watching. You are, apparently, the most beautiful woman in the world.
+* Stand up and walk round the stage like a goddess, looking at each part of the audience as if you were deciding who was worthy. [goddess]
+    You walk slowly. You look at the stalls. You look at the circle. You look at the gallery. You look at a man in the third row, and he blushes, and then you look past him at Bea, and she covers her face. You take your time. You know exactly how long six hundred people will wait for you to look at them.
+* Sit back in the chair and let them come to you: beckon a volunteer up from the audience to kneel and compliment you. [beckoned]
+    You crook a finger at the front row. A middle-aged man in a holiday shirt comes up the steps as if pulled by a string, kneels in front of your chair, and tells you, in front of everybody, that you have the loveliest feet he has ever seen. You hold one out. He kisses the toe of your sandal. The theatre screams.
+* Fall in love with your own reflection in Valentin's pocket watch. [mirror_watch]
+    You take his watch out of his waistcoat pocket and hold it up and gaze into the silver back of it, and sigh, and kiss it, and fall in love with yourself so completely and so tenderly that the audience laughs and then goes quiet, as if they were watching something private.
+-> last_command
+
+:: last_command
+valentin: And now. The end of the show. When I count to three and snap, you will wake up, refreshed and happy, and you will remember nothing.
+valentin: One.
+Juniper, in the wings, is looking at you. Bea, in the third row, is on the edge of her seat.
+You have perhaps two seconds to decide what happens when he gets to three.
+valentin: Two.
+? He raises his hand to snap.
+* Let him finish. Wake up on three, confused, remembering nothing, and take the bow. -> applause_end
+* Catch his hand before he can snap. -> turned_end
+* Stand up on two, and start walking, eyes open, as if the music were still playing, towards the back of the stage. -> sleepwalk_end
+
+:: applause_end
+valentin: Three.
+He snaps. You open your eyes. You look round as if you have never seen a theatre before in your life. You look at your bare feet and the cardigan on the floor and the sandals by the chair and the six hundred people, and you put your hand over your mouth and ask, in a small voice, what happened.
+The theatre goes wild.
+Valentin holds out his hand to help you up for the bow, and you take it, and you bow, and six hundred people stand up.
+{if finishing}
+In the wings, Juniper is clapping, slowly, with her clipboard under her arm.
+{/if}
+Back in the third row, at the end of the show, Bea is waiting with your cardigan.
+bea: You were under. You must have been. Nobody would do the invisible clothes on purpose.
+You look at her blankly and ask who she is. She hits you with the cardigan.
+You never tell her. She cooks for you for a weekend, and complains the whole time, and you let her think, forever, that the Great Valentin really did it.
+!end applause
+
+:: turned_end
+You reach up and catch his wrist before his fingers can meet.
+The theatre gasps. Valentin looks down at you. You look up at him, eyes wide open, perfectly awake.
+Then you stand up, take the silver watch out of his waistcoat, hold it up in front of his face, and swing it.
+{if plotting}
+In the wings, Juniper is mouthing the words you agreed on.
+{/if}
+? He is staring at the watch. Six hundred people are holding their breath.
+* "You are getting very sleepy." And keep swinging until he closes his eyes. [put_him_under]
+    He looks at the watch. He looks at you. He looks at the audience, all six hundred of them, waiting.
+    Then the Great Valentin, who has never hypnotised anybody in his life, closes his eyes and lets his head drop, because he has been on stage for thirty years and he knows a good ending when he sees one.
+* "When I snap, you'll believe your cape is invisible." [invisible_cape]
+    You snap. He throws his arms open and looks down at himself in horror, in his fully visible white cape, and the audience screams so loudly that the band stops.
+* Hand the watch to Juniper and let her do it. [juniper_does]
+    Juniper walks out of the wings for the first time in nine years, takes the watch, and swings it in front of her partner's face, very slowly, and says sleep in a voice that makes the whole theatre go quiet.
+You do the rest of the show yourself. You make Valentin dance the tango with the man in the holiday shirt. You make him believe he is a film star. You make him believe it is forty degrees, and he takes off the white cape and the gold waistcoat and stands there in his shirtsleeves, fanning himself, while the theatre weeps.
+Afterwards, in his dressing room, he pours you a glass of something and laughs until he has to sit down.
+valentin: Thirty years. Nobody ever turned it round. You've got a job if you want one.
+!end turned
+
+:: sleepwalk_end
+You stand up on two.
+Your eyes are open but you don't look at anybody. You walk slowly, as if you were still hearing the tango, barefoot, past Valentin with his hand still raised, past the empty chairs, towards the back of the stage, where there is a door.
+valentin: Three.
+He snaps. You keep walking. The audience doesn't know whether this is part of the show. Neither does he.
+? The stage door is in front of you. It opens onto the end of the pier.
+* Open it and walk out onto the pier, into the night, still sleepwalking. [out_pier]
+    You open it. The sea air comes in. You walk out onto the end of the pier, barefoot, in your summer dress, in the dark, with the lights of the town behind you across the water, and behind you, the whole audience, who have got out of their seats and followed you out of the theatre to see what you'll do.
+* Stop in the doorway and turn round, slowly, and smile at the audience, and then go. [turned_smile]
+    You stop in the doorway with the night behind you and turn round and look at six hundred people, and smile, just once, so that every one of them wonders, and then you step out and close the door.
+* Hold out your hand behind you without looking, and wait for somebody to take it. [held_hand]
+    You hold your hand out behind you. There is a long moment. Then somebody takes it. It is Juniper. She walks out of the theatre with you, onto the pier, without a word.
+On the end of the pier there is a bench, and you sit on it in the dark with the sea under you and the theatre lights behind, and Bea finds you there ten minutes later with your sandals and your cardigan.
+bea: Are you awake? Are you actually awake?
+You don't answer. You never do. The Great Valentin puts a new line in his act the following week: at the end of every show, he snaps his fingers at the stage door, and waits to see if anybody walks through it.
+!end sleepwalk
