@@ -1,0 +1,108 @@
+== 3 | The Hour | cathedral-square
+
+:: grotto_visit
+Kit unzips the door. The cold comes in. You step out of the globe onto the cobbles of the cathedral square, barefoot, in red velvet, with fake snow in your hair and on your shoulders, and the crowd parts to let you through.
+It is ten metres to the grotto. It is ten metres of frozen cobbles, between two walls of people, every one of them looking. Out here, without the plastic between you and them, they are close enough to touch, close enough to see the goosebumps on your arms and the snow melting on your bare back, and nobody looks away.
+You walk them.
+{if barefoot or slow_heels or threw_heels}
+Your bare feet are so cold that they burn.
+{/if}
+The queue at the grotto steps aside. The red door opens. You go in.
+Inside, it is warm and red and small and smells of oranges, and Father Christmas is sitting on his throne with his hands on his knees, and when you sit on one of them, in your short dress, he laughs a deep warm laugh into his beard.
+oswin: Ho ho ho. And what would you like for Christmas, young lady?
+The door of the grotto is open. The whole queue is watching through it. So, through the window, is half the market.
+? He is waiting for your answer. So is everybody else.
+* "To stay in the globe the whole hour." [wish_hour]
+    oswin: Then you'd better get back in it. You've got eleven minutes.
+    He lifts you off his knee and sets you on your feet and opens the grotto door for you, like a gentleman.
+    -> hour_end
+* "A snowball fight. The whole market. Right now." [wish_snowball]
+    oswin: Oh, my dear. I've wanted one of those for twenty years.
+    -> snowball_end
+* "To know who you really are." [wish_name]
+    He goes very still under the beard.
+    -> beard_end
+
+:: globe_visit
+You wag your finger at the little window. Then you beckon.
+Through the plastic of the globe and the glass of the grotto, you watch Father Christmas look at you for a long time. Then he stands up. He says something to the elf at the grotto door. He comes out, in his red suit, and walks across the cobbles through the crowd, which goes wild, to the snow globe, and taps on the plastic.
+Kit unzips the door. Father Christmas, who is big, gets into the snow globe with some difficulty, and stands beside you on the snowy floor, and Kit turns the dial to blizzard.
+? You are inside a snow globe with Father Christmas, and the whole market is watching.
+* Dance with him in the blizzard. [danced_santa]
+    He dances beautifully. He waltzes you round the little painted village in the snow, barefoot and red-suited, and the crowd outside sings a carol in time, and the choir on the cathedral steps, hearing them, joins in.
+* Sit on his knee in the globe, on the platform, for a photo. [knee_photo]
+    He sits on the edge of the platform. You sit on his knee. Two hundred phones go up outside. The photo is in every paper in the city the next morning: a woman in red velvet on Father Christmas's knee in a snow globe in a blizzard.
+* Pull his beard, just a little, to see if it's real. [pulled_beard]
+    It isn't. It comes off in your hand. Underneath is a face that half the crowd outside knows very well.
+    -> beard_end
+-> hour_end
+
+:: beard_dare
+You hold your hand out of the grille. Kit gives you the chalk. Greta holds up the blackboard against the plastic, and you write your counter-dare on it backwards, letter by letter, so the grotto can read it.
+TAKE OFF THE BEARD.
+The crowd reads it out loud. Then it starts chanting it.
+Through the window of the grotto, Father Christmas looks at the blackboard for a long time. Then he comes out of his grotto, slowly, and walks across the cobbles to the globe, through the chanting crowd, and stands in front of you, on the other side of the plastic.
+He puts one gloved hand on the globe.
+? He is waiting to see what you do. The crowd is chanting.
+* Put your hand against his through the plastic, and nod. [nodded]
+    You put your hand flat against his. You nod. He nods back.
+* Shake your head, and rub the dare off the board with your sleeve. Let him keep his secret. [let_him]
+    You rub it out. The crowd groans. Father Christmas, on the other side of the plastic, puts his hand on his heart and bows, very low, and goes back to his grotto with his beard on.
+    -> hour_end
+* Ask Kit to open the zip, so he can take it off in here, where only you can see. [only_you]
+    Kit opens the zip. Father Christmas leans in, so that only his head is inside the globe, in the snow, and takes off the beard, and you see his face, and he puts a finger to his lips.
+    -> hour_end
+-> beard_end
+
+:: hour_end
+At nine o'clock the cathedral bell strikes the hour, and the snow globe has had its living figure for sixty minutes exactly.
+Kit turns the dial down. The snow slows, and falls, and settles, and you are standing on the little platform in red velvet, barefoot, white with snow from your hair to your toes, in front of a thousand people, who have been watching you for an hour and who are not going home.
+Greta, outside, is standing on her stall counter with the bucket over her head.
+greta: Four thousand! Four thousand and eleven! For the hospital!
+The crowd cheers so loudly that the choir on the cathedral steps stops singing to see what's happening.
+? Kit is holding the zip, ready to let you out.
+* Step out, and take a bow on the red base of the globe. [bowed]
+    You step out onto the red and gold base and bow, and the snow falls off you in a cloud, and a thousand people applaud a woman in a red party dress who has stood in a snow globe for an hour in the cold for the city hospital.
+* Stay inside one more minute, alone, while the last snow falls. [stayed]
+    You stay. You stand in the middle of the globe as the last of the snow settles round you, with the market golden and blurred outside, and a thousand faces looking in, and you feel, for one minute, exactly like the figure in a snow globe on somebody's shelf: perfectly still, perfectly looked at, perfectly happy.
+* Pull Greta inside with you, and Kit, and make him turn it to blizzard one last time. [all_inside]
+    The three of you stand in the globe in a blizzard, laughing, while the crowd outside sings, and when the snow stops, you are three white figures, and the market applauds all of you.
+The hospital gets a new ward, with your photograph on the wall of it: a woman in red in a snow globe, waving.
+Greta's stall sells out of mulled wine for the first time in its life.
+!end hour
+
+:: snowball_end
+Father Christmas stands up from his throne and goes to the grotto door and throws it open and roars, in a voice that carries across the whole cathedral square: SNOWBALL FIGHT!
+Kit hears it. Kit has been waiting all his life for this. He takes the snow machine off its stand, points the hose of it straight up out of the top of the globe, and turns the dial to blizzard.
+A great white column of fake snow goes up out of the snow globe into the dark sky over the cathedral square, and comes down over the whole market like a real snowstorm.
+? Five thousand people are standing in falling snow. You are barefoot in the middle of it.
+* Throw the first snowball, straight at Father Christmas. [first_ball]
+    It hits him on the beard. He laughs so hard that he sits down in the snow.
+* Climb up on the carousel and throw from the top of a golden horse. [carousel]
+    You climb up on a golden horse on the carousel in your red dress and throw snowballs from it as it goes round, and every time you come round, the crowd throws back.
+* Throw one at Greta, on her stall, who has been selling tickets to you all afternoon. [hit_greta]
+    It hits her in the mulled wine. She comes over her own counter after you.
+The whole market fights. Five thousand people in coats and scarves and Christmas jumpers, throwing fake snow at each other in a cathedral square, with a woman in red velvet and bare feet in the middle of it all, and Father Christmas, and the choir, who stop singing and join in, and a man with a dog, and the women in antlers.
+At ten o'clock, the bishop comes out of the cathedral to complain, and somebody hits him with a snowball, and he joins in too.
+The council has to sweep fake snow out of the cathedral square for a week. They don't complain. They put it on the market poster for next year.
+!end snowball
+
+:: beard_end
+He takes off his beard.
+It is a slow, careful thing. He unhooks it from one ear, then the other, and lowers it, and the crowd round the globe goes silent, because the face under it is one that every person in the city knows from the side of every bus and the front of every newspaper.
+It is the mayor.
+Oswin Thackeray, mayor of the city for twelve years, sixty-six, with a red face and a white moustache of his own, standing in a Father Christmas suit in the middle of the cathedral square with his beard in his hand.
+oswin: Twenty years. I've done the grotto for twenty years. Nobody knew. My wife thinks I go to the bridge club.
+oswin: I did it because it's the only night of the year anybody tells me what they actually want.
+? The crowd doesn't know whether to laugh or cheer. Neither does he.
+* Start the applause. [started_applause]
+    You clap. Alone, at first, in the globe. Then the crowd, then the whole square. The mayor stands there in his red suit with his beard in his hand, being applauded by five thousand people, and wipes his eyes on the beard.
+* Make him promise to put the beard back on and finish the night. [back_on]
+    He promises. He puts it back on, crookedly, and goes back to his grotto, and the queue outside it is three times as long as it was before.
+* Ask him, in front of everybody, what he wants for Christmas. [asked_him]
+    He thinks about it for a long time.
+    oswin: To do this one more year. In the beard. Without anybody knowing.
+    The whole square promises him. Not one person tells.
+Your hour in the globe raises more for the hospital than the whole market raised the year before. The mayor makes up the rest himself, out of his own pocket, in Father Christmas's name.
+Next December, the sign on the snow globe says THE LIVING FIGURE again, and the grotto beside it has a Father Christmas whose moustache is not quite the right colour, and nobody says a word.
+!end beard
