@@ -1,0 +1,109 @@
+== 3 | The Secret | spa-garden
+
+:: critic
+The man in the panama hat comes down into the mud room himself.
+He is tall and thin and grey, in a crumpled linen suit, with a notebook in his hand, and he walks across the warm stone to the bench where you sit, a woman made of drying clay, and looks at you for a long time.
+august_vane: August Vane. I write about restaurants. I'm here to decide whether this one keeps its star.
+august_vane: I've been coming to the Bellavista for thirty years. The food has got worse every year. The view has got better. This is the first lunch in thirty years where nobody has looked at their plate.
+He looks at Carmela, at the door.
+august_vane: And I have always wanted to know what's in the mud.
+Carmela comes across the room. She stands beside your bench. She looks at the critic, and at you, and at the terrace above, where thirty diners are leaning over the glass, and she sighs.
+carmela: Garden soil. From the kitchen garden. Clay from the lake shore. Lavender. Warm water.
+carmela: There is no volcanic spring. There never was. My grandmother made it up in nineteen twenty-five, to get the guests to come. I mix it myself, every morning, at six, in a wheelbarrow.
+carmela: It's very good for you anyway.
+The critic writes this down. Then he looks at you.
+? The mud on your face is so dry that you can hardly move your mouth. Both of them are waiting for you to say something.
+* "Write that. It's the best thing in the hotel." [write_it]
+    august_vane: That the mud is from a wheelbarrow?
+    You tell him that the mud is the only thing in the whole hotel that somebody makes every morning with her own hands. He looks at you for a long time. Then he writes that down too.
+* "Don't write it. Let them keep the secret." [keep_secret]
+    august_vane: I'm a critic. I write everything.
+    You tell him that some things are better if nobody knows. He looks at Carmela. He looks at the terrace. He closes his notebook.
+* "Get in the bath and find out for yourself." [get_in]
+    He looks at the bath. He looks at his linen suit. He looks at you, a woman covered from head to foot in drying clay, and you can see him thinking about thirty years of bad lunches.
+-> lottie_dare
+
+:: lottie_dare
+Lottie leans over the glass roof from table one, right above you, and calls down through a pane that has been propped open for air.
+lottie: Last dare! When you walk the terrace, every table has to pay you a compliment! Out loud! And you have to stop at every one and wait for it!
+There are fifteen tables on the terrace. Every one of them heard. A cheer goes round the whole glass roof.
+Carmela hands you a white towel, and then, looking at the terrace, takes it back.
+carmela: You won't need that. Not for this.
+? Fifteen tables, fifteen compliments, and a long walk in nothing but dry clay.
+* Agree, and decide you'll curtsey to every table after each compliment. [curtsey_each]
+    You tell Lottie through the glass that you'll curtsey. The terrace cheers the word curtsey as if it were a goal.
+* Agree, and add that every table has to give you one of their desserts too. [desserts]
+    The terrace roars. Somebody shouts that they'll order more. The pastry chef, who has come out of the kitchen to see, holds up both thumbs.
+* Agree, if Lottie walks the terrace beside you and has to thank every table herself. [lottie_walks]
+    lottie: I'm having lunch.
+    The terrace shouts her down. She puts down her fork.
+-> terrace_walk
+
+:: terrace_walk
+carmela: You're dry. It's time. The shower is at the end of the terrace, in the garden.
+The way to the shower is up the stone steps from the mud room onto the dining terrace, and then the whole length of the terrace, forty metres, past every table, through the middle of lunch, to a garden gate at the far end, and through it, a lawn with an old copper shower on a post in the middle of it, under a lemon tree, in full view of the whole terrace.
+You stand up. The dry mud cracks all over you like old paint. Bits of it fall off. You are pale grey from head to foot, cracked like a dry riverbed, and you walk to the steps, and up them, very slowly, because your knees won't bend, and onto the terrace.
+Thirty diners turn round in their chairs.
+{if curtsey_each}
+At the first table, an old man in a blazer tells you that you are the finest thing he has seen at lunch since nineteen seventy. You curtsey. It cracks your knees. The table applauds.
+{elif desserts}
+At the first table, a woman in pearls says you are a work of art, and hands you a lemon tart, which you eat in one bite through a mouth of clay.
+{elif lottie_walks}
+Lottie walks beside you, mortified, saying thank you to every table on your behalf.
+{/if}
+? The terrace is forty metres long. Every table is full. The garden gate is at the far end.
+* Walk the whole length of it slowly, like a statue come to life, nodding to each table. -> statue_walk
+* Walk it fast, crackling, and go straight through the gate to the shower. -> shower_end
+* Stop at table seven, sit down opposite the critic, and order lunch. -> review_end
+
+:: statue_walk
+You walk like a statue that has just come to life and isn't sure about it yet: slowly, stiffly, with your arms a little out from your sides, nodding gravely to each table as you pass, and bits of dried mud falling off you onto the white tablecloths.
+The terrace is helpless. An old lady at table four takes a picture. A man at table nine stands up and bows. A waiter with a tray of desserts freezes, and you take a spoon off his tray as you pass, very slowly, and eat a mouthful of his tiramisu with your clay hand, and put the spoon back.
+At the garden gate, you stop.
+? The garden is beyond the gate. On the lawn, among the lemon trees, there is an empty stone plinth where a statue used to be.
+* Step up onto the plinth in the garden, and stand there, perfectly still, as the hotel's new statue. -> statue_end
+* Go on to the shower. -> shower_end
+* Turn round at the gate and bow to the whole terrace. [bowed]
+    You bow. Dried mud falls off you in a shower. The terrace gives you a standing ovation.
+    -> statue_end
+
+:: statue_end
+You climb onto the old plinth among the lemon trees, and turn to face the terrace, and stand still.
+You stand there, in the sun, made of cracked grey clay from your hair to your toes, with one hand on your hip, and you don't move, and the terrace watches you, and lunch goes on around you, and nobody can stop looking.
+A wedding party arrives at three for a reception in the garden, and walks past you, and doesn't realise you're real until you wink at the bride.
+At four, the critic comes out into the garden with his coffee and sits on the bench in front of your plinth and looks at you for a long time.
+august_vane: I'm keeping the star. I'm keeping it for the statue.
+His review the next week says that the food at the Bellavista is no better than it was, and that the view is the best in the country, and that the hotel has a new statue in the lemon garden that is the most beautiful thing he has seen in thirty years of lunches, and that he was not able to find out what it was made of.
+Carmela puts the plinth back on the garden tour, and every Saturday in summer, somebody stands on it.
+!end statue
+
+:: shower_end
+You go through the garden gate onto the lawn, crackling with every step, and the terrace turns its chairs round to watch.
+The outdoor shower is an old copper rose on a post under a lemon tree, with a brass chain to pull, and a stone floor, and no walls at all.
+You stand under it. You look back at the terrace. Thirty people with their desserts forgotten are looking at you over the garden wall.
+? You have the chain in your hand.
+* Pull it, and stand still, and let the water wash you clean in front of everybody. [stood_still]
+    The water comes down cold and hard, and the mud comes off you in great grey sheets, from your hair, from your face, from your shoulders, down your body in rivers, and you stand under it with your eyes closed and your face up, and slowly, out of the clay, a woman in a thin grey swimsuit appears, and the terrace watches the whole thing in silence, and then applauds.
+* Pull it, and dance under it, and let the water and the mud go everywhere. [danced_shower]
+    You dance. The mud goes everywhere, over the lawn, over the lemon tree, over the stone floor. The terrace starts clapping in time. A waiter comes out with a tray of champagne and gets splashed and doesn't mind.
+* Call Lottie down from the terrace and make her stand under it with you. [lottie_shower]
+    She comes down. She stands under it with you, fully dressed, and you pull the chain, and the two of you are soaked together, and the mud runs off you onto her, and she screams, and the terrace loves it.
+When the last of the mud has gone, Carmela is standing at the edge of the lawn with a white robe over her arm.
+carmela: Every Saturday. If you like. I'll mix you a fresh barrow.
+!end shower
+
+:: review_end
+You walk to table seven. You pull out the chair opposite the critic. You sit down on it, in dried clay, and it cracks, and mud falls on the white tablecloth, and you ask the waiter for the menu.
+The terrace goes silent.
+August Vane looks at you over his coffee for a long time. Then he takes off his panama hat and puts it on the table.
+august_vane: In thirty years, nobody has ever sat at my table.
+? The waiter is standing beside you with the menu, waiting.
+* Order the whole tasting menu, and make him eat it with you, course by course, and tell you what's wrong with every one. [tasting]
+    You eat seven courses together, crackling. He tells you everything that is wrong with each one. You tell him everything that is right. The kitchen comes out to listen. By the fifth course, the chef is sitting at the table too.
+* Order only the bread, and ask the kitchen to make it the way Carmela makes the mud: with their hands, from the garden. [garden_bread]
+    The kitchen takes an hour. When the bread comes, it is warm, rough, made from flour and herbs from the kitchen garden, and the critic eats a slice and closes his eyes.
+* Order nothing, and instead tell him about the wheelbarrow, and the grandmother, and let him write it down. [told_story]
+    You tell him all of it. He writes for forty minutes without stopping.
+His review the next week is a whole page. It says that the Bellavista's food is tired, and its service is slow, and its mud is made in a wheelbarrow by a woman who gets up at six, and that the best lunch he has had in thirty years was eaten opposite a woman made of clay.
+The restaurant keeps its star. The chef starts making the bread himself. The terrace is booked until Christmas.
+!end review
