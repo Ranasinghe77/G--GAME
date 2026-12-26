@@ -1,0 +1,39 @@
+== 3 | 4:45 PM: Harvest Drum | harvest-drum
+
+:: center_vat
+Golden four-forty-five sun lights soaring purple mist bright across the iron-banded oak vat as thirty ecstatic villagers crowd elbow to elbow clapping furious final rhythm round stone paving. Fresh juice glistens wine-dark clear up past your knees below bright yellow knotted cotton glowing fearless against warm cypress green. Warm scent of crushed skins, olive wood embers, and late autumn honey rolls thick over the limestone rim while brass lanterns flicker awake early beside the cellar arch.
+
+Heat pulses electric across your bare sunlit shoulders. Zero shy shame dims your laugh now — every beaming stare ringing the courtyard fuels radiant daring while Beatrice Moretti perches rigid across the opposite rim clutching her wooden ladle white-knuckled beside spotless dry linen trousers. Nearby grape-pickers nudge laughing elbows watching her polished white cuff twitch impatient against the wet wooden post.
+
+beatrice: Final drum round, {name}! Outlast Song Three without stepping down — or tell thirty smiling diners who kissed your mouth behind the barrel racks last August!
+
+{if aldo_deal or called_wage or cellar_promise}
+Across beside the booming leather drum, patriarch Aldo Ferraro lifts one solid brass wine bell poised high behind his knee — waiting bright and dangerous for the exact signal exposing his proud daughter's withheld summer barrel bonus live before Verona.
+{/if}
+
+Directly beside the dripping stave rim leans Lorenzo Barbieri barefoot and dazzling in rolled faded denim, dark gaze blazing unguarded devotion waiting to catch whichever bold move claims the sunset feast.
+
+? Thirty beaming villagers roar loud drum rhythm while foaming purple grapes swirl knee-deep around yellow cotton, Beatrice guards white linen stiff across the rim, and Lorenzo waits electric one reach away. How do you finish Purple Oak?
+* Grab Lorenzo's purple-stained wrist bold hauling him laughing barefoot over the wet stave straight into foaming grapes beside you, claiming last August's cellar kiss fearless while thirty locals erupt cheering. [pick_cellar_kiss] {if cellar_spark or august_kiss or shared_rim_breath or cellar_promise or rested_arch} -> end_cellar_kiss
+* Nod bright toward Aldo Ferraro's poised brass wine bell exposing Beatrice's overdue summer bonus loud across the courtyard, forcing the proud heiress barefoot into purple juice while Lorenzo gets paid in full. [pick_double_vat] -> end_double_vat
+* Hop graceful clear off the wet pine rim splashing purple trails radiant past cheering tables, breezing barefoot down the sunlit cypress lane owning nobody one harvest song. [pick_purple_walk] -> end_purple_walk
+* Climb silent down the rear ladder letting Beatrice claim loud harvest applause while Lorenzo shoulders his packed drawknife quietly heading north toward Florence alone. [pick_quiet_stain] -> end_quiet_stain
+
+:: arch_shade
+Cool limestone vault shadows frame the wide rear archway linking Verona's roaring grape-crush courtyard straight to silent aromatic oak barrel rows. Golden afternoon beams slice slanted amber dust shafts lighting bright yellow knotted cotton damp with sweet purple mist beside Lorenzo Barbieri's rolled denim sleeves. Cool moisture glistens softly down aged stone piers while tall iron hoops smell sharp of toasted oak and dark autumn wine sleeping deep inside the racks.
+
+Here two breathless feet inside hushed stone shelter, thirty cheering villagers fade gentle beneath booming calfskin thumps. Lorenzo rests one warm hand light atop his strapped leather drawknife roll watching your radiant glowing mouth with fierce aching hope.
+
+lorenzo: One loud drum round left outside, {name}. Say one word and I unpack these tools forever — stay silent and the nine o'clock bus takes me past Florence hills before dawn.
+
+{if cellar_spark or august_kiss or shared_rim_breath or cellar_promise or rested_arch}
+Dizzy electric heat sparks sizzling clear through every pulse beat. Last August's dark barrel aisle never went cold — only simmered fierce waiting for one bright afternoon brave enough to step out beneath cypress sun together.
+{/if}
+
+Beyond the stone rim, Beatrice bangs her dipping ladle loud across timber staves calling sharp for Song Three's verdict — wholly blind to patriarch Aldo resting firm beside his brass bell waiting to turn white linen wine-dark.
+
+? Warm amber dust shafts light bright yellow cotton and purple-stained knuckles while Lorenzo holds his packed leather roll breathless two feet away. Which ending claims Verona?
+* Step warm inside Lorenzo's waiting reach kissing him fearless beneath ancient limestone before strolling hand in hand straight out into the foaming purple oak vat while thirty diners cheer. [arch_pick_love] {if cellar_spark or august_kiss or shared_rim_breath or cellar_promise or rested_arch} -> end_cellar_kiss
+* Flash Lorenzo one dazzling wicked grin telling him to leave his drawknife right on the barrel before striding radiant out beside Aldo's drum to force Beatrice barefoot into purple juice. [arch_pick_power] -> end_double_vat
+* Squeeze Lorenzo's warm wrist light once smiling radiant before hopping playful past glowing stone arches barefoot down sunlit cypress lanes wholly unowned. [arch_pick_free] -> end_purple_walk
+* Drop your gaze gentle unable to fight loud terrace spectacle today, watching Lorenzo bow quiet stepping past stacked barrels toward the Florence lane alone. [arch_pick_bitter] -> end_quiet_stain
