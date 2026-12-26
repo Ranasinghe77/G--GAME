@@ -1,0 +1,199 @@
+== 3 | Third Period | arena-ice
+
+:: shot_setup
+The red line runs across the ice under your feet like a line in a contract.
+At the far end, in front of the empty goal, the ice crew has set up a white board with a slot cut out of the bottom. From here the slot looks like a mail box. From here it looks like a joke.
+Ragna hands you a stick. It is taller than you expected and the blade is wrapped in black tape.
+ragna: One puck. One shot. If it goes through, the car is yours. If it doesn't, you still get a hot dog, and the whole city gets a replay.
+The screen above you shows you from three angles at once: the front, the side, and one from somewhere high up that can only be camera two.
+{if revenge}
+In section F, Noor is on her feet with both hands over her mouth. She has stopped eating popcorn, which is how you know she is nervous.
+{elif accepted}
+In section F, Noor is on her feet filming you with her phone held up in both hands.
+{/if}
+bjarne: KEEP YOUR HEAD DOWN! WATCH THE PUCK, NOT THE BOARD!
+You can hear him from the other side of the arena. Everybody can.
+{if for_bjarne}
+ragna: He gets on the wall either way. I keep my promises.
+{/if}
+? The arena goes as quiet as nine thousand people can go.
+* Do exactly what Bjarne shouted. Head down, slow, all wrists. [aimed]
+    You stop listening to the crowd. You look at the puck. You think of nothing at all.
+* Wind up like a professional and hit it as hard as you can. [slapped]
+    You lift the stick over your shoulder. Behind you, somebody in the ice crew ducks.
+* Turn to the crowd and ask them to count you in. [counted]
+    You hold up three fingers. The whole arena counts with you: three, two, one.
+* Hand the stick back to Ragna. "Actually, I want to see the replay first." -> refuse_shot
+-> shot
+
+:: refuse_shot
+ragna: The replay of what? You haven't done anything yet.
+You point at the big screen, where camera two has been running your walk across the ice on a loop, in slow motion, with the wobble and the hem and everything.
+ragna: Ah. That replay.
+? The whole arena is watching you watch yourself.
+* Laugh, take the stick back and shoot without looking. [counted] -> shot
+* Wave up at camera two and mouth "turn it off". -> kiss_cam
+* Lie down on the ice right there and make an angel in the snow. [angel] -> miss
+
+:: shot
+You hit it.
+{if aimed}
+It is not a pretty shot. It slides, slow and flat and boring, all the way down the ice in a dead straight line, and the arena holds its breath, because slow and boring is exactly what goes through slots.
+It goes through the slot. It doesn't even touch the sides.
+-> scored
+{elif slapped}
+It is a magnificent shot. The puck leaves the ice, flies the whole length of the rink at head height and hits the top of the board with a crack like a gunshot.
+The board falls over. The puck goes nowhere near the slot. Your heels go out from under you on the follow-through, and you sit down on the ice, hard, in gold sequins, in front of the whole city.
+-> miss
+{else}
+Nine thousand people say one, and you hit it, and it slides away towards the board while they scream at it as if screaming could steer.
+It hits the edge of the slot, spins once, and stops on the line. Half in. Half out.
+ragna: Ladies and gentlemen, we are going to the replay!
+They go to the replay. Camera two shows it from above, very slowly. The puck is not through.
+On the screen, behind the puck, in the corner of the shot, you are celebrating far too early, with both arms in the air and the dress halfway up your thighs.
+-> miss
+{/if}
+
+:: scored
+The noise is like a building falling down.
+Ragna is screaming into the microphone, and nobody can hear what she says. The ice crew are running. The man on the ice machine is honking a horn you didn't know it had.
+{if heels}
+You jump, which is a mistake in heels on ice, and you go down on your back with your arms still in the air and the gold dress fanned out round you on the white, and the crowd cheers the fall even louder than the shot.
+{elif barefoot}
+You run in circles on bare feet, screaming, until your toes stop working and you have to be carried off the ice by two men from the crew, one under each arm, waving.
+{else}
+You try to skate a lap of honour and manage three strides before you fall, and you slide the rest of the way to the boards on your front like a seal, waving.
+{/if}
+ragna: THE CAR! SHE WINS THE CAR!
+She presses a set of keys into your hand. They are attached to a fluffy red dice.
+ragna: Bless you. I've been trying to get rid of that car for four seasons.
+? The arena is chanting for you. The screen says: SPEECH!
+* Take the microphone and thank Bjarne, the man who told you to keep your head down. [thanked_bjarne]
+    bjarne: I TOLD HER! I TOLD HER!
+    The screen finds him. He is weeping openly into his thermos.
+* Hold the keys up to camera two and point at the booth. [pointed_booth]
+    High up in the dark, a red light blinks twice.
+* Throw the fluffy dice into section F, straight at Noor. [threw_dice]
+    She catches it. She has never caught anything in her life. Section F lifts her on their shoulders.
+-> slot_end
+
+:: slot_end
+They hang your picture by the bar before the third period is over.
+It is a print from camera two: you on your back on the ice, keys in one fist, dress everywhere, mouth open in a scream. Somebody has written the date and SHE MADE IT on the bottom with a marker.
+{if for_bjarne}
+Bjarne's picture goes up beside yours. It is from the dance cam. His hips are a blur.
+{/if}
+{if pointed_booth}
+After the final siren a note comes down with the hot chocolate waiter. YOU HAVE A CAR NOW. DRIVE ME HOME? It is signed with a drawing of a camera.
+{/if}
+~ noor
+< I am never daring you to do anything again
+< that's a lie. next week. swimming pool. I have ideas
+< also I sold the dare to the arena for two hundred. you can have half
+< also the car. I'll take the car
+> the car is mine. the screen said so
+!end slot
+
+:: miss
+For a second nobody makes a sound. Then nine thousand people decide, all together, that they love you more for missing than they would have for scoring.
+{if angel}
+You lie on your back in the middle of the rink in gold sequins and sweep your arms and legs, slowly, while the cold comes up through the dress. The camera goes straight up above you, and on the big screen you are a gold angel on white, the size of a house.
+{else}
+You are sitting on the ice. Your dress has decided to stay where the slide left it. The big screen shows you in slow motion going down, from three angles, again and again.
+{/if}
+It starts in section F. Somebody shouts your name. Then the section behind Bjarne picks it up, and then the painted man, and then the whole bowl of the arena, louder and louder, until the glass shivers.
+{name}. {name}. {name}.
+ragna: Well. You've ruined my car draw. But you've made my night.
+? You are still on the ice, and they are still chanting.
+* Get up, take a deep bow to every side of the arena, one after another. [bowed] -> home_colours
+* Lie back down and wave at the roof like a starfish. [starfish] -> home_colours
+* Look up at camera two and crook your finger at it. -> kiss_cam
+* Get up, take your shoes, and walk off with as much dignity as the ice allows. [walked] -> home_colours
+
+:: home_colours
+Ragna doesn't let you leave the ice. She takes your hand, lifts it over your head like a boxer's, and walks you along the boards in front of every section while the drums follow you round.
+{if swapped}
+Bjarne's red number 4 goes round the rink with you in it. When you reach row A he is on his feet, both arms up, shouting that he lent you that jersey, that's his jersey, he was there.
+{elif jersey_off}
+The painted man is still waving the blue jersey you threw at him. When you pass section B he pulls it on over his paint and kneels on the stairs in front of you in surrender, which the screen shows from four angles.
+{else}
+The blue jersey is a problem. The home crowd wants it off. You make them earn it: at every section you raise the hem an inch, and they scream, and you pull it back down again, and they scream louder.
+{/if}
+ragna: They want you for the third period. On the boards, with the drum.
+? The drummer is holding out his sticks to you.
+* Climb up on the boards with the drum and lead the third period. [drummer]
+    For twenty minutes you stand on the narrow ledge above the home bench in a gold dress with a bass drum and two sticks, and nine thousand people do what you tell them. When you hit the drum, they shout. When you lift the sticks, they go quiet. When the home side scores, you nearly fall off.
+* Take Ragna's gold microphone and teach the whole arena Noor's napkin rules. [rules]
+    Rule one. Rule two. Rule three. By the third time through, the whole arena can recite them, and section F knows exactly who wrote them.
+* Go back to row A and watch the rest from Bjarne's side. [sat_down]
+    You get a standing ovation all the way back to your seat. Bjarne makes room for you on his embroidered cushion.
+The home side wins four to one. Afterwards the players come out to the centre circle to salute the crowd, and the captain skates over to the boards, takes off his own jersey and hands it to you over the glass.
+The screen writes your name under your face, and for the first time all evening, it gets it right.
+~ noor
+< you were on the local news. twice
+< you are the most famous woman in the city
+< I'm buying the drinks. you won
+!end jersey
+
+:: kiss_cam
+The music changes. A big red heart grows round the edges of the big screen, and the words come up in pink: KISS CAM!
+Inside the heart is you, alone on the ice in the middle of the rink. There is nobody next to you to kiss.
+The crowd notices that. It starts to chant, wanting somebody to come and stand beside you, and the screen pans slowly round the arena, looking.
+It stops at the top of the stands, on a platform under the roof. On a man with headphones round his neck and a pencil behind his ear. The shot is shaky, because he is holding the camera himself and pointing it at himself.
+{if learned_camera}
+You know exactly how he is doing that. He showed you.
+{elif flirted}
+His ears are red. Even at that size, you can see his ears are red.
+{else}
+You have never seen him before, and you know exactly who he is.
+{/if}
+The arena works it out. The chant changes. Come down. Come down. Come down.
+? The camera operator looks at you across the whole arena, waiting for an answer.
+* Beckon him down with one finger. [beckoned]
+    It takes him a minute and forty seconds to get down three staircases and through the tunnel, and the arena counts every second of it. He comes out on the ice in his socks, sliding, with his headphones still on.
+* Point at your cheek: just a cheek. [cheek]
+    He nods, very seriously, and starts down the stairs. The crowd boos the word cheek and then cheers him all the way to the ice.
+* Shake your head, and point at section F, at Noor. [pointed_noor]
+    The camera swings to Noor, who drops her popcorn. Then a phone buzzes in your hand.
+    < please don't make me kiss your friend. I'm coming down
+-> booth_end
+
+:: booth_end
+Jory slides up to you across the ice and stops by grabbing your arm, which is not how he meant to do it.
+jory: Hello. I've never been on this side of it.
+jory: Nine thousand people. How do you stand it?
+{if cheek}
+You turn your cheek to him. He kisses it very carefully. Then you turn your head at the last moment, and it isn't your cheek, and the arena goes up like a firework.
+{elif pointed_noor}
+You lean in before he can say anything else. Behind you, on the screen six metres high, Noor is cheering louder than anybody.
+{else}
+You don't answer. You take hold of his headphones by the band and pull him down to your height, and the heart round the screen starts to flash.
+{/if}
+The kiss lasts as long as the arena wants it to, which is a long time, and when it is over the screen has stopped showing you and is showing, from somewhere, the empty camera platform under the roof.
+jory: Who's pointing camera two?
+High up, a figure in a silver jacket waves at you with a gold microphone.
+ragna: I'm told you two have a car to win. Next week. Same seat.
+Later, much later, in the car park, Jory turns his camera on you for one last shot, and you don't tell him to stop.
+!end booth
+
+:: exit
+You stand up in front of nine thousand people, grab your coat and climb over the back of your seat.
+The booing turns into a wave of laughter as the screen follows you up the stairs. It follows you all the way to the green exit sign behind section C. The last thing it shows is your hand, waving, as the door swings shut.
+Outside the cold is real cold, the clean kind, and the city is quiet. You can still hear them through the walls.
+? Your phone is buzzing.
+* Read Noor's messages. [read_noor]
+    < ok you win. no you lose. you lose and I still feel bad
+    < where are you
+    < there's a man from the arena asking for your number. he says he's camera two
+* Turn it off and walk to the harbour.
+    You walk all the way down to the water in a gold dress and a blue jersey and a long coat, and three people on the way recognise you from the screen and clap.
+* Go back in through the next door along, just to see their faces. [went_back]
+    You get as far as the back of section D. Somebody recognises you, and the whole section stands up and cheers you all the way back down to row A, and then you have to leave again because you are laughing too much.
+In the end you go to the bar round the corner and buy the first round of a month of drinks. Noor turns up ten minutes later in her coat with a hot dog for you.
+{if read_noor}
+She also has a napkin with a phone number on it, and a little drawing of a camera.
+{/if}
+~ noor
+< next time I'll make it easier
+> next time I'm writing the rules
+!end coat

@@ -1,0 +1,145 @@
+== 2 | Intermission | arena-ice
+
+:: siren
+The siren goes for the end of the period, and the woman in silver reaches row A at the same moment.
+ragna: There she is. The girl on the screen.
+She has the voice of someone who talks to nine thousand people for a living and has never once needed the microphone. She leans over the boards so close that you can smell her hairspray.
+ragna: Ragna. I run the intermission. Your friend tells me you never say no to anything.
+~ noor
+< I may have said that
+< in writing
+< to the arena
+ragna: Twenty minutes from now we do Shoot for the Car. One puck, from the red line, through a slot this wide in a board at the far goal.
+She holds up a thumb and finger. They are almost touching.
+ragna: Nobody has made it in four seasons. Tonight I'd like the whole city to watch somebody try. In heels. Under the lights. In that.
+She looks at what you are wearing and smiles like a woman doing sums.
+{if jersey_off}
+ragna: Mostly in that.
+{/if}
+? Bjarne is pretending not to listen. Badly.
+* "Yes. Put me on the ice." [accepted] -> tunnel
+* "First I want to meet whoever's been pointing that camera at me." -> booth
+* "What do I get if I make it?"
+    ragna: The car. A red hatchback with a dent in the door and a heater that works on Tuesdays.
+    ragna: And a picture on the wall by the bar for the rest of your life.
+    bjarne: I've wanted my picture on that wall since nineteen ninety-five.
+    ? Ragna holds out the gold microphone. You can say yes into it, if you like.
+    * Take the microphone and say yes to the whole arena. [accepted] [loud]
+        Your own voice comes back to you from forty speakers. Nine thousand people cheer the word yes. It is very hard to back out of something after that.
+        -> tunnel
+    * "Only if Bjarne gets on the wall too." [accepted] [for_bjarne]
+        ragna: Done.
+        Bjarne puts both hands over his face.
+        -> tunnel
+    * "No. I'm cold and I want to go home." -> refusal
+* "Absolutely not." -> refusal
+
+:: refusal
+Ragna doesn't argue. She doesn't need to. She straightens up, lifts the gold microphone and turns to face the stands.
+ragna: Ladies and gentlemen, the lady in row A says she is too shy.
+The arena knows what to do with that. The booing starts up somewhere near the roof and comes down over you like snow, slowly, warmly, nine thousand people booing in a friendly way, which is so much worse than the real thing.
+The screen comes up again. It shows your face, and under it: TOO SHY?
+~ noor
+< ok this is my fault
+< you can run. I'll buy the drinks. I'll buy them for a YEAR
+< section C exit is right behind you
+? The booing turns into a slow clap. The exit sign glows green behind section C.
+* Grab your coat and run for the exit. -> exit
+* Take the microphone out of Ragna's hand and tell them you'll do it. [accepted] [loud]
+    You don't know where the nerve comes from. You stand up, you take the microphone, and you tell nine thousand people that you have never been shy in your life.
+    The booing turns into the loudest cheer of the night.
+    -> tunnel
+* Point up into the dark at camera two. "Tell him to come down here first." -> booth
+
+:: booth
+Ragna looks at you for a long moment and then laughs.
+ragna: Nobody has ever asked to meet the camera. Third staircase. Mind the cables. You've got ten minutes.
+The third staircase is behind a door marked STAFF and goes up and up, a metal ladder with a handrail, until you are standing on a narrow platform under the roof. The arena is a bowl of light below you. The ice looks like a postage stamp.
+The man behind camera two takes off his headphones. He is younger than you expected, with a pencil behind his ear and a sheet of paper taped to his tripod covered in seat numbers. Row A seat 1 is circled three times.
+jory: Ah. Hello. I'm Jory. I'm sorry. Mostly.
+He points at the monitor in front of him. It shows the crowd in a grid of tiny faces.
+jory: I pick one person every period. I picked you in the queue outside, before your friend ever found me, because you were the only person reading the rules on the back of your ticket and laughing.
+jory: Then she found me and told me about the dare, and I'm not made of stone.
+? Under the roof it is warm, and the whole arena is laid out under your feet.
+* "Show me how it works." [learned_camera]
+    He hands you the controls. A stick for the zoom, a wheel for the focus, a button that puts whatever you are looking at on the big screen.
+    jory: That's the dangerous one. Whatever's in the frame when you press it, nine thousand people see it.
+    You find section F in the grid. You find a woman with popcorn.
+    -> revenge
+* "Do you do this to everybody you like?" [flirted]
+    jory: Only when they're wearing the wrong jersey.
+    He says it to the monitor, not to you, and his ears go red.
+    jory: The screen says what I type. I typed everything after rule two myself.
+    -> revenge
+* "You owe me. Put me on the ice in the next ten minutes and make it look good." [accepted] -> tunnel
+
+:: revenge
+Noor is on the monitor, two hundred metres away and four centimetres high. She has popcorn in one hand and her phone in the other, and she is typing to you.
+~ noor
+< where did you GO
+< are you in the toilets. are you crying. I'm sorry. mostly
+jory: I can put her up. Your call.
+? Your thumb is on the dangerous button.
+* Put Noor on the screen with the words DANCE! under her. [revenge]
+    You press it. Noor's face fills the big screen six metres high, mid-bite.
+    She sees herself and freezes. Then the whole section F turns to look at her, and the drums start, and nine thousand people chant DANCE until she stands up on her seat and does the worst dance anybody has ever seen.
+    You laugh so hard that Jory has to hold the tripod.
+* Type TRUTH OR DARE? and put it up under Noor's face. [revenge] [truth]
+    The screen shows Noor and the words. Section F starts chanting for her to pick.
+    She looks round for help, gives up, and holds up two fingers for dare. Then her phone buzzes in her hand.
+    > it's me. I'm in the booth. dare: tell them who wrote the napkin
+    Noor stands up and tells nine thousand people that she is a terrible friend. She gets a standing ovation.
+* Leave Noor alone and point the camera at yourself instead, on the monitor, just to see. [self]
+    Jory turns the second camera round. There you are on the little screen, up under the roof, flushed and grinning, the arena lights behind you.
+    jory: That's the shot. That's the one I'd use.
+    He doesn't press the button. He just lets you look at yourself the way nine thousand people have been looking at you all evening.
+jory: You should go down. Ragna doesn't wait, and the ice crew will start resurfacing in four minutes.
+jory: I'll be watching. Obviously. It's my job.
+{if flirted}
+jory: Also not my job.
+{/if}
+-> tunnel
+
+:: tunnel
+The tunnel under the stands smells of rubber and cold. Ragna is waiting at the gate onto the ice with a stick under her arm and a clipboard.
+ragna: Shoes.
+{if jersey_off}
+ragna: Not much else to worry about, is there.
+{/if}
+You look down. You are wearing gold heels with a strap round the ankle, which you bought because they matched the dress and not because anybody was ever supposed to stand on ice in them.
+ragna: You can wear what you like. But the floor's frozen water, and the whole city is going to watch you cross it.
+? The gate is open. Behind it, the white sheet of ice and nine thousand faces.
+* Keep the heels on. If you go down, you go down beautifully. [heels]
+    ragna: That's the spirit. I'll have the first aid people wave.
+* Take them off and go out barefoot. [barefoot]
+    The ice is so cold that it burns, and the first step makes you squeak in a way that the nearest microphone catches perfectly.
+* Borrow a pair of skates from the ice crew. [skates]
+    The ice crew finds you a pair two sizes too big and laces them so tight that your feet fall asleep.
+    ragna: Can you skate?
+    You don't answer. That is an answer.
+-> on_ice
+
+:: on_ice
+The lights go down to one spotlight, and Ragna walks you out into it.
+ragna: Ladies and gentlemen! From row A, seat 1, in the wrong colours, the woman who said yes!
+The cheer comes up from every side at once. You have never been looked at by this many people. It is like standing under a waterfall made of noise.
+{if heels}
+Every step in the heels is a small negotiation with gravity. Your ankles wobble. The dress rides up with every wobble, and the big screen shows every wobble twice: once live, and once in slow motion.
+{elif barefoot}
+You walk out on bare feet across the ice, squeaking with every step, holding your shoes in one hand like a woman coming home at dawn. The crowd loves the shoes. Somebody starts a chant about them.
+{else}
+You skate out, which is to say you hold on to Ragna's sleeve and let her drag you, with your knees together and your arms out, like a deer on a frozen lake.
+{/if}
+The big ice machine is parked by the far gate, waiting to resurface the rink, and its driver, a man in ear defenders, waves at you.
+ragna: Tradition. The contestant gets a lap on the machine first. To warm up the crowd.
+? The machine is high and slow, and there is a seat on the back where everybody will see you.
+* Climb up and ride the lap standing, waving like a queen. [rode_standing]
+    You climb up the steps and stand on the back with one hand on the rail. The machine moves off at walking pace and the wind of it lifts the hem of your dress, and there is nothing you can do with your hands except wave or hold it down.
+    You wave. The arena waves back, nine thousand hands, all the way round.
+* Ride it sitting on the back, legs crossed, blowing kisses. [rode_sitting]
+    The seat on the back is wet. You find this out a second after everybody else does, because the camera is on your face when you sit down.
+    You blow a kiss to every section anyway. Section F gets two.
+* Refuse the lap and walk straight to the red line. [no_lap]
+    ragna: Business only. I like it.
+    The crowd boos the machine for being refused, which the driver seems to take personally.
+-> shot_setup
