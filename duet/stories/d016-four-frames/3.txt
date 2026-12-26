@@ -1,0 +1,99 @@
+== 3 | Round Four | ballroom-booth
+
+:: round_four
+At eleven o'clock, Lola climbs onto the bar in her party dress and holds up her glass.
+lola: Round four! The Curtain!
+lola: In round four, the curtain stays open.
+The bar screams. The band, who have come back from their break, play a drum roll.
+Round four is the booth with the curtain tied back, so that the whole room can see in. You sit on the stool, lit by the little lamp inside, with two hundred people crowded round the open booth watching you, and you take your strip in front of them, all four frames, live, with nowhere to hide.
+{if swapped_jacket}
+You are still wearing Pascale's silver jacket over the green velvet. She has not asked for it back.
+{/if}
+? Lola ties the curtain back with a ribbon. Two hundred faces are looking in.
+* Go in, and give them four frames of you being looked at: look past the camera at the crowd, at four different people. [crowd_frames]
+    You don't look at the lens. You look out of the open booth at the crowd. Flash: at Lola, on the bar. Flash: at an old man in the front with a pint. Flash: at a woman who has her hands over her mouth. Flash: at Pascale, at the back.
+    Four frames of a woman looking at the people who are looking at her. The room has never been so quiet.
+* Go in and do round two again, your back, with the curtain open. [back_again]
+    You sit on the stool backwards, facing the room, with your back to the camera, and two hundred people can see your face, and the camera can see your back, and for four flashes you look at the crowd while the crowd looks at you, and the strip that comes out is of a back they can't see from the room.
+    The room sees it on the board a minute later. It is like hearing a secret about yourself.
+* Pull Lola down off the bar and make her do it with you, the birthday girl, curtain open. [lola_round_four]
+    lola: No. No. It's my birthday.
+    That is exactly why. You pull her in. She sits on your knee. Four flashes: the two of you, in front of everybody, the way you were at nineteen, in a booth on a pier, before either of you knew how to pose.
+-> round_five
+
+:: round_five
+At midnight, the band stops. The board by the bar is full. Lola has run out of pins.
+lola: Last round. Round five. The one you choose.
+Pascale steps out of the crowd to the front.
+pascale: May I say something?
+pascale: I'm opening an exhibition next month. Forty thousand photo-booth strips from that machine, from sixty-one years. They were taken by people who never knew they'd be seen. I want one poster, a metre high, outside the gallery, on the street. One face.
+pascale: I've been here three hours looking for it. It's yours.
+pascale: But you didn't know you were being seen by me tonight. So I'm asking. And it's up to you what's on it.
+The room goes quiet. Cyrus, by the booth, has his tin under his arm.
+You look at the board. Every strip of the night is on it, yours in the middle, the wet ones curling at the corners. You can see the whole evening in it, from the first surprised flash to the open curtain, and you can see, too, the moment in it where you stopped being nervous of the camera and started to enjoy it, which is somewhere around the second frame of round two. Everybody else can see that too. That's the frightening part. That's the part you like.
+? Lola is looking at you. Pascale is waiting. The booth's red light is on.
+* "Yes. And I choose which frame." -> gallery_end
+* Go into the booth, close the short curtain as far as it goes, and take the last strip alone. -> curtain_end
+* "No poster. Put my whole night on the wall by the bar instead, every strip, both copies." -> wall_end
+
+:: gallery_end
+You choose. It takes you ten minutes, at the board, with Pascale and Lola and Cyrus and two hundred people round you giving their opinion, and in the end you choose the frame that nobody expects.
+{if turning}
+The fourth frame of round two. One eye over a bare shoulder, through your hair, looking straight into the lens.
+{elif crowd_frames}
+The last frame of round four, the open curtain. A woman in a lit box looking straight out at the person who has been watching her all night.
+{elif old_film or standing}
+The third frame of round three. Your face and Pascale's, too close to tell which is which.
+{else}
+The first frame of the night, the one you weren't ready for, with your mouth half open, before you knew how to pose.
+{/if}
+pascale: Yes. That's the one.
+pascale: Your terms?
+? She has a pen. She is waiting.
+* "My name under it, in big letters." [name_on_poster]
+    She writes it down.
+* "No name. Let them wonder." [no_name]
+    She smiles, and writes that down instead, and underlines it.
+* "Lola's name under it. It was her birthday." [lola_name]
+    Lola cries. She tries not to. She fails.
+A month later, on a wet Thursday, there is a poster a metre high on the street outside a gallery in the old dock quarter, of one frame from a sixty-one-year-old photo booth: you, at a party, in black and white. The queue to get in goes round the corner.
+Cyrus comes to the opening in a suit that is older than you are, and stands in front of the poster for a long time without saying anything, and then shakes your hand very formally and goes inside to look at his forty thousand strips on the walls.
+People stop you in the street for weeks. They ask if you're the woman from the poster. You tell them it depends which frame they mean.
+!end gallery
+
+:: curtain_end
+You go into the booth alone, and pull the short curtain across, as far as it goes, which is your knees.
+Two hundred people stand round the booth and look at your bare feet under the velvet. Nobody makes a sound.
+You put the last coin in. The red light comes on.
+? Four flashes. Nobody but you and the camera will see what you do.
+* Do whatever you like, and never tell anyone. [secret_strip]
+    You do it. Flash. Flash. Flash. Flash. The bar sees your feet move, and the curtain sway, and once, at the third flash, the green velvet dress drop to the floor round your ankles under the curtain, and then lift again before the fourth.
+    The room makes a sound like a wave breaking.
+* Do the four faces from round one again, but this time mean them. [meant_it]
+    The same four faces. Sultry, surprised, sad, the kiss. This time you mean all of them, and you are not sure who for.
+* Sit still for all four flashes with your eyes closed. [eyes_closed]
+    Four frames of a woman alone in a booth with her eyes closed and her head back and the lamp on her throat, and a small smile, as if she were listening to music.
+When the strip comes out of the front slot, you take it before anyone can see it, and put it in the pocket of the jacket you're wearing.
+Then you kneel down at the little door in the side of the booth, in front of Cyrus, and hold out your hand.
+He looks at you for a long time. Then he opens the door, and the second strip comes out, still wet, and he gives it to you without looking at it.
+cyrus: Forty thousand, and one I never saw. That's fair.
+You keep both strips in a book by your bed. Lola asks you every birthday what's on them, and every birthday you tell her something different.
+!end curtain
+
+:: wall_end
+You walk to the board. You take down every one of your strips from the night, one by one, and lay them out on the bar.
+Then you hold out your hand to Cyrus for the tin.
+cyrus: The second copies? Nobody's ever asked for those.
+cyrus: Nobody's ever known.
+? He is holding the tin. The whole bar is watching.
+* Ask him to give them to you as a birthday present for Lola. [for_lola]
+    He gives them. For Lola. Who has a shoebox at home with every strip of the two of you since college, and has never had a second copy of anything.
+* Tell him you'll swap them for one strip of him, in the booth, with you. [cyrus_strip]
+    He laughs. He hasn't been in his own booth for thirty years. He gets in. You get in with him. Four flashes: an old man and a young woman in green velvet, laughing so hard that only the last frame is in focus.
+* Ask Pascale to buy them, for the exhibition, and give the money to Cyrus. [pascale_buys]
+    Pascale buys them. Cyrus says he has never been paid for a picture in sixty-one years and doesn't know what to do with the money. Lola tells him to buy a new curtain. He says he'll never change the curtain.
+You pin them up. Both copies, side by side, the whole night: round one, round two, round three, round four. The board by the bar is not big enough. They go up on the wall itself, on the mirrors, on the pillars, on the stage, two of every frame, until the ballroom of the market hall is covered in you.
+The party goes on until three. People walk round the room with their drinks as if it were a gallery. A man you have never met tells you that you are the most looked-at woman in the city, and you tell him yes.
+lola: Best birthday of my life. You know that?
+lola: Next year, round six.
+!end wall

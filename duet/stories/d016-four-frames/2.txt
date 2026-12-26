@@ -1,0 +1,76 @@
+== 2 | Round Three | ballroom-bar
+
+:: pascale
+The woman in the silver suit is still standing at the board when you come back from the bar with a drink.
+She is thirty or so, with very short black hair and a silver trouser suit with nothing under the jacket, and she is looking at your strip from round two the way people in galleries look at paintings.
+pascale: Is this yours?
+pascale: I'm Pascale. I'm not a friend of Lola's. I was walking past the market hall and I heard the band and I came up the stairs. I've been here two hours. Nobody has asked me to leave.
+pascale: I collect photo-booth strips. Old ones. I've never seen a new one this good.
+? She is looking at you now, not the strip.
+* "Get in the booth with me for round three, then." [invited_pascale]
+    pascale: Is that allowed?
+    From the bar, Lola shouts that round three is a stranger, and she's a stranger, so get in.
+* "Who are you really?" [suspicious]
+    pascale: Somebody who likes good pictures.
+    She doesn't say any more. She smiles and takes a drink from the tray of a passing waiter and stands at the board, waiting.
+* "Thank you. Do you want one of your own?" [offered_strip]
+    You take the strip off the board, carefully, and hold it out to her. She doesn't take it. She shakes her head.
+    pascale: Leave it up. People should see it.
+-> round_three
+
+:: round_three
+lola: Round three! Bring a stranger!
+The rules of round three are simple. You go in the booth with somebody you've never met before tonight. Four frames. The two of you, as close as the booth makes you, which is very close, because the booth is a box the size of a phone box with one stool in it.
+{if invited_pascale}
+Pascale is already holding the curtain.
+{else}
+Lola looks round the room for a stranger. Her eyes land on the woman in the silver suit, at the board, who looks back at her and shrugs.
+lola: You. Whoever you are. In you get.
+{/if}
+Pascale sits on the stool. That leaves you nowhere to sit except on her.
+? The coin is in. The red light is on. There is no room in the booth at all.
+* Sit on her knee and put your arm round her neck, like an old film. [old_film]
+    You sit on her knee in green velvet with your arm round her neck and your bare feet dangling under the curtain where the whole bar can see them, beside her silver ones. Flash. Cheek to cheek. Flash. Laughing. Flash. Her mouth at your ear, saying something you can't hear. Flash. Your forehead against hers.
+* Swap something with her between flashes. Her jacket for your earrings. [swapped_jacket]
+    Flash: you, in your dress, on her knee. Then you take off your earrings and she takes off her silver jacket, in a booth the size of a wardrobe, with the bar watching your elbows hit the curtain, and she puts in your earrings and you put on her jacket. Flash. Flash. Flash. By the last frame, she is sitting in her shirtsleeves, or nothing much like them, and you are in green velvet and silver, and the bar outside is going wild at the movement of the curtain.
+* Make her stand, and both stand, pressed together, with the stool pushed out under the curtain. [standing]
+    You kick the stool out under the curtain, and it rolls into the bar, and the bar cheers. Then you stand, the two of you, in a space too small for two, face to face, as close as it is possible to be. Flash. Flash. Flash. Flash. You don't change your pose once. You don't need to.
+When you come out, your face is hot. Pascale's is not. She looks very pleased with herself.
+The strip comes out of the slot. Lola holds it up to the bar before she pins it. The bar screams.
+-> cyrus_door
+
+:: cyrus_door
+While the bar is screaming at round three, you notice the little door in the side of the booth is open.
+Cyrus, the old man with the spectacles on a chain, is kneeling beside it again, and inside the door there is a second slot, and a second strip, wet, coming out of it.
+Your round three. The same four frames.
+He sees you see it. He doesn't hide it. He takes the strip out with two fingers and puts it into a flat tin box, where there are other strips, many of them, from the whole night.
+cyrus: She makes two. She always has. One for you, one for me. Sixty-one years.
+cyrus: I've got every strip she's ever made, in tins, in my flat. Forty thousand of them. Nobody knows.
+? He closes the tin. He is not ashamed. He looks proud.
+* "Can I see the rest of tonight's?" [saw_tin]
+    He opens the tin for you. Every round, every guest, all night. Lola's four faces. The best man's terrible dance. Your back. Your head turning, frame by frame. Round three, which you look at for a long time.
+* "Does Pascale know?" [asked_pascale]
+    cyrus: The woman in the silver suit? She's been to my flat. She's going to show them. All forty thousand. In a gallery. Next month.
+    cyrus: The show's called Four Frames. She's looking for the face for the poster.
+* "Give me tonight's. All of mine." [demanded]
+    cyrus: They're mine. They've always been mine. That's the rule of the booth.
+    He thinks about it.
+    cyrus: But you can ask her for them. She's the one who decides now.
+-> vote
+
+:: vote
+Before round four, Lola counts the votes.
+The votes are beer mats. Everybody at the party has been given one, and they post them through a slot in a biscuit tin on the bar, with the number of their favourite strip written on the back. Lola tips them out onto the bar and counts them out loud, with the band playing a slow drum roll behind her and two hundred people crowding in to hear.
+Your round two has sixty-one votes. Your round three has seventy. The best man's dance has eleven. Lola's own four faces have two, both of which, she says, she wrote herself.
+lola: The winner of the vote has to do a victory lap. On the bar. That's tradition.
+lola: I invented the tradition just now. It's still a tradition.
+The bar is long and old and made of polished wood, and it has been cleared of glasses for exactly this purpose by a barman who is grinning.
+? Two hundred people are clapping in time. Lola is holding out her hand to help you up.
+* Climb up and walk the whole length of the bar like a catwalk, barefoot, in green velvet. [catwalk]
+    You walk it. Twelve metres of polished wood at the height of everybody's eyes, with two hundred faces turned up to you, and the green dress swinging, and at the far end you stop and turn and walk back, and the band plays you a fanfare.
+* Climb up and dance on it, the way people dance on bars in films. [bar_dance]
+    You dance. The band, who have been waiting for this all their lives, play the fastest song they know. The barman holds your ankle at the end so you don't go off the edge. People throw beer mats like flowers.
+* Climb up, take a bow, and pull Pascale up beside you, because the round three votes are hers too. [pulled_pascale_up]
+    She comes up in one step, as if she has been dancing on bars all her life, and takes a bow beside you, and the room gives the two of you a round of applause that makes the mirrors rattle.
+You climb down into the crowd with your face burning. Somebody has drawn a crown on your strip on the board, in lipstick.
+-> round_four
