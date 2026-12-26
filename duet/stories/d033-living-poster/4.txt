@@ -1,0 +1,91 @@
+== 4 | The Last Train | rainy-street
+
+:: rain
+At half past eleven the rain gets heavy.
+It comes down in sheets, and the crowd round the shelter thins out, and the people who are left squeeze in under the roof of the shelter, on the bench and round it, close against the glass of your case, to keep dry. There are twenty of them now, packed in, with their backs to you and their faces turned up to look at you over their shoulders, and the sound of the rain on the roof is so loud nobody can talk.
+Inside the case it is warm, from the lights, and dry, and quiet. Outside, it is a storm.
+Somebody, one of the two young women from the very beginning of the night, who have come back after the theatre, writes on the outside of the glass with her finger in the steam: YOU OK?
+? A stranger outside has written YOU OK? on the glass. Twenty people are crammed in a metre from you.
+* Write back, on your side: NEVER BETTER. [never_better]
+    You write it backwards in the steam on your side of the glass, so it lines up with hers. She reads it and laughs and shows her friend, and the friend shows the man next to her, and the whole shelter passes it along, and somebody starts clapping, and in the rain everybody joins in.
+* Dance. Slowly. For the people stuck in the rain. [danced_in_case]
+    There isn't room to really dance. But you sway, slowly, in the long dress, in the white light, to a song nobody can hear, and the twenty people under the shelter turn all the way round to watch, and one couple starts swaying too, on the bench, in the rain, with their arms round each other.
+* Press your forehead to the glass, close to hers, and smile. [forehead]
+    You lean your forehead on the glass. On the other side she does the same. For a moment there's only a sheet of glass between two strangers on a wet Friday night, and then she taps it twice, gently, and goes back to her friend.
+-> pearl
+
+:: pearl
+At ten to midnight the crowd moves aside for somebody.
+She is a woman in her sixties in a long camel coat, carrying a big black umbrella, with white hair cut very short and very sharp, and she has come out of the station entrance across the square and walked straight over without hurrying. Everybody gets out of her way without being asked. Jas, under the roof of the shelter, sees her coming and goes completely white.
+jas: That's Pearl. That's Pearl Montague. That's my boss. That's everybody's boss.
+Pearl stops in front of the glass and folds her umbrella and looks at you.
+She looks at you for a long time. Not at the dress. At your face, and at how you're standing, and at the way the crowd is standing round you. She looks like somebody reading a contract.
+dame_pearl: Jasmine.
+jas: Pearl. I can explain.
+dame_pearl: Don't. I've been looking at this case from the train window every night for a week, waiting for the new poster. I've been looking for a face for the spring campaign for six months.
+dame_pearl: I got off the train early tonight because there was a crowd round my bus shelter.
+She knocks on the glass, once.
+dame_pearl: What's your name?
+You write it backwards in the steam on the glass. She reads it out.
+dame_pearl: {name}.
+? The head of the whole company is standing in front of you in the rain.
+* Hold her gaze, and don't pose. Just stand there and be looked at. [held_gaze]
+    You don't pose. You stand in the white light with your hands at your sides and let her look, and she does, for a long time, and then she nods, once.
+* Give her the full perfume advert pose from the start of the night. [gave_pose]
+    You give her the pose. Hip, hand, chin, eyes on nothing. The crowd, who have seen it all night, cheer it like an old favourite. Pearl doesn't cheer. She takes out a little notebook and writes something down.
+* Write on the glass: MAKE ME AN OFFER. [make_offer]
+    You write it backwards in the steam. She reads it. And for the first time all night, Pearl Montague laughs, a short sharp laugh, and Jas nearly faints.
+-> choice_of_night
+
+:: choice_of_night
+At midnight, everything happens at once.
+Jas's alarm goes off. Pearl takes a card out of her coat. And the 31 comes round the corner for the last time tonight, its sign saying LAST BUS - SEAFRONT, and it pulls in to the stop, and Ozzie climbs down from the cab with a heavy red toolbox in one hand.
+{if ask_the_driver}
+ozzie: Your friend flagged me down two stops ago and said there was no hurry. I came anyway.
+{elif ask_at_midnight}
+ozzie: You said ask you at midnight. It's midnight. And I've brought my tools, because the whole route's heard about the key.
+{else}
+ozzie: The whole route's heard about the key. I've brought my tools.
+{/if}
+ozzie: This is the last bus. It goes all the way to the sea. I can have that front open in two minutes, and you can be on it in three.
+dame_pearl: Or you can stay where you are until six, when the poster man comes with his keys. And I'll have a photographer here at five, and you'll be the first face on the spring campaign, and by next Friday you'll be in every bus shelter in the city.
+jas: Or. Or. I can just call the fire brigade, like a normal person, and we can all go home.
+Three people are looking at you through the glass. The last bus is waiting with its doors open, and its engine running, and its windows full of faces.
+? It's midnight. The last bus, the spring campaign, or the key in the drain.
+* Stay. Until six. Let Pearl's photographer come at five. -> campaign
+* Nod at Ozzie. Open it up. You're catching the last bus. -> last_bus
+* Shake your head at all three of them, and point at the drain. -> locked
+
+:: campaign
+You stay.
+Ozzie looks at you, and you shake your head, gently, and he nods and puts his toolbox back on the bus, and toots twice, and the last 31 of the night goes off to the sea without you.
+The rain stops at one. The crowds go home at two. By three it's just you and Jas and Pearl, who has refused to leave, and who sits on the bench of the bus shelter in her camel coat with a flask of coffee and tells you, through the glass, about every face she has ever put on a bus shelter in thirty years. By four the street cleaners come past and stop and stare and one of them salutes.
+At five the photographer comes. She sets up her lights outside the glass, in the empty street, in the blue before dawn, and you pose in the long black dress in the case, the way you've been posing all night, for real now, and the camera clicks and clicks.
+At six the poster man comes with his set of keys and opens the front of the case and you step out into the cold morning air for the first time in nine hours, and Pearl Montague shakes your hand.
+dame_pearl: Living Poster. That's the campaign. I've had the name for six months. I just didn't have the poster.
+On the following Friday, at nine o'clock at night, you stand on the corner of Market Street and Gate Street with Jas, in your own clothes, and look at the bus shelter.
+In the advertising case, lit up white, in a long black dress, chin up, looking past everybody into the distance, is you.
+!end campaign
+
+:: last_bus
+You nod at Ozzie.
+He kneels on the wet pavement with his red toolbox and does something clever to the lock with two thin pieces of metal, and it takes him a minute and a half, and the whole of the last bus counts the seconds out loud through the windows, and at ninety the front of the case swings open and you step out into the rain.
+The crowd cheers. Pearl holds out her card and you take it, and she says: When you're ready. Jas hugs you so hard she lifts you off the ground.
+Then you climb onto the last 31, in the long black dress, soaking wet in about four seconds, and the whole bus, downstairs and upstairs, stands up and applauds you all the way along the aisle.
+You sit at the front of the top deck, in the seat with the big window, like when you were small and wanted to see everything. Ozzie drives you out of the city, through the empty streets, past the shuttered shops and the dark parks and the long roads of houses, all the way out to the end of the route.
+At the seafront he stops the bus, and turns off the engine, and comes up the stairs with two cups of tea from a flask.
+ozzie: End of the line. Every night for eleven years I've come out here at one in the morning on my own and drunk my tea and looked at the sea.
+ozzie: Never brought a poster before.
+You sit on the top deck of the empty bus with the bus driver and watch the waves come in under the street lights, in a dress that's still dripping, with Pearl's card in your hand, and you have absolutely nowhere you need to be.
+!end last_bus
+
+:: locked
+You shake your head at all three of them, and point at the drain.
+Then you write on the glass, backwards, in the steam: SOMEBODY GO AND GET IT.
+Jas stares at you. Pearl raises one eyebrow. Ozzie looks at the drain, and looks at his toolbox, and puts his toolbox down, and laughs.
+It takes them an hour. Ozzie takes the grate off the drain with a crowbar. The sergeant comes back and holds the torch. Pearl Montague, the head of the whole company, in her camel coat, kneels on the wet pavement and directs, very precisely, while Jas lies on her front in the gutter with her arm down the drain up to the shoulder, fishing with a coat hanger that the kebab shop lent her. The last bus waits with its engine running and its passengers cheering every attempt. A crowd of thirty people stays in the rain to watch. Somebody starts a sweepstake on how long it will take.
+And you stand in the lit glass case above all of them in the long black dress, the only dry person on the corner, and watch them all work for you, and pose a little every time they look up.
+At ten past one in the morning, Jas pulls her arm out of the drain, black to the elbow, with the little key on the end of the coat hanger, and the whole corner screams.
+She unlocks the case, and you step out, and Pearl hands you her card without a word, and Ozzie, very solemnly, offers you his arm to the bus.
+You keep the key. They let you. Jas says it's only fair.
+!end locked

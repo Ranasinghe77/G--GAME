@@ -4,14 +4,14 @@ import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { basename, join, resolve } from 'node:path';
 import { parseStory, type SourceFile } from '../src/engine/parse.ts';
 import { Run } from '../src/engine/runtime.ts';
-import { opText, plain, rng, storyWords, walk } from './lib.ts';
-import { costs, EXPLICIT, MINORS, readIndex, VIOLENCE } from './validate.ts';
+import { countWords, opText, plain, rng, storyWords, walk } from './lib.ts';
+import { costs, EXPLICIT, MINORS, PRESSURE, readIndex, VIOLENCE } from './validate.ts';
 
 const NEED = { words: 4000, chapters: 3, choices: 10, endings: 3, cast: 3 };
 /** strict also refuses text and names copied from one story to the next */
-export interface Shelf { home: string; letter: string; usage: string; strict: boolean }
+export interface Shelf { /** pressure words per 1000 that every chapter needs, 0 = not checked */ heat: number; home: string; letter: string; usage: string; strict: boolean }
 
-export function sideCheck({ home: HOME, letter, usage, strict }: Shelf) {
+export function sideCheck({ home: HOME, letter, usage, strict, heat }: Shelf) {
 const titleOf = (dir: string) => /^title:\s*(.*)$/m.exec(readFileSync(join(dir, 'story.txt'), 'utf8'))?.[1].trim().toLowerCase() ?? '';
 const stories = () => readdirSync(HOME).sort().map(n => join(HOME, n)).filter(d => statSync(d).isDirectory());
 
@@ -43,14 +43,16 @@ function check(dir: string): { errors: string[]; words: number; title: string } 
   if (pictures.length && !files.includes('picture.txt')) err('picture.txt is missing: say where the picture comes from');
   for (const p of pictures) if (statSync(join(dir, p)).size > 400 * 1024) err(`${p} is larger than 400 KB`);
 
+  const said = story.chapters.map(() => '');
   let choices = 0, linked = true;
-  for (const [label, [block]] of Object.entries(story.nodes)) {
+  for (const [label, [block, chap]] of Object.entries(story.nodes)) {
     const c = costs(story, block);
     if (c.fall !== Infinity) { linked = false; err(`${where.get(label)}  "${label}" must finish with "-> scene" or "!end ending"`); }
     for (const to of c.exits.keys()) if (to !== '$end' && !story.nodes[to]) { linked = false; err(`${where.get(label)}  "${label}" jumps to "${to}", which does not exist`); }
     walk(story, block, op => {
       const texts = [opText(op)];
       if (op[0] === 'q') { choices++; texts.push(...op[3].map(o => o.t)); }
+      if (chap >= 0) said[chap] += ` ${texts.map(plain).join(' ')}`;
       for (const t of texts.map(plain)) for (const [rule, why] of [[EXPLICIT, 'too explicit'], [VIOLENCE, 'not allowed'], [MINORS, 'no minors, not even mentioned']] as const) {
         const m = rule.exec(t);
         if (m) err(`${where.get(label)}  ${why}: "${m[0]}"`);
@@ -60,6 +62,12 @@ function check(dir: string): { errors: string[]; words: number; title: string } 
   const words = storyWords(story);
   if (!example) for (const [what, has, need] of [['words', words, NEED.words], ['chapters', story.chapters.length, NEED.chapters], ['choices', choices, NEED.choices],
     ['endings', story.endings.length, NEED.endings], ['characters', story.cast.length, NEED.cast]] as const) if (has < need) err(`only ${has} ${what}, needs ${need}`);
+
+  const heats = said.map(t => (t.match(PRESSURE) ?? []).length / Math.max(1, countWords(t)) * 1000);
+  if (process.argv.includes('--heat')) console.log(`heat ${name} ${heats.map(h => h.toFixed(0)).join(' ')}`);
+  if (heat && !example) heats.forEach((h, i) => {
+    if (h < heat) err(`chapter "${story.chapters[i].title}" is too mild (${h.toFixed(0)} pressure words per 1000, needs ${heat}): add a scene from INTENSITY.md, do not just sprinkle words`);
+  });
 
   if (!story.start) err('there is no scene');
   else if (linked && !problems.length) play();
@@ -118,7 +126,7 @@ function copied(dir: string, names: string[], cast: string[]): string[] {
 }
 
 const args = process.argv.slice(2);
-const list = args.includes('--all') ? stories() : args.map(a => resolve(a));
+const list = args.includes('--all') ? stories() : args.filter(a => !a.startsWith('--')).map(a => resolve(a));
 if (!list.length && !args.includes('--all')) { console.error(`usage: ${usage}`); process.exit(2); }
 let passed = 0, total = 0;
 for (const dir of list) {
