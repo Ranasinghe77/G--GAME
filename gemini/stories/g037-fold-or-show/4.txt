@@ -1,0 +1,94 @@
+== 4 | The River Card | porch-table
+
+:: river_card
+Storm wind snaps the porch screens inward twice before the overhead bulb dies completely.
+
+A heavy groan runs down the ceiling fan blades until they hang still. For two seconds, the five of you sit trapped inside blue lightning glow. Then Gideon strikes a wooden match and lights a thick beeswax pillar candle dead center beside the blue plastic forfeit chip.
+
+Amber shadows stretch long across everyone's knuckles. Your damp dress clings close along your ribs in the heavy heat. Without the overhead glare, every whisper drops right into the candle flame.
+
+{if pick_read}
+You still hear your own texts echoing faint around the table edge.
+{elif pick_rail}
+Cold brick dust still clings across your heels beneath the wicker chair.
+{elif pick_pour}
+One knee aches dull against the damp seat edge where you knelt beside the ice bucket.
+{else}
+Loss twice over still heats the line below your jaw, sharp as fresh salt.
+{/if}
+
+Gideon lifts the final fresh pack, fans it slow between both palms, and lays the cream envelope flat beside the melting candle.
+
+gideon: Final hand. Everyone sees what is staked before one card slides. Lydia signed a four-thousand-dollar IOU as backing for round three. It carries {name}'s name across the top line.
+
+Curtis stops grinning. His watch cuff drops quiet over his wrist.
+
+curtis: Wait. Whose name?
+
+Lydia shoots out of her chair so hard her tumbler flips and rolls dark across the brick.
+
+lydia: Sit down, Gideon. You promised nobody read the name unless I missed the final river.
+
+tamara: She already knows, Lydia. Everybody at this table should hear how brave you were staking your best friend's promise behind her back.
+
+Every head turns toward you across the candle flame. Heat rises bright against your throat, not from shame this time, but from watching four secrets finally crash open under one small wick.
+
+Gideon flicks five final cards around the felt.
+
+"Deal one more. Stop hiding behind half-truths and show who marked the spade."
+
+You hold jack of hearts and king of hearts. Flop drops queen of hearts, ten of spades, three of hearts. One card from a flush, one card from a straight.
+
+Lydia stares too hard at her own sleeve. She pushes every single remaining chip across the wet baize and calls loud with shaking breath.
+
+lydia: All in. Stop staring at my hands and call.
+
+Tamara folds slow, watching *you* instead of Lydia across the flame. Curtis leans back white-faced and throws his hand dead into the muck.
+
+Only you and Lydia remain under the single wax flame. One river card left to peel off the top.
+
+? Every eye on this porch is pinned to your bare shoulders and your stack. How do you finish the hand?
+* Call her bluff aloud and flip the crescent nail dent on the ace of spades into the candlelight. [climax_expose_ace]
+    You slide your final chips flat across the chalk line. Then you point one crisp finger toward Lydia's right hand resting beside her water stem.
+    "Before Gideon flips the river, flip the ace sitting beneath your palm, Lydia. Show Tamara the thumbnail crease pressed into the corner."
+    Lydia slaps her flat palm down too late. Gideon reaches smoothly across the candle flame, turns the corner straight under the amber wick, and lets the faint crescent ridge catch the light.
+    gideon: House rule zero. Marked deck voids the debt, returns the guest's slip, and doubles the penalty on the player holding the crease.
+    Lydia drops back into her wicker chair staring at the wax pool, pale and completely spent.
+* Refuse to flip Lydia's card in public and demand Gideon tear up the IOU right here before you play. [climax_protect_friend]
+    Your chest feels tight and sore. You lay your own cards flat on the cloth without hiding them.
+    "Stop dragging her through the dirt in front of Curtis. You already knew the spade was bent before round two started, Gideon. Tear up that cream slip now, or I tell Tamara's lawyer how you run Friday nights on this porch."
+    Gideon goes dead still beneath the candle glow. Slowly he reaches across the table, lifts the folded hotel stationery, and drops one corner straight over the beeswax wick until flame curls black up the margin.
+    Lydia gasps once, burying her face behind both hands while smoke drifts fragrant toward the dark yard.
+* Slide your hand beside Tamara's on the felt and dare the whole table to name who owns the deed. [climax_side_tamara]
+    You hold Tamara's dark stare across the dancing flame. Your pulse climbs fast under your thin collar ribbon.
+    "Forget Lydia's four grand for ten seconds. Tell your husband right now why you kept letting Curtis tape every Friday pot from the corner seat."
+    Gideon's wrist locks rigid beside the candle. Tamara smiles slow, fierce, unapologetic, rising half an inch over her chair edge.
+    tamara: Because he thought he kept the house by keeping people small. Now look at the woman who refused to stay down after losing twice.
+* Take the unmarked river card blind yourself, lose or win clean, and demand Gideon match his own secret stake. [climax_blind_river]
+    "No peeking. Flip it straight onto the green cloth. If I miss my heart, I hand you my car keys until Monday. If I catch it, everybody drops their blackmail tonight and tells the truth aloud."
+    Curtis lets out one breathless laugh into the rain hush. Gideon flips the final card slow with two fingers under the candle.
+    Ace of hearts.
+    Royal-high flush. Not a dent on the corner. Clean as rain water.
+
+The flame bends low in a sudden cool gust off the harbor. Down the block, a transformer clicks loud like a dropped coin, and yellow streetlights blink back alive across the wet magnolia leaves.
+
+The storm is breaking. Only the settling remains.
+
+-> after_storm_fork
+
+:: after_storm_fork
+Gideon sets the thick beeswax candle aside while the ceiling fan gives one reluctant turn and hums back up to speed.
+
+Lydia stands shivering beside the screen door, eyes red and swollen, clutching her empty purse tight against her hip. Curtis quietly rolls his shirtsleeve tight over the blinking watch face and steps two paces back toward the alley gate.
+
+Tamara remains seated across the baize, fingers resting calm beside the neat tower of red chips she won fairly in round one.
+
+Gideon slides the scorched or clean cream envelope toward the center of the wood one last time.
+
+gideon: Game is over, {name}. You stayed through a storm, lost loud in front of four strangers, and refused to run back up the highway. Pick which door you take out of here before dawn.
+
+? The bulb hums warm again over wet felt. Where do you end the night?
+* Claim the dealer's chair beside the blue chip and finish the table clean. [go_dealer] -> end_dealer
+* Walk Lydia out to the wet curb without forgiving her fast, keeping your name free. [go_keys] -> end_keys
+* Wait on the screen porch after everyone leaves when Tamara asks for one last quiet hand. [go_porch] -> end_porch
+* Pocket Gideon's unsealed envelope bearing Friday's date and step into the damp street. [go_friday] -> end_friday
