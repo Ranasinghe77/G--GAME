@@ -1,0 +1,43 @@
+== 4 | 7:55 PM: Harbour Lights | harbour-lights
+
+:: pier_glow
+Seven-fifty-five dusk turns Coal Harbour deep velvet blue while warm amber lights blaze outward across wet cedar planks illuminating every detail of your silver-blue satin bias dress against shimmering dark inlet water. Thirty relaxed diners along floor-to-ceiling panes turn expectant toward the wide glass porch holding espresso mugs and chopsticks steady in smiling pause. Distant tugboat beacons glow tiny ruby stars past Stanley Park trees while salty breeze carries wet pine scent across the rocking dock edge beneath your heels.
+
+Beside the brass café doorway stands Devika Patel wearing her smug camel knit, proud as a playwright watching her boldest act hit opening ovation. Right across damp boards glows Colin MacLeod standing calm beneath hanging bulbs, brass pilot keys resting loose inside warm knuckles while rain glitters silver across dark shoulders. Every ripple rocking Plane Four's pontoon sends soft gold reflections gliding across his rolled wool cuff and your glossy satin hem alike.
+
+Whether the heavy oversized burgundy wool trench hangs folded proud over your bent arm baring luminous shoulders to every warm booth window, or drapes loosely around your hips framing gleaming satin lines, zero hesitation dims your pulse tonight.
+
+devika: Final curtain call beside Booth Six, {name}. Hand back the pilot's wool trench — or turn Coal Harbour into your favorite Friday headline.
+
+{if found_tickets or trench_pocket or colin_wing_hold}
+Resting hot right behind your bare thumb sit both crisp teal Friday cabin passes Colin hid beneath his brass wing badge — proof three rainy nights beside Plane Four pointed purely toward you.
+{/if}
+
+Inside behind glowing window glass, café owner Nina Bauer raises one steaming copper pitcher nodding bright encouragement while distant downtown tower lights scatter molten gold ripples across dark moving tide.
+
+? Thirty beaming harbour diners watch through warm panoramic glass while Colin waits breathless two paces across damp planks and Devika grins proud in the doorway. How do you finish Floatplane Glass?
+* Hold both teal Friday Tofino passes bright into golden glass glow, step radiant inside Colin MacLeod's open reach, and kiss the quiet pilot fearless while thirty window booths erupt cheering. [pick_island_tickets] {if found_tickets or trench_pocket or colin_wing_hold or colin_smile} -> end_island_tickets
+* Sweep Colin's oversized burgundy wool trench clear off your arm striding radiant straight to grinning Devika, draping the warm pilot coat bold around her own camel-knit shoulders so the loud editor takes center glass herself. [pick_editor_dare] -> end_editor_dare
+* Fold the burgundy trench neat across the wet cedar porch bench smiling dazzling in silver-blue satin alone, waving bright through misty panes before striding fearless along Vancouver's glowing mountain seawall unowned. [pick_silver_boardwalk] -> end_silver_boardwalk
+* Draw Colin's warm wool trench polite back around bare shoulders handing his brass wing pin back gracious without noisy window scenes while ferry bells chime soft across dark water. [pick_warm_latte] -> end_warm_latte
+
+:: plane_step
+Emerald wing lamps shimmer peaceful across bobbing aluminum float struts right past the end of Coal Harbour's illuminated café dock. Warm cedar aroma, salty evening breeze, and soft misty rain wrap intimate around the quiet wooden finger pier just beyond thirty glowing harbour booths. Tiny amber sparks dance along every brass rivet fastening the seaplane hull while low lapping water beats calm rhythm beside your quiet boots.
+
+Here beside the resting hull of Plane Four stand you and Colin MacLeod barely one arm-length close — glossy silver-blue satin catching shimmering amber harbor glare off wet metal ribs while bare shoulders radiate unguarded electric warmth against dark rolled wool.
+
+Between Colin's steady fingers rests your spare brass cabin tag glinting soft beside both teal Friday Tofino passes resting warm in your own palm.
+
+colin: Say one word and I keep two seats dry beside the fuel dock Friday afternoon, {name}. Zero crowd required — though half Booth Six already guesses why my heart beat fast all week.
+
+{if found_tickets or trench_pocket or colin_wing_hold}
+Dizzy electric certainty sparks bright straight along your pulse. Three silent evenings staring through mist glass dissolve wholly beneath humming white wings right here beside dark mountain tide.
+{/if}
+
+Ten yards back along gleaming boards, golden amber café panes blaze cheerful framing Devika Patel and Nina Bauer watching hopeful through glass mist waiting to cheer whichever bright harbor ending you claim.
+
+? Soft green wing lamps glow calm over dark inlet ripples while Colin waits breathless inches away and warm harbour booths sparkle golden behind cedar railings. Which ending do you claim?
+* Step warm inside Colin MacLeod's open arms holding both teal Friday cabin passes bright beneath glowing wing lights, pulling him fearless into one scorching overdue kiss while thirty diners cheer behind glass. [plane_pick_love] {if found_tickets or trench_pocket or colin_wing_hold or colin_smile} -> end_island_tickets
+* Carry Colin's oversized burgundy trench laughing wicked back onto the lit center boardwalk, draping it bold over grinning Devika's camel-knit shoulders to flip her window dare upside down. [plane_pick_power] -> end_editor_dare
+* Leave the warm burgundy trench draped neat over Plane Four's dry cleat rail waving radiant past glowing booths, gliding calm out onto Vancouver's wide misty seawall wholly free and unowned. [plane_pick_free] -> end_silver_boardwalk
+* Hand Colin back his brass wing pin gentle thanking him quiet for last weekend's dry wool without staging noisy cheers beside thirty glass diners as dusk fades serene over dark pines. [plane_pick_bitter] -> end_warm_latte
