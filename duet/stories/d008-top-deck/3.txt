@@ -1,0 +1,116 @@
+== 3 | The Pier | bus-seafront
+
+:: ruth_reveal
+The woman takes off her sunglasses. Up close she is tanned and freckled and looks as if she has been squinting into the sun on top of buses for twenty years.
+ruth: Ruth Albion. I'm the guide. The real one. Every summer for twenty-one years.
+ruth: The company told me a professional was doing the Sunday loop today, so I came along to watch. I've never seen anything like it.
+Hana goes red to the roots of her hair.
+hana: I may have told them you were a professional.
+ruth: You told them she was a professional guide with eight years' experience and her own microphone.
+ruth: She made up the clock tower. She told forty people the aquarium was built by pirates. She played volleyball in the middle of a stop.
+She looks at you for a long time.
+ruth: Nobody has listened to a single word I've said on this bus for twenty-one years. They've listened to every word you've said.
+? The bus is waiting at the town hall. Ruth is waiting for an answer.
+* "It's the outfit. Nobody listens to a guide in a fleece." [blamed_outfit]
+    ruth: Do you know, I've thought that for twenty years. I've never dared.
+* "It's my birthday. Everybody listens to a birthday." [blamed_birthday]
+    ruth: Then it should be your birthday every Sunday.
+* Hold out the microphone to her. "Show me how a real guide does it." [offered_mic]
+    She takes it, looks at it for a moment, and hands it back.
+    ruth: No. You do the rest. I want to see the end.
+gus: Ladies, I've got a timetable. Pier next. Then the lighthouse. Then home.
+-> pier
+
+:: pier
+The pier stop is at the end of the promenade, where the long wooden pier goes out over the sea on iron legs, with a funfair at the end of it and a jump from the end where young people dive off into the water on hot days.
+Today is a hot day. There is a queue for the jump. People are diving off the end of the pier in swimming things, one after another, to cheers.
+hana: Sixth dare.
+She reads it. She reads it again. She looks at you.
+hana: I wrote this one when I was drunk. You don't have to.
+hana: It says: get off, walk to the end of the pier, and jump.
+The pier is three hundred metres long. It is crowded from end to end. You are wearing sequins and white shorts, and the white shorts, you realise, are going to have a very different relationship with sea water than they had with dry land.
+? The bus has stopped. The pier gates are right there. Forty people on the top deck have gone quiet.
+* Get off and walk the pier, all three hundred metres, and jump. -> pier_end
+* Take the dare from the top deck instead: climb on the rail and shout to the whole pier to cheer for the next jumper. [cheered_pier] -> lighthouse
+* "I'll do the next dare twice instead." [doubled] -> lighthouse
+
+:: pier_end
+You walk the pier.
+You go down the steps off the bus, through the turnstile, and out along three hundred metres of wooden planks over the sea, in silver sequins, white shorts, a pink sash and a tiara, carrying a wedding bouquet.
+The pier is full of people, and every one of them stops to look. Behind you, the whole top deck of the bus has stood up to watch. Hana is filming. Ruth has her hands pressed together under her chin.
+At the end of the pier there is a queue for the jump. When the people in the queue see you, they step aside.
+? The jump is from a platform at the very end, four metres above the water. The whole pier is watching.
+* Hand the bouquet to a stranger and jump feet first, holding the tiara on. [held_tiara]
+    You jump. The tiara stays on. The sea is cold enough to stop your heart, and green, and when you come up, the end of the pier is screaming, and the bus, three hundred metres away, is honking its horn over and over.
+* Dive, properly, with the bouquet in your teeth. [bouquet_dive]
+    You go in with flowers in your mouth. When you come up, there are petals all round you in the water, and somebody on the pier throws you a rubber ring from the lifeguard box, and you sit in it and wave.
+* Take a run-up from halfway down the queue and cannonball. [cannonball]
+    The splash goes over the whole of the queue. They don't mind. They are cheering too hard to mind.
+You climb up the iron ladder onto the pier dripping, with your sash stuck to you and your white shorts doing exactly what white shorts do when they are wet, which you deal with by putting the sash round your waist like a skirt, and a man from the funfair puts a towel round your shoulders.
+The bus is gone. Gus had a timetable.
+~ hana
+< WE'RE COMING BACK FOR YOU. GUS SAYS ONE MORE LOOP
+< ruth says you're hired
+< I owe you dinner. you can have anything you want. you can have TWO dinners
+You stand at the end of the pier in a towel and a tiara and wait for the bus to come round again, and the people on the pier bring you chips, and candyfloss, and a beer, and sing happy birthday to you three times.
+!end pier
+
+:: lighthouse
+The last stop is the lighthouse, on the headland at the end of the bay, with a car park and a view of the whole town.
+The bus climbs up to it slowly, round bends, with the sea below. The wind is stronger up here. It wants your sash. It wants your tiara. It wants the silver top more than anything.
+hana: Last dare.
+{if doubled}
+hana: Two of them, because you asked.
+{/if}
+hana: Give the last part of the tour. To the whole car park. Through the loudspeaker. Standing on the rail at the back of the bus, where everybody can see you.
+The car park is full of people who have driven up for the view. There are a hundred of them, with ice creams, leaning on the wall. When the bus pulls in, they turn round.
+? The rail at the back of the top deck is the highest point on the headland.
+* Stand on the rail, holding the back of a seat, and tell them the true story of the lighthouse. [true_story]
+    You don't know the true story. Ruth does. She stands below you and whispers it, line by line, and you say it into the microphone in your own words: the keeper who lived up here alone for thirty years, the ship he saved in a storm, the way he wrote the town a letter every week and nobody ever wrote back.
+    The car park listens in silence. When you finish, nobody claps for a moment. Then everybody does.
+* Stand on the rail and tell them a completely made-up story, as dramatically as you can. [made_up]
+    You tell them the lighthouse was built by a woman who was dared to, on her birthday, by her friends. You tell them she built it in a tiara. You are not sure where it is going, but by the end the whole car park is cheering for the woman, and some of them, you think, believe you.
+* Sit on the rail with your legs dangling and just talk to them, quietly, as if you were telling one person. [quiet_talk]
+    You sit on the rail with the wind in your hair and talk into the microphone as if it were a phone call. You tell them what you can see from up here: the town, the pier, the beach, the bandstand, the café where you drank the man's cocktail. You tell them it's your birthday.
+    A hundred people with ice creams sing you happy birthday, and you didn't even ask.
+{if doubled}
+For the second dare, Hana makes you lead the whole car park in the hokey cokey. On the roof of a bus. In sequins. You put your whole self in.
+{/if}
+? Ruth is standing at the bottom of the stairs, looking up at you.
+* Climb down and give the microphone back to her. "Your turn. Take them home." -> guide_end
+* Climb down and ask her what she was writing in that notebook. -> job_end
+* Stay on the rail and do the whole way back to town yourself. -> guide_end
+
+:: guide_end
+You do the way back to town.
+Ruth sits in the front row beside Hana and prompts you, and you use about half of what she says and make up the rest, and the bus goes back down the headland and along the promenade in the late afternoon sun, past the beach and the pier and the bandstand, with forty people on the top deck who have stopped being strangers.
+{if played}
+At the beach, the volleyball players line up on the sea wall and salute you.
+{elif promised_later}
+At the beach, the volleyball players are waiting on the sea wall with a ball and a sign that says YOU PROMISED.
+{/if}
+{if begged or ran_down or kind_kiss}
+At the town hall, the wedding party is still on the steps, and they wave the bride's veil at you as you pass.
+{/if}
+When the bus stops at the end of the loop, nobody gets off. They stand up, all forty of them, on the top deck, and give you a round of applause that you can hear from the bottom of the stairs, and Gus comes out of his cab for the first time all day to see what the noise is.
+gus: Forty-seven minutes. Two minutes late. Best loop I've ever driven.
+You never pay for dinner. The coach party pays for it, all of it, at a restaurant on the sea front, and makes you keep the tiara on.
+!end guide
+
+:: job_end
+Ruth hands you the notebook.
+It is full. Every stop, every dare, every made-up fact, in neat handwriting. On the last page she has written a list headed WHAT THE TOUR NEEDS, and the list says: a costume. A song. Volleyball. A reason to look up. A guide who doesn't mind being looked at.
+ruth: I'm leaving at the end of August. Twenty-one summers. The company has been trying to find somebody for months, and every one of them stands at the front of the bus in a fleece and reads from a card.
+ruth: The job's on Sundays. It pays badly. You get sunburnt. You can wear whatever you like.
+? Hana has stopped filming. The whole top deck is listening.
+* Say yes, on the microphone, to the whole bus. [yes_mic]
+    The whole bus cheers. The car park, which has been listening the whole time, cheers too.
+* "Only if I can keep the tiara." [kept_tiara]
+    ruth: You can keep the tiara. The sash goes back to your friend.
+    hana: The sash is a gift. The sash stays.
+* "Only if you do one last loop with me, in sequins." [ruth_sequins]
+    Ruth laughs until she has to sit down.
+    ruth: I've got a silver top somewhere. I bought it in nineteen ninety-nine and I've never had the nerve.
+Every Sunday that August you do the loop. You wear something different every week, chosen by the passengers the week before: a sailor suit, a mermaid's tail, a ball gown, a swimsuit and a captain's hat. The tour sells out every weekend. People queue down the promenade.
+On the last Sunday, Ruth rides in the back row in silver sequins, and you introduce her to the whole town through the loudspeaker as the best guide the bus ever had.
+!end job
