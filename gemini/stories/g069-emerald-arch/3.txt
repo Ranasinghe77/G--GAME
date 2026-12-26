@@ -1,0 +1,41 @@
+== 3 | 9:10 PM: Bridge Rail | bridge-rail
+
+:: center_lamp
+Nine-ten golden amber glow bathes Ljubljana's curved white stone bridge crest as thirty relaxed evening diners lean forward across riverside wicker rails cradling chilled wine stems. Warm breeze lifts weeping willow tendrils pale silver across dark emerald ripples while mellow concluding brass notes shimmer lingering between stone vaults. Distant streetcar bells ring soft beyond chestnut squares as lanterns quiver bright over quiet river currents.
+
+You hold bright center limestone glowing fearless inside fitted turquoise satin and slim silver strappy sandals — zero borrowed shawl shielding bare shoulders, zero nervous tremor weakening your radiant poise under twin globe lamps. Every admiring glance sweeping up off twenty waterfront tables warms exhilarating straight behind your ribs.
+
+Three paces left stands Vesna Kolar gripping the parapet rail tense beside her tailored charcoal cuff, lifting one cold mocking finger toward Bojan Zupan's gleaming chrome festival microphone awaiting final remarks beside the espresso awning.
+
+vesna: Closing chord rings any second, {name}. Stand tall admitting your October boat-shed trespass loud across the bridge — or watch me read every dim detail myself before guests drain their glasses.
+
+{if bojan_pact or bojan_ready or exposed_receipt_arch}
+Down beside the glowing espresso bell rests Bojan Zupan grinning dry behind tortoiseshell glasses with Jure's signed November payment receipt tucked neat beside his striped towel — primed to blow Vesna's bitter festival envy wide open across thirty laughing tables.
+{/if}
+
+Directly along the stone river rug below rests Jure Vidic cradling his golden brass trumpet calm against rolled ivory cuffs, dark eyes blazing fierce unguarded heat waiting for whichever bold chord seals August.
+
+? Thirty upturned riverbank diners wait hushed beneath golden bridge globes while Vesna threatens the microphone rigid beside stone rails, Bojan waits ready by his brass bell, and Jure smiles blazing below. How do you meet the climax?
+* Step confident down beside Bojan Zupan's gleaming microphone exposing Vesna's stale window rumor aloud as the café owner laughs loud showing Jure paid double two months ago. [prep_old_window] -> end_old_window
+* Walk unhurried down curved limestone stairs into Jure Vidic's glowing brass warmth beneath weeping willow lamps, kissing your October accomplice fearless while thirty diners erupt cheering. [prep_brass_duet] {if jure_truth or willow_kiss or horn_smile or held_jure_gaze} -> end_brass_duet
+* Toss one dazzling carefree wave across all twenty waterfront tables glowing unashamed in turquoise satin alone, breezing radiant down Ljubljana's willow-lit stone river walk unowned. [prep_green_steps] -> end_green_steps
+* Bow silent yielding the gleaming brass microphone rigid to Vesna's smug charcoal sleeve, swallowing bitter blame quiet beneath glowing amber globes as Jure watches bruised over dark water. [prep_silent_rail] -> end_silent_rail
+
+:: willow_steps
+Soft amber light leaks warm down mossy limestone river steps framed by thick swaying willow fronds five hushed paces beneath Ljubljana's roaring arched bridge crest. Cool evening mist lifts gentle off glistening emerald current reflecting long golden ripples against damp cedar boat-shed walls right behind your strapped silver sandals.
+
+Here inside intimate river shadow, thirty buzzing wine tables dim into soft warm murmur overhead. Jure Vidic stands barely two breathless feet ahead resting gleaming brass trumpet valves steady against dark rolled ivory cuffs — warm dark eyes shining fierce devotion across your glowing bare turquoise shoulders.
+
+jure: Closing bow rings overhead any heartbeat, {name}. Say one word and I climb back up those stone steps carrying your name loud into golden bridge glare — drop quiet and I leave Ljubljana's river fog silent tomorrow noon.
+
+{if jure_truth or willow_kiss or horn_smile or held_jure_gaze}
+Dizzy electric heat surges vivid clear across your pulse. Last October's rain-lashed cedar padlock never cooled one instant — only waited ten warm months beneath weeping willows for two fearless silhouettes to stop letting strangers spy through shutters.
+{/if}
+
+Overhead past glowing white stone balustrades, Vesna Kolar clicks heels impatient beside Bojan's gleaming microphone stand — wholly blind to Jure's framed double receipt resting warm beneath espresso steam ready to shatter her jealous poise.
+
+? Warm glowing willow shadows wrap bare turquoise satin while Jure waits breathless holding his gleaming trumpet two feet away and amber bridge chimes pulse bright overhead. Which ending claims Ljubljana?
+* Step warm inside Jure's waiting reach pressing your mouth bold and fearless onto his beside October's cedar padlock before climbing hand in hand upward into roaring riverbank cheers. [willow_pick_love] {if jure_truth or willow_kiss or horn_smile or held_jure_gaze} -> end_brass_duet
+* Flash Jure one dizzy wicked wink promising fireworks inside sixty seconds before breezing confident up stone steps beside Bojan's espresso bell to expose Vesna's jealous bluff loud. [willow_pick_power] -> end_old_window
+* Squeeze Jure's warm knuckles soft once smiling radiant before striding graceful along shadowed willow river stone wholly free and unowned beneath August stars. [willow_pick_free] -> end_green_steps
+* Drop your gaze heavy refusing loud bridge rows tonight, stepping quiet away while Vesna seizes Bojan's microphone unchallenged and Jure packs brass silent over dark water. [willow_pick_bitter] -> end_silent_rail
