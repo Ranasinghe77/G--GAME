@@ -1,0 +1,70 @@
+== 4 | Midnight | gallery-gold-room
+
+:: midnight
+At midnight, three thousand people try to get into the gold room, which holds about sixty.
+They fill the doorway, and the corridor, and the main hall beyond it, and the stairs, standing on tiptoe, holding up candles, and the gallery staff give up trying to keep them in order. Benedikt is in the front, by the stage, with his red handkerchief. Ottoline is beside him. Hugo is in the corner, on the floor, with his sketchbook on his knee.
+The candles in the gold room are lit. All the gold glows.
+{if yes_midnight}
+And on the throne, in front of the empty wall where the painting used to hang, in the crown and the pearls, with a fan of white ostrich feathers held just so, and under it only a slip of pale silk so close to the colour of skin that from the doorway, in the candlelight, nobody could swear it was there, sits the queen.
+{elif own_way}
+And on the throne, in the crown and the pearls and the gold gown, unlaced, slipping off one bare shoulder and very nearly the other, with the white fan in her lap, sits the queen.
+{else}
+And on the wall above the throne, for the first time in twenty years, hangs the queen's second portrait, and beside it, in the pink silk from the swing, barefoot, stands you.
+{/if}
+The room goes absolutely silent. The corridor. The main hall. The stairs. Three thousand people.
+? Midnight in the gold room, and three thousand people are silent.
+* Hold it. One minute. Don't move. [held_minute]
+    You hold it. One minute. The longest minute of your life. In the gold light, with three thousand people looking, and nobody breathing, and Hugo's pencil the only sound in the whole building, very fast, and then very slow, and then stopping.
+* Hold it, and at the end of the minute, look straight at Benedikt. [looked_benedikt]
+    You hold it for the whole minute, and at the very end, you look straight at the director in the front row, and he looks back, and you can see in his face twenty years of being ashamed of the wrong thing, and then, at the end of the minute, you see it go.
+* Hold it, and at the end of the minute, close the fan, slowly, before the candles go out. [closed_fan]
+    You hold it for the whole minute. And at the very end of the minute, as the gallery staff reach for the candles, you close the fan. Slowly. One feather at a time. And the candles go out on the last one, and the gold room is in darkness, and in the darkness, three thousand people make a sound you will never forget.
+-> after_midnight
+
+:: after_midnight
+When the lamps come back on, everyone is talking at once.
+Ottoline is crying. Benedikt is sitting down on a gold chair with his red handkerchief over his eyes. The crowd in the corridor is applauding, and the applause is going back through the main hall and down the stairs and out into the street, where people who couldn't get in are applauding too.
+And Hugo is standing up in the corner, holding his sketchbook, with a strange look on his face.
+He says: I finished it.
+He says: For the first time in ten years. I finished one.
+Beside the throne, the tall window of the gold room, which looks out over the dark gardens behind the gallery, has been opened by somebody for the air, and the night wind is coming in, cool, and smells of roses.
+And Ottoline, wiping her eyes, says: There's still the swing. In the main hall. Nobody's taken it down.
+? It's after midnight. Hugo has finished his drawing. The window is open. The swing is still up.
+* Ask Hugo to show you the drawing, in front of everyone. -> masterpiece
+* Go down to the main hall and climb onto the swing one more time, with the dome open. -> night_swing
+* Ask Benedikt for the storeroom key. -> the_fourth
+
+:: masterpiece
+You ask Hugo to show you the drawing. In front of everyone.
+He goes very red. Then he turns the sketchbook round.
+It's you. Not on the swing. Not in the fountain. Not on the throne. All of them. On one page. The swing flying up at the top, and the shoe in the air, and the nymph in the fountain with her shoulder turned, and the queen on her throne, all of them in one drawing, all of them you, all of them looking out at whoever is looking.
+Benedikt takes the sketchbook from him, very carefully, in both hands, and looks at it for a long time.
+He says: This is going on the wall.
+He says: In the gold room. Next to her.
+And it does. A month later, framed, in the gold room, beside the queen's second portrait, which never goes back to the storeroom again. A pencil drawing by an artist who had never finished anything, of a woman who was four paintings in one night.
+People come to the gallery to see it. Every day. They stand in front of it for a long time. And on the next Living Pictures night, the most popular picture of all, the one everybody queues for, is a living drawing, of a woman playing four parts, and Hugo sits in the corner sketching her, and finishes every single one.
+!end masterpiece
+
+:: night_swing
+You go down to the main hall. It's empty now, the crowd all still crammed round the gold room upstairs, and dark, except for the candles, and the swing is still hanging from the dome on its long ropes, over the roses.
+Somebody has opened the glass dome. The night sky is up there, black, with stars.
+You climb onto the swing. In whatever you're still wearing. Barefoot.
+And you swing. On your own. Nobody pushing. Higher and higher, out over the roses, the ropes creaking, up towards the open dome and the stars, until at the top of every swing your feet are nearly through it, out into the night, and the cold air comes down through the open dome onto your bare skin, and you laugh out loud, alone, in the empty gallery.
+And then you hear them.
+Three thousand people, coming back down the stairs into the main hall, quietly, to watch. Not cheering. Just standing in the dark among the roses and the statues, looking up at a woman swinging alone under an open dome full of stars.
+At the top of the highest swing, you kick off a little pink shoe, the last one Ottoline could find, out through the dome, into the night.
+They never find it. Ottoline says it's probably still up on the roof somewhere, and the gallery has never once tried to look.
+!end night_swing
+
+:: the_fourth
+You ask Benedikt for the storeroom key.
+He takes his handkerchief off his eyes and looks at you. Then he takes out the heavy ring of keys, and finds the old iron one, and holds it out.
+He says: What for?
+You tell him. There's a whole storeroom down there. Racks and racks of paintings in wrappings. Paintings that have been locked away for being too bold, too strange, too much, for twenty years, and fifty, and a hundred. Paintings of women who dared, that the gallery didn't dare to hang.
+You tell him: next year. Living Pictures. All of them. Every painting he's ever locked away. Every one of them, played by somebody brave enough.
+Benedikt looks at the key in his hand for a long time.
+He says: You'd need a lot of brave people.
+And Ottoline, beside him, says: Look behind you.
+He turns round. And in the doorway of the gold room, and down the corridor, and on the stairs, three thousand people are standing, holding up their hands.
+The next year, Living Pictures fills every room in the gallery. Every painting from the storeroom, alive. The director stands in the front of each room in his red handkerchief, and he isn't ashamed of a single one. You go from room to room all night with the iron key on a ribbon round your neck, and the gallery calls you the keeper of the storeroom.
+!end the_fourth
