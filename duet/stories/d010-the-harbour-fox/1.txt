@@ -1,0 +1,84 @@
+== 1 | The Steam | harbour-sauna
+
+:: top_bench
+The sauna is a black wooden box on stilts at the edge of the harbour, and one whole wall of it is glass.
+From the top bench you can see everything: the frozen harbour lit orange by the streetlamps, the boardwalk along the quay where people walk their dogs in big coats, the long wooden jetty going out over the ice to the ferry pier, and at the very end of the jetty, a square hole cut in the ice with a ladder going down into black water.
+From the boardwalk, of course, they can see in.
+There are five of you on the benches, all from the office, in towels, with your hair tied up and your faces red. It is ninety degrees. Your towel is a thin white one from the rack by the door, and it is the only thing you have on.
+saga: Right. New people get the rules.
+Saga is the head of your department, thirty-one, terrifying in meetings, and in the sauna she is a different person, loose and laughing, with her towel round her waist and her arms along the back of the bench.
+saga: Every Friday at six the ferry comes in from the islands. It passes the end of the jetty. If you want to be one of us properly, you do the Ferry Run.
+saga: Out of the door. Down the jetty. Two hundred metres. Into the hole as the ferry passes. Up the ladder. Back.
+saga: In a towel. You can drop it at the hole or keep it. Your choice. The ferry gets a good look either way.
+? Four colleagues are looking at you through the steam. One of them is your boss.
+* "When does the ferry come?" [eager]
+    saga: Twenty-five minutes. Plenty of time to cook first.
+    The others cheer. Somebody throws water on the stones and the steam comes up like a wave.
+* "What happens if I don't?" [asked_forfeit]
+    saga: Nothing. You buy the beer. Nobody ever mentions it again.
+    saga: Except me, at your performance review.
+    She is joking. Probably.
+* "Have you done it?" [asked_saga]
+    The others laugh. Saga doesn't. She looks out through the glass at the jetty for a long moment.
+    saga: Once or twice.
+-> stones
+
+:: stones
+The door opens and lets in a gust of white cold, and the sauna master comes in.
+He is an old man with a white beard and a felt hat shaped like a bell, and he carries a wooden bucket and a ladle and a bundle of birch twigs tied with string. He is wearing a towel and the expression of a priest at an altar.
+aarne: Aarne. I pour. You sit. Nobody talks while I pour.
+He ladles water onto the stones. The steam comes up and hits the ceiling and comes down on you, so hot that you can feel it in your teeth, and the whole bench groans.
+Then he takes the birch twigs and looks at you.
+aarne: New one. Sit forward.
+? He holds up the birch bundle. It smells of summer.
+* Sit forward and let him do it, properly, shoulders and back. [birched]
+    You lean forward and he beats your shoulders and back with the hot birch twigs, gently and then not so gently, and the leaves stick to your skin, and the office watches you go from pink to scarlet with their mouths open.
+    It is wonderful. You will never tell anyone how wonderful.
+* "Do my boss first." [boss_first]
+    Saga looks at you. The bench goes silent. Aarne looks at Saga.
+    saga: Fine.
+    She leans forward and he does her, and she doesn't make a sound, and when he stops she looks at you and says: your turn. And you take it.
+* Take the twigs off him and do it yourself, to the whole bench. [did_bench]
+    aarne: Nobody takes the twigs.
+    You've taken them. You do each colleague in turn, down the bench, and they shriek and laugh, and when you get to the end, Aarne holds out his hand for the twigs and gives you a very small nod.
+aarne: Ferry's in twenty minutes. You'll want to cool off first. Outside. On the deck.
+-> deck
+
+:: deck
+The deck is a wooden platform outside the sauna door, open to the sky, with a rail round it and a drift of snow piled against the rail. It is minus fourteen. The steam comes off you in clouds, as if you were on fire.
+Below the deck, a metre away, is the boardwalk. There are people on it. A man with two huskies. A couple sharing a hot chocolate. Three students in woolly hats who have stopped to look at the five women in towels steaming on the deck like puddings.
+saga: Snow. New people always do the snow.
+? Saga is pointing at the snowdrift. The students on the boardwalk are pointing at you.
+* Throw yourself into the drift, towel and all, and roll. [rolled]
+    You go in face first. The cold is so total that for a second you can't feel anything at all, and then you can feel everything, and you are screaming and laughing and rolling in the snow in a towel that has given up any pretence of staying where you put it, and the students on the boardwalk applaud.
+    You get up covered in snow, holding the towel together with both fists, and steam like a horse.
+* Scoop up two handfuls of snow and rub them down your arms, slowly, looking at the boardwalk. [rubbed_snow]
+    You do it as if you were putting on perfume. One arm. The other. The back of your neck. The man with the huskies forgets to walk and is pulled over by his dogs.
+* Throw a snowball at the students instead. [snowball]
+    It hits the tallest one on the hat. The students throw three back, and then the whole office is out on the deck in towels, throwing snow at the boardwalk, and the boardwalk throws snow back, and it is war.
+When you go back into the heat, your skin sings.
+-> mask
+
+:: mask
+Ten minutes before the ferry, Saga opens her bag.
+She takes out a mask. It is a fox, made of papier-mâché, red and white and black, with pointed ears and a long nose, the kind that ties at the back with a ribbon. It has been painted and repainted many times. One ear has been mended with tape.
+The others on the bench go very quiet. One of them whispers: no.
+saga: Every Friday for nine years, a woman in this mask has done the Ferry Run. The people on the six o'clock call her the Harbour Fox. There's a group online. There's a song about her in one of the island pubs. There's a woman on the ferry who blows the horn for her.
+saga: Nobody knows who she is. Except Aarne.
+Aarne, pouring water on the stones, doesn't look up.
+saga: I'm leaving the city in two weeks. New job. This is my last Friday.
+saga: I'd like you to have the mask.
+{if asked_saga}
+You asked her if she'd done it. Once or twice, she said.
+{/if}
+? She holds the fox mask out to you. It is still warm from the bag.
+* Take the mask and put it on. [wore_mask]
+    It smells of paint and wood smoke. Through the eye holes the sauna looks different, smaller, and the glass wall looks bigger. The office applauds, very quietly, as if in church.
+* "I'll run. But I'll run as me." [no_mask]
+    Saga looks at you for a long time. Then she smiles and puts the mask back in her bag.
+    saga: Nine years I've hidden behind that. Go on, then. Show them a face.
+* "You run it. Your last one. And I'll run beside you." [run_together]
+    saga: Two of us?
+    saga: The Fox has never had a friend before.
+* Shake your head, pull your towel tighter, and stay on the top bench. -> steam_end
+-> door

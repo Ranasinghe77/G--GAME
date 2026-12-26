@@ -1,0 +1,107 @@
+== 3 | The Horn | harbour-night
+
+:: run_back
+The run back is the worst part and the best part.
+Your feet don't work. Your hands don't work. You are running along a frozen jetty in the streetlight, steaming like a kettle, and the boardwalk is a solid wall of people now, and they are all cheering, and the ferry is pulling in to the pier behind you, and every window of it is full of faces turned your way.
+{if dropped_towel}
+Your towel is still on the deck at the top of the steps where you dropped it. Two hundred metres away. Every one of them a long, long way.
+{elif waved_ferry}
+Your towel is somewhere on the ice by the hole, where it fell when you waved. You don't go back for it.
+{else}
+You have your towel in one fist and no idea how to put it on with hands that won't close.
+{/if}
+Halfway back, a figure is running down the jetty towards you, with a big white bath sheet held out in both arms.
+It is Aarne, in his felt hat and his towel, barefoot, sixty-six years old, running.
+aarne: Nine years I've done this for her. Here.
+He wraps you in the bath sheet and gets you up the steps and through the door into the heat, and the heat is the best thing you have ever felt in your life.
+-> after
+
+:: after
+The office is all over you. They pour water on the stones. They hand you a beer. Somebody is crying, and it might be you.
+Saga is sitting on the top bench with the fox mask in her lap.
+{if run_together}
+She ran beside you. She had the mask on, and you didn't, and the ferry saw both.
+saga: Nine years on my own. That was the first time I've ever heard them cheer for somebody else.
+{else}
+saga: You did it. You actually did it. Did you hear the horn?
+{/if}
+saga: That's Inge. The captain. She's played that tune for the Fox every Friday for six years. It's her last crossing too. She retires on Sunday.
+Your phone, on the bench by your clothes, is buzzing. It doesn't stop buzzing. The ferry group online has four hundred new messages, and there are pictures, and in every picture there is a figure in a towel, or out of one, in the ferry lights.
+? The whole harbour wants to know who you are.
+* Ask Saga for the mask, and keep the secret. -> fox_end
+* Post a picture of yourself in the sauna, face and all, with the words: it was me. -> own_face_end
+* Put your clothes on and run to the ferry pier, to catch Inge before she leaves the bridge. -> ferry_end
+
+:: fox_end
+Saga ties the ribbon of the fox mask round your wrist, the way you would tie a ribbon on a present.
+saga: Next Friday. Six o'clock. Aarne will open the door for you. Don't stop on the ice.
+saga: And don't tell anyone. Not your mother. Not the office. Nobody knows who the Fox is. That's the whole point.
+She looks round the bench at the other three, who have all seen everything.
+saga: They won't tell. Will you?
+They swear it on the stones.
+? The mask is on your wrist. It is very light.
+* Put it on, right now, and go out on the deck to wave at the boardwalk. [first_wave]
+    You put it on and step out onto the deck in the bath sheet, and the boardwalk sees the fox and goes wild all over again, and somebody shouts that the Fox has a new body, and you wave like a queen.
+* Hide it in your bag, and say nothing to anyone. [hid_mask]
+    You put it under your clothes in your bag and you say nothing, and in the office on Monday nobody says anything either, and that is the most thrilling silence you have ever been part of.
+* Write your own initial inside it, next to Saga's, and the one before hers. [initials]
+    Inside the mask, in pencil, very small, there are two letters already, one in faded ink and one in Saga's handwriting. You add yours. You never find out who the first was.
+Every Friday that winter, at six o'clock, a woman in a fox mask and a towel runs the jetty as the ferry comes in. The new captain doesn't know the tune. On the third Friday, somebody on the ferry deck teaches it to him.
+In the spring the song gets a new verse.
+!end fox
+
+:: own_face_end
+You post it. A picture of you on the top bench, red and wet and grinning, with a beer in your hand and your hair everywhere. Underneath, three words.
+In ten minutes it has been shared in the ferry group four hundred times. In an hour, the whole city has seen it. Your mother has seen it. Your dentist has seen it. Your landlord sends you a heart.
+saga: You're mad. You've ruined the mystery.
+saga: No. You haven't. You've made a new one. Everybody's going to want to know if you'll do it again.
+? Your phone has a message from a number you don't know.
+* Read it. [read_message]
+    < this is Inge, the captain. somebody gave me your number. I saw you from the bridge
+    < forty years at sea and I never saw anybody do that without a mask
+    < will you be on the jetty on Sunday? it's my last crossing
+* Ignore it, and ask Aarne to pour one more for the road. [one_more]
+    Aarne pours. The steam comes down. You close your eyes on the top bench and let the whole city talk about you without listening.
+* Turn the phone face down and go back out onto the deck, in the bath sheet, so the boardwalk can see who it was. [showed_face]
+    The boardwalk is still there. When you come out on the deck, the crowd sees your face for the first time under the streetlamps, and the cheer is different, warmer, as if they had always known you.
+On Sunday you run the jetty again, in daylight, as yourself, in front of a ferry with a retiring captain on the bridge and the whole harbour on the boardwalk, and she plays the tune for you three times.
+Saga leaves the fox mask on the hook by the sauna door when she goes. Nobody touches it. It stays there all winter, waiting.
+!end own_face
+
+:: ferry_end
+You don't even dry yourself properly. You pull on your jeans and your coat over damp skin, with your hair still wet and your boots unlaced, and you run.
+The ferry is at the pier. The passengers are coming off down the gangway, and they see you running up the pier in an open coat with wet hair, and they know. One of them starts clapping. Then all of them.
+The crew at the bottom of the gangway step aside for you without being asked.
+? The bridge is at the top of three flights of metal stairs. A sign on the door says CREW ONLY.
+* Knock on the door of the bridge. [knocked]
+    The door opens. A woman in a captain's cap, with grey hair and a face like a weathered boat, looks at you for a long time.
+* Walk straight in. [walked_in]
+    You walk onto the bridge of a ferry with your hair dripping. The first officer drops his coffee. The woman in the captain's cap turns round from the window.
+* Sing the first line of the Fox song outside the door. [sang_door]
+    You sing it badly, in a cracked voice, three short notes and a long one. The door opens before you have finished.
+inge: I've been playing that tune for six years for a woman I never met. I thought she'd stop when I stopped.
+inge: Is it you?
+You tell her the truth: it isn't, it was Saga, and tonight it was you, and next week you don't know.
+inge: I've one more crossing. Sunday. The islands and back. I'd like the Fox on the bridge for it. Whoever she is.
+On Sunday you stand on the bridge of the six o'clock ferry beside the captain, in a coat, with the fox mask in your pocket, and as the ferry comes past the end of the jetty, the sauna door opens and a figure in a towel runs out along the jetty towards the hole, and Inge puts her hand on the horn, and lets you play the tune.
+You don't know who it is. You don't ask.
+!end ferry
+
+:: steam_end
+You stay on the top bench.
+saga: That's fine. That's absolutely fine.
+She puts the mask on herself, and ties the ribbon, and stands up.
+saga: Watch, then. Somebody has to watch.
+The door opens, the cold comes in, and the four of them go out onto the deck in their towels, and you are alone in the sauna with Aarne and the stones and the glass wall.
+? From the top bench, through the glass, you can see the whole thing.
+* Move down to the bottom bench, right up against the glass. [at_glass]
+    You sit on the bench nearest the glass with your knees up and your nose almost on the pane, and you watch four women run down a frozen jetty in the streetlight, with the Fox at the front, towards a ferry the size of a hotel. And the boardwalk, you realise, is watching you as well, in the lit window of the sauna, alone, in a towel, watching.
+* Ask Aarne to pour, and close your eyes, and just listen. [listened]
+    He pours. The steam comes down. Through the glass you can hear the boardwalk cheer, and the horn, three short and one long, and the splash, and the boardwalk cheer again.
+* Stand up and go out onto the deck after all, just as far as the rail. [went_to_rail]
+    You stand at the rail in your towel in minus fourteen with the boardwalk a metre below you, and you are the only one of the five who isn't on the jetty, and so all fifty people on the boardwalk are looking at you instead.
+aarne: Every Fox started on that bench. Saga sat right where you are, nine years ago, and watched the first one go.
+aarne: She didn't run for a month. Then she did.
+When the others come back in, steaming and screaming, Saga puts the fox mask on the bench beside you without a word, and leaves it there.
+Next Friday you take it home.
+!end steam

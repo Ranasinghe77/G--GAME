@@ -1,0 +1,64 @@
+== 2 | The Jetty | harbour-jetty
+
+:: door
+At five to six, the ferry sounds its horn out in the dark, a long deep note that comes across the ice and rattles the glass wall.
+The office stands up. Aarne opens the door for you, and the cold comes in like a wall falling over.
+aarne: Two hundred metres. Don't stop on the ice, it's slippery. Don't stop at the hole, you'll freeze. In, out, back. Breathe out when you go in.
+{if wore_mask}
+aarne: Good evening, Fox.
+He says it as if he has said it many times before.
+{elif run_together}
+aarne: Two of you. Well. That's new.
+Saga has the mask on. She ties the ribbon at the back of her head with steady fingers.
+{/if}
+You step out onto the deck in your towel, barefoot, into minus fourteen and the light of every streetlamp on the harbour.
+The boardwalk has filled up. It is Friday, six o'clock, and word has gone round, and there are fifty people along the rail with phones and hot drinks. Somebody has a thermos. Somebody has a dog in a coat. When they see you, a cheer goes up, and then, from somewhere, a chant you don't know, two words, over and over.
+{if wore_mask or run_together}
+They are chanting FOX. FOX. FOX.
+{else}
+They are chanting for the Fox. Then, when they see you have no mask, they stop, confused, and then somebody shouts: Who's that? Who is she?
+{/if}
+? The jetty starts at the bottom of the deck steps. It is two hundred metres of frozen planks.
+* Run. Straight away, as fast as you can. [sprinted]
+    You run. Your bare feet slap on the frozen planks and the cold comes up through them like knives, and the boardwalk screams, and the towel, held in one fist, streams out behind you like a flag.
+* Walk. Slowly. Make the boardwalk wait. [walked_jetty]
+    You walk down the steps like a woman at a ball. You walk out along the jetty in a towel in minus fourteen at the pace of a stroll in July. The boardwalk loses its mind. Your feet go numb in twenty metres. You keep walking.
+* Drop the towel on the deck before you go. [dropped_towel]
+    You let it fall at the top of the steps. The boardwalk sees it fall. The cheer turns into a sound you have never heard a crowd make, a sort of gasp with a laugh in it, and you run, and they cheer you all the way.
+-> jetty
+
+:: jetty
+Halfway along the jetty, the ferry comes round the breakwater.
+It is huge and white and lit up like a hotel, and it is closer than you thought, coming in slowly through the channel in the ice that the icebreaker cut that morning. The channel runs right past the end of the jetty. The whole of the ferry's port side is going to pass within twenty metres of the hole.
+The port side is lined with people. The deck rail is full, three deep, because everybody on the six o'clock knows to stand on the port side on a Friday.
+They see you. Three hundred people on a ferry deck, in coats and hats, see a figure in the streetlight running down the jetty towards the hole in the ice.
+{if wore_mask}
+They see the mask, and the whole ferry roars.
+{elif run_together}
+They see two figures, one in the mask and one without, and the whole ferry roars, and then roars again, louder, because there are two.
+{else}
+They see a woman with no mask, and there is a moment of silence on the deck, and then a single voice shouts: That's not the Fox! And then everybody cheers anyway.
+{/if}
+? The hole is fifty metres away. The ferry is level with the end of the jetty.
+* Stop at the end and wave both arms at the ferry before you go in. [waved_ferry]
+    You stop on the edge of the hole and raise both arms, and the towel goes wherever it goes, and three hundred people on a ferry wave back at you, and the ferry's lights flash.
+* Don't stop. Run straight into the hole. [straight_in]
+    You don't stop. You run off the end of the jetty boards and into the square of black water, and the ferry deck sees you vanish.
+* Turn round at the edge and bow to the ferry, then fall in backwards. [bowed_in]
+    You bow from the waist to three hundred people. Then you fall backwards into the black water with your arms out, like a woman falling into bed.
+-> water
+
+:: water
+The water is not cold. Cold is a word for something else. This is like being hit by a train made of ice.
+Your breath goes. Your heart stops for a beat and then starts again much too fast. You remember what Aarne said and breathe out, all of it, in a long scream that comes up through the water as bubbles.
+You come up. The ferry is right there, enormous, sliding past, its lights on you, three hundred faces looking down at a woman in a square of black water in the middle of the frozen harbour.
+Then the horn goes. Not the long note for arriving. Three short notes, and a long one, and three short again.
+It is a tune. It is the first line of the song about the Fox.
+? You have perhaps thirty seconds before you can't move your hands. The ladder is behind you.
+* Hold on to the ladder and wave at the bridge of the ferry, where the horn came from. [waved_bridge]
+    On the bridge, behind the glass, a woman in a captain's cap raises one hand to you.
+* Swim one stroke out into the hole and float on your back, looking up at the ferry. [floated]
+    You float in the black water on your back with the ice all round you and the ferry going past above you like a moving building, and the faces looking down, and the stars beyond them.
+* Climb out as fast as you can and stand on the edge of the ice in the ferry lights. [stood_ice]
+    You climb the ladder in four steps and stand on the jetty in the light of the ferry, steaming, dripping, shaking, completely uncovered by anything but the lights and the steam, and the whole ferry deck cheers you as if you had swum across the harbour.
+-> run_back
