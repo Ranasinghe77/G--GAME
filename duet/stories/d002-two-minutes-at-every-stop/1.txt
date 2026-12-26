@@ -1,0 +1,85 @@
+== 1 | Card One | sleeper-corridor
+
+:: compartment
+The compartment is the size of a wardrobe, with two bunks, a tiny sink and a window that rattles in its frame every time the train takes a bend.
+You are on the top bunk in your sleeping things: a short silk nightdress the colour of champagne, borrowed for the trip, with straps as thin as a shoelace. Wren is on the bottom bunk with a deck of cards on her knees and a look on her face that you have known since you were both nineteen.
+wren: Rules. Every time the train stops, somebody draws. The card says what you do on the platform. You go as you are. No coats, no shoes, no changing first. If you're not back on board before the whistle, you're off the train.
+wren: And if you're off the train, you're late for Ottilie's wedding, and she will never forgive you.
+She fans the cards out. They are thick cream paper with gold edges, far too nice for a game. On the back of each one somebody has drawn a tiny train.
+wren: Somebody left them at the hen party, in a box with my name on. I thought you'd like them.
+? The train is slowing. Outside, lights are coming up out of the dark.
+* "Deal. I'll draw first." [eager]
+    wren: I knew you would.
+* "Can I at least put on a jumper?"
+    wren: The rule is as you are. You are in a nightdress. You are going to be in a nightdress.
+    wren: You can have socks. I'm not a monster.
+    You put on socks. They are striped. It doesn't help.
+* "Fine. But you draw first." [wren_first]
+    Wren shrugs and draws. She reads it, laughs, and turns it round so that you can see.
+    FOR THE ONE IN CHAMPAGNE SILK. NOT YOU, WREN.
+    wren: That's not fair. That card isn't mine.
+    It isn't anybody's. It's in somebody's neat, round handwriting with a curl on the capital letters, and it is very definitely yours.
+-> first_card
+
+:: first_card
+{if wren_first}
+You take the card from her. On the other side it says:
+{else}
+You draw. It says:
+{/if}
+HOLLIN JUNCTION. BUY THE CONDUCTOR A NEWSPAPER FROM THE KIOSK, AND MAKE THE KIOSK MAN SAY THANK YOU.
+The train stops with a long hiss. Through the window you can see the platform: one long strip of snow under orange lights, a clock, a tiny kiosk with its shutter half up, and a man in a scarf reading his own newspapers inside it.
+There are other people out there too. A couple waiting with suitcases. Three men in work jackets smoking at the far end. All of them turn to look at the train as the doors open, because that is what people do.
+wren: Two minutes. Go.
+You climb down from the bunk. The corridor carpet is warm. The step down onto the platform is not.
+? The cold comes in through the open door and goes straight through the silk.
+* Jump down and run for it, socks and all. [ran]
+    You land in two centimetres of snow in striped socks and go across the platform at a sprint, and the three men at the end of the platform stop smoking to watch you do it.
+* Walk. Slowly. As if this is what you always wear to buy a paper. [strolled]
+    You step down like a woman stepping out of a car at a premiere. You don't hurry. You don't hug yourself. You walk the length of the train in a champagne nightdress with your chin up, and the couple with the suitcases forget their suitcases.
+* Grab the hotel bathrobe from the hook and run before Wren can stop you. [robe]
+    wren: That's CHEATING!
+    You are already out of the door, the robe flapping open behind you, the belt trailing in the snow. It covers almost nothing, because you haven't had time to tie it.
+-> kiosk
+
+:: kiosk
+The kiosk man looks up from his paper and sees you through the glass.
+He takes off his glasses. He puts them back on. He takes them off again.
+You ask for a newspaper. Any newspaper. He points at the rack, and you realise that you have no money, because you have no pockets, because you are wearing a nightdress.
+Behind you, someone on the train opens a window. Then another. You can hear Wren's laugh from inside the train, and then you can hear other laughs, from compartments you didn't know were awake.
+? The station clock says you've used fifty seconds.
+* Lean on the counter and ask very sweetly whether he takes a song as payment. [sang]
+    He looks at you for a long moment and then turns down the radio.
+    You sing him a verse of the first song that comes into your head, standing in the snow in your nightdress with your elbows on his counter, and by the second line the men at the end of the platform are clapping in time.
+    He hands you the newspaper, folded, like a bouquet. He says thank you. He says it twice.
+* Promise to send him the money with a kiss on a postcard. [postcard]
+    He considers this offer for a lot longer than you expected.
+    He asks for your name. You tell him. He writes it on the edge of his own newspaper and hands you a fresh one.
+    He says thank you, and then, quietly, that he has worked nights on this platform for nineteen years and this is the best one yet.
+* Just take the paper and run. [stole]
+    You grab it and go. He shouts after you, and then he laughs, and when you look back he is leaning out of his kiosk applauding.
+    That isn't exactly thank you. It might count.
+* Turn round to the open windows of the train and ask if anybody can lend you a coin. [crowdfunded]
+    Five windows open at once. A coin lands in the snow at your feet, then another, then a whole handful from compartment 9, thrown by a woman in a velvet dressing gown who calls out that she'll put it on your tab.
+    You pick them up one by one, bending in the snow in a silk nightdress, which is not something you had planned to do in front of this many people. The kiosk man takes them and says thank you very much indeed.
+-> whistle_one
+
+:: whistle_one
+The whistle goes when you are halfway back.
+The man who blows it is standing by the open door of your carriage in a long dark coat with brass buttons and a cap, holding the door with one arm. He has the whistle in his mouth and is not blowing it again. He is waiting.
+You hand him the newspaper as you go past. He takes it without looking at it, because he is looking at you.
+caius: Thank you. I don't read the paper.
+The door closes behind you. The train moves.
+{if robe}
+wren: That robe doesn't count. That robe was open the whole time. I saw the whole platform look.
+{elif strolled}
+wren: You walked. You actually walked. The men at the end stopped smoking.
+{else}
+wren: I can't believe the socks didn't come off.
+{/if}
+Back in the compartment there is a folded note on your pillow, which nobody has been in to leave.
+WELL DONE, CHAMPAGNE. NEXT STOP IS COLDER. — 9
+? Somebody knows which compartment you're in.
+* Go down the corridor to compartment 9 and knock. -> hester
+* Stay where you are and draw the next card early. [peeked] -> peek
+* Ask Wren who else knows about the game. -> wren_talk

@@ -1,0 +1,170 @@
+== 3 | Varnholm | mountain-station-dawn
+
+:: varnholm
+The sky goes grey, then pink, and the train comes round the last bend into the valley at twenty to seven.
+Varnholm is a town of painted wooden houses stacked up a mountainside, with a church at the top and the wedding hotel beside it. The train stops at the lower station for two minutes before it climbs on to the upper one.
+The lower station is not empty. It is full. There is a brass band in red jackets. There are women with trays of hot wine. There are thirty people from the town in their best coats, because in Varnholm, Wren tells you, the whole town turns out to meet a wedding train.
+wren: It's a tradition. Ottilie told me. They play a song for every guest who steps off.
+The last card is on your pillow. It is not in the same handwriting as the others. It is in the same handwriting, but bigger, with three kisses at the bottom.
+VARNHOLM. GET OFF FIRST. IN FRONT OF EVERYBODY. WALK THE WHOLE PLATFORM. THEN FIND ME. O. XXX
+{if suspected_bride}
+You were right.
+{else}
+O. There is only one O who knows what you sleep in.
+{/if}
+{if coat}
+You are wearing a conductor's coat over a silk nightdress and nothing on your feet.
+{elif cap}
+You are wearing a conductor's cap and holding up one side of a nightdress with your hand.
+{elif whistle}
+You are wearing a silk nightdress and a conductor's whistle on a chain.
+{else}
+You are wearing exactly what you went to sleep in.
+{/if}
+? The doors open. The band lifts its instruments.
+* Step down first, the way Hester taught you. Chin up. Slowly. [grand_entrance]
+    The band starts on the first note as your foot touches the platform. Thirty people from the town see a wedding guest step off the train in champagne silk at dawn, and they do the only thing they can think of. They clap.
+    You walk the whole length of the platform. You don't look at your feet. At the end, you turn round and give them one more look, and the trumpet player misses his note.
+* Run the platform at full speed, waving at everybody like a winner at the end of a race. [sprinted]
+    The band speeds up to keep pace with you. The women with the hot wine hold their trays out as you go past, and you take a cup without stopping, and the town cheers as if you'd won a medal.
+* Take a cup of hot wine from the first tray and make a toast to the whole platform. [toasted]
+    You raise it over your head and toast the bride, who isn't here, and the town of Varnholm, who are, in your nightclothes, at the top of your voice. Thirty people toast you back.
+    Somewhere on the train, somebody laughs out loud and tries to stop.
+* Stay on the train. You've done enough. -> last_carriage
+-> find_her
+
+:: find_her
+You turn round at the end of the platform and look back at the train.
+In a window two compartments down from yours, a woman in a hooded jumper is standing with her nose against the glass, laughing so hard that she is crying. The hood has slipped. Under it is the most famous hair in your circle of friends, still in curlers.
+Ottilie. The bride. Who was supposed to be at home with a face mask on.
+She sees you see her and gives you two thumbs up through the glass.
+~ ottilie
+< you were MAGNIFICENT
+< I wrote every one of those cards at four in the morning a week ago
+< my hen party was a spa day. a SPA DAY. I needed one wild night before I'm a wife
+< I got on at the city. I've been following you all night. the dining car nearly killed me
+? The whistle will go in a minute. She is safe behind the glass.
+* > come out here. it's your card now [dared_bride]
+    She reads it. She shakes her head. She reads it again.
+* Walk back down the platform and knock on her window, so that the band follows you. [knocked_window]
+    The band follows you because the band follows whoever is walking. When you stop at her window, they stop. Thirty people from Varnholm turn to look at the window you are knocking on.
+    Ottilie slides down out of sight below the sill.
+* > you are the worst bride in history and I love you [loved]
+    < I know
+    < get back on, you'll miss it
+-> the_bride
+
+:: the_bride
+The station master is walking along the train shutting doors. Caius is at the door of your carriage with his hand on it, and he looks at you along the whole length of the platform with a question in his face.
+{if whistle}
+He can't ask you anything. You have the whistle.
+{/if}
+{if lied_wren}
+Wren leans out of the door next to him and shouts that you owe her one card, because she knows you never did the dining car.
+{elif waitress or auctioneer or knee}
+Behind him, the whole wedding table from the dining car has their faces pressed to the corridor windows, and the groom's uncle is waving a napkin.
+{/if}
+{if paid_forfeit or ran_forfeit}
+Hester is at her window in the velvet gown, with her notebook. She holds it up. In big letters on a fresh page she has written: FORFEIT PAID. FULL MARKS.
+{else}
+Hester is at her window in the velvet gown, with her notebook, writing.
+{/if}
+? The doors are closing all along the train.
+* Run for your door and get back on before the whistle. -> made_it
+* Go to Ottilie's door, open it, and pull the bride out onto the platform in her curlers. -> bride_out
+* {if whistle} Lift the whistle to your lips and make them all wait. -> bride_out
+* Walk down to the very last carriage, where nobody is standing. -> last_carriage
+
+:: made_it
+You make it with half a second to spare. Caius has his hand on the door and his whistle in his mouth, and he blows it the moment you are past him, so close that your nightdress catches in the door and has to be pulled free by three people in wedding hats.
+The train climbs. Varnholm falls away below you, waving.
+wren: Every card. Every station. I didn't think you'd do it.
+wren: I owe you a dinner. I owe you ten dinners.
+Ottilie comes down the corridor in her hood and curlers and hugs you so hard that you both fall into the compartment.
+ottilie: I'm going to put you in the speech. Every word.
+{if grand_entrance}
+hester: Nine and a half. You lost half a point for not bowing.
+She hands you the page out of her notebook as she passes. Every station is on it, and every mark, and at the bottom she has written: COME AND SEE ME IN THE CITY. I KNOW A THEATRE THAT NEEDS YOU.
+{else}
+hester: Eight. A very good eight. I've seen worse on opening nights.
+{/if}
+At the upper station, you get off first again, because that is who you are now.
+!end whistle
+
+:: bride_out
+{if whistle}
+You blow the whistle. It is the wrong whistle at the wrong moment, and the whole station stops dead.
+The station master looks round for the conductor. Caius holds up his empty hands. The train is not going anywhere until somebody blows it again, and you are the only person on the platform with a whistle.
+{else}
+You reach her door before the station master does and pull it open.
+{/if}
+You drag Ottilie out onto the platform in her hooded jumper, her pyjama bottoms with little clouds on them, and her curlers.
+The band, who know perfectly well who she is because her picture has been in the window of the town bakery for a month, stops dead and starts again with the wedding march.
+ottilie: NO. NO. I'M NOT EVEN DRESSED. HE'S NOT SUPPOSED TO SEE ME UNTIL TWO O'CLOCK.
+You look up the mountain. Somewhere at the top, a groom is asleep in the hotel, and the whole town is about to tell him about this.
+? Ottilie is staring at you with her mouth open, in front of thirty people.
+* Hand her the last card. "Walk the whole platform. Then you can get back on." [handed_card]
+    She reads it. She looks at the band. She looks at you.
+    Then she takes the hood off, chin up, curlers and all, and walks the whole platform in her cloud pyjamas while the band plays the wedding march and thirty people from Varnholm throw handfuls of rice they had been saving for later.
+* Take her arm and walk it with her. [walked_together]
+    You walk the platform side by side, a bride in curlers and a guest in silk, arm in arm, and the town of Varnholm lines up on either side and claps you down it.
+* Take a photo of her and send it to the whole wedding group. [photo]
+    > the bride is in Varnholm. in curlers. ask her about the cards
+    Forty phones on the train buzz at once.
+Back on board, she sits on your bunk with her face in her hands.
+ottilie: I wrote that game for you, you know. I thought it would be funny.
+ottilie: It was funny. I hate you. You're my favourite.
+{if whistle}
+Caius gets his whistle back at the upper station. He holds out his hand for it and you make him wait, and then you give it to him with the striped socks, which you've won back.
+{/if}
+!end bride
+
+:: last_carriage
+The last carriage of the sleeper has a little open platform at the back, behind a door marked NO PASSENGERS, with a railing and the whole valley spread out behind it.
+Caius is there before you. He has the door open.
+caius: I thought you might want the view. Everybody in town will be on their way up to the church. The track runs right past their windows.
+The train climbs. The houses of Varnholm come down to meet you on either side, so close you could touch the painted shutters, and the shutters are opening. People lean out in dressing gowns with cups of coffee to see the wedding train go by, and they see a woman in champagne silk on the back platform, with the sunrise behind her.
+? A woman with a coffee pot waves at you from her balcony. So does her neighbour, and his.
+* Wave back to every window, with both arms, all the way up the hill. [waved]
+    You wave until your arms ache. The town waves back. A man on a roof blows a horn.
+* Stand at the railing with your arms spread, as if the whole valley is a stage. [stage]
+    The wind takes your nightdress and plays with it, and you let it, and the sun comes up over the far ridge and lights you up from behind like a spotlight.
+    caius: Hester is going to give you a ten.
+* Turn round and pull the conductor out into the view with you. [pulled]
+    caius: I'm on duty.
+    You hold his coat by the lapels. He stops being on duty.
+caius: I've worked this line for six years. Nobody has ever been on this platform in the morning but me.
+caius: I held the train for you at every station tonight. Thirty seconds each time. I'll get a letter about it.
+{if coat}
+He buttons his coat up round you, the one you swapped him for, so that only your face sticks out of the collar.
+{elif cap}
+He takes his cap back and puts it on your head the other way round.
+{/if}
+The church bells start at the top of the town. Half of Varnholm leans out of its windows to watch the wedding train come in, and on the back of it, very slowly, a woman in a nightdress kisses the conductor in front of everybody.
+The rest of that morning nobody ever writes down.
+!end lantern
+
+:: milk_van
+The van belongs to the dairy, and the driver is a woman of sixty in a fur hat with the radio up loud. She takes one look at you and turns the radio down.
+She doesn't ask. She hands you a blanket that smells of cows, opens the passenger door, and says that she does the milk run up the valley every morning, and the last stop is Varnholm, and is that where you are going in that.
+{if asked_cleaner}
+The cleaner from the ticket hall comes out after you with a mop and a thermos of tea and makes you take both.
+{elif laughed}
+Three windows round the square are open, and the people in them are applauding.
+{/if}
+? The van has a long bench seat, and the road climbs ahead of you in the dark.
+* Ride up front with her and wave at every farm you pass. [farms]
+    Every farm on the road has someone up for the milking. Every farm sees a woman in a cow blanket and silk waving at them from the van, and every farm waves back, as if this happens every winter.
+* Ask to ride in the back, standing up, with the milk churns. [churns]
+    The back of the van is open to the sky. You stand among the churns holding a rail, in your nightdress with the blanket round your shoulders, and the cold air comes past you so fast that you can't stop laughing.
+* Ask if you can do the deliveries for her, door to door, in what you're wearing. [delivered]
+    She thinks about it and says that it is the best idea anybody has had on her round in twenty years.
+    You carry milk to eleven doors in eleven villages in striped socks, and eleven people open their doors to find you on the step.
+~ wren
+< where ARE you. we're at Varnholm. Ottilie's here. OTTILIE WAS ON THE TRAIN
+< she wrote the cards. she's crying. she thinks she's killed you
+> I'm on a milk van. I'm delivering milk. I'll be there for breakfast
+The van comes into Varnholm at seven, an hour after the train, and the whole wedding party is waiting on the hotel steps because Wren has told everybody.
+You climb down from the van in a cow blanket and a nightdress with a crate of milk in your arms, and the bride, in curlers, runs down the steps and throws her arms round you in front of all her guests.
+ottilie: That wasn't on any of the cards.
+!end milk

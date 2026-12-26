@@ -1,0 +1,165 @@
+== 2 | The Middle of the Night | sleeper-platform
+
+:: hester
+Compartment 9 is at the end of the carriage, and its door is already open.
+Inside, a woman with silver hair piled on top of her head is sitting up in bed in a velvet dressing gown, with a notebook on her knee and a pencil behind her ear. The walls of her compartment are covered in postcards she has stuck up herself.
+hester: Come in, champagne. Close the door, there's a draught. Hester Gaunt. Forty years on the stage. I don't sleep on trains, so I watch.
+She shows you the notebook. There is a page with your compartment number at the top, and a column of marks.
+hester: Seven for the walk. Six for the kiosk. You lost a point for looking at your feet on the way back. Never look at your feet. The audience can always see what you're looking at.
+? She taps the pencil on the page, waiting for you to say something.
+* "Can I borrow your dressing gown for the next stop?"
+    hester: Certainly not. It's against the rules, and it wouldn't suit you.
+    hester: Besides, you don't want to be covered. You want to be seen. I could tell from the way you walked.
+* "Teach me how to do it properly." [lesson]
+    hester: Shoulders down. Chin level. Walk as if you have somewhere better to be and they are lucky to see you on the way.
+    hester: And when you get to the end, turn round. Always turn round. Let them have one more look.
+    She makes you walk the length of her compartment twice, which is two steps, until you get it right.
+* "Who told you about the game?" [asked_hester]
+    hester: Nobody told me. A young woman came past my door an hour before we left the city, with a little box under her arm, laughing to herself.
+    hester: She had a wedding ring on a chain round her neck. Not on her finger. Round her neck.
+    That is a strange thing to notice. It is a strange thing to tell you.
+hester: Now go and draw. I want to see what you do with the next one.
+-> second_stop
+
+:: peek
+You slide the next card off the top of the deck while Wren is brushing her teeth.
+BRENN. DANCE UNDER THE STATION CLOCK UNTIL IT STRIKES THE HOUR, AND DON'T LOOK AT THE TRAIN ONCE.
+There is a second card stuck to the back of it with a little gold sticker. You peel it off. It is the same handwriting, the curly capitals, but smaller, as if somebody had been writing fast.
+YOU ALWAYS DID LOOK BACK, CHAMPAGNE.
+You have seen that handwriting before. You've seen it on a wedding invitation, on thick cream card with gold edges, propped up on your shelf at home for three months.
+wren: What are you doing? You can't look at them early!
+? She is holding out her hand for the cards.
+* Hand them back and say nothing. [suspected_bride]
+    You put the sticker card under your pillow. If you are right, you want to know what else she wrote before you say anything.
+* Show her the second card. "Does this look like Ottilie's writing to you?" [suspected_bride] [told_wren]
+    Wren looks at it for a long time. Then she sits down hard on the bottom bunk.
+    wren: That cow. She's on the train. She has to be on the train.
+* Hide the card in your nightdress, which has no pockets, so you hold it in your hand all the way to the next stop. [kept_card]
+    Wren stares at your closed fist and decides she doesn't want to fight about it.
+-> second_stop
+
+:: wren_talk
+Wren is brushing her teeth at the tiny sink, and she answers with her mouth full.
+wren: Nobody knows. It's a game for us. I didn't tell anybody.
+wren: Well. Ottilie knows. I told Ottilie. She said it sounded fun and she was sorry she couldn't come, because she'd be at home with a face mask on, getting her beauty sleep.
+She spits, rinses, and looks at you in the mirror.
+wren: Why? What's wrong?
+? You have the note from compartment 9 in your hand.
+* "Somebody's watching us. Compartment 9." [warned_wren]
+    wren: Good. More people watching makes it a better game.
+* "Nothing. Deal the next one." [eager]
+    wren: That's my girl.
+* "Ottilie never sleeps before a big day. You know that." [suspected_bride]
+    Wren stops with the toothbrush in her mouth. Then she decides not to think about it, which is the most Wren thing that has ever happened.
+-> second_stop
+
+:: second_stop
+The train stops at Brenn at twenty past two.
+It is a bigger station than Hollin, with a glass roof and a big clock hanging from the middle of it on two chains, and there are people. A night train going the other way is standing on the next platform with every window lit. A group of men and women in climbing jackets are waiting by the stairs. Two railway workers are sitting on a bench with flasks.
+BRENN. DANCE UNDER THE STATION CLOCK UNTIL IT STRIKES THE HOUR, AND DON'T LOOK AT THE TRAIN ONCE.
+The clock says two minutes to the half hour. It doesn't strike the half hour. It strikes the hour.
+caius: You have two minutes. The clock has thirty-two. I'll be honest with you, that doesn't work.
+He is standing at the door again, in the long coat, with the whistle on a chain.
+caius: But the train in front of us is late, so I'm allowed to wait until it goes. Possibly a while.
+? The clock hangs over the middle of the platform, and every window of the other train is lit.
+* Walk out under the clock and dance as if nobody is watching. [danced_clock]
+    Everybody is watching.
+    You dance in socks on cold stone under a glass roof, in champagne silk, to no music at all, and after a minute a window goes down on the other train and somebody puts music on a phone and holds it out for you. Then a second window. Then a whole carriage of strangers are clapping in time, and the climbers by the stairs join in, and one of the railway workers gets up and dances with you, very properly, one hand on your waist and the other held out like a waltz.
+    {if lesson}
+    You don't look at your feet once. Somewhere behind you, in compartment 9, a pencil is busy.
+    {/if}
+* Dance, but sneak one look back at the train to see if the doors are still open. [looked_back]
+    You get through a whole song in your head before you look. The doors are open. Caius is there. Beside him, in the corridor window, somebody in a hood ducks out of sight the moment you turn your head.
+    A card rule is a card rule. You broke it. From inside the train, Wren boos you.
+* Climb up on the bench under the clock and dance there, so the whole station can see. [on_bench]
+    The two railway workers move their flasks out of the way with great courtesy. The bench is higher than you thought and the glass roof throws your shadow out across both platforms, long and gold.
+    The other train lowers every window it has.
+* Refuse this one. Stay on the step and blow the clock a kiss. -> missed_card
+-> after_brenn
+
+:: missed_card
+wren: Coward!
+You blow the clock a kiss. Caius raises an eyebrow, and then, very solemnly, blows his whistle at you.
+caius: Rules of the house. A refused card is a forfeit. The forfeit is that you walk to the end of the platform and back. Slowly. While I count.
+? He has already started counting.
+* Walk it the way Hester said, chin up, and turn round at the end. [paid_forfeit] -> after_brenn
+* Walk it, and keep walking, out of the station and into the town. -> stranded
+* Run it as fast as you can in your socks and dive back through the door. [ran_forfeit] -> after_brenn
+
+:: stranded
+You don't know why you do it. Maybe it is the clock. Maybe it is the way the other train is looking at you.
+You walk past the end of the platform, down the ramp, out through the ticket hall where a cleaner drops her mop, and into the town square of Brenn at half past two in the morning in a silk nightdress and striped socks.
+Behind you the whistle goes. You hear the train move. You hear Wren screaming your name from a window.
+The snow in the square is untouched. You make the first footprints in it. It is the most alone and the most seen you have ever felt, and you are not sure which one you like more.
+? A white van is idling outside the dairy on the far side of the square, with its back doors open.
+* Walk across the square and knock on the van. -> milk_van
+* Go back into the ticket hall and ask the cleaner where the next train is. [asked_cleaner] -> milk_van
+* Stand in the middle of the square and laugh until somebody opens a window. [laughed] -> milk_van
+
+:: after_brenn
+The clock is still chiming when the train pulls out. You stand in the doorway with Caius's arm across it, catching your breath, and the other train goes past you window by window, and every window waves.
+caius: I held it for the whole song. Don't tell anybody.
+{if danced_clock}
+caius: You dance like somebody nobody told to stop.
+{elif on_bench}
+caius: The bench was a nice touch. The driver saw it in his mirror. He'd like to say hello at the next stop.
+{elif looked_back}
+caius: You looked back. Who were you looking for?
+{/if}
+Wren pulls you into the compartment and wraps you in both duvets, and you sit there shaking, half with cold and half with something else.
+The next card is already on the pillow. Nobody has dealt it.
+WALK THE WHOLE DINING CAR AND TAKE EVERYBODY'S ORDER FOR BREAKFAST. YOU WON'T NEED A PEN.
+-> dining_car
+
+:: dining_car
+The dining car is three carriages forward, and it is not empty.
+It is twenty to three and there are fourteen people in it: a party of walkers playing cards, two old men with a bottle, a couple in matching pyjamas, the climbers from Brenn, who must have got on, and a long table of men and women in wedding hats, who are definitely going to the same wedding as you and have definitely been drinking since the city.
+The man behind the bar is polishing a glass. He sees you come through the door in your nightdress and puts the glass down.
+? Fourteen faces look up from the tables at once.
+* Pick up a tray from the bar and do it like a waitress in a very good hotel. [waitress]
+    You go from table to table with the tray on one hand and your other hand behind your back. You take every order. You repeat every order. You curtsey to the old men with the bottle, and they toast you.
+    The wedding table orders seven full breakfasts and one kiss on the cheek, for the groom's uncle, who is shy. You deliver the kiss. The table cheers so loudly that the walkers drop their cards.
+* Stand on a chair and take the orders all at once, like an auctioneer. [auctioneer]
+    The chair is not steady and neither is the train. Every bend in the track sends you swaying, and fourteen people watch your hem sway with you, and when you shout for eggs, the whole car shouts eggs back.
+* Go straight to the wedding table, sit on the best man's knee and make them all order the same thing. [knee]
+    The best man goes the colour of a tomato. His table goes wild.
+    They all order porridge. You make them say it together. You make them say it again, louder, until the barman is laughing too hard to write.
+* Lose your nerve at the door and go back. -> lost_nerve
+You never write anything down, and you remember every single order, and when you have finished the whole car gives you a round of applause that you can hear from the next carriage.
+On your way out, a woman at the end of the wedding table pulls her hood further down over her face, and it is far too late at night for a hood.
+-> third_stop
+
+:: lost_nerve
+You get three steps back down the corridor before Hester's door opens.
+hester: Never go off before your exit, champagne.
+She doesn't say anything else. She doesn't need to. She shuts her door again, and somewhere behind it a pencil makes a mark you don't want to know about.
+? You are standing in the corridor in your nightdress, between two doors.
+* Turn round and go back into the dining car. [waitress]
+    The barman hands you a tray without a word. You take every order. When you have finished, the wedding table stands up for you.
+* Go and knock on the next compartment instead, the one with the light on. [knocked]
+    Nobody answers. But somebody inside laughs, a laugh you know as well as your own, and then the light goes out.
+* Go back to bed and pretend you did it. [lied_wren]
+    wren: Liar. The whole train heard about it. You never went.
+    She shows you her phone. Somebody in the wedding group has already posted that the girl in the nightdress chickened out at the door.
+-> third_stop
+
+:: third_stop
+At ten past four the train stops at a halt so small that it has no name, only a number on a post and a single lamp.
+Nobody gets on. Nobody gets off. The doors open anyway. The card on your pillow says:
+SWAP ONE THING WITH THE CONDUCTOR. ON THE PLATFORM. UNDER THE LAMP.
+Caius is already out there, standing under the lamp in the snow with his coat buttoned and his cap on, as if he has been told to wait. He looks at you over the top of the cap and shakes his head very slowly.
+caius: Somebody has been sending me cards too. Mine said: SHE'LL WANT THE COAT. DON'T MAKE IT EASY.
+? He holds his arms out from his sides, so that you can see everything he has to offer.
+* "The coat. And I'll give you my socks." [coat]
+    He takes the coat off. You give him your socks, standing on one foot and then the other in the snow while he holds your elbow.
+    The coat is heavy, warm, and goes nearly to the ground. You have never been so grateful for anything. He puts the striped socks in his pocket with enormous dignity.
+* "The cap. You can have the nightdress strap that just broke." [cap]
+    It hasn't broken. You break it, under the lamp, very slowly, while he looks at the sky.
+    He takes the strap and you take the cap, and you go back aboard holding up one side of your nightdress with your hand and wearing a conductor's cap tipped over one eye.
+* "The whistle." [whistle]
+    caius: Nobody takes the whistle.
+    You hold out your hand. He looks at it for a long time. Then he lifts the chain over his head and puts it over yours.
+    caius: Then you decide when we go.
+* "I'm not swapping anything. I just want to stand here." [stood]
+    You stand under the lamp beside him in silence, in the snow, in silk, until you can't feel anything below your knees. He doesn't say anything either. It is the nicest minute of the night.
+-> varnholm
