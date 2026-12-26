@@ -1,0 +1,118 @@
+== 4 | 9:00 PM: South Tide | pier-deck
+
+:: south_tide_choice
+Nine slow brass strokes chime off Auckland's harbor bell tower as rain eases down to cool silver mist curling across glowing cedar planks outside the club's three-story glass wall. Thirty steaming booths buzz low behind warm fogged panes waiting to see how the storm night resolves beside piling nine.
+
+You stand right across the bright timber threshold wearing your damp navy-satin dinner dress, bare shoulders warm beneath hanging orange bulbs while wind pulls salt scent clean over dark lapping water.
+
+Rory Keegan hovers two steps away soaking quiet inside dark wool, holding your monogrammed brass mooring key gleaming soft inside one open palm — zero threats left, zero games hiding behind white salt shakers. Just raw open honesty burning steady beneath wet brow.
+
+Behind the open sliding door leans Commodore Maeve Callaghan resting her heavy wooden winter slip ledger across the bar rail, dry amused eyes watching both of you closely across amber reflection.
+
+{if exposed_receipt_booth or exposed_soft_bow or learned_paid_bill or got_cabin_receipt}
+Every regular near the glass already senses the sweetest worst-kept secret on the wharf: Rory paid Callum's rotting piling bill quiet at dawn last February and hid your scarf eight months hoping you'd come back before his dawn sail.
+{/if}
+
+rory: Boat clears outer buoy at six, {name}. Keep your winter slip safe with Maeve right here. I'm done pushing you around with stupid keys. Decide how tonight closes before I drop my dock lines.
+
+? Warm orange bulbs shimmer across wet cedar planks while thirty watching skippers linger behind glass and Rory holds your gleaming brass key poised between you both. How do you finish Harbor Bet?
+* Close the wet gap in front of all thirty watching club windows, take your brass key back with one scorching breathless kiss, and step aboard Rory's dark bow before dawn sails south. [pick_south_tide] {if pressed_bow_truth or exposed_soft_bow or confronted_rory_pier or confessed_rory_bar or flirted_cabin_rory or learned_paid_bill or got_cabin_receipt} -> end_south_tide
+* Turn Rory's own quiet longing into front-row theater beside Commodore Maeve's booth, claim the prime winter harbor slip outright smiling bold, and leave him blushing hot behind his glass. [pick_brass_key] -> end_brass_key
+* Toss both the gleaming brass key and soaked blue club pennant joyous straight into swirling black Auckland tide, laughing bright under mist while leaving thirty diners stunned and roaring. [pick_wet_pennant] -> end_wet_pennant
+* Take back your monogrammed brass key cool and silent across dry oak, let Rory sail south at dawn proud and unbothered, and step quiet back into city night alone. [pick_quiet_berth] -> end_quiet_berth
+
+:: end_south_tide
+You do not glance sideways caring which aunt or skipper presses closer against the steamed three-story panes behind your back. You walk two slow calm barefoot steps across wet cedar planks until zero rain space remains between your damp navy-satin dress and Rory Keegan's soaking dark cable-knit chest.
+
+Reaching gently up, you close warm bare fingers soft over his shaking hand holding the monogrammed brass mooring key — tugging him one small breathless inch downward until amber dock light wraps golden over you both.
+
+"Six o'clock sails south early," you murmur hoarse and smiling fearless against his rain-damp jaw. "So stop wasting ten minutes lecturing about pilings and take me below deck before Maeve calls security."
+
+Rory lets out one stunned broken laugh overflowing with eight months of aching relief. His warm hands slide gentle around your waist lifting one foot clear of wet grit as his mouth catches yours hot, fierce, and unhurried inside the blazing white spotlight beam beneath all thirty wide-eyed sailing-club windows.
+
+Inside behind misted glass, pandemonium breaks happy and loud. Thirty whistling sailors pound stout mugs hard across oak tables clapping wild rhythm while Commodore Maeve raises her dark glass smiling deep and wickedly approving over her slip ledger.
+
+rory: Come on, stubborn woman. Dry blankets, warm rum, and one dry cotton shirt waiting down three mahogany steps.
+
+? Thunderous whistles echo bright past glass doors as Rory leads you barefoot laughing down the bouncing finger pier toward piling nine's amber cabin lantern. How do you step onto his bow?
+* Pause one bright triumphant second on the top teak step blowing one cheeky kiss back toward Commodore Maeve holding up your golden key shining in mist. [kissed_maeve_goodbye]
+    Every table erupts roaring louder while Rory sweeps you gently down below deck slamming the brass hatch shut over cozy cedar calm.
+* Steal his wet wool beanie off his damp head pulling it low over your ears laughing breathless into warm swaying lamplight. [stole_beanie_bow]
+    He laughs hushed and husky closing the final breath between you both while rain taps gentle lullabies against curved hull planks.
+* Drop the heavy bow spring line loose early smiling wicked that Wellington sounds twice as bright leaving Auckland gossip roaring behind your stern. [slipped_line_win]
+    Dawn waits golden across open Pacific waves while tonight glows warm inside teak shadows.
+
+All winter down the wharves, sailors retell how Rory Keegan sailed south without half his pride — and twice as happy with {name} beside his helm.
+
+!end south_tide
+
+:: end_brass_key
+You let Rory's aching wet gaze hang three slow dramatic beats beneath the dock floodlight without sinking into nostalgia right away. Tonight belongs to your nerve, not forgetting how stubbornly he held your key hostage behind a salt shaker until you froze barefoot on wet cedar.
+
+Pivoting brisk through the heavy sliding club door into warm amber oak noise, you hold your monogrammed brass key bright under hanging brass bulbs right beside Commodore Maeve Callaghan's wooden ledger, grinning shameless across thirty hushed grinning booths.
+
+"Keep February's rumors clear, Auckland," you call bright over beer foam. "Piling seven split rotten three weeks early, Keegan paid the timber repair bill out of his own pocket the very next morning, and then held my spare key hostage eight whole months hoping I'd walk back barefoot."
+
+Shocked hush bursts wide into howling delighted laughter shaking four curving booth rows. Two crewmen slap oak benches crying laughing while Commodore Maeve bangs her heavy butter knife ecstatic against stout glass pointing sternly at Rory turning blazing red inside the glass doorway.
+
+maeve: You hear that, Keegan? Next time you hide a woman's mooring key instead of buying her dinner, I revoke your dock card. Slip seven stays proudly under {name}'s name through next autumn, zero harbor fees.
+
+Rory sinks smiling sheepish onto the bar rail wiping rain off his flushed brow, raising his half-empty whisky glass bright in grudging admiration toward your unbowed navy-satin victory.
+
+? Thirty roaring club drinkers lift dark stout glasses toasting your glowing stance and prime winter slip lease gleaming bright under amber bulbs. How do you seal the win?
+* Walk over calm beside the oak bar post pressing one quick teasing kiss onto Rory's rain-wet cheek whispering that if he ever wants dinner, try knocking first. [teased_rory_power]
+    Wild whistles blow loud while Rory blinks dazzled laughing hopeless into his glass.
+* Shake Commodore Maeve's firm weathered hand across the open wooden ledger sealing your rent-free winter berth before ordering fresh hot chips for Callum out in the shed. [thanked_maeve_power]
+    Warm cheer rolls round every table celebrating the boldest sailor on the pier.
+* Drop a bold carefree curtsy beneath amber lanterns holding your gleaming brass key high without hiding one wet satin streak from grinning eyes. [bowed_key_power]
+    Auckland night air feels electric, bold, and wholly owned beneath your sandals.
+
+!end brass_key
+
+:: end_wet_pennant
+You look once at Rory Keegan's aching wet face, look once through steamed club windows at thirty grinning skippers expecting either tears or a tidy romantic bow, and realize tonight deserves something wild, salty, and unowned.
+
+Laughing breathless in cool harbor drizzle, you snatch the gleaming monogrammed brass mooring key off Rory's open palm — pairing it tight beside the soaked blue club pennant wrapped over your damp forearm.
+
+"Keep your winter slips and your piling gossip, Auckland," you shout radiant and reckless past the glowing panes. "Tasman Sea smells fresher."
+
+Before Rory gasps one syllable or Maeve stands from her stout mug, you spin smooth along the outer cedar coping plank and hurl BOTH gleaming brass key and fluttering blue pennant bright outward in one glorious soaring arc into swirling black harbor tide.
+
+Splash. Pale sea foam bursts bright under twin floodlights while thirty shocked diners explode howling wild cheers knocking glass panes loud behind you. Rory stares open-mouthed for two stunned heartbeats before bursting into deep helpless roaring laughter shaking rain off his shoulders.
+
+You kick your low sandals out from beside the lobby rack, grin shameless back at your stunned ex-skipper glowing under amber bulbs, and jog free laughing loud down the wet cedar wharf into starry Auckland breeze.
+
+? Cold harbor wind dances fresh across your bare shoulders while thirty roaring skippers cheer your wild splash behind glowing glass. How do you run into night?
+* Toss one bright carefree wave backward over Callum Brodie's laughing doorway shed calling loud to keep the tea kettle boiling till sunrise. [waved_callum_free]
+    Callum bangs his wrench cheerful against corrugated steel watching your dark navy silhouette sprint free down the glowing avenue.
+* Grab a hot paper cone of salted harbor chips from the corner night stall smiling wide at your own reckless reflection glowing bright in storefront neon. [bought_chips_free]
+    Zero brass keys, zero slip leases, zero apologies weighing down a single step.
+* Pause one brief breathtaking beat gazing back at Rory laughing hopeless under floodlights knowing he remembers this splash forever on the open crossing south. [glanced_rory_free]
+    Freedom hums salt-brisk, blazing wild, and completely yours.
+
+!end wet_pennant
+
+:: end_quiet_berth
+Silver harbor drizzle settles cool and quiet over your bare shoulders as you glance inside steaming club glass toward thirty weary sailors nursing final pints, feeling every fierce flare of passion settle heavy and bittersweet behind your ribs.
+
+Running back onto a sailboat tied to half-spoken winter promises feels like stepping blindly back into February's gale all over again.
+
+You step calm past Rory's damp wool sleeve into the dry glowing bar doorway, lift your monogrammed brass mooring key cleanly out of his outstretched palm without letting your bare knuckles brush his skin, and slide the soaked blue club pennant neat onto Commodore Maeve's oak table edge.
+
+"Thank you for fixing piling seven quiet at dawn, Rory," you speak steady and gentle so only he catches every word above soft harbor rain. "Good crossing south tomorrow morning. Keep safe past the cape."
+
+Rory stands frozen pale beneath amber awning light, opening his mouth once before shutting it slow under quiet hurt honesty. He nods once heavy and respectful, stepping politely half a pace backward into cool drizzle without trying to block your quiet exit one second.
+
+maeve: Fair winds to both of you, {name}. My winter ledger stays dry anytime you bring that hull back north.
+
+Slipping calmly into your warm yellow foul-weather parka pulled clean off the lobby closet peg, you walk unhurried out past wet harbor bollards while thirty club tables hum soft and muted behind glowing glass.
+
+? Misty wharf lamps cast lonely amber puddles across wet gravel while piling nine's cabin lantern sways distant in dark rain. How do you walk out past nine?
+* Drop the monogrammed brass mooring key quiet inside your deep yellow coat pocket leaving Auckland pier calm and unbroken behind your heels. [kept_key_bitter]
+    Cool rain tastes stark, honest, and entirely your own stepping toward city lights.
+* Pause two silent breaths beside Callum's dark steel shed raising one quiet appreciative palm toward the glowing doorway before heading down the lane. [nodded_callum_bitter]
+    Quiet honesty softens every sharp corner left behind tonight.
+* Glance once steady toward the black harbor mouth humming soft remembering February's gale — grateful for the warmth even after choosing dry shore. [watched_tide_bitter]
+    Some nights end in blazing applause; others end calm, gentle, and wholly at peace.
+
+!end quiet_berth
