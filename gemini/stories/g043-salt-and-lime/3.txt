@@ -1,0 +1,104 @@
+== 3 | The Clay Roof | oaxaca-rooftop
+
+:: rooftop_terrace
+Flat red clay tiles burn warm beneath your sandals as you climb the whitewashed masonry steps onto the distillery rooftop.
+
+Below the low parapet wall stretches the entire Oaxaca valley turning violet against mountain ridges. Smoke lifts gray from distant roasting pits. Overhead, nothing blocks the blazing orange sky except a string of dusty paper flags fluttering loud in the evening breeze.
+
+Every eye already up on the terrace swings directly toward you. All eight agave cutters perch comfortably along stacked straw bales drinking lime beer, grinning wide as they wait for the final sunset round.
+
+Beside the low mesquite tasting table sit Esteban Vargas and your sister Marisol. No copper pipes hide behind the tablecloth up here — only three clay cups, one dark green glass jug, and a shallow dish heaped bright with chili salt.
+
+{if fork_table}
+A pale ring of dried mezcal and orange salt still stains the terracotta fabric across your ribs where round two tripped your breath. Two workers tap their boots playfully as you step into the golden glare.
+{elif fork_shed}
+Inside your waist tie crinkles the folded white wager receipt signed in your own sister's ink: *Barrel Reserve #14.*
+{else}
+Valentín Cabrera climbs steadily up the final brick step two paces behind your elbow, tipping his woven straw hat politely toward the eight workers along the parapet wall.
+{/if}
+
+Esteban pours two clay cups halfway full beneath bright sunset light, sliding the front cup toward your fingertips with smooth, practiced charm.
+
+esteban: Final round, {name}. No blindfold, no wooden shed, nowhere left to step behind a wall. Finish this rooftop pour straight while the ridge bell rings, or kneel down beside the parapet rail and tell these eight men aloud why a city perfumer cannot handle real harvest smoke.
+
+Marisol shifts nervously on her wooden stool, fanning her warm palm against her throat while refusing to meet your eyes across the table.
+
+marisol: Do not turn this into a big family drama, {name}. Just try one sip and call it a fun afternoon.
+
+Across the low brick parapet, the first distant church bell chimes deep through the warm dusk air.
+
+? Eight laughing workers watch from the straw bales while golden wind tugs your linen dress hem. What do you throw onto the rooftop table before anyone drinks?
+* Demand Esteban lift his own clay cup first and smell the sweet lime hiding underneath the rim before anybody counts down. [challenged_rooftop_lime]
+    You tap the wooden stump rim firmly, refusing to lift your own cup first.
+    "After you, master distiller. Tell Valentín and these eight men why your glass shines pale yellow along the edge when mine smells straight like pit smoke."
+    A sudden curious hush runs down the row of straw bales. Esteban stalls halfway to his wrist, flashing a tight glance toward the green glass jug before setting his cup back down too loud.
+    esteban: Fine words from someone wearing wild-agave stains across her skirt.
+    -> rooftop_cup_test
+* Pull your sister's secret wager receipt out into the sunset glare and ask Marisol aloud how many barrels she bet behind your back. [exposed_marisol_roof]
+    "Since everyone wants honest pours before the bell ends: ask Marisol why she staked Barrel Reserve fourteen that I would quit before reaching this roof."
+    Two cutters drop their beer bottles halfway toward their boots in sheer delighted surprise. Marisol slaps both palms across her forehead, burning red behind her ears as Esteban lets out a low stunned curse.
+    marisol: {name}! Keep business off the tasting table!
+    -> rooftop_forfeit_corner
+* Take the bold dare yourself right now without waiting for excuses: finish the smoky clay cup straight in one slow pull, eyes locked unblinking onto Esteban's mustache. [drank_rooftop_straight]
+    Silence falls across every straw bale on the roof. You lift the rough ceramic rim against your lips, breathe out through your nose, and swallow clean without coughing a single time. Heat blazes golden down your ribs while tears prick bright behind your lashes — yet you lower the empty clay cup steadily onto the mesquite planks and wipe your thumb across your lip.
+    "Fifty-one percent. Next pour belongs to you."
+    Eight workers erupt in loud whistles and drum their knuckles hard across the parapet wall while Esteban stares speechless across the breeze.
+    -> rooftop_cup_test
+* Step past the low mesquite table toward the stone ladder stairs and invite both your sister and Esteban to settle the night downstairs once the workers clock off. [deferred_downstairs]
+    "Enough free theater for the straw bales. Finish the bell count downstairs beside the copper still where nobody pours lime tea behind a barrel."
+    Valentín hides a broad smile beneath his mustache as the last golden glow drops behind the valley ridge and warm dusk lamps blink awake along the courtyard wall.
+    -> rooftop_forfeit_corner
+
+:: rooftop_cup_test
+The eight agave cutters shift forward off the straw bales and form a wide half-circle around the mesquite table, leaning elbows on knees to watch every twitch beneath the fading orange sky.
+
+No shadows remain along the flat red tiles. Sunset glare strikes your bare shoulders and highlights every grain of orange chili salt dried across the terracotta front of your sundress. You stand on display while Esteban wipes his palms across his trousers and resets three identical clay cups along the painted plank.
+
+esteban: You want proof nobody watered a glass? Pick blindfold number two, {name}. Smell three pours on your knees beside the table edge while eight men count off ten seconds each. Miss one note and you apologize aloud to the crew for questioning my still.
+
+The dare has sharp teeth — kneeling on sun-warmed clay tiles while eight grinning distillery workers watch you sniff stoneware under blazing sky. Marisol shifts her weight behind your elbow, biting her lip without offering to swap places.
+
+You lower yourself onto one dusty knee beside the mesquite table, keeping your linen hem pressed neat against your thighs as the valley wind whips warm dust across your bare arms.
+
+? Three dark clay cups sit steaming under eight pairs of watching eyes. Which cup do you expose first?
+* Lift the middle cup right past Esteban's nose and dare *him* to name what sits inside it without glancing away from Valentín. [turned_middle_cup]
+    You slide the stoneware across the rough wood grain until it stops under Esteban's wrist.
+    "Smell your own middle cup, boss. Tell eight men whether that smells like fifty-two percent wild tobala or sweet lime tea poured behind a cooling tube."
+    Every worker leans closer waiting for him to drink. Esteban stalls three agonizing seconds, glancing stiff toward Marisol's pale jaw before muttering something indistinct and sliding the middle cup back out of the sun glare.
+* Sip cup one unblinking, hold it steady above your head so sunlight catches the wet oil ring, and call out the exact agave smoke notes loud for the crew. [named_notes_cup]
+    "Roasted maguey heart, wet ash, orange peel, green pepper. Zero lime tea. Now hand over cup two before everyone wonders why you sweat in shade."
+    Two cutters slap their straw hats across their knees, laughing loud in genuine admiration while Valentín nods from the parapet wall.
+* Refuse to kneel one second longer, stand upright brushing red clay off your knee, and dump Esteban's shiny green-rimmed cup over the dry stone tiles in front of everyone. [dumped_cup_roof]
+    Golden citrus water splashes onto hot red clay — smelling unmistakably of sugar and crushed lime instead of clear smoke. Eight pairs of eyes widen all at once, turning toward Esteban's flushed brow while Marisol covers her mouth in shock.
+
+One after another, the workers collect their woven hats and step down the outdoor masonry stairs, still laughing and repeating the best lines of the afternoon down toward the street gate. By the time sunset settles purple over the hills, only four people remain between the warm copper still below and the glowing adobe lanterns.
+
+-> sunset_still
+
+:: rooftop_forfeit_corner
+The evening breeze whips brighter across the brick parapet as Marisol jumps to her feet knocking her wooden stool backward across the red tiles.
+
+marisol: Stop airing our export numbers in front of the harvest crew, {name}! You do not know how much cash keeps this tasting open!
+
+Eight workers stare wide-eyed between you and your older sister, gone silent as the playful ribbing turns hot and real under the fading orange sky. Esteban crosses both brown forearms across his chest, trying hard to hide how fast his own neat game is slipping out of his hands.
+
+esteban: Enough shouting across my roof. You both want the final say? Step onto that stone bench corner by the pennant wire where everybody sees you. One honest line aloud each — zero hiding behind pride or export receipts.
+
+The low brick bench juts right above the sunlit courtyard wall, exposed to the valley breeze and eight pairs of staring eyes. You feel every pulse beat hard under your bare shoulders as you step up beside your sister's rigid elbow. Your linen sundress catches golden dusk light, showing the drying mezcal splash down your front plain as chalk.
+
+? Standing side by side on the narrow rooftop bench in front of eight watching cutters, what do you force Marisol to admit?
+* Make her say aloud right now that she staked Barrel Fourteen behind your back — and make her apologize before you step back down. [forced_sister_truth]
+    Your chin lifts square under the waving paper flags. You fold both arms tight beneath your collarbone while wind brushes your calves.
+    "Go ahead, big sister. Tell eight strangers why my first cough paid your tasting bill."
+    Marisol swallows hard under the silent stares of the crew, staring down at her dusty sandals before muttering tight: "I staked barrel fourteen because I thought you would quit before sunset. I was wrong."
+    The workers whistle low — embarrassed for her, admiring you.
+* Admit your own mistake aloud first — that you swallowed too fast in round two to show off — so Marisol loses every excuse to hide behind pride. [admitted_rush_roof]
+    "I choked on round two because I rushed my breath trying to look tough in front of eight men. Your turn, Marisol — say why my cough made you smile."
+    The crew goes quiet, stunned by how little fear lives in your voice while standing exposed on a stone bench above the canyon.
+* Jump back off the stone bench right onto the warm clay tiles without waiting for Marisol's speech, daring Esteban to explain his own lime pitcher next. [jumped_off_bench]
+    "Next business settles downstairs with no crowd watching. Start explaining that green spout by the cooling pipe before Valentín leaves the roof."
+    Esteban loses his smooth posture fast, shifting uneasy on his dusty heels as the crew packs up their beer bottles grinning side to side down the masonry stairs.
+
+By the time the workers step down the stone ladder laughing into the warm Oaxaca dusk, only four people remain between the cooling copper still below and the glowing adobe lanterns.
+
+-> sunset_still
