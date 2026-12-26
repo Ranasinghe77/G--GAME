@@ -1,0 +1,111 @@
+== 3 | The Final | bar-night
+
+:: del_secret
+While the band takes a break, you lean on the rail by Del's stool, catching your breath, and you look at his box.
+The dial goes from one to ten. That's what it says. But you've been watching his hand all night, and you saw where it was when Dusty Lou rode, and you saw where it was when you rode, and it was in the same place, and you didn't feel anything like what she was riding.
+del: You noticed.
+del: The dial says ten. There's a second dial, inside the box. The real one. I turn that one too.
+del: Thirty years. Anybody who's brave enough to get on that thing in front of all these people, I give them a little help. Not much. Just enough to stay on a bit longer, so they go home proud.
+del: Dusty Lou's the only one who ever got the real ten. She doesn't know about the box.
+? He looks up at you from under his hat.
+* "Give me the real ten in the final. No help." [no_help]
+    del: You'll come off in two seconds.
+    You tell him you'll come off in two seconds honestly. He looks at you for a long time. Then he nods.
+* "Don't tell Dusty. Ever." [keep_secret]
+    del: I never would.
+* "Show me how it works." [learned_dial]
+    He opens the lid of the box. Inside, a second little dial, black, and a set of switches. He shows you. Your hand on his, he turns the real dial, and the bull, empty, in the middle of the ring, comes to life, and bucks, and the bar, which isn't watching, doesn't notice.
+-> jukebox
+
+:: jukebox
+cass: Dare three! Last one before the final! From the whole bar!
+The whole bar, it turns out, has been passing a beer mat round for twenty minutes, and everybody has added a word, and now it is so covered in writing that Cass has to turn it round three times to read it.
+cass: It says: dance on the bar. With Dusty Lou. One song. The stranger picks it.
+The bar is the old railway sleeper, long and wide and scarred with thirty years of bottles, and the barman is already sweeping the glasses off it with his arm.
+Dusty Lou, at the far end, folds her arms.
+dusty: I don't dance.
+? The jukebox is by the door. Two hundred people are chanting for a song.
+* Pick the slowest song on the jukebox, climb up, and hold out your hand to her. [slow_song]
+    You pick something old and slow with a steel guitar. You climb up on the sleeper in your boots. You hold out your hand. Dusty Lou looks at it for a long time, and then, to a noise from the bar like a train, she climbs up beside you on her good leg and dances with you, slow, close, careful of her knee, while two hundred people sway below you.
+* Pick the fastest song, climb up, and dance alone until she can't stand it. [fast_song]
+    You dance alone, fast, on the bar, boots stamping, skirt flying, the knot holding by a prayer, and after one verse Dusty Lou can't stand it any more and climbs up and shows you how it's really done, and the two of you dance the second verse side by side, and the barman holds both your ankles.
+* Pick a song, and dance it on the bar with Cass instead, because Dusty said no. [danced_cass]
+    Cass climbs up, tray and all. You dance with her the length of the bar and back. At the last chorus, Dusty Lou climbs up after all, because she cannot bear to be left out, and dances with both of you.
+-> final
+
+:: final
+At midnight, there are two names left on the chalkboard.
+Dusty Lou's, at the top. Yours, at the bottom.
+Every other woman who rode tonight came off before six seconds. You made six. Dusty made eight. It's the final: one last ride each, at ten, and whoever stays on longest is the Queen of the Bull.
+The bar is packed to the walls. People have come in from the car park. The band is playing very quietly.
+Dusty Lou goes first. She climbs on. She raises her hand. Del turns the dial.
+She stays on for eight. The bar goes mad. And when she climbs off, her knee goes again, worse this time, and she has to sit down on the mat for a moment before she can stand, and this time, the bar sees it too.
+Cass grips your arm.
+cass: Your turn. Eight seconds. You can beat her.
+? The bull is waiting. Dusty Lou is sitting on the edge of the ring with her hand on her knee.
+* Ride it. Everything you've got. Go for eight. -> crown_end
+* Go to Dusty Lou, and ask her to ride it one more time, with you, on the same bull. -> last_ride_end
+* Climb over the rail to Del's stool, and take the box off his knee. -> dial_end
+
+:: crown_end
+{if no_help}
+Del turns the real dial, both of them, to ten.
+{else}
+Del turns the dial.
+{/if}
+The bull goes. It isn't like before. It drops away under you and comes back up like a fist, and spins, and dips, and throws you sideways, and you sit back, and you don't fight it, and you let it throw you around, the way Dusty said, with one hand on the rope and one hand in the air, and your hat gone, and your boots flying, and the shirt knot holding by a thread, and the whole bar counting out loud.
+One. Two. Three. Four. Five.
+? At six, you start to slide.
+* Grab the rope with both hands. [both_hands]
+    You grab with both hands, which is against the rules, and stay on to eight, and the bar doesn't care about the rules, and neither does anybody else.
+* Let go of the rope altogether, and stay on with nothing but balance, arms out. [no_hands]
+    You let go. You spread your arms. For two seconds you sit on a bucking machine at ten with no hands, like a woman on a horse in a dream, and at eight seconds, Del stops it, and you are still there.
+* Throw your head back and scream at the roof and hold on with everything. [screamed]
+    You scream. The whole bar screams with you. At eight, Del stops it, and you are still on, and you don't know how.
+Eight seconds. The bar comes over the rail.
+They lift you off the bull and carry you round the ring on their shoulders, two hundred people in denim and hats, with the band playing as loud as it can, and Cass is crying, and the truckers are crying, and at the edge of the ring, Dusty Lou stands up, on her bad knee, and takes off her black hat with the silver band, and puts it on your head.
+dusty: Eight years. Never been beaten. You'd better come back next year, stranger.
+The crown is made of bottle tops. You wear it to your job interview at nine the next morning, in the pencil skirt, with the tow truck waiting outside. You get the job.
+!end crown
+
+:: last_ride_end
+You walk across the ring to Dusty Lou, and kneel down on the mat in front of her, and ask her.
+She looks at you for a long time.
+dusty: One bull. Two riders. Nobody's ever done that.
+dusty: My knee's done. I can't.
+You tell her you'll hold on for both of you.
+? Two hundred people have gone quiet, watching the two of you on the mat.
+* Help her up, and onto the bull, and climb on behind her. [behind_her]
+    You get her up. It takes Cass and you and two truckers. She gets on. You climb on behind her, with your arms round her waist, and she takes the rope, and raises her other hand, and nods to Del.
+* Climb on first, and pull her up in front of you, so she can hold the rope. [pulled_her]
+    You climb on first. You reach down and pull her up by both hands, and she swings her bad leg over with her face white, and sits in front of you, and takes the rope, and you put your arms round her, and she nods to Del.
+* Ask Del to put it on one. Just one. Slow. So she can ride it out. [on_one]
+    Del looks at you. He looks at Dusty. He turns the dial to one, and opens his box, and turns the real dial down to nothing at all.
+Del turns the dial.
+It is not a fast ride. It is not a hard ride. It is a slow, rocking, rolling ride, two women on one mechanical bull under a spotlight, one in black leather and one in a tied-up shirt, holding on to each other, with the band playing the slowest song it knows and two hundred people in the Rattler standing in absolute silence.
+It lasts much longer than eight seconds. Nobody counts.
+When Del stops it, Dusty Lou is crying. She has never cried in the Rattler in her life.
+dusty: That's my last ride. That's the one I want to remember.
+They give the crown to both of you. Dusty Lou retires that night. The following year she runs the Queen of the Bull, and the first name on her chalkboard is yours.
+!end last_ride
+
+:: dial_end
+You climb over the rail. Del watches you come and doesn't stop you.
+{if learned_dial}
+You know exactly what's in the box. He showed you.
+{/if}
+You take the box off his knee and put it on your own and sit down on his tall stool, in boots and a tied shirt and a denim skirt, and look out at two hundred people.
+cass: What are you doing?
+You tell the bar you've ridden your last. You tell them that now it's their turn. All of them.
+? Two hundred people are looking at you, and at the box on your knee.
+* Point at the truckers first. [truckers]
+    The six truckers ride the bull one after another, each lasting less than two seconds, each landing on the mats in a heap of cap and belly, and the bar cheers every one.
+* Point at Cass. [cass_rides]
+    Cass rides. She has worked at the Rattler for six years and never ridden it once. She stays on for five seconds, at a speed you choose for her very carefully, and comes off laughing.
+* Point at the band. [band_rides]
+    The band rides, all four of them, still holding their instruments. The singer with the beard to his belt stays on for nine seconds, playing his harmonica, because you are very kind to him with the real dial.
+You run the bull till three in the morning. Everybody in the Rattler rides. Everybody stays on a little longer than they expected to, and goes home proud, and nobody knows why but you and Del.
+del: Thirty years I've sat on that stool. Nobody ever took it off me.
+del: You want a job? Fridays.
+Your tow truck comes at four. You don't get in it.
+!end dial
