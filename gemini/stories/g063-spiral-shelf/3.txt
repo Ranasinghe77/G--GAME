@@ -1,0 +1,149 @@
+== 3 | 11:00 PM: Spiral Lantern | spiral-lantern
+
+:: balcony_read
+Eleven o'clock chimes slow through wet limestone lanes overhead as golden beeswax tapers shine warm along the entire curved wrought-iron gallery. Thirty stylish evening guests lower wine stems hush expectant below, gazing upward across gleaming plum velvet framed against twenty feet of dark leather bindings. Warm claret spice, dusty calfskin, and wet night river air drift upward past the iron handrail while antique floor clocks tick steady behind the oak register.
+
+Whether your flowing cream cashmere cardigan hangs draped neat over the balustrade post baring smooth shoulders under brass lanterns, or rests folded effortless around bent elbows, zero tremor shakes your pulse. Every watching eye inside Bordeaux's grandest bookshop holds rapt silent attention waiting for your verdict.
+
+Camille Lemoine stands rigid two feet beside the brass reading lectern holding Copy #1 taut between glossy green cuffs, flashing one brittle triumphant smile toward her waiting press row.
+
+camille: Final clock strike, {name}. Concede next spring's press series right here — or listen to page twelve echo clear off every limestone vault.
+
+{if got_bindery_slip or pressed_bindery or learned_bindery}
+Tucked snug right behind your bare knuckles rests Henri Delattre's stamped yellow bindery slip proving Camille lifted Copy #1 out of a locked cellar crate without signature or owner's leave — ready to drop over the gilded rail like lightning.
+{/if}
+
+Directly below along the golden wine arch leans shop founder Henri Delattre polishing brass spectacles unhurried — while three curved iron steps sideways waits Théo Brossard, dark eyes locked sizzling fierce onto your calm smiling mouth.
+
+? Thirty shimmering ruby glasses tilt expectant upward beneath arched lanterns while Camille waves your stolen ribboned booklet beside the reading lectern and Henri watches calm from below. How do you finish Spiral Shelf?
+* Hold Henri Delattre's stamped yellow bindery slip gleaming bright beside Camille's narrow booklet, exposing her cellar theft aloud before Bordeaux's press row and claiming next spring's press series outright. [pick_bindery_slip] -> end_bindery_slip
+* Step two radiant strides past Camille right into Théo Brossard's waiting arms on the curving iron landing, uniting both numbered copies in full candlelight before kissing the man from page twelve fearless. [pick_copy_two] {if theo_blotter or page_twelve_truth or stair_kiss or carried_copy_two} -> end_copy_two
+* Drape your cream cashmere cardigan neat over the curved brass railing post stepping tall down limestone treads bare-shouldered in plum velvet, walking fearless out onto Bordeaux's wet mirrored river quay unowned. [pick_plum_quay] -> end_plum_quay
+* Fold one poised bow declining spring's loud podium contest quietly to shield Théo's peaceful launch evening, tucking Copy #1 calm inside your velvet bag while guests sip claret undisturbed. [pick_folded_pamphlet] -> end_folded_pamphlet
+
+:: desk_landing
+Warm amber glow spills quiet over the rear curve of the wrought-iron spiral gallery where tall dark folios shield half the balcony from buzzing claret crowds downstairs. Rain ticks gentle across high leaded glass windows above fragrant cedar shelves. Brass bookplates gleam soft along leather spines while soft cello chords rise warm through floor grates beneath your boots.
+
+Here beside the glowing curved stair post stand you and Théo Brossard facing each other barely one arm-length apart — sleek plum velvet gleaming warm under brass sconce light, bare shoulders radiating unguarded electric heat beside his rolled dark wool sleeve.
+
+Between Théo's steady knuckles rests Copy #2 glowing warm beneath candlelight, matching every linen stitch and ink mark carried inside Camille Lemoine's stolen pamphlet ten feet around the curve.
+
+theo: Zero chance I let you ride another midnight train away alone, {name}. Say one word and we walk round this corner shelf holding both copies high together.
+
+{if theo_blotter or page_twelve_truth or stair_kiss or carried_copy_two}
+Your pulse hammers exhilarating fierce across smooth velvet. Two winters of cautious distance vanish bright inside one sizzling breathless look connecting two stubborn hearts right above thirty oblivious ruby glasses.
+{/if}
+
+Around the curving brass lectern, Camille taps her crystal glass impatient warning final seconds tick away before she reads aloud — blind to the fact that the exact iron-staircase heir from page twelve stands smiling fearless two feet beyond her shoulder.
+
+? Warm sconce gold glows bright across matching linen pamphlets while Théo waits breathless two inches away and thirty guests hush expectant around the corner rail. Which ending do you claim?
+* Lace warm bare fingers tight through Théo's palm holding both matching copies bold into candlelight, stepping round the spiral curve to kiss the man from page twelve fearless before thirty cheering guests. [desk_pick_love] {if theo_blotter or page_twelve_truth or stair_kiss or carried_copy_two} -> end_copy_two
+* Sweep calm around the oak balustrade holding Henri's stamped bindery theft receipt high beside Camille's glossy sleeve, exposing her cellar raid loud to claim Bordeaux's spring press series uncontested. [desk_pick_power] -> end_bindery_slip
+* Slip your cream cashmere wrap draped effortless along the corner railing post, brush one bold parting smile past Théo's warm knuckles, and glide free out beside wet mirrored river quays unowned. [desk_pick_free] -> end_plum_quay
+* Tuck Copy #2 calm back behind dark leather bindings promising quiet coffee once midnight clears, stepping polite out to yield spring's noisy stage preserving peaceful limestone calm. [desk_pick_bitter] -> end_folded_pamphlet
+
+:: end_copy_two
+You skip chasing stamped cellar receipts or trading cold speeches past brass lecterns. Smiling dizzy radiant right beneath arched beeswax glow, you slide bare fingers warm through Théo Brossard's palm and step together out into full glowing gallery light.
+
+Every guest along the limestone courtyard floor hushes instant spotting sleek plum velvet gleaming side by side with the bookshop heir holding matching cream-ribboned linen booklets high beneath golden iron curves. Up in the high window arch, wet stone shadows quiver warm gold while soft applause ripples awake from the wine barrel tables.
+
+Camille Lemoine freezes chalk stiff clutching Copy #1 halfway to her painted lips.
+
+"Before anybody finishes guessing who inspired page twelve," you call warm, vibrant, and fearless across thirty upturned claret glasses, "meet Copy #2 — bought fresh from the pressroom two winters ago by the exact man standing right beside my shoulder."
+
+Théo laughs breathless pulling Copy #2 bright beside your wrist before setting both booklets clean onto the brass rail.
+
+"Never sold one page to any rival agent," he grins dazzling down toward his beaming uncle Henri. "And she never wrote one line worth hiding under cashmere either."
+
+Heat bursts glorious inside your ribs. Wrapping one warm hand sure behind his dark wool collar, you pull Théo's mouth slow, bold, and fearless onto yours right beside curved wrought iron while thirty enchanted Bordeaux guests erupt into roaring cheers, clinking claret stems, and joyful table stamps.
+
+Henri Delattre slaps both palms smiling wide beneath glowing sconces while Camille drops her stolen ribboned pamphlet mute onto the reading table disappearing swift down the far stair shadow.
+
+theo: Let my uncle lock the oak shutters at midnight, {name}. My flat sits twenty feet above these shelves — and rain taps perfect against the cedar skylights tonight.
+
+? Joyful cheers echo bright beneath glowing beeswax vaults while Théo holds both matching pamphlets against his chest and ruby claret sparkles proud below. How do you seal the win?
+* Trace one playful fingertip light over the stitched binding of Copy #2 smiling radiant promising to write page thirteen together before sunrise hits wet cobblestones. [wrote_thirteen_win]
+    Two winters vanish dizzy sweet inside one bold fearless yes under limestone arches.
+* Raise one glowing ruby stem triumphant down toward Henri Delattre thanking him warm for guarding cedar shelves while raising a silent toast to stubborn hearts. [toasted_henri_win]
+    He lifts brass spectacles grinning broad above thirty laughing evening guests.
+* Slip warm into Théo's rolled wool jacket pulling him laughing past cheering wine carts toward private wooden stairs gleaming dim overhead. [climbed_loft_win]
+    Midnight rain belongs to warm ink, cedar dust, and zero unanswered letters.
+
+!end copy_two
+
+:: end_bindery_slip
+You do not flinch one hair beneath Camille Lemoine's glossy green collar or step timid down cast-iron stairs.
+
+Smiling radiant and serene beneath thirty golden beeswax tapers, you reach calm into your cream cashmere pocket and lift Henri Delattre's stamped yellow bindery receipt gleaming crisp beside Camille's narrow cream pamphlet above the brass reading lectern.
+
+"Funny little literary rule around Bordeaux," you announce clear and resonant across hushed limestone arches. "Writers share ink honestly — while desperate agents sneak down into private locked cellars at nine-forty without an owner's invoice. Read the bright red stamp loud for the press row, Henri."
+
+From beside the gleaming oak wine bar, patriarch Henri Delattre lifts both silver spectacles smiling razor bright as he snaps open his leather ledger for reporters to photograph. Warm ruby reflections glint across brass inkwells and antique travel maps as three city journalists surge closer holding pale cream notebooks open under the lantern arch.
+
+henri: Private Bindery Box Seven. Never released for sale, loan, or party theater. Seems somebody owes my bookshop one immediate apology — and zero spring press contracts.
+
+Two full heartbeats of stunned electric silence hang beneath arched vaults. Then roaring delighted applause sweeps stone wall to stone wall while three art critics hurry forward smiling fierce beside Henri's open ledger. Camille flushes dark brick red down past her tailored green lapels, dropping Copy #1 quick onto the brass desk as murmurs ripple loud around her stunned client hovering behind the wine cart.
+
+Théo Brossard strides effortless up two curved iron treads pausing warm beside your bare plum-velvet shoulder, beaming proud fierce admiration across golden lantern glow while pouring two victorious ruby glasses.
+
+henri: Spring press slot opens bright next April, {name}. Write anything bold enough to survive candlelight.
+
+? Thunderous applause ripples warm across claret tables while Camille slips defeated past dark shelves and Henri lifts his ledger proud below. How do you claim the throne?
+* Take your fresh ruby claret stem smiling confident beside Théo overlooking cheering readers while claiming the front brass reading lectern uncontested. [claimed_lectern_power]
+    Candlelight burns crisp, bright, and fiercely yours beneath towering cedar stacks.
+* Slip Copy #1 neat back beside Henri's stamped yellow slip promising playful to lock the cellar crates twice whenever glossy agents visit town. [locked_crate_power]
+    Warm laughter shakes oak beams as Bordeaux welcomes its boldest spring writer.
+* Clink bright against Théo's glass whispering wicked that next winter's stormy ink gets read strictly behind locked upstairs doors with zero uninvited guests. [toasted_theo_power]
+    Triumph hums deep, poised, and electric across dark stone arches.
+
+!end bindery_slip
+
+:: end_plum_quay
+Golden beeswax glow dances warm along towering cedar spines as you glance once at Camille clutching that stolen narrow pamphlet beside brass rail, once at Théo gazing fierce two steps past curved ironwork, and once down toward tall brass-studded oak doors opening out beside Bordeaux's gleaming mirrored river quay.
+
+Zero borrowed reputations worth fighting over under noisy lanterns. Zero bitter speeches leaving soot across your debut night.
+
+With one serene dazzling smile spanning every upturned glass across the stone courtyard, you slide your flowing cream cashmere cardigan effortless clear off both bare arms and drape the soft pale knit tidy across the curved black spiral rail where candlelight turns plum velvet radiant jewel violet.
+
+"Keep Copy #1 framed beside your glossy client's tea set, Camille," you speak bright and fearless over hushed cello notes. "The best lines live past the front door anyway — goodnight, Bordeaux."
+
+Without hurrying one shy stride or glancing nervous backward toward reporters' hovering notebooks, you descend every curving wrought-iron tread tall and unashamed in sleek plum velvet and heeled dark boots. Thirty stylish evening guests part smiling enchanted by pure poised heat humming radiant off bare shoulders as you swing effortless past rolling claret carts and through the tall oak street door.
+
+Fresh Atlantic river mist greets your bare arms electric beneath pale glowing tram lamps. Wet limestone pavement mirrors twinkling bridge lights bright across wide calm black water — freer, cleaner, lighter than you have felt in two whole winters.
+
+Behind through leaded glass panes, stunned cheers and fierce laughter echo brief across stone vaults — unable to pull one step backward off your glowing riverside stride.
+
+? Cool glistening mist drifts fragrant along Bordeaux's mirrored river quay while golden tram lamps gleam quiet over dark water. How do you ride the freedom?
+* Breeze unhurried along the wide classical stone rail inhaling pure night air, grinning faint recalling Camille's stunned green silk collar frozen under lanterns. [walked_quay_free]
+    Zero stolen pages hold one ounce of weight beneath wide Atlantic sky.
+* Duck inside a warm glowing corner bakery café sipping late hot espresso neat beside wet glass calm and unowned. [cafe_night_free]
+    Tomorrow begins light, bold, and shaped by your own ink.
+* Glance once smiling warm back toward arched lit bookshop shutters spotting Théo's unmistakable dark shape stepping brisk out under awning rain carrying your cream wrap. [spotted_theo_free]
+    Some bold exits draw the very best endings out into open night.
+
+!end plum_quay
+
+:: end_folded_pamphlet
+Beeswax glow warms quiet leather folios along curved iron bars as you draw one calm steady breath resting smooth cool palms atop the painted black balustrade. Down along the flagstones, amber wax drips steady into brass saucers while soft violin chords answer cello strings across the quiet hall.
+
+Turning Théo Brossard's family bookshop launch into loud stolen-property brawls or scorching public kisses risks staining one peaceful limestone heritage house before morning ink dries across city reviews.
+
+Drawing your flowing cream cashmere cardigan modest back across bare shoulders, you step calm two paces up to Camille Lemoine's reading stand without snatching receipts or raising one sharp syllable across thirty claret stems.
+
+"Keep spring's noisy stage for your client, Camille," you speak level, poised, and unmistakable through quiet cello strains. "Return Copy #1 cleanly to the ledger table — my debut pamphlet already stands tall enough beside its own ink without fighting inside Henri's hallway."
+
+A stunned quiet beat ripples around Camille's painted nails. Expecting blushing excuses or wild threats, receiving cool poised steel drains half the triumphant smirk right off her polished collar. She lays the narrow cream booklet hesitant back onto the oak desk edge turning quiet toward downstairs stairs without speaking one extra boast.
+
+Around the glowing courtyard, polite muted applause greets your gracious exit assuming you simply stepped aside gracefully for another author's toast. Nobody shouts. Nobody waves bright phone lenses chasing bruised pride.
+
+Across the arched claret cart, Théo stands tall holding Copy #2 silent against dark wool — watching your calm dignified silhouette descend the iron stairs with deep aching respect and faint lingering sorrow that you chose quiet peace over leaping right into midnight glow beside him.
+
+? Soft cello melodies resume gentle under golden vaults while guests lift polite ruby stems beside ancient limestone walls. How do you close the midnight launch?
+* Retrieve Copy #1 calm from the oak lectern slipping it neat inside your bag as you step peaceful out into quiet Bordeaux rain protecting Théo's house intact. [kept_peace_bitter]
+    Dignity wears silent velvet steady yet leaves faint echoes across wet stones.
+* Pause one brief tender heartbeat beside Théo's pouring tray thanking him soft for two winters of warm ink before vanishing gentle into lamp-lit fog. [thanked_theo_bitter]
+    Some warm stories rest patient between closed covers waiting for brighter weather.
+* Look back once across glistening leaded windows watching beeswax tapers glow calm behind curved ironwork serene and cleanly your own. [glanced_arch_bitter]
+    Bordeaux ends quiet, unburned, and softly unclaimed past midnight.
+
+!end folded_pamphlet
