@@ -109,6 +109,14 @@ const leadsTo = (story: Story, block: number): string => {
   return '';
 };
 
+/** Is there a jump that only some earlier choice makes possible? */
+function earned(story: Story, block: number, inside: boolean): boolean {
+  return story.blocks[block].some(o =>
+    ((o[0] === 'g' || o[0] === 'e') && inside)
+    || (o[0] === 'q' && o[3].some(x => earned(story, x.b, inside || !!x.c)))
+    || (o[0] === 'f' && o[1].some(([, b]) => earned(story, b, true))));
+}
+
 /** Does the story really branch, and is it written with a light hand? Limits measured on the main stories and Duet's. */
 function craft(story: Story): string[] {
   const out: string[] = [];
@@ -120,28 +128,37 @@ function craft(story: Story): string[] {
     if (new Set(op[3].map(o => leadsTo(story, o.b))).size > 1) turns++;
   });
   if (turns < 3) out.push(`only ${turns} choices lead to different scenes, needs 3: a choice that changes one paragraph and then goes on the same way is not a choice`);
+  if (!Object.values(story.nodes).some(([b, chap]) => chap >= 0 && earned(story, b, false))) {
+    out.push('no path or ending depends on an earlier choice: put a jump inside {if flag}, or give a reply {if flag}, so that what she did before opens or closes a door');
+  }
   const per = (re: RegExp) => (text.match(re) ?? []).length / Math.max(1, countWords(text)) * 1000;
   for (const [what, re, max] of [
     ['words ending in -ly', /\b[a-z]{3,}ly\b/gi, 12], ['exclamation marks', /!/g, 8], ['"straight"', /\bstraight\b/gi, 3],
     ['"crimson", "scarlet"', /\b(?:crimson|scarlet)\b/gi, 1.5],
+    ['"flat", "dead", "sharp", "clean", "faint", "crisp", "plain", "raw" together', /\b(?:flat|dead|sharp|clean|faint|crisp|plain|raw)\b/gi, 4],
+    ['"ears", "cheeks", "face", "neck", "throat", "collarbone" together', /\b(?:ears|cheeks?|face|neck|throat|collarbone)\b/gi, 5],
   ] as const) if (per(re) > max) out.push(`${what}: ${per(re).toFixed(1)} per 1000 words, at most ${max}. Write plainly`);
   return out;
 }
 
-/** The bare skeleton: scenes in order, their choices, and where every reply leads. */
-function skeleton(dir: string): string {
+/** The bare skeleton (scenes in order, their choices, where every reply leads) and its outline (how many ways lead out of each scene). */
+function skeleton(dir: string): { bones: string; outline: string } {
   const read = (n: string): SourceFile => ({ name: n, text: readFileSync(join(dir, n), 'utf8') });
   const names = readdirSync(dir).filter(n => /^\d+[a-z0-9_-]*\.txt$/.test(n)).sort((a, b) => parseInt(a) - parseInt(b) || a.localeCompare(b));
   const { story } = parseStory('x001', read('story.txt'), names.map(read));
   const ids = Object.keys(story.nodes);
-  return ids.map(l => {
+  const ways: number[] = [];
+  const bones = ids.map(l => {
     let s = '';
+    const to = new Set<string>();
     walk(story, story.nodes[l][0], op => {
       if (op[0] === 'q') s += `q${op[3].map(o => ids.indexOf(leadsTo(story, o.b))).join()}`;
-      if (op[0] === 'g') s += `>${ids.indexOf(op[1])}`;
+      if (op[0] === 'g') { s += `>${ids.indexOf(op[1])}`; to.add(op[1]); }
     });
+    ways.push(to.size);
     return s;
   }).join('|');
+  return { bones, outline: ways.filter(n => n !== 1).join() };
 }
 
 /** Long sentences of a story, once each, and how many of them it says twice. */
@@ -160,17 +177,20 @@ function sentences(dir: string, names: string[]): { all: Set<string>; twice: str
 }
 
 function copied(dir: string, names: string[], cast: string[]): string[] {
-  const out: string[] = [], mine = sentences(dir, names), bones = skeleton(dir), twins: string[] = [];
+  const out: string[] = [], mine = sentences(dir, names), mineBones = skeleton(dir), twins: string[] = [], cousins: string[] = [];
   if (mine.twice.length > 4) out.push(`${mine.twice.length} long sentences are repeated inside the story, e.g. "${mine.twice[0].slice(0, 60)}"`);
   for (const d of stories()) {
     if (d === dir || !existsSync(join(d, 'story.txt'))) continue;
-    if (skeleton(d) === bones) twins.push(basename(d).slice(0, 4));
+    const other = skeleton(d);
+    if (other.bones === mineBones.bones) twins.push(basename(d).slice(0, 4));
+    else if (other.outline === mineBones.outline) cousins.push(basename(d).slice(0, 4));
     const theirs = sentences(d, readdirSync(d).filter(n => /^\d+[a-z0-9_-]*\.txt$/.test(n))).all;
     const same = [...mine.all].filter(s => theirs.has(s));
     if (same.length > 2) out.push(`${same.length} long sentences are the same as in ${basename(d)}, e.g. "${same[0].slice(0, 60)}": write them new`);
     const head = readFileSync(join(d, 'story.txt'), 'utf8');
     for (const n of cast) if (/\s/.test(n) && head.includes(`| ${n} |`)) out.push(`story.txt  the name "${n}" is already used in ${basename(d)}`);
   }
+  if (cousins.length > 9) out.push(`same outline as ${cousins.slice(0, 5).join(', ')}: the story splits and joins in the same places. At most ten stories may share an outline`);
   if (twins.length) out.push(`same skeleton as ${twins.slice(0, 5).join(', ')}${twins.length > 5 ? ` and ${twins.length - 5} more` : ''}: the same scenes and choices in the same order. Build this story differently`);
   return out;
 }
