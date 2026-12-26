@@ -7,4 +7,4 @@
 5. Write every story yourself, line by line. No script, template or generator that produces story text.
 6. If a rule stops you, or something fails, stop and tell the owner. Do not look for a way around it.
 
-The full instructions are in `README.md` and `INTENSITY.md` in this folder. Read both before you write.
+The full instructions are in `FEEDBACK.md`, `README.md` and `INTENSITY.md` in this folder. Read all three before you write. `FEEDBACK.md` is the newest.
