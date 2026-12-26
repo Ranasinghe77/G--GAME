@@ -1,0 +1,63 @@
+== 3 | Sunrise | dew-meadow
+
+:: sunrise
+At three o'clock the sun comes up again, out of the lake, red and enormous.
+The meadow by the beach is silver with dew. Every blade of grass is wet. The air is cold for the first time all night, and the mist is lifting off the lake, and the whole village, which has not been to bed, comes down from the bonfire and stands at the edge of the meadow with blankets round their shoulders and cups of coffee in their hands, to watch the sunrise customs.
+britt: Custom six. The dew. Custom seven. The lake.
+britt: Nobody has ever done all seven in one night. Not since me.
+You have not slept. You have drunk a glass of something that tasted like a struck match, hopped round a pole like a frog, jumped a fire, climbed seven fences in silence and swung out over a lake, and you have done all of it in front of eighty people in a dress the sun goes through, and you have never felt so awake in your life.
+The light on the meadow is extraordinary. It comes in sideways, low and red, and it catches every drop of dew on every blade of grass, so that the whole meadow looks as if it were covered in tiny lamps, and anybody who walks into it will be lit from head to foot.
+Elin is standing beside you. She is in her white dress, with her flower crown, with seven flowers in her hand, and she is looking at the meadow.
+? The village is waiting at the edge of the meadow. The lake is silver. The dew is cold.
+* Run into the meadow and roll in the dew, the whole length of it, white dress and all. -> dew_end
+* Walk past the meadow, onto the jetty, and dive straight into the lake. -> lake_end
+* Go back to the dying bonfire, and jump it one last time, alone, in the sunrise. -> bonfire_end
+
+:: dew_end
+You run into the meadow and throw yourself down in the wet grass.
+It is so cold it takes your breath away. You roll. The dew soaks the white linen in a second, and it goes from white to nothing, clinging and wet and almost clear, and you roll the whole length of the meadow down towards the lake, over and over, with grass in your hair and the flower crown coming apart, laughing, in front of eighty people.
+? At the bottom of the meadow, you lie on your back in the wet grass, looking up at the pink sky, soaked.
+* Wave Elin in after you. [waved_elin]
+    She stands at the top of the meadow. Then she drops her flowers and runs and throws herself down and rolls, all the way down, screaming, and lands beside you, soaked, and lies there holding your hand.
+* Wave Britt in after you. [waved_britt]
+    Britt hands her coffee to the old man with the pipe. She takes off her blanket. She walks into the meadow at her own pace and lies down in the dew at eighty-four years old, in her blue skirt, and rolls, very slowly, once, and the whole village applauds.
+* Stay lying there, arms out, and let the whole village look at you, soaked through. [lay_there]
+    You don't move. You lie in the silver grass with your arms out and your eyes closed, in a wet white dress that hides nothing now, in the red light of the sunrise, and the village stands at the top of the meadow and looks at you, and nobody says a word, and after a while, the fiddler starts to play, softly.
+Then, one by one, the young women of Solberg come down into the meadow and lie down in the dew beside you, until the meadow is full of them, twenty women in wet white dresses lying in the grass in the sunrise, and the mist on the lake goes gold.
+britt: That's how it was. Sixty-four years ago. Exactly like that.
+Elin finds out about the customs that morning. She laughs at her grandmother for an hour. Then she makes her promise to do the dew again next year, and Britt does, and so do you.
+!end dew
+
+:: lake_end
+You walk past the meadow onto the old wooden jetty, barefoot on wet boards, and the village turns to follow you with its eyes, and you walk to the very end, where the lake is deep and cold and gold.
+You stand on the end of the jetty in the white linen dress with the flower crown on your head and the sun coming up behind you.
+? The lake is cold. The whole village is on the shore.
+* Dive in, head first, crown and all. [dived]
+    You dive. The water is so cold that you can't think. When you come up, the flower crown is floating beside you on the gold water, and the whole village is cheering on the shore.
+* Turn round, face the village, and fall in backwards, arms out. [fell_back]
+    You turn and look at eighty people on the shore in their blankets, and you smile, and you let yourself fall backwards off the end of the jetty, arms out like a cross, and the lake takes you with a crash of gold spray.
+* Jump in holding Elin's hand, who has followed you onto the jetty. [with_elin]
+    She is there beside you. You didn't hear her come. She takes your hand, and you jump together, and you come up together, both screaming, and on the shore, her grandmother is jumping up and down.
+When you come up, nobody on the shore is still standing there.
+They are running. Down the beach and onto the jetty and off the end of it and into the lake, in their clothes, in their white dresses and their blue skirts and their flower crowns and their shirts and their waistcoats. Mattias goes in with his fiddle held over his head, still playing. The whole village of Solberg goes into the lake at sunrise after you, and the water is full of people shrieking with cold and laughing.
+Britt, last of all, is carried in by four young men on a chair, and they lower her into the shallows like a queen.
+britt: First in. In sixty-four years, nobody's gone in first but me. Now it's you.
+!end lake
+
+:: bonfire_end
+{if barefoot or asked_rules or elin_white}
+You stand at the end of the line of embers. The village goes quiet.
+{/if}
+You run. You run as fast as you have ever run in your life, barefoot, in white linen, across the sand, and at the edge of the fire you jump.
+? You are in the air above the flames, and everybody is watching.
+* Throw your arms up and your head back, like a dancer. [dancer_jump]
+    You go over the fire with your arms up and your head back and your dress flying, and the firelight goes up through the white linen and lights you up from below, and for one second, in the air, you are the brightest thing on the beach.
+* Tuck your knees up, as high as they'll go, and fly. [tucked]
+    You go over with your knees to your chest, and so high that the flames don't even reach you, and the village, which has seen a thousand people jump that fire, gasps.
+* Turn in the air, and land facing back the way you came. [turned_air]
+    You turn in the air like a diver and land in the sand facing the fire and the village, with your arms out, and the village loses its mind.
+You land. The village roars.
+Mattias puts down his fiddle for the first time all night and walks over and measures the jump with his own feet, heel to toe, very solemnly, and announces it to the village: the longest jump over the Solberg fire in twenty years.
+britt: Nineteen sixty-two, I jumped further. But I was in a shorter dress.
+She gives you her own crown of birch leaves, and you wear it on the beach until the sun is high, and you never take the white dress off all day.
+!end bonfire
