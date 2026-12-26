@@ -1,0 +1,83 @@
+== 3 | Open Talkback | separate-rooms
+
+:: stage_climax
+Ten minutes later, warm stage lamps hum brighter over the center risers. The red recording light blinks dark above the double oak doors while the quartet files back toward their wooden chairs in tense hush.
+
+Every bench creaks under careful knees. Nobody adjusts a strap or turns a page loudly. Even the ventilation hiss feels loud behind your bare shoulders as you stand back on the center mark, holding your viola beside your hip under four suspended brass booms.
+
+Henning returns from the lobby hallway wiping sweat off his temple with a linen handkerchief. He stops three feet behind your music stand and glances briefly toward his open sleeve pocket, realizing only too late that the folded pharmacy slip is gone.
+
+{if picked_stage}
+You remember the white paper humming against your damp sleeve where you tucked it beside your wrist cuff. One printed stamp sits inside the fold: *Leipzig Hearing Clinic — Right-Side Tinnitus / High-Frequency Loss.*
+{else}
+Maren's parting hint still echoes behind your ribs: *Watch which shoulder he turns toward the talkback.*
+{/if}
+
+The heavy glass door behind the risers opens upstairs. Felix Hartmann descends the side staircase holding two paper cups and a thick black folder under his arm. He stops beside the cello chair instead of climbing back behind the pane.
+
+felix: Hold your bows everyone. Before we touch another bar of Beethoven, Maren tells me this studio has two secrets on the floor tonight. I prefer hearing them under open lights, in front of every witness who stayed on this floor.
+
+All four quartet players sit rigid. The cellist rests both hands over his knees. Your sleeveless black top feels chilly against the sudden draft sweeping under the wooden riser boards. Every eye locks onto your shoulders, judging whether you shrink toward the rear curtains or stand your ground beneath the bright rail.
+
+Henning tries to laugh smoothly, turning his left side toward Felix's blazer so he catches every syllable clearly.
+
+henning: Just a young substitute losing her nerve after her own leaked upload, Felix. Read her conservatory receipt aloud and let us finish the Berlin take before midnight. Better yet, ask her to explain why she dropped her rosin box and apologized into the mic twenty minutes ago.
+
+The petty reminder stings hotter than lamp glare. Your grip tightens until your bow hair trembles half an inch above your skirt hem.
+
+You take one steady step forward until your bare shoulder aligns directly under the main brass condenser hanging overhead, refusing to hide behind your stand while everybody watches.
+
+? Felix waits with his black folder open between his palms. The open mic catches every breath. What do you play?
+* Drop the folded hearing-clinic slip directly onto Felix's black folder and challenge Henning to face his own secret. [exposed_clinic_slip] {if picked_stage} -> take_chair
+* Hold your chin high, push the live talkback switch forward, and confess why you leaked your mentor's tape aloud to the whole room. [chose_stage_confess] -> live_confess
+* Refuse to fight over Henning's chair, demand Felix run the stereo playback aloud, and let Maren drop the curtain herself. [called_booth_play]
+    You lift your bow hand high toward the tilted glass window behind the risers.
+    "Forget my folder for thirty seconds, Felix. Ask the booth upstairs to feed the unmixed right-channel track into the room speakers. Listen to measure seventeen without Henning's filter."
+    Henning lunges half a step to grab the mute box beside the piano leg, freezing completely when Maren's cool voice chimes through the warm ceiling horn.
+    maren: Rolling measure seventeen dry. Stand still, everybody.
+    For twelve agonizing seconds, the entire quartet hears the subtle sour sag whenever the high notes climb above G. Henning drops his eyes to his own violin scroll, pale and wordless while the hall empties into heavy silence. Nobody applauds or jeers; the embarrassment speaks loudly enough by itself.
+    felix: Put your instrument inside its case, Henning. Take the rest of the week off.
+    -> take_chair
+* Turn to Felix and dare Henning to face the booth alone for one unedited bar nineteen right here while everybody counts his mistakes. [dared_henning_final]
+    You lay your viola down beside the cello stool, bare arms exposed beneath the blazing studio rail, and gesture toward the empty front chair.
+    "Since everyone enjoyed listening to my bow shake under mute tracks, let the concertmaster play the quiet passage with his right ear facing the wedge speaker. Five seconds. No excuses."
+    The second violinist blinks hard, biting back a nervous breath. Henning stares at the open floor like a trap door just unlatched under his boots. When Felix nods once toward the glass, Henning slowly raises his bow, misses the opening soft cue by half a beat, and lowers the wood in crushing silence.
+    felix: Enough. That answers both questions. Clear the risers for ten minutes while Maren resets first desk.
+    -> take_chair
+
+:: booth_mix
+Back inside the cool hush of the soundproof control booth, Felix Hartmann sets two espresso cups beside Maren's mixing board and pushes the rolling chair aside so he can stand directly behind both of you.
+
+Down through the wide tinted window, Henning paces stiffly across the bright pine stage, tapping his bow nervously against his palm and checking his wristwatch every ten seconds. He has no clue the glass panel hides a silent tribunal watching down onto his shoulders while the studio lamps hold him on display.
+
+felix: Out with it, Maren. I took a Berlin call and came back to find Henning holding a printed forum receipt and {name} sitting in my booth instead of on the center riser. Who gets cut from tonight's session?
+
+Maren rests both elbows calmly along the illuminated fader rail. Her glance slides briefly sideways to catch your eyes before she keys the master laptop screen bright. Her rolled sleeve rests an inch from your bare forearm as she points across the bright red waveform bars.
+
+maren: Listen to two files back to back before you fire anyone, Felix. File one is an October upload from Practice Room Four. {name} leaked an unmixed rehearsal arrangement her mentor refused to credit. File two is the unedited right-channel feed from spring tour — the one Henning paid a tech to smooth out before Berlin ever heard it.
+
+She taps the green triangle twice.
+
+For twenty crystal-clear seconds, the booth fills with Henning's own violin drifting half a pitch low on every soft high G whenever the cello drops quiet.
+
+Felix leans down closer over the glowing monitor bar, silent until the track clicks dark.
+
+felix: Damn. He swore that pitch drop was the hall humidity. Even told me to blame the second-chair player during last summer's festival.
+
+He turns slowly from the glass window to look squarely at you standing beside Maren's rolling chair. His gaze lingers on the sleeveless black jumpsuit, noting how composed you look even with the bright overhead strip lamp catching every shallow breath beneath your collar.
+
+felix: And what about you, {name}? You still uploaded private session audio without permission. My label hates secrets worse than bad tuning. Tell me right now why I should keep your name on tonight's Berlin sleeve instead of crossing you off beside Henning. Stand up and give me an answer worth recording.
+
+Behind the console rail, Maren holds her breath. Down below on the bright pine risers, Henning raises his bow impatiently toward the booth window, waiting for someone to press the red record light. Every musician seated on those wooden benches watches upward at the dark tinted glass, guessing which of you is being judged aloud right now.
+
+You fumble slightly with the edge of your score sheet, feeling the sudden burn of being stripped bare between a producer's legal pad and an engineer's hidden grudge. Still, nobody owns the latch on this console unless you hand it over.
+
+? You have Felix's full attention inside the booth while Henning waits blind downstairs. What do you do?
+* Hand Felix the silver USB drive Maren exported and demand equal credit for your arrangement before signing anything. [traded_usb_booth] {if got_filter_log} -> take_chair
+* Ask Felix to leave the booth microphone live and speak down to the quartet yourself about why you leaked the tape. [booth_live_truth] -> live_confess
+* Tell Felix to cancel the session for tonight, send everyone home early, and stay inside the quiet booth with Maren. [stayed_booth_maren] -> booth_after
+* Refuse to save yourself by burying Henning privately — demand Felix bring him upstairs to face Maren's brother's name out loud. [confront_upstairs]
+    Felix nods slowly, tapping the black folder shut against his palm.
+    felix: Fair. I prefer honest endings over whispered gossip. Open the downstairs intercom, Maren.
+    Maren pushes the bright red switch forward. Her voice rings cold across the wide empty hall below, calling Henning up the wooden steps. Ten minutes later, when the shouting stops and the bruised concertmaster packs his case silently down on the pine boards, Felix tips his hat once to you and leaves the booth key on the mixing desk beside the dimming faders.
+    -> booth_after
