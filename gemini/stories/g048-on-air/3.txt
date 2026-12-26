@@ -1,0 +1,104 @@
+== 3 | 11:50 PM: Ten to Midnight | street-studio
+
+:: midnight_push
+The digital studio clock flips bright red to 11:50, casting fierce amber reflections across the oak anchor desk and wet plate-glass front window. Outside along Belfast's rainy plaza, the crowd under black umbrellas has swelled past thirty shivering onlookers waving phone flashlights through the drizzle to keep the glowing fishbowl show alive.
+
+Hot white lamps blaze down onto your slim dark-emerald knit dress, raising goosebumps along your bare arms whenever cool mist drifts faintly past the front gasket. Zero coat. Zero shadow left inside the oak circle.
+
+{if saved_corridor_clip}
+Tucked warm against your ribs sits the thermal purple printer strip proving Ciarán's five-hundred pledge dialed directly from his own upstairs extension 308.
+{elif got_niamh_note}
+Crinkling crisp inside your palm sits Niamh's scribbled rain-damp note exposing the exact nine o'clock hallway extension call Ciarán made before live air.
+{elif exposed_line_two}
+Behind the darkened rear glass pane, Declan Kavanagh no longer cradles his chipped ceramic mug. He stands tall holding the heavy corridor key ring tight inside his fist, watching Ciarán sweat bright across his charcoal turtleneck.
+{else}
+Thirty glowing eyes outside stare right through the wet glass while the red ON AIR light pulses urgent over the oak anchor table.
+{/if}
+
+Ciarán clears his voice smooth, sliding his chair two inches closer along the curved desk so his pressed charcoal shoulder brushes nearly against your emerald strap. His polite broadcast smile looks razor-tight now, gleaming tense under blinding studio bulbs.
+
+ciaran: Ten minutes to sign-off, Belfast. Our charity drive needs one unforgettable final promise before the midnight chime hits zero. And our brave twenty-four-year-old producer {name} owes the glass crowd one last dare aloud: tell every listener whether you lied on our airwaves last month so we can keep tonight's pledge board honest, or step over to that front window smiling while Declan inspects who forged the log.
+
+Outside under her dripping yellow umbrella, Niamh McCarthy presses her knuckles tight against the wet glass pane pointing urgent toward your live desk switch.
+
+Time shrinks tight across the warm carpet. You can force the final showdown right at the blazing front window facing thirty soaked strangers, drag Ciarán's extension right across the glowing switchboard rack, or turn squarely back toward Declan's rear booth glass where the license owner awaits the truth.
+
+? Ten glowing minutes left while Ciarán slides the pub trace slip beside the live foam mic. Where do you strike back?
+* Step right up to the blazing front glass pane facing thirty cheering Belfast umbrellas and turn the live spotlight onto Ciarán's sweating collar. [pick_front_pane] -> front_pane
+* Pivot fast back behind the blinking oak switchboard to route upstairs extension 308 live through every ceiling speaker before midnight chimes. [pick_switchboard] -> switchboard_rack
+* Swing wide toward Declan Kavanagh's rear observation door holding your nerve steady until the owner steps right into the glaring booth. [pick_rear_glass] -> back_booth
+
+:: front_pane
+You stand tall off the high chrome stool, leave the oak desk between your knees and Ciarán's grasping fingers, and walk barefoot across the warm carpet until your slim dark-emerald silhouette fills the exact bright center of Belfast's wet street-corner glass.
+
+Gasps and wild cheering ripple instantly across thirty huddled black umbrellas outside. Phone cameras flash white through smeared raindrops while neon pub glow frames your bare shoulders against dark wet stone.
+
+Behind you, Ciarán swears quiet under his breath off-mic, hustling two tense steps closer carrying the coiled handheld speaker wire so the listeners still catch every word.
+
+ciaran: Back to your stool, {name}. Standing right on that window sill gives the street crowd nothing but theater.
+
+You turn bright and calm smiling right through the rain-streaked glass at Niamh raising her yellow umbrella mic, then angle the handheld mike cap cleanly toward Ciarán standing three feet behind your shoulder inside the blinding white lamp beam.
+
+"Thirty Belfast witnesses standing soaking wet in Friday rain deserve one honest answer before midnight, Ciarán. Ask me again in front of that window about one prank pub call, and I'll ask you right back why Northside Motors called tonight with zero rain sound in the background."
+
+Instant hush hits the crowded plaza outside. Even thirty shivering drinkers lean closer against wet aluminum frames, sensing the smooth broadcast mask cracking right down the middle under blazing bulbs.
+
+? Thirty soaking umbrellas hold breath right past the bright rain pane while Ciarán locks eyes stiff across the handheld cord. How do you finish the window confrontation?
+* Press the handheld mic squarely inches from Ciarán's pale jaw demanding he tell Belfast aloud who works behind upstairs extension 308 before midnight chimes. [challenged_ciaran_air]
+    He swallows dry, backing two clumsy steps past the green anchor desk while sweat beads bright across his pale forehead and Niamh laughs fierce behind the wet glass.
+* Flip your own wrist gently so the blinding white spot swings full over your emerald shoulders, admitting honest to thirty listeners that yes, you broke one rule to save a night broadcast, and you never stole charity trust. [owned_honest_window]
+    Thunderous clapping shakes the wet street window frame. Passersby slap rain-slick palms flat against the glass roaring warm respect while Ciarán loses the room entirely.
+* Signal Niamh outside through the open vent gap to cue the soaked street crowd chanting "Tell the truth!" loud enough to rattle every speaker in Station Nine. [backed_niamh_line]
+    Thirty rhythmic voices boom joyous through the sealed frame, flooding the broadcast airwaves with real unruly Belfast magic until Declan finally pushes open the back studio door smiling cold.
+
+The digital wall clock drops bright red to 11:57 as three minutes tick taut and golden across the wet glass.
+
+-> signoff_hour
+
+:: switchboard_rack
+Instead of playing showcase figurine against the pouring rain window, you spin fast behind the tall oak desk corner right toward the humming wall switchboard blinking bright with incoming lines and purple thermal strips.
+
+ciaran: Keep your palms off the patch bay, {name}! One slipped jack kills the midnight pledge tally!
+
+"Then stop waving my flatmate's pub slip beside your coffee mug," you flash back, blocking his lunging reach smoothly with one lifted brass desk chair leg while Niamh's glowing street-line green diode pulses steady beside your knuckles.
+
+Through the blazing front glass, thirty wet onlookers lean sideways trying to see why the smooth guest anchor suddenly looks frantic chasing his twenty-four-year-old producer behind flashing red relays. Heat burns bright down your arms, yet your grip on the thick coiled patch plug stays rock solid.
+
+Every amber toggle glows clear beneath the aluminum label strip: EXT-308, MASTER, REAR BOOTH.
+
+? Ciarán lunges within arm's reach beside the glowing brass switchboard while thirty soaking strangers stare through the wet glass. What do you patch?
+* Slam the gleaming patch cord right into the live MASTER line, sending five crisp seconds of upstairs hallway buzz echoing bright across every speaker in Belfast. [saved_corridor_clip]
+    Pandemonium erupts in the control room. Ciarán skids dead still pale as chalk while Declan slams open the rear glass door gripping his heavy iron key ring in quiet fury.
+* Patch the live feed cleanly into Declan's quiet REAR BOOTH monitor instead, sparing the charity listeners any messy scandal while handing Ciarán's entire lie right to the station owner. [signaled_declan_rack]
+    Three seconds later the rear door knob turns crisp and cold. Declan steps out wearing a flat deadly grin aimed squarely at Ciarán's charcoal turtleneck.
+* Reroute the outdoor yellow-umbrella mic right through MASTER so Niamh gets full final control of the midnight chime while Ciarán stands locked behind a dead fader. [backed_niamh_line]
+    Niamh's voice booms vibrant and roaring across the studio as thirty umbrellas bounce cheerful in pouring Belfast drizzle.
+
+Outside the street window, digital neon flips to 11:57 while the warm carpet hums electric under every footstep.
+
+-> signoff_hour
+
+:: back_booth
+Ignoring both Ciarán's polished warnings and the cheering wet umbrellas pressing close against the street pane, you stride briskly past the green anchor desk right to the narrow smoked-glass door opening into Declan Kavanagh's darkened rear observation room.
+
+You tap twice sharp on the pane, push the brass handle smoothly open, and step partway inside the threshold where thirty soaking onlookers outside can still glimpse your bright emerald silhouette standing proud in the doorway glare.
+
+Behind you, Ciarán leaps upright clutching the pub trace slip like a shield, voice pitching higher over live air as his cool mask shatters.
+
+ciaran: Declan, tell your twenty-four-year-old producer to get back to her chair before midnight ratings drop flat!
+
+Declan Kavanagh does not glance up at the anchor desk right away. He sets his chipped ceramic mug gently onto the metal edge beside his glowing caller log, studying your steady breathing, bare shoulders shivering faintly under white glare, and unflinching gaze.
+
+declan: I listened to every word from eleven-fifteen onward, {name}. Who walks into my booth first when the red light burns: the person holding a pub trace slip, or the one holding an honest answer?
+
+? Declan awaits one razor-clear sentence inside the doorway glare while Ciarán hovers pale behind the oak desk. What do you lay down?
+* Hand Declan your flatmate's pub slip right alongside Ciarán's upstairs extension 308 log, letting the gruff owner judge both lies side by side with zero sugarcoating. [exposed_both_declan]
+    Declan reads two crisp lines, lets out one harsh admiring snort, and walks clean out onto the lit broadcast floor holding both papers high above his head.
+* Keep your flatmate's name quiet behind your teeth for one last breath, looking level into Declan's eyes to ask softly if honest mistakes deserve mercy while fake charity donors walk free. [saved_corridor_clip]
+    Declan nods slow and grimly approving before unlocking his corridor drawer to pull tonight's printed extension trace right into the white studio light.
+* Pull the booth door two inches wider inviting Niamh's rain-drenched live speaker to echo directly past your elbow so the whole street crowd hears Declan dismiss Ciarán's bully act. [backed_niamh_line]
+    Ciarán turns chalk white beside his boom mic as Belfast cheers shatter the quiet back corridor.
+
+The brass wall clock strikes 11:57, leaving three electric breaths before Friday midnight signs off across the rainy square.
+
+-> signoff_hour
