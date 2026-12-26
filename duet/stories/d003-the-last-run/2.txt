@@ -1,0 +1,110 @@
+== 2 | The Descent | mountain-slope
+
+:: waiting
+Waiting is the worst part. You stand behind the gate in a red swimsuit and boots while the three skiers in front of you go off one by one, and there is nothing to do but be looked at.
+Everybody at the start looks. The officials look, and pretend to be checking their stopwatches. The knight in cardboard armour looks, and then offers you his cloak, which is a bath towel with a red cross painted on it.
+Liv stands next to you with your jacket over her arm, hugging it to her chest so you can't reach it.
+~ liv
+< they've got the big screen on at the terrace
+< they're showing the start gate on it
+< you're on it
+> how big is the screen
+< big
+? The knight is still holding out his towel cloak.
+* Take the cloak, swirl it once like a matador and hand it back. [matador]
+    You make it a proper pass, the towel snapping in the wind, and the officials burst into applause. The knight kneels to take it back from you.
+* Do star jumps behind the gate to keep warm, for everybody on the screen. [star_jumps]
+    You do twenty. The start hut counts them out loud. Somewhere a long way below, on the terrace, a few hundred people count them too, a second late, like an echo.
+* Turn round and face the camera on the hut roof, and blow it a kiss. [kissed_camera]
+    ~ liv
+    < they're screaming. the terrace is screaming
+    < marguerite just took her sunglasses off
+* Ask Liv for the jacket back, just for one minute. -> jacket_back
+-> gate
+
+:: jacket_back
+Liv looks at you, and for the first time all day she doesn't look as if she is enjoying herself.
+liv: I'll give it to you if you want it. I mean it. No dinner, no forfeit. It's your body and it's minus eight.
+liv: But I really, really wanted to see you do this. Today of all days.
+It is a strange thing to say. She looks away down the valley, at the village, as if she is trying to remember it.
+? She holds the jacket out to you, folded.
+* Take it and put it on. "Tell me why today." -> told_why
+* Push it back into her arms. "Then watch me." [pushed_back] -> gate
+* Take it, put it on, and then take it off again at the gate. [teased] -> gate
+
+:: told_why
+You zip yourself back into the jacket. The warmth is so good that it hurts. Liv sits down on the bench outside the hut with her hands between her knees.
+liv: I sold the school. The sale went through on Monday. I'm leaving tomorrow morning on the first bus.
+liv: Ten years on this mountain. I wanted the last day to be one that everybody remembers. I wanted it to be you, because you're the bravest person I know and you never let anybody see you.
+liv: That's all. Keep the jacket. You can go down on the gondola. Nobody minds.
+? The officials are calling your name. The gate is open.
+* Unzip the jacket, give it back to her, and go to the gate. [for_liv] -> gate
+* Keep the jacket on and take the gondola down with her, so she isn't alone. -> gondola_down
+* "Come down with me. Both of us. In whatever you've got on under that." [liv_joins] -> gate
+
+:: gate
+The official at the gate holds up three fingers, then two, then one.
+{if liv_joins}
+Beside you, Liv has unzipped her instructor's suit to the waist and tied the arms round her middle. Under it she is wearing a thermal vest with a cartoon reindeer on it. It is the most undignified thing you have ever seen and you love her for it.
+liv: I'm not wearing a swimsuit. I didn't bring one. This is what you get.
+{elif for_liv}
+Liv has your jacket over her shoulder and her phone up to film you, and her eyes are red, and that isn't the wind.
+{/if}
+The gate swings open. The slope drops away in front of you, steep and white and glittering, all the way to the trees. At the bottom of the valley, small as a stamp, you can see the terrace, black with people.
+? The beep goes.
+* Go straight down, tucked low, as fast as the mountain will let you. [fast]
+    You go off the start like a cork. The wind goes from cold to something else entirely, a thousand needles on every inch of you that the swimsuit doesn't cover, which is most inches. You scream. It sounds like joy. It mostly is.
+* Go down in big slow turns, with style, letting everybody have a good look. [style]
+    You take the first turn wide and slow, poles out, hips swinging, and on the second turn you hear the start hut cheer behind you. You make every turn a performance. You have a whole mountain to do it on.
+* Push off backwards for the first ten metres, waving at the start hut. [backwards]
+    You have not skied backwards since you were small. You do it anyway, waving with both poles, and the start hut screams when you nearly fall, and screams louder when you don't.
+-> halfway
+
+:: halfway
+The halfway hut is a little wooden restaurant on a shelf of the mountain where everybody stops for hot wine. Today it is full of people on the balcony watching the costumes go past, and every one of them has a cup in hand.
+You come round the corner and they see you.
+The balcony erupts. People bang their cups on the rail. A man in a chef's apron runs out with a steaming mug and holds it out at arm's length as you come past, like a runner handing over a baton.
+And the banana is there.
+Sol is sitting on the terrace rail with his board under his arm, in his banana suit, eating chips. He went off after you and somehow got here first, and he looks very warm.
+sol: Stop! Have a hot wine! Stop for a minute, you're blue!
+? The man with the mug is running alongside you. The hut door is open, and inside there is a fire.
+* Grab the mug as you pass, drink it on the move, and throw the cup to Sol. [grabbed_mug]
+    The wine is hot and sweet and goes down like fire. You throw the empty mug at the banana, and it bounces off his stalk, and the balcony goes wild.
+* Stop at the rail, just for a second, and pull the zip of Sol's banana down to see what's under it. [unzipped_sol]
+    Under the banana is a thermal suit. Under the thermal suit, when you pull the neck down, is another thermal suit.
+    The balcony sees it. The balcony boos him. The balcony boos the banana so loudly that he pulls his hood over his face.
+    sol: It's within the rules!
+    You are already gone again before you can be told you've stopped.
+* Don't even look at them. Ski past as if they aren't there. [ignored_hut]
+    You go past the halfway hut with your chin up and your eyes on the trees. A hundred people with cups of hot wine watch you not look at them, which is somehow much better than looking.
+* Stop. Go inside. Sit by the fire. -> hut_inside
+-> moguls
+
+:: hut_inside
+You stop.
+The noise on the balcony drops like a dropped tray. You click out of your skis and walk into the hut in your swimsuit and boots, and the people by the fire make room for you without a word.
+It is so warm in there that you want to cry. The man in the apron puts a blanket round you. Sol comes in after you, peeling the banana down to the waist.
+sol: You were doing fine. You were doing really fine. I'll call it a draw.
+? Through the window, the slope goes on down to the trees without you.
+* Get up, give the blanket back, and go out to finish it anyway. [back_out] -> moguls
+* Stay by the fire, and take the gondola from the hut down to the village. -> gondola_down
+* Make Sol pay his bet by doing the rest of the slope in the banana and nothing under it. [sol_paid] -> moguls
+
+:: moguls
+Below the halfway hut the run turns into moguls, a field of hard round bumps all the way to the trees, which the closing descent always goes through because it is the funniest thing to watch.
+{if sol_paid}
+Sol goes down them first. He has taken off both thermal suits in the hut and has nothing on under the banana but his boots and a look of enormous regret. The banana rides up at every bump. The halfway hut watches every one.
+{/if}
+You hit the first bump, then the second, then the third, and on the fourth you leave the ground.
+You come down on your side and slide, and spin, and slide, and the swimsuit, which was never designed for this, rides up in a way that no swimsuit should, and you lie there on your back in the snow with your skis in the air.
+Behind you, at the halfway hut, a hundred people stand up.
+? You can feel every single eye on the mountain. The snow is very cold.
+* Lie there with your arms spread and make a snow angel in your swimsuit. [angel]
+    You sweep your arms and legs through the snow, slowly, while the cold bites, and you can hear the halfway hut laughing and cheering from up the slope. When you get up, the angel is perfect.
+* Jump up, fix the swimsuit in front of everybody, take a bow and carry on. [bowed]
+    You stand up. You put everything back where it should be with great dignity and absolutely no hurry. Then you bow to the halfway hut. It gives you a standing ovation that you can still hear when you reach the trees.
+* Stay down and cover your face with both gloves. [hid_face]
+    You lie there with your face in your gloves until the slope goes quiet. Then somebody skis down to you. It is the knight, in his armour, with his towel cloak, and he kneels and lays it over you like a rescue.
+    From inside the cardboard helmet, a voice says: Courage, my lady.
+    You laugh so much that you have to get up.
+-> terrace_pass

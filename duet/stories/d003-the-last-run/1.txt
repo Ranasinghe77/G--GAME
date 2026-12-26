@@ -1,0 +1,84 @@
+== 1 | The Top Station | mountain-top
+
+:: summit
+The top station of the Kessling lift sits on a ridge of rock and ice three thousand metres up, and today it is full of people dressed as things they are not.
+There is a man in a full suit of armour made from cardboard. There are four women dressed as a single caterpillar. There is a grandfather in a tutu and a whole ski club in bear costumes. On the last afternoon of every season, Liv told you on the phone, everybody who skis the closing descent does it in fancy dress, and the whole village watches from the sun terrace at the bottom of the last slope.
+You did not pack fancy dress. You packed a swimsuit, for the hotel pool.
+Liv did not forget. Liv never forgets anything.
+liv: Rules. Swimsuit, boots, gloves, the hat. Nothing else. Top to bottom without stopping, and right past the terrace, close enough that they can read the label.
+liv: If you stop, if you put anything else on, or if you take the gondola down, you're buying dinner for the whole ski school. All twenty-two of them. They eat like wolves.
+She holds out her hand for your jacket. The swimsuit underneath it is red, cut high at the hip and low at the back, and you bought it in a sale because it was too daring for anybody else.
+? The wind finds every gap in your clothes at once.
+* Unzip the jacket in one go and hand it over with a flourish. [bold]
+    The cold hits you like a slap. You don't flinch. The caterpillar turns round to look, all four of her, and one of the bears drops his poles.
+* Unzip it a few centimetres at a time, making Liv wait. [slow]
+    Liv starts counting. You make her count to thirty. By the time the zip is down, a little crowd of costumes has gathered to watch, and the man in armour is holding his helmet against his chest like a hat at a funeral.
+* "It's minus eight. Can I keep the jacket until the start line?" [kept_jacket]
+    liv: Until the start line. Then it's mine.
+    You keep it zipped to the chin and stamp your boots, and three people ask what you're dressed as. You tell them it's a surprise.
+-> banana
+
+:: banana
+A banana on a snowboard slides up and stops in a spray of snow beside you.
+It is a very good banana, bright yellow, with a brown stalk on top of the hood. Inside it is a young man with sunburnt cheeks and a smile that has won a lot of arguments.
+sol: Sol. Two-time Closing Day champion. You're the one Liv's been telling everybody about.
+sol: She says you're going to do the descent in a swimsuit. I've got fifty on you stopping before the halfway hut.
+He says it loudly enough for everybody near the station to hear. The caterpillar starts taking bets.
+? He waits for you to say something. So does the caterpillar.
+* "Make it a hundred. And if I win, you do it in the banana and nothing under it." [bet_big]
+    The whole top station goes oooh. Sol's smile wobbles for half a second.
+    sol: Fine. A hundred. You won't make it to the hut.
+* "Fifty says you can't keep up with me." [bet_race]
+    sol: In a swimsuit? I'll be at the bar before you've reached the trees.
+    liv: He means yes. Banana means yes.
+* Ignore him and ask the caterpillar what the odds are. [asked_odds]
+    The front end of the caterpillar consults the back end.
+    The odds are four to one against you. The back end of the caterpillar puts ten on you anyway, because she likes your hat.
+-> chairlift
+
+:: chairlift
+You don't start from the top station. The closing descent starts from the Eagle chair, an old two-seater that climbs the last rocky shoulder of the mountain to a start hut where the race officials are waiting.
+The man who runs the Eagle chair is leaning in the door of his little hut with a mug of coffee. He has a beard full of frost and a switch on the wall beside him the size of a dinner plate.
+tomas: Tomas. I run the Eagle. Best view on the mountain, if it stops at the right place.
+{if kept_jacket}
+liv: Jacket.
+You give her the jacket. Tomas raises his mug to you without a word, and the queue for the chair goes quiet behind you.
+{/if}
+Liv sits down on the chair next to you and the bar comes down over your knees. The seat is plastic and it is very, very cold, and it was not made with swimsuits in mind.
+Ten metres out, the chair stops.
+It stops right over the queue, where the whole line of costumes can look up at you. It stops right in front of the top station terrace, where people with binoculars are drinking hot chocolate. It swings.
+liv: He does this. He thinks it's funny.
+? The chair rocks gently in the wind, and fifty people are looking up.
+* Wave at the queue below like a queen on a balcony. [waved_queue]
+    The queue waves back. The bears wave their paws. Somebody with binoculars on the terrace gives you a round of applause, and it travels.
+* Cross your legs, lean back and pretend you're sunbathing. [sunbathed]
+    You put your arms behind your head on the cold chair and tip your face to the sun. It is minus eight. You don't shiver. Well, you shiver a little.
+    The queue cheers so loudly that Tomas starts the chair again in self-defence.
+* Shout down to Tomas that if he doesn't start it again, you're getting off and walking. [shouted]
+    tomas: You'll freeze.
+    You put one hand on the bar as if you are going to lift it. The whole queue gasps. The chair starts.
+* Pull Liv's scarf off her neck and wrap it round yourself. [scarf]
+    liv: That's an extra layer. That's against the rules.
+    You keep it until the chair moves, and then you give it back with a very bad grace, and the queue boos you for giving in.
+The chair carries you up over the rocks. At the top, Tomas has phoned ahead. The officials at the start hut are already looking at you.
+-> start_hut
+
+:: start_hut
+The start hut is a wooden shed with a flag on it and a gate in front, and beside it a woman in a long white fur coat is sitting on a folding chair with a clipboard, as if she has been placed there by a film director.
+Liv goes stiff beside you.
+liv: Marguerite. She owns the hotel. She judges the costumes. She has never once smiled at anything I've done.
+The woman in white looks at you over the top of her sunglasses. She looks for a long time, from the fur hat down to the boots, and then she writes something on her clipboard.
+marguerite: Name?
+? She is waiting, pen above the clipboard.
+* Tell her your name and spell it, slowly, so that everybody hears. [gave_name]
+    marguerite: {name}. And what are you supposed to be?
+    You tell her you are supposed to be brave. She writes that down too.
+* "Put me down as the Red Swimsuit. I'd like to be famous for it." [stage_name]
+    marguerite: Famous people have names, darling. But very well. The Red Swimsuit.
+* "Why? Am I winning already?" [cheeky]
+    marguerite: Nobody wins at the top. Everybody looks good at the top.
+    She puts her sunglasses back on.
+    marguerite: Let's see what you look like at the bottom.
+She points with her pen at a board nailed to the hut. On it are names and years, painted by hand. The oldest one, at the top, says M. DUVAL, AND THE WATER WAS COLD.
+marguerite: You'll go fourth. After the knight, before the banana.
+-> waiting

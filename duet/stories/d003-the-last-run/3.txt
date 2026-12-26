@@ -1,0 +1,154 @@
+== 3 | The Terrace | sun-terrace
+
+:: terrace_pass
+The trees open, and there it is.
+The sun terrace of the Hotel Duval sits at the foot of the last slope like a theatre box, three tiers of wooden decking packed with people in sunglasses, with a band on the top tier and the big screen hanging over the bar. The closing descent comes down the last slope straight at it, and turns away at the last moment along a fence so close to the front tables that the skiers spray snow into people's drinks.
+Five hundred people are waiting. They have been watching you on the screen since the start hut.
+When you come out of the trees, they see you with their own eyes, and the noise comes up the slope to meet you like a wave.
+{if angel}
+On the screen above the bar, somebody is replaying your snow angel in slow motion.
+{elif bowed}
+On the screen above the bar, somebody is replaying your bow on a loop.
+{elif hid_face}
+On the screen above the bar, the knight is laying his cloak over you, again and again, to a sad violin.
+{/if}
+? The fence is coming up fast, and the front tables are right there.
+* Swoop along the fence as close as you dare and spray the whole front row. [sprayed]
+    You turn so close that you could touch the glasses. A wall of snow goes up off your skis and comes down over the front tables, over their hats, over their hot wine, and five hundred people scream with delight.
+* Slow right down along the fence and high-five the front row, one by one. [high_fives]
+    You go along the fence at walking pace, in a red swimsuit, holding out your glove, and the whole front row reaches out to slap it. A man in a fur hat kisses your glove instead. His wife hits him with her menu.
+* Hit the little jump by the bar and fly past the terrace in the air. [jumped]
+    You didn't know there was a jump. You find it at the last moment and go off it at full speed, and for one long second you are in the air in front of five hundred people with your arms out, in a swimsuit, in the sun.
+    You land. You don't know how. Nobody does.
+* Don't turn away at the fence. Ski straight on, past the finish, down the road into the village. -> village
+-> finish
+
+:: finish
+You cross the finish line in front of the bar and stop in a long hiss of snow, and you can't feel your feet, or your hands, or anything below your neck, and you don't care.
+People come over the fence to you. Somebody puts a blanket round your shoulders. Somebody else puts a cup of something hot in your hands. A man from the local paper takes your picture with an enormous camera.
+{if bet_big}
+sol: All right. All right! A hundred.
+The banana counts it out into your glove in front of everybody. He doesn't look you in the eye. The terrace counts along with him.
+{elif bet_race}
+Sol comes in behind you, nineteen seconds slower, and lies down in the snow beside you in his banana and stays there.
+{elif asked_odds}
+The back end of the caterpillar comes over the fence to give you half her winnings, and the front end makes her give you the other half.
+{/if}
+Marguerite is sitting at the judges' table on the top tier, beside the band, in her white fur coat. She came down in the gondola while you were in the trees. She is not writing anything. She is just looking at you.
+Then she stands up, and the whole terrace goes quiet, because Marguerite Duval does not stand up for anybody.
+marguerite: Twenty-five years. Twenty-five years I have waited for somebody else to do it properly.
+{if liv_joins}
+marguerite: And you brought an instructor in a reindeer vest. I've never seen anything so ridiculous. Ten points.
+{/if}
+? She is holding something up. It is a crown, an old tin crown painted gold, with a little ski on the top.
+* Climb up to the top tier and let her put the crown on you. -> crown_scene
+* Look round for Liv first. -> liv_finish
+* Shout up that you'll take the crown only if Marguerite skis the last slope with you, the way she did it twenty-five years ago. [dared_marguerite] -> crown_scene
+
+:: liv_finish
+Liv is at the fence with your jacket in her arms. She is not coming over. She is just standing there with her phone, filming, and crying, and laughing at herself for crying.
+{if told_why or for_liv}
+You know why. You know it's her last day.
+{else}
+You don't know why she's crying. Then she tells you, in four sentences, standing at the fence with the noise all round you: she has sold the school, she leaves on the first bus, she wanted today to be the day.
+{/if}
+liv: You did it. You actually did it. In front of everybody.
+liv: The ski school does a torchlight descent at six every closing day. Twenty-two of us, with flares, down the whole mountain in the dark. I'm leading it for the last time.
+liv: Come with us. At the front. You don't even have to change.
+? Behind you, on the top tier, Marguerite is still holding up the crown.
+* Go with Liv. The crown can wait. -> torch_scene
+* Take Liv by the hand and drag her up to the top tier with you. [took_liv] -> crown_scene
+* Wrap the blanket tight and tell her you'll meet her at the bottom. -> village
+
+:: crown_scene
+The top tier of the terrace is the hotel's private deck, with a wooden hot tub sunk into it, steaming in the cold like a cauldron. It is the most expensive seat on the mountain, and today the hot tub is empty, because by tradition only the Closing Day Queen gets in.
+marguerite: Crown first. Then the tub. Then the terrace sings to you, and you drink whatever they send up, and you do not get out until the sun is off the mountain.
+{if dared_marguerite}
+marguerite: And since you have dared me, darling, in front of my own guests, I shall not be outdone.
+She unbuttons the white fur coat and lets it fall onto the chair. Underneath she is wearing a black swimsuit that is twenty-five years old and still fits, and the terrace makes a sound you have never heard a crowd make.
+{/if}
+{if took_liv}
+Liv stands at the edge of the deck with your jacket, staring at the hot tub as if it has teeth.
+{/if}
+She puts the crown on your fur hat. It doesn't fit. It sits at an angle. The band plays a fanfare, badly, and five hundred people raise their glasses to you.
+? The tub is steaming. Five hundred people are waiting.
+* Drop the blanket and step in, slowly, one step at a time, with the whole terrace watching. [slow_tub]
+    You make it last. One foot. The other. You stand in the water to your knees with the crown on your head and the steam rising round you, and you let them look, and they do, all of them, and then you sink into it up to your chin and the terrace roars.
+* Jump in with a scream and soak the judges' table. [cannonball]
+    The splash goes over the judges' table, over Marguerite's clipboard, over the man from the local paper and his enormous camera. Marguerite laughs. Nobody on the mountain has ever heard Marguerite laugh.
+* Pull Liv in with you, jacket and all. [liv_in_tub]
+    Liv goes in head first in her instructor's suit with your jacket in her arms. She comes up spluttering and swearing and laughing, and the terrace cheers her louder than they have cheered anything all day.
+* Make Sol get in too, in the banana, as the price of his bet. [sol_in]
+    sol: It'll never dry!
+    It never dries. The banana goes in. It floats. The terrace sings a song about it that will be sung in the staff bar for years.
+The terrace sends up drinks all afternoon. You sit in the tub in a gold tin crown while the band plays your requests and the sun goes slowly off the peaks, and every time a skier comes down the last slope, they turn at the fence and salute you.
+marguerite: Next year you come back and do it again. In my hotel. As my guest.
+marguerite: And next year you bring something smaller.
+!end crown
+
+:: torch_scene
+At six o'clock the mountain goes dark, and twenty-two instructors from Liv's ski school stand at the top of the last slope with red flares in their hands.
+You stand at the front, beside Liv. You are wearing the red swimsuit and the fur hat and boots, and Liv's instructor jacket, open, because she made you put it on and you agreed to keep it open, which was the deal.
+liv: It's a straight line. Slow turns, all together. The village watches from the windows. It's the prettiest thing on the mountain.
+{if told_why}
+liv: Thank you for not taking the gondola.
+{/if}
+They light the flares. The world goes red. You can see the terrace below, full of people again, and the windows of the village, every one lit, and faces in them.
+? Liv holds out a flare to you. It hisses like a cat.
+* Take it, and ski down at the front of the line, holding it high. [led]
+    You lead twenty-two lights down the mountain, slowly, in a long snaking line, and at the bottom the whole terrace stands up. The flare lights you up in red from head to boots, open jacket, swimsuit, crown of snow on your hat, and the village sees it from every window.
+* Give the flare back to Liv and make her lead her own last run. [liv_led]
+    liv: That's not the plan.
+    You tell her it's her mountain. She looks at you for a long time and then she goes to the front, and you take the place beside her.
+* Take off the jacket and give it back, so that the village sees what you came here in. [jacket_off]
+    Twenty-two instructors cheer. Liv shakes her head and laughs and takes the jacket.
+    You go down the mountain at dusk in a red swimsuit, lit up by a flare, at the front of the line, and you have never been so cold or so proud.
+At the bottom, the ski school breaks into a ring round Liv. They give her a pair of old skis with every instructor's name written on them. She cries again. So do you.
+Later, at the bus stop at six in the morning, she gives you back the jacket for good.
+liv: You were the best thing that ever happened on this mountain. Don't tell them I said so.
+!end torch
+
+:: village
+You don't stop.
+You go past the finish line, past the bar, past the fence, out through the gap by the ski racks and onto the road into the village, which is covered in packed snow and slopes gently all the way down between the houses.
+The terrace sees you go. The noise behind you turns into a roar of disbelief.
+The village of Kessling is not at the terrace. The village is at home, in the bakery and the butcher's and the post office, and now it comes out of its doors to see why everybody up the hill is screaming.
+? People are stepping out of every shop. The road goes on down to the square.
+* Wave at every single person you pass. [waved_village]
+    You wave at the baker. You wave at a very old man with a dog, who raises his walking stick. You wave at a whole family of grown-ups having a late lunch in a window, who drop their forks.
+* Go faster, so that they see a red streak. [streak]
+    They see a red streak with a fur hat. The postman will tell that story for the rest of his life.
+* Slow down at the bakery and ask for a pastry without stopping. [pastry]
+    The baker runs out with a cinnamon bun on a paper napkin and hands it to you as you glide past at walking pace, in your swimsuit, and you eat it in three bites while half the street applauds.
+You come to a stop at last in the village square, in front of the fountain, which has frozen. You have skied from the top of the mountain to the bottom of the village in a red swimsuit, and you have not stopped once.
+Liv comes running down the road behind you with your jacket, and behind her, the terrace, five hundred of them, on foot, in costume, the caterpillar, the knight, the bears, a banana.
+liv: That's not the finish. Nobody's ever done that. That's not even a run.
+marguerite's voice comes from somewhere behind the crowd, ringing across the square: It is now.
+They paint your name on the board at the start hut the next week. Under it, smaller: AND SHE DIDN'T STOP.
+!end descent
+
+:: gondola_down
+The gondola cabins at the halfway station swing past slowly, one after another, each with a little bench and big windows on all four sides.
+{if kept_jacket or told_why}
+You get in wearing the jacket, zipped to the chin.
+{else}
+You get in wrapped in the blanket from the hut, with nothing else but the swimsuit.
+{/if}
+{if told_why}
+Liv gets in beside you without a word. She leans her head on your shoulder.
+{/if}
+The cabin floats down over the slope, and the slope is full of costumes skiing down below you, and every one of them looks up, and the big screen on the terrace, it turns out, has a camera at the bottom of the gondola line.
+? The cabin is all windows. The whole terrace is watching it come down.
+* Open the blanket at the last moment and wave at the terrace with both arms. [opened_blanket]
+    Five hundred people see a red swimsuit in a gondola window and cheer as if you had skied every metre.
+* Put your face against the glass and pull the silliest face you can. [silly_face]
+    The screen shows it, the size of a house. The terrace laughs so hard that the band stops.
+* Sit back and enjoy the view, and let them look if they want to. [enjoyed]
+    You lie back on the bench with your boots up on the opposite seat and your hat over your eyes, and let the mountain go slowly by.
+{if told_why}
+liv: Thank you. I don't think I wanted to watch you go down on your own anyway. I wanted to watch it with you.
+{/if}
+At the bottom, the ski school is waiting. All twenty-two of them. They want their dinner.
+It costs you a fortune. They sing to you all night, and somebody puts a tin crown on your head that you did not win, and when Marguerite comes in at midnight in her white fur, she takes it off you and puts it back on again, straight.
+marguerite: Next year. The whole way down.
+!end gondola
