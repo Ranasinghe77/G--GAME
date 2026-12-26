@@ -1,0 +1,53 @@
+== 1 | Twenty Minutes | hotel-lobby
+
+:: arrival
+The lobby is as hot as a bakery, and you are wearing a winter coat buttoned to the chin.
+
+~ petra
+< twenty minutes. coat stays shut. or you sing at the bar
+
+odin: May I take your coat, madam? Everybody is wondering why you keep it on.
+
+He does not say it quietly. Two sofas turn to look at you.
+
+? The whole lobby is waiting for your answer.
+* "I'm cold." [lied]
+    A drop of sweat runs down your temple. Somebody laughs.
+* "Ask me again and I'll tell them why." [bold]
+    He smiles, and this time he does lower his voice.
+* > this is cruel and I hate you
+    < nineteen minutes
+* Turn round and walk out. -> street
+-> fire
+
+:: fire
+The only free chair is next to the fire. A woman with a silver pen has already pulled it out for you.
+
+judge: Sit, {name}. We have a small bet of our own about that coat.
+
+{if lied}
+judge: You told him you were cold. So do sit close.
+{elif bold}
+judge: You were going to tell us why. We are all listening.
+{else}
+judge: You have been typing very angrily.
+{/if}
+
+* Sit down and close the last button. -> kept_scene
+* Stand on the chair and undo the coat slowly, one button at a time. -> open_scene
+* "Who turned up the heating?"
+    Nobody answers. The doorman studies the ceiling.
+    -> kept_scene
+
+:: kept_scene
+You last the twenty minutes with a scarlet face, and the whole room counts down the final ten seconds with you.
+< I can't believe it. he promised me you'd melt
+!end kept
+
+:: open_scene
+Under the coat is the gold dress Petra dared you never to wear. The lobby goes silent, and then it claps.
+!end open
+
+:: street
+Cold air. Behind the glass, a dozen faces are still turned to you. You wave, and you sing the bar song right there on the pavement.
+!end left
