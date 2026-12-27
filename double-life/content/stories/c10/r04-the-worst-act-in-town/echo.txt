@@ -1,0 +1,58 @@
+:: hook
+You're singing in the shower. You only ever do it when you're sure.
+It's an old song, you can't remember where you got it. It goes up in the middle, and you never quite get there.
+In the pipe behind the tiles somebody's laughing.
+You turn off the water. You stand there, dripping, bare, with foam in one ear. It's the old building, you think, one hears everybody. It's quiet. The tap drips.
+"*Again*," says the pipe. "The bit with the shore."
+There's something lying in the soap dish. It's small and round and red. It hadn't been there a minute ago.
+? It's a cherry tomato.
+* Sing it again. Louder. [thrill+9]
+    You don't get there this time, either. There's applause. It's coming from the *drain*.
+* Eat it. [reputation+7]
+    It's warm. It tastes of an evening that you haven't had yet.
+* "And who are YOU?" [leverage+7]
+    It's quiet for a long time. "Third floor," says the pipe, embarrassed. "I play the flute."
+
+:: echo_magda {if end=tomato or end=eighth or end=open or end=flawless}
+~ magda
+< I've eaten it. The one in the jar
+* > The one from 1983?! [thrill+8]
+    < It was time
+    < It tasted of nothing at all. I've been in bed for two days. I'm very happy
+* > Are you all right, Magda Klopp? [reputation+8]
+    < I'll have you killed. Who else knows?
+* > What's in the jar now? [leverage+7]
+    < One of yours. From the seventh night. I had to fight Fiete for it
+
+:: echo_roxy {if end=table or end=board or end=open or end=cargo}
+~ roxy
+< Say something. Anything. I've lost you a bit, you go too low
+* > Oh, darling, was I all right? [thrill+8]
+    < THERE you are
+    < Thanks. I'm on in two minutes
+* > Do Rosemarie instead [reputation+8]
+    < I tried that yesterday. In front of the mirror
+    < She waved
+* > Has your mother rung? [leverage+6]
+    < She's bought asbestos gloves. She says they're for the oven
+
+:: echo_jonte {if end=fourhands or end=tomato or end=cargo or end=flawless}
+~ jonte
+< There's a key on the piano that sticks since last night. It's the high one. I haven't repaired it
+* > Why not? [thrill+7]
+    < It sounds like you
+* > Is your shoelace done up? [reputation+8]
+    < One of them. It's still your bow. I step out of it carefully
+* > Play me something, down the phone [exposure+7]
+    < I've put it on the lid. Listen
+    < That was a wrong one. That one was for you
+
+:: echo_fiete {if end=board or end=fourhands or end=table or end=eighth}
+~ unknown
+< Fiete here from the Lantern. I've found another 14 euros behind the stove. Those are yours, seven hits, must have been in May
+* > Keep them for the soup, Fiete [reputation+7]
+    < I can't do that. They HIT you
+* > What do you do with the ones that miss? [thrill+6]
+    < Soup
+* > How's the new act? [leverage+7]
+    < Terrible. She's really terrible. I've put out a third bucket

@@ -1,0 +1,188 @@
+== 3 | The sixth night | no costume, no wig, no paint, and now no music | magda calm, jonte worried, roxy worried
+
+:: g1_film
+!show magda calm
+!sound click
+On the sixth night it's the music.
+You're standing in the middle of the Crooked Lantern in your bare skin, with bare hair and a bare face. There are a hundred and twenty people sitting there, and as many again are standing on the window sills outside.
+{if way=piano}
+{spongejonte or hearditright ? Jonte's sitting with his hands in his lap. He's looking at you as if he were playing something. | Jonte's lid is shut. He's laid both his hands on it.}
+{/if}
+{if way=star}
+{magdaturban or washedmagda ? Magda's at table one. She's come without a turban. | Magda's at table one, with her turban and her jar.}
+{/if}
+{if way=fire}
+{duetroxy or washedbyroxy ? Roxy's standing in the wings. Her lips are moving with yours. | Roxy's standing in the wings with a cold torch.}
+{/if}
+You sing it without anything. There's only your voice. It's so thin in there. You hear yourself slip off every single note, one after another, and there's no wrong one from the piano to go first and catch you. Your knees are trembling, everybody can see it. They aren't laughing. They're holding their breath as one does with a tightrope walker, and it's a good deal worse.
+"*...and nobody comes to the shore,*" you sing.
+And then the light goes out.
+!heart
+There's a rattling. There's a white square on the wall behind you, scratched and jumpy. It's an old film, with no sound. There's this stage. It's got the same crooked lantern on it. A young woman's hopping into the picture. She's wearing a silver tail.
+It's *your* tail. You know every mend in it.
+She trips over the third veil.
+She throws out her arms. She opens her mouth, wide, and one sees by the faces in the front row what sort of a note that must've been; and then there's something flying in from the side, it hits her right in the middle of the forehead. She stands there. She wipes her eyes. She laughs. And then she turns to one side, there's a profile. You've had that over your bed.
+*CROOKED LANTERN, 1983,* it says on the edge. *THE WORST ACT IN TOWN.*
+!clue jar
+It's so quiet that one hears the reel. You're standing naked in the beam of light, and that woman's flickering all over your bare skin.
+"Switch that off," says Magda Morgenstern from table one. It isn't loud. "Fiete. Switch that *off*."
+"No," says Fiete's voice from behind the projector. "Not any more."
+? She's got up. She looks at the picture on your bare stomach, and you know that look from the mirror.
+* Hold out your hand to her. "Come up. You know the number. Better than I do." [reputation+15, exposure+9, calledmagda] -> g2_play
+    "I haven't been up there for *forty* years," says Magda.
+    "Nor have I, it feels like," you say.
+    She takes the three steps. She puts her stick into the umbrella stand on the way. She's standing next to you in the flickering light, and you, bare and shaking, take her by her ringed fingers. "They'd booked me because I was so *bad*," says Magda Morgenstern to a hundred and twenty people. "I'd thought that I was funny. I heard it through a door. I'd forgotten my..." She stops.
+    "Comb," you say.
+    "Gloves," says Magda.
+* "So THAT'S why you laughed! You were laughing at YOURSELF! With MY skin!" [leverage+13, thrill+12, accusedmagda] -> g2_play
+    It rings. You're so angry that you forget that you've got nothing on, you're standing at the edge of the stage with your fists clenched, crimson, with a flickering mermaid on your belly.
+    "I've been ashamed in front of you for six NIGHTS!"
+    "Good," says Magda.
+    "I've got you hanging over my BED!"
+    "I *told* you to take me down," says Magda Morgenstern. Her chin's quivering. "I've had to look at you doing all my mistakes. One after the other! In my fish! Do you think that that was funny?" She's silent for a moment. "It was the funniest thing in my *life*," she says, and she sits down.
+* Do what she does. Look at the wall, copy her, movement by movement, forty years later. [thrill+14, exposure+12, copiedfilm] -> g2_play
+    You know it already. That's what makes your hair stand on end. She lifts her arm, you're lifting yours.
+    You're dancing next to a woman of light. She's got a tail, you've got nothing. She trips, you trip. You both throw out your arms. She was twenty-three. She's got exactly your fear in her fingers, you can see it from close up.
+    When the tomato comes, she's got to stop. So do you. You stand there, with your bare face, and wait for it.
+    There's nothing. The hall's quite dark. And then there's a soft, wet *smack*, from the right. It hits you on the forehead. It's running into your eyes. "Sorry," says the plumber. He's sobbing. "It belongs there."
+* Refuse to look at the wall. Go down to table one, and pick up the jar. "Is it THIS one?" [leverage+11, reputation+11] -> g2_play
+    You unscrew it. A smell comes out that's older than you are.
+    "It hit me at ten past eleven," says Magda Morgenstern. "On the fourth of March. I'd cried in the harbour till two. And then I'd gone back and looked for it, on my knees, under the chairs. I wanted to *have* it." She's got a voice like paper. "I took it with me to Paris. I took it to the king. I'd put it on the dressing table, and think: it can only get better."
+    You're squatting beside her chair, bare, with a forty-year-old tomato in your hand. A hundred and twenty people are craning their necks. "And did it?" you ask.
+    "It got *smoother*," says Magda.
+
+:: g2_play
+!show roxy worried
+!sound crowd
+{calledmagda ? You're still holding her fingers when the loudspeaker crackles. | {accusedmagda ? You're both still panting when the loudspeaker crackles. | {copiedfilm ? There's tomato dripping from your eyebrows when the loudspeaker crackles. | You're just screwing the lid back on when the loudspeaker crackles.}}}
+You know what's coming. You'd know that click anywhere.
+"*...is she gone?*" says a voice over the hall. There's laughter in it already.
+You see the dressing-room people jump. They're standing by the bar, all eight. Roxy drops her torch.
+"*Did you see that? With the FIN?*" That's the magician. "*She thinks that she's ALLURING!*" That's one of the Schulze sisters. And then there's your own voice, better than yours: "*Oh, darlings, was I all right? I think that the high note SAT tonight!*" There's a shriek of laughter. "*Somebody ought to tell her.*" "*God forbid! We'd have to pay for a proper act!*" "*But she's nice.*" "*That's just it. She's so terribly NICE. It'd be like telling a DOG.*"
+!heart
+It goes on for four minutes. You've listened to it so often that you know where they breathe.
+You're standing in the spotlight, bare, without a tail, without a wig, without a mouth, without a tune. The whole house has turned round to the eight by the bar. Nobody's ever looked at you like *that*. It's pity. You'd rather have three crates of tomatoes.
+~ unknown
+< I'm sorry about that. It had to come out some time, the truth, and it's always better if one's got nothing on when it does. It was going to be tomorrow. But she's switched the film on me
+So the blackmail's over, the secret's out, you'll never have to pay for that silence again, and it feels like falling. "She's". You look at the phone in your glove. No, you haven't got gloves on any more. You're holding it in your bare hand.
+Eight people are looking at the floor. "Lola," begins the magician. He's got a dove on his shoulder, it's looking at the floor as well.
+? It's your stage. You've still got a verse left.
+* Do it. The whole recording, live, every voice, right in front of them. "Is she gone? Did you SEE that?" [thrill+17, exposure+13, playedall] -> g3_bucket
+    You've got no costume that you could put on for it. You've only got shoulders, hands, a face.
+    You do the magician. You do how he strokes the dove while he's being cruel. You do the elder Schulze, you do the younger one, who always laughs half a second too late. And then you do Roxy doing you; you've got to think about that for a moment, it's like walking up a staircase backwards.
+    There's one snort. It's from the bar. It's the elder Schulze, she's got her hand over her mouth, horrified. "That's *me*," she squeaks. And then there's no holding them. They're howling, they're hanging on each other's necks. You're running to and fro, stark naked, streaming with sweat, being eight people. It's good. You notice it halfway through. You're so startled that you nearly trip. You do the dog, last of all. You do it quite simply. You look up at them with your head on one side.
+    Nobody's laughing. The dove coos.
+* Go to the bar. Stand in front of them. "Say it again. I'm not gone." [reputation+14, exposure+11, notgone] -> g3_bucket
+    It's twelve steps. Everybody moves their chairs for you.
+    You're standing in front of them, bare, with your arms hanging down. You can smell their schnapps. The bulbs over the bar show each goose pimple. "I'm here," you say. "I'm *still* here. I've always still been there."
+    The magician's the first to try. "You think that you're..." he says. He's looking at your collarbone. "I can't," says the magician. He's got tears in his beard.
+    The younger Schulze takes a step forward. She's shaking. "The high note," she says bravely, "has *never* sat." You nod. You're blushing down to the soles of your feet. "Go on," you say. "The third veil," says her sister. "It'd be enough if you'd look at it." They go through the entire number with you, detail by detail, in front of a full house. It takes twenty minutes. It's the first time that anyone's taken you *seriously*.
+* "And I've got a recording of YOU. Of EVERY night." Hold up your phone. [leverage+16, thrill+11, recordedthem] -> g3_bucket
+    You haven't got one. There are plum cake recipes on it, and a crane timetable.
+    You hold it up all the same, high over your bare shoulders, with your thumb on the button. "Friday," you say. "What you said about his *toupee*. Saturday. About Fiete's soup. What Roxy had to say about the Schulzes. And what the Schulzes said about each other."
+    It's a wonderful sight. It spreads from left to right. They've never been so naked, and they've got everything on. You count to ten. You enjoy it, you're trembling with enjoyment and shame.
+    Then you turn the display round. It's a picture of plum cake.
+    There's a silence. "You *monster*," says Roxy. It sounds as though she'd fallen in love with somebody.
+* Refuse to let them be stared at like that. Turn the spotlight back to yourself. "Leave them alone! They were RIGHT!" [reputation+16, exposure+9] -> g3_bucket
+    You've got hold of the lamp. It's hot, you burn your fingers. You wrench it round, so that it's in your own face.
+    "Look HERE!" you shout. You're blinded, you're bare to the bone, you see nothing but white. "I'm the act! They'd booked me so that somebody's worse than they are! That's a JOB! I've done that for you as well, every one of you, haven't I? You'd gone home and thought: *well, at least I'm not Lola!*"
+    There isn't a sound. You're talking into the light, you've got your arms spread out and tears on your bare face.
+    "And?" you ask. "Was it *nice*, that walk home?"
+    Someone at the back clears his throat. It's the plumber. "It was," he says very quietly. "It was the nicest bit of the week."
+
+== 4 | The seventh night | the name | magda worried, jonte soft, roxy calm
+
+:: g3_bucket
+!show magda worried
+!sound door
+There's a poster hanging on every lamp post between the harbour and the town hall the next morning. It's printed in violet.
+*TONIGHT, FOR THE LAST TIME: THE WORST ACT IN TOWN. THE FULL NAME. NOTHING ELSE.*
+By eight in the evening they've taken the doors off. There are people sitting on the bar, on the piano, on the stove. And in the first row there are fourteen gentlemen in navy blue. That's your supervisory board. They've each got a ticket with violet handwriting. They think it's going to be a harbour concert. So that's the last threat: the name, the proof, the truth, all of it paid out at once.
+!heart
+{playedall ? You've got no voice left. You did eight people yesterday. | {notgone ? You looked at the third veil today, for the first time. It's got a *loop*. You could've known that. | {recordedthem ? The whole dressing room's been terribly polite to you all day. | The plumber's brought you flowers. They're in the bucket with the tomatoes.}}}
+You're standing in the passage, bare. You haven't got anything left to take off. There's only a ticket in the mirror. You turn it over.
+It's the last message from your blackmailer. *You've been very brave,* it says there in violet ink. *Somebody did that for me once. One can't do it alone, one always stops at the gloves.*
+!clue handwriting
+You read it twice. *Gloves.*
+You turn round. There's a scent of violets. She's leaning on her stick beside the fire extinguisher. She isn't laughing.
+"You," you say.
+"It was a clown called Bertram," says Magda Morgenstern. "In eighty-three. He'd slipped notes under my door for seven nights. He'd got a recording as well, on a *reel*. I'd have liked to kill him. On the eighth morning I'd got a contract for Paris." She looks at her stick. "I came here on the first of September in order to have a herring. And there you were. In my fish."
+"I TRUSTED you. You BLACKMAILED me," you say. Your voice cracks. "I was on the *Elbe*! I've had my face washed in front of *half of Germany*!"
+"Yes," says Magda. "With threats. With recordings. I kept your secret, though, I never told your name to anyone. I'm a vulgar person."
+There's a clanking. It's Fiete, he's got a bucket in each hand. He puts one down in front of your bare feet, and it's so heavy that the floorboards groan.
+"I've kept that secret for a year," says Fiete. "That's the second one. It's your tomatoes." He's scarlet up to his bald patch. "Every one that's ever hit you. Two euros each. I couldn't have... I'd thought, if she stops one day, then she ought to have *had* something from it. It's thirty-one thousand." He sniffs.
+"That's the truth. I've never thought it was funny. I always counted along."
+!clue bucket
+? You've got two buckets in front of you, a poet of a blackmailer, no clothes and three hundred people who are stamping. You could laugh, or you could throw something.
+* Throw something. Take a tomato. Magda Morgenstern, silver turban, right in the middle. [thrill+15, leverage+12, hitmagda] -> g4_name
+    You've been hit for a year. You've never had one in your own hand. It's cool, it's heavy, it fits so well.
+    It gets her on the forehead.
+    It's running down over her nose, over the powder. She stands there. Nobody breathes. And then there's a smile coming up under it, a completely unretouched one, there's a tooth missing on the left.
+    "At *last*," says Magda Morgenstern. She puts out her tongue and tastes it. "Forty years. I'd thought that there was nobody left in this town who could aim." You're standing in front of her, bare, with red hands, you're shaking with fury, and you're laughing, damn it.
+* Kneel down by the bucket. Put your hands in. Count. You've got to feel that for a moment. [reputation+14, exposure+7, countedbucket] -> g4_name
+    It's all in small coins. They're sticky. They're cold on your bare thighs when they roll off you.
+    Fifteen thousand five hundred times. You let it run through your fingers. You remember some of them, there was a big one in May. There's one with a bit of dried skin on it still.
+    "You'd stood in the kitchen," you say to Fiete, "each time. I'd thought you were embarrassed for me."
+    "I was picking up the *ones that missed*," says Fiete. "Those I paid for myself."
+    You sit there on the floor of a corridor, naked, up to your wrists in coppers. You own two hundred ships. You've never earned anything before.
+* "You could have simply TOLD me, Magda. You could have come backstage and said: that was me, too." [reputation+13, leverage+10, couldhavetold] -> g4_name
+    She opens her mouth. For the first time she hasn't got a line.
+    "I'd wanted to," says Magda. "The first evening. I was already standing outside the door. I'd got my hand on the handle." She's looking at it, that hand, with its rings and brown spots. "And then I heard them, in there. And I saw you, on the other side of the passage. In the dark. With your fist in your mouth." It's the first time that you've seen her blush. It starts at the wattles. "I went *away*," says Magda Morgenstern. "I'd gone to the harbour and cried. And then I bought some violet ink. I'm a coward, darling. I can only do it with a costume on."
+* Refuse to be grateful. Refuse to be angry. You've got three hundred people out there. "Later. First I've got to WORK." [thrill+13, reputation+11] -> g4_name
+    You see something go across her face. It's respect. It isn't a pretty sight, it's got a bit of envy in it.
+    "How does one do it?" you ask over your shoulder. "Without anything?"
+    "I don't know," says Magda. "I'd stopped at six." She swallows. "I'd kept the *name*. I'm called Magda Klopp. I've never told anybody. Bertram got a black eye for asking."
+    Fiete lets go of the bucket.
+    You're standing at the curtain. You've got gooseflesh from your ankles to your ears. "Klopp?" you say. "From *Pinneberg*," says Magda Morgenstern with a stony face.
+
+:: g4_name
+!show jonte soft
+!sound applause
+So it's the seventh night.
+You go out. There's one bulb. Three hundred people see a naked woman with flat hair and no eyelashes. In the first row fourteen gentlemen in navy blue are beginning to recognise something. One can watch it: the forehead, the nose, *it can't be*. One of them drops his glasses. Another one's already got out his phone; he puts it away again as if it'd bitten him.
+{hitmagda ? You've got tomato up to your elbows. | {countedbucket ? There are two coppers still sticking to your bare thigh. | {couldhavetold ? Magda's standing in the passage. She's holding the handle of the door. She's holding it open. | *Klopp,* you think. It helps. It's really a great help.}}}
+"Good evening," you say. It trembles. Everything on you's trembling, and there's nowhere where one could hide that. "This is the last night. There's nothing left to take off. Only the name."
+!heart
+It's so quiet that you hear the bulb. You think of the glass tower on the harbour. There's a brass plate on it. They polish it every morning. You've got a voice for in there, a walk, a face, they fit so well; and nobody in that building's ever thrown anything at you.
+You draw breath.
+"I'm {name}," you say.
+It isn't a big sound. It drops into the hall like a coin into a bucket. You're standing there, blushing, bare, you're holding on to nothing at all, and you see it travel from row to row. *The {name}? With the ships?* The gentleman who's the chairman of the board has got up. He doesn't know what to do now that he's up. He buttons his jacket.
+? They're all looking at you. It's got nothing to do with your skin. You've got one song. What'll you do with it?
+* Sing it. As yourself. As badly as you like, as well as you can. "Fiete! How much are the tomatoes today?" [reputation+15, thrill+10] -> z_tomato
+    "For the lady with the ships?" shouts Fiete. "TWO euros! Like ALWAYS!"
+* "Fourteen gentlemen in the front row. You've laughed at my jokes for four years. Now I'd like to hear YOU sing." [leverage+17, thrill+10] -> z_board
+    The chairman sits down again very quickly.
+* There's somebody whom you've got to look at first. Before the song. [thrill+8] -> g5_wings
+    You turn your bare back to three hundred people.
+* Refuse to sing. You've said it. That was the number. Go. Straight through the middle, out of the front door. [exposure+8] -> g6_quay
+    They stand up. They make room for you. It's a very quiet lane.
+
+:: g5_wings
+!show jonte soft, roxy soft
+They're standing next to each other in the wings, the one with the pencil, the other with the anchor. They've both got your song on their lips.
+!heart
+You can feel the light on your bare shoulders. You've said your own name, and you're still here. It makes one so horribly greedy.
+? Behind you three hundred people are waiting. They can wait. You've waited for a *year*.
+* "Jonte. Play it right. From the first note to the last. And I won't sing." [thrill+13, reputation+7] -> z_fourhands
+    "And what will you do?" asks Jonte. "I'll turn the pages," you say. There aren't any.
+* "Roxy. Do me. Out there. I'd like to sit down for once and WATCH." [reputation+13] -> z_table
+    She shakes her head. She goes on shaking it while she's coming towards you.
+* Refuse to choose. "All three of us. No idea what. Come ON!" [thrill+11, exposure+8] -> z_open
+    You take one by the sleeve, the other by the anchor.
+
+:: g6_quay
+!show magda calm
+!sound rain
+Outside it's drizzling. There's a black car standing on the quay with its engine running. A gentleman's holding an umbrella over you, he's got a card. He's from the big theatre, the one with the musicals. "Miss {name}," he says. "Seven nights! The papers! We'll make a *star* of you. We've got a voice coach. We've got four choreographers. In a year nobody'll laugh any more."
+On the other side of the basin a ship's being loaded. It's one of yours. The gangway's still down. Somebody's whistling up there.
+And in the puddle in front of you there's something lying, it's silver. You must've lost it. But you'd got nothing left on that you could've lost.
+!heart
+? You're standing there in the rain, barefoot and bare, with your own name. It fits like a new shoe.
+* "NOBODY will laugh any more?" [reputation+6, leverage+5] -> z_flawless
+    "I give you my *word*," says the gentleman from the big theatre.
+* The gangway. You've signed for that ship. It'd be about time that you looked at the biscuits. [leverage+9, thrill+10] -> z_cargo
+    It's steep and wet. Someone up there holds out a hand to you without asking.
+* Refuse the lot, turn on your heel, go back in, and jump up on the stage. "Who's NEXT?" [thrill+13, exposure+11] -> z_open
+    There's a long silence. Then a chair scrapes.
+* Bend down. Pick up what's lying in the puddle. [thrill+12] -> z_eighth
+    It's thin. It's still warm. It's got the shape of a shoulder.
