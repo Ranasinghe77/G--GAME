@@ -1,0 +1,61 @@
+== 3 | The Tower | old-town-bell-tower
+
+:: the_bell_tower
+{if danced_terrace}
+You jump down onto the party terrace and dance across it with a dozen strangers in summer clothes, and they lift you over the parapet onto the next roof, and the street below can't believe its eyes.
+{elif through_party}
+You run straight through the rooftop party, between the dancers, past the table of wine, and over the parapet, and the party cheers you off the end.
+{/if}
+The bell tower. In the middle of the town. Tall. Stone. Old. With a balcony at the top. And bells. Huge. Bronze. And a door. On the roof next to it. Open. With stairs going up inside.
+And at the door, an old man. Eighty-six. Thin. In a black jacket. With a white scarf. And big hands. Ottavio.
+ottavio: Sixty years I've rung these. The great bell only once. Forty years ago. The last time a runner came over the roofs.
+ottavio: She's at the top. The great bell. If you ring her, the whole town hears. Or. There's a ladder down. From this roof. To the steps. You could still go down.
+And from up here you can see the whole run. The gate at the top of the hill. The bakery roof. The row of tiles. The market street like a river of lanterns. The fountain. The steps. And the bridge at the bottom, packed, waiting.
+And the bells above you hum. In the wind. Faintly. And the town below is silent. Twenty thousand people. All looking up. At the scarlet runner at the foot of the bell tower.
+? You've reached the roof at the foot of the old stone bell tower in the middle of the town, its eighty-six-year-old bell-ringer stands at the open door to the stairs and says he has rung the great bell only once, forty years ago, and twenty thousand people below have gone silent looking up at you.
+* Climb the tower stairs and ring the great bell. [rang_bell] -> bell_end
+    You step past Ottavio through the open door and start up the stairs at a run.
+* Climb down the ladder from the roof to the steps and take the low road. [dropped_three] -> the_river_quay
+    Ottavio nods, as if he'd half expected it, and holds the top of the ladder for you.
+* Take Ottavio's arm and climb the tower together. [with_ottavio] -> bell_end
+    You hold out your arm, and the old man looks at it, and takes it.
+
+:: the_market_street
+{if went_low}
+You turn your back on the bakery roof and run down into the street, and the marshal in yellow at the top of it stands aside and waves you through.
+{/if}
+The market street. Narrow. Steep. Cobbled. Going down the hill. And packed. Stalls on both sides. Lanterns strung overhead. Fruit. Cheese. Wine. Flowers. And people. Shoulder to shoulder. Thousands. And a band at the bottom. Drums. Trumpets.
+And you come running down into it. In scarlet. And they see you. And part. A path. Opening in the crowd. Just for you. Down the middle of the street. And closing behind you.
+And hands. Reaching out. Holding things. A peach. A flower. A glass of wine. For the runner.
+And a woman in an apron leans out of a window above the street and throws a handful of rose petals down on you as you pass, and they stick to your scarlet sleeves.
+And the noise. Like nothing. Twenty thousand people. All shouting the same thing. Run.
+? You're running down the narrow, steep, cobbled, lantern-strung market street in scarlet while the packed crowd parts a path for you and closes behind, hands are reaching out with a peach, a flower and a glass of wine for the runner, and everyone is shouting run.
+* Take the flower and put it behind your ear without stopping. [took_flower]
+    You take the flower. A red one. And put it behind your ear. Without stopping. In scarlet. And the crowd roars.
+* Take the glass of wine, drink it in one, and hand back the empty glass. [drank_wine]
+    You take the glass of wine. And drink it. In one. Running. And hand back the empty glass. And the man who gave it shouts that he'll never wash it.
+* Leap onto an empty stall table and run along the tops of the stalls. [ran_stalls]
+    You leap onto an empty stall table. And run along the tops of the stalls. In scarlet. Over the fruit. Over the cheese. And the stallholders scream. And then cheer.
+-> the_fountain_square
+
+:: the_fountain_square
+{if dropped_one}
+You climb down the marshal's ladder into the alley, and the alley crowd catches you at the bottom and carries you out into the fountain square.
+{elif drank_wine}
+You come out of the market street at a run with the taste of the wine still in your mouth and the man who gave it to you still shouting behind you.
+{elif ran_stalls}
+You jump off the last stall into the fountain square, and the stallholders behind you are already telling each other they'll never sell so much fruit again.
+{elif took_flower}
+You come out of the market street at a run with the red flower behind your ear and the crowd pouring out after you.
+{/if}
+The fountain square. Wide. Open. With a fountain in the middle. Old. Stone. Huge. With horses and gods and water. Spraying. Lit gold. And the square full. People. Thousands. Dancing. In the spray.
+And the fountain's basin is wide. Shallow. Knee deep. And people in it. Paddling. Splashing. Midsummer.
+And you run into the square. In scarlet. And the crowd parts. And there's the fountain. And the way on is on the other side of it.
+? You've run into the wide fountain square where thousands are dancing in the gold-lit spray of the huge old stone fountain, people are paddling knee-deep in its basin, and the way on is on the other side.
+* Run straight through the fountain, splashing across the basin. [through_fountain]
+    You run straight through the fountain. Splashing. Across the basin. In scarlet. Through the spray. Soaked. And the square goes wild.
+* Climb up onto the fountain's stone horses and stand there in the spray. [on_horses]
+    You climb up onto the fountain's stone horses. And stand there. In the spray. In scarlet. Dripping. Shining. And the whole square looks up.
+* Run round the edge of the fountain, dragging your hand through the water. [round_fountain]
+    You run round the edge of the fountain. Dragging your hand through the water. In scarlet. And the spray catches you. And the dancers spin round you.
+-> the_steps

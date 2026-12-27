@@ -1,0 +1,102 @@
+== 4 | The River | old-town-river
+
+:: the_steps
+{if dropped_two}
+You climb down the drainpipe from the rooftop party to the fountain square, and the party leans over the parapet above and cheers you all the way down, and you run on to the steps.
+{elif round_fountain}
+The dancers who spun round you at the fountain dance along behind you all the way to the top of the steps.
+{elif through_fountain}
+You come out of the fountain soaked and dripping and run on with your shoes squelching on the cobbles towards the steps.
+{elif on_horses}
+You jump down from the stone horses into the basin and run on, dripping, with the whole square behind you.
+{/if}
+The steps. Long. Stone. Wide. Hundreds of them. Going down the last of the hill. To the river. With lanterns on every tenth step. And people sitting on them. All the way down. Like an amphitheatre. Watching.
+And you run down them. In scarlet. Two at a time. Three. And the people on the steps stand up. As you pass. A wave. Of people standing. Following you down.
+And the smell of the river comes up the steps to meet you. Warm. Green. Like summer itself. And the music from the quay. A fiddle. An accordion.
+And at the bottom, the river. Wide. Dark. Glittering. With the fireworks reflected in it.
+And halfway down, the steps divide. Round a little chapel. And meet again below.
+? You're running down hundreds of wide lantern-lit stone steps towards the glittering river with the people sitting on them standing up in a wave as you pass, and halfway down the steps divide round a little chapel and meet again below.
+* Run down the left side past the chapel and touch its door for luck. [touched_chapel]
+    You run down the left side. Past the chapel. And touch its door. For luck. Old. Wood. Warm. And an old woman on the step beside it crosses herself and laughs.
+* Run down the right side, three steps at a time. [three_steps]
+    You run down the right side. Three steps at a time. In scarlet. Flying. And the people on the steps gasp at every jump.
+* Stop on the chapel steps and turn to wave at the whole stairway above you. [waved_stairs]
+    You stop. On the chapel steps. And turn. And wave at the whole stairway above you. Hundreds of people. Standing. And they wave back. All of them.
+-> the_river_quay
+
+:: the_river_quay
+{if dropped_three}
+You climb down the long ladder from the roof beside the bell tower to the steps, and Ottavio watches you go from his door with his hand raised, and the steps carry you down to the quay.
+{elif three_steps}
+You land at the bottom of the steps from your last three-step jump and the whole stairway behind you cheers the landing.
+{elif waved_stairs}
+The whole stairway is still waving when you reach the bottom, and you blow them a kiss and turn to the river.
+{elif touched_chapel}
+The old woman by the chapel calls good luck after you as you reach the bottom of the steps.
+{/if}
+The river quay. At the bottom of the town. Stone. Wide. With boats tied up. And lanterns. And the river. Wide. Dark. Warm. Moving. And across it, the old stone bridge. Arches. Lit. And people on the bridge. Thousands. Waiting.
+And at the quay, a little ferry. Wooden. Painted blue. With a lantern on a pole. And a woman in it. Sixty-three. Strong. Brown. In a straw hat. With oars. Annunziata.
+annunziata: Forty years I've rowed this. The runner finishes at the water. The old way is my boat. Across. With the lantern. Or the new way. The bridge.
+And the bridge is packed. Waiting. And the ferry rocks. And the fireworks go up over the river.
+? At the stone river quay at the bottom of the town, the river is wide, dark and warm, thousands wait on the lit old stone bridge, and the strong ferrywoman in a straw hat sits in her little blue wooden ferry with its lantern on a pole and says the runner can finish the old way in her boat or the new way over the bridge.
+* Run out along the old stone bridge through the crowd. [to_bridge] -> the_old_bridge
+* Step into the ferry and finish the old way with Annunziata. [into_ferry] -> ferry_end
+    Annunziata holds the boat steady against the stones for you.
+* Run along the quay and leap straight into the ferry from the stones. [leapt_ferry] -> ferry_end
+
+:: the_old_bridge
+{if to_bridge}
+You wave to Annunziata in her blue boat and turn towards the bridge, and she shrugs and smiles and pushes off without you, rowing slowly alongside.
+{/if}
+The old bridge. Stone. Arches. Seven of them. Over the dark river. And packed. Both sides. With people. Lanterns. And a path down the middle. Clear. For you. And you run it. In scarlet. And they scream. And reach out. And the fireworks go up. Over the river. Gold. Red. Silver. And the light falls on you.
+And at the end of the bridge, the finish. A ribbon. Red. Held by two marshals. And beyond it, the far bank.
+And over the parapet, the river. Dark. Warm. Deep. A long way down. But not too far.
+And the crowd sees you look at the parapet. And goes quiet.
+? You're running in scarlet down the clear path in the middle of the packed seven-arched old stone bridge under the midsummer fireworks, the red finishing ribbon is at the far end, and the crowd has gone quiet because they've seen you look at the parapet and the dark warm river below.
+* Run through the red ribbon at the end of the bridge. [through_ribbon] -> ferry_end
+* Climb onto the parapet and jump into the warm river. [jumped_river] -> river_end
+    You put both hands on the warm stone of the parapet.
+* Run to the middle arch, climb the parapet, and dive in from the highest point. [dove_middle] -> river_end
+
+:: bell_end
+You ring the great bell from the top of the tower and twenty thousand people in the streets below cheer the scarlet runner.
+{if with_ottavio}
+Ottavio takes your arm, and you climb together, slowly, a hundred and twenty steps, and he stops every twenty to breathe, and laughs every time, and says he's never climbed them so slowly or so happily.
+{/if}
+The top of the tower. A little stone room. Open on four sides. With the town all round. Below. Every roof. Every street. Every lantern. And the river. And the bridge. And the fireworks. Level with you. Bursting.
+And in the middle of the room, the great bell. Bronze. Huge. Green with age. Taller than you. With a rope. Thick. Hanging down.
+And you take the rope. In scarlet. And pull. And nothing. And pull again. Harder. With everything. And it moves. Slowly. And swings. And then.
+Boom.
+And the whole town shakes. Every window. Every glass. Every heart. And twenty thousand people look up. At the tower. And see a scarlet figure in the bell room. Pulling the rope. And the bell swings again. Boom. And again.
+And they cheer. A sound that comes up from every street at once. Like the sea. And the fireworks go up all round the tower. And the bell rings. And rings.
+And Ottavio, beside you, with tears running down his face, puts his hands on the rope above yours. Sixty years. And the great bell twice.
+!end the_great_bell
+
+:: river_end
+You run off the end of the old bridge into the warm river and swim away downstream under the midsummer fireworks.
+You climb onto the parapet. In scarlet. And stand. Over the river. With the fireworks bursting. And the whole bridge silent. Holding its breath. And the whole river below. Dark. Warm. Waiting.
+{if dove_middle}
+You run to the middle arch, the highest point of the bridge, and climb the parapet there, and put your arms up over your head.
+{/if}
+And you jump.
+And the bridge screams. And you fall. Through the light. Red. Gold. And hit the water. And go under. Warm. Dark. Quiet. And come up. And the bridge is roaring.
+And you swim. Away. Downstream. In the warm river. In the dark. With the fireworks bursting over you. And their light on the water all round. And the bridge getting smaller behind you. And the cheering. And the town.
+And the current takes you. Gently. Round the bend. Past the last houses. Past the last lanterns. Until there's just the river. And the fireworks. Far off now. Reflected. And the stars.
+And you float on your back. In scarlet. In the warm water. And let it carry you. Out of the town. Into the midsummer night. And somewhere behind you, faint, the great bell starts ringing.
+!end the_river_swim
+
+:: ferry_end
+The old ferrywoman gives you the runner's lantern and her ferry across the river.
+{if through_ribbon}
+You run through the red ribbon at the end of the bridge and the marshals throw it round your shoulders, and then Annunziata is there below the steps of the far bank in her blue boat, waving you down, because the runner always crosses back the old way.
+{/if}
+{if leapt_ferry}
+You run along the quay and leap from the stones, and land in the little blue ferry in scarlet, and it rocks wildly, and Annunziata grabs your arm and laughs and says nobody has ever boarded her boat like that.
+{/if}
+You step into the little blue ferry. And Annunziata pushes off. And rows. Slowly. Out. Into the dark river. With the lantern on its pole. And the fireworks going up. And the whole town on the bridge and the quay. Watching the ferry cross. With the scarlet runner standing in it.
+And in the middle of the river, she stops rowing. And takes the lantern off the pole. Old. Brass. With a candle. And holds it out to you.
+annunziata: The runner's lantern. My mother carried it. And I carry it. Every midsummer. Forty years. I'm sixty-three. My shoulders are going.
+annunziata: Next year you row. And you carry it. And the runner who comes down the steps gets into your boat.
+And you take the lantern. And hold it up. In scarlet. In the middle of the river. And twenty thousand people on both banks cheer. And Annunziata hands you the oars. And you row the rest of the way yourself.
+And every midsummer after that, a woman in scarlet rows the blue ferry across the river with a brass lantern on its pole, and waits at the quay for the runner.
+!end the_ferry

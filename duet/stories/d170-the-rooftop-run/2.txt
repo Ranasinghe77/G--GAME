@@ -1,0 +1,34 @@
+== 2 | The High Road | old-town-rooftops
+
+:: the_bakery_roof
+{if looked_wall}
+You stand on top of the bakery wall and look out over the whole town, the roofs and the towers and the river at the bottom, and the square below sees you there in scarlet and goes wild.
+{/if}
+The bakery roof. Tiles. Old. Red. Warm from the day. Sloping. And you climb up it. On all fours. Then standing. In scarlet. On the ridge. And the square below gasps. And screams. And then cheers.
+And the smell of bread. Coming up through the tiles. From the ovens below. Still warm.
+And ahead, the roofs. One after another. Like stepping stones. Down the hill. Some close. Some with gaps. And the bell tower. Far. In the middle. Lit.
+And at the end of the bakery roof, a gap. Narrow. A metre. To the next roof. Over an alley. With people in it. Looking up.
+And a marshal at the edge of the roof. With a ladder. Down to the alley.
+? You've climbed up onto the warm old tiles of the bakery roof in scarlet and the square below is cheering, the roofs run on ahead like stepping stones towards the lit bell tower, there's a metre gap over a crowded alley to the next roof, and a marshal stands by a ladder down to the alley.
+* Jump the gap over the alley to the next roof. [jumped_gap] -> the_tiled_row
+    You back up the ridge, three steps, and run at the gap.
+* Climb down the marshal's ladder into the alley and take the low road. [dropped_one] -> the_fountain_square
+    The marshal holds the ladder steady and says no shame in it, and you start down.
+* Stand on the ridge and wave down at the square before you jump. [waved_ridge] -> the_tiled_row
+
+:: the_tiled_row
+{if jumped_gap}
+You jump the gap, and for a second you're over the alley in the air in scarlet, and the alley screams, and you land on the next roof on your feet and the alley cheers.
+{elif waved_ridge}
+You stand on the ridge of the bakery roof and wave, and the whole square waves back, and then you turn and jump the gap and the alley screams under you.
+{/if}
+The tiled row. Roofs. Joined. A long line of them. Running along the top of a street. Like a road in the sky. And you run along it. In scarlet. On the ridges. Balancing. Arms out. And the street below runs with you. People. Hundreds. Running along under you. Looking up. Shouting. Pointing.
+And a pigeon bursts up off a ridge in front of you, and you laugh out loud, and the street below laughs with you.
+And the chimneys. Old. Stone. Every few metres. And you swing round them. And the people below cheer every chimney.
+And at the end of the row, a terrace. On top of a house. With a party on it. People dancing. Drinking. And they see you coming along the roofs. And stop. And stare.
+And beside the terrace, a drainpipe. Down. To a square. With a fountain.
+? You're running along the ridges of a long joined row of tiled roofs in scarlet like a road in the sky with hundreds running in the street below cheering every chimney you swing round, and at the end there's a rooftop terrace party that has stopped to stare, with a drainpipe beside it down to the fountain square.
+* Jump down onto the party terrace and dance across it to the next roof. [danced_terrace] -> the_bell_tower
+* Climb down the drainpipe to the fountain square and take the low road. [dropped_two] -> the_steps
+    You wave goodbye to the rooftop party and swing your legs over the edge onto the drainpipe.
+* Run straight across the terrace without stopping, through the dancers. [through_party] -> the_bell_tower
