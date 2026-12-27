@@ -1,0 +1,49 @@
+== 3 | The Reservoir | cranberry-reservoir
+
+:: the_reservoir_road
+{if rode_front}
+The tractor wagon drops you at the top of the reservoir road, and the visitors on it stand up on the hay bales and applaud as it pulls away.
+{elif on_mudguard}
+The driver gives you one last honk of the horn as you jump down off the mudguard, and the whole wagon cheers.
+{elif crossed_sluice}
+You come down off the walkway onto the next dyke soaked with spray and steaming in the cold, and the harvesters on that side wrap a blanket round your shoulders for a moment, then let you go.
+{elif opened_sluice}
+Behind you the harvester winds the sluice shut again, laughing, and the roar dies away as you climb the reservoir road.
+{/if}
+The reservoir road. Up a little rise. Along the bank of the reservoir. Black. Still. Huge. Holding all the water for the bogs. And on one side, the reservoir. Dark. And on the other, the bogs. Red. Below. Glowing. Spread out. Like a map made of fire.
+And the road is lined. People. Hundreds. Who walked up to see the bogs from above. And they turn. And see you. On the bank. In red. Between the black water and the red.
+And the bank is high. Grassy. Steep. Going down to the black water. And a little wooden jetty. Sticking out into the reservoir.
+? You're walking along the reservoir road on the high bank between the huge still black water and the glowing red bogs spread out below like a map made of fire, hundreds lining the road have turned to see you, and a little wooden jetty sticks out into the black reservoir.
+* Walk out to the end of the jetty over the black water. [on_jetty]
+    You walk out. To the end of the jetty. Over the black water. In red. And stand. And the reservoir doesn't move. And the hundreds on the road go quiet. And then clap.
+* Walk the top of the bank in the floodlight so the bogs below can see you. [walked_bank]
+    You walk the top of the bank. In the floodlight. So the bogs below can see you. In red. On the skyline. And the harvesters in the bogs look up. And bang their booms on the water.
+* Stop and look down at the red bogs with everyone for a moment. [looked_bogs]
+    You stop. And look down at the red bogs. With everyone. For a moment. In red. And someone beside you says it looks like the world's on fire. And it does.
+-> the_sand_hill_yard
+
+:: the_sand_hill_yard
+{if on_jetty}
+You come back off the jetty with the cold of the black water still in your bones and the hundreds on the road walking with you to the sand hill.
+{elif walked_bank}
+The harvesters in the bogs are still banging their booms on the water when you come down off the bank into the sand hill yard.
+{/if}
+{if looked_bogs}
+The person who said the world was on fire walks the rest of the way to the sand hill beside you, telling you about every harvest night they have ever come to.
+{elif shared_blankets}
+You hand back the blankets at the top of the road, and the visitors on the wagon tell you to come back for them later.
+{elif stood_roof}
+The whole farm saw you on the pump house roof, and people keep pointing at you and telling each other as you walk up to the sand hill.
+{/if}
+The sand hill yard. At the top of the farm. Where the old sand pit is. With the whole farm below. Red. Glowing. And the coast beyond. Dark. And lights. Villages. Boats. And all round the yard, four places.
+The great bog. The biggest. Right below the yard. Where the crews are pushing all the berries together. Into one corner. Into a crimson raft. Thick. Waiting.
+The screening house. Old. Wooden. Grey. With its doors shut. And a light inside.
+The marsh path. Going off. Away from the bogs. Into the salt marsh. Dark. With the moon on it.
+And the bonfire. On the very top of the sand hill. Huge. Being lit. Now. With people round it.
+And Meredith, behind you, out of breath, catches you up.
+meredith: Pick one. Each one ends its own way.
+? You've reached the sand hill yard at the top of the farm above the glowing bogs and the dark coast, and round it are four places: the great bog where the crews are herding every berry into one crimson raft, the old grey wooden screening house with a light inside, the marsh path going off into the moonlit salt marsh, and the huge bonfire just being lit on top of the sand hill.
+* Go down to the great bog. [to_great_bog] -> the_great_bog
+* Go to the old screening house. [to_screening] -> the_screening_door
+* Go out along the marsh path. [to_marsh] -> the_marsh_edge
+* Go up to the bonfire. [to_bonfire] -> the_bonfire
