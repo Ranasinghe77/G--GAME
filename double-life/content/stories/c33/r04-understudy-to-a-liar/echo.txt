@@ -1,0 +1,57 @@
+:: hook
+Your kettle's got stage fright.
+It's standing on the stove with its spout to the wall. "I can't go on," it says. "They'll all be LISTENING."
+"Who?" you ask.
+"The cups."
+There are five of them on the shelf, handles to the right, in evening dress. One's got an opera glass, it's a lemon squeezer. The sugar bowl's coughing.
+"I need something embarrassing," whispers the kettle. "Quick. Tell me something. What are you wearing?"
+You look down at yourself. It's half past seven. It's the T-shirt with the walrus.
+? It's trembling, one can hear the water. The cups are leaning forward. There's a draught round your bare knees.
+* Describe the walrus. All of it. [exposure+8]
+    "*Fweeeee!*" cries the kettle, beside itself, on a high C.
+* "You sing best when you don't listen to yourself." [reputation+7]
+    It thinks about it. It hums. It's quite a nice hum.
+* Refuse. Take it off the stove. Drink water. [thrill+6]
+    There's a slow handclap from the shelf. *Clink. Clink.*
+
+:: echo_seweryna {if end=chorus or end=curtain or end=kopacz or end=higher}
+~ seweryna
+< I am learning a fourth note, {name}. The neighbour has moved out
+* > Which one is it? [leverage+7]
+    < Nobody knows. It isn't on the piano
+* > Ring me and sing it [thrill+8]
+    < I just did. You said "hello? is that the lift?"
+* > I'm proud of you [reputation+7]
+    < Don't. I'll cry, and I've only got one note for that
+
+:: echo_tymon {if end=loud or end=kettle or end=curtain}
+~ tymon
+< I can see from here that you've read this. Your ears are glowing
+* > You're in another town [leverage+7]
+    < I know. I've got very good eyes
+* > What do they sound like? [thrill+8]
+    < Two small trumpets. Muted
+    < Now not muted
+* > I'm whistling [reputation+7]
+    < I put my hand on the radiator. I think it got through
+
+:: echo_bogna {if end=chorus or end=coat or end=kopacz}
+~ bogna
+< There's a button missing on you. Second from the top
+* > How do you know? [leverage+7]
+    < I sewed it on
+* > I like it like that [exposure+7]
+    < I know, love. That's why I used the short thread
+* > Hum me something [reputation+7]
+    < I am. Hold the phone away a bit, the tomatoes want to listen as well
+
+:: echo_hilary {if end=kettle or end=coat or end=loud or end=higher}
+~ hilary
+< Psst
+* > What? [thrill+7]
+    < You were stuck. I could tell. It's "good morning"
+* > I know my text, Hilary [leverage+7]
+    < Of course. Forgive me
+    < It's just such a long pause, for a Tuesday
+* > What do I say next? [reputation+7]
+    < Oh, that's nice. Nobody's asked me that for ages. "Come in, it's open"
