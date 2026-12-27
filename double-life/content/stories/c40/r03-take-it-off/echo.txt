@@ -1,0 +1,69 @@
+:: hook
+Platform one, in December. The train's been gone for ten minutes, and there's nobody left but you and two suitcases.
+Your telephone's still warm in your hand. *sorry, this isn't working for me, enjoy venice!*
+You read it again. It doesn't get any longer.
+There are pigeons looking at you. There's a man in orange who's saying something about luggage. You look straight through him. Your face is burning so badly that you'd like to put it down somewhere.
+"My poor love," says a voice. It's a woman in an apron, she's got a bag of onions. "What's *happened* to you?"
+You open your mouth. It's only one sentence. It's three words, *he left me*. They won't come out. They're stuck, crosswise, like a fishbone.
+And behind her, on the canal, there's a black gondola lying quite still. There's a white face looking up. It's holding a funnel to its mouth. It's *waiting* for it.
+? "Tell me," says the woman. She's put down her onions.
+* "He drowned." [exposure+7]
+    It's out. It's hanging there in the cold like breath. "Come," says she. "There's soup."
+* "Nothing. Nothing's happened. He's only late." [reputation+7]
+    She's looked at the clock. She's looked at you. She's picked up one of your suitcases.
+* Look over at the white face. "And what are YOU looking at?" [thrill+8]
+    It's bowed. It's written something down.
+
+:: echo_ornella {if end=lowwater or end=mestre or end=faces or end=widow}
+~ ornella
+< This is Ornella. I have the telephone from Pina. Have you eaten
+* > Yes [thrill+6]
+    < What
+    < {name}. WHAT
+* > It needed salt [reputation+7]
+    < I am sitting here laughing in my kitchen, people are looking in through the window. Let them. I have the red coat on
+* > Is there any news from Mestre? [leverage+7]
+    < He's sent begonias. I have put them on the grave. Next to the lettuce
+
+:: echo_tiberio {if end=ring or end=platform or end=lowwater or end=widow}
+~ tiberio
+< Good evening. Tiberio here. I have a delivery. I am standing in front of a door
+* > Which door? [thrill+8]
+    < It has got your name on the bell. I have counted the letters. It is a freezer. I did not know what one brings
+* > I didn't order anything [reputation+6]
+    < I know. I have found something. Third post. It has got a blue stone, {name}. A real one. Now I do not know what to believe any more
+* > Are you still angry? [leverage+6]
+    < Until Easter. It is in the calendar. But I could be angry *upstairs*
+
+:: echo_gazette {if end=funnel or end=faces or end=model or end=platform}
+~ placido
+< Good evening. Placido Toso here. (With the planks)
+* > Good evening, Placido! [reputation+7]
+    < I just wanted to see whether you'd write it. I've taken a photo of that
+* > Do you miss the funnel? [leverage+7]
+    < At night. One gets used to everybody holding their breath. You know that, {name}. You more than anybody
+    < I've still got one mask left. It isn't from here. It's got your name in it, but it isn't your handwriting, and it isn't mine
+* > What's the water doing? [thrill+6]
+    < Rising. I've put out a plank in front of your door. I know that you don't live in Venice any more
+
+:: echo_nils {if end=platform or end=ring or end=mestre}
+~ nils
+< heyyy so weird thing. someone sent me flowers. for my funeral??
+* > Exclamation mark. [thrill+8]
+    < ok ok I deserved that. they're really nice flowers tho
+* > What does the card say? [leverage+7]
+    < "with sympathy. for HER." it's all wet. who IS that
+* > You've been dead for ages, Nils. [reputation+7]
+    < lol
+    < {name}?
+    < can u put in a good word for me with the priest
+
+:: echo_serafina {if end=funnel or end=faces or end=model or end=widow}
+~ serafina
+< My dear. I've got a new inkwell. It's black. I look like a tax office
+* > And your fingers? [thrill+7]
+    < It isn't coming off. I tell people that it's a custom
+* > Do you still write to the lion? [leverage+7]
+    < Once a week. About myself. It's extraordinary, {name}, one never gets an answer, and one feels so much *lighter*
+* > Who's coming on Tuesday? [reputation+7]
+    < Nineteen. And one who sits in the bucket room and says that he's only there for the drips
