@@ -1,0 +1,123 @@
+== 5 | 3:30 PM: Opening Cut | opening-cut
+
+:: s5_lobby
+Three-thirty silver rain beats triumphant across Fort Kochi's tin awning while bright yellow house skylights turn your bare ivory crop blouse and pleated coral linen skirt radiant right across the center compass star! Thirty excited filmgoers, two visiting critics, and four clapping art students crowd close holding pink paper stubs waiting eagerly for your call — while Divya Menon stands frozen rigid beside red posters clutching a suddenly useless cloakroom key.
+
+Behind curved glass bars, Ashwin Kurup keeps the **thick red cloth booking ledger** tilted wide open toward curious peering critics proving your documentary carries the only legal stamp on the page. High above inside glowing amber glass rests Nikhil Varma's warm hand steady atop deck two's brass starter switch awaiting one serene nod.
+
+divya: Last chance to step aside quiet, {name}. You don't even have a jacket out there — why turn this matinee into circus gossip?
+
+{if held_star or glass_to_line or line_to_beam or crowd_to_lobby}
+Her own blazing yellow lobby glare just handed you the loudest, brightest free launch stage in Fort Kochi — thirty thrilled filmgoers ready to follow straight into your opening screening!
+{/if}
+
+? Thirty cheering filmgoers ring glowing terrazzo marble while Divya stalls rigid over her bangles, Ashwin displays stamped ink, and Nikhil hovers ready above deck two. How do you finish Reel Light?
+* Step proudly inside her blazing beam turning the spotlight into free publicity—calling thirty cheering filmgoers straight upstairs to your live opening cut while Divya loses the floor. [pick_reel_hijack] {if held_star or glass_to_line or line_to_beam or crowd_to_lobby} -> end_reel_hijack
+* Leave Divya frozen beneath harsh lobby bulbs, climbing narrow wooden booth stairs to steal one breathless kiss from Nikhil Varma beside warm spinning 35mm reels. [pick_booth_kiss] -> end_booth_kiss
+* Wave easy through wide teak doors past thirty charmed ticket holders, stroll alone under Fort Kochi's dripping rain trees, and sip hot cardamom chai completely unowned. [pick_rain_walk] -> end_rain_walk
+* Slip tight-armed behind the wooden ticket pillar shielding your bare waist until doors close, handing Divya the opening slot while Nikhil closes his projection slit silent alone. [pick_lobby_shrink] -> end_lobby_shrink
+
+:: s5_dark
+Warm amber projection light spills soft across twin humming 35mm steel reels inside Nikhil Varma's cozy upstairs booth six peaceful paces clear of roaring lobby applause. Down through thick amber glass drift bright echoing cheers as thirty filmgoers wave pink stubs under blazing yellow skylights waiting on three-thirty bells.
+
+Setting his metal splice scissors quiet atop warm steel, Nikhil turns full toward your bare ivory waist and coral pleats — rolled dark cotton sleeves glowing gold, molten brown eyes holding unhurried electric heat without crowding one exit step back toward loud lobby cheers or dripping rain lanes.
+
+nikhil: Three-thirty hits right now below that pane, {name}. Pack every velvet row loud inside thirty seconds running deck two live — or stay tucked warm right beside these humming steel reels once lobby lights drop dim, because I've wanted to kiss someone unblinking beneath harsh bulbs all monsoon.
+
+{if booth_to_reel or reel_to_stairs or reel_to_stairs_two or upstairs_to_dark}
+The lingering heat from touching his grease-smudged wrist behind spinning twin spools still hums vivid along your collarbones — richer than festival slots or bright lobby posters.
+{/if}
+
+Down below across checkered marble, Divya slaps one gold bangle sharp against glass warning seating locks fast!
+
+? Amber projector dust wraps bare ivory cotton inches from Nikhil's breathless grin while thirty thrilled filmgoers wait below. Which ending claims Fort Kochi?
+* Step warm inside Nikhil's open reach lacing bare fingers tight beside humming steel reels before pulling him fearless into one scorching kiss above monsoon rain. [dark_pick_love] -> end_booth_kiss
+* Flash Nikhil one dazzling wicked wink swearing every velvet seat roars loud inside sixty seconds before running downstairs to hijack the matinee live. [dark_pick_power] {if held_star or glass_to_line or line_to_beam or crowd_to_lobby} -> end_reel_hijack
+* Brush two fingertips warm across his wrist smiling serene before walking alone out under Fort Kochi's dripping rain trees for hot cardamom chai. [dark_pick_free] -> end_rain_walk
+* Pull stiff backward down silent back stairs slipping shy behind ticket pillars letting Divya keep the opening slot untouched today. [dark_pick_ruin] -> end_lobby_shrink
+
+:: end_reel_hijack
+You refuse to shrink one inch beneath six yellow bulbs while holding your documentary's only stamped opening slot right inside the lobby booking ledger.
+
+Standing poised, bare-waisted, and radiant inside bright skylight glare in ivory cotton and pleated coral linen before thirty riveted filmgoers, you toss one bright unbothered wave high toward Nikhil's amber glass slit — **turning Divya Menon's own humiliation spotlight into the loudest free matinee announcement Fort Kochi ever saw!**
+
+"Doors swing open right now!" you call buoyant, clear, and triumphant echoing sweet off checkered terrazzo marble! "Thanks to Divya for lighting up the stage! Follow the red velvet curtain straight inside — *our* coastal documentary starts rolling on deck two *thirty seconds from now*, and Ashwin has the stamped pass open if critics want proof!"
+
+Wild roaring cheers erupt shaking brass ceiling fans! Thirty thrilled filmgoers, art students, and visiting reporters sweep laughing straight past Divya Menon's stiff indigo silk waving pink stubs high — leaving the proud programmer stranded blinking empty-handed beside a useless cloakroom key and an unstamped blank page!
+
+Up above inside glowing amber glass, Nikhil punches one joyous grease-smudged fist high skyward before flipping twin carbon-arc lamps live — bathing the packed velvet auditorium in dazzling silver beams and thundering coastal sound while thirty audience members burst clapping wild as your title card burns bright across the screen!
+
+? Roaring applause swells rich through Fort Kochi's packed velvet rows while dazzling silver projector dust dances above your smiling poise. How do you crown the matinee?
+* Take your seat calm along the gleaming front aisle smiling easy as your coastal opening reel lights every watching face silver. [claimed_reel_power]
+    The whole monsoon afternoon belongs vibrant, bright, and unmistakably yours on screen.
+* Climb briefly up narrow booth stairs clinking hot tea cups with Nikhil Varma honoring bright deck-two timing and fierce nerves. [toasted_nikhil_power]
+    Warm 35mm spools hum proud above roaring velvet rows long past five.
+* Collect your cotton shawl calm off Ashwin's open brass hook without scolding the clerk who handed over honest ink. [retrieved_shawl_power]
+    Reel Light echoes joyful down every dripping banyan lane around the square.
+
+!end reel_hijack
+
+:: end_booth_kiss
+You decide you owe Divya Menon zero lobby speeches, zero open-ledger duels, and not one anxious second pretending festival slots outshine living heat spinning upstairs beside glowing steel reels.
+
+Luminous and unashamed inside your ivory crop blouse and pleated coral linen skirt beneath glaring yellow house lights, you flash Divya one airy radiant smile right past her useless cloakroom key, wave easy across thirty charmed ticket holders cheering warm near red posters, and glide unhurried behind velvet curtains straight up teak stairs into Nikhil Varma's humming amber booth!
+
+"Keep the lobby bright till evening if you like, Divya," you call resonant and playful down from the wooden rail. "Check Ashwin's red ledger before counting seats — I found far better lighting upstairs."
+
+Instant stunned gasps flip wild into delighted roaring chuckling across damp umbrellas! Visiting critics laugh dry clapping light while Divya freezes baffled beside glaring empty marble wholly robbed of her showdown!
+
+Inside cozy oily warmth smelling rich of hot cedar dust, glowing celluloid, and sweet monsoon cardamom rising up stair cracks, Nikhil breaks into a fierce triumphant grin letting his brass lens cover rest neat atop steel. Catching your bare tied waist steady with warm palms, he pulls your mouth slow, dizzy, and fearless onto his beside spinning twin spools while afternoon rain drums silver overhead.
+
+nikhil: Matinee clears inside ninety minutes, {name}. Once credits fade dark below, I kill every lobby switch and brew hot pepper chai right beside these reels just for us.
+
+? Warm amber projector dust and joyful cheering drift soft below while Nikhil holds steady heat around your waist beside humming twin reels. How do you seal the kiss?
+* Laugh breathless against his dark rolled collar promising to leave loud lobby spotlights far downstairs inside rain. [kept_nikhil_kiss]
+    Glowing steel spools hum rich, fearless, and bright beside one overdue yes.
+* Brush one warm thumb playful along his jawline pulling him fierce into a slower second kiss beside warm carbon-arc glass. [second_kiss_reel]
+    Reel Light belongs whole to spinning film, monsoon rain, and zero bangle bluffs.
+* Wave one serene thanks down toward Ashwin's curved booth honoring honest ink and quiet guts. [saluted_ashwin_kiss]
+    The relieved young clerk nods proud smiling bright behind brass bars.
+
+!end booth_kiss
+
+:: end_rain_walk
+Silver three-thirty monsoon rain pours gentle off green Fort Kochi roofs while warm cinema buzz hums cozy behind teak doors — and at once you understand neither festival programmers nor bright lobby beams nor opening screening slots own one radiant breath of your Sunday afternoon.
+
+Standing luminous and calm atop checkered terrazzo marble in ivory cotton and pleated coral linen, you slip your dry tote easy over one bare shoulder without asking Divya for one locked shawl key. Lifting one serene unhurried wave across thirty charmed filmgoers, Ashwin's relieved smile, and Nikhil's warm amused gaze from amber glass without beckoning anyone to follow, you push wide tall teak doors stepping out into dripping banyan lanes completely alone!
+
+"Keep the reels warm, Fort Kochi," you laugh light into cool monsoon mist catching bare ankles. "Hot cardamom chai beneath green rain trees hits far sweeter than harsh house bulbs ever did."
+
+Walking unhurried down rain-washed laterite alleys past bright yellow colonial walls and glowing spice shop awnings, you pause cheerful beside a steaming roadside tin stall ordering one tall glass cup of spiced cardamom chai solely for yourself. Ducking under a wide mossy banyan overhang completely alone watching silver rain ripple muddy puddles past passing rickshaws, you breathe rich wet earth air — zero programmers scheming, zero projectionists waiting, zero ticket stubs tearing, just lush quiet Kerala monsoon all yours!
+
+? Cool dripping banyan shade shelters warm painted benches while silver afternoon rain dances endless across empty lane stones. How do you ride the solo freedom?
+* Sip hot spiced cardamom chai slow swinging braided sandals easy above wet laterite stone completely free of lobby games. [sipped_chai_free]
+    Zero opening night slots weigh one ounce beneath wide silver monsoon sky.
+* Watch bright yellow auto-rickshaws splash serene past mossy garden gates listening to rain hammer broad green leaves. [watched_rain_free]
+    Sunday afternoon belongs wholly to cool wet air and your own unhurried pace.
+* Smooth one damp coral linen pleat playful grinning easy knowing you stood tall beneath harsh glare without borrowing one inch of shawl. [smoothed_pleat_free]
+    Fort Kochi glows lush, drenched, and yours from tea glass to seafront wall.
+
+!end rain_walk
+
+:: end_lobby_shrink
+Harsh overhead yellow skylight glare suddenly feels draining and bitter across bare ivory shoulders while thirty damp filmgoers edge closer across marble peering straight past umbrellas. Over roaring monsoon rain and buzzing brass ceiling fans, even warm cardamom scent feels pale and exhausting right now.
+
+Standing unblinking inside blazing lobby light feels far too steep this afternoon — even knowing **Ashwin's open red ledger** proves your documentary holds the only stamped opening slot while Nikhil waits ready upstairs!
+
+Shrinking stiff-armed backward off checkered center star without waving deck two live or climbing warm beside spinning reels, you tuck awkward behind the wide wooden ticket pillar folding bare elbows tight across your waist until three-thirty chimes hollow overhead.
+
+"Run whichever reel you want, Divya," you murmur tired and hollow past pressed indigo silk. "Unlock my shawl — take the opening slot."
+
+One swift smug smile widens cool across Divya's mouth as she clicks bright lobby beams soft dim letting thirty filmgoers see only a huddled shrinking shadow leaving empty marble — smoothly announcing an unplanned opening substitution after *unexpected schedule nerves*.
+
+Behind curved brass bars, Ashwin Kurup closes his red booking ledger slow avoiding your gaze entirely. High above inside glowing amber glass, Nikhil Varma holds your slumped retreating shoulders two long aching heartbeats — warm fierce spark dimming muted before shutting his brass projection slit quiet alone today.
+
+? Loud opening cheers celebrate Divya's smooth speech beyond red velvet while chill monsoon mist bites bare ankles slipping numb down dripping banyan lanes. How do you absorb the loss?
+* Walk numb down wet laterite streets admitting bitterly silence handed an arrogant programmer your opening slot untouched. [walked_pillar_ruin]
+    Cool afternoon monsoon breeze bites keen past bare shoulders beneath dripping eaves.
+* Glance once backward at glowing upstairs projection glass knowing Nikhil's warm amber spark vanished muted inside silence today. [watched_slit_ruin]
+    Some bold afternoons dim cold the second fear hides behind dark wooden pillars.
+* Swear fierce hanging damp coral linen dry at home never again to crouch silent beneath bright house beams without looking upstairs first. [swore_linen_ruin]
+    Fort Kochi settles rainy, lush, and unforgiving beneath wide monsoon sky.
+
+!end lobby_shrink

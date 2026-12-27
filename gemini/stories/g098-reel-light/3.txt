@@ -1,0 +1,66 @@
+== 3 | 3:24 PM: Deck Two | deck-two
+
+:: s3_beam
+Three-twenty-four turns Fort Kochi's lobby terrazzo mirror bright under blazing yellow skylight beams while warm monsoon sheets cascade loud outside teak arches. Thirty damp filmgoers edge closer across checkered marble holding folded stubs ready — riveted completely by your poised bare-waisted coral linen and ivory cotton blouse glowing luminous inside harsh overhead glare with zero trembling retreat or shy crossed arms.
+
+Divya Menon circles taut near the velvet curtain rattling gold bangles stiff, smug confidence shattered thin knowing your quiet smile just won half the room before a single reel even rolled! Up behind the amber slit stands Nikhil Varma resting steady palms on twin projector switches waiting purely on your call.
+
+divya: Six minutes left till doors lock, {name}. Step quietly behind the ticket pillar conceding the opening slot right now — or stand exposed inside six bright bulbs explaining why you showed up without a jacket!
+
+Calm electric mischief gleams bright behind your eyes. Zero mechanical lever or secret valve needed — just pure showmanship right inside her own blazing skylight!
+
+? Thirty captivated filmgoers ring glowing marble while Divya stalls taut beside her locked shawl key, Ashwin guards the open booking ledger, and Nikhil awaits your cue upstairs. Where do you step?
+* Hold radiant center tile lifting one inviting wave toward Nikhil's booth, primed to kick off the unscheduled screening live before thirty guests. [beam_to_crowd] -> s4_crowd
+* Glide smoothly past red velvet stairs up into Nikhil Varma's warm humming booth trading bright glare for dizzy heat. [beam_to_upstairs] -> s4_upstairs
+* Ease calm sideways past Ashwin's curved ticket window grabbing one clear breath before the final bell. [beam_to_ticket] -> s4_ticket
+
+:: s3_stairs
+Warm oily air hums thick beside twin spinning 35mm spools inside Nikhil Varma's cozy upstairs projection booth six quiet paces clear of bustling lobby chatter. Down through thick amber viewing glass stand thirty damp filmgoers holding bright stubs beneath glowing yellow skylight glare.
+
+Standing barely two breathless feet from your bare ivory waist tie smelling rich of warm carbon-arc dust, cedar floor oil, and monsoon rain drifting off tin eaves, Nikhil lets one warm hand hover relaxed near his steel workbench leaving every exit stair back toward lobby lights or dripping banyan doors wide open.
+
+nikhil: Three-twenty-five just ticked outside those vents, {name}. Step downstairs claiming that entire crowd onto deck two right now — or stay tucked warm right beside these humming steel reels once lobby lights drop dim, because nobody makes bright spotlights look like play quite like you.
+
+{if booth_to_reel or reel_to_stairs or reel_to_stairs_two}
+The lingering thrill of brushing his grease-smudged wrist inside glowing booth dust still hums warm along your collarbones — richer than distributor contracts or festival trophies.
+{/if}
+
+Downstairs across gleaming marble, Divya taps her gold bangles sharp twice warning closing seating bell chimes soon!
+
+? Warm amber booth glow wraps bare ivory cotton inches from Nikhil's breathless grin while thirty damp filmgoers wait below. Which step lands?
+* Squeeze Nikhil's warm wrist fierce promising five loud minutes downstairs before kicking off deck two live. [stairs_to_crowd] -> s4_crowd
+* Stay close behind glowing steel reels trading scorching mutual heat with Nikhil while programmer noise fades far downstairs. [stairs_to_upstairs] -> s4_upstairs
+* Drift down halfway beside Ashwin's curved ticket cage weighing solo monsoon freedom over opening slots. [stairs_to_ticket] -> s4_ticket
+
+:: s3_alley
+Cool dripping green banyan roots sweep low over Fort Kochi's mossy laterite courtyard wall right outside the propped timber exit gate. Ten bright paces inward gleam blazing yellow skylight bulbs, red movie posters, and thirty soaked filmgoers waiting eager beneath rotating brass fans.
+
+From inside teak arches rings Divya Menon's smooth booming voice carrying loud past monsoon drumming:
+
+divya: Looks like our bright coral guest prefers rainy lanes to real festival lighting! Easy spotting who melts once house beams hit warm!
+
+Sharp sour annoyance stings behind your jaw. You already know the truth cold — your documentary holds the **only stamped opening slot** inside Ashwin's red ledger while deck two sits cued ready — yet slipping silent down these mossy rain lanes hands her the whole room unopposed.
+
+? Dripping banyan lanes stretch peaceful behind mossy laterite stone while blazing yellow lobby glare and Nikhil's warm booth pull bright behind your back. What holds?
+* Push quiet past the wet courtyard gate leaving the bright cinema lobby and your opening slot behind unchallenged. [alley_early_exit] -> early_monsoon_ruin
+* Spin radiant defiant right back inside glowing marble determined to turn her bright beam into free publicity live. [alley_to_crowd] -> s4_crowd
+* Slip brisk past velvet curtains straight up teak stairs into Nikhil Varma's warm humming booth. [alley_to_upstairs] -> s4_upstairs
+
+:: early_monsoon_ruin
+You answer no taunt and raise no cue. Stepping quiet out through the mossy courtyard gate in bare coral linen and flat braided sandals without turning back toward blazing terrazzo marble, you drift slow under dripping green banyan leaves while yellow lobby light shrinks pale behind teak doors.
+
+No rival programmer chases down wet gravel shouting your name. No wry projectionist leaves spinning 35mm spools running down teak stairs calling through silver monsoon sheets.
+
+Behind you inside the bustling lobby, thirty damp filmgoers murmur polite shuffling straight into rows while Divya Menon flashes her triumphant indigo bangles — announcing an unexpected opening substitution smoothly before locking your stamped slot quietly out of sight. Upstairs inside warm amber glass, Nikhil Varma cuts power off deck two silent alone without glancing once toward the dripping alley gate.
+
+You dodged harsh staring lobby bulbs. Coral linen stayed safe clear of loud rows. Yet walking silent down rain-slick laterite lanes knowing one bold nod upstairs would have flooded all thirty ticket holders straight to your film leaves a heavy hollow ache clear down to the seafront tea stall.
+
+? Warm monsoon rain patters slow over giant green banyan leaves while distant lobby buzz fades muffled down the lane. How do you finish the retreat?
+* Keep walking brisk through dripping tea alleys telling yourself skipping bright glare protected quiet Sunday peace. [walked_banyan_ruin]
+    Cool monsoon mist brushes bare shoulders past painted timber eaves.
+* Glance once back toward glowing cinema teak doors admitting silence handed Divya both the opening slot and final laugh. [watched_door_ruin]
+    Thirty blurred silhouettes disappear slow behind red velvet curtains inside.
+* Swear fierce warming damp hands over cardamom chai never again to duck out of a glowing beam without checking deck two first. [swore_chai_ruin]
+    Fort Kochi settles rainy, lush, and softly unclaimed beneath silver sky.
+
+!end early_monsoon_ruin
