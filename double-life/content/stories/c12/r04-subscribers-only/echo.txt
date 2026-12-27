@@ -1,0 +1,59 @@
+:: hook
+You've got a suggestion on your phone. *You might know this person,* it says.
+There's no picture. There's a grey circle, there's a white shape in it, a head and two shoulders.
+You're about to swipe it away. It moves a little. It's turned its head.
+You hold the phone further away. It's a grey circle. *You have 1 friend in common.*
+You tap on it. The friend in common's you.
+There's a message underneath. It's from three years ago, or it's going to be. It says *typing...*
+? The three dots are going up and down, up and down. They look like somebody who's plucking up courage.
+* "Take your time." [reputation+8]
+    They stop. Then they go on, more slowly. It sounds a bit like *breathing*.
+* Take a photo of yourself. As you are, in bed, with that hair. Send it. [thrill+9]
+    The grey circle blushes. It goes a very pale pink. It's got a cowlick now.
+* "What do you want from me?" [leverage+7]
+    *Nothing,* it writes at last. *I only wanted to know if it's you who's always leaving the light on.*
+
+:: echo_ines {if end=comma or end=stairwell or end=label or end=reply}
+~ ines
+< I've made a cake, and, it's burnt
+* > You put a comma there [thrill+8]
+    < I know
+    < I miss you a bit. Don't say anything nice now
+* > Serves you right [reputation+8]
+    < THANK you
+    < Finally
+* > Was it the soup? Too much salt? [leverage+6]
+    < It was dreadful soup. I've written to the aunt for the recipe
+
+:: echo_joaquin {if end=reel or end=masks or end=drafts or end=fog}
+~ joaquin
+< I've got a film here. There are 24 pictures in every second. In between it's dark for 24 times. One sits in the dark for half the film and doesn't notice
+* > What do you do in the dark? [thrill+8]
+    < I listen to who's walking about upstairs
+* > Do you need sugar? [reputation+8]
+    < No
+    < Yes
+    < Now
+* > You're a romantic, Twenty-four Frames [leverage+6]
+    < Mrs Nobody said I shouldn't be. Good thing she's nobody
+
+:: echo_chela {if end=stairwell or end=drafts or end=masks or end=label}
+~ chela
+< Fourteen steps. Bed to window. Did you hear?
+* > I heard fifteen [reputation+8]
+    < One was backwards. I'd forgotten my glasses
+* > I walked, too. How many? [thrill+7]
+    < Nine and a jump. What was the JUMP?
+* > The window sticks on the second floor [leverage+6]
+    < It's on the list. YOUR list. Bring the plane
+
+:: echo_teo {if end=fog or end=reel or end=comma or end=reply}
+~ teo
+< It's Teo. I don't want anything. I've made a shelf for somebody. It isn't quite straight. I left it like that
+* > Did they complain? [thrill+6]
+    < They said it looks as if it were listening
+* > Is subscriber number one still there? [leverage+7]
+    < I've cancelled it. They asked for a reason
+    < I wrote: answered
+* > Do you still hum? [reputation+8]
+    < Only when I'm alone. So yes

@@ -1,0 +1,183 @@
+== 3 | Letters from midnight to two | the cinema, sold out, and a very old letter | teo calm, ines worried, joaquin worried
+
+:: g1_first
+!show teo calm
+!sound applause
+*Dear Mrs Nobody, is anybody there? Yours, the First.*
+It's midnight. They've all come down into the cinema, the whole house, the wedding, the street. You're standing on the stage in front of the screen, bare, in black lace, and you're standing behind yourself as well, nine metres high, half a second late.
+{if way=bakery}
+{showedines or answeredwindow ? Inés is sitting in the first row, in white, with her arms folded. She's got whipped cream on her sleeve. | Inés is sitting in the first row, in white. She's looking at your feet.}
+{/if}
+{if way=booth}
+{answeredphone or gavephone ? There's a light behind the little window up there. It's never been so steady. | There's a shadow behind the little window up there. It's biting its nails.}
+{/if}
+{if way=stairs}
+{owneruphouse or handedkeys ? Forty people have left the first two rows empty. They're all sitting in the third. They've got their keys in their hands. | Forty people are sitting in the third row in dressing gowns. They're whispering.}
+{/if}
+That letter's up there. It's the very first one that you ever got. It's three years old.
+*There are two women,* it says there. *One's my wife. I love her. She sings while she's kneading. The other one's her friend. I mended a shelf for her, and she held the spirit level, and I haven't slept properly since. I shan't do anything. I only want somebody to tell me that it'll pass. Is anybody there?*
+!clue number
+Your heart stops. You remember it. You'd read it so often that you'd known where the ink was thinner.
+You'd never answered it.
+!heart
+"I'd waited for a week," says somebody.
+He's coming down the centre aisle. He isn't in a hurry. He's wearing a checked shirt, there's sawdust on his shoulders, there's a curl of wood in his hair. He's got a telephone in his hand, and it's lit up.
+It's Teo.
+"Then for a month," says Mateo Salas. He's got that soft voice. "I'm your subscriber number one. I'd looked every evening. And then my wife got an answer, and it said, *go*." He's stopped at the edge of the stage. He isn't looking at your bare skin, he's looking at your mouth. "I repaired your computer in March. You'd got such a full drafts folder."
+You hear Inés breathe in, somewhere.
+"There's one for me in there, too," says Teo. "*Dear First. It won't pass. I'm sorry. It's me.*" He lifts the telephone. "You'd never sent it. Why did you never *send* it?"
+? Four hundred people are looking at you, two million, and him. You've got a mask on, and nothing else, and it's never been such a small mask.
+* "Because then I'd have been somebody. I've earned a fortune with being nobody." [reputation+15, exposure+10, wassomebody] -> g2_vote
+    He nods. He nods as if you'd told him the measurements of something.
+    "You could have written *it'll pass*," says Teo. "That's what I'd asked for. I'd have believed you. I'd have gone back to bed."
+    "I know," you say. You're holding your bare elbows. You're shaking so much that the camera's tapping against your collarbone, *tick, tick*, and it goes out over the loudspeakers. "I didn't want you to believe that."
+    There's a rustling in the hall, it's a lot of people drawing back at the same time.
+* "And you? You've had me naked on the kitchen stairs! In a shop window! On a ROOF! You could have RUNG!" [leverage+14, thrill+12, accusedteo] -> g2_vote
+    "Yes," says Teo. He's turned red. It suits him, damn it. "I'd wanted you to have to stand there and wait for an answer. Only for one *night*."
+    "In my SKIN!"
+    "I'd been standing there in my shirt," says Teo, "for *three years*."
+    You've come right up to the edge of the stage. You're stark naked, you're scarlet with rage, there's half a metre between your knees and his face. He's looking up at you. He's got such tired eyes. You'd like to kick him. You'd like to ask him whether the shelf's still straight. You hate it that both of them are true.
+* Say it now. Out loud, three years late. Look at Inés while you do it, not at him. [exposure+14, reputation+13, readfirst] -> g2_vote
+    "*Dear First,*" you say. You've turned away from him. You're looking at the front row, at a white dress and two folded arms. "*It won't pass. It hasn't passed. She holds a spirit level, and she's got a friend with flour in her eyebrows, and she's so ashamed that she'd rather put on a mask than go down and say it.*"
+    It's so quiet that one hears the fog dripping from the gutters.
+    You're standing there bare before the two of them. There's no place left on you that isn't burning. "That's the answer," you say. "It's from *me*."
+    Inés hasn't moved. She's got a crumb of dough on her thumb. She's rolling it, round and round.
+* Refuse to talk to him. "You wanted an answer from Mrs Nobody? She's got office hours. Get in the QUEUE." [thrill+12, leverage+11] -> g2_vote
+    There's a gasp. Somebody giggles, out of pure terror.
+    He stands there. And then, it's quite incredible, he actually goes. He goes and stands at the end of the centre aisle, behind an usherette with an ice-cream tray. He waits. He's always been like that. He'd waited behind you once in the hardware shop for twenty minutes, although he worked there.
+    You're standing on the stage with your hands on your bare hips. You've got no idea what to do now. "Next, please," you say. Your voice has gone up to the *ceiling*. The usherette looks round. "I only wanted to know if anybody'd like a choc ice," she says.
+
+:: g2_vote
+!show ines worried
+!sound knock
+*Dear Mrs Nobody.*
+It's a new one. It's typing itself on to the screen behind you, letter by letter. You turn round. You've got to put your head back to read it.
+*I've got a friend. She lives on the third floor. She held my hand when he'd gone. She'd brought me soup. I've just found out that she'd wanted him herself. I'd like you to tell me what I should do with her. Yours, Flour on My Hands.*
+You look at the front row. Inés has got her telephone in her lap. She lifts her head. She's got quite dry eyes.
+{wassomebody ? "Somebody," you'd just said. Now you'd give a lot to be nobody. | {accusedteo ? You're still out of breath from shouting. | {readfirst ? You've still got it on your tongue, that sentence. | Behind the usherette there's a man standing with his cap in his hands. He's waiting politely.}}}
+!heart
+~ unknown
+< I'm not doing that one. I swear. That's her
+You're standing there bare between two people who've written to you, with your back to nine metres of letters.
+And then the chat goes mad. You see it reflected in four hundred pairs of glasses. *VOTE,* it says. *VOTE! VOTE!* It's the thing they've been able to do since the second year, you'd introduced it yourself: two buttons, a bar that gets longer.
+*SHOULD MRS NOBODY TELL THE TRUTH? YES. NO.*
+It starts off slowly. Then it runs. A hundred thousand. Half a million. The green bar and the red one are shooting across the screen, over your bare shoulders, over your thighs, neck and neck, there's green light on one of your hips and red on the other. Everybody's got a thumb raised. *She's always lied to us so NICELY,* writes someone. *I don't want to know who she is,* writes another. *I need her.*
+? It's at fifty-fifty. It's trembling. They're all staring up at the bar, and then at you.
+* Don't wait for it. "I don't care how you vote!" Turn to Inés. Answer her. [reputation+16, leverage+10, answeredines] -> g3_comma
+    "*Dear Flour,*" you say. You've gone down the three steps. You're standing in front of her in your bare skin with a red-and-green shimmer on your back. "*Don't forgive her. Not today. She'd only be relieved. Go home and be furious. Throw something. Eat her soup, if there's any left, it was good soup, that was the one thing that wasn't a lie.*"
+    The bar's still trembling behind you. Nobody's looking at it.
+    "*And if she rings,*" you say. Your voice has gone. "*And if she rings, let it ring for a bit.*"
+    Inés looks at you. "That's good advice," she says. It sounds as though it cost her something.
+* "Vote on, my dears. But everybody who votes puts his real NAME next to it. That's my price." [leverage+15, thrill+12, namesplease] -> g3_comma
+    The bars stop dead.
+    You can hear it: two million people taking their thumbs off the glass.
+    "Oh," you say. You're standing on the stage, naked, with your hands on your hips, and it's coming to you while you're talking. "You'd like to see mine, but yours is a sunflower? Yours is a *cat*? I'm standing here with my bare bottom in the light! And you're called LONELY_WOLF_77!"
+    There's a silence such as the internet's never known. Then there's a small ping. *My name's Gladys Huamán,* it says. *I vote yes. I've got a mole on my chin.* Then another one. They're coming in quite slowly, one by one, like people who are getting into cold water.
+* Lie down on the stage, on your back, under the bars. "I'll wait. I'd like to know, too." [exposure+13, thrill+10, laydownvote] -> g3_comma
+    The wood's cold under your shoulder blades. You fold your hands on your bare stomach.
+    From down here it looks like the northern lights. It's going to and fro above you, green, red, green. You're lying there on show like something in a museum, four hundred people have got up so as to see you better. You blush at the ceiling. You feel your heart beating against the boards, everybody can feel it, it's a hollow stage.
+    "What do YOU hope?" calls somebody from the balcony.
+    You think about it. Nobody's asked you that for three years. "That it's no," you say quite honestly. "Then I'd have to do it by *myself*."
+    There's a sigh. It's the green one. It's gone over the edge.
+* Refuse the vote. Pull the plug. "This isn't a SHOW. She's asked ME something." Yank the cable out of the wall. [thrill+13, reputation+13] -> g3_comma
+    It's as thick as your wrist. You've got to put a bare foot against the wall and pull with all your weight.
+    There's a bang. The screen goes white, then grey, then it's gone. Two million people are simply not there any more. You're sitting on your naked bottom on the stage with a cable in your lap.
+    It's dark. One can hear four hundred people breathing. Someone lights a match. Someone's got a torch, it's a rent striker.
+    There's still a tiny red dot between your collarbones. It's got a battery. You take the thing off. You lay it down on the boards. It's looking at you. You put the *spirit level* on it. It's been lying there since the last repairs.
+
+== 4 | Letters from two until morning | the mask, and what it's been covering | ines calm, teo worried, joaquin soft
+
+:: g3_comma
+!show ines calm
+!sound steps
+Inés gets up. She comes up the three steps in her white dress with the floury hem. She's standing in front of you.
+{answeredines ? "You left something out," says Inés. | {namesplease ? "And you?" asks Inés. "Which name are YOU putting?" | {laydownvote ? "Get up," says Inés. "You're lying in the *dirt*." She waits till you're standing. | "Good," says Inés into the dark. "I don't need those two million for that."}}}
+You lift your hands to the lace. They're shaking so much that you can't find the ribbon.
+"Leave it," says Inés. "I know what's under there."
+You stand there with your arms up, quite naked, and everybody's staring at you.
+"*A feeling is never wrong, and, a woman who asks has already gone,*" says Inés. She's got it by heart. "There's a comma. After the *and*. Nobody puts a comma there." She pulls something out of her sleeve. It's a slip of paper, it's got grease spots. *Eggs, and, sugar, and, if they've got any, cherries.* It's your shopping list. You'd left it on her counter.
+!clue comma
+"I'd got the two of them lying side by side," says Inés. "On the evening before I packed his things. I'd read it four times. *And comma.* I thought: that's you. You want me to throw him out. I thought: why does she want that?" She takes a breath. "And then I'd thought: how *practical*."
+It's so quiet.
+!heart
+Your bare knees are shaking. Everybody's looking at you, and you've never been so ashamed.
+"I'd wanted to go," says Inés. "I'd wanted it for a year. He'd hum, and I'd lie there and pretend to be asleep. He wrote letters.
+"I'd never have dared, not with such a nice man. What would people have *said*? And there comes a woman in a mask and says: go." She's got tears on her face now, she lets them run. "I'd used you. I'd known that you were lying, and I took it, and then I let you bring me soup, for *six months*. And each time you came in with that honest face, I'd thought: ask her! Ask her now!"
+She's got flour in her eyebrows. She's trembling all over, right down to the hem.
+"So," says Inés. "That's *my* drafts folder."
+? You're standing in front of each other. She's got a wedding dress on, and you've got nothing. You've never in your life been so equally dressed.
+* Take off the mask. Not for the camera. So that she can hit something. [exposure+15, reputation+14, maskoff] -> g4_dawn
+    It sticks a bit. It's left a pattern on your skin, you feel it with your fingertips: small flowers, all over your cheeks.
+    There's a sigh from the third row. "It's the *sugar*," somebody whispers. "It's the TRANSLATOR!" There's a rustling, and it stops.
+    You're standing there with a bare face. It's so much barer than the rest. The air's cold on your upper lip. Everybody's staring. You're blushing from your bare shoulders up, now they can all see where it starts.
+    Inés looks at you. She lifts her hand. You don't flinch. She licks her thumb and rubs at one of the flowers. "It doesn't come off," says Inés. "You'll have that until *Monday*."
+* "You KNEW? For six MONTHS? I couldn't sleep! I've lost four KILOS!" [thrill+14, leverage+10, shoutedines] -> g4_dawn
+    "You bought a new BATH!" yells Inés.
+    "Because I COULDN'T SLEEP!"
+    "I've been eating your SOUP! It had too much SALT in it!"
+    "Then why didn't you SAY so?"
+    "Because you had such an HONEST FACE!"
+    You're standing nose to nose on a stage, a baker in white and a naked woman in black lace, both scarlet, both spitting. Four hundred people are turning their heads to and fro. Teo's lifted one hand in the queue. "May I..." says Teo. "NO!" you both shout.
+    It's quiet. Something's twitching in Inés's cheek. "Too much *salt*," she says once more, and her voice cracks, and you can't tell what it's going to turn into. She can't, either.
+* Give her the bunch of keys, the telephone, the password. "There. All of it. You answer them. I'm no use for it." [reputation+14, leverage+8, gavepassword] -> g4_dawn
+    She looks at what she's got in her hands. It's rather a lot.
+    "What's this one for?" asks Inés.
+    "The house."
+    "Which *house*?"
+    You look at your bare toes. You tell her. You hear it going through the rows behind her like a lit fuse. *The owner. She's the OWNER. The bath!* You're standing there without a single thing left that you could hold on to, you haven't even got a pocket. You feel their stares on your skin like rain.
+    "The password's *cherries*," you say. "If they've got any." Inés shuts her eyes. She's laughing or crying, one can't make it out, she's pressing sixteen keys against her mouth.
+* Refuse to be equal with her. "That doesn't make it any better. You didn't lie to two million people. I did." [reputation+15, exposure+10] -> g4_dawn
+    "No," says Inés. "I only lied to *you*."
+    You think about that. You've got your bare arms round your bare shoulders, everybody's looking at you.
+    It's an odd feeling. You'd been carrying it for so long that you'd grown crooked, and now somebody comes along and takes hold of the other end. It doesn't get lighter. It only starts to swing.
+    "And to him," says Inés. She's turned round. Teo's still standing in the aisle with his cap. "I'm sorry," she says to him. "You really did hum *nicely*." He nods. He's looking at the floor. He's crying, quite calmly, as he does everything. The usherette's given him a choc ice.
+
+:: g4_dawn
+!show joaquin soft
+!sound rain
+{maskoff ? You've got lace flowers on your face. You keep touching them. | {shoutedines ? You're both hoarse. You've been hiccuping in turns for a quarter of an hour. | {gavepassword ? Inés is sitting on the edge of the stage and reads letters. Now and then she says "good *heavens*". | Teo's eaten his ice. He's folded the wrapper into something small. It's a chair.}}}
+It's five o'clock. Nobody's gone home. They're lying asleep across the seats in dressing gowns and wedding suits. The fog's coming in through the emergency exit.
+The mask's lying on the boards. It's still got the shape of your nose.
+You've got no secret left. There's nothing there any more that anybody could blackmail you with. You're sitting on the stage in your bare skin with your knees drawn up. You feel hollowed out and light, and a bit sick.
+"You could do whatever you like now, {name}," says Chela from the third row. It's the first time that she's said it. She doesn't sound friendly. She doesn't sound unfriendly, either.
+!heart
+On the screen there's a small number blinking. They've got the line back. *2,000,000 waiting.*
+? There are nine hundred drafts, two million strangers, sixteen flats, and three people who are looking at you.
+* "Turn it on. We've got nine hundred letters. We'll send them the OTHER answers. Who can type?" [reputation+15, thrill+8] -> z_drafts
+    "*I* can," says Chela. "I did a course in seventy-nine."
+* "Turn it on. I'll take my mask off. But THEY'LL have to do it first." [leverage+17, thrill+9] -> z_masks
+    Joaquín's hand is hanging over the switch.
+* Leave it off. There's one letter that you'd like to answer by mouth. [thrill+8] -> g5_answer
+    You've got to clear your throat twice.
+* Refuse to do anything at all. Get up. Walk out through the emergency exit. [exposure+6] -> g6_exit
+    It isn't locked. It never was. It's only heavy.
+
+:: g5_answer
+!show joaquin soft, ines soft
+He's sitting on the top step to the booth with a tin on his knees. She's sitting at the edge of the stage with the hem of her dress in her hands, and is picking dough out of it.
+!heart
+You're standing between them, bare, blushing, with trembling knees and a pattern on your cheeks. Your heart's hammering. It was so easy to know what others ought to do.
+? What does one say without a mask?
+* "Dear Twenty-four Frames. I'm out of sugar." [thrill+13, exposure+6] -> z_reel
+    The tin slides off his knees. It rolls all the way down to your bare feet.
+* "Dear Flour. I don't know, either. Can I sit here for a bit?" [reputation+14] -> z_comma
+    Inés moves over by a hand's breadth. It isn't much. It's a hand's breadth.
+* Refuse to pick one. "Dear everybody. I'm cold, I've got sixteen flats and no idea. Who's making COFFEE?" [thrill+9, reputation+8] -> z_stairwell
+    There's a stirring under the dressing gowns. "I've got *milk*," says 2A.
+
+:: g6_exit
+!show teo calm
+You're standing in the alley behind the cinema, barefoot, with wet shoulders. It's so foggy that you can't see your own feet.
+There's a van there. A lady in a trouser suit is leaning against it. She's from the platform. "Mrs Nobody," she says, "what *numbers*! Nobody'll believe that it was real. We'll say it was a campaign. We've got a lawyer, a new face for the neighbours, and a contract. You'd only need to put it back on." She's holding out the mask. It's a new one. It's got a zip.
+From the sea one hears a foghorn. The bus to the coast stops at the corner, it's got its lights on, they look like two eggs.
+And there's an envelope lying on the kerb. It's got no stamp. It says *Mrs Nobody* on it. You know that comma.
+!heart
+? You're naked in a cloud, with gooseflesh from your shoulders to your knees. It's got four ways out.
+* "It's got a zip?" [reputation+5, leverage+6] -> z_label
+    "It *breathes*," says the lady from the platform.
+* The fog. Just walk. Till there's nothing round you but white. [thrill+10, leverage+7] -> z_fog
+    After ten steps you've got no hands any more. After twenty you haven't got a street.
+* Refuse. Turn round, go back in, up the stairs, and open every single door. [thrill+12, exposure+10] -> z_stairwell
+    You begin with your own.
+* The envelope. [thrill+12] -> z_reply
+    It's warm. It's your handwriting. It's got tomorrow's date.
