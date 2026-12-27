@@ -1,0 +1,61 @@
+:: hook
+There's water on your ceiling.
+It isn't dripping. It's lying up there quite flat, blue and bright, and there's somebody swimming in it on her back. That's you. You recognise the birthmark.
+"Which length is it?" you call up.
+"The eleventh!" she calls down. "And you? Why are you LYING there? Everybody's waiting!"
+You turn your head. There are chairs round your bed. There are nine hundred of them.
+? They've all got a card on their knees and look at you, as you've got nothing on and only a *corner* of the sheet.
+* "All those in favour of five more minutes?" [reputation+7]
+    There's a noise like a flock taking off. "Carried," says the bedside lamp and turns itself down.
+* Kick off the sheet. Swim upwards. Swap with her. [thrill+7]
+    She's lying in your bed. "Oh, it's *dry*," she says and is asleep. You're doing the turn at the wardrobe.
+* Refuse to be a point on the agenda. Pull the plug out of the mattress. [leverage+7]
+    It's gurgling. The chairs are going round and round. Somebody's holding on to his bow tie.
+
+:: echo_jonah {if end=breath or end=rain or end=channel or end=chair}
+~ jonah
+< 23.00. Glass clean. No, that isn't a message. I've put it in the wrong book
+* > Read me what else it says [reputation+7]
+    < "She's asking what else it says"
+    < pH 7.4
+* > I'm on my first length [thrill+7]
+    < Drop the left shoulder a bit less
+    < There. Like that
+* > Come in. It's warm [exposure+8]
+    < One degree more than yesterday
+    < That was me
+
+:: echo_malia {if end=deckhand or end=channel or end=carried}
+~ malia
+< You've left a rope lying about
+* > Sorry [reputation+7]
+    < I've coiled it. Don't get used to it
+* > On purpose. I wanted to see if you'd write [thrill+7]
+    < Hm
+    < There's mango in the fridge. Left-hand side
+* > Which way round? [leverage+7]
+    < The OTHER way round. It's always the other way round
+
+:: echo_crewe {if end=business or end=chair or end=carried}
+~ crewe
+< I've written down what you said yesterday. Would you like to have a look at whether I've got you right?
+* > What did YOU say yesterday, Barnaby? [reputation+7]
+    < I'd have to look that up
+    < There's nothing there. I'll leave a space
+* > Put that away and go to bed [thrill+7]
+    < It's in the minutes now: "Put that away and go to bed"
+* > I've had a photo framed. You're in it. All of you [leverage+7]
+    < Not just the elbow?
+    < Oh. Oh, there's my face
+
+:: echo_ambrose {if end=carried or end=deckhand or end=rain or end=business}
+~ ambrose
+< I'm still dead. Just wanted to say that they're biting
+* > What did you vote for this time? [reputation+7]
+    < Potato salad. It was close
+* > When are you coming? [exposure+7]
+    < When nobody's asking
+    < So on Tuesday
+* > I'm going to tell them where you are [leverage+7]
+    < Blackmail runs in the family, I see
+    < I'll save you a rod
