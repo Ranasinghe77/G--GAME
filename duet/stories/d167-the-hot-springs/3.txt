@@ -1,0 +1,53 @@
+== 3 | The Gorge | hot-springs-gorge
+
+:: the_gorge_steps
+The gorge. Behind the changing house. Steps. Stone. Steep. Going down. Into a crack in the mountain. With walls of black rock. Iced. Glittering. And lanterns on the steps. One every few metres. And steam coming up from below. And the sound. A roar. Water. Falling.
+And you go down. In your white swimsuit. In your boots. On the icy steps. In the snow. With the cold biting. And the steam getting thicker. Warmer. As you go down.
+And people on the steps. Going down. In robes. And they stop. And let you pass. And see the spring queen going down into the gorge. In white. In the snow. And follow.
+And halfway down, a little path. Branching off. Up the side of the gorge. Narrow. Towards the snow pools. With a sign. Ice Cave.
+? You're going down the steep icy lantern-lit stone steps into the black rock gorge in your white swimsuit with steam rising warmer from the roaring water below, bathers in robes are letting you pass and following, and a narrow path branches off halfway up the side towards the ice cave.
+* Walk down the rest of the steps slowly so everyone behind you can see. [slow_steps] -> the_river_plunge
+    You slow right down. One step. Then the next. And behind you, people stop talking.
+* Run down the last steps into the warm steam. [ran_steps] -> the_river_plunge
+    You run. The ice on the steps doesn't care, and neither do you.
+* Take the narrow path up the side of the gorge to the ice cave. [path_ice] -> the_ice_cave
+    You turn off the steps onto the narrow path, and the roar of the water falls away behind you, and the cold comes back, sharper.
+
+:: the_river_plunge
+{if slow_steps}
+You walk the rest of the steps slowly, one at a time, in white, in the snow, with a long line of people in robes behind you holding lanterns, and it takes ten minutes, and nobody minds.
+{elif ran_steps}
+You run the last steps down into the warm steam, and it swallows you, white and wet and warm, and the people behind you lose you in it and laugh.
+{/if}
+The bottom of the gorge. A river. Black. Fast. Ice on its edges. And on one side of it, a pool. Hot. Steaming. Stone. With bathers in it. And on the other side, the river itself. Freezing. Rushing. With a little wooden platform over it. And a rope.
+And Solveig is there. On the platform. In her wetsuit.
+solveig: The river plunge. Hot pool. Then the river. Then the hot pool again. Every winter I do it. Alone. Never with anybody watching.
+solveig: Everyone's watching tonight.
+And the people on the steps, and in the hot pool, all look at the platform. And the rope. And the black river.
+? At the bottom of the gorge, a steaming hot pool full of bathers sits beside the black freezing river with ice on its edges and a little wooden platform and rope over it, and the head attendant says she does the plunge every winter alone and tonight everyone is watching.
+* Hold the rope and drop into the freezing river, then climb straight out into the hot pool. [did_plunge]
+    You hold the rope. And drop. Into the freezing river. And it's like being hit. Everywhere. At once. And you scream. And climb straight out. And into the hot pool. And the gorge screams with you. And cheers.
+* Do the plunge together with Solveig, holding hands. [plunge_together]
+    You do the plunge together. With Solveig. Holding hands. Into the black river. And you both scream. And climb out. And fall into the hot pool. Laughing. And the gorge cheers. For both of you.
+* Stand on the platform over the river in the snow and let them watch you decide. [stood_platform]
+    You stand on the platform. Over the river. In the snow. In white. And let them watch you decide. For a long time. And then you jump. And the gorge roars.
+-> the_waterfall_bath
+
+:: the_waterfall_bath
+{if bridge_gorge}
+You cross the little wooden bridge over the stream, with the terrace calling after you, and follow a path of single lanterns down into the gorge.
+{elif did_plunge}
+You climb up out of the hot pool with your skin still stinging from the river and go on round the bend of the gorge, with the bathers behind you still talking about it.
+{elif plunge_together}
+Solveig wraps a towel round her neck and says she's going to do it again, alone, the old way, and waves you on round the bend.
+{/if}
+The waterfall. At the end of the gorge. Where the hot spring comes out of the rock. High up. And falls. In a white column. Steaming. Into a pool. Deep. Round. Dark. Hot. With black ice on the walls round it. And lanterns on the rocks. And snow falling into the steam.
+And people in the pool. A few. The ones who came all the way down. And they see the spring queen come round the bend. And go quiet.
+And the waterfall roars. Hot. Heavy. Into the pool. And there's a ledge behind it. In the rock. Where you could stand. Behind the falling water.
+? You've come round the bend to the end of the gorge where the hot spring falls steaming in a white column into a deep dark pool ringed with black ice and lanterns, the few bathers there have gone quiet, and there's a ledge in the rock behind the falling water.
+* Wade through the pool and stand under the hot waterfall. [under_falls] -> falls_end
+    You wade through the pool towards the white column, and the few bathers move aside to let you through.
+* Climb onto the ledge behind the waterfall and stand there in the steam. [behind_falls] -> falls_end
+    You find the handholds in the black rock beside the falls, warm and slippery, and pull yourself up.
+* Float on your back in the pool and look up at the waterfall and the snow. [floated_pool] -> falls_end
+    You lie back in the water, and it holds you, and the bathers smile and turn away to give you the pool.
