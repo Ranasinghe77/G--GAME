@@ -1,0 +1,38 @@
+== 3 | The Far End | pier-end
+
+:: the_pavilion_steps
+{if sat_cherry}
+She tells you about the pier. Seventy years of it. Dancing in the pavilion. Swimming off the end. Watching the divers. And then she squeezes your hand and says: Go on, then. They're all waiting for you at the end.
+{elif waltzed_room}
+You waltz round the whole tea room. Slowly. Between the tables. In stripes and a sash. Alone. And the old people tap their spoons on their saucers in time. And when you finish, they all stand up. Every one. Slowly. And clap.
+{elif asked_waltz}
+They waltz with you. One after the other. Six old men. In their best suits. Slowly. Carefully. Proudly. And the tea room watches. And the last one, ninety at least, says: I danced with a pier queen in this room once. Seventy years ago.
+{/if}
+Past the tea room, the pier gets narrower. Quieter. The stalls stop. And there's just the planks, and the rails, and the strings of lights, and the sea, black and moving underneath, through the gaps between the boards.
+And the crowd follows you. Thousands. Along the rails. Quiet now. Behind you. And ahead, the steps. Wide. Wooden. Up to the round pavilion at the very end. And beyond the pavilion, the board.
+And at the bottom of the steps, a woman is waiting. Fifty-two. Strong. Short grey hair. In a tracksuit. With a towel over her shoulder.
+coral: Coral Weston. Last diver off that board. Twenty years. Then they shut it. I came to see who'd climb it.
+? You've walked the quiet last stretch of the pier with thousands following, and at the foot of the steps to the end pavilion, the pier's last high diver is waiting to see if you'll climb her old board.
+* Ask Coral to climb the steps beside you. [asked_coral] -> the_end_of_the_pier
+* Turn on the steps and wave the whole following crowd up behind you. [waved_crowd] -> the_end_of_the_pier
+* Climb the steps slowly, one at a time, while Coral counts them out loud. [counted_steps] -> the_end_of_the_pier
+
+:: the_end_of_the_pier
+{if took_train}
+The little train puffs along the side of the pier. Past the fortune teller. Past the dodgems. Past the tea room. Past thousands of people, waving. And you sit in the front carriage, in stripes, waving back. And it stops at the very end, with a whistle. And everyone left behind starts running to catch up.
+{elif took_zip}
+You fly. On the zip wire. Over the dodgems. Over the tea room roof. Over the planks and the rails and the crowds, who look up as the Pier Queen goes over their heads in a red sash, shrieking. And you land at the very end, by the pavilion. And everyone starts running to catch up.
+{elif took_lifeboat}
+The crew run the orange lifeboat down the ramp into the sea with a great splash, with you standing in the bow in your stripes and sash, holding the rail. And it roars out. Along the side of the pier. Under the lights. Past thousands of people leaning over the rails, shrieking, waving, as the Pier Queen goes by below them in a lifeboat with spray flying off the bow. And the boat swings round under the end of the pier, and the crew help you up the iron ladder onto the platform. And everyone left behind starts running.
+{/if}
+The end of the pier.
+A round platform of planks, with a rail all round it and the little pavilion in the middle, its doors open, and a band inside. And above the pavilion, a tall iron tower with a ladder up the side and, at the top, the diving board. Old. Wooden. Painted white once. Sticking out over the sea. Twelve metres above the water.
+And the water below. Deep. Black. Lit by the lights of the pier. Moving slowly.
+And the crowd fills the end of the pier. And the beach. And the promenade. Ten thousand people. Looking at the tower.
+And Hamish Brody, eighty, the owner, in a dark overcoat and a white scarf, on a stick, stands by the pavilion. Looking at the end of his own pier at night. For the first time.
+And Ines comes running up, breathless, in the sailor's cap.
+ines: Fireworks at midnight. Ten minutes. Up to you.
+? You've reached the very end of the pier, where the old diving board sticks out over the dark sea twelve metres up, ten thousand people are watching the tower, and your friend says the fireworks start in ten minutes and it's up to you.
+* Climb the ladder up the iron tower to the diving board. [climbed_tower] -> dive_run
+* Slip under the rail at the edge of the platform and drop quietly into the sea. [slipped_rail] -> swim_run
+* Go and stand beside the old owner and look at the end of the pier with him. [stood_hamish] -> keys_run

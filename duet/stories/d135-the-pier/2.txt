@@ -1,0 +1,48 @@
+== 2 | Halfway | pier-middle
+
+:: the_fortune_teller
+{if pulled_handle}
+The needle on the brass dial swings up and up and stops at the top, at a little painted word: Mighty. And the bell rings. And the arcade cheers. And you walk out with the whole arcade following you.
+{elif on_machine}
+You stand on top of the old penny falls machine, in your stripes, with the coins sliding and tumbling under your feet behind the glass, and the whole arcade cheers. And you climb down, and walk out, with the whole arcade following.
+{/if}
+Further along, a little striped booth. Purple and gold. With stars painted on it and a curtain over the door. And a sign: Madame Esmeralda. Fortunes Told. Since the First Night.
+And the curtain opens. And a woman leans out. Seventy, maybe. In scarves. And beckons.
+And you go in. And it's tiny. Velvet. Candles. A crystal ball. And she looks at you over it. And says: The Pier Queen. Sit.
+And outside, the crowd waits. Pressed to the booth. And then, somebody pulls the curtain right back, and they can all see in. The Pier Queen at the fortune teller's table, in stripes, by candlelight.
+? You're sitting at the fortune teller's candlelit table in her tiny booth, and the crowd outside has pulled the curtain right back to watch the Pier Queen have her fortune told.
+* Ask her to tell your fortune out loud so the whole crowd can hear. [fortune_aloud] -> the_dodgems
+* Ask her what happened to the first pier queen. [asked_esmeralda] -> the_dodgems
+* Ask her to tell the crowd's fortune instead, and stand on the chair while she does. [crowd_fortune] -> the_dodgems
+
+:: the_dodgems
+{if fortune_aloud}
+She looks into the crystal ball. And says, very loud, for the crowd: You will walk to the end. You will climb. And the whole town will hold its breath. And the crowd cheers.
+{elif asked_esmeralda}
+She looks at you a long time. And says: My grandmother told her fortune. The same booth. She said: You will dive. And she did. And she never told anyone her name. And then Madame Esmeralda winks.
+{elif crowd_fortune}
+You stand on the chair. And she tells the crowd's fortune. All of it at once. You will laugh tonight. You will get wet. You will remember this when you are old. And the crowd roars.
+{/if}
+The dodgems. A big round track under a striped roof, with little electric cars sparking on the ceiling, and music pounding, and a crowd round the rail six deep. And the man running it, in a flat cap, waves you in.
+The man in the flat cap shouts: Pier Queen rides free! Everybody else, aim for her!
+And twenty cars full of people, grinning, turn to face you. And beyond the track, a tall pole with a wire running from the top of it out over the planks, out over the rails, all the way to the end of the pier. The zip wire. With a harness hanging from it.
+? You've reached the dodgems, twenty cars of grinning people are being told to aim for the Pier Queen, and beyond the track the zip wire hangs ready to fly you over the pier straight to the end.
+* Get into a car and drive straight into the middle of all of them. [dodgem_middle] -> the_tea_room
+* Stand up in your car and steer with one hand, waving the sash with the other. [stood_car] -> the_tea_room
+* Skip the dodgems, climb the pole, and take the zip wire straight to the end. [took_zip] -> the_end_of_the_pier
+
+:: the_tea_room
+{if dodgem_middle}
+You drive straight into the middle. And they all hit you. Twenty cars. From every side. Bang bang bang. And you shriek. And laugh. And your boater flies off and somebody catches it. And the crowd at the rail is crying with laughter.
+{elif stood_car}
+You stand up in your car. And steer with one hand. And wave the sash with the other. Round and round the track. And nobody can hit you, because they're all laughing too hard to steer. And the crowd at the rail cheers every lap.
+{/if}
+The lifeboat station comes next, halfway, with its steps down to the beach, and you walk past it. And then the tea room. An old glass pavilion. Round. With white tablecloths and potted palms and a pianist. And it's full of old people. The oldest in the town. Who have come to the pier's birthday in their best clothes. Who remember it from seventy years ago. Eighty.
+And they look up when the Pier Queen comes in. In stripes. And put down their teacups. And one of them, a tiny old woman at the window table, in a hat with cherries on it, waves you over.
+And the pianist starts playing something very old. A waltz.
+And through the tea room's glass walls you can see the lifeboat station you just passed, with its big doors open and the orange lifeboat on its ramp, and the crew in their yellow jackets standing outside, drinking tea from mugs and watching the Pier Queen through the glass. One of them raises a mug to you. And points down the pier, to the end, and then at the boat, and raises his eyebrows.
+? You've walked into the old glass tea room on the pier, full of the oldest people in town in their best clothes, the pianist has started an old waltz, and a tiny woman in a cherry hat is waving you over.
+* Sit at the window table with the woman in the cherry hat and let her tell you about the pier. [sat_cherry] -> the_pavilion_steps
+* Waltz slowly round the whole tea room between the tables. [waltzed_room] -> the_pavilion_steps
+* Ask the old men at the corner table to waltz with you, one after the other. [asked_waltz] -> the_pavilion_steps
+* Slip out to the lifeboat station and ask the crew to run you to the end of the pier by sea. [took_lifeboat] -> the_end_of_the_pier
