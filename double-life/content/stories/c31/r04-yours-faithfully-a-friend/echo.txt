@@ -1,0 +1,58 @@
+:: hook
+There's an item on your pillow. *Item one*, it says on a small card, *cold feet*.
+You lift the blanket. Your feet are sitting down there opposite one another, each on a hot-water bottle, and one of them's got a bell.
+"The left foot's got the floor," says the right one.
+"She walked barefoot again today," says the left. "Over the kitchen tiles. I move that we be put on somebody. Somebody WARM."
+"Who's in favour?" Ten toes go up. It's unanimous. They all turn round to you.
+"The member in the nightshirt's got to declare whether she's got an INTEREST in the matter," says the right foot.
+? It's quarter past eleven. Your nightshirt's reaching as far as your knees, and those are blushing, they're listening TOO.
+* "I've got an interest. I declare it." [reputation+7]
+    The big toe's writing it down. He presses very HARD.
+* "Who are you thinking of, exactly?" [leverage+8]
+    There's whispering. "We've drawn up a LIST," says the left foot.
+* Refuse to discuss it. Pull up the blanket. [thrill+7]
+    One can still hear the bell. *Ting.* They've gone into closed SESSION.
+
+:: echo_urs {if end=number or end=perfect or end=board or end=bell}
+~ urs
+< its raining. I am only saying it. I am not saying take an umbrela
+* > I've got one with me [reputation+7]
+    < good
+    < I did not ask. you saw that
+* > There's an L missing [leverage+7]
+    < I know. I left it out for you. So that you write back
+* > Come and get me [thrill+8]
+    < I am allredy downstairs. By accident
+
+:: echo_regula {if end=bell or end=downstream or end=board or end=fault}
+~ regula
+< I have bought a dress without buttons. I don't know how one gets out of it. The house may wish to advise me
+* > Over your head, Madam President [leverage+7]
+    < That was tried at 7.15
+    < I am now blind and in the hall
+* > Leave it on [reputation+7]
+    < Then I'll have to be asked to dance in it. Second reading
+* > Ring the bell [thrill+7]
+    < The neighbour has come. He is very helpful. Item closed
+
+:: echo_marthe {if end=downstream or end=seat or end=perfect}
+~ marthe
+< I heard what you didn't say today
+* > What was it? [thrill+7]
+    < Eleven words and a sigh. I've left it out
+* > Write it down [reputation+7]
+    < I did. In pencil
+    < It's better without the "but"
+* > You can't have heard that [leverage+7]
+    < You breathe in front of it
+
+:: echo_flurin {if end=fault or end=seat or end=number}
+~ flurin
+< You write like
+* > Like what? [leverage+7]
+    < I've been sitting here for an hour. Everything I can think of is nice
+* > Say something nasty for once [thrill+7]
+    < Your handwriting looks as if it had fallen downstairs
+    < That felt wonderful
+* > Good night, Flurin [reputation+7]
+    < Good night. I meant that. Second time in my life
