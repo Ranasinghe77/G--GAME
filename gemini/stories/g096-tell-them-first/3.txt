@@ -1,0 +1,55 @@
+== 3 | 10:35 PM: Two Pages | two-pages
+
+:: s3_ledger
+Ten-thirty-five ticks across the brass wall clock above the bar taps while warm amber light pools thick across the center mahogany tables. Neil MacLean uncaps a black fountain pen resting his elbow easy on the tabletop — bored of quiet warm-up jazz, waiting for the real story of tonight's debut vinyl to break open.
+
+You slide calm back into Booth Four across from Kirsty without asking if she minds sharing candlelight. Your wet trench drops wide across the leather seat behind you, leaving black silk straps and bare collarbones lit soft beneath warm glass votives while seven regulars glance sideways across rims of dark stout.
+
+Kirsty presses her palm flat over the yellow crease — yet one corner lifts a hair when a draft swells from the cellar door.
+
+You catch clear sight of blue ink curling beneath the torn staple corner: **CO-GUARANTOR: K. MUNRO — DEFAULT NOTICE 2 OF 2**.
+
+Not a rumor. Not a guess from a friend. Right there under wax light in Kirsty's own neat angled slant sits her exact initial proving she co-signed the exact unit she just threatened to shame you with.
+
+kirsty: Twenty-five minutes till eleven, {name}. You look tired of staring at old paper. Why not sign the buyout line quiet and let me handle Neil myself?
+
+"I'm not tired at all," you answer warm, resting your chin easy against two knuckles while watching her jaw clench. "I'm just amazed you printed page one without bothering to scrub the staple hole off page two."
+
+Zero polite refuge remains between you across four inches of scarred wood. Now every path forward rests strictly in your own hands.
+
+? Candlelight flickers over the exposed blue guarantor initial peeking from page two while seven regulars sip quiet around Booth Two and eleven o'clock creeps near. What is your next move?
+* Stand up brisk pointing toward Hamish's glowing red mixer booth, ready to put *both* pages onto the cellar microphone before eleven strikes. [ledger_to_mic] -> s4_mic
+* Keep your voice low across candlelight leaning toward the narrow coat hall where a blunt fifty-fifty bargain could burn both copies quiet. [ledger_to_steps] -> s4_steps
+* Leave Kirsty gripping her damp sleeve and glide back into Hamish's warm turntable corner for the last calm minutes before eleven. [ledger_to_corner] -> s3_corner
+
+:: s3_corner
+Low amber glow catches dust motes drifting calm over the stacked milk crates of white-label vinyl hugging Hamish Kerr's glowing red turntable corner. Out across the painted brick arch sit four mahogany booths bathed soft in wax light — close enough to see Neil MacLean tapping his pen against cream notebook paper, distant enough that amplifier hum shields every whispered word between you and Hamish.
+
+Hamish slides one spare stool closer beside his mixer shelf, letting the pale warmth of his rolled denim sleeve brush light against your bare arm without locking you behind the crates.
+
+hamish: Clock hits eleven in twenty minutes, {name}. The brass announce mic sits cold on channel three whenever you want the whole cellar looking right at Booth Four — or stay tucked over here watching Kirsty sweat by herself while I spin Side A first.
+
+{if deck_to_coat or coat_to_ledger}
+The dry steady pull in his grey eyes sends warm heat racing from your collarbone down to your boots — richer than label advances or bitter co-founder scores.
+{/if}
+
+Across beneath the arch, Kirsty glances impatient at her silver watch tapping her folded yellow paper loud once against the candle saucer.
+
+? Warm tube light glimmers against your bare silk shoulder inches from Hamish's calm smile while Kirsty taps her watch across Booth Four. Which move takes over?
+* Touch two fingertips warm over Hamish's wrist promising one loud minute on channel three before striding out to own the mic. [corner_to_mic] -> s4_mic
+* Step out calm toward the timber coat doorway ready to offer Kirsty a blunt fifty-fifty split and burn both papers clean. [corner_to_steps] -> s4_steps
+* Stay close behind the glowing red decks tilting your chin up toward Hamish's amused gaze while the room waits on eleven. [corner_to_mic_love] -> s4_mic
+
+:: s3_door
+Dim cedar boards smell light of wet wool and rainwater inside the quiet passage leading toward the cellar stairs and Argyle Street's wet pavement glow. Five slow paces back through the swinging felt curtain sit seven waiting regulars, warm wax light, Kirsty's torn default sheet, and your debut pressing spinning ready on red wax.
+
+Kirsty follows you through the curtain two seconds later, folding her burgundy lapels neat across her throat. For the first time all night, her practiced icy smile slips down into tired brittle frankness.
+
+kirsty: Look — stop bluffing about initials across the bar, {name}. You know I can't let a scout smell mess around our launch. Give me sixty percent of the pressing fee, keep forty for yourself, and we burn both pages over Booth Four's candle before eleven hits.
+
+She isn't offering charity — she's nervous you actually saw page two. Yet sixty-forty still hands her the lion's share unless you choose public fire, quiet romance, or walking out into rain unowned.
+
+? Wet wool drips quiet along the dim coat passage while Kirsty lays a tense sixty-forty compromise right across the threshold before eleven strikes. How do you answer?
+* Brush past her wool shoulder back into bright cellar light determined to take the announce mic and claim *all* of it live. [door_to_mic] -> s4_mic
+* Hold her tired stare steady in the passage weighing a blunt fifty-fifty split over Booth Four's brass candle. [door_to_steps] -> s4_steps
+* Slip quiet back across to Hamish Kerr's warm glowing turntable shelf choosing steel and sparks over co-founder bargains. [door_to_corner] -> s3_corner
