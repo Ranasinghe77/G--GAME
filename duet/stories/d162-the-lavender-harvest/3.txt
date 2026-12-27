@@ -1,0 +1,69 @@
+== 3 | The Fields | lavender-fields
+
+:: the_mill
+{if to_mill}
+You leave the square by the little lane between two cafés, and the noise of ten thousand people goes behind a wall and becomes the noise of a party in another house.
+{/if}
+The lane goes down to the river. Out of the square. Quieter. Under fig trees. To the old mill. Stone. Ivy. With a great wooden water wheel on its side. Turning. Slowly. Dripping. Creaking. And the river under it. Clear. Green. With a deep pool below the wheel.
+And nobody here. Just a few people who've followed you down the lane. And then stopped. At the top. And watched.
+And the mill race. The channel of water that comes down to turn the wheel. Fast. Cool. And beside it, a little stone ledge. Where you could sit. And put your feet in.
+? You've walked down the quiet lane under the fig trees to the old stone mill where the great wooden water wheel turns slowly over a deep green pool, and the few people who followed you have stopped at the top of the lane to watch.
+* Slip into the deep pool below the turning wheel and float there. [floated_pool]
+    You slip into the deep pool below the turning wheel. And float there. In lilac. With the wheel turning slowly above you. Dripping on you. And the people at the top of the lane watch. And then turn away. And leave you there.
+* Sit on the stone ledge with your feet in the cold mill race. [sat_race]
+    You sit on the stone ledge. With your feet in the cold mill race. And the water rushes over your ankles. And the wheel turns. And the lavender smell comes down from the hills. And you close your eyes.
+* Climb out along the mill's wall and walk away along the river out of the village. [walked_river]
+    You climb out along the mill's wall. And walk away. Along the river. Out of the village. Up the valley. Towards the hills. And the people at the top of the lane watch you go.
+-> rows_end
+
+:: the_rows
+{if odette_up}
+Odette doesn't want to go. She stands at the bottom of the white track and looks up. And then you pull. And she comes. Slowly at first. And then faster. And by the first field, she's walking ahead of you.
+{/if}
+The white track goes up. Between the rows. Lavender. On both sides. Waist high. Purple. Humming. With bees. Thousands. And the sun beating down. And the smell so thick it's like walking through honey.
+And in the fields, the pickers. With sickles. Cutting the lavender. In armfuls. Tying it. And they stop when they see the lavender queen coming up the track. And stand up. And wave their sickles. And cheer.
+And from the bottom of the hill, from the village, ten thousand people are looking up. Because they can see you. A lilac figure on the white track. Going up through the purple. With your straw hat.
+? You're walking up the hot white track between waist-high rows of humming purple lavender, the pickers with their sickles have stopped to cheer you, and ten thousand people down in the village are looking up at the lilac figure climbing through the purple.
+* Walk into the middle of a row and let the pickers cut the lavender all round you. [cut_round]
+    You walk into the middle of a row. And let the pickers cut the lavender all round you. Armful by armful. Until you're standing alone in a circle of cut stems. In lilac. And the pickers pile the cut lavender at your feet. And bow.
+* Take a sickle and cut an armful yourself, then hold it up for the village to see. [cut_armful]
+    You take a sickle. And cut an armful yourself. Badly. And hold it up. Over your head. For the village to see. And from the bottom of the hill, a cheer comes up. Ten thousand people. Faint. And huge.
+* Walk up the track with your arms out, running your hands along the tops of the rows. [hands_rows]
+    You walk up the track. With your arms out. Running your hands along the tops of the rows. On both sides. Purple. Soft. And the bees go up off them as you pass. Like smoke.
+-> the_pickers_lunch
+
+:: the_pickers_lunch
+Halfway up the hill, the pickers stop for lunch. Under the only tree on the slope. A big old almond tree. With a long table under it. Planks on trestles. And bread. Cheese. Tomatoes. Olives. Wine in jugs. Water in a stone jar. And forty pickers. Sunburnt. Laughing. Lavender in their hair and on their clothes and in their hands.
+And they see the lavender queen coming up the track. And clear a place. At the head of the table. And pour wine. And wait.
+And the oldest picker, a woman of eighty with a face like a walnut and a sickle still in her belt, says: The lavender queen eats with the pickers. That's the old way. Before the village got the festival. She ate up here. With us. And then she danced on the table.
+And forty pickers bang their cups on the planks.
+And down in the valley, the village can see the long table under the almond tree. And the lilac figure at the head of it.
+? Halfway up the hill under the only tree on the slope, forty sunburnt pickers have cleared the head of their long lunch table for the lavender queen, and the oldest says that in the old days she ate with the pickers and then danced on the table.
+* Eat with them, and then climb up and dance the length of the table among the jugs. [danced_table]
+    You eat with them. Bread and cheese and olives. And then climb up. Onto the table. And dance. The length of it. Among the jugs. In lilac. And forty pickers clap and stamp. And down in the valley, the village sees the lavender queen dancing under the almond tree, and a cheer comes up the hill.
+* Sit at the head of the table and let every picker come and put a sprig of lavender in your hat. [picker_sprigs]
+    You sit at the head of the table. And let every picker come. One by one. And put a sprig of lavender in your hat. Forty. Each one saying something. A blessing. A joke. A name. And the oldest one last, who puts in a sprig of rosemary instead, and winks.
+* Ask the oldest picker to dance on the table with you. [oldest_dance]
+    You ask the oldest picker to dance on the table with you. And she laughs. And climbs up. Eighty. With her sickle. And dances. Better than you. And forty pickers roar.
+-> the_hives
+
+:: the_hives
+{if danced_table}
+You come up from the lunch table with lavender stuck to your sandals and wine on your lips, and the pickers wave you off up the hill, still stamping on the planks.
+{elif picker_sprigs}
+You go on up the hill with forty sprigs of lavender and one of rosemary in your hat, and it smells like the whole hillside.
+{elif oldest_dance}
+The oldest picker climbs down from the table and tells you she was lavender queen sixty years ago, the last year it was done up here, and that you dance like her.
+{/if}
+At the edge of the top field, the hives. A long row of them. White. Wooden. Like little houses. Humming. And the bees going in and out. Thousands. Gold. In the sun. And a woman among them. In a white suit, but with the veil thrown back. Forty-nine. Brown. Calm. With bees on her bare hands. Ysolde.
+ysolde: Twenty years. Never stung. They're gentle. If you are.
+ysolde: The track goes on up past the hives. To the distillery. Or you can stop here. In the top row. Where nobody cuts till tomorrow.
+And she holds out her hand. With three bees walking on it. Slowly.
+? At the edge of the top field, the calm beekeeper with her veil thrown back stands among a long row of humming white hives with bees walking on her bare hands, and she's holding one out to you while the track goes on up to the distillery.
+* Hold out your hand and let the bees walk onto it from hers. [bees_hand]
+    You hold out your hand. And the bees walk onto it. From hers. Slowly. Three. Gold. Tickling. And they walk up your arm. Over the lilac. And stop on your shoulder. And stay. And Ysolde smiles.
+* Stand still among the hives with your arms out while the bees fly all round you. [arms_hives]
+    You stand still. Among the hives. With your arms out. And the bees fly all round you. Gold. Humming. Thousands. And none of them stings. And the pickers below stop to watch. And go very quiet.
+* Ask Ysolde to walk with you through the hives to the track. [walked_ysolde]
+    You ask Ysolde to walk with you. Through the hives. To the track. And she does. Slowly. Talking to the bees. And they part for you both.
+-> the_distillery_yard

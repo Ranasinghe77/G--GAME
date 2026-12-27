@@ -1,0 +1,77 @@
+== 4 | Midnight | river-finale
+
+:: the_countdown_stage
+{if lit_giant}
+You come out of the sparkler maze with the giant sparkler burned down to a stick in your hand, and the people who found their way to you by its light follow you all the way to the stage.
+{elif let_go_lantern}
+Your lantern is still up there somewhere when the boat reaches the steps, a little gold star among the fireworks, and people on the steps are pointing at it.
+{elif stood_rail}
+The rooftop crowd lifts you down off the rail and carries you down the warehouse stairs and out onto the embankment, still cheering.
+{elif danced_giant}
+You dance out of the sparkler maze with the last sparks still dying on your silver, and a long chain of people holding hands dances after you all the way to the stage.
+{elif held_lantern}
+You carry the lit lantern off the boat at the embankment steps and up to the stage, and set it down at the front, where it glows all through the countdown.
+{elif lay_roof}
+You come down off the warehouse roof with your silver warm from the tiles and your ears ringing, and the rooftop crowd waves from the rail above as you go.
+{elif counted_minutes}
+The bridge is still counting minutes when you come down out of the tower, and they carry on counting all the way to the stage.
+{/if}
+The countdown stage. On the embankment. Big. Lit. With a huge screen behind it showing the river and the fireworks and the crowds. And a microphone. And Ottoline. In black. With her headset. Waving you up.
+ottoline: Five minutes. You do the countdown. Then the fireboat takes you to the barge. For the finale.
+And you go up. Onto the stage. In silver. And the huge screen behind you shows you. To half a million people. On every bank. Every bridge. Every roof. And they roar.
+And the clock in the tower, far off over the water, says one minute to midnight, and the river goes strangely quiet.
+? You're up on the big lit countdown stage on the embankment with your face on the huge screen behind you for half a million people, it's one minute to midnight, and your friend is handing you the microphone for the countdown.
+* Do the countdown from ten, slowly, with half a million people shouting it back. [counted_down]
+    You do the countdown. From ten. Slowly. Into the microphone. And half a million people shout it back. Ten. Nine. Eight. And on one, every firework on the river goes up at once. And the fireboat is at the steps.
+* Do the countdown with your arms up, and make the crowd do it with their arms up too. [arms_countdown]
+    You do the countdown. With your arms up. And half a million people put their arms up too. And count. And on one, the river explodes. And the fireboat comes to the steps.
+* Pull Ottoline out from the wings to do the countdown with you, her first time on the stage. [pulled_ottoline]
+    You pull Ottoline out from the wings. To do the countdown with you. Her first time on the stage. And she does. Shaking. Into the microphone. And half a million people count with her. And she cries. And the fireboat comes.
+-> the_finale_barge
+
+:: the_finale_barge
+{if counted_down}
+The fireboat takes you from the steps out across the dark water to the barge while half a million people are still shouting the last number.
+{elif pulled_ottoline}
+Ottoline comes with you on the fireboat out to the barge, still shaking from the stage, holding your hand all the way, and says: I'm going to watch it. With my eyes. Not a screen.
+{elif arms_cannons}
+The fireboat brings you alongside the finale barge soaked and shining, and the old man on the barge looks at the water dripping off your silver and says: Good. You won't catch fire.
+{elif bow_figurehead}
+You ride the bow of the fireboat all the way to the finale barge, and step straight off it onto the barge's deck, and half a million people cheer the jump.
+{/if}
+The finale barge. In the middle of the river. Long. Flat. Covered in boxes and tubes and wires. Hundreds. The finale. Waiting. And at one end, a little wooden box on a stand. With a key. And a red button. And beside it, an old man. Eighty-three. In a duffel coat. With white hair and a face blackened at the edges with smoke. Ferdinand. The fireworks master.
+ferdinand: Fifty years I've fired the finale. From this box. On my own. Nobody's ever stood beside me.
+ferdinand: Push it, if you like. Or stand beside me while I do. Or. There's a little rowing boat tied at the back. Some people just want to be away from it all, in the middle of it.
+And the finale is waiting. And half a million people are waiting. And the whole river is dark. For a moment. Silent.
+? You're on the dark silent finale barge in the middle of the river beside the old fireworks master and his little wooden firing box with its red button, half a million people are waiting, and there's a little rowing boat tied at the back.
+* Press the red button for the finale. [pressed_button] -> finale_end
+* Climb down into the little rowing boat and row away downriver. [rowed_away] -> boat_end
+* Stand beside Ferdinand and ask him to press it with you. [pressed_together] -> box_end
+
+:: finale_end
+You press the button for the finale and half a million people cheer as the sky over the river explodes.
+You press it. And nothing happens. For one second. And then everything happens. Every tube on the barge. Every box. At once. Up. Into the sky. Hundreds. Thousands. Silver. Gold. Red. White. Bursting. Over the river. Over the bridges. Over the city. Filling the whole sky. So bright you can see every face on both banks. So loud the barge shakes under your feet.
+And you stand on the barge. In silver. In the middle of it. With the sky on fire over your head. And the light pouring down on you. And half a million people roaring. From every bank. Every bridge. Every roof. A sound bigger than the fireworks.
+And it goes on. Five minutes. Ten. And then the last one. A single silver shell. Huge. Bursting. And raining down. Slowly. Over the river. Like falling stars.
+And then dark. And silence.
+And then the cheering. Which goes on for half an hour.
+And the next morning, on every front page, the same picture. A tiny silver figure standing on a barge in the middle of a river, with the whole sky exploding above her.
+!end the_finale
+
+:: boat_end
+You row away downriver alone in a little boat while the fireworks burst over your head.
+You climb down into the little rowing boat. At the back of the barge. And untie it. And push off. And row. Away. Downriver. In the dark. In silver. Slowly.
+And behind you, Ferdinand presses the button. And the finale goes up. The whole sky. Silver. Gold. Red. Bursting. Over your head. And the light falls on the water all round you. And on you. And you stop rowing. And lie back in the boat. And watch it.
+And nobody sees you. Half a million people are looking up. At the sky. And there's just a little boat. Drifting. On the dark river. With a silver figure lying in it. Looking up too.
+And the boat drifts on. Under the next bridge. And the next. Out of the city. With the fireworks fading behind you. And the cheering. And the river getting dark. And quiet. And wide.
+And at the edge of the city, where the river bends, there's a little beach. Mud and reeds. And you pull up. And sit on the bank. In silver. And watch the last of the smoke drifting away over the city, gold in the street lights, and the stars coming out behind it.
+!end the_little_boat
+
+:: box_end
+The old fireworks master gives you his firing box and next year's show.
+You stand beside Ferdinand. And ask him to press it with you. And he looks at you. For a long time. And then takes your hand. And puts it on the button. And his on top of it. Old. Rough. Smelling of smoke. And you press it. Together.
+And the finale goes up. The whole sky. And half a million people roar. And you stand together on the barge. In the light. The old man and the spark queen.
+And when it's over, and the smoke is drifting away, and the cheering has gone on and on, he takes the key out of the firing box. Small. Brass. On a chain. And puts the chain round your neck.
+ferdinand: Fifty years. I'm eighty-three. My eyes aren't good enough for the wiring any more. Next year, you design it. I'll teach you. All year. And then you stand here. And somebody stands beside you.
+And the next year, on fireworks night, half a million people line the river. And on the finale barge, at midnight, a woman in silver with a brass key round her neck presses the button. And an old man in a duffel coat stands beside her, with his hand on top of hers.
+!end the_firing_box

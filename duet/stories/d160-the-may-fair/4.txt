@@ -1,0 +1,83 @@
+== 4 | Teatime | village-green-teatime
+
+:: meadow_run
+The farmer turns the cart out of the gate. Down the lane. Between the hedges. Away from the green. And the noise of the fair gets smaller behind you. The band. The bells. The cheering. And then it's just the horse's hooves. And the birds. And the hedges. White with hawthorn. Like your crown.
+And you lie back. In the hay. In white. And look up. At the sky. Blue. With little clouds. And the hedges going by.
+And at the bottom of the lane, a gate. And a field. And beyond it, the river meadow. Long grass. Buttercups. And the river. Wide. Slow. Clear. With willows.
+And the farmer stops the cart. And says: Off you go. I'll tell them you've gone.
+? The farmer has taken the hay cart away from the fair down a lane between hedges white with hawthorn and stopped at a gate, and beyond the field is the river meadow, all buttercups, with the wide clear river under the willows.
+* Run across the field and the meadow straight into the river. [ran_river]
+    You run. Across the field. Through the buttercups. Across the meadow. In white. With your crown. And straight into the river. And it's cold. Cold. And you shriek. And dive under. And come up laughing.
+* Walk slowly through the buttercups to the river and wade in. [walked_river]
+    You walk slowly. Through the buttercups. Up to your knees. Gold. To the river. And wade in. Slowly. Up to your waist. Your shoulders. And float.
+* Sit on the gate for a while listening to the fair far off, then go down to the river. [sat_gate]
+    You sit on the gate. For a while. Listening to the fair. Far off. The band. The bells. A cheer. And then you climb down. And go down to the river.
+-> meadow_end
+
+:: squire_run
+{if sat_old_man}
+You wade all the way down the stream after the five hundred ducks and climb out by the weir, dripping, and sit down on the bench beside the old man in tweed, and he doesn't look surprised at all.
+{/if}
+The old man. Eighty-six. In a tweed suit. Very straight. With a walking stick and a white moustache. And a face that's laughed a lot.
+hector: Hector Lumley. My family has owned the green for three hundred years. I danced round that maypole every May for sixty years. I can't any more. My knees.
+hector: I sit here now. And watch the ducks. And think about who should have the green when I'm gone. My nephew wants to build on it.
+And up on the green, two thousand people. The fair. The maypole. The band. And they've seen the May queen sitting on the squire's bench by the stream. And they're coming down. To see.
+And he takes a folded paper out of his jacket. Old. With a red seal.
+? You're sitting on the bench by the weir beside the old squire whose family has owned the village green for three hundred years, he's afraid his nephew will build on it, two thousand people are coming down from the fair to see, and he's taken out an old folded paper with a red seal.
+* Ask him what the paper is. [asked_paper]
+    You ask him what the paper is. And he unfolds it. And it's the deed. To the green. Three hundred years old. And at the bottom, a space. For a name.
+* Ask him to come and dance one dance round the maypole with you, slowly. [asked_dance]
+    You ask him to come and dance one dance round the maypole with you. Slowly. And he laughs. And says: My knees. And then says: Oh, why not. And you help him up.
+* Stand up on the bench so the whole crowd coming down from the green can see you both. [stood_bench]
+    You stand up on the bench. So the whole crowd coming down from the green can see you both. In white. Dripping. Beside the old squire. And they stop. And see. And cheer.
+-> squire_end
+
+:: the_throne
+{if straight_face}
+The baker of the last pie, the one you smiled at, is a man of ninety who has entered every year for sixty years and never won, and he sits down on the grass and weeps into his apron.
+{elif acted_pies}
+All twenty bakers are still arguing about who won when you leave the pie stall, and the judge has given up and is eating a slice of each with his eyes shut.
+{elif table_pie}
+The judge helps you down off the trestle table with great ceremony, and pins a pie stall rosette to your wet sash, and says it's the first time it has gone to the person eating.
+{/if}
+At teatime, the throne. A big wooden chair. Old. Carved. Covered in flowers. Hawthorn. Bluebells. Cowslips. Daisies. On a little stage at the end of the green. And the whole village round it. Two thousand people. Sitting on the grass. With their tea. Waiting.
+And you walk to it. Dripping. In white. With your hawthorn crown soggy and lopsided. And the green laughs. And cheers. Because the May queen is always wet by teatime. That's how they know it's been a good fair.
+And Bryony, on the stage, holds up a new crown. Bigger. Every flower on the green. And gold ribbon.
+? It's teatime and you're walking dripping and lopsided to the flower-covered throne at the end of the green, two thousand people are laughing and cheering because the May queen is always wet by teatime, and your friend is holding up the great new crown of every flower.
+* Sit on the throne and let Bryony crown you. [sat_throne]
+    You sit on the throne. Dripping. On the flowers. And let Bryony crown you. And she does. With her hands shaking. And says: Twenty-five. I broke my ankle. And now look.
+* Stand on the throne's seat to be crowned so the back of the crowd can see. [stood_throne]
+    You stand on the throne's seat. To be crowned. So the back of the crowd can see. And Bryony climbs up on a box to reach. And puts it on your head. And you both nearly fall. And the green roars.
+* Make Bryony sit on the throne first, just for a moment, before she crowns you. [bryony_throne]
+    You make Bryony sit on the throne first. Just for a moment. In her flowery dress and wellies. And she does. And the green sees. And cheers her. And then she gets up, crying, and crowns you.
+-> queen_end
+
+:: meadow_end
+You run off the green across the fields to the river meadow and swim in the cold river alone.
+And you swim. In the river. Under the willows. In white. With your hawthorn crown floating beside you. Slowly. Downstream. Past the meadow. Past a heron standing on one leg in the shallows, who watches you go by and doesn't move. Past cows on the bank, chewing.
+And the fair goes on without you. Far off. Over the fields. The band. The bells. And a great cheer at teatime, when they crown somebody else. Or nobody. And you don't mind.
+And at the bend, there's a little beach. Pebbles. And you climb out. And lie on the warm stones in the sun. In wet white. With buttercup pollen stuck to your legs. And shut your eyes.
+And when you open them, Bryony is sitting beside you. In her flowery dress. With her wellies off. And her feet in the river.
+bryony: The farmer told me. He said you looked like you were escaping.
+bryony: Twenty-five. Broken ankle. I'd have escaped too.
+And she puts the soggy hawthorn crown back on your head. And lies down beside you on the stones. And the two of you listen to the fair, far off, until the sun goes down behind the willows.
+!end the_river_meadow
+
+:: queen_end
+You are crowned May queen on the throne of flowers while the whole green cheers.
+And the crown is on your head. Every flower on the green. Heavy. Sweet. Gold ribbons hanging down. And you stand up. On the stage. In white. Still wet. Dripping on the flowers. And two thousand people stand up on the grass. And cheer. And throw petals. And hats. And the brass band plays. And the morris dancers jingle. And the church bells ring.
+And Peggy, in her cardigan, brings you a cup of tea. And says: First throw. Forty-one years. And winks.
+And the whole village dances. Round the maypole. Again. Badly. With the ribbons all tangled. And the May queen in the middle. And it goes on until the sun goes down behind the church and the lanterns come on round the green.
+And the next year, in the village hall, there's a new photograph on the wall. Between five hundred years of May queens. A woman in white on a throne of flowers. Soaking wet. Crown lopsided. Laughing so hard her eyes are shut.
+!end the_may_queen
+
+:: squire_end
+The old squire gives you the village green and the maypole.
+hector: I've been waiting for somebody to come down to the stream. Every year, the May queen stays up on the green. Nobody comes to see the old man by the ducks.
+hector: Except you.
+And he unfolds the paper. The deed. Three hundred years old. To the green. And the maypole. And the stream. And the bench.
+hector: Not to you. To the village. But someone has to keep it. Hold the deed. Say no to my nephew. Every year. And make sure there's a May queen.
+And he takes a pen from his jacket. And writes. Slowly. In the space at the bottom. Your name. As keeper. And signs it.
+And two thousand people, standing on the bank of the stream, who have watched the old squire write on a piece of paper, don't know what it means. And then Bryony reads it out through her megaphone. And they understand. And the cheer goes all the way up the green to the maypole and rings the church bells by itself.
+And every May after that, a woman with a three-hundred-year-old deed in a frame on her wall chooses the May queen, and sits on the bench by the stream with an old man in tweed, and watches the ducks.
+!end the_village_green
