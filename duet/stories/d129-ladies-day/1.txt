@@ -1,0 +1,32 @@
+== 1 | Noon | racecourse-entrance
+
+:: the_hats
+The racecourse is the greenest thing you have ever seen. A great oval of turf, mown in stripes, with white rails round it, and in the middle of it, a lake, and swans. And all along one side, the grandstand. Huge. White. Old. Five storeys of it. With flags on top. And forty thousand people.
+And the hats. Every hat in the country. Feathers. Flowers. Wide brims. Tiny ones on the side of the head. Hats like birds. Hats like boats. Hats like cakes. Bobbing over a sea of silk and linen and morning suits.
+You're in a bodysuit. Racing silk. Emerald green, with gold sleeves and a gold sash. Close. Shining. Like a jockey's colours, but cut for you. From your throat to your ankles. And gold heels. And a hat. Small. Emerald. With a gold feather.
+Henrietta, forty-five, in a navy dress and a hat like a satellite dish, straightens it.
+henrietta: The old owner's colours. Emerald and gold. Thirty years his horse has run the big race. Never won. He wants the whole course to see his colours today.
+henrietta: Forty thousand people in their best clothes. And not one of them is wearing what you're wearing.
+henrietta: If you've had enough at any point, any steward will take you to the owners' room. Quiet. Tea. Nobody.
+And the first race starts. With a roar. And the ground shakes under your heels.
+? You're at the racecourse on its grandest day in a close-fitting bodysuit of emerald and gold racing silk with a matching hat, and the first race has just started with a roar.
+* Turn to watch the first race go past from where you stand, in your colours. [watched_first]
+    You turn. And watch the first race go past. From where you stand. On the lawn by the rail. Fifteen horses. Thundering. So close the turf flies. And the jockeys in their colours. And not one of them in emerald and gold. And the people round you on the lawn are looking at you, not the race.
+* Ask Henrietta about the table she danced on twenty years ago. [asked_table]
+    henrietta: The champagne bar. Third table from the window. I was twenty-five. The stewards made me get down. I've never been allowed back on a table since.
+    And she adjusts her enormous hat.
+    henrietta: Somebody should get back on it.
+* Walk a little way along the lawn first, so people start to turn. [walked_lawn]
+    You walk a little way along the lawn. In emerald and gold. Past the hats. And they turn. One by one. Then all at once. A whole row of hats, turning to follow you. And a man in a morning suit drops his race card. And a woman in a hat like a peacock says, quite loudly: Well.
+-> arrival_choice
+
+:: arrival_choice
+Henrietta takes you to the gate in the white rails.
+henrietta: Three ways in to the owners' lawn. Everybody arrives the way they want to be seen.
+henrietta: The helicopter. From the pad behind the stables. It lands on the lawn in front of the grandstand, and you step out in front of forty thousand people.
+henrietta: The carriage. Open. Four white horses. Down the drive in front of the stands, like the old days.
+henrietta: Or you walk. Straight across the course. On the turf. Between races. Where nobody's allowed. Every eye in the grandstand.
+? Your friend says you can arrive on the owners' lawn by helicopter, by open carriage with four white horses, or by walking straight across the forbidden turf of the course.
+* Take the helicopter. [by_helicopter] -> the_helicopter
+* Take the open carriage. [by_carriage] -> the_carriage
+* Walk across the turf. [by_turf] -> the_turf
