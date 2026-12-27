@@ -1,0 +1,72 @@
+== 2 | The Coaster Side | wooden-coaster
+
+:: coaster_queue
+{if to_coaster_open}
+You walk up the hill unzipping the silver jacket. And by the top, it's open. All the way. Swinging. And the electric blue underneath is blazing in the neon. And the queue for the coaster, three hundred people all down the hill, turns to watch you walk up past them.
+{/if}
+The old wooden coaster is white and creaking and enormous, a tangle of beams and track going round and round the top of the park. And at the top of the queue, the station. And the train. Six little cars, painted red, with lap bars.
+And the operator, a big man with a moustache, waves you to the front of the queue. Past everybody. And the queue doesn't mind. They want to see.
+And he says: Three ways to ride her. Front car, with nothing in front of you but the drop. Back car, where she whips you hardest round the bends. Or the walk. Up the maintenance track, to the top of the lift hill, before the train goes. The old staff dare. Harness and rail all the way.
+And three hundred people in the queue are waiting.
+? The coaster operator has brought you to the front of the queue and offered you the front car, the back car, or a walk up the maintenance track to the top of the lift hill.
+* Ride in the front car, with nothing in front of you but the drop. [front_car] -> the_front_car
+* Ride in the back car, where it whips you hardest. [back_car] -> the_back_car
+* Walk up the maintenance track to the top of the lift hill. [track_walk] -> the_track_walk
+
+:: the_front_car
+You climb into the front car. Alone. And the lap bar comes down. And the train clanks. And starts up the lift hill.
+Click. Click. Click. Slowly. Up. Into the night. Over the park. With the neon falling away under you and the sea opening out beyond, black, and the town lit up along the shore. And the whole park below. Thousands of people. And the queue, all looking up at the front car, and the woman in silver and blue at the front of it.
+And at the top, the train stops. For one second. At the edge. And there's nothing in front of you. Nothing. Just the drop. And the dark.
+And you take your hands off the bar.
+? You're in the front car at the very top of the lift hill, with nothing in front of you but the drop, and your hands are off the bar.
+* Throw both arms up and scream all the way down. [screamed]
+    You throw both arms up. And the train goes over. And drops. And you scream. All the way down. Arms up. In silver and blue. With the jacket flying open and the wind tearing at you. And the whole queue below hears you, and screams with you, and the sound goes all round the park.
+* Pull the jacket off your shoulders at the top, so it streams behind you on the drop. [jacket_stream]
+    You pull the jacket off your shoulders. At the top. So it's just held by your arms. And the train goes over. And the jacket streams out behind you, silver, like a cape, all the way down the drop. And you're in electric blue at the front of the coaster, flying, and the park below roars.
+* Stay totally silent the whole ride, arms up, eyes open. [silent]
+    You stay silent. The whole ride. Arms up. Eyes open. Down the drop. Round the bends. Over the hills. Not a sound. And everybody else on the train is screaming. And the queue sees the woman in the front car with her arms up and her mouth shut, and starts to laugh, and cheer.
+-> coaster_exit
+
+:: the_back_car
+You climb into the back car. Alone. And the lap bar comes down. And the train clanks, and starts up the lift hill, and the whole train in front of you, full of people, is twisting round in their seats to look back at the woman in silver.
+And at the top, the front of the train goes over. And then the middle. And then the back car is pulled over the edge, and it doesn't drop, it's flung. Whipped. Down the drop. And round the first bend so hard you're pressed into the side of the car. And up. And over. And you leave your seat. Just for a second. Floating. Over the lap bar. In the air. Over the park.
+And the people in the cars in front are screaming.
+? You're in the back car being whipped round the old wooden coaster, lifted out of your seat over every hill.
+* Unzip the jacket all the way and let it fly open on every hill. [jacket_open]
+    You unzip the jacket. All the way. And it flies open. On every hill. Silver wings. And the blue underneath blazes in the lights. And the people in the cars in front, who are twisted round to look, see it every time you float out of your seat. And so does the queue. And so does half the park.
+* Hold the bar with one hand and wave at the queue with the other on every bend. [waved_queue]
+    You hold the bar with one hand. And wave with the other. At the queue. On every bend. As the back car whips round. And the queue waves back. Three hundred people. And you go round again, and wave again, and they wave again, and by the last bend the whole hill is waving.
+* Hold on with both hands and laugh so hard you can't stop. [laughed]
+    You hold on with both hands. And laugh. So hard you can't stop. All the way round. Over every hill. And the people in front start laughing too. And by the end, the whole train is laughing, not screaming, and the operator in the station says he's never heard that in thirty years.
+-> coaster_exit
+
+:: the_track_walk
+The operator clips a harness round you. Over the silver jacket. And a line to a steel rail that runs up the side of the lift hill. And you walk.
+Up the maintenance track. Beside the rails. On narrow wooden boards. Up and up. Into the dark. Over the park. With the old white beams creaking under you and the wind coming off the sea and the neon falling away below.
+And everybody in the park can see you. A silver figure, walking up the side of the roller coaster. Slowly. Into the sky.
+And at the top, a little platform. The highest point in the park. And the whole town spread out below. And the sea. And the moon.
+And below you, the train, waiting in the station. And the operator, looking up.
+? You've walked up the coaster's maintenance track in a harness and you're standing on the little platform at the very top of the lift hill, the highest point in the park.
+* Take off the silver jacket and stand at the top in electric blue. [blue_at_top]
+    You take off the silver jacket. At the top. In the wind. And stand there. In electric blue. At the highest point in the park. With the moon behind you. And the whole park, below, sees a flame of blue at the top of the roller coaster, and goes quiet, and then roars.
+* Wave the train up, and stand at the top as it clicks up past you. [waved_train]
+    You wave the train up. And it starts. Click. Click. Click. Up the lift hill. Towards you. And as it passes the platform, slowly, every person on it reaches out to touch your hand. Twenty people. One after another. And then the train goes over the top and drops away screaming, and you're alone again.
+* Sit down on the edge of the platform with your feet dangling over the park. [sat_top]
+    You sit down. On the edge of the platform. Clipped on. With your feet dangling over the park. In silver. And look out. At the whole town. The sea. The moon. And down at the thousands of tiny people. And sit there for a long time, while the coaster goes round and round below you, and everybody on it looks up.
+-> coaster_exit
+
+:: coaster_exit
+At the exit of the coaster, there's a little old wooden booth where they sell the photos taken on the drop.
+And there's a crowd round it. Hundreds. Pushing. Because the photo on the screen is you.
+And the man in the booth has turned it up as big as it'll go. And it's on every screen in the booth. You, on the roller coaster, in silver and blue, at the very best moment.
+And Cornelius, the old man who built the park, is standing in front of the screen. Eighty. Small. In a tweed jacket. With his ring of keys in his hand. And he's looking at the picture. And he says, very quietly, to nobody: That's what I built it for.
+And then he sees you. And holds out the ring of keys. And smiles.
+cornelius: The flume next, I hear. Lou's waiting. She's been waiting fifteen years for somebody to ride it right.
+? Your photo on the coaster is on every screen at the photo booth, and the old man who built the park is holding out his ring of keys and pointing you to the log flume.
+* Buy the photo, sign it, and give it to Cornelius. [signed_photo]
+    You buy the photo. And sign it. And give it to Cornelius. And he holds it in both hands. And looks at it for a long time. And puts it in his inside pocket. And says: That's going on the wall. Whatever they build here.
+* Take his arm and walk with him to the log flume, in front of the whole crowd. [took_arm]
+    You take his arm. And walk with him. To the log flume. Through the whole crowd. The old man who built the park and the woman in silver and blue. Slowly. And the crowd follows you. Hundreds of them. All the way across the park.
+* Climb up onto the booth's roof and wave to the crowd, then run for the flume. [booth_roof]
+    You climb up onto the booth's roof. And wave. To the crowd. Hundreds of them. In silver and blue. And they cheer. And you jump down. And run. For the flume. And they run after you.
+-> the_flume_top

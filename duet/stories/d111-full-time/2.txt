@@ -1,0 +1,42 @@
+== 2 | The First Half | stadium-floodlights
+
+:: pitch_kickoff
+You walk out with the teams.
+Between the two lines of players, out of the tunnel, into the light. And the noise hits you like a wall. Sixty thousand people. On their feet. On four sides. Going up into the sky. Flags. Scarves. Flares. And the floodlights so bright the night is gone.
+And halfway out, you unzip the tracksuit. And step out of it. And leave it on the grass. And walk on. In green and gold sequins. Under the floodlights. Between the two teams.
+And the sequins catch the light. All of it. And throw it back at sixty thousand people.
+And the stadium sees the mystery guest.
+And the noise doubles.
+And the players either side of you, who have walked out at a hundred finals between them, are grinning. The home captain, a big defender with a shaved head, leans over and says: Don't trip. And the away captain says: Don't listen to him. And the cameras run backwards in front of you all the way out, and on the giant screen, the stadium sees the two teams and, between them, a column of gold.
+And on the centre circle, the referee is waiting with the ball. And holds it out. To you.
+? You've walked out with the teams in green and gold sequins under the floodlights, sixty thousand people are roaring, and the referee is holding out the match ball to you.
+* Take the ball and kick it off yourself, as hard as you can, to start the final. [kicked_off] -> pitch_half
+* Take the ball, hold it over your head, and turn to all four stands. [held_ball] -> stand_half
+* Hand the ball back, bow to the referee, and walk off up the tunnel steps to the box. [bowed_ref] -> box_half
+
+:: stand_kickoff
+You go up the stairs into the north stand.
+And come out at the top of a steep cliff of people. Ten thousand of them. The loudest end. Standing. Singing. Banging drums. With a sea of green flags. And smoke. And the pitch far below, under the lights.
+And you unzip the tracksuit. And let it fall.
+And the people round you see. Green and gold sequins. And go: It's her! And the word goes down the stand, row by row, like a ripple, until the whole north end is turned round, looking up at you.
+And on the giant screen, over the south stand, the camera finds you. And there you are. Forty feet high. In sequins. In the middle of the north end.
+And the singing changes. To your colours. To you.
+And the drummer at the front of the stand, a woman with a bass drum strapped to her chest, turns round and hands you her sticks. And the fans either side of you put their arms round your shoulders. And somebody ties a green scarf round your wrist. And somebody else ties a gold one round the other.
+And the teams kick off, and nobody in the north end is watching.
+? You've dropped your tracksuit at the top of the loudest stand, the whole north end has turned round to look at you, and you're forty feet high on the giant screen.
+* Climb onto the seat and lead the north end's song, both arms up. [led_song] -> stand_half
+* Let the fans lift you up and pass you down the stand over their heads. [passed_down] -> pitch_half
+* Wave to the camera, and take the steps up to the broadcast box. [waved_camera] -> box_half
+
+:: box_kickoff
+You take the lift up to the broadcast box.
+It's a long glass room hanging under the roof of the main stand, right over the halfway line. With the whole pitch below, green and tiny, and the whole stadium round it, and the floodlights level with your eyes. And inside, desks and screens and cameras and two commentators in headsets, talking very fast to the whole country.
+And when you come in, in the tracksuit, they look round. And keep talking. And then the director, at the big desk at the back, with forty screens, says: Is that her?
+And you unzip the tracksuit. And step out of it. In green and gold sequins. In the glass box over the stadium.
+And the director points one camera at you. And puts it on the giant screen.
+And the commentators, without stopping, say: Well. It seems the mystery guest has joined us in the box. And one of them, an old former player with silver hair, stands up and offers you his seat, and the country hears him say it.
+And sixty thousand people look up at the glass box under the roof. And see the mystery guest, in sequins, looking down at them.
+? You're in the glass broadcast box over the halfway line in your green and gold sequins, and the director has just put you on the giant screen in front of sixty thousand people.
+* Sit on the commentators' desk and do the first minute of commentary, live. [commentated] -> box_half
+* Press your hands on the glass and wave down at the whole stadium. [hands_glass] -> stand_half
+* Ask the director for the lift down to the pitch for the second half. [lift_pitch] -> pitch_half

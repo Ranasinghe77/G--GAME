@@ -1,0 +1,49 @@
+== 3 | The Upper Floors | department-store
+
+:: sports_floor
+{if lift_two}
+Gideon takes you up. Past the furniture floor. Humming. And stops at sports. And opens the gate. And says: I always skip the beds. Too many people asleep in them.
+{/if}
+The sports floor is loud. Bikes and boats and tents and racks of shoes and a treadmill that somebody is running on in jeans. And at the end of the floor, up the whole back wall, through a gap in the ceiling and right up into the floor above, a climbing wall. Grey. With coloured holds. Three floors high. And a crowd round the bottom. And a woman in a harness, waiting with a rope.
+And Priya's card, on the bottom hold: Sports floor. Something to wear. A harness. Climb to the bell.
+And at the very top of the wall, three floors up, by a hole in the ceiling, a brass bell.
+And the crowd round the bottom are already chanting. Bell! Bell! Bell!
+And beside the climbing wall, the brass doors of Gideon's lift.
+? On the sports floor, there's a climbing wall three floors high with a brass bell at the top, and the crowd is chanting at you to climb it.
+* Put on the harness and climb the whole wall to the bell, in black. [climbed_bell] -> food_hall
+* Put on the harness, climb halfway, and hang there waving before you go on to the top. [hung_halfway] -> food_hall
+* Ring the little bell by the lift instead, and let Gideon take you up. [lift_three] -> tea_room
+
+:: food_hall
+You climb. Up the climbing wall. In black. In a harness. Barefoot, with the red heels tied to your belt by their straps. Hold after hold. Up the back wall of the sports floor. Through the gap in the ceiling. Into the floor above. And the crowd follows you up the escalators to keep watching.
+{if hung_halfway}
+And halfway, you stop. And hang there. On the rope. And wave. Both arms. And the crowd below screams, and you go on.
+{/if}
+And at the top, you ring the bell.
+And you're in the food hall. Hanging on the wall at the top of the climb. Over a floor of marble counters and cakes and cheese and chocolate and fish on ice and a great champagne bar in the middle. Full of people. Who've all turned round at the bell.
+And the woman with the rope lowers you down. Slowly. Over the food hall. Over the cheese counter. And sets you down, in black, in a harness, on the marble floor beside the champagne bar.
+And Priya's card, on the bar: Food hall. Something to wear. Cream.
+And a cake. A giant one. Shaped like the store. With a hundred candles.
+? You've climbed to the bell and been lowered into the crowded food hall, and Priya's card on the champagne bar beside a giant cake says: something to wear, cream.
+* Blow out the hundred candles, then let the crowd smear one finger of cream on your cheek each. [cream_cheek]
+    You blow out the hundred candles. All of them. In three breaths. And the food hall cheers. And then the crowd comes forward, one by one, and each person puts one finger of cream on your cheek. For luck. Until your face is white with it, and you're laughing so hard you can't see.
+* Sit on the bar, scoop up cream with both hands, and throw it at the crowd. [threw_cream]
+    You sit on the champagne bar. In black. And scoop up cream. Both hands. From the cake. And throw it. At the crowd. And they shriek. And throw it back. From the cake. From the dessert counter. From everywhere. And in a minute, the whole food hall is a cream fight, and you're in the middle, white to the elbows.
+* Ask the crowd to lift you onto the cake's top tier, and stand there among the candles. [on_cake]
+    You ask the crowd to lift you onto the cake. And they do. Up. Onto the top tier. Which is a wooden stand inside, thank goodness. And you stand there. In black. Among the hundred candles. Barefoot in cream. On top of a cake shaped like the store. And the food hall goes completely mad.
+-> tea_room
+
+:: tea_room
+{if lift_three}
+Gideon takes you up. Past the food hall. Humming. And stops at the tea room. And opens the gate. And says: Never liked climbing walls. Or cake fights.
+{/if}
+The tea room is on the top floor. Old. Quiet. Pink. With palms in brass pots and little marble tables and a string trio and, in the middle, under a glass dome, a white grand piano.
+And it's full of old ladies. Hundreds of them. In hats. Having tea. Who all came to the store's fiftieth birthday, and its seventy-fifth, and are not missing this one.
+And they put down their cups. And look at you. In black. Possibly with cream on.
+And at the window table, with a silver teapot, a tiny woman of eighty-four, in pearls, with a cane, who doesn't put down her cup at all. Harriet Lambourne. The owner.
+And Priya's card, on the piano: Tea room. Something to wear. Pearls. And the lid of the piano.
+And a string of pearls.
+? You've arrived in the quiet pink tea room full of old ladies in hats, and Priya's card on the white grand piano says to wear pearls and the lid of the piano.
+* Put on the pearls, climb onto the piano lid, and lie along it while the trio plays. [lay_piano] -> grand_staircase
+* Put on the pearls and dance on the piano lid for the old ladies, carefully. [danced_piano] -> grand_staircase
+* Put on the pearls and go and sit with Harriet, and ask her about the store. [sat_harriet] -> the_roof

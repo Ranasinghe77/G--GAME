@@ -1,0 +1,57 @@
+== 4 | The Big Drop | log-flume
+
+:: the_flume_top
+You climb the wooden steps to the top of the log flume.
+Up the side of the fake mountain. Sixty feet. With the channel of white water rushing beside you, and the whole park falling away below. And at the top, a little station. And a log. Hollowed out. Wooden. With four seats.
+And Lou, at the controls, with her hand on a big red button.
+lou: Fifteen years I've run her. I rode her standing up once, on my first day. Nearly got fired. Nobody's done it since.
+lou: You stand at the front. Hold the bar on the nose of the log. Knees bent. Lean back on the drop. The pool's deep. The splash is big. The bridge gets soaked.
+lou: Or you sit. Nobody minds.
+And below, at the bottom of the drop, the bridge across the splash pool. Packed. Hundreds of people. Phones up. The whole town. And the photographer from the local paper, at the front, with a camera as big as a dog.
+{if took_arm}
+And Cornelius, who climbed every step with you, is standing beside Lou at the controls.
+{/if}
+And the log moves off.
+Down the channel. Round a bend. Through a little tunnel. Out again. And up. Up the lift. To the top of the drop.
+And it stops. At the edge.
+? You're in the log at the very top of the sixty-foot drop over the splash pool, and the whole town is on the bridge below with their phones up.
+* Stand up at the front of the log, hold the bar, and ride the drop standing. [stood_drop] -> splash_end
+* Sit, ride it down, and then slip away afterwards to the lazy river. [sat_slipped] -> swim_end
+* Climb out at the top, and go and stand with Cornelius by the controls. [went_cornelius] -> key_end
+
+:: splash_end
+You come down the big drop standing up and the whole bridge gets soaked.
+You stand up. At the front of the log. In electric blue. Knees bent. Hands on the bar on the wooden nose. And Lou, at the top, says: Lean back. And the log tips over the edge.
+And drops.
+Sixty feet. Down the white water. And you're standing. Leaning back. Arms locked. Hair streaming. The whole town below you, coming up fast. And you're screaming and laughing at once. And the camera on the bridge goes off like a machine gun.
+And the log hits the pool.
+And the splash goes up. Huge. White. Thirty feet. Over the bridge. Over everybody. Over the photographer and his camera as big as a dog. And comes down on all of them.
+And they don't care. Hundreds of people. Soaked. Screaming. Cheering. And the log floats out of the splash, slowly, with you still standing in it, dripping, arms up.
+The next morning, the front page of the local paper is one photograph. A woman in electric blue, standing at the front of a wooden log, leaning back, halfway down a waterfall, with the whole town below her on a bridge, and a wall of white water about to hit them.
+And underneath: The Park Is Full.
+And Cornelius, the following week, doesn't sign anything.
+!end the_splash
+
+:: swim_end
+You swim the lazy river alone after the park shuts, under the stars.
+You ride the drop sitting down. And scream. And get soaked. And the bridge cheers anyway. And then, in all the noise and the splash and the crowd, you slip away. Out of the log. Down the side of the pool. Back to the lazy river.
+And you wait. In the steam. Behind a palm tree in a pot. While the park empties. While the rides stop, one by one. While the neon goes off. While the last of the crowd goes out of the gates and the stallholders pull down their shutters and the old wooden coaster stops rattling.
+And then it's quiet. And dark. Except for the lazy river, which nobody has turned off, still lit green from underneath, still steaming, still flowing round and round.
+And you get in. In electric blue. Alone. And float. Round the whole river. Under the empty bridges. Through the dark tunnel with its fairy lights. Past the palm trees. On your back. Looking up at the stars over the old park.
+And on the third time round, somebody is sitting on the last bridge with their feet over the edge. Lou. In her wellies. With two cups of tea.
+lou: Fifteen years. I always wanted to do that.
+And she takes her wellies off, and gets in.
+!end the_night_swim
+
+:: key_end
+The man who built the park gives you his ring of keys.
+You climb out of the log at the top. And Lou stares. And the bridge below groans. And you walk across the little station. To Cornelius. By the controls. And stand with him. At the top of the mountain he built. Looking out over the whole park, full, lit up, for the last time.
+cornelius: Sixty years. I built every one of them. The coaster. The wheel. The flume. With my hands, mostly.
+cornelius: They want to knock it down for flats. I'm eighty. I can't run it any more.
+He looks at you. In blue. In the neon.
+cornelius: Frankie says you filled it tonight. On your own. In one night.
+And he takes the ring of keys out of his pocket. Old. Heavy. Brass and iron. A key for every ride. And puts it in your hand.
+cornelius: Then you run it. With Frankie. Every September. One night. Full.
+And then he presses the big red button himself. And the empty log goes over the drop. And hits the pool. And soaks the whole bridge. And the town cheers. And he laughs like it's 1965.
+And every September after that, the old park opens for one night, and it's always full, and at the end of the night, a woman with a ring of brass keys on her belt rides the log flume standing up.
+!end the_old_key

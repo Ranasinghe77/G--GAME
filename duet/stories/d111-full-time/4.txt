@@ -1,0 +1,102 @@
+== 4 | Full Time | stadium-night
+
+:: pitch_full
+At full time, the score is two each, and the final goes to penalties, and you're on the pitch.
+{if ran_pitch}
+You ran the whole length of the pitch at half-time, arms out, in front of all four stands, and the north end has been singing your run ever since.
+{elif danced_stage}
+You danced for all four minutes in the spotlight on the half-time stage, and the drummers threw their sticks in the air at the end.
+{else}
+You came back down for the second half, and spent it on the touchline beside Nadia, and every time the ball went out of play, the cameras found you instead.
+{/if}
+And now it's penalties. And the stadium is so tense it's silent. Sixty thousand people, not breathing. And the players in two lines on the halfway line, holding hands. And the goalkeeper on the line.
+And Marisol Vega, the captain of the women's team, in her club suit, who is presenting the cup, is standing beside you on the touchline. Thirty-one. Tall. Very calm. Holding the cup. Silver. Huge. With green and gold ribbons.
+marisol: I've never played in front of a crowd half this size. I've never lifted anything bigger than a medal.
+marisol: Whoever wins, I hand this over. And then I walk off. And nobody remembers.
+And the first penalty goes in. And the stadium explodes. And then goes silent again.
+? It's penalties at the end of the cup final, the stadium is silent between every kick, and the women's captain beside you is holding the cup she'll present.
+* Hold her hand on the touchline for every penalty, in front of the cameras. [held_marisol]
+    You hold her hand. On the touchline. For every penalty. In front of the cameras. In green and gold. And she holds yours, very tight. And the cameras find you. Two women, holding hands, by the cup. And every penalty, the stadium looks at the goal, and then at the two of you, and then at the goal.
+* Walk out to the halfway line and stand with the home players, holding hands in their line. [joined_line]
+    You walk out to the halfway line. In sequins. And the home players, without a word, open their line. And you stand in it. Holding hands with a defender on one side and a striker on the other. Green and gold among the green shirts. And the stadium sees, and roars, and goes silent again for the next kick.
+* Stand on the touchline facing the north end, with your back to the goal, and conduct their singing. [conducted]
+    You stand on the touchline. Facing the north end. With your back to the goal. And conduct them. Both arms. Through every penalty. Up for the home kicks. Down, hush, for the away ones. And ten thousand people follow your arms. And the away penalty taker, hearing the hush, misses.
+-> trophy_end
+
+:: stand_full
+At full time, the score is two each, and the final goes to penalties, and you're in the stands.
+{if kissed_cheek}
+The man in the scarf, who you kissed on the cheek at half-time, has been telling everybody in the stand about it for forty-five minutes.
+{elif showed_crowd}
+You came down from the box with the camera still on your shoulder, until the director came and took it back, and the stand has adopted you ever since.
+{else}
+You came up into the north end for the second half, and the north end has not stopped singing about you since.
+{/if}
+And now it's penalties. And the north end is behind the goal where they're being taken. Ten thousand people. And they've gone completely silent. Holding each other. Scarves over their faces.
+And Declan, the old kitman, is beside you. With his keys. He came up to watch the penalties with the fans. Like he did when he was young.
+declan: Fifty years. I've never watched a shoot-out from the kit room. Always from here.
+And the first penalty goes in. And the north end explodes. Around you. On you. Grabbing you. Jumping. And then goes silent again.
+? It's penalties in the cup final, being taken right in front of the north end, and you're in the middle of ten thousand silent fans with the old kitman beside you.
+* Climb up onto the barrier at the front and hold your arms out for every kick. [on_barrier]
+    You climb up onto the barrier at the front of the stand. Over the goal. In green and gold sequins. And hold your arms out. For every kick. And the goalkeeper on the line, who can see you over the net, holds his arms out too. And saves one. And the north end goes insane.
+* Link arms with Declan and the fans either side, and sway together for every kick. [linked_arms]
+    You link arms with Declan. And the fans on either side. And they link with the fans beside them. And the whole north end links arms. Ten thousand people. And sways. Together. For every kick. In silence. And you're in the middle, in sequins, swaying with them.
+* Turn your back on the goal and watch the fans' faces instead. [watched_faces]
+    You turn your back on the goal. And watch the fans' faces. Instead of the penalties. Ten thousand faces. Not breathing. And then, on the last kick, every one of them lights up at once, and you know before you turn round.
+-> terrace_end
+
+:: box_full
+At full time, the score is two each, and the final goes to penalties, and you're in the broadcast box.
+{if stood_stool}
+You did the half-time interview standing on a stool in sequins, and the director says the phones in the building haven't stopped since.
+{elif up_to_box}
+Declan brought you back up for the second half through a door in the roof, and you've been sitting on the commentators' desk ever since, which they've stopped minding.
+{else}
+You came up to the box for the second half, and the director pulled up a chair for you beside her desk.
+{/if}
+And now it's penalties. And the box is silent. The commentators have stopped talking. Because there's nothing to say. And the director, at the big desk, with forty screens, is choosing what the country sees. Kick by kick. Camera by camera.
+And she looks at you.
+The director says: I've done thirty finals. My hands are shaking. Sit here.
+And she gets up. And puts her headset on your head. And sits you in her chair. In front of the forty screens. And the big button that says Live.
+And the first penalty taker walks up to the spot.
+? It's penalties in the cup final, and the broadcast director has put her headset on you and sat you in her chair to choose what the whole country sees.
+* Choose the camera on the goalkeeper's face for every kick. [keeper_cam]
+    You choose the camera on the goalkeeper's face. For every kick. Close. Sweating. Eyes on the ball. And the whole country watches the keeper's eyes, not the penalty taker. And it's the most nerve-racking thing anyone has seen on television. And when he saves one, the country sees it in his face first.
+* Choose the camera on the crowd for every kick, never the goal. [crowd_cam]
+    You choose the crowd. For every kick. Never the goal. Faces. Fans. Hands over mouths. Scarves over eyes. And the country has to work out what happened from the faces. And it's the best television anyone has seen. And the commentators start to laugh, and then cry, and then cheer.
+* Put yourself on screen in the corner, in sequins, watching, for the whole shoot-out. [self_cam]
+    You put yourself on the screen. In the corner. Small. In sequins. In the box. Watching. For the whole shoot-out. So the country sees the penalties, and in the corner, the mystery guest, biting her nails. And every time the ball goes in, the woman in the corner jumps out of her chair.
+-> broadcast_end
+
+:: trophy_end
+You lift the cup in the middle of the pitch in front of sixty thousand.
+The home side wins. The last penalty hits the net. And the stadium explodes. Sixty thousand people. Flares. Flags. The players running everywhere. Onto the pitch. And the stage wheeled out again, in the centre circle. And the cup.
+And Marisol carries it out. And hands it to the home captain. Who lifts it. And the stadium roars.
+And then the home captain looks at Marisol. And at you. And hands it back.
+And Marisol looks at it. And at you. And says: Together.
+And the two of you lift it. In the centre circle. Under the floodlights. Over your heads. The women's captain in her suit and the mystery guest in green and gold sequins. With the whole home team round you, and sixty thousand people on their feet, and the gold ribbons streaming down.
+And the next morning, the photograph on every front page isn't the home captain. It's two women in the centre circle, with a cup over their heads, and one of them is covered in green and gold sequins and laughing.
+And underneath: Full Time.
+And Marisol, the next season, plays her first match in the big stadium in front of thirty thousand people, because the club decided, after that photograph, that the women's team should play there too. And she scores. And before the kick-off, she looks up at the north end, and finds you in it, and waves.
+!end the_trophy
+
+:: terrace_end
+You end the night singing on the terrace with the fans until the floodlights go off.
+The home side wins. The last penalty hits the net right in front of you. And the north end explodes. And you go with it. Lifted. Carried. Hugged. By strangers. By Declan. By the man in the scarf. Jumping. Screaming. In green and gold.
+And then the singing starts. And doesn't stop.
+The players do their lap of honour. The cup goes round. The fireworks go up from the roof. And the north end sings through all of it. Every song. Old ones. New ones. One about you, that somebody made up at half-time.
+And at midnight, the stadium is empty except for the north end. Ten thousand people who won't go home. Still singing. With the floodlights on.
+And at one, the stewards come round, and Declan tells them to leave it.
+And at two, the floodlights go off. One bank at a time. And in the dark, the north end is still singing. And you're in the middle. Hoarse. Sequins dulled with spilt drink. Arm in arm with Declan and a thousand people you'll never see again.
+And the next season, the club keeps one seat in the middle of the north end empty. With a green and gold scarf on it.
+!end the_terrace
+
+:: broadcast_end
+You direct the last minutes of the broadcast and choose what the country sees.
+The home side wins. The last penalty hits the net. And you have one second to choose. Forty screens. Forty cameras. The ball in the net. The captain's face. The north end. The manager on his knees. The old kitman crying.
+And you choose the north end. Ten thousand people, from the roof, going up into the air at once like a wave of green.
+And the whole country sees it.
+And then you choose, one after another, for ten minutes, every face in the stadium that matters. The goalkeeper. The kitman. The fans. Marisol with the cup. The man in the scarf. Nadia, on the touchline, in her headset, with her face in her hands. And the director, behind you, says nothing. Just puts her hand on your shoulder.
+And at the very end, the last shot of the night, you choose the camera on the box. And the whole country sees a glass room under the roof of a stadium, and in it, a woman in green and gold sequins in the director's chair, wearing her headset, waving goodbye.
+The next week, the broadcaster rings Nadia. And asks for your number.
+!end the_broadcast

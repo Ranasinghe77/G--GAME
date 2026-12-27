@@ -1,0 +1,54 @@
+== 3 | Half-Time | stadium-floodlights
+
+:: pitch_half
+At half-time, the score is one each, and you're on the pitch.
+{if passed_down}
+The fans have passed you all the way down the north stand over their heads, sixty rows, and the stewards at the bottom have lifted you over the barrier onto the grass.
+{elif lift_pitch}
+The lift has brought you down, and Declan has let you out through a door under the stand that nobody knew was there, straight onto the touchline.
+{/if}
+And the half-time show is starting. In the centre circle. A drum line. Forty drummers in green. And a stage, rolled out on wheels. And a spotlight. And the whole stadium staying in its seats, because word has gone round.
+And Nadia, on the touchline, in her headset, waves you to the stage.
+nadia: Your stage. Four minutes. The drums play. You do whatever you want.
+And the drums start. Slow. Then building.
+And Declan, on the touchline beside Nadia, holds up his string of keys and rattles it, which is what he does, he says, for luck. And the drummers in their green jackets look at you, sticks raised, waiting for you to step up.
+And sixty thousand people are looking at the middle of the pitch.
+? It's half-time, the score is one each, and you're at the edge of a stage in the centre circle with forty drummers and sixty thousand people waiting.
+* Dance on the stage for all four minutes, in the spotlight, to the drums. [danced_stage] -> pitch_full
+* Run the whole length of the pitch in front of all four stands, arms out. [ran_pitch] -> stand_full
+* Get Declan to let you back up to the box for the second half. [up_to_box] -> box_full
+
+:: stand_half
+At half-time, the score is one each, and you're in the stands.
+{if held_ball}
+You held the ball up to all four stands, and handed it back, and the north end's stewards came and got you, and brought you up into the middle of the fans.
+{elif hands_glass}
+You came down from the box, and Declan let you out into the middle of the main stand, among the fans.
+{/if}
+And the giant screen is showing the kiss camera.
+A camera that finds two people in the crowd, side by side, and puts them on the screen in a heart, and the crowd chants until they kiss. A couple of old men. A pair of nuns, who kiss each other on the cheek, and get a standing ovation.
+And then the heart lands on you.
+On the screen. Forty feet high. Green and gold sequins. In a pink heart. With nobody beside you. Just a man in a club scarf two seats along, who has gone very red.
+And the man two seats along says, very fast: I'm married. She's here. She's in the next row. She says it's fine. And his wife, in the next row, gives you a thumbs up, and the stand around you falls about laughing.
+And sixty thousand people start to chant.
+? It's half-time, the kiss camera has put you in a heart on the giant screen, and sixty thousand people are chanting.
+* Kiss the man in the scarf on the cheek, and wave to the screen. [kissed_cheek] -> stand_full
+* Blow a kiss to the whole stadium instead, and climb up onto your seat. [blew_stadium] -> pitch_full
+* Point up at the broadcast box, and go up there for the second half. [pointed_box] -> box_full
+
+:: box_half
+At half-time, the score is one each, and you're in the broadcast box.
+{if bowed_ref}
+You bowed to the referee, and walked off up the tunnel steps, and Declan unlocked a door at the top that brought you straight out into the box.
+{elif waved_camera}
+You came up the steps from the north end, and the director waved you in like an old friend.
+{/if}
+And in the box, the commentators have taken off their headsets for the break. And the director, at the big desk, is eating a sandwich. And looking at you.
+The director says: Half-time interview. The country's watching. Three minutes. Live. Sit there.
+And points at a stool in front of a camera, with the whole stadium behind it through the glass, floodlit.
+And through the glass, far below, you can see the half-time show starting in the centre circle without you, the drummers in their green jackets, and the north end singing, and the stewards walking round the pitch. And all of it on forty little screens in front of the director at the same time.
+And the light on the camera goes red.
+? It's half-time, the score is one each, and the broadcast director has sat you in front of a live camera for an interview with the whole country.
+* Stand up on the stool and do the interview standing, in sequins, with the stadium behind you. [stood_stool] -> box_full
+* Say you'll only answer one question, from the pitch, and run down for the second half. [ran_down] -> pitch_full
+* Take the camera off its stand and walk it out to the window to show the crowd. [showed_crowd] -> stand_full
