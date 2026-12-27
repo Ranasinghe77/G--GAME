@@ -1,0 +1,34 @@
+== 1 | The Shore | lake-shore-steps
+
+:: the_shore_steps
+The shore steps are wide and stone and go down into the lake, and the whole city is on them. Thousands. Tens of thousands. Sitting. Standing. On the steps. On the roofs. On the walls. Every one holding a little clay lamp. Lit. And the lamps going all along the shore. Gold. Flickering. A river of light. On the edge of the lake.
+And the lake. Dark. Still. Wide. And in the middle of it, the palace. White. Old. Marble. With domes. And arches. And pavilions. Floating. Coming alight. Window by window.
+And you're in a swimsuit. Rose pink. Like the lotus. Long sleeves. High neck. Close. And bare feet. And a pink lotus flower in your hair.
+And Devika, thirty, in a silk sari with a lamp in her hand, fastens the flower.
+devika: Lotus queen. Across the water. Through the palace. And then the courtyard. And the great lamp. Or whatever you choose there.
+devika: Attendants in every room. Silk. Lamps. Five years. I've never once been in the palace on lamp night.
+And the last window of the palace lights. And the whole city sighs.
+? You're on the wide stone shore steps going down into the dark still lake in a rose-pink long-sleeved swimsuit with a pink lotus in your hair, tens of thousands of people hold little lit clay lamps all along the shore like a river of light, and out in the middle of the lake the old white marble palace has just lit its last window and floats on the water like a lantern.
+* Walk down the steps through the crowd holding a lamp of your own. [held_lamp]
+    You walk down the steps. Through the crowd. Holding a lamp of your own. In pink. And the crowd parts. And holds their lamps up. As you pass. And the light goes down the steps with you.
+* Stand on the last step with your feet in the water and look out at the palace. [last_step]
+    You stand on the last step. With your feet in the water. And look out at the palace. In pink. And the water is warm. And the palace glitters. And the whole city looks at you looking at it.
+* Ask Devika to come across with you this year. [asked_devika]
+    You ask Devika to come across with you. This year. And she laughs. And looks at the palace. And says: As far as the boat. Then we'll see.
+-> the_waters_edge
+
+:: the_waters_edge
+{if held_lamp}
+You reach the water's edge with your little clay lamp still lit in your hands, and the people on the lowest step hold theirs out to touch its flame.
+{elif asked_devika}
+Devika walks down to the water's edge beside you in her silk sari, with her lamp, and stops where the water begins, and looks at the boat.
+{/if}
+The water's edge. And two ways across.
+The lamp boat. Long. Wooden. Painted. Hung with lamps. Hundreds. Glowing. With a boatwoman at the oars. And a little seat at the front. Like a throne.
+Or the water. Swim. Across. The whole lake. In the dark. With the lamps floating round you.
+And Lakshmi, fifty-two, strong, in a cotton sari tied up for rowing, at the oars of the lamp boat.
+lakshmi: Thirty years I've rowed this. The queen sits in the front. Or swims. Once, a long time ago, one swam. I swim it every lamp night. When everyone's gone.
+? At the water's edge there are two ways across to the palace: the long painted lamp boat hung with hundreds of glowing lamps with a throne-like seat at the front, or swimming the whole dark lake among the floating lamps, and the strong boatwoman at the oars says she has rowed it thirty years and swims it herself every lamp night after everyone has gone.
+* Sit in the throne at the front of the lamp boat. [by_boat] -> the_lamp_boat
+* Swim across the lake. [by_swim] -> the_open_water
+* Stand on the front of the lamp boat for the first half, then dive in and swim the rest. [stood_bow] -> the_open_water

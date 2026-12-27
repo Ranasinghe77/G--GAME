@@ -1,0 +1,32 @@
+== 3 | The Long House | stilt-village-long-house
+
+:: the_long_house_steps
+{if arms_bridge}
+The village is still cheering the water queen who walked the swinging bridge with her arms out when you step off it onto the long house veranda.
+{elif sat_bridge}
+You get up from the middle of the bridge when the wind drops and walk the rest of the way, and the canoes below cheer every step.
+{/if}
+The long house. Old. The oldest in the village. Big. Wooden. Dark. With a high thatched roof. And carved posts. Fish. Birds. Waves. And steps. Going down. Into the water. And a veranda. Round it. And it's quiet here. On the edge of the village. The other side. Away from the market. Away from the noise.
+And nobody here. Except the canoes. Far below. Waiting.
+And from the long house, two ways. A plank walkway. Narrow. Old. Along the back of the village. To the far platform. Or the steps. Where you could just sit. Over the water. And watch.
+And the sun. Half gone. Behind the reef. Red.
+? You've reached the old dark long house on the quiet far edge of the village with its high thatched roof, carved posts of fish, birds and waves, a veranda and steps going down into the water, nobody there but the canoes waiting far below, the red sun half gone behind the reef, and from here a narrow old plank walkway runs along the back of the village to the far platform or you could just sit on the steps over the water.
+* Take the old plank walkway along the back of the village to the far platform. [back_walkway] -> the_old_walkway
+* Sit on the long house steps over the water and watch the sun go down. [sat_house] -> house_end
+* Walk round the veranda once touching every carved post, then take the old walkway. [touched_posts] -> the_old_walkway
+
+:: the_old_walkway
+{if touched_posts}
+You walk once round the veranda of the long house and touch every carved post, fish, bird, wave, and the old wood is warm from the sun, and then you step onto the old walkway.
+{/if}
+The old walkway. Along the back of the village. Narrow. Old. Planks missing. Gaps. With the water showing through. And no rail. And the backs of the houses. And the people on their back verandas. Who didn't go to the market. Old people. Sitting. Watching the sunset. And they see the water queen coming along the back way. And smile. And wave.
+And the far platform. Ahead. Big. With the great drum. And the crowd. Gathering.
+And a gap. In the walkway. Wide. A metre. Water below.
+? You're walking the narrow old plank walkway along the back of the village with planks missing and water showing through and no rail, old people on their back verandas watching the sunset smile and wave as the water queen comes the back way, the far platform with its great drum and gathering crowd ahead, and a metre-wide gap in the walkway over the water.
+* Jump the gap in the walkway. [jumped_gap]
+    You jump the gap. In the walkway. In turquoise. And land. On the other side. And the planks bounce. And the old people on the verandas clap. Slowly. And laugh.
+* Drop into the water through the gap and swim the last stretch. [dropped_gap]
+    You drop. Into the water. Through the gap. And swim the last stretch. Under the walkway. Between the stilts. To the far platform steps. And come up. Dripping. And the crowd on the platform cheers.
+* Ask one of the old people on the verandas to lay a plank across the gap for you. [asked_plank]
+    You ask one of the old people on the verandas. To lay a plank across the gap. For you. And an old man gets up. Slowly. And does. And bows. And you walk across it. And thank him. And he says nobody's come the back way in years.
+-> the_far_platform

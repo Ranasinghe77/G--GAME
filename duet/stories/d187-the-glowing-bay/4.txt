@@ -1,0 +1,122 @@
+== 4 | The Reef Edge | glowing-bay-reef
+
+:: the_sandbar
+The sandbar. In the middle of the bay. Shallow. You can stand. Waist deep. On soft sand. And the water round you. Glowing. Every time you move. And you stand. In midnight blue. Glowing to the waist. In the middle of the bay. In the dark.
+And the beach can see you. Standing. A blue figure. Far out. In the black.
+And beyond the sandbar, the reef edge. Where the water goes deep again. And a current. You can feel it. Pulling. Out. Towards the gap. Towards the open sea.
+And Mele, in her boat, says quietly: That's where I swim. Every glowing night. The current goes out. It'll take you if you let it. I'll be there.
+? You're standing waist-deep on the soft sand of the sandbar in the middle of the dark bay glowing blue every time you move, the beach can see you far out in the black, and beyond the sandbar at the reef edge a current you can feel is pulling out towards the gap and the open sea, where the head lifeguard says she swims every glowing night.
+* Stand on the sandbar with your arms out so the beach sees you glowing. [arms_sandbar]
+    You stand on the sandbar. With your arms out. So the beach sees you glowing. Blue. From the waist down. And the water round your arms lights as you spread them. And three thousand people cheer. Faint. Across the water.
+* Splash a great fountain of glowing water up over your head. [fountain]
+    You splash a great fountain of glowing water up over your head. And it goes up. Blue. Glittering. And comes down round you. Like falling stars. And the beach roars.
+* Swim straight off the sandbar into the deep water at the reef edge. [off_sandbar]
+    You swim straight off the sandbar. Into the deep water at the reef edge. In blue. And the current takes hold of you. Gently. And Mele's boat follows.
+* Turn away from the reef edge and wade along the shallow sandbar towards the quiet cove. [along_shallows] -> the_cove_swim
+    You turn away from the pull of the reef edge and wade along the shallow sandbar, glowing to the waist, towards the dark edge of the bay, and Mele's boat turns with you, slowly.
+-> the_reef_edge
+
+:: the_reef_edge
+{if off_sandbar}
+The current takes hold of you gently the moment you leave the sandbar, and you feel the whole bay start to move under you towards the gap.
+{/if}
+The reef edge. Deep. Dark. And the current. Pulling. Steady. Strong. Out. Towards the gap in the reef. And the open sea beyond. Black. Endless.
+And three ways from here.
+The current. Let it take you. Out. Through the gap. Into the sea.
+The platform. Far across. The one lamp. Floating. In the middle of the bay. Swim across the current to it.
+The old boat. A fishing boat. Small. Dark. Anchored at the reef. With a figure in it. And an unlit lantern.
+And a cove. At the edge of the bay. Quiet. Dark. Where the current doesn't go.
+? At the deep dark reef edge a steady current is pulling you out towards the gap and the endless black sea, and from here you can let it take you, swim across it to the floating platform with its one lamp, go to the small dark fishing boat anchored at the reef with a figure and an unlit lantern in it, or swim to a quiet dark cove at the edge of the bay where the current doesn't go.
+* Let the current take you out through the gap. [let_go] -> current_end
+* Swim across the current to the platform in the middle of the bay. [to_platform] -> the_platform_swim
+* Swim to the old fishing boat at the reef. [to_boat] -> the_old_boat
+* Swim to the quiet cove at the edge of the bay. [to_cove] -> the_cove_swim
+
+:: the_platform_swim
+The platform. Far. Across the current. And you swim. Hard. Against it. Across it. In blue. Glowing. Every stroke. And the beach sees the light bearer fighting the current. Towards the lamp. And they start to chant. Swim. Swim. Swim. Three thousand voices. Across the water.
+And the lamp gets closer. And the platform. Wooden. Floating. Square. With a ladder. And the lamp on a pole.
+And you reach it. And hold the ladder. Breathing hard. Glowing.
+? You've swum hard across the pulling current in blue, glowing with every stroke, while three thousand people on the beach chant swim, and you've reached the wooden floating platform with its ladder and its lamp on a pole and are holding the ladder, breathing hard.
+* Climb up onto the platform and stand under the lamp. [climbed_platform] -> platform_end
+* Climb up and switch off the lamp so only you are glowing. [lamp_off] -> platform_end
+* Hold the ladder and wave to the beach before you climb up. [waved_ladder] -> platform_end
+
+:: the_old_boat
+The old boat. Small. Wooden. Dark. Anchored at the reef. Rocking. And an old man in it. Eighty-five. Thin. Brown. In a faded shirt. With a net. And beside him, a lantern. Old. Brass. Glass. Unlit.
+And he looks down at you. Glowing in the water by his boat.
+keoni: Sixty years. Every dark night. I come out. And I never light that. My father lit it. For the light bearer. When she reached the boat. Nobody's reached it since.
+And he holds out his hand. Old. Rough. To pull you up.
+? You've swum to the small dark old wooden fishing boat anchored at the reef where an eighty-five-year-old fisherman with a net sits beside an old unlit brass lantern, and he says his father used to light it for the light bearer when she reached the boat, nobody has reached it since, and he holds out his hand to pull you up.
+* Take his hand and climb into the boat. [took_hand] -> lantern_end
+* Hold on to the side of the boat and ask him to light it. [asked_light] -> lantern_end
+* Splash glowing water onto the lantern glass so it shines blue. [splashed_lantern] -> lantern_end
+
+:: the_cove_swim
+{if along_shallows}
+The sandbar runs out into deeper water near the edge of the bay, and you swim the last stretch out of sight of the beach, round the rocks, into the cove.
+{/if}
+The cove. At the edge of the bay. Small. Round. Quiet. Out of the current. Dark. With rocks. And a little beach. Of black sand. And palms. And nobody.
+And you swim in. Slowly. And the water here is calm. Still. And it glows. Gently. Round you. Soft. Blue. Like breathing.
+And the beach is far away. And the bonfire. Tiny. And the noise. Gone.
+And the lifeguard's boat stops at the mouth of the cove. And waits. And leaves you.
+? You've swum out of the current into a small round quiet dark cove at the edge of the bay with rocks, a little black sand beach and palms and nobody there, the calm still water glows softly round you like breathing, the faraway beach and bonfire are tiny and silent, and the lifeguard's boat has stopped at the cove's mouth to wait and leave you alone.
+* Float in the middle of the cove and watch the glow round you. [floated_cove] -> cove_end
+* Swim to the black sand beach and lie in the shallows. [lay_shallows] -> cove_end
+* Swim slowly round the edge of the cove, lighting the rocks. [round_cove] -> cove_end
+
+:: platform_end
+You climb onto the platform in the middle of the bay glowing from head to foot and three thousand people on the dark beach cheer the light bearer.
+{if lamp_off}
+You climb up and reach for the lamp on its pole and switch it off, and the whole bay goes dark, completely, except for you.
+{elif waved_ladder}
+You hold the ladder with one hand and wave to the beach with the other, and your arm leaves a blue arc in the air, dripping light, and the beach cheers the arc.
+{/if}
+And you climb up. Onto the platform. In midnight blue. And stand. And you're glowing. Head to foot. The water on you. Running off you. Glowing. Blue. Dripping. Every drop a spark. And you're the brightest thing in the bay. In the whole dark world.
+And three thousand people on the beach see the light bearer. Standing. On the platform. In the middle of the bay. Glowing.
+And they cheer. Across the water. Huge. And they run into the water. All of them. Three thousand. Into the bay. And the whole edge of the bay lights up. Blue. Along the whole beach. Every person. Splashing. Glowing. Screaming.
+And you stand on the platform. And raise your arms. And the drops fly off your fingers. Blue. Into the dark.
+And Mele, in her boat below, switches on her lamp at last, and points it at the sky, and the beach cheers her too.
+And Leilani, on the beach, wades in. To the edge. And then further. Up to her knees. Her waist. And she's glowing. For the first time. And she shouts across the water that she's in, she's in.
+And every glowing night after that, the beach waits in the dark for the light bearer to reach the platform and stand there, lit from head to foot.
+!end the_moon_platform
+
+:: current_end
+You let the current at the reef edge carry you out of the bay into the dark open sea, glowing, alone.
+You stop swimming. And let go. And the current takes you. Gently. Then stronger. Out. Through the gap in the reef. And the bay goes behind you. And the beach. And the bonfire. And Mele's boat. Stopping at the gap. And her lamp coming on. Watching you go. And then turning back.
+And you're out. In the open sea. In the dark. Alone. Glowing. Floating. On the swell. Long. Slow. Lifting you. And the stars. More here. Thousands. Millions. And below you, the sea. Deep. Black. And glowing. Wherever you move.
+And it's the most alone you've ever been. And it's not frightening. It's huge. And quiet. And you're a little blue light on the edge of the world.
+And the current slows. And lets you go. And you float. On your back. Arms out. And the stars above. And the glow below. And a dolphin. Somewhere. Breathing. And a trail of light going past you. Fast. And gone.
+And you float there until the sky goes grey in the east, and Mele's boat comes out through the gap at dawn, slowly, to find you, and she doesn't say anything, and neither do you.
+!end the_current
+
+:: lantern_end
+The old fisherman lights his old lantern from your glow and gives you his boat and the dark nights.
+{if asked_light}
+Keoni looks at you for a long time when you ask, hanging on the side of his boat, glowing, and then he reaches into his shirt for a box of matches he has carried for sixty years.
+{elif splashed_lantern}
+You splash glowing water onto the old lantern's glass, and it shines blue for a moment, and Keoni laughs out loud, the first time anyone on the beach has heard him laugh.
+{/if}
+And you climb into the boat. With his hand. In midnight blue. Dripping light. And the water running off you onto the floor of the boat glows. And Keoni looks at it. And at you.
+keoni: My father said the light bearer brings the light from the sea. And the boat lights the lantern from her.
+And he holds the lantern near you. Close. And strikes a match. And lights it. Gold. Warm. The first time in sixty years. And it shines. Out. Over the dark water. And the beach sees. A gold light. Next to a blue one. At the reef.
+And they cheer. Louder than anything.
+keoni: I'm eighty-five. I can't come out every dark night any more. My hands. My eyes.
+keoni: The boat. And the lantern. You take them out. On the dark nights. And light it. When the light bearer comes.
+And he puts the lantern in your hands. And it's warm.
+And every glowing night after that, an old wooden fishing boat with a gold lantern rides at anchor by the reef in the dark, with a woman in midnight blue at its oars, waiting for the light bearer to swim out to her.
+!end the_fishermans_lantern
+
+:: cove_end
+You float alone in a quiet cove at the edge of the bay and watch the glow fade as the night ends.
+{if lay_shallows}
+You swim to the little black sand beach and lie in the shallows with the gentle glow lapping round you, and every small wave that touches you lights up, and goes dark, and lights up again.
+{elif round_cove}
+You swim slowly round the edge of the cove, and the rocks light up blue as you pass them, one by one, and go dark behind you.
+{/if}
+And you float. In the cove. In the dark. Alone. And the glow round you. Soft. Breathing. And far off, across the bay, a roar. Someone has reached the platform. Someone else. And the beach lighting up. Blue. Along the whole curve. Three thousand people. In the water. Glowing. Far away. Like a city of light on the edge of the world.
+And it's not you. And it's a little sad.
+And it's beautiful. From here. Where nobody is. Where the water only glows when you move. And you can make it glow. Or not. And you lie still. And it goes dark. And you're just a shape. In the black. Under the stars.
+And then you move your hand. And it glows. And you laugh.
+And the night goes on. And the beach gets quieter. And the bonfire dies down. And the glow in the bay fades. Slowly. As the night goes. Until the water is just water. Dark. And the sky goes grey.
+And Mele's boat comes into the cove at dawn, slowly, and she cuts the engine, and slips into the water beside you, and you float together in the grey light without a word.
+!end the_quiet_cove

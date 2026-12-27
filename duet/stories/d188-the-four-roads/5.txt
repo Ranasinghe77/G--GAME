@@ -1,0 +1,77 @@
+== 5 | The West Road and the Endings | town-west-endings
+
+:: the_west_road
+The west road. Long. Flat. Out. Through the fair. Dancers. Morris men. With bells. And sticks. Clashing. And ribbons. And maypoles. And people dancing. In circles. In the road. And they pull the fair queen in. In white. And dance her down the road. Circle to circle.
+And at the end, the fair thins out. And stops. And the road goes on. Into the country. Between hedges. To a gate. And beyond it, the hay meadows. Golden. Long. Uncut. Going away. To the west. And the sun. Lower now.
+And nobody follows past the last dancers. The west road is for walking alone.
+? You've been danced down the long flat west road in white circle to circle by morris men with bells and clashing sticks and maypole dancers, and at the end the fair thins out and stops and the road goes on alone between hedges to a gate into the long golden uncut hay meadows going away west with the sun lower now, and nobody follows past the last dancers.
+* Walk on alone through the gate into the hay meadows. [through_gate] -> meadow_end
+* Dance one last dance with the morris men, then walk on alone. [last_dance] -> meadow_end
+* Take a maypole ribbon with you and walk on into the meadows. [took_ribbon] -> meadow_end
+
+:: beacon_end
+You light the old beacon on the north hill and twenty thousand people at the fair below cheer the fair queen.
+{if lit_together}
+Elias puts his old hand over yours on the lantern, and together you lift it, and his hand is shaking, and yours isn't, and he says that's how it should be.
+{elif held_up}
+You climb onto the beacon's platform and hold the lantern up to the town, and twenty thousand people see the little flame at the top of the hill, and go silent.
+{/if}
+And you touch the lantern to the beacon. To the tar. And it catches. And goes up. With a roar. Orange. Huge. Into the sky. Fire. Smoke. And the heat on your face.
+And twenty thousand people below. On all four roads. See the beacon go up. And roar. A sound coming up the hill. From every road. At once.
+And in the town, the church bells start. All of them. And the fair goes wild.
+And you stand. On the hill. In white. Beside the fire. And the wind takes the smoke. And the sparks. Up. Into the summer sky. And the whole county can see it.
+elias: Seventy years. I'm ninety. That was the last one I'll see lit. I wanted a fair queen to do it.
+And he looks at the fire. And then at you. And hands you the lantern. To keep.
+And Rosamund, who has never walked a road, is running up the north road, through the fair, up the hill, in her straw hat, laughing, to stand beside you by the fire.
+And every fair day after that, the people of the town look north at noon to see if a fair queen has gone up the hill, and if the beacon is lit.
+!end the_beacon
+
+:: weir_end
+You swim away down the river below the weir through the empty meadows while the fair goes on behind you.
+{if slid_weir}
+You sit down on the wet stone and slide down the face of the weir with the water, fast, white, roaring, and go under in the churning pool, and come up laughing.
+{elif waved_goodbye}
+You stand in the middle of the weir with the river pouring round your feet and wave goodbye to the town, and the bank waves back, not knowing yet what you mean.
+{/if}
+And you go into the pool below the weir. Churning. White. Cold. And come up. And swim. Out of the churn. Into the calm. And on. Down the river. In white. Away.
+And the crowd on the bank behind you. Above the weir. Cheering. And then calling. And then quiet. And then gone. Behind the willows.
+And the river. Green. Calm. Slow. Through the meadows. Empty. Cows. Standing in the shallows. Looking at you. Herons. Lifting off. And the fair behind you. The music. Faint. And then just the river.
+And you swim. And float. And swim. All afternoon. Through the meadows. Under bridges. Past farms. And nobody. Just the water. And the sky. And the willows. And you.
+And the sun goes down. And the river goes gold. And you climb out on a little beach of pebbles. And sit. In the warm evening. Dripping. And far away, behind you, you see the beacon on the north hill go up. Somebody lit it. Not you.
+And you sit on the pebbles and watch it burn on the horizon, and you're a long, long way from the fair.
+!end the_weir
+
+:: book_end
+The landlady writes your name in the old fair queens' book and gives you the keeping of next year's fair.
+{if on_rail}
+You stand on the gallery rail above the yard, balancing, in white, and the whole inn holds its breath, and Bridget below shouts that her grandmother told her a fair queen did exactly that once, and then you jump down and go in to the book.
+{elif threw_roses}
+You throw your crown of white roses down from the gallery, and Bridget catches it, and holds it, and looks up at you, and then goes in to get the book.
+{elif read_names}
+You read the old names out loud to the whole bar, two hundred years of them, and the drinkers raise their glasses at every one.
+{elif asked_last}
+Bridget writes, very carefully, the name of the last fair queen her grandmother told her about, and then turns to the next line for yours.
+{/if}
+And Bridget takes a pen. Old. Black. And dips it. And writes. Your name. In the book. Under the last one. And the date. And underneath: Came in by the south road.
+And the bar cheers. And the yard cheers. And the gallery.
+bridget: There. The book's started again. Two hundred years. And a gap. And now you.
+bridget: I'm sixty-one. I can't run a fair and an inn both. Rosamund's tired. Somebody has to keep the fair. The old way. With the book.
+And she turns the book round. And slides it across the bar. To you.
+bridget: Next year's yours. You pick the queen. You write her in. And you keep it.
+And every fair day after that, the fair queen who comes into the yard of the old coaching inn finds a woman in white behind the bar with a big cracked leather book and a pen, waiting to write her name.
+!end the_queens_book
+
+:: meadow_end
+You lie alone in the hay meadow at the end of the west road and watch the sun go down on the fair.
+{if took_ribbon}
+You take a long maypole ribbon with you, red, and it trails behind you through the hay, and when you lie down you tie it round your wrist.
+{elif last_dance}
+You dance one last dance with the morris men, bells and sticks and ribbons, and then they stop at the edge of the fair, and bow, and let you go on alone.
+{/if}
+You go through the gate. Into the hay meadows. Golden. Long. Uncut. Up to your waist. And you walk. In white. Through the hay. Slowly. And the fair behind you. Fading. The music. The bells. The voices. Further. And further.
+And then you lie down. In the hay. In the middle of the meadow. And look up. At the sky. Blue. Then gold. And the hay all round you. Tall. Waving. Smelling of summer.
+And far off, behind you, the fair. And somewhere, a roar. The beacon going up on the north hill. Somebody else lit it. And the bells. Faint. And it's somebody else's fair now.
+And it's sad. A little. That it's going on without you.
+And it's beautiful. The hay. The sky. The quiet. And the sun going down. In front of you. Red. Huge. Over the meadows. Over the county. And the swallows. Low. Over the hay. Hunting.
+And you lie there until the sun is gone and the first stars come out, and you can hear, very faintly, the last song of the fair drifting out along the west road, and then that's gone too.
+!end the_hay_meadow
