@@ -1,0 +1,94 @@
+== 4 | The Top of the Ship | airship-catwalk
+
+:: the_top_catwalk
+{if legs_out}
+You pull your legs back in through the window and climb the ladder inside the envelope, up past the great silver gas bags, to a hatch.
+{elif arms_sunset}
+You come up through a hatch from the observation deck with the sunset still on your silver, and step out into the wind on top of the ship.
+{elif waved_boats}
+The horns of the boats are still sounding when you climb up through the envelope to a hatch and step out on top.
+{elif waved_strut}
+You wave from the strut in the roaring wind, and the shore waves back, and the mechanic laughs, and you climb up into the ship.
+{/if}
+The top catwalk. On the back of the airship. On top. Outside. A narrow path. Along the spine of the ship. With a rope. And the whole silver back curving away on both sides. Like a hill. And the sky. All round. Orange. Purple. And the sun. Going down. Into the hills.
+And Freya. Already there. Clipped on. Walking. Along the spine.
+freya: Fifteen years I've walked this. Every flight. Nobody's ever walked it with me.
+And the shore below can see you. Two tiny figures. On top of the airship. Against the sunset.
+And at the far end of the catwalk, the tail. And the fins. Huge. And at the front end, a hatch. Down. To the captain.
+? You've come out onto the narrow roped catwalk along the outside spine of the airship with its silver back curving away like a hill on both sides under an orange and purple sky as the sun goes down into the hills, the head rigger who has walked it alone for fifteen years is already clipped on ahead, and the shore can see two tiny figures on top against the sunset.
+* Walk the whole catwalk to the tail with Freya. [to_tail] -> hangar_end
+* Go down the hatch at the front to the captain. [to_captain] -> bell_end
+* Stand on the very top of the ship with your arms out to the sunset. [top_sunset] -> bell_end
+
+:: the_hangar_floor
+The hangar floor. Empty. Huge. Concrete. Echoing. And the great doors open. And the light coming in. Gold. Long. Across the floor. And outside, through the doors, the airship. Lifting. And the crowd. Cheering.
+And you're inside. In silver. Alone. On the floor. And it's quiet. In here.
+And the three doors. At the back. In the great wall. Small. Old.
+The first, marked Workshop. With a light under it.
+The second, marked Roof. A stair. Up. To the top of the hangar.
+The third, marked Lake. A passage. Down. To a slipway. On the water.
+? You're alone in silver on the huge empty echoing concrete hangar floor with the gold light coming in long through the open doors as the airship lifts outside and the crowd cheers, and at the back of the great wall there are three small old doors: Workshop with a light under it, Roof with a stair up to the top of the hangar, and Lake with a passage down to a slipway on the water.
+* Go through the Workshop door. [workshop] -> bell_end
+* Go up the Roof stair to the top of the hangar. [hangar_roof] -> nose_end
+* Go down the Lake passage to the slipway. [lake_door] -> hangar_end
+
+:: nose_end
+You ride the very nose of the airship as it lifts off over the lake and twenty thousand people on the shore cheer the ship's mascot.
+{if hangar_roof}
+You climb the stair to the top of the hangar and come out on its great curved roof just as the airship turns and comes back low over the hangar, and Freya leans out of the nose hatch and holds out her hand, and you take it, and she pulls you up into the nose.
+{elif arms_shore}
+You raise both arms as the ship passes over the shore, and twenty thousand people raise theirs.
+{elif blew_kisses}
+You blow kisses down to the shore as the ship goes over, and the shore blows them back.
+{/if}
+And the airship flies. Out. Over the lake. Low. Slow. Gold. And you're on the nose. In silver. On the very front. With the whole lake ahead of you. And the sun going down into the hills. And the sky orange. And the water gold. And the ship humming under you.
+And the shore. Twenty thousand people. On their feet. Cheering. Waving. Blowing horns. Ringing bells. And the boats on the lake following. Hundreds. Under you. Their wakes white on the gold.
+And the airship turns. Slowly. In a great circle. Over the lake. So everyone sees. The last flight. And the silver figure on the nose.
+And the sun goes down. And the lights come on. Along the gondola. Along the envelope. And the airship glows. In the dusk. Like a silver lantern. With you on the front of it.
+And when it comes back to the mast in the dark, and the ropes catch it, and you climb down, Pernille is at the bottom of the mast, and she says: I went up. In the gondola. I finally went up. And she can't stop laughing.
+!end the_nose
+
+:: jump_end
+You drop from the low-flying gondola into the warm lake and swim away alone as the airship sails off into the sunset.
+You climb down the rope ladder. Under the engine car. To the little platform. Swinging. Low. Over the lake. Very low. The water. Gold. Rushing by. Ten metres below. And the ship slows. Lower. Five metres. And the mechanic above leans out. And shouts something. And grins.
+And you unclip. And step off.
+And fall. Through the warm air. In silver. And hit the lake. And go under. Warm. Gold. Green. And come up. And the airship is going. Above you. Huge. Silver. Gold in the sunset. Away. Across the lake. And the shore cheering it. And nobody looking at the water.
+And you swim. Alone. In the warm lake. In silver. And the airship gets smaller. And smaller. Going into the sunset. Over the hills.
+And it's quiet. On the water. Just the lap of the waves. And the birds. Going home. And the sky going purple.
+And you float. On your back. And watch the last airship become a silver speck, and then a star, and then nothing.
+And you swim slowly to the far shore, where nobody is, and sit on a warm rock, and the boats go home, and the stars come out, and you are the only one who saw it go from the water.
+!end the_lake_jump
+
+:: bell_end
+The old captain gives you the ship's first brass bell and the wheel for the airship's very last landing.
+{if workshop}
+You open the Workshop door, and inside, among the tools and the spare parts, is Bartolomeo, in his white uniform, polishing a brass bell, because he was not flying her tonight, he says, he wanted to watch her go, and then he looks at you and changes his mind.
+{elif top_sunset}
+You stand on the very top of the ship with your arms out to the last of the sun, and the shore sees you, and then you climb down the hatch to the captain.
+{/if}
+The control car. At the front of the gondola. Glass. All round. And the wheel. Big. Wooden. Brass. And the captain. Bartolomeo. Eighty-four. Turning.
+bartolomeo: Fifty years. I've flown her since she was built. And this is her last flight. And mine.
+bartolomeo: The first landing she ever made, the mascot rang the bell. When she touched. I want the last landing the same.
+And he takes the bell. Brass. Old. Polished. Small. From its hook. And puts it in your hands.
+And then he steps back. From the wheel. And nods at it.
+And you take the wheel. In silver. And he puts his hands over yours. And together you bring her round. Over the lake. In the dark now. With her lights on. Back to the mast. Slowly. Down. And the ropes catch. And she touches.
+And you ring the bell. Once. Clear. Over the airfield. And twenty thousand people on the shore, who have waited in the dark, cheer the last landing.
+bartolomeo: Keep it. She won't fly again. But somebody should have her bell.
+And in the little museum by the hangar, the next year, the airship's first brass bell hangs on a hook with a card beside it that says who rang it last.
+!end the_ships_bell
+
+:: hangar_end
+You stand alone in the empty hangar and watch the airship go without you into the evening.
+{if to_tail}
+You walk the whole catwalk to the tail with Freya, the two of you on top of the ship against the sunset, and at the tail she unclips you, and a rope lowers you gently down to the ground as the ship turns over the airfield, and you land on the grass by the hangar, and she waves from the top as the ship goes on without you.
+{elif lake_door}
+You go down the Lake passage to the slipway, and it's empty, just a concrete ramp into the gold water, and from there you can see the airship lifting over the lake, and you walk back up into the hangar to watch it from the doors.
+{/if}
+And you stand. In the hangar. In the doorway. In silver. Alone. And the hangar is huge. And empty. Behind you. Echoing. And the airship is out there. Over the lake. In the sunset. Silver. Gold. Lifting. Turning. Going.
+And the crowd cheering it. Twenty thousand. On the shore. All looking at the sky. And nobody looking at the hangar.
+And the airship goes. Slowly. Out. Over the hills. Getting smaller. Into the orange. And the cheering fades. And the light goes. And the hangar gets dark behind you.
+And the airship becomes a silver speck. And then a spark. And then the sky.
+And it's sad. That it's the last time. That it's gone. And it's beautiful. And you watched all of it. From the door it lived behind for fifty years.
+And then you turn. And look at the empty hangar. Huge. Dark. With the marks on the floor where it rested. And the ropes lying in coils.
+And Pernille finds you there, in the dark, at the hangar door, and stands beside you, and neither of you says anything for a long time.
+!end the_empty_hangar

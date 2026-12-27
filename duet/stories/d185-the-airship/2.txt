@@ -1,0 +1,47 @@
+== 2 | The Mast | airfield-mast
+
+:: the_mast_ladder
+The mooring mast. Steel. Tall. Like a lighthouse made of girders. And a ladder. Up the inside. And you climb. In silver. With Freya behind you. Clipping you on. Rung by rung. And the airfield falls away. And the hangar. And the lake. Gold. Wider. And the shore. Twenty thousand faces. Looking up.
+And the wind. Up here. Warm. Steady. Smelling of the lake and cut grass from the airfield far below.
+And the silver nose of the airship. Above. Getting closer. Huge. Curved. Shining.
+? You're climbing the ladder up the inside of the steel mooring mast in silver with the head rigger clipping you on behind you, the airfield, the hangar and the gold lake falling away below with twenty thousand faces looking up, and the huge shining curved silver nose of the airship getting closer above you.
+* Stop halfway and wave to the shore through the girders. [waved_girders]
+    You stop. Halfway. And wave to the shore. Through the girders. In silver. And the shore sees a tiny silver figure in the tower. And waves back. Twenty thousand arms.
+* Climb fast without stopping to the top of the mast. [climbed_fast]
+    You climb fast. Without stopping. To the top of the mast. In silver. And Freya, behind you, laughs. And says slow down. And doesn't mean it.
+* Look down once at the whole airfield, then keep climbing. [looked_down]
+    You look down. Once. At the whole airfield. Tiny. The hangar a toy. The people dots. And then you keep climbing. In silver. Up.
+-> the_mast_top
+
+:: the_mast_top
+{if waved_girders}
+The shore is still waving at the silver figure in the girders when you climb out onto the platform at the top.
+{elif climbed_fast}
+You come out onto the platform at the top of the mast out of breath, and Freya climbs out after you, shaking her head and grinning.
+{/if}
+The top of the mast. A little platform. Round. With a rail. And the airship's nose right there. Tied to it. Huge. Silver. Curved. Like the end of the world. And a little hatch in the nose. Open. And handholds. Going up the outside of the nose. To the very tip.
+And the lake. Below. Gold. And the sun. Low. Orange. And the shore. And the boats.
+And the airship's engines. Starting. Behind. One. Two. Three. A deep hum.
+And Freya, beside you, says: When they let go of the mast, she lifts. You can be on the nose. Clipped. Or in the hatch.
+? On the little railed platform at the top of the mast the airship's huge curved silver nose is right in front of you with a little open hatch and handholds going up its outside to the very tip, the gold lake and the orange sun lie below, the engines are starting one after another, and the head rigger says when they let go of the mast the ship will lift.
+* Climb the handholds to the very tip of the nose, clipped on. [on_tip]
+    You climb the handholds. To the very tip of the nose. Clipped on. In silver. Against the silver. And sit. On the very front of the airship. And the shore sees. And screams.
+* Stand in the open hatch in the nose with your arms out. [in_hatch]
+    You stand in the open hatch. In the nose. With your arms out. In silver. Framed. In the round opening. And the shore sees a silver figure in the nose of the ship. And roars.
+* Wave the mast crew to let go. [waved_crew]
+    You wave the mast crew. To let go. And they look up. At you. And at the captain's window. And the captain nods. And they let go.
+-> the_lift_off
+
+:: the_lift_off
+{if on_tip}
+You hold on to the handholds at the very tip of the nose, clipped on, with the wind in your face, and feel the whole ship shiver as the ropes go.
+{elif in_hatch}
+You brace yourself in the round hatch with your arms out, and feel the ship shift under your boots as the mast lets go.
+{/if}
+The ropes go. And the mast lets go. And the airship lifts.
+Slowly. Silently. Up. Off the mast. Away from the tower. Rising. And you with it. On the nose. In silver. And the ground goes. And the mast. And the hangar. And the airfield. Falling away below. And the lake opening out. Gold. Huge. Under you.
+And the engines. Humming. And the ship turns. Slowly. Out over the lake. Over the shore. Over twenty thousand people. Who look up. At the nose. At the silver figure on the front of the last airship. In the gold.
+? The ropes and the mast have let go and the airship is lifting slowly and silently with you on its nose in silver, the mast, the hangar and the airfield falling away as the gold lake opens out beneath you and the humming ship turns out over the shore and twenty thousand upturned faces.
+* Raise both arms as the ship passes over the shore. [arms_shore] -> nose_end
+* Hold on and lean out over the lake to look straight down. [leaned_out] -> nose_end
+* Blow kisses down to the shore as the ship goes over. [blew_kisses] -> nose_end

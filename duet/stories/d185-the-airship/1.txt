@@ -1,0 +1,34 @@
+== 1 | The Hangar | airfield-hangar
+
+:: the_hangar_door
+The hangar is huge, bigger than a cathedral, curved, iron and glass, and its great doors are rolling open, and through them, the airship. Silver. Long. Longer than a street. Floating. Just off the floor. Held by ropes. Hundreds. And men and women on them. Walking it out. Slowly. Into the evening.
+And outside, the lake. Wide. Gold. In the low sun. And on its shore, people. Twenty thousand. On the grass. On the beach. In boats. Looking at the hangar. At the silver nose coming out.
+And you're in a bodysuit. Silver. Shining. Long sleeves. High neck. Close. And soft silver boots. And a silver cap with wings on it. Little ones. The ship's mascot.
+And Pernille, thirty-four, in a navy jacket with the ship's badge and a clipboard, smooths the silver.
+pernille: Mascot. Last flight. They want to see you. The mast. Up to the nose. Or the gondola. Up through the ship. Or the floor. There's three doors. Each one ends it a different way.
+pernille: Riggers with you. Harnesses. Nine years. Never once been up in her.
+And above you, the great silver nose of the airship slides out of the hangar. Into the gold light. And twenty thousand people cheer.
+? You're at the rolling great doors of a hangar bigger than a cathedral in a shining silver bodysuit and a winged silver cap as the ship's mascot, the longer-than-a-street silver airship is being walked out on hundreds of ropes into the gold evening, and twenty thousand people on the lake shore cheer as its nose slides out.
+* Walk out under the airship's silver belly as it comes out. [under_belly]
+    You walk out. Under the airship's silver belly. As it comes out. In silver. With the great ship above you. Like a sky of its own. And the rope crews cheer. And the shore sees a tiny silver figure under the giant.
+* Take hold of one of the ropes and help walk the ship out. [on_rope]
+    You take hold of one of the ropes. And help walk the ship out. In silver. With the rope crews. Pulling. And the rope lifts you. Off the floor. Just a little. And the crews laugh. And pull you down.
+* Stand in the middle of the hangar doors as the nose goes over you. [in_doors]
+    You stand in the middle of the hangar doors. As the nose goes over you. In silver. And the shadow of the ship passes over you. And then the gold light again. And the shore roars.
+-> the_three_ways
+
+:: the_three_ways
+{if on_rope}
+The rope crew sets you back on your feet on the grass, laughing, and one of them says the ship likes you, she only lifts people she likes.
+{elif in_doors}
+The great shadow of the ship has passed over you, and you step out of the hangar doors into the gold light with the shore still roaring.
+{/if}
+The airfield. Outside the hangar. Grass. Wide. And the airship. Floating. Huge. Silver. Gold in the sun. Tied to the mooring mast. A tower. Steel. Tall. With a ladder up the inside. To the nose.
+And under the ship, the gondola. Long. Glass. Windows. With a door. And steps. And passengers going aboard. And the captain at the window.
+And behind you, the hangar floor. Empty now. Huge. Echoing. With three doors. At the back. Small. In the great wall.
+And Freya, forty-one, in a harness and a helmet with ropes over her shoulder, beside you.
+freya: Three ways. The mast. Straight up. The gondola. Up through her. Or the floor. Your choice.
+? On the wide grass of the airfield outside the hangar the huge silver airship floats gold in the evening sun tied to a tall steel mooring mast with a ladder up its inside to the nose, the long glass gondola under it is boarding with the captain at its window, and behind you the empty echoing hangar floor has three small doors in its back wall.
+* Climb the mooring mast towards the nose. [to_mast] -> the_mast_ladder
+* Go aboard through the gondola. [to_gondola] -> the_gondola
+* Go back across the empty hangar floor to the three doors. [to_floor] -> the_hangar_floor
