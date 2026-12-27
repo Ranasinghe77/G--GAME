@@ -1,0 +1,114 @@
+== 4 | The Sea | beach-tide
+
+:: the_tide_line
+{if on_dragon}
+You climb down off the dragon's back and the crowd lifts you off the bottom of the ladder and carries you down the beach towards the sea.
+{elif in_beam}
+You step out of the beam of light and the woman at the cathedral door takes your hand as you pass, and doesn't say anything, and lets go.
+{elif on_altar}
+You climb down off the sand altar and the crowd from the cathedral follows you all the way down the beach to the water.
+{elif through_dragon}
+The long line of people who followed you through the dragon's arches follows you all the way down to the water, still in single file, like a tail.
+{elif walked_nave}
+You come out of the far door of the cathedral into the last of the sun and walk straight down the beach to the sea with the light on your back.
+{elif tamed_dragon}
+The man who wanted the dragon to fly follows you down to the water, still shouting at it, and the crowd laughs at him all the way.
+{/if}
+The tide line. Where the sand gets wet. And hard. And shines. And the sea comes in. In little waves. Over the sand. And back. And in. Further each time. And the bottom of the sand city is already touching the water. The first walls. Melting. Slowly.
+And the sun is half under the sea. Red. Gold. Huge. And the whole beach is lit. Orange. And ten thousand people are coming down. To the tide line. To watch the sea take the city.
+And at the edge of the water, the biggest sculpture of all. Not one of the four. A woman. Lying on her back. Sand. Ten metres long. Her face to the sky. With the waves already lapping at her hands.
+And Rosalind is there. In red. With a towel over her shoulder. Thirty-nine. Wet. Just in from the buoy.
+rosalind: She's the last one. The sea always takes her last.
+rosalind: You can stand on her. Before it does. Or go in. With me. Out to the buoy. Ten thousand people will watch you go.
+? At the shining tide line where the sea is already melting the first walls of the sand city, the sun is half under the water and ten thousand people are coming down to watch, the biggest sculpture of all, a ten-metre sand woman on her back, has waves lapping at her hands, and the head lifeguard offers you a choice.
+* Climb onto the great sand woman and stand on her as the sun sets. [stood_woman] -> statue_end
+    You give Rosalind your hand and she helps you up onto the sand woman's arm.
+* Walk into the sea with Rosalind and swim out towards the buoy. [into_sea_line] -> tide_end
+    Rosalind drops her towel on the sand and grins and says she's been waiting all week for someone to say yes.
+* Lie down on the wet sand beside the sand woman and let the waves come over you both. [lay_beside] -> tide_end
+    Rosalind raises an eyebrow, and then sits down on the sand to keep an eye on you.
+
+:: the_dunes
+{if figurehead}
+The people on the galleon's deck cheer the two figureheads as you climb down, and some of them follow you up into the dunes.
+{elif up_mast}
+You slide down the driftwood mast and land in the sand, and the sail flaps behind you like it's waving goodbye.
+{elif led_maze}
+You come down off the column in the middle of the maze and lead the whole crowd out the back of it, towards the dunes.
+{elif took_wheel}
+You leave the wheel to a man in a sun hat who promises to sail the galleon safely into the tide, and climb down the gangplank.
+{elif got_lost}
+The dozen people who argued about the way out of the maze finally get you out the back of it, still arguing, and wave you off towards the dunes.
+{elif cheated_maze}
+The whole maze is flattened now, every wall stepped over, and you walk off the end of it laughing with sand to your knees.
+{/if}
+The dunes. Behind the sand city. Wild. Grass. Long. Silver. Blowing. And the sand soft and deep. And the sun low. Red. Throwing long shadows. And a path. Winding. Through the dunes. Towards the old lighthouse on the point.
+And nobody's here. They're all at the tide line. Watching the sea. And it's quiet. Just the wind in the grass. And the waves. Far off.
+And you walk. Barefoot. In gold. Through the silver grass. And the sun lights you up. And behind you, the crowd at the water's edge is a long dark line against the bright sea.
+And at the top of the highest dune, you can see everything. The sand city. The sea coming in. The lighthouse. And the rocks.
+? You're walking alone barefoot in gold through the quiet silver-grassed dunes behind the sand city while everyone is down at the tide line, the low red sun is lighting you up, and from the top of the highest dune you can see the city, the incoming sea, the lighthouse and its rocks.
+* Stand on top of the highest dune in the last sun so the whole beach can see you. [top_dune]
+    You stand on top of the highest dune. In the last sun. In gold. And the whole beach sees you. A tiny gold figure on the skyline. And turns. From the sea. And waves.
+* Run down the dune in big jumps through the soft sand. [ran_dune]
+    You run down the dune. In big jumps. Through the soft sand. In gold. Falling. Rolling. Laughing. And arrive at the bottom covered in sand.
+* Lie in the grass on the top and watch the sun go down for a minute. [lay_grass]
+    You lie in the grass on the top. And watch the sun go down. For a minute. In gold. And the grass blows over you. And nobody knows you're there.
+-> the_lighthouse_rocks
+
+:: the_lighthouse_rocks
+{if top_dune}
+You come down off the top of the dune with the whole beach still waving at the gold speck on the skyline, and follow the path round the point.
+{elif ran_dune}
+You shake the sand out of your sleeves at the bottom of the dune and walk the last of the path to the rocks, still laughing.
+{elif lay_grass}
+You get up out of the grass when the sun is gone, and the path to the lighthouse is silver in the dusk.
+{/if}
+The rocks. Under the old lighthouse. Black. Wet. With pools. And the sea coming in round them. White. Foaming. And the lighthouse above. White. Old. Its lamp just coming on. Turning. A beam. Across the sea.
+And on a flat rock, at the edge of the water, a man. Old. On a bucket. With a hat. And a trowel. Ignatius. Sitting. Looking back along the beach. At his gate. At the city. At the sea coming in.
+ignatius: Sixty years. I never once watched it go. I always left before the tide.
+ignatius: Tonight I thought I would. From here.
+And he looks at you. In gold. With the lighthouse beam going over you both.
+And the sea comes in. Round the rocks. And over the sand city. And the gate. His gate. Begins to melt.
+? On the black wet rocks under the old lighthouse with its lamp just starting to turn, the old sculptor sits on his bucket watching the tide come in over the sand city for the first time in sixty years, and his great gate is beginning to melt.
+* Sit on the rock beside him and watch his gate go with him. [watched_gate] -> tools_end
+    You sit down on the wet rock beside his bucket, close enough to touch his sleeve.
+* Ask him what he'll carve next year. [asked_next] -> tools_end
+    You ask him, and he looks at you as if no one has asked him that in a long time.
+* Walk into the sea from the rocks and swim back along the beach past the melting city. [swam_back] -> tide_end
+    You touch his shoulder as you go past him, and he nods, and you step off the rock.
+
+:: statue_end
+You stand on top of the great sculpture as the sun sets and ten thousand people cheer the sand queen before the tide.
+You climb onto the great sand woman. Carefully. Up her arm. Onto her. And stand. On the top. In gold. Barefoot. On sand. With the sea round her hands. And the sun going down behind you. Red. Gold. Huge.
+And ten thousand people on the tide line look up. And see the sand queen. Standing on the last sculpture. Against the sunset. With her arms out. Gold. Like the sun itself.
+And they cheer. And it's louder than the waves. And the sea comes in. Round her. Round you. Over her hands. Her shoulders. Up to your feet. And you stay. Standing. As the sun goes under. And the last light goes. And the waves wash round your ankles. And the sand under you begins to soften.
+And then Rosalind wades out. And holds up her arms. And you jump. Into them. Into the sea. And the great sand woman melts behind you into the tide.
+And every year after that, the last sculpture on the beach is a woman with her arms out. And on the last evening, someone in gold stands on her until the sea comes.
+!end the_living_statue
+
+:: tide_end
+You walk out into the sea at sunset and float as the tide comes in and takes the sand city away.
+{if swam_back}
+You slide off the rocks into the sea and swim back along the beach, slowly, in the last light, past the melting gate and the sinking galleon and the dragon going under, and nobody on the beach notices one more head in the water.
+{elif lay_beside}
+You lie down on the wet sand beside the great sand woman, side by side, faces to the sky, and the waves come in over both of you, warm, and when they go out again she is a little smaller and you are covered in sand.
+{/if}
+And you go in. Into the sea. In gold. And it's warm. From the sun. All day. And you swim. Out. Past the little waves. Into the big swell. And turn. And float. On your back. And look back at the beach.
+And the sand city is going. The tide coming in over it. Wave by wave. The walls first. Then the towers. The galleon tilting. The cathedral's spires sinking. The dragon's back going under. One loop at a time. And ten thousand people on the tide line watching. Quiet. And the sun gone. And the sky red. And then purple. And the lighthouse beam going round.
+And you float. In the warm sea. In the dark. In gold. And watch it all go. Every grain going back where it came from.
+And by nine o'clock, there's nothing. Just a beach. Flat. Wet. Shining in the lighthouse beam. As if it was never there.
+And you float on your back with the stars coming out and the tide holding you up.
+!end the_tide
+
+:: tools_end
+The old sculptor gives you his tools and next year's great gate.
+{if asked_next}
+He laughs when you ask, and says he was going to carve a woman in gold, but he's eighty-four, and his hands won't do it, and somebody else will have to.
+{/if}
+You sit on the rock beside Ignatius. And watch his gate go. With him. The towers first. Then the arch. Then the crown. Slowly. Into the sea. And he doesn't say anything. And then it's gone. And he breathes out. For a long time.
+ignatius: There. That wasn't so bad.
+And he opens a canvas roll. Old. Worn. Full of tools. Trowels. Knives. Little spoons. Brushes. Sixty years of them. And rolls it up again. And puts it in your lap.
+ignatius: Eighty-four. My hands shake. That was my last gate. I wanted to see one go, just once. And I wanted somebody to have these.
+ignatius: Next year. You carve the gate. I'll sit on my bucket and tell you you're doing it wrong.
+And next year, on the last evening of the sand festival, the great gate on the long beach has a gold woman carved at the top of its arch. And under it, on a bucket, an old man in a hat telling a woman in gold she's doing it wrong. And smiling.
+!end the_sculptors_tools

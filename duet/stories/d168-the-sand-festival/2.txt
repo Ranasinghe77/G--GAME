@@ -1,0 +1,43 @@
+== 2 | The Sand City | beach-sand-city
+
+:: the_boardwalk
+{if in_tent_side}
+The cheer that started at the tent is still running down the beach when you climb the steps onto the boardwalk, and people further along are turning to see what it's for.
+{elif took_trowel}
+You carry the old trowel up onto the boardwalk like a sceptre, and a man selling ice creams bows to it as you go past.
+{/if}
+The boardwalk. Wooden. Long. Running along the top of the beach. Above the sand city. And packed. People. Thousands. Leaning on the rail. Looking down at the sculptures. In the gold light. With ice creams. And cameras.
+And you walk along it. Barefoot. In gold. And they turn. From the sculptures. To you. Because you're the brightest thing on the beach. Brighter than the sand.
+And halfway along, a flight of steps. Down. To the sand. To the city. And at the bottom of the steps, a crowd. Waiting.
+And the rail. Wide. Flat. Wooden. Running the whole length of the boardwalk. With the drop to the sand on one side.
+? You're walking barefoot in gold along the packed wooden boardwalk above the sand city with thousands turning from the sculptures to you, there's a flight of steps down to the sand halfway along with a crowd waiting at the bottom, and the wide flat rail runs the whole length with the drop to the sand below.
+* Climb onto the wide rail and walk along it above the sand city. [walked_rail]
+    You climb onto the wide rail. And walk along it. Above the sand city. In gold. Barefoot. Arms out. And the boardwalk gasps. And then claps. Step by step. All the way to the stairs.
+* Go down the steps slowly into the waiting crowd. [down_steps]
+    You go down the steps. Slowly. Into the waiting crowd. In gold. And they part. And close behind you. And follow you into the city.
+* Jump off the boardwalk into the soft sand below. [jumped_sand]
+    You jump. Off the boardwalk. Into the soft sand below. And land. In gold. Laughing. With sand up to your knees. And the boardwalk cheers.
+-> the_great_gate
+
+:: the_great_gate
+{if walked_rail}
+You jump down off the end of the rail onto the stairs and the boardwalk crowd pours down the steps behind you into the city.
+{elif jumped_sand}
+You wade out of the soft sand where you landed, shaking it off your knees, and the people below the boardwalk clap you all the way into the city.
+{/if}
+The great gate. Huge. Sand. Two towers. Taller than a house. With an arch between them. Carved. Every grain. With faces. Waves. Birds. Fish. Shells. And at the top, a crown. And under the arch, a path. Into the heart of the city.
+And beyond the gate, four great sculptures. The biggest on the beach.
+A dragon. Long. Coiled. With wings. Rising out of the sand.
+A cathedral. Spires. Windows. Pinnacles. All sand.
+A galleon. Full size. Sails. Masts. Cannons. Beached.
+And a maze. Low walls. Winding. Of sand.
+And an old man sits at the foot of the gate. On a bucket. With a hat. And a trowel. Looking up at his arch. Ignatius.
+ignatius: Sixty years. I carved the first gate on this beach. And every one since.
+ignatius: Pick one, sand queen. Before the sea does.
+? You're standing under the huge carved sand arch of the great gate with its old sculptor sitting on a bucket at its foot, and beyond it are the four biggest sculptures on the beach: a coiled winged dragon, a spired sand cathedral, a full-size beached galleon, and a sand maze.
+* Go to the sand dragon. [to_dragon] -> the_dragon
+    Ignatius points his trowel at the dragon and says it took nine people four days, and it will be gone in an hour.
+* Go to the sand cathedral. [to_cathedral] -> the_cathedral
+* Go to the sand galleon. [to_galleon] -> the_galleon
+* Go into the sand maze. [to_maze] -> the_maze
+    Ignatius chuckles and says nobody has found the middle of the maze honestly all week.
