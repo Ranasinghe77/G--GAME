@@ -2,8 +2,8 @@
 
 Written by `tools/finish.sh` after every story. A new session can resume from here.
 
-- Finished stories: **128** (goal 1,000)
-- Words in finished stories: **2,324,878** (counted by `tools/validate.ts`, player-visible text only)
+- Finished stories: **129** (goal 1,000)
+- Words in finished stories: **2,345,157** (counted by `tools/validate.ts`, player-visible text only)
 - Shortest story: 12,098 words. Longest: 27,530 words.
 
 ## Where things stand (kept by hand in docs/NOTES.md)
@@ -40,7 +40,7 @@ Written by `tools/finish.sh` after every story. A new session can resume from he
 | 6 | The watcher across the street | exhibitionism | 4 | 69,011 | 01 02 03 04 |
 | 7 | Midnight swims | exhibitionism | 4 | 76,937 | 01 02 03 04 |
 | 8 | Modelling for an artist | exhibitionism | 4 | 71,453 | 01 02 03 04 |
-| 9 | Private photo shoots | exhibitionism | 3 | 59,208 | 01 02 03 |
+| 9 | Private photo shoots | exhibitionism | 4 | 79,487 | 01 02 03 04 |
 | 10 | Burlesque nights | exhibitionism | 3 | 61,739 | 01 02 03 |
 | 11 | Masked balls | exhibitionism | 3 | 59,572 | 01 02 03 |
 | 12 | A secret online persona | exhibitionism | 3 | 58,039 | 01 02 03 |

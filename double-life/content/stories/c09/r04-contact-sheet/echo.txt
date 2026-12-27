@@ -1,0 +1,58 @@
+:: hook
+You've bought a picture frame at the flea market. It's got a photograph in it already, they always do, to show you what a photograph looks like.
+There are two people on a beach. They're laughing. You'll put something else in it. You haven't got anything, just now, so you stand it on the shelf.
+In the evening you look at it. The two are still laughing. There's somebody in the background you hadn't noticed. She's standing a long way behind them in the surf. She's got no swimsuit on. She's holding something up.
+You take the magnifying glass from the drawer.
+It's a frame. There's a small, bright room in it, with a shelf, and in front of the shelf there's a woman with a magnifying glass.
+? You turn round very slowly to the window. It's dark. You're standing there under your own lamp, and you've got yourself in there from head to foot.
+* Wave. [thrill+8]
+    In the picture the woman in the surf's got to let go of the frame in order to wave back. It falls in the water. She laughs.
+* Turn the picture to the wall. [leverage+6]
+    You hear the sea all night. It sounds a bit *offended*.
+* Take a chair, put it in the middle of the room, and sit down. "Then come in, if you like." [reputation+8]
+    In the morning there's sand on the other chair.
+
+:: echo_marisol {if end=cousin or end=group or end=cheese or end=retouched}
+~ marisol
+< I've got a pineapple here
+* > Is that a threat? [thrill+7]
+    < It's a fruit
+    < Thursday?
+* > I've got the earring in [reputation+8]
+    < Me too. My boss asked where the other one is. I said: on somebody
+* > How are the doves? [leverage+6]
+    < Fourteen now. I don't want to talk about it
+
+:: echo_nacho {if end=double or end=nobody or end=fogged or end=zero}
+~ nacho
+< I've been standing outside a church for ten minutes. There's a wedding. I've got no camera with me
+* > Go in and say you're the groom's cousin [thrill+7]
+    < I said: I don't know anybody here
+    < They've given me soup
+* > What are they like? [reputation+7]
+    < He's stepped on her dress. She's bending down to him. You'd have leant forward
+* > Button up your shirt, it's cold [exposure+6]
+    < There's one missing
+    < You've got it
+
+:: echo_celeste {if end=group or end=nobody or end=cheese or end=cousin}
+~ celeste
+< 14 June. 212 guests. I count 212. It's uncanny. I don't trust it
+* > Count yourself as well [reputation+8]
+    < 213
+    < Oh
+* > Is table eleven full? [leverage+6]
+    < They've had to add chairs. They all WANT to sit there now. It's an outrage
+* > Have you eaten something? [thrill+6]
+    < I'm sitting down. I'm writing to you from a CHAIR
+
+:: echo_horacio {if end=retouched or end=fogged or end=zero or end=double}
+~ unknown
+< Hello this is Horacio I still have the Darkroom telefone nobody wanted it back
+* > What do you do with it? [reputation+7]
+    < I write to people that I have seen them and that they look nice
+    < Only that. No price
+* > Receive, Horacio. E before I [leverage+7]
+    < I know. I do it on porpose. Otherwise nobody knows its me
+* > Have you got a picture of me left? [thrill+7]
+    < One. Your eating a prawn. You look so happy. Im not giving it to you its MINE
