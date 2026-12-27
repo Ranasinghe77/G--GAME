@@ -1,0 +1,47 @@
+== 2 | The Aisles | rooftop-cinema-night
+
+:: the_aisles
+In the dark, the rows are close and warm and full of people.
+Five hundred. Under blankets. In pairs. In groups. Sharing popcorn. Leaning together. With the light from the screen flickering blue and gold on their faces. And the beam over their heads. And the stars over that.
+And you go along the rows. In red satin. With the tray. Whispering. Ices. And they turn. And whisper back. And hold out coins. And you lean over to hand them their ices. And the light from the screen catches the satin and the gold buttons, so that every time you lean, you shine.
+{if torch_aisles}
+And your torch, pointing down, makes a little pool of light at your feet that everyone can follow along the rows.
+{/if}
+And a man in the middle of row ten says, very softly: Can I have a kiss with my ice cream? And his wife hits him with her programme.
+? You're walking the dark rows in red satin with the tray of ices, the screen light is catching you every time you lean over, and five hundred people are watching you instead of the film.
+* Step up onto the arms of the deckchairs and walk along the row, high over them. [walked_chairs]
+    You step up. Onto the wooden arms of the deckchairs. And walk along the row. Carefully. High over them. In red satin, with the tray, with your heels on the arms of the chairs, one after another. And everybody in the row leans back to look up at you. And the light from the screen is on you, and your shadow goes up the screen, small, in the corner.
+* Sit on the end of a row, in the light from the screen, and eat an ice cream yourself. [ate_ice]
+    You sit on the end of a row. On the step. In the light from the screen. And take an ice cream from your own tray. And eat it. Slowly. In red satin and white gloves. And the whole section of the audience round you stops watching the film and watches you eat an ice cream instead.
+* Give the man in row ten a kiss on the cheek with his ice cream, and his wife one too. [kissed_both]
+    You lean over. And give the man in row ten a kiss on the cheek. With his ice cream. And then his wife. On the other cheek. And she laughs out loud. And the whole row laughs. And somebody behind says: Me next! And you shine your torch on him, and shake your head, and walk on.
+-> the_back_row
+
+:: the_back_row
+In the back row, alone, under a blanket, there's a man in a flat cap and glasses and a big scarf, with his collar up. Watching the film very closely. And not eating anything.
+And when you come along the row, he looks up. And you see his face in the light from the screen. And you see the same face, forty feet high, on the screen. Talking. Kissing somebody. Running.
+Leon Duval. The star of the film. In the back row. In disguise.
+And he puts his finger to his lips.
+leon: Fifteen years since I watched one of mine with an audience. They always know it's me. Tonight nobody does.
+leon: Except you.
+And he looks at the tray. And at you. In red satin. In the flicker.
+leon: Sit with me. Watch them watch it. It's the best part.
+? In the back row, the star of the film is sitting alone in disguise, and he's asked you to sit with him and watch the audience watch his film.
+* Sit down beside him, under his blanket, and watch the audience together. [sat_leon]
+    You sit down beside him. Under the blanket. In red satin. With the tray on your knees. And watch the audience. Not the film. Five hundred faces, lit by the screen, laughing, gasping, crying. And Leon watches them too. And whispers the next line before it comes, every time. And every time, they laugh at it.
+* Stand up on the back row's bench and point your torch at him, so everybody turns round. [torch_leon]
+    You stand up. On the back row bench. And point your torch at him. And the whole audience turns round. And sees him. And then the screen. And then him. And screams. And he takes off his cap. And bows. In the back row. And looks at you, and laughs, and says: You're terrible.
+* Give him an ice cream, free, and walk on with a wink, and keep his secret. [kept_secret]
+    You give him an ice cream. Free. And wink. And walk on. And keep his secret. And for the rest of the film, he sits in the back row, eating a choc ice, happy, and nobody knows. Except you. And every time you pass, he raises the ice cream to you.
+-> the_interval
+
+:: the_interval
+At the interval, the screen goes white, and the lights come up a little, and music plays, and everybody stands up and stretches and looks round for the usherette.
+And Mabel waves to you from the bar.
+And there are two places to go.
+At the front, under the screen, there's a little stage. A ledge, really. Where the curtain hangs. And Mabel says: When the second half starts, Cyril can hold the film for a minute. Just the white light. And whoever stands on the stage in front of it is forty feet high. A shadow. On the screen. In front of everybody.
+At the side, there's the parapet. The low wall at the edge of the roof, with the whole city below. Where you can sit with your legs over, sixty feet up, and watch the rest of the film with the city at your back, and nobody watching you at all.
+? It's the interval, the audience is stretching and looking round for you, and you can stand in front of the white screen as a giant shadow or go and sit on the parapet over the city.
+* Go to the stage in front of the screen for the start of the second half. [to_stage] -> shadow_scene
+* Go to the stage, and take the tray with you. [stage_tray] -> shadow_scene
+* Hand the tray to the bar and go and sit on the parapet over the city. [to_parapet] -> last_reel_end

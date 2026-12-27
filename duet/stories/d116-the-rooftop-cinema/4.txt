@@ -1,0 +1,61 @@
+== 4 | The Second Half | rooftop-cinema-midnight
+
+:: shadow_scene
+You walk down to the front. In the dark. Past five hundred deckchairs. To the little stage under the screen.
+{if stage_tray}
+With the tray still round your neck, full of the last ices.
+{/if}
+And you climb up. Onto the ledge. In front of the screen. Right in front of it. It's huge. Enormous. A white wall going up into the sky over your head.
+And Cyril, in the booth, holds the film. And the beam comes on. White. Just light. No picture. Straight down the roof. Over everybody. Onto the screen.
+And onto you.
+And behind you, on the screen, your shadow. Forty feet high. A woman. In a little pillbox hat. Black on white. In front of five hundred people.
+? You're standing on the ledge in front of the screen in the projector's white beam, and behind you your shadow is forty feet high in front of five hundred people.
+* Raise both arms slowly so the giant shadow raises its arms over the whole roof. [raised_arms]
+    You raise both arms. Slowly. And the shadow on the screen raises its arms. Forty feet high. Over the whole roof. Over the city. And five hundred people go completely silent. And then, all at once, they raise their arms too. And their shadows go up on the screen under yours.
+* Dance in the beam, so your shadow dances across the whole screen. [danced_beam]
+    You dance. In the beam. Slowly. Turning. And your shadow dances across the whole screen. Forty feet high. A woman in a little hat, dancing on a white wall in the sky. And the audience starts to clap in time. And Cyril, in the booth, makes the beam flicker, like an old film.
+* Turn round and face the beam, so your shadow faces the audience, and bow. [bowed_beam]
+    You turn round. And face the beam. Into the light. So bright you can't see anything. And your shadow, behind you, faces the audience. And you bow. And the shadow bows. Forty feet high. And five hundred people stand up in their deckchairs and applaud a shadow.
+-> screen_end
+
+:: reel_change
+And then the second half runs. And you stay in the booth. And Cyril shows you everything. The focus. The lamp. The changeover marks, the little dots in the corner of the screen that tell you a reel is ending. How to make the beam flicker. How to make it dim. How to make it bloom, so the whole audience seems to glow.
+And you watch the film through the little square window, over the heads of five hundred people, with your hand on the projector, warm, clattering.
+And near the end, Cyril takes off his glasses. And cleans them. And looks at you.
+cyril: I'm eighty-two. This is my last summer. Mabel doesn't know.
+cyril: I've been waiting for somebody to give it to. Somebody the audience watches. That's the secret. The best projectionists are the ones they look at.
+And down below, the film is coming to its last reel.
+? The old projectionist has told you this is his last summer and he's been waiting for somebody to hand the booth to, and the film is coming to its last reel.
+* Say yes, and run the last reel yourself while he watches from the window. [ran_last] -> booth_end
+* Say yes, and ask him to run the last reel one more time with you. [ran_together] -> booth_end
+* Kiss his cheek, climb down, and go to the parapet to watch the ending over the city. [went_parapet] -> last_reel_end
+
+:: screen_end
+Your silhouette fills the screen in front of five hundred people.
+And Cyril holds it there. For a whole minute. Then two. The shadow of the usherette, forty feet high, on the screen, in the sky, over the city. And nobody wants it to stop. And in the back row, Leon Duval, the star, stands up and takes off his disguise and starts to clap, and the audience sees who it is, and turns round, and screams, and then turns back to the screen and claps the shadow louder than they clap him.
+And then, slowly, Cyril brings the picture back. The second half. The film. Starting. Behind you. Over you. On you. The beach. The sea. The two people. And you're standing in it. In red satin. With the film playing across your body.
+And you climb down. And walk back up the aisle. With the film flickering on you. And sit in an empty deckchair at the end of a row. And watch the rest.
+The next summer, the rooftop cinema's poster is a photograph. A giant screen against the night skyline. And on it, a shadow. Forty feet high. A woman. In a pillbox hat. With her arms up.
+And under it: Usherette Wanted.
+!end the_screen
+
+:: last_reel_end
+You watch the end of the film from the parapet over the city.
+You go to the low wall at the edge of the roof. And sit on it. With your legs over. Sixty feet up. In red satin. With the pillbox hat. And the whole city below you, lit, roaring softly. And behind you, the screen. And the film. And five hundred people in the dark.
+And you turn sideways. So you can see both. The film on one side. The city on the other. The two people on the screen, on their beach, saying the last things. And the real city, under the real stars.
+And nobody is looking at you. They're all looking at the screen. And that's lovely.
+And somebody comes and sits down on the parapet beside you. In a flat cap and a big scarf. Leon. With two ices. And hands you one. And watches the end of his own film beside you, with his legs over the edge of a car park roof, and doesn't say anything at all.
+And when the credits roll, and five hundred people stand up and cheer, he says: That's the best I've ever seen it.
+!end the_last_reel
+
+:: booth_end
+The old projectionist gives you his booth.
+{if ran_together}
+You run the last reel together. His hands over yours. Watching the changeover marks. Waiting for the second dot. And on it, you change over. Perfectly. And the last reel runs. And he takes his hands away.
+{else}
+You run the last reel yourself. With Cyril at the little window, watching the audience, not the film. And you hit the changeover. Perfectly. On the second dot. And he doesn't say anything. But he nods.
+{/if}
+And when the credits roll, and five hundred people stand up and cheer, Cyril takes a key off his ring. Small. Brass. And puts it in your white-gloved hand.
+cyril: The booth. Rosemary had the other one. It's been in a drawer ten years.
+And he puts on his coat. And climbs down the ladder. And doesn't look back. And the next summer, on the first night of the rooftop cinema, five hundred people in deckchairs turn round at the interval to look up at the booth. And in the little square window, lit by the lamp, there's a woman in red satin in a pillbox hat, waving. And then a giant white-gloved hand appears on the screen. And waves too.
+!end the_booth
