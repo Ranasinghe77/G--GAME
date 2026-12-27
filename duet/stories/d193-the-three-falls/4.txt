@@ -1,0 +1,47 @@
+== 4 | The Pools | three-falls-pools
+
+:: the_veil_cave
+{if edge_spray}
+You let go of the rope and stand on the very edge of the ledge in the spray, in coral, with nothing between you and the drop, and the terraces scream, and then you turn and step through the falling water.
+{/if}
+The cave. Behind the Veil. Dark. Cool. Dry. Almost. And the Veil. In front of you. A curtain. Of falling water. White. Thin. And through it, the gorge. Blurred. Green. Moving. And the terraces. Far. Like a painting through glass.
+And it's quiet. In here. The Veil hums. Softly. And the drip of the cave roof. And your breathing.
+And on the floor of the cave, old things. Candles. Burnt out. Flowers. Dried. Seeds. Red. Like the ones on your wrist. Left by rain queens. Long ago.
+And at the back of the cave, a crack. With light. A way down. Through the rock. Narrow. Steep. To the Thunder pool. Where everyone can see.
+? You've stepped through the Veil into the cool, almost dry, quiet cave behind it where the gorge and the terraces show blurred and far away through the white curtain of falling water, burnt-out candles, dried flowers and red seeds left by rain queens long ago lie on the floor, and at the back a narrow, steep, lit crack in the rock leads down to the Thunder pool.
+* Stay in the cave and watch the festival through the Veil. [stayed_cave] -> cave_end
+* Climb down the crack at the back of the cave to the Thunder pool. [down_crack] -> thunder_end
+* Leave your band of red seeds with the others, then climb down the crack to the Thunder pool. [left_seeds] -> thunder_end
+
+:: the_thunder_shelf
+{if veil_to_thunder}
+You come along the crack in the rock from the Veil side, hand over hand, and step out onto the shelf above the Thunder pool, and the roar hits you like a wall.
+{elif into_fall}
+You climb right into the edge of the Thunder for one moment, and it hammers your shoulders and fills your ears, and you come out gasping in coral and climb down to the shelf.
+{/if}
+The shelf. A flat rock. Above the Thunder pool. High. Ten metres? More. And the pool. Below. Huge. Round. Deep. Brown. Churning. Where the Thunder falls into it. Foam. White. Everywhere. And the terraces. All round. Above. Packed. Four thousand.
+And Rara. Forty-one. In a wetsuit. With a rope round her waist. Treading water in the pool below. Looking up. Grinning.
+rara: Twenty years. Jump. Or climb down the side. Or go with the river. Your choice.
+And off to one side of the shelf, a gully. Where the Thunder pool spills out. Into the river. Fast. Brown. Going away. Out of the gorge. Under the trees.
+? You're standing on the high flat shelf above the huge round churning brown Thunder pool white with foam where the fall pours into it, four thousand people packed on the terraces all round above you, the guide in a wetsuit treading water below grins up and says to jump, climb down or go with the river, and off to one side a gully spills the pool fast into the brown river going out of the gorge under the trees.
+* Jump off the shelf into the Thunder pool. [jumped_shelf] -> thunder_end
+* Slide down the gully into the river and let it take you. [down_gully] -> river_end
+* Climb down the side of the shelf to Rara and swim out with her into the river current. [swam_rara] -> river_end
+
+:: the_stair_pool
+{if thunder_to_stair}
+You come along the low ledge under the overhang from the Thunder side, bent double, in coral, and drop down into the Stair pool, and the terraces closest to you jump to their feet.
+{elif danced_pool}
+The drums are still going fast from your dance in the middle pool when you wade into the last pool of the Stair.
+{elif took_hands}
+The last person who helped you down keeps hold of your hand to the edge of the Stair pool and then lets go and bows.
+{/if}
+The Stair pool. The last. The biggest. Wide. Clear. Green. Where the Stair falls end. And the river starts. Flowing out. Slow here. Gentle. Then faster. Round a bend. Under the trees.
+And the rope. Across the pool. Thick. Old. And holding it, in the water, the old man. Eighty-six. Thin. Brown. Strong. In a sarong. Pak Gunawan. And the terraces right above. So close. And the drums.
+gunawan: Sixty years. I've held this rope. Every rain queen who comes down the Stair holds it once. And then lets go into the river.
+And he holds out the rope. To you.
+gunawan: Hold it. Or let go. Or ask me something.
+? You've reached the wide clear green Stair pool where the falls end and the river starts slow and gentle before it speeds round a bend under the trees, a thick old rope stretches across the pool held in the water by the thin, strong eighty-six-year-old keeper with the terraces close above you and the drums going, and he holds out the rope and says every rain queen holds it once and then lets go into the river.
+* Hold the rope once and then let go into the river. [let_go] -> river_end
+* Ask Pak Gunawan who will hold the rope after him. [asked_rope] -> rope_end
+* Hold the rope and stay beside him in the pool, and ask him to teach you how he holds it. [stayed_rope] -> rope_end
