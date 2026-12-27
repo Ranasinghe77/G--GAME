@@ -1,0 +1,55 @@
+:: hook
+There's a knock on your fridge. From the inside.
+You open it. It's cold, it's bright, and between the milk and the mustard there's an inspector sitting, the size of a pickled gherkin, with a notebook.
+"Good evening," he says and lifts his hat. "It's about a slice of cake. Last night, two eighteen. We've got a witness."
+The butter clears its throat. "She was about so tall," says the butter dreamily. "The light fell on her from behind. She was wearing one sock."
+? You're standing there in front of the open door. The light's falling on you from the front. You're wearing the other one.
+* "What else did the witness see?" [leverage+7]
+    The butter's melting. "*Everything*," it says.
+* Hold out your wrists. [reputation+6, exposure+4]
+    He hasn't got any cuffs that big. He puts an onion ring round you.
+* Refuse. Shut the door. The light goes out. [thrill+8]
+    "She MOVED," you hear the butter say in the dark, "as if somebody'd told her a *secret*."
+
+:: echo_kyriakos {if end=statement or end=clock or end=coat or end=bronze}
+~ kyriakos
+< The moon's been hanging about outside my window all evening. I think that it's looking for you
+* > Tell it I'm at home [reputation+7]
+    < I did
+    < It's coming over. It asked whether you'd be wearing that thing with the strap
+* > Is that a statement? [thrill+7]
+    < Page one. There's more
+* > Say it plainly for once [leverage+7]
+    < ...
+    < Hello
+
+:: echo_artist {if end=eight or end=take or end=metres or end=clock}
+~ artist
+< Hold still. Yes, now. While you're reading this
+* > How long? [exposure+7]
+    < Until your eyebrow's stopped asking questions
+* > You can't see me [leverage+7]
+    < I've got you in my sleeve. You're frowning
+* > Draw me with my mouth open [thrill+6]
+    < I did. It's hanging in the waiting room. People feel better at once
+
+:: echo_evi {if end=coat or end=clock or end=metres or end=bronze}
+~ evi
+< You've left a button here. On the saucer. Is that yours or did you put it in the collection?
+* > What's it like? [reputation+7]
+    < Round. It's got four eyes. It looks at me when I'm eating
+* > Keep it for me [thrill+6]
+    < I'll sew it on somewhere. You'll find out where when you're cold
+* > Count them for once, Evi [leverage+7]
+    < One
+    < There. That's enough for today
+
+:: echo_loukas {if end=take or end=eight or end=statement or end=metres}
+~ loukas
+< Dear madam, I've got a blank in my form. "Colour of eyes". The witness has put down "yes"
+* > Then it's correct [reputation+6]
+    < I've entered it. There was a tick box
+* > Come and look yourself [thrill+7]
+    < I've got to apply for that. It takes four days. I've put down "urgent"
+* > Read me something from the statement [leverage+6]
+    < Page forty. My wife's got to leave the room at that point. I'll whisper

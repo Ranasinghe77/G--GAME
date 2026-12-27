@@ -1,0 +1,39 @@
+title: Eyewitness
+tagline: Only one man saw you do it. He keeps describing you more beautifully. By Friday the whole town looks like you.
+themes: blackmail exhibitionism
+mood: hot, sly, moonstruck
+setting: Nicosia in July, an old town with a border crossing in the middle, a bridal shop, a clock tower that's been standing at half past ten for thirty years
+premise: You could buy the clock tower, the street it stands in and the hill behind that. Instead you stole its collection box on Tuesday night, for no reason that you could give a judge. You got out by the window, and your dress didn't. There's one witness, a tailor. He told the police artist what he'd seen: moonlight, a bare shoulder, a woman like a held breath. The drawing's hanging on every corner, and it isn't like you at all. Only the artist knows that. She drew a first version, before he started getting poetic. That one's exact.
+opening: "She was about so tall," says the witness, "and the moon was in love with her."
+meters: thrill 50, exposure 35, reputation 85, leverage 10
+
+[cast]
+artist | Defne Alkan | 45 | - | - | police artist, grey smock, forty pencils sorted by hardness, never smiles while she's looking | wants to draw one true face before they replace her with a computer | keeps version one in her sleeve
+kyriakos | Kyriakos Savva | 34 | - | - | tailor for brides, pins in his lapel, the only witness | wants the inspector to stop asking what he was doing there himself | can't say anything plainly
+loukas | Loukas Petrides | 57 | - | - | the inspector, a wet handkerchief on his neck, types with two fingers | wants an arrest by Sunday | has started to read the statements aloud at home
+evi | Evi Zenonos | 73 | - | - | widow, keeper of the clock tower, a bunch of keys and a sewing basket | wants the box back before somebody opens it | has never once emptied it
+
+[routes]
+shop | The Bridal Shop | The witness needs somebody to try something on for him. In the window.
+studio | The Artist's Studio | Version four, five and six. She works from life.
+square | The Square | They're holding a contest: who looks most like you?
+
+[clues]
+ladder | A second ladder | There was one leaning against the back of the tower before you came with yours.
+thimble | A thimble | It was lying on the window ledge of the tower, on the inside. It isn't yours.
+rattle | It rattles wrong | Coins sound different. You'd know, you grew up with them.
+keys | Never emptied | Evi Zenonos turns white as soon as anybody says the word "count".
+one | Version one | A sheet of paper, folded small, with your exact face on it.
+
+[twists]
+g2_witness | The witness was robbing the same box. He'd got in by the other window | planted: a1_lineup, a2_poster
+g3_buttons | There's never been any money in the box. For thirty years everybody in town has been putting in buttons | planted: a1_lineup, a2_poster
+
+[endings]
+clock | Half Past Ten | triumph | It takes four thousand buttons and all of the town's thumbs.
+eight | Version Eight | power | You're holding the pencil. Who shall we be looking for?
+statement | Statement, Continued | romance | He's got one more thing to add. It'll take him all night.
+coat | The Last Button | bittersweet | It belongs to a coat that isn't hanging in any wardrobe any more.
+take | Please Take Something | ruin | They leave their doors open for you now. All of them.
+metres | Forty Metres | freedom | Between one gate and the other there's room for a table.
+*bronze | The Gentleman in the Park | mystery | Every year he's one button short.
