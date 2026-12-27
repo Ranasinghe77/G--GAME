@@ -1,0 +1,57 @@
+:: hook
+INT. BEDROOM. MORNING.
+That's what it says on the slip of paper on your nose. You've got to squint to read it. *She wakes up. She hasn't got anything on. She doesn't know yet that the wardrobe's watching.*
+There's a whirring. The wardrobe door's open by a hand's breadth. Something round's glinting in there.
+"Don't look into the lens," breathes your own coat. "You were so natural just now."
+The blanket's lying at the foot of the bed. It's been moved, for the light.
+? A sleeve's stretched out, with a clapperboard. It's trembling with excitement. *Snap.* "Good morning, take one."
+* Stretch. Slowly. For the camera. [exposure+7]
+    There's a sob from among the winter jackets. "Forty years in the business," says the fur.
+* "What's my motivation?" [reputation+7]
+    There's whispering in there. "Coffee," says the coat at last.
+* Refuse. Throw a pillow. "CUT!" [thrill+7]
+    It's fallen over. It was nine jackets on one another's shoulders.
+
+:: echo_ludwik {if end=reward or end=credits or end=four or end=nobody}
+~ ludwik
+< The light's very good this evening. I only mention it
+* > What are you filming? [thrill+7]
+    < A street. Nothing's happening
+    < It's wonderful
+* > I'm in the bath, {name} isn't at home [exposure+8]
+    < I know that window. Do draw the curtain. It's bad for the contrast
+* > Do you still write scripts? [reputation+7]
+    < Just the one. EXT. PARK. DAY. Two people feed the ducks. I haven't got the second one yet
+
+:: echo_mirka {if end=dropped or end=reward or end=cut}
+~ mirka
+< I've found something. I'm not saying what. I'm only saying that I'm looking to the left
+* > And to the right? [thrill+7]
+    < There's a pigeon. It's seen everything
+* > Keep it [leverage+7]
+    < You're a bad influence and I've missed you
+* > Is it red? [reputation+7]
+    < It's a sandwich
+    < It WAS a sandwich
+
+:: echo_lubomir {if end=keepers or end=four or end=credits}
+~ lubomir
+< It's ten past four here. It's ten past four everywhere, I've checked
+* > What did you want to tell me? [reputation+7]
+    < That was it
+    < No. I ate the last pierogi. I've put the purse on the table
+* > Come home [exposure+7]
+    < I'm in the hall. I was practising the sentence
+* > Test me [leverage+7]
+    < Never again
+    < All right. What colour's the kettle?
+
+:: echo_krystyna {if end=nobody or end=cut or end=keepers or end=dropped}
+~ krystyna
+< There's a vessel in my harbour that isn't on the list. It's a bathtub. Is that you?
+* > Possibly [thrill+7]
+    < Then you've got right of way. Put a light on. And a hat
+* > I've got nothing to declare [exposure+8]
+    < I can see that, {name}. So can the ferry
+* > How do you know my number? [leverage+6]
+    < I never lose anything
