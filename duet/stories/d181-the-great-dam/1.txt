@@ -1,0 +1,35 @@
+== 1 | Noon Is Coming | dam-control-room
+
+:: the_control_room
+The control room is in the middle of the dam, deep in the concrete, with screens and dials and a long window looking down the valley, and through the window, the valley. Green. Steep. Going down. And down. And on both sides of it, people. Thirty thousand. On the slopes. On the roads. On the roofs of the village far below. With flags. Binoculars. Picnics. Waiting.
+And below the window, the spillway. A huge curved slope of concrete. Dry. Grey. Waiting. And at its foot, the plunge pool. Green. Still.
+And above, behind the wall, the reservoir. Full. Right to the top. Pressing.
+And you're in a swimsuit. Blue. Deep. Like the reservoir. Long sleeves. High neck. Close. And rubber-soled shoes. And a visitor's pass clipped to the strap.
+And Agnetha, thirty-six, in a hard hat and a high-visibility jacket, clips the pass.
+agnetha: River queen. You cross the dam before noon. East bank. Or west. Two ways across on each. And then you finish. Two ways. On each side.
+agnetha: The two sides never meet. You choose a bank and that's your bank. Staff on every walkway. Blankets. Nine years. I've only ever watched it on a screen.
+And under your feet, the dam hums. Deep. Like something enormous breathing.
+? You're deep inside the great dam's control room in a deep blue long-sleeved swimsuit with a visitor's pass on the strap, thirty thousand people line the green valley sides below the long window, the huge dry spillway and the still plunge pool wait beneath you, the full reservoir presses behind the wall, and the whole dam is humming under your feet.
+* Press your hand flat on the humming concrete wall and feel the river behind it. [felt_wall]
+    You press your hand flat on the concrete wall. And feel it. The hum. The river. Behind it. Millions of tonnes. Pressing. And Agnetha watches you. And nods. And says: Now you know what you're crossing.
+* Stand in the long window so the valley sees the river queen inside the dam. [in_window]
+    You stand in the long window. So the valley sees the river queen. Inside the dam. In blue. And thirty thousand people see. And the cheer comes up the valley. Slowly. Like a wave.
+* Ask Agnetha to come out onto the dam with you for once. [asked_agnetha]
+    You ask Agnetha to come out onto the dam with you. For once. And she looks at the screens. And at you. And takes off her headset. And says: Just to the door.
+-> the_door_choice
+
+:: the_door_choice
+{if felt_wall}
+Your palm still tingles from the concrete as you walk down the long corridor to the doors, and you can feel the hum through the soles of your shoes all the way.
+{elif asked_agnetha}
+Agnetha walks with you down the corridor to the doors and stops there, with her hand on the frame, and says that is as far as she has ever been on an open day.
+{/if}
+The doors. Two. At the end of the corridor. Steel. Heavy. With little round windows. East. And West.
+Through the east window, the east bank. The turbine hall. Huge. Humming. And beyond it, the fish ladder. And the spillway gallery. Where the gates are.
+Through the west window, the west bank. The reservoir. Blue. Wide. Up to the brim. And a jetty. And an old tower. Standing in the water. And the top of the dam wall. Long. Narrow.
+And Runa, forty-eight, in a diving suit with a hard hat under her arm, leaning on the wall between them.
+runa: East is the river. Where it falls. West is the lake. Where it waits. Pick one. You don't get the other one today.
+? At the end of the corridor inside the dam there are two heavy steel doors with little round windows, east to the humming turbine hall, the fish ladder and the spillway gallery where the gates are, and west to the brimming blue reservoir with its jetty, its old tower in the water and the long narrow top of the dam wall, and the dam's diver says you only get one of them today.
+* Go through the east door, towards the river and the gates. [east_door] -> the_east_bank
+* Go through the west door, towards the reservoir. [west_door] -> the_west_bank
+* Look through both windows for a long moment, then go west. [looked_both] -> the_west_bank

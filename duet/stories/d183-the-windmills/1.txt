@@ -1,0 +1,34 @@
+== 1 | The Green | polder-village-green
+
+:: the_village_green
+The village green is flat and bright, with a pump and a bandstand and a church spire, and all round it, the polder. Flat. Green. To the edge of the world. With canals. Straight. Silver. And dykes. Long. Green. And on the dykes, people. Twelve thousand. With flags. Bicycles. Picnics. And mills. Nineteen. Standing. Tall. Brown. White. Black. Their sails still. Waiting.
+And the sky. Huge. Blue. With white clouds going fast.
+And the wind. Steady. Strong. From the sea. Smelling of salt and cut grass.
+And you're in a swimsuit. Blue and white. Like the tiles in the old houses. Long sleeves. High neck. Close. And wooden clogs. Painted blue. And a white cap. Lace.
+And Liesbeth, thirty-three, in a striped jumper and jeans with a bicycle beside her, ties the ribbon.
+liesbeth: Mill maiden. Four ways. Three short. The first mill. The canal. The flour loft. They end it quick. Or the long way. The dyke. Past every mill. To Wouter's. At the end. It takes all afternoon.
+liesbeth: Millers at every mill. Blankets. Five years. I've never been up one.
+And the bell in the church spire rings. Once. And all round the green, one after another, the great sails begin to turn.
+? You're on the bright village green in a blue and white long-sleeved swimsuit like the old tiles, painted clogs and a lace cap, twelve thousand people line the dykes across the flat green polder, the church bell has just rung, and all round the green the great sails of the mills have begun to turn one after another.
+* Climb onto the bandstand so the dykes see the mill maiden. [on_bandstand] -> the_four_ways
+* Kick off your clogs and run barefoot across the green in the wind. [barefoot_green] -> the_four_ways
+* Turn round slowly in the middle of the green to watch every sail start. [watched_sails] -> the_four_ways
+
+:: the_four_ways
+{if on_bandstand}
+You stand on the bandstand in blue and white with the wind in your sleeves, and the dykes see you, and twelve thousand flags go up all round the polder.
+{elif barefoot_green}
+You kick off your clogs and run barefoot across the cool grass in the wind, and the people on the nearest dyke laugh and cheer, and a man on a bicycle picks up your clogs and brings them after you.
+{elif watched_sails}
+You turn round slowly in the middle of the green, and count them as they start, one, two, ten, nineteen, until every sail in the polder is turning round you.
+{/if}
+The edge of the green. And four ways.
+The first mill. Right there. On the edge of the green. Tall. Brown. Thatched. With its sails sweeping down. Close to the ground. And up. Huge. And a miller in the gallery. Waving.
+The canal. Long. Straight. Silver. Going away. Across the polder. To the horizon.
+The flour mill. White. With a little door. And a ladder inside. Up to the loft.
+And the dyke. Green. Long. Raised. With a path on top. Going away. Past every mill. To the last. Far. Very far. Black. On the horizon.
+? At the edge of the green there are four ways: the tall thatched first mill right there with its huge sails sweeping down close to the ground, the long straight silver canal going away to the horizon, the white flour mill with its little door and ladder up to the loft, or the long raised green dyke path past every mill to the last black one on the horizon.
+* Go to the first mill and its sweeping sails. [to_first] -> the_first_mill
+* Go down to the canal. [to_canal] -> the_canal_bank
+* Go into the white flour mill. [to_flour] -> the_flour_mill
+* Take the long dyke path past all the mills. [to_dyke] -> the_dyke_path

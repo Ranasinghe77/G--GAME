@@ -1,0 +1,49 @@
+== 2 | Through the City | relay-old-city
+
+:: the_cathedral_square
+{if caught_flower}
+You run out of the market with the red flower still in your hand beside the torch, and its petals blow away behind you one by one into the square.
+{elif on_wall}
+Yara is still shaking her head about the embankment wall when you run into the cathedral square.
+{/if}
+The cathedral square. Huge. Open. Cobbled. With the cathedral at one end. Tall. Old. Lit. Gold. And bells. Ringing. All of them. For the flame. And people. Filling the square. Tens of thousands. And the steps of the cathedral. Full. Wide. Going up.
+And the flame comes into the square. And the bells ring harder. And the square goes gold.
+And you run across it. In gold. Across the cobbles. And the cathedral looks down. And the people on its steps stand up.
+? You're running in gold across the huge cobbled cathedral square with every bell of the tall lit cathedral ringing for the flame and tens of thousands filling the square and its wide steps, the square turning gold as you cross it and the people on the steps standing up.
+* Run up the cathedral steps and hold the torch up at the top for the whole square. [up_steps]
+    You run up the cathedral steps. And hold the torch up. At the top. For the whole square. In gold. With the bells ringing over you. And tens of thousands roar. And then you run down again.
+* Run a full circle round the square so everyone sees the flame. [circle_square]
+    You run a full circle round the square. So everyone sees the flame. In gold. Close. Right past them. And they reach out. And the bells ring. And you come back round. And run on.
+* Stop in the middle of the square and stand still with the torch while the bells ring. [still_square]
+    You stop. In the middle of the square. And stand still. With the torch. While the bells ring. In gold. And the square goes quiet. Under the bells. And watches the flame. Standing still.
+-> the_long_avenue
+
+:: the_long_avenue
+{if up_steps}
+You come down the cathedral steps with the bells still ringing over you and turn into the long avenue.
+{elif still_square}
+The bells are still ringing when you start running again, and the square breaks its silence with a roar that follows you into the avenue.
+{/if}
+The long avenue. Wide. Straight. Lined with trees. And lamps. And people. Ten deep. On both sides. Two miles of them. And at the very end, far, the stadium. Lit. Huge. White. Glowing. Like a crown.
+And you run. In gold. With the torch. Down the middle. Alone. With the marshals behind. And the noise. Coming at you from both sides. All the way. Two miles. Without stopping.
+And your arm aches. And your legs ache. And the torch is heavy. And the stadium gets bigger.
+? You're running alone in gold down the middle of the long, wide, straight, tree-lined avenue with people ten deep on both sides for two miles and the white stadium glowing like a crown at the far end, your arm and legs are aching and the torch is heavy, and the stadium is slowly getting bigger.
+* Switch the torch to your other hand and keep it high. [switched_hand]
+    You switch the torch. To your other hand. And keep it high. In gold. And the avenue sees. And cheers louder. As if it knows how heavy it is.
+* Slow to a walk for a few steps and let the avenue see your face. [walked_avenue]
+    You slow to a walk. For a few steps. And let the avenue see your face. In gold. In the firelight. And they go quieter. And then louder. And you run again.
+* Speed up for the last half mile, sprinting with the flame. [sprinted]
+    You speed up. For the last half mile. Sprinting. With the flame. In gold. Streaming behind you. And the avenue screams. And Yara, behind you, has to sprint to keep up.
+-> the_bridge_of_flags
+
+:: the_bridge_of_flags
+The bridge of flags. The last bridge. Over the last canal. Before the stadium. And it's hung with flags. Every country. Hundreds. On poles. On both sides. Flapping. And people under them. Packed. And the stadium right there. On the other side. Huge. With its gates open. And the roar coming out of it. Sixty thousand.
+And at the middle of the bridge, a little platform. Where the photographers are. And they want the picture. The last runner. On the bridge. Under the flags. With the stadium behind.
+? You've reached the last bridge over the last canal hung with hundreds of flapping flags of every country with the huge stadium right there on the other side, its gates open and the roar of sixty thousand coming out, and the photographers on the little platform in the middle of the bridge want the picture of the last runner under the flags.
+* Stop on the photographers' platform and hold the torch up under the flags. [posed_bridge]
+    You stop. On the photographers' platform. And hold the torch up. Under the flags. In gold. With the stadium behind. And a hundred cameras flash. And that's the picture.
+* Run straight across without stopping for anyone. [straight_across]
+    You run straight across. Without stopping. For anyone. In gold. And the photographers run after you. And miss it. And the bridge laughs.
+* Run along the line of flags touching each pole with your free hand. [touched_flags]
+    You run along the line of flags. Touching each pole with your free hand. In gold. Every country. One after another. And the bridge counts them. And cheers every one.
+-> the_stadium_gates

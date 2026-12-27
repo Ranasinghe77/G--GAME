@@ -1,0 +1,106 @@
+== 4 | The Last Mill | polder-last-mill
+
+:: the_barge
+{if woke_keeper}
+The old keeper wakes up with a snort, and looks at you, and points at the plank without a word, and goes back to sleep.
+{/if}
+The plank. Narrow. Wet. Over the pouring water. And you cross it. In blue and white. Arms out. And the people on the dyke hold their breath. And you're over. And they cheer.
+And on the other side, the canal. And a barge. Long. Flat. Black. Old. Loaded with hay. Moving. Slowly. Along the canal. Pulled by a horse. On the towpath. And the bargewoman at the tiller. Waving.
+And the barge is going your way. To the last mill.
+? You've crossed the narrow wet plank over the pouring sluice to cheers, and on the far side a long flat old black barge loaded with hay is moving slowly along the canal pulled by a horse on the towpath, the bargewoman at the tiller is waving, and the barge is going your way, towards the last mill.
+* Jump onto the barge and ride on top of the hay. [rode_hay]
+    You jump onto the barge. And ride on top of the hay. In blue and white. Lying back. In the sun. And the dyke walks beside you. And the horse plods. And the mills go by.
+* Walk the towpath and lead the horse. [led_horse]
+    You walk the towpath. And lead the horse. In blue and white. By its bridle. And it's huge. And gentle. And the bargewoman laughs. And the dyke cheers.
+* Swim beside the barge along the canal. [swam_barge]
+    You swim beside the barge. Along the canal. In blue and white. Slowly. Keeping pace. And the bargewoman throws you an apple. And the dyke cheers every stroke.
+-> the_last_stretch
+
+:: the_last_stretch
+{if rode_hay}
+You slide down off the hay as the barge turns off into a side canal, and the bargewoman waves you on along the dyke.
+{elif led_horse}
+You hand the horse's bridle back to the bargewoman where the towpath ends, and the horse puts its big soft nose against your shoulder for a moment before it goes.
+{elif swam_barge}
+You climb out of the canal at the end of the towpath with the bargewoman's apple core still in your hand, and the dyke helps you up the bank.
+{elif burst_out}
+The people who screamed when you burst out of the reeds are still laughing as they fall in behind you on the last stretch.
+{elif waded_ditch}
+You come up onto the last stretch muddy to the knees from the ditch, and the dyke is so pleased with you that it cheers the mud.
+{elif listened_birds}
+The birds are still singing behind you in the reeds as you come up onto the last stretch of the dyke.
+{/if}
+The last stretch. The dyke. Going on. And the mills behind you. Eighteen of them. Turning. And ahead, the last one. Black. Old. Tall. Close now. The oldest in the polder. With its sails. Turning. Slowly. Creaking. And a little house beside it. And smoke from the chimney.
+And the people following you. Hundreds now. A long line. Some on foot. Some pushing bicycles. One pushing a wheelbarrow full of picnic, and a dog asleep on top of it, riding along in the sun. Behind you. On the dyke. All afternoon.
+And the sun. Low. Gold. On the polder.
+And at the foot of the last mill, an old man. On a bench. In clogs. And a black cap. Wouter.
+? You're on the last stretch of the dyke in the low gold sun with eighteen turning mills behind you and hundreds who have followed you all afternoon in a long line, the old black creaking last mill with smoke rising from the little house beside it is close now, and its old miller sits on a bench at its foot in clogs and a black cap.
+* Climb up to the gallery of the last mill and ride its sail at sunset. [last_sail] -> sail_end
+* Sit on the bench beside Wouter and ask him about his mill. [sat_wouter] -> mill_end
+* Walk the last stretch to his door barefoot with all the followers behind you. [barefoot_last] -> mill_end
+
+:: sail_end
+You ride the great sail of a turning mill high over the polder while twelve thousand people on the dykes cheer the mill maiden.
+{if rode_together}
+Saskia laughs when you ask, and stops the mill, and takes the next sail along, and the two of you ride round together, one sail apart, over the polder.
+{elif under_sails}
+You stand under the sweeping sails with your arms up as they go over you, whoosh, whoosh, so close you feel the wind of each one, and then Saskia stops the mill.
+{elif last_sail}
+You climb up to the gallery of the last mill, the oldest in the polder, and Wouter stops its sails with the brake for you with his own old hands, and the long line of followers below goes quiet.
+{/if}
+And you take hold of the bars. Wood. Old. Smooth. And put your feet on the lowest bar. And hold on. In blue and white. And the brake comes off.
+And the sail lifts you. Up. Slowly. Off the ground. Up. And up. And the polder falls away. And you're going round. In the sky. Twenty metres. At the top. And you can see everything. All the mills. Nineteen. Turning. The canals. Silver. Straight. To the sea. And twelve thousand people on the dykes. Tiny. Looking up.
+And they see the mill maiden. On the sail. At the top. Against the huge sky. In blue and white.
+And they roar. From every dyke. And the sound comes across the flat polder. From every direction at once.
+And the sail comes down. And round. And up again. And you don't want it to stop.
+And when the miller brings it down and you step off onto the grass, your legs are shaking, and Liesbeth is there, with her bicycle, and she says: I'm going up. Now. Before I change my mind. And she does.
+!end the_sail
+
+:: canal_end
+You swim away down the long straight canal through the empty polder while mill day goes on behind you.
+{if rang_bell}
+You ring the bell on the post, once, loud, and the dykes look down, and you dive.
+{elif slid_in}
+You sit on the edge of the landing stage and kick off your clogs and slide in, and the cold takes your breath.
+{/if}
+And the water is cold. Clear. Brown. And you come up. And swim. Away. Down the canal. In blue and white. Straight. Between the two dykes. And the people on the dykes walk along beside you. For a while. And then stop. And wave. And go back to the mills.
+And you swim on. Alone. Down the long straight canal. And the dykes go by. Green. On both sides. And above them, the sails. Turning. Getting smaller behind you. And then just the tops. And then nothing.
+And it's just the canal. And the sky. Huge. Blue. With the white clouds going fast. And a heron. Standing in the reeds. Watching you go past. Not moving.
+And you turn over. And float. On your back. And the wind blows you. Gently. Down the canal. And you let it.
+And somewhere behind you, far off, twelve thousand people are cheering a mill. And you can't hear them.
+And you float down the canal until the sun goes gold, and climb out at a little bridge with a farm beside it, and an old farmer's wife gives you a towel and a cup of coffee without asking a single question.
+!end the_canal
+
+:: loft_end
+You sit alone in the dusty flour loft at the top of a mill and watch the sails of all the others turn until the wind drops.
+{if leaned_out}
+You lean out of the little window between the sweeping sails and wave, and the nearest dyke sees a floury white arm waving from the top of the mill, and cheers, and you pull back in just before the next sail comes past.
+{elif lay_boards}
+You lie on the floury boards and listen to the stones grinding below you, rumbling through the whole mill, through the floor, through you.
+{/if}
+And you stay. In the loft. On a sack. By the window. Covered in flour. White. All afternoon. And watch.
+And through the window, the polder. And all the other mills. Eighteen of them. Turning. All afternoon. And the people on the dykes. Walking. Picnicking. Cheering something. Somebody else. On a sail. Far off.
+And the sun moves. Across the sky. And the light changes. Gold. Then orange. And the flour in the air of the loft glitters in it.
+And then the wind drops. Slowly. And the sails slow. All over the polder. One by one. Slower. And slower. And stop.
+And it's silent. For the first time all day. The whole polder. Still. Nineteen mills. Standing. With their sails still. In the orange light.
+And the people go home. On their bicycles. Along the dykes. A long line of little lights.
+And it's a little sad, that it's over. And it's beautiful, from up here. And nobody knows you're up here, watching it end.
+And the miller comes up the ladder, slowly, at dusk, with a lamp, and finds you, white with flour, on a sack by the window, and sits down on the next sack without a word.
+!end the_flour_loft
+
+:: mill_end
+The old miller of the last mill gives you the key to his mill and the wind for next mill day.
+{if sat_wouter}
+You sit down on the bench beside Wouter, and he tells you about his mill: the year the cap jammed in a storm, the year the sails caught fire, the seventy winters he has greased the gears by lamplight.
+{elif barefoot_last}
+You walk the last stretch barefoot with your clogs in your hand and hundreds of followers behind you, and stop at Wouter's bench, and the whole long line stops behind you.
+{/if}
+And Wouter looks up. At you. In blue and white. Barefoot or not. With hundreds of people behind you on the dyke. And the low sun. And he stands up. Slowly. With his stick.
+wouter: Seventy years. Nobody's walked the dyke to my door on mill day. Not in all my time. They all stop at the first mill.
+wouter: I'm ninety-one. I've been waiting for somebody to walk it.
+And he takes a key. Iron. Big. Old. From his pocket. And puts it in your hand.
+wouter: The mill. And the wind. I'll teach you. How to read it. How to set the sails. How to turn the cap into it. All winter.
+wouter: And next mill day, you open the polder. From here. Not the first mill. This one. And they'll all have to walk the dyke to see.
+And the hundreds behind you on the dyke cheer. And the last mill's sails turn. Slowly. In the low gold light.
+And the next mill day, when the church bell rings on the green, the first sails to turn in the whole polder are the black sails of the last mill at the end of the dyke, set by a woman in blue and white, with an old man on the bench below telling her the wind is wrong.
+!end the_last_mill

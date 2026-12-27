@@ -1,0 +1,44 @@
+== 2 | The East Bank | dam-east-bank
+
+:: the_east_bank
+{if in_window}
+The valley is still cheering the figure in the control room window when you step out onto the east walkway, and the cheer turns into a roar when they see you outside.
+{/if}
+The east bank. A walkway. Steel. Along the face of the dam. Halfway up. With the valley below. And the wind. And the spray from somewhere. And people on the slopes opposite. Seeing you. In blue. On the face of the dam.
+And two ways across to the spillway gallery.
+Through the turbine hall. Inside. Huge. Hot. Humming. With the great machines turning.
+Or down. And along. By the fish ladder. A staircase of pools. Outside. Beside the dam. Where the water runs down. Step by step.
+And a man in a hard hat at the fork. With a blanket.
+? You're on a steel walkway halfway up the face of the dam on the east bank in blue with the valley below, the wind and spray on you and the opposite slopes watching, and there are two ways across to the spillway gallery: inside through the huge hot humming turbine hall, or outside along the fish ladder's staircase of pools beside the dam.
+* Go through the turbine hall. [turbine_way] -> the_turbine_hall
+* Go along the fish ladder. [fish_way] -> the_fish_ladder
+* Wave to the opposite slopes from the walkway, then go through the turbine hall. [waved_east] -> the_turbine_hall
+
+:: the_turbine_hall
+{if waved_east}
+You stand at the rail of the walkway and wave to the opposite slopes, and the slopes wave back, and the cheer comes across the valley on the wind, and then you go inside.
+{/if}
+The turbine hall. Inside the dam. Huge. Long. A cathedral of concrete. With six great turbines in a row. Round. Red. Taller than houses. Humming. So loud you feel it in your teeth. And the floor shaking. And the air hot. And engineers on the walkways above. In hard hats. Looking down.
+And visitors. On a gallery. Hundreds. On the open day tour. Looking down. At the turbines. And then at you. Walking between them. In blue.
+And at the far end, a ladder. Up the side of the last turbine. To its top. Flat. Red. Where you can stand.
+? You're walking in blue down the huge long concrete turbine hall between six great red humming turbines taller than houses while the floor shakes and the air is hot, engineers and hundreds of visitors on the galleries are looking down at you, and at the far end a ladder goes up the side of the last turbine to its flat red top.
+* Climb onto the top of the last turbine and stand there humming with it. [on_turbine]
+    You climb onto the top of the last turbine. And stand there. Humming with it. In blue. On the red. With the whole thing shaking under your feet. And the gallery cheers. And the engineers bang their hard hats on the rail.
+* Walk the whole hall slowly so the gallery can see you between every turbine. [walked_hall]
+    You walk the whole hall. Slowly. So the gallery can see you. Between every turbine. In blue. And they follow you along the gallery. Above. Clapping.
+* Put both hands on a turbine and feel the river turning it. [hands_turbine]
+    You put both hands on a turbine. And feel the river turning it. Through the metal. Through your palms. Through your whole body. And the engineers above watch. And one of them takes off his hat.
+-> the_spillway_gallery
+
+:: the_fish_ladder
+The fish ladder. Outside. Beside the dam. A staircase. Of pools. Concrete. Going down the valley side. Step by step. Each one a little pool. With water pouring from one to the next. White. And fish. Silver. Jumping. Up. From pool to pool.
+And you go down it. In blue. Pool by pool. Wading. Climbing. Through the little waterfalls. With the fish jumping round you. And the slopes opposite see the river queen going down the fish ladder with the salmon. And laugh. And cheer.
+And at the bottom of the ladder, a walkway. Back across. To the spillway gallery.
+? You're going down the outside staircase of concrete pools of the fish ladder in blue, pool by pool, wading and climbing through the little white waterfalls between them with silver fish jumping round you, while the opposite slopes laugh and cheer the river queen going down with the salmon.
+* Stand in a little waterfall between two pools while the fish jump past you. [in_fish_falls]
+    You stand in a little waterfall. Between two pools. While the fish jump past you. Silver. Over your shoulders. In blue. And the water pours on you. And the slopes scream with laughter.
+* Go down the whole ladder pool by pool without stopping. [down_ladder]
+    You go down the whole ladder. Pool by pool. Without stopping. In blue. Splash. Splash. Splash. And the slopes count the pools. Out loud. Thirty-two.
+* Catch a jumping fish in your hands and let it go into the next pool up. [caught_fish]
+    You catch a jumping fish. In your hands. Silver. Wet. Wriggling. And let it go. Into the next pool up. And the slopes roar. And the fish goes on up the ladder.
+-> the_spillway_gallery

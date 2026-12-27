@@ -1,0 +1,129 @@
+== 4 | The Lake and the Ways Out | volcano-crater-lake
+
+:: the_green_lake
+{if posed_photo}
+The old photographer's flash is still in your eyes when you step off the last bend of the road onto the black sand and walk down to the edge of the green lake.
+{elif ledge_dive}
+You come up from your dive off the ledge in the middle of the warm deep water, and the whole crater is on its feet.
+{elif ran_again}
+You come off the bottom of the scree the second time in an even bigger cloud of black dust and run straight into the lake.
+{elif through_falls}
+You come out of the hot gully steaming from the waterfall and step off the bottom step straight into the green lake.
+{elif sat_falls}
+You climb out from under the little hot waterfall and wade out of the gully mouth into the green lake.
+{/if}
+The green lake. Huge. Warm. Green. Bright. Steaming. In the bottom of the volcano. And you're in it. The first one. In twenty years. In orange. And five thousand people on the crater walls. Standing. Cheering. And the flags. And the drums. All round. Booming off the rock.
+And you swim. Out. Into the middle. And float. On your back. And look up. At the crater walls. Black and red. Curving round. Like the inside of a cup. And the blue sky. A circle. Above.
+And four ways out.
+The island cone. In the middle of the lake. Black. Steep. Steaming. With a path up it.
+The lava tube. A cave. Black. Round. At the water's edge. On the far side. Going into the rock. Towards the sea.
+The watcher's hut. On a ledge above the shore. Small. Stone. And an old man sitting outside it. On a chair.
+And the high rim. Far up. Empty. Where nobody is.
+? You're floating on your back in the middle of the huge warm bright green steaming lake in the bottom of the volcano, the first one in for twenty years, with five thousand people standing and cheering on the black and red crater walls curving round you like the inside of a cup, and there are four ways out: the steaming island cone, the black lava tube cave on the far shore, the little stone watcher's hut where an old man sits, and the empty high rim far above.
+* Swim to the island cone and climb it. [to_cone] -> the_cone_path
+* Swim to the far shore and the lava tube. [to_tube] -> the_tube_mouth
+* Swim to the shore below the watcher's hut. [to_hut] -> the_hut_door
+* Climb out and go all the way back up to the high rim by the far path. [to_rim] -> the_far_rim
+
+:: the_cone_path
+The island cone. Black. Steep. Steaming. Rising out of the middle of the lake. And a path. Narrow. Black. Winding up it. And you climb. In orange. Dripping. And the crater walls go quiet. Ledge by ledge. As you climb. Until by the top, five thousand people are silent.
+And the top. Small. Round. A little crater of its own. Breathing steam. Warm. White. Out of a crack. And you stand on the edge of it. The middle of the middle of the volcano.
+And the whole crater looking at you.
+And Dagny, in the water below, treading water, looking up. And an old man on a ledge above the shore. Standing up from his chair. Slowly. To see.
+? You've climbed the narrow black path up the steep steaming island cone in the middle of the lake as five thousand people went silent ledge by ledge, and you're standing at the edge of its own little breathing crater in the very middle of the volcano while the rescue swimmer treads water below and the old watcher gets slowly up from his chair to see.
+* Stand in the steam with your arms out to the whole crater. [arms_cone] -> cone_end
+* Kneel at the edge of the little crater and put your hand in the warm steam. [hand_steam] -> cone_end
+* Wave to the old man on his ledge, then turn to face all five thousand. [waved_old] -> cone_end
+
+:: the_tube_mouth
+The lava tube. At the far edge of the lake. A cave. Black. Round. Smooth. Like a pipe. Where the lava ran out to the sea. Long ago. And nobody's using it. Everyone's looking at the lake. And you climb out. In orange. And walk to the mouth. And look in. And far, far away, at the end, a circle of blue. The sea.
+And behind you, five thousand people. And drums. And a festival.
+? At the far edge of the lake a smooth round black lava tube opens like a pipe into the rock where the lava ran out to the sea long ago, nobody else is using it because everyone is looking at the lake, and at the very end of it, far away, you can see a small circle of blue sea.
+* Walk through the lava tube to the sea and swim out. [swam_sea] -> tube_end
+* Sit in the mouth of the tube and listen to the drums for a while, then go. [sat_mouth] -> tube_end
+* Look back once at the crater, then walk into the dark. [looked_back] -> tube_end
+* Turn away from the dark tube and take the far path up to the high rim instead. [tube_to_rim] -> the_far_rim
+    You stand at the mouth of the tube, and the dark breathes cold on you, and you turn, and find the start of the far path just beside it, going up.
+
+:: the_hut_door
+The watcher's hut. On a ledge above the shore. Small. Stone. Old. With a tin roof. And a little window. And a door. Green. Shut. And an old man. Sitting outside it. On a kitchen chair. Eighty-eight. In a thick jumper with a faded badge. And a woolly hat. And a key. Big. Iron. On a string round his neck. Grimur.
+And you climb out of the lake. In orange. Dripping. And up to the ledge. And go to him. And he looks up.
+grimur: Forty years I watched this mountain. Every day. From this hut. I locked it the day they stopped the festival. Twenty years ago.
+grimur: I brought the key today. I don't know who to give it to.
+? You've climbed out of the lake up to the ledge where the eighty-eight-year-old volcano watcher sits on a kitchen chair outside his little stone hut with an iron key on a string round his neck, the key he locked it with twenty years ago, and he says he doesn't know who to give it to.
+* Sit on the rock beside his chair and ask him about the old festivals. [asked_old] -> key_end
+* Ask him to come down into the warm lake with you, just to his knees. [asked_wade] -> key_end
+* Ask him to open the hut and show you how he watched the mountain. [asked_hut] -> key_end
+
+:: the_far_rim
+{if tube_to_rim}
+The far path starts right beside the mouth of the lava tube, and as you climb you can feel the cold air from the tube on your back for the first few bends.
+{/if}
+The far path. Up. Out of the crater. The long way. Steep. Empty. And you climb. In orange. Wet. Then dry. Up. And up. Until you're on the high rim. On the far side. Where nobody is. Black rock. Warm. And the wind. And the whole crater below. The lake. Green. The cone. The five thousand. Small now. And the drums. Faint.
+And the sun. Low. Gold. Over the sea.
+? You've climbed the steep empty far path all the way out of the crater to the high rim on the far side where nobody is, with the warm black rock under you, the wind, the green lake and five thousand people small below, the drums faint, and the low gold sun over the sea.
+* Sit on the rim and watch the festival from above until it ends. [stayed_rim] -> rim_end
+* Lie on the warm black rock in the last sun. [lay_rock] -> rim_end
+* Turn your back on the crater and watch the sun go down over the sea. [faced_sea] -> rim_end
+
+:: cone_end
+You climb the steaming island cone in the middle of the crater lake and five thousand people on the crater walls cheer the fire maiden.
+{if hand_steam}
+You kneel at the edge of the little crater and put your hand into the warm steam rising out of the crack, the breath of the mountain, and hold it there, and then stand up, and the crater sees your hand wet with it.
+{elif waved_old}
+You wave to the old man on his ledge, and he waves his woolly hat back, and you turn to face all five thousand.
+{/if}
+And you raise your arms. In orange. On the top of the cone. In the steam. In the middle of the volcano. And the steam goes up round you. White. And you're the colour of the fire inside the mountain.
+And the crater explodes. Five thousand people. On their feet. Cheering. Drumming. Stamping on the rock. And the sound goes round the crater walls. Round and round. Like it can't get out.
+And Dagny swims to the foot of the cone. And climbs up. And hugs you. And says she first swam this lake at twenty-six. And has waited twenty years. And now she's crying in the steam.
+And then they come in. All of them. The people on the walls. The brave ones first. Then everyone. Down the road. Down the zigzag. Down the scree. Down the gully. Into the lake. Hundreds. Thousands. Until the green lake is full. The way it is in the old photographs in the island hall.
+And Thora, who won't go in, sits on the black sand with her feet in the warm water, crying.
+And in the island hall, the next year, a new photograph goes up beside the old ones: a woman in orange with her arms up on the top of the steaming cone, and five thousand people round her in the crater.
+!end the_island_cone
+
+:: tube_end
+You walk out through the old lava tube to the sea cliffs and swim away into the open sea while the festival goes on behind you.
+{if sat_mouth}
+You sit in the mouth of the tube for a long time with the drums booming round the crater behind you, and then you stand up and walk into the dark.
+{elif looked_back}
+You look back once, at the green lake and the cone and the five thousand, and then you turn and walk into the dark.
+{/if}
+The tube. Dark. Smooth. Cool. Round. Like walking inside a stone pipe. And the drums behind you. Getting fainter. And the circle of blue ahead. Getting bigger. And the sound of waves.
+And then you're out. On a ledge. Black. In the sea cliffs. On the outside of the island. And the sea right there. Blue. Real. Waves. Breaking white on the black rock. And nobody.
+And you dive. Into the sea. Cold after the crater. Salt. Moving. And a wave lifts you. And you swim. Out. Away from the cliffs.
+And behind you, the island. Black. With the volcano on top. And a little cloud of steam over it. And five thousand people inside it. Who don't know the fire maiden has gone through the mountain to the sea.
+And you swim. Out. And then turn. On your back. And float. And let the waves lift you. Up. And down. And look at the sky. And the island is a black shape with a white cloud on top.
+And you float there until the sun goes down, and then you swim slowly round the island to the little harbour, and walk up the slipway in orange in the dusk, and the fishermen mending their nets stare at you, and say nothing, and nod.
+!end the_lava_tube
+
+:: key_end
+The old watcher gives you the key he kept for forty years and the volcano's morning watch.
+{if asked_wade}
+Grimur laughs when you ask, and then stops, and takes off his boots and socks, and rolls up his trousers, and lets you lead him down to the black sand and into the warm green water, up to his knees, and stands there, and doesn't say anything for a long time.
+{elif asked_hut}
+Grimur takes the key off his neck and opens the green door, and shows you the hut: the little window facing the cone, the old instruments, the logbooks on the shelf, forty years of them, one line every morning.
+{elif asked_old}
+Grimur tells you about the old festivals: the fire maidens, the drums, the year the lake was so hot nobody could go in, the morning he looked out of the hut and found the whole crater full of fog and one bird singing.
+{/if}
+And then he holds out the key. Big. Iron. On its string. Warm from his neck.
+grimur: I'm eighty-eight. I wanted to see the festival again. And I have. I wanted to give this to somebody who'd watch the mountain. Every morning. Not a committee. Somebody who'd go in the water.
+grimur: Seven o'clock. Every morning. Open the hut. Look at the cone. Write one line. That's all. That's what it's for.
+And you take it. And he closes your hand round it.
+And every morning after that, at seven, a woman in an orange jumper walks down into the crater with an iron key on a string, and opens the little green door, and writes one line in the logbook, and then goes for a swim in the warm green lake, while an old man sits on a kitchen chair outside, with a flask of coffee, watching.
+!end the_watchers_key
+
+:: rim_end
+You sit alone on the high rim at dusk and watch the festival leave the crater for another year.
+{if faced_sea}
+You turn your back on the crater and watch the sun go down into the sea, huge and red, with the drums behind you, and only turn round again when it's gone.
+{elif lay_rock}
+You lie on the warm black rock in the last sun with your arm over your eyes, and listen to the festival all evening without seeing any of it.
+{/if}
+And the evening goes by. The lake full. The drums. The cheering. And someone else climbs the cone. And the crater cheers. And you hear it. From up here. And it's someone else.
+And the sun goes down. And the crater fills with shadow. And the green lake goes dark. And the steam goes grey. And the people start to go. Slowly. Up the road. Up the zigzag. With torches. Little lights. Going up the walls. Out of the crater. Over the rim. And away.
+And the drums stop. One by one.
+And the crater is empty. For another year. Black. Silent. With the lake still and dark and breathing steam into the stars.
+And you're still up there. On the high rim. In orange. Alone. Watching it empty.
+And it's a little sad, that the day is over. And it's beautiful, that it happened. And you're the only one who saw the whole of it from the top.
+And Thora finds you there, in the dark, with a torch, and sits down beside you on the warm rock, and you both watch the lake breathe, and she says: Next year I'm going in. And you don't believe her. And she doesn't either.
+!end the_high_rim

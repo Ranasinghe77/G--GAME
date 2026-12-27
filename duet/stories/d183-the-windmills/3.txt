@@ -1,0 +1,47 @@
+== 3 | The Long Dyke | polder-dyke-path
+
+:: the_dyke_path
+{if to_dyke}
+You turn your back on the three short ways and set off along the dyke, and Liesbeth, behind you, shouts that it's eleven kilometres, and you wave without looking round.
+{/if}
+The dyke. Long. Green. Raised. With a path on top. Grass. Narrow. And on one side, the canal. And on the other, the fields. Lower. Much lower. Below the water. And the mills. One after another. Along the dyke. Turning. Every few hundred metres. And people. On the dyke. On the grass. With picnics. And bicycles. Lying. Sitting. Watching.
+And they see you. Coming along the path. In blue and white. In clogs. And stand up. And cheer. And start to follow.
+And the last mill. Black. Far. On the horizon. Very small.
+And the wind. In your face. Strong. Pushing.
+? You're walking the long narrow grassy path on top of the raised green dyke with the canal on one side and the fields far below the water on the other, a turning mill every few hundred metres and picnickers standing up to cheer and follow you, the black last mill tiny on the horizon and the strong wind pushing in your face.
+* Walk into the wind with your arms out like a sail. [arms_wind]
+    You walk into the wind. With your arms out. Like a sail. In blue and white. And it pushes. And you lean on it. And the dyke laughs. And does it too. A long line of people. Arms out. Leaning on the wind.
+* Take off your clogs and walk barefoot on the grass. [barefoot_dyke]
+    You take off your clogs. And walk barefoot. On the grass. On the dyke. In blue and white. And carry the clogs in one hand. And the grass is cool. And soft. And it's a long way.
+* Borrow a bicycle from a picnicker and ride the first stretch. [borrowed_bike]
+    You borrow a bicycle. From a picnicker. Old. Black. Heavy. And ride the first stretch. In blue and white. Along the dyke. Into the wind. And the dyke cheers you past. And you give it back at the next mill.
+-> the_sluice_house
+
+:: the_sluice_house
+{if arms_wind}
+The long line of people leaning on the wind with their arms out follows you all the way to the sluice house, laughing, and only puts their arms down when you stop.
+{elif borrowed_bike}
+You give the black bicycle back to its owner at the mill before the sluice, and she says it has never been ridden by a mill maiden before, and rings its bell for you.
+{elif barefoot_dyke}
+Your feet are green from the grass by the time you reach the sluice house, and the clogs in your hand knock together as you walk.
+{/if}
+The sluice house. Brick. Small. Where the canal goes under the dyke. With a gate. And a wheel. And water pouring through. White. From the high canal. Down. Into the low field ditch. And a keeper. Old. Asleep. In a chair. In the sun.
+And beside the sluice, a way across. A plank. Narrow. Over the pouring water. To the next stretch of dyke. Or. Round. The long way. Down the dyke. Along the ditch. And up again.
+And the people following you stop. To see which way.
+? At the little brick sluice house where the high canal pours white through a gate under the dyke into the low field ditch and the old keeper is asleep in his chair in the sun, you can cross a narrow plank over the pouring water to the next stretch of dyke or go the long way round down the dyke and up again, and the people following you have stopped to see which way.
+* Walk the narrow plank over the pouring sluice. [plank] -> the_barge
+* Go the long way round down the dyke and along the ditch. [long_round] -> the_reed_bed
+* Wake the old keeper and ask him which way, then take the plank. [woke_keeper] -> the_barge
+
+:: the_reed_bed
+The reed bed. Down. Below the dyke. Along the ditch. Reeds. Tall. Taller than you. Green. Gold at the tops. Rustling. In the wind. And a path. Narrow. Through them. Wet. Muddy. And birds. Warblers. Singing. And nobody. The people following you stayed on the dyke.
+And you walk. In blue and white. Through the reeds. And they close over you. And the polder is gone. And the mills. Just reeds. And sky. And the sound of the sails. Whoosh. Far off.
+And the path comes up. Out of the reeds. Onto the dyke again. Further on. Past the barge.
+? You've gone down off the dyke into the tall rustling green and gold reed bed along the ditch, alone on a narrow muddy path with warblers singing and the polder and the mills gone except for the faint whoosh of sails, and the path comes back up onto the dyke further on past where the barge would be.
+* Stop in the middle of the reeds and stand still listening to the birds. [listened_birds]
+    You stop. In the middle of the reeds. And stand still. Listening to the birds. In blue and white. And they come close. And sing. As if you're a reed.
+* Run the path through the reeds and burst out onto the dyke. [burst_out]
+    You run the path. Through the reeds. In blue and white. Splashing. And burst out. Onto the dyke. And the people waiting there scream. And laugh. And cheer.
+* Wade into the ditch at the end of the reeds and climb up the dyke from the water. [waded_ditch]
+    You wade into the ditch. At the end of the reeds. Up to your knees. And climb up the dyke. From the water. In blue and white. Muddy. And the dyke cheers. And hands pull you up.
+-> the_last_stretch
