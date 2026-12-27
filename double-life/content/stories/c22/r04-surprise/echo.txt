@@ -1,0 +1,61 @@
+:: hook
+You come home. It's dark. You drop your keys, your shoes, your skirt.
+Then you stop. You sniff. It smells of candles.
+"I know that you're there," you say to the sofa.
+The sofa says nothing. It's holding its breath. Something rustles, like sixty paper hats, or like one person with a bag of crisps.
+"I'm going to say something about each of you now," you tell the dark, "and you're not going to like it."
+"Ooh," whispers somebody. "Me first."
+? You've still got your blouse on. It's the last piece. You've got a hand on the light switch.
+* Drop it. Then switch on. If they want a surprise, they can have one. [exposure+9, thrill+6]
+    It's the neighbour's cat. It's wearing a hat. It looks at you for a long time and puts it *straight*.
+* "You, behind the left armrest. You breathe like an accordion with a secret." [leverage+7, thrill+4]
+    A pause. "That's good," says the armrest, touched. "May I use that?"
+* Refuse to turn on the light. Sit down on the sofa. "Budge up, then. How are you all?" [reputation+8]
+    It takes a while. "Fine," says a very small voice at last. "Nobody ever *asks*."
+
+:: echo_belen {if end=call or end=sixty or end=invited or end=wall}
+~ belen
+< I said something to Olaf today. About his boots. He laughed so hard that he had to sit down. I thought: that's got to go to her at once
+* > What was it? [reputation+6]
+    < That they look as if they'd eaten another pair
+    < Is that good? It's good, isn't it?
+* > How are you? [thrill+5, reputation+4]
+    < Cold. Happy. I've got a splinter
+    < You ask that a lot now. I'm still not used to it. Don't stop
+* > And what about ME? [leverage+8]
+    < I've got one for you. I've had it for years. I'm saving it up
+    < You'd only want to improve it
+
+:: echo_ulpiano {if end=sixty or end=lovely or end=volcano or end=zero}
+~ ulpiano
+< I can't find my glasses
+* > On top of your head [thrill+6]
+    < Thank you
+    < I knew that. I only wanted to hear you say it
+* > What do you need them for? [reputation+7]
+    < I'm meeting somebody. She's a librarian. I'd like to do it right from the beginning this time and leave the light on
+* > It was a good line [leverage+7]
+    < It's on my mug. Hortensia had it printed. I drink from the other side when I've got visitors
+
+:: echo_hortensia {if end=invited or end=lovely or end=wall or end=lift}
+~ hortensia
+< I was at the bank this morning. It was closed. I stood in front of it and laughed until somebody asked me if I needed help
+* > And what did you say? [leverage+6]
+    < That I'm a relative
+* > I ought to have opened the door that night [reputation+8]
+    < I ought to have knocked
+    < I'm in front of it now, by the way. I've brought soup
+* > Do you still smoke behind the lift? [thrill+6]
+    < I've no idea what you're talking about
+    < Bring matches
+
+:: echo_efrain {if end=lift or end=zero or end=volcano or end=call}
+~ efrain
+< Page 611. Somebody's just come home, and drops everything in the hall. I thought of you
+* > And does somebody pick it up? [reputation+7]
+    < He leaves it lying there. He goes round it on tiptoe, so that she'll know where she stopped in the morning
+* > Read it to me [thrill+7]
+    < Now? The senator's waiting for his taxi
+    < He says I should. He's sat down
+* > Is the green light on? [leverage+6]
+    < It's been on the whole time. You're humming

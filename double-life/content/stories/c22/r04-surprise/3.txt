@@ -1,0 +1,179 @@
+== 3 | The last card | midnight, the big room, candles | belen soft, hortensia calm, ulpiano worried
+
+:: g1_lastcard
+!show ulpiano worried
+!sound applause
+Midnight. Everybody's back in the big room, in stockinged feet, hats askew. They've lit the candles on what's left of the cake.
+{if way=street}
+{walkedline or steppedoff ? They look at you differently since the line. They look as if they'd like to ask you something and didn't know how one goes about that. | You've still got equator between your toes. They're all rather hoarse.}
+{/if}
+{if way=terrace}
+{climbedin or wroteglass ? Through the window you can see the word on the glass of the pool. Nobody's drawn the curtain. | They smell of chlorine and punch. Somebody's wearing your knitted ears.}
+{/if}
+{if way=rooms}
+{facedthem or otherhalf ? The notary's standing a bit closer to you than the others. He's looking at his shoes. | Sixty people have had something off you by now, a toast, an answer, an apology. They're quite tired out.}
+{/if}
+Ulpiano's got an envelope. It's black. "It's the last one," he says. "It's addressed to *you*."
+You break the seal. It's a card with nothing on it.
+!heart
+~ host
+< Blow out the candles, darling. And while they're still smoking, you'll say it out loud, to everybody: the name of the ONE person in your life you've never said a word about.
+~ host
+< No name, and the whole recording goes out, two hours, to the entire country
+~ host
+< Think hard, {name}. She was there the whole time. I gave you every chance. I asked you about everybody. EVERYBODY
+*I asked you.*
+You read it again. The candles are hot on your naked stomach. You see a word in front of you like a stair in the dark: *and what about...?* Two hours long. In a very soft voice.
+? Sixty people hold their breath. You're bare, lit from below by twenty-four little flames, and slowly you raise your head.
+* Blow them out. All of them in one go. Say it in the smoke. "Belén. You've never asked me about Belén." [reputation+17, thrill+13, saidbelen] -> g2_friend
+    *Ffffff.* It's dark, it smells of wax.
+    "I noticed it," you say. "Somewhere near the airport. I'd been thinking, *she's leaving herself out.* I'd thought it was modesty." You're standing there naked in the last red glow of the wicks. "I ought to have said it to you. I thought you *knew*. I'd got my mouth full of the others."
+    Nobody speaks. You can feel all those faces turn, like leaves when the wind changes. They aren't turning to you.
+    By the window something small and red is blinking. It's blinking in time to your voice. *I. Ought. To. Have.*
+    You blush. It's a very hot one, it goes right to the roots of your hair, and nobody's *looking* at it.
+* Don't blow. Pick up your phone. Ring the unknown number. Listen for where it buzzes. [leverage+18, thrill+14, rangit] -> g2_friend
+    You hold it up so that they can all see it. Your thumb's quite steady. The rest of you's trembling, bare from top to toe.
+    It rings in your ear. Once.
+    It's humming in this room, too. It's a tiny sound, like a bee behind a curtain. Sixty people have cocked their heads. It's not the notary. It's not Hortensia, she's patting herself down out of sheer conscientiousness. You follow it. You walk through them on naked feet, they make way for you, you've got candle smoke in your hair and your heart in your throat. Left. Further. There's a small jacket with a lining that's *shining*.
+    You stop. You've known that jacket for eleven years. You gave it to her. It'd been too tight for you.
+    "Hello?" says Belén, twice, once in front of you and once in your ear.
+* Say every name you know first. All sixty. Look at each one while you do. See who's left over. [reputation+15, leverage+13, countednames] -> g2_friend
+    You've never done it without a list. You go from one to the next, bare, a candle in your hand, wax running down your wrist.
+    "Rómulo," you say. "Clemencia. Señora Kohl, Edeltraud. Father Anselmo. You're the one with the accounts. Wilfrido?" "Yes!" says Wilfrido, as if he'd won something. It lights up each of the faces for a second. Some of them you've got to ask. "I'm sorry," you say then, blushing, right down to your naked breastbone, "I ought to know that." They tell you. They say it *quietly*.
+    Fifty-eight. Fifty-nine. Sixty paper hats.
+    One person's standing there without one. You hold up the candle. She's small, she's pink. Her eyes are huge.
+    "You ran out," says Belén. "I'd bought sixty. I'd counted. I only forgot me."
+* Refuse to guess. "Send it. The whole two hours. I'm done with paying." Let it come out of the big loudspeakers. [thrill+17, exposure+15] -> g2_friend
+    Somebody does it. It crackles. Then you're there, huge, from all the corners, bored and brilliant.
+    "*...like somebody looking for his glasses,*" you hear yourself say. Sixty people look into their laps. You stand in the middle of it, naked, arms hanging, nothing's as naked as a voice that thinks it's by itself. "*And the board?*" whispers another one in between. "*Hortensia? A face like...*" "*And your cousin?*" "*And what about...?*"
+    You've only ever listened to yourself. Now, for the first time, you hear the other one.
+    It isn't whispering because it's got a cold. There's a rustling around it, somebody sneezes, very faintly. That sneeze was the *notary's*. You know that sneeze.
+    You turn round. You're burning all over. "You were here," you say. "You were on the phone to me from behind my own sofa."
+
+:: g2_friend
+!show belen worried
+!sound glass
+{saidbelen ? Somebody's turned on a lamp. | {rangit ? You hang up. She doesn't. She holds it to her ear for a bit longer. | {countednames ? The wax has gone cold on your hand. | Somebody's switched it off, at last.}}}
+Belén's standing by the window. She's got a phone in each hand. She looks as if she'd been caught stealing sugar.
+!clue whisper
+!clue questions
+"It was supposed to be a *surprise party*," she says. She isn't whispering any more. It's strange to hear how loud she is. "I rang you up so that I'd know when you got here. And you talked. And I thought, I'll just ask about one of them. And then one more. I was sitting there in the dark, with all of them round me, and put them in front of you one after another, and I thought: *it'll be me in a minute.*"
+She laughs. It doesn't go well.
+"I'd have taken anything. *Belén's like a wet dishcloth.* I'd have been so pleased! Eleven years, {name}! I know your blood group. And you say sixty people in one sentence each, and there isn't one for *me*."
+!heart
+You want to put your arms over yourself. For the first time in two hours. Up to now they'd only seen you naked.
+"So I invented a game," says Belén. "I wanted them all to be allowed to be cross with you for once. They'd never have dared. And that you'd have to look for me. I put *mirrors* in everywhere, you cow. So that you'd at least turn round and see who's standing there."
+Hortensia's sat down on somebody's lap without noticing it. So that's what blackmail looks like: a small person in beige, with two phones and a folder. She'd never wanted money. She'd wanted a *line*.
+? She's holding out the phones to you. Two hours of your voice and one of hers. Her chin's trembling. It's your turn, and you haven't got a punch line.
+* "You're the one I say it all TO. There's no sentence about you. You're the other end of the sentence." [reputation+19, thrill+12, otherend] -> g3_absent
+    She's opened her mouth.
+    "I get in the car, and I think, *I've got to tell Belén that*," you say. "I can't laugh until I've told you. I don't know what I think about people before you've asked." You're standing there with nothing on in front of the whole of Quito society, hands open, beetroot. "I never noticed that you weren't on it. It's like... I never say anything about my own *ears*."
+    "That's a terrible compliment," says Belén.
+    "I know."
+    "*Ears.*" It's running down her face. She wipes it away with a phone. "I've blackmailed you all over the city," she says, "and I'm your ears." You nod. You'd like to hug her, and don't dare to, bare and sticky as you are. She does *it*.
+* "Then listen: Belén." Give her one. The meanest and best you've ever made up. In front of everyone. [thrill+17, leverage+13, gaveline] -> g3_absent
+    You draw yourself up. You fill your naked chest with air. Sixty people take a step back.
+    "Belén," you say, "is the sort of person who apologises to a door when it hits her. She wears my old clothes as if she were *minding* them for somebody. She's got a laugh like a dropped tray. She's organised a whole blackmail, with bus, brass band and harness, and has hired a caterer for it, and I bet that she's kept the receipts."
+    "In a folder," says Belén, blissfully, with streaming eyes.
+    "And if she ever gets as cross as this again and doesn't tell me," you say, and your voice slips, and you go red down to your toes, "then I'll be so frightened that I can't think of *anything*."
+    It's completely quiet. "Say the bit with the tray again," whispers Belén.
+* Kneel down in front of her, as you did for all the others. "What's my forfeit, Belén?" [exposure+16, reputation+15, kneltbelen] -> g3_absent
+    The parquet's cold. You've got bruises on your knees already, one from each of them.
+    She looks down at you. You're bare, your hair's full of wax and confetti, you've got your head back, and there's nobody in this room who isn't looking. She could have anything. The flat, half the roses. You'd do it, you're so ashamed that it'd be a holiday.
+    "Ask me something," says Belén.
+    "What?"
+    "Anything. How I *am*. You never..."
+    You open your mouth. You want to say, *how are you?*, and it won't come out, because you realise that you haven't the slightest idea what she's going to answer. You're blushing. You swallow. "How's your father?" you ask. She was silent for so long. "He died," says Belén. "In *August*. You sent roses. It was the firm. It was the standard bouquet."
+* Refuse to say sorry this time. "I hung from a rope! I FROZE! You could have just SAID it!" [thrill+18, leverage+15] -> g3_absent
+    "WHEN?" screams Belén. "When could I have SAID it? You're always TALKING!"
+    It's knocked the hats off them.
+    "I've been standing here NAKED for two hours!"
+    "I've been standing next to you for eleven YEARS! In BEIGE!"
+    "I HATE beige on you!"
+    "YOU GAVE IT TO ME!"
+    You're both panting. You're nose to nose, one of you purple and bare as a radish, one of you in a jacket that's too big. Sixty people haven't had such a nice evening for years. "You could've been a rat to me as well, you know," says Belén, with a sob. "I'd have been in such good *company*."
+    You don't know what does it. It's the word company, it's her nose. You start to laugh, and then it isn't laughing. You're clinging to a beige lapel with both fists. "You smell of the back of my *sofa*," you howl.
+
+== 4 | The other one | a quarter past twelve, an empty paper hat | belen soft, hortensia soft, efrain calm
+
+:: g3_absent
+!show belen soft
+!sound knock
+{otherend ? "Ears," says Belén again. She shakes her head. | {gaveline ? She's written it down. She's got it in the folder. | {kneltbelen ? *In August.* You're still kneeling. Somebody's pushed a cushion under your knees. | You've got her lapel in your face. It's wet through.}}}
+"There's one thing I didn't understand, though," says Belén. She blows her nose on a paper napkin with your portrait. "When I asked you if there was anybody you *liked*. You had one straight away."
+!clue silence
+You think back. It seems like a year ago. Bare feet on dark parquet. *He holds the door as if he meant it.*
+"The night porter," you say.
+"Efraín," says Belén.
+You hadn't known the name. You look at them. All of them look at each other. Sixty people, bishops, senators, a dentist. You see it going from face to face. "Didn't anybody...?" begins Ulpiano. "I thought that *you*..." "One doesn't, does one," says the cousin, very small. "He was there. He held the lift for us."
+!heart
+Nobody had invited him. The only one. You're ashamed for sixty people at once, and most of all for one bare, red-faced hostess who hadn't even known his name.
+Everybody's staring at the front door. The little green light. It's been stuck for weeks.
+!clue intercom
+It isn't connected to the kitchen. It goes straight down, twenty-two floors, to a desk with a lamp on it. He's heard it. He's heard the blouse fall, the glasses, the bank. He's heard sixty people being polite. And he's heard one other sentence, in the dark, that you'd only said because it was *true*.
+The blush that comes now is quite a different one. It begins in the middle. It's got nothing at all to do with what you haven't got on.
+"Good evening," you say into the intercom. It crackles. Somebody turns over a page, hastily, down there.
+"Good evening, {name}," says a calm voice. It clears its throat. "Happy *birthday*."
+? You let go of the button. Everybody's looking at you. The candles are smoking. You're bare, you're tired, and the night's still got six hours in it.
+* Turn round to them. They're all still here. That's really rather astonishing. [reputation+15, exposure+10] -> g4_party
+    Not one of them's gone home. They could have. The lift had been going up and down the whole *time*.
+* Take Belén by the sleeve. "Come on. Behind the sofa. I'd like to see what it's like down there." [thrill+13, reputation+11] -> g4_sofa
+    "It's quite roomy," says Belén.
+* "Which of you told him he couldn't come up? Hands up." Look along the rows, bare, arms crossed, until they blush. [leverage+13, reputation+9] -> g4_party
+    Sixty hands go up, one by one. The last one's *yours*.
+* Refuse to send for him. Go down yourself. As you are. With two plates. [exposure+15, thrill+15] -> g4_lobby
+    "But the cake's..." says Ulpiano. You've got the last bit of blue dress. You take that.
+
+:: g4_party
+!show hortensia soft
+Somebody's put on some water for tea. Shoes are lying about. The senator's asleep under your piano with a paper hat over his eyes. It smells of people.
+You're leaning against the back of the sofa in your bare skin and look at them. Sixty lines. You've got them all by heart, they fit like corks. You'd been so proud of them. Every one of them's exposed now, and so's every bare inch of the person who made them up. There isn't a secret left in the room.
+!heart
+"I'd always wondered," says Hortensia, "what would come *after* them. They stop so suddenly, your sentences." She's looking into her cup. "One stands there, and one's a closed bank. And then one's got to go on, you see. One's got to go shopping."
+Belén's standing by the door with everybody's coats. She's holding a pencil, too, and one of those cards with a gold edge.
+You feel them waiting. You know that. You're used to people waiting for what you'll say. You notice that you're blushing in advance. You've got quite a few of those *left*.
+? "Should we go?" asks Ulpiano. Nobody moves. They're all staring at your mouth, and only then at the rest of you, naked, crossed ankles, burning cheeks.
+* "No. Sit down. I'm going to do all sixty again. And this time I won't stop at the full stop." [reputation+17, thrill+13] -> z_sixty
+    "Could I be *first*?" asks Wilfrido.
+* "Next year I'll choose who's coming. And you'll have to earn it." Take the card from Belén. The pencil, too. [leverage+18, thrill+10] -> z_invited
+    There's a silence. Then a voice, quite breathless: "What would one have to *do*?"
+* Refuse to say one more true thing tonight. It hurts so much. "It was all only a joke. You're all wonderful." [reputation+5, leverage+3] -> z_lovely
+    "Oh," says Hortensia. She puts down her cup. "How nice."
+
+:: g4_sofa
+!show belen soft
+It really is roomy. You've been paying for it for four years and never once been here. Dust, a pencil, eleven kinds of confetti, a hairpin, the warm smell of sixty people who've been afraid together.
+You're squatting side by side with your backs to the wall, one of you in beige, one of you in nothing. From here you see your living room from below. It looks like somebody *else's*.
+!heart
+"I've been offered something," says Belén to her knees. "In Punta Arenas. It's as far away as it goes. I'd wanted to tell you. In March." She's picking at a bit of streamer. "I kept it secret. I'd wait on the phone until you'd finished. And then you'd say, *love you, bye.*"
+Out there they're beginning to put on their coats. "Such a..." they're saying. "Really very..."
+"I did it all on that phone of yours," she says. "The blackmail. You gave it to me. You'd never deleted your *photos*."
+You lean your naked shoulder against the wallpaper. It's silk, it's got herons on it. You blush, because you'd like to say don't, and because that'd be about you again.
+The wall's cold at your naked back, your bare knees are knocking against hers. And something's odd. The wallpaper's *warm*. It's warm as if there were a stove behind it. And very softly, quite close to your ear, somebody's clicking knitting needles.
+? Belén's looking at you. Behind you it goes *click, click*. Out there Hortensia's calling, "Where's the *hostess*?"
+* "Tell me about Punta Arenas. All of it. I'll shut up. I'll put my hand over my mouth." [reputation+18, thrill+8] -> z_call
+    "It's windy," says Belén. You nod. You don't say a thing. It's incredibly difficult.
+* Get up. They're not getting away like that. "Shoes OFF! I'm not finished with any of you!" [thrill+15, leverage+10] -> z_sixty
+    Your head comes up over the back of the sofa, scarlet, wax in its hair. "*Surprise*," you say.
+* Refuse to believe in herons that knit. Feel along the wall. There's an edge. Push. [thrill+16, leverage+9] -> z_wall
+    It opens inwards.
+
+:: g4_lobby
+!show efrain calm
+!sound lift
+The lobby's got a marble floor that you chose. It's horribly cold under your bare feet. You're standing there naked, under a chandelier, blushing, with a plate in each hand. There's a desk with a green lamp, a kettle, a book lying open on its face. He's stood up.
+He's taller than you'd thought. You've only ever seen the cap, the gloves, a door swinging open. He's looking at the plates. He's looking at your forehead, very firmly, and nowhere below it. He's holding on to the desk with two fingers.
+"I ought to have reported it," says Efraín. "The intercom. I wrote it in the book, three weeks ago. Nobody reads the book. After that I'd got used to it. You *hum*."
+!heart
+Behind him there are twenty-two little lamps and a glass door. Beyond it is the avenue, empty and wet. The chiva's standing there, driver asleep, key in the ignition. And above the roofs, black against black, the volcano. It takes up half the sky. You've lived in front of it for four years.
+"The fourteenth," says Efraín.
+"What?"
+"It's in your file. Your birthday. It's the *fourteenth*. Today's the eleventh." He's gone a bit red. "I'd wondered why they were all going up."
+You stand there with two bits of cake, bare feet on marble, and begin to laugh, without a sound, till your bare shoulders shake and it hurts. It hadn't even been your *birthday*.
+? He's holding the door open for you. He does it as if he meant it. It only isn't quite clear if it's for going out or for coming in.
+* The lift. "Would you take me up? Not all the way up. Somewhere in between." [thrill+17, reputation+9] -> z_lift
+    "It gets stuck sometimes between nine and ten," says Efraín. "If one *asks* it to."
+* The chiva. Wake up the driver, or don't. South. Over the line, and don't come back to this side. [thrill+15, exposure+8] -> z_zero
+    "It pulls to the left," says Efraín. He's giving you his cap, against the draught.
+* Refuse both. Look at that mountain. It's only the eleventh. You've got three days before anybody congratulates you. [reputation+11, thrill+10] -> z_volcano
+    "Take a *coat*," says Efraín. You take a slice of cake.
