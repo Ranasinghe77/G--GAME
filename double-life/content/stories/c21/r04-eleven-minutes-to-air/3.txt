@@ -1,0 +1,174 @@
+== 3 | On air | six o'clock, big chair, red lamp | autocue calm, lachlan worried, clive smile
+
+:: g1_sixo
+!show lachlan worried
+!sound applause
+"THIRTY seconds!"
+You're back in the big chair. It wobbles. The leather's sticking to your bare thighs, the desk in front of you is made of glass, and behind the cameras there isn't a free inch: bowlers, commuters, accountants, people from the mall. They've all come to see how it ends.
+{if way=map}
+{saidlips or readglass ? There's lipstick still showing through the window behind you. *Why?* it says, back to front. | You've got a bit of Tasmania left behind your knee.}
+{/if}
+{if way=beach}
+{toldhands or readarticle ? There's sand on the seat. Nobody's laughed at you for the last ten minutes. It's the worst sign there is. | You've got sand everywhere. The microphone's crunching.}
+{/if}
+{if way=floor}
+{unpicked or typedstory ? A page out of a printer's lying in front of you. It's got a gap in line one. | Somebody's put the wool fluff on the desk, in a small plastic bag.}
+{/if}
+"Ten," says Lachlan. He's kneeling right under the lens, bathed in sweat, and holds up his fingers. "Nine. Eight."
+!heart
+~ autocue
+< It's all tthere now, {name}. The headline, your name, the phone box. I've written it in your own style. You only need to open your mouth and read
+~ autocue
+< Or you leave out tthe name and say "a source". Then I'll keep silent, and you'll keep the chair. For ever. That's the deal. You'll only have to undress for me every morning, and I'll own every *word* you say
+"Four," says Lachlan. "Three. Two..." He never says the one. He points at you.
+The red lamp's on. It looks at you like an eye that hasn't slept.
+You see it coming up over the edge of the glass, line by line. *Good morning, Adelaide. The person who leaked Rosalind Hale's illness is sitting in front of you.*
+? You take a breath. It's the first bit of air today that nobody's told you to take.
+* Read it. Word for word. With your name. Look right into the lens, and don't smile. [reputation+18, exposure+14, readname] -> g2_typist
+    "Good morning, Adelaide," you say.
+    You don't let your voice go up at the end. It sounds like somebody you don't know very well. "The person who leaked Rosalind Hale's illness is sitting in front of you. That's me. My name's {name}."
+    A cup breaks somewhere. You read on. The sock, the rain, the sixty cents. You read that you'd rung off, and had thought, *there, that's done*, and had bought yourself a bun. Your hands are lying on the glass, everybody can see them, you've got nowhere else to put them. Your whole bare front's lit like a shop window, and there's a blush running over it from top to bottom that's never been made up.
+    "It was a very good bun," you read. That *isn't* written there.
+* Close it. Reach over the desk and shut the flap over the glass. "I don't need that. I know how it goes." [thrill+15, reputation+16, closedcue] -> g2_typist
+    *Clack.* It's black. For the first time in your career there's nothing in front of you but a lens.
+    You don't know what to do with your eyes. You're sitting there naked, and *that* is what's embarrassing: no text.
+    "I did it," you say. "I rang them up. Um." You've never said um on television. "She'd got something wrong with her hands, and I saw it before the others, because I was always watching her. I wanted to be her. I didn't want her to be *gone*. I hadn't thought that one through."
+    It's got no commas in it, it hasn't got a full stop. You're stammering, you're bright red, you scratch your bare shoulder, you look into five different corners. "She gave me a plaster once," you say. "That's all. That's the news."
+    Nobody's moved. Lachlan's still got his arm *stretched out*.
+* Stand up. Go round the desk. "Whoever's writing this: come out. Say it to my face." [leverage+17, thrill+15, calledout] -> g2_typist
+    The camera's got to follow you. It isn't used to that, it bumps into a palm tree.
+    You're standing in front of the desk, bare from top to toe, with your arms hanging down, and speak to a sheet of glass. "I'll read out anything. I've stripped for you, I've knelt for you, I've burnt my knees, I'd have gone on obeying until Christmas. You've got a recording. You've got every reason. But I'm not going to say it to a *machine*."
+    *~ ,* writes the glass. It's only a comma.
+    "It was me," you tell it. "You know that. I'd like to know who I'm telling."
+    It takes for ever. You're blushing under forty lamps. The letters begin. They stop. *~ T,* they write. *~ Tt.* And then nothing. And you hear something in the hush, quite close by, behind the painted sunrise: a *chair* being pushed back.
+* Refuse to read it, and refuse the deal as well. Say good morning, and then nothing. A whole minute of nothing. [thrill+16, exposure+15] -> g2_typist
+    "Good morning," you say. And shut your mouth.
+    That's the most forbidden thing there is. Clive makes a noise like a kettle. You're sitting there in the big chair, naked, hands on the armrests, knees apart, and look into the lens.
+    Ten seconds. It's incredible how long that is. They can see everything, and they've got time for it. They see you breathing. They see the blush start and how far it goes, they see it fade and come back. Twenty. Somebody's sobbing in the bowling club. Forty. You haven't said it. You notice that you've begun to nod, very slightly, over and over again: *yes. Yes. It was.*
+    The tears are dripping from your chin on to your bare stomach. Fifty. *~ That'll do,* write the letters, very slowly. *~ That'll do, sweetheart. Tthat's enough.*
+!clue nice
+
+:: g2_typist
+!show rosalind calm
+!sound door
+{readname ? "And now the weather," you say, because that always comes next. | {closedcue ? "Um," you say again. It's very quiet. | {calledout ? The sunrise trembles. It's only plywood. | Sixty-one, sixty-two. Clive's lying on the floor.}}}
+That plywood door in the sunrise opens.
+It's Rosalind. She's in a grey cardigan. She's got a keyboard under her arm, a long cable's trailing after her out of a dressing room that's nine metres away, and for the first time since March she's got both her hands outside her pockets.
+They're shaking. They're shaking like two birds on a wire. There's cream on the knuckles, and there are bruises under the cream.
+!clue stutter
+!clue pockets
+"I'm not very fast," says Rosalind. It's honey and toast. "I've got to hit each one, you see. The *t*'s the worst."
+!heart
+You've stood up, or you haven't sat down, you don't know any more. You're as naked as an egg. You've been that for an hour, but there it is: a hot wave, from your scalp to your heels, as if she'd just pulled away the last of your cloth.
+"They sent me the tape," says Rosalind. "The paper. For *a statement*. You'd put a sock over it, you silly thing. I taught you how to breathe before a sentence. I'd know that breath anywhere." She's looking at you, and she isn't angry. That'd be easier. "I'd wanted to know if you'd say it. I'd thought, I'll frighten her a bit. And then it was *fun*. That's the nasty part. I haven't been able to hold a spoon since May, and I could make you kneel on a desk."
+Four hundred people are listening. Clive's sat up.
+"So I'm not very nice, either," says Rosalind. "I only wanted that to be in the programme *too*."
+? She's holding out the keyboard to you. It's rattling. It's in the light between the two of you, that's very bright, it leaves nothing out.
+* Take her hands. Not the keyboard. Both of them, in yours, and let them shake there. [reputation+18, thrill+13, tookhands] -> g3_onair
+    The keyboard falls. A *t* hops across the floor.
+    They're warm. They're very alive. They tremble up your bare arms into your shoulders, right into your teeth, you're standing there naked and shaking along with her, a pair of tuning forks. You don't hold them tight. You only hold them.
+    "It's like holding a bird," you say.
+    "It's a damned nuisance," says Rosalind.
+    You're crying, you've got her cream on your fingers, there's a bruise coming to light, it's yellow and green. You bend down and blow on it, you don't know why, one does that. You're blushing down to your bare heels. Behind you a whole bowling club's blowing its nose.
+    "You smell of hot *lamp*," says Rosalind. She's got a tear hanging from her nose. She can't wipe it off. You do it for her.
+* "Give it here. You talk, I'll type. Ten fingers. Nobody's ever asked YOU what happened." [leverage+16, reputation+15, typedher] -> g3_onair
+    You sit down on the floor, bare, cross-legged, with the thing on your naked thighs.
+    She takes a while. "I noticed it on a zip," says Rosalind. You type. It's running up the glass in big white letters, and four hundred people are reading along. "In February. I'd stood in front of the mirror and couldn't do up my own dress, and I laughed. I thought it was the *zip*."
+    You type zip. The keys are sticky.
+    "I practised with cups. At night. I broke eleven." Eleven, you write. "I'd wanted to say it myself. I'd got the sentence ready. It was a good one. I was only waiting for a morning when I wouldn't mind so much." She looks at you. "And then I read it on the *tram*."
+    You've stopped. You've got your fingers on the keys, and they won't. You're burning. There's a cursor blinking up there behind tram.
+    "Write that," says Rosalind. You write it.
+* "Then do it properly. I'm yours till nine. In front of all of them. What would you still like me to do?" [exposure+16, thrill+15, offeredmore] -> g3_onair
+    She thinks about it. She really does.
+    You've placed yourself in front of her in the middle of the studio, naked, arms by your sides. You'd do it. She can see that, you can see that she sees it: you'd kneel, you'd crawl along Rundle Mall with a bell. It'd be such a relief.
+    "Come here," says Rosalind.
+    You go up to her. Four hundred people are holding their breath. She lifts her hand, it's shaking, it takes three goes. And then she does up a button. There isn't one. She does it up all the same, under your chin, and the next, and the next, her trembling knuckles are knocking against your bare breastbone, right down to your navel.
+    "There," says Rosalind, out of breath. "Now you're decent." You're standing there stark naked and buttoned up, and you're so ashamed that you've got to hold on to the *desk*.
+* Refuse to let her be nice. "You let me KNEEL on a lamp! For FUN! That's as bad as a SOCK!" [thrill+17, leverage+15] -> g3_onair
+    There's a gasp. One doesn't shout at Rosalind.
+    "Yes," says Rosalind. Her chin's come up. "It's WORSE! I had a whole *week* to think about it!"
+    "I've got BLISTERS on my KNEES!"
+    "And I've got a bib! For SOUP! It's got a DUCK on it!"
+    You're standing nose to nose. One of you's bare and purple, one's grey and shaking with more than her illness. "You could've ASKED me!" "You could've asked ME!" "I was ASHAMED!" "So was I!" You're both screaming, you're both saying the same thing. It's caught up with itself. It's got nowhere left to go.
+    There's a pause for breath.
+    "A duck?" you say.
+    "It's *yellow*," says Rosalind. It begins in her shoulders. You've no idea who starts. You're holding on to each other, howling with laughter, one of you naked and one in wool, and somebody in the back row says, "Is that *live*?"
+
+== 4 | The plug | seven minutes past six, a cable that leads nowhere | lachlan soft, rosalind calm, clive worried
+
+:: g3_onair
+!show lachlan soft
+!sound click
+{tookhands ? You've still got her hands. Neither of you knows whose is shaking. | {typedher ? There's still *tram* written up there. | {offeredmore ? You keep feeling for a button. | You've got the hiccups, both of you.}}}
+"No," says Lachlan.
+He's said it into the silence. He's taken off his headset. He's got a dent in his hair from it. He's holding a plug, there's a tag on it, and it isn't stuck in anything.
+"It isn't," says Lachlan. "Live. It hasn't been. Rosalind asked me at five. The lamps are on a different fuse." He's as red as they are. "The whole country's been watching *yesterday*."
+!clue lamp
+!clue repeat
+You turn your head. The monitor. Clive in a green tie, laughing, a melon. Perth, Hobart, twelve hundred thousand breakfasts. Not one of them's seen a thing. It was only the bowlers. It was the tram, the mall, the lift, it was a few thousand people with ice creams. *Only.*
+You begin to laugh with relief. You can go home. You could buy yourself a dress.
+"Up to seven minutes ago," says Lachlan.
+!heart
+He's very pale. "When you opened your mouth just now. When you said it. I'd got it in my hand, and thought: that's the first true thing I've heard in this studio in eleven years." He holds up his other hand. There's another cable. That one's in. It leads up to the roof. "I put it in. I didn't ask. *I'm sorry.*"
+You look at the lamp on camera two. It's a bit darker than the others. It's a real one.
+Everybody. They've got you with toast in their mouths, from Perth to Hobart, at this very second: bare feet, bare knees, wet face. In the control room all the telephones are ringing at the same time. It sounds like *hail*.
+? The lens is pointing at you. It doesn't want anything. It's only looking. Your blush has gone national.
+* "Oh." Look down at yourself. Look up again. "Good morning, then." And stay where you are. [exposure+17, thrill+14, stayedon] -> g4_desk
+    You don't run. It's the oddest thing: you'd got nothing left to run with.
+    "I'm sorry about the..." you say and make a gesture that covers more or less all of you. "It's been a long morning."
+    Clive wants to throw his cardigan over you. You shake your head. You're standing there in front of a million and a half people, as bare as on your first day, hands at your sides, and turn once right round, slowly, because if one's going to do it, one should do it properly. You can feel it on your naked skin, it's like standing in front of an open oven: *all* those kitchens.
+    "That's all there is," you say. "I haven't got anything up my sleeve." It's a very bad joke. You've turned scarlet over it. Somewhere in the control room somebody's applauding, quite alone.
+* Go right up to the lens. Close. "You all bought that paper. Hands up. I can't see you. But YOU can." [leverage+18, reputation+15] -> g4_desk
+    You're so close that they can only see your eyes. You don't know that. You think that they can see everything, and blush accordingly.
+    "Have you got it lying there?" you ask. You're speaking quietly, there's a microphone. "Under the marmalade? I sold it. But I only sold it *once*." You wait. "Now turn round to whoever's sitting next to you. You know something about them. You've known it for a while. You've been waiting for the right moment to let it slip."
+    You're leaning on a camera with your bare chest, it's warm, it's humming.
+    "It's not worth anything," you whisper. "I've tried it. You get a chair. It *wobbles*."
+    It goes quiet in there. The telephones have stopped, all together, like crickets when somebody comes past. In twelve hundred thousand kitchens somebody's looking at somebody.
+* Refuse to finish it on television. Pull the plug yourself. "That's enough. The rest's got to be done without a lens." [reputation+17, thrill+16, pulledplug] -> g4_outside
+    *Plop.* It's a very small sound for something like that.
+    The lamp goes out, slowly, it's an old one. The monitor shows a melon. You're standing there with the cable in your fist, naked, and the lens is only a bit of dark glass, you can see yourself in it, tiny, upside down.
+    "Do you know what you've just *done*?" whispers Clive. "That was the best ten minutes since the moon landing!"
+    "Yes," you say. You're still red. It's got a different feeling to it when nobody's getting anything out of it. Lachlan's looking at you. He's looking past the lamps, past the camera, right at you, he's never done that. He doesn't know what to do with his *fingers*.
+* Out! Through the sunrise, through the lift, just get out. You need a sky that isn't PAINTED. [thrill+18, exposure+15] -> g4_outside
+    You go straight through the plywood. It leaves a hole the shape of you.
+    The camera's after you, the cable's sixty metres long, the entire country's having to run along: a corridor, a naked behind, a fire door. "Sorry!" "Good MORNING!" "Mind your BACKS!" You overtake the milk trolley. You're puffing like an engine, there's plaster in your hair, you're beetroot red from your neck to your calves.
+    At fifty-nine metres you hear a twang behind you, then a crash. That was Australia.
+    You push the bar down with both your hands. It's bright. It hits you like a bucket of warm water. You're standing on the loading ramp in your bare skin, the asphalt's already soft. Over the roofs, for the first time this morning, there's something moving that isn't you.
+
+:: g4_desk
+!show rosalind smile
+{stayedon ? Twelve hundred thousand people have seen you turn round. There's a woman from Hobart on the line, she'd like to know what you use on your heels. | The phones begin again. They sound different. People are asking for *each other*.}
+"FORTY seconds of ads," says Lachlan. "Then somebody's got to be sitting there."
+The chair's in the middle. It wobbles a little, by itself. You look at it, and Rosalind looks at it, and Clive's trying not to.
+On the desk there's the keyboard. There's a *t* missing.
+Next to it there's a sheet of paper from upstairs, from the ninth floor. It smells of aftershave. *Dear {name}, sensational. We'd like to have that every morning. Exactly like that. Please sign.*
+!heart
+You're standing there bare, with drying tears and somebody's cream on your fingers. You blush, it's only a bit, like a lamp that's been left on. You know now what a chair like that costs. You only don't know yet what you'd like to do with the *change*.
+? "Thirty," says Lachlan.
+* "Everybody sits down. Not in the chair. On the floor. We're going to do three hours without a single lie." [thrill+15, reputation+13] -> z_rating
+    "Three hours?" says Clive. He's gone green as his tie.
+* The keyboard. Pick it up. It fits on your bare knees as though it had been made for them. [leverage+18, thrill+9] -> z_keys
+    "What are you going to write?" asks Clive. "*You'll see,*" you type.
+* Push the chair up to the desk for Rosalind. And pull up a stool next to it, on the left. [reputation+19] -> z_hands
+    "I can't hold the *paper*," says Rosalind. "I know," you say.
+* Refuse to think about it any more. You're so tired. Sign the thing. "Every morning. All right. Fine." [leverage+4, exposure+6] -> z_loop
+    It's got a very thick dotted line.
+
+:: g4_outside
+!show lachlan calm
+{pulledplug ? You went out through the back. Nobody'd stopped you. They'd all been looking at a dead lamp. | They're still looking for the end of the cable in there. You can hear them swearing.}
+The loading ramp. There's a skip with old sunrises in it. It's thirty-nine degrees, the air's standing still, there's a smell of tar and eucalyptus. The satellite van's there, key in the ignition, mast folded down.
+Behind you the fire door opens. It's Lachlan. He's in his socks. The asphalt's hot, he's hopping. He's got nothing in his hand, no clipboard, no plug, and he looks as if he'd forgotten something.
+!heart
+Over the hills there's a cloud. It's the size of a fist. Nobody's announced it.
+Up there next to it on Mount Lofty the transmitter's blinking. *Red. Red.* That's where it all goes. You've stood in front of it on a map for two years, and have never thought that there might be somebody *in* there.
+You're standing on a loading ramp with nothing on, blushing in broad daylight, and it's seventeen minutes past six. The day's hardly begun.
+? "Five," says Lachlan. He's stopped hopping. "Four. I don't know what I'm counting down *to*."
+* "Go on. Count. I'd like to hear you say it, for once." Go up to him, right up. [thrill+17, reputation+7] -> z_count
+    "Three," says Lachlan. It comes out as a croak.
+* The van. The key. North. As far as the signal goes, and then a bit further. [thrill+15, leverage+5] -> z_noservice
+    "It's got a full *tank*," says Lachlan. He's stepped aside.
+* Refuse to be collected, counted or driven. That cloud. Walk under it. [exposure+9, reputation+9] -> z_rain
+    It's sixteen kilometres to the hills. It's coming towards you.
+* Up there. "Who's actually on duty at the transmitter?" [leverage+12, thrill+8] -> z_lofty
+    "Nobody," says Lachlan. He frowns. "*Somebody* keeps sending us tomatoes, though."

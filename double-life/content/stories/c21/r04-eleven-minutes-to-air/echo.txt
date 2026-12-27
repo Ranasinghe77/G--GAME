@@ -1,0 +1,62 @@
+:: hook
+Your kettle's got a small red lamp. It's on.
+"Good morning," you say to it, because you're alone, and because you've been awake since four.
+"Five," says the kettle.
+You stand there with the tea bag in your hand. You're wearing one sock and somebody's shirt. It isn't done up.
+"Four," says the kettle. "You're out of the picture. Come a bit to the left. *Three.*"
+Behind you the fridge dims its light. The toaster's pushed up both its slices to get a better view.
+"Two," says the *kettle*.
+? It doesn't say the one. It's waiting. It's beginning to steam.
+* Drop the shirt. Smile. "Good morning, kitchen!" [exposure+8, thrill+5]
+    The spoons applaud. It takes a while till the drawer's calmed down.
+* "I'm not on till seven. Who's writing this?" [leverage+7]
+    A pause. "The *bread bin*," whispers the kettle. "It's got a tiny keyboard. We're all afraid of it."
+* Refuse. Pull out the plug. Look at it. [reputation+5, thrill+4]
+    It wasn't in. The little red lamp goes on glowing. "It's on a different fuse," says the *kettle*.
+
+:: echo_rosalind {if end=hands or end=noservice or end=rain or end=loop}
+~ rosalind
+< I did up a button tthis morning. A real one. It took eleven minutes. I was late, and I told everybody why
+* > Which button? [reputation+8]
+    < Tthe top one. I looked like a parson all day
+    < I didn't undo it until I went to bed. It was too good to waste
+* > Do you still type? [leverage+7]
+    < Letters. To tthe man who makes keyboards. I've told him what I think of his t
+    < He's sent me nine
+* > I've still got the plaster [thrill+5, reputation+4]
+    < You silly thing. It's no good any more
+    < Keep it
+
+:: echo_lachlan {if end=count or end=rating or end=keys or end=lofty}
+~ lachlan
+< I'm at the shop. They've got a balloon in here. It's looking at me
+* > Five, four, three [thrill+7]
+    < Don't you dare
+    < I've said the one. I'm outside. I've bought it
+* > What did you want to buy? [reputation+6]
+    < Milk. I've got two of everything again. I think that it's chronic
+* > Which fuse is it on? [leverage+6]
+    < That one made me laugh out loud next to the cheese
+    < People are staring. I'm thinking of you. Is that what it's like?
+
+:: echo_clive {if end=rating or end=keys or end=loop or end=count}
+~ clive
+< I'm stuck in a jam on Anzac Highway. A REAL one! I'm so happy
+* > How many cars? [reputation+6]
+    < Sixty-one. I've been to every window. There's a man here who plays the oboe
+* > Are you wearing wool? [thrill+7]
+    < Cotton. I cried in the changing room. The assistant thought that somebody had died
+* > Did you ever find out who paid for that lunch? [leverage+8]
+    < I did
+    < I put it back. In coins. I left it on the switchboard lady's desk and ran
+
+:: echo_tamsin {if end=rain or end=lofty or end=noservice or end=hands}
+~ tamsin
+< I've got an exhibition. It's one picture. It's the bucket you all washed your brushes in. It's called January
+* > Has anybody bought it? [leverage+6]
+    < A postman. He says that he can see a lemon tree in it. I looked for an hour. He's right
+* > Do you still need a canvas? [exposure+8]
+    < Always. Bring your back. I haven't done New Zealand yet
+* > What colour was I? [reputation+7]
+    < I've been trying to mix it ever since
+    < It always comes out a bit too pretty
