@@ -1,0 +1,76 @@
+:: hook
+It's three in the morning, and you ring a number that doesn't exist.
+You do that sometimes. It's one of those that you've still got in your fingers. You know what's coming: seven rings, a beep, and then that lovely big *nothing* into which one can say whatever one likes.
+Six. Seven. *Beep.*
+"Hi," you say. "It's me."
+It's quiet. There's a clock ticking somewhere. Your own voice sounds as if it were lying in cotton wool. You've got bare feet, there's light coming in from the street, across the way there's somebody sitting at his supper. You've left the curtains open.
+And then there's a cough. Two and then one.
+You've gone quite stiff. A machine doesn't cough.
+"*Please go on,*" says a second voice, warm as a coat. It's much closer. "*It's just getting interesting. I'm a great admirer of number four. Would you be free in November? We'd need you for two days. You needn't* say *anything.*"
+? There's a small click on the line. It sounds like a stopwatch.
+* "Who's there?" [leverage+7]
+    "That," says the voice, "was three words."
+* Say nothing. Breathe. Let him wait. [reputation+7]
+    He's lasted for nine seconds. Then he's cleared his throat.
+* Draw the curtains a bit further open. "If you're listening anyway." [thrill+8]
+    Over there somebody's put his fork down.
+
+:: echo_ludovic {if end=objection or end=hush or end=fortyone or end=partner}
+~ ludovic
+< Good evening, {name}. I'm writing. I'm not allowed to talk at the moment. It's part of the sentence
+* > How do you like it? [thrill+7]
+    < They put me on a small platform. The ladies' committee came. One of them asked another if I'd got goosebumps
+    < I had
+* > What do you want? [leverage+7]
+    < There's one copy left. Number 26. Nobody ever wanted it, you only breathe in that one. I play it at night. It's very quiet here. What would you ask for it?
+* Leave him on read. For exactly forty-eight hours. [reputation+7]
+    < I see
+    < I do see
+
+:: echo_cosima {if end=stairs or end=fortyone or end=steamer or end=objection}
+~ cosima
+< it's me. this isn't a message
+* > This isn't an answer [thrill+6]
+    < good. those green shoes. I found a photo. I've had it printed on a mug, it's on its way to you, open the parcel in front of people
+* > Are you all right? [reputation+7]
+    < no. shout at me a bit. Wednesday's too far off
+    < use the nurse. I can take it now
+* > What did you do with the 31? [leverage+6]
+    < it's in my coat. the one that I'd got on already that night. I go for walks with it
+    < it's got as far as your stop, {name}. twice
+
+:: echo_ruben {if end=seven or end=stairs or end=partner or end=hush}
+~ ruben
+< *cough*
+* > *cough cough* [thrill+8]
+    < I've got it written down as: "she's well"
+    < Is that right? I'm still learning your dialect
+* > You can write words, you know. Nobody's forbidding it [leverage+6]
+    < I know. I've got nine months of them here. I'm trying to send them in order
+    < Number 1: He isn't worth it. Number 2: Have you eaten?
+* > Sing something [exposure+6]
+    < I'm on the tram, {name}
+    < All right
+    < There are eleven people looking at me. Now I see what you mean. It's *hot*
+
+:: echo_odile {if end=objection or end=hush or end=steamer or end=quiet}
+~ odile
+< Favarger here. I can hear again, officially. It's a dreadful disappointment
+* > What are they saying? [leverage+6]
+    < Nothing! They've all got so careful. I'm thinking of going deaf again after Easter
+* > And the seat in row nine? [reputation+7]
+    < It's paid for until the end of time. In stamps. I sat on it once, {name}, out of curiosity. One's quite unwatched there. I had a little cry. Then I had a sandwich
+* > Did you find the 1987 tape? [thrill+7]
+    < Found it, played it, at the staff party. On the table I was better than you. Ask the postman
+
+:: echo_gaspard {if end=partner or end=steamer or end=seven}
+~ gaspard
+< hey. just wanted to say that I forgive you
+* > Ha. [thrill+6]
+    < was that number one or number two
+* > Who gave you a telephone? [leverage+7]
+    < one hour a day. I'm repairing the warders' watches. they all go *ding* now. they haven't noticed yet
+* > You've rung a number that doesn't exist. [reputation+8]
+    < but you've just answered
+    < {name}?
+    < say something. anything
