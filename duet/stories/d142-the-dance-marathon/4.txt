@@ -1,0 +1,68 @@
+== 4 | Dawn | ballroom-dawn
+
+:: the_last_hour
+The last hour. The tall windows along the seafront side of the ballroom are going grey. And then pale blue. And the sea outside, through the glass, is silver.
+And the other two contestants sit down. Together. Laughing. Exhausted. And the galleries applaud them. And then there's only you. Number one. In silver. Alone on the huge floor. Still dancing.
+And the band, who are exhausted too, keep playing. Slowly. A waltz. The same waltz as the first one.
+And Lettice comes to the edge of the floor. And says: You've won. You can stop.
+And you don't stop.
+And the tall doors at the end of the ballroom, the ones onto the promenade, are standing open. For the morning air. And the sea. And the sun coming up.
+? It's the last hour, the other two contestants have sat down, you're alone on the floor in silver with the first waltz playing again, and the tall doors onto the dawn promenade are standing open.
+* Dance out of the tall doors onto the promenade and keep going. [out_doors] -> promenade_run
+* Keep dancing on the floor until the band plays its last note. [kept_dancing] -> the_last_note
+* Dance to the edge of the floor and hold out your hand to the owner in the gallery. [hand_owner] -> the_last_note
+
+:: promenade_run
+You dance out of the tall doors. Onto the promenade. Into the dawn. In silver. With the paper number one still on your back.
+And the band, inside, sees you go. And follows you. Out of the doors. Playing. Twenty of them. In white jackets. With their trumpets and trombones and the drummer carrying his drum.
+And the galleries empty. A thousand people. Down the stairs. Across the floor. Out of the doors. Onto the promenade. Following the band. Following number one.
+And the sun comes up. Over the sea. Gold. And the promenade is long and wide and empty except for you. And the band. And a thousand people.
+? You've danced out of the tall doors onto the empty promenade at sunrise in your silver leotard, and the band and a thousand people from the galleries have followed you out into the dawn.
+* Dance along the sea wall in the sunrise with the band behind you. [sea_wall]
+    You dance along the sea wall. In the sunrise. In silver. With the band behind you. And the sea on one side, gold. And a thousand people on the other, dancing too. Now. Finally. Everyone.
+* Take your silver shoes off and dance on the cold sand. [sand_dance]
+    You take your silver shoes off. And go down the steps. Onto the sand. Cold. Wet. And dance on it. Barefoot. In silver. At the edge of the sea. And the band comes down onto the sand too.
+* Pull Lettice and Florian out into the morning with you and dance the three of you along the promenade. [pulled_both]
+    You go back. To the doors. And pull Lettice out. And Florian. And dance the three of you along the promenade. The manager. The old champion. Number one. In the sunrise. And a thousand people cheer behind you.
+-> promenade_end
+
+:: the_last_note
+{if hand_owner}
+You dance to the edge of the floor. Below the front gallery. And hold out your hand. Up. To Wilhelmina. And she looks at it. For a long time. And then comes down the gallery stairs. Slowly. In her long grey coat. And takes it. And you dance together. The last waltz. On her floor. And a thousand people stand.
+{else}
+You keep dancing. On the floor. Alone. In silver. Through the last waltz. And the band plays it slower. And slower. And the galleries stand up. All of them. A thousand people. Standing. For you.
+{/if}
+And the band plays its last note. And holds it. And stops.
+And there's a silence so big you can hear the sea through the open doors.
+And then the noise.
+And Lettice is on the floor. With a trophy. Silver. Old. Tarnished. From fifty years ago. With Florian's name on it. And a space underneath. And Wilhelmina is on the floor too. In her grey coat. With the big ring of ballroom keys in her hand. Looking at you.
+? The band has played its last note at dawn, a thousand people are roaring, your friend is holding out the old marathon trophy, and the ballroom's owner is standing on the floor with the big ring of keys in her hand.
+* Take the trophy and hold it up under the mirror ball. [took_trophy] -> trophy_end
+* Walk past the trophy to the owner and ask her what the keys are for. [asked_keys] -> ballroom_end
+* Hand the trophy to Florian first, and then hold it up together. [gave_florian] -> trophy_end
+
+:: promenade_end
+You dance out of the tall doors onto the seafront at dawn and keep going along the promenade.
+And you keep going. All along the promenade. A mile. More. In silver. With the band and a thousand people behind you. Past the pier. Past the beach huts. Past the early dog walkers, who stop and stare and then, some of them, start dancing too. Past a café opening its shutters, where the owner comes out in his apron and dances one step and goes back in. And the sun gets higher. And the sea gets bluer. And nobody wants to stop.
+And at the far end of the promenade, there's a bandstand. Old. Empty. Iron. On the grass above the beach. And you dance up onto it. And sit down. At last. On the iron floor. In silver. And the band sits round you. And a thousand people sit on the grass.
+And Lettice, out of breath, sits down beside you. And says: You never sat down in the ballroom. Technically. You're still dancing. You're the champion.
+And you laugh. And lie back on the bandstand floor and look at the sky. And the morning paper's headline, which somebody reads out loud an hour later, is: Number One Dances Out To Sea.
+!end the_promenade
+
+:: trophy_end
+You win the twelve-hour marathon under the mirror ball as a thousand people stand.
+And the mirror ball comes down again. On its chain. Over your head. And every light in the ballroom comes on at once. Gold. And the mirror ball throws a million lights. And you hold the trophy up. Under it. In silver. Number one. The first marathon champion in fifty years. And a thousand people in the galleries stand and roar until the gold ceiling shakes.
+And Florian is beside you. With his hand on the trophy too. Eighty. In his big black suit. With tears on his face. And he says: Twelve hours. I did twenty-two. But I never danced on the piano.
+And they engrave your name. Under his. On the old silver trophy. And it goes in a glass case in the ballroom's entrance hall. Where it still is.
+And the next week, Wilhelmina announces it. The ballroom isn't for sale. And the marathon will run again next year. And every year. And contestant number one, every year, will be the one who won the year before.
+!end the_trophy
+
+:: ballroom_end
+The owner gives you the keys to the ballroom and it never closes.
+You walk past the trophy. Past Lettice. Past Florian. To Wilhelmina. In her long grey coat. And she holds up the keys. And looks round. At the gold pillars. At the galleries, still full, a thousand people looking down. At the floor.
+wilhelmina: I was going to sell it. I couldn't fill it. Not for ten years. And then you danced on it for twelve hours, and I've never seen it so full.
+wilhelmina: I met everyone I ever loved on this floor. I never told any of them. I'm sixty-eight. I don't want to sell it. I want somebody to keep it full.
+And she puts the ring of keys in your silver hand. Heavy. Brass. A hundred keys. Every door in the ballroom.
+And Lettice, at the edge of the floor, starts to cry.
+And the next winter, the ballroom on the seafront is open every night. And the galleries are full every night. And at midnight, every night, the mirror ball comes down on its chain. And somebody dances under it. And a woman with a hundred brass keys on her belt stands at the edge of the floor and watches, and decides who it'll be tomorrow.
+!end the_ballroom
