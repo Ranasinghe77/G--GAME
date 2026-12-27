@@ -1,0 +1,53 @@
+== 3 | Afternoon | coast-beach
+
+:: the_beach_cafe
+{if on_fountain}
+The village sends you off with a cheer that follows the car out of the square and down the first three bends, and the old woman's empty wine glass rides with you in the back, because she wouldn't take it back.
+{elif shook_hands}
+Your hand is sore from the whole village by the time Raffaele pulls away, and there's a pastry in your lap, and flour on the red swimsuit, and you don't brush it off.
+{elif bonnet_wine}
+Raffaele drives out of the square slowly, with you still on the bonnet, holding the silver bird, until the last house, and then stops to let you climb back in, and the whole village cheers that too.
+{/if}
+At noon, the beach. Where the road comes down off the cliffs to the sea. A long curve of sand. A café on stilts. Umbrellas. And the whole rally stops. A hundred cars. Parked along the sand. For lunch. And the crowds come down to the beach to see them.
+And the café owner, a big woman in a striped apron, comes running out. And says: The rally queen swims at noon. Every year. Since the first rally.
+And the sea is right there. Blue. Clear. Warm. With little waves.
+And a hundred drivers, and a thousand people on the beach, turn round. And look at you.
+? The whole rally has stopped for lunch at a long curve of beach under the cliffs, the café owner says the rally queen has swum at noon every year since the first rally, and a hundred drivers and a thousand people on the sand have turned to look at you.
+* Run straight down the beach and into the sea in your red swimsuit. [ran_sea]
+    You run. Straight down the beach. And into the sea. In red. With the scarf still on. And dive under a wave. And come up. And the beach roars. And a hundred car horns go off at once.
+* Walk slowly down to the sea past every car, with the whole beach watching. [walked_sea]
+    You walk slowly down to the sea. Past every car. A hundred. With the whole beach watching. In red. And the drivers stand by their cars and bow as you pass. And you walk into the sea. Slowly. Up to your shoulders.
+* Swim out to the little raft offshore and wave to the beach from it. [swam_raft]
+    You swim out to the little raft. Offshore. And climb onto it. And stand up. And wave to the beach. In red. Dripping. And a thousand people wave back. And the hundred cars flash their headlights.
+-> the_tunnel
+
+:: the_tunnel
+{if ran_sea}
+You come out of the sea with the scarf plastered to your head and salt on your sunglasses, and the café owner wraps a striped towel round your shoulders, and you ride out of the beach wearing it like a cape.
+{elif swam_raft}
+You swim back from the raft through a sea of people who have waded out to meet you, and they carry you up the beach to the car on their shoulders, dripping.
+{/if}
+After lunch, the tunnel. Long. Dark. Cut through the mountain. A kilometre. With little lamps on the walls. And the red car goes in first. And the hundred cars behind. And the noise. Engines. Echoing. Roaring. A hundred old engines. In the dark.
+And Raffaele, in the middle of the tunnel, switches off the headlights. And the dark is complete. Except for the little lamps. Going by.
+And he shouts back: Stand up! The old rally queen always stood up in the tunnel! And sang!
+? The red car is leading a hundred roaring vintage cars through a long dark tunnel under the mountain, the old driver has switched off the headlights, and he's shouting that the old rally queen always stood up in the tunnel and sang.
+* Stand up in the dark and sing as loud as you can over the engines. [sang_tunnel]
+    You stand up. In the dark. And sing. As loud as you can. Over the engines. Anything. And it echoes. Off the walls. Off the roof. And the cars behind hear it. And honk. And sing too.
+* Stand up and shout your name into the dark so it echoes back. [shouted_name]
+    You stand up. And shout your name. Into the dark. And it echoes back. Again and again. Down the tunnel. And a hundred cars hear it. And shout it back.
+* Stand up and ask Raffaele to sing the song she used to sing. [asked_song]
+    You stand up. And ask Raffaele to sing the song she used to sing. And he does. In the dark. Old. Cracked. Beautiful. And you sing with him. And the tunnel fills with it.
+-> the_lighthouse_view
+
+:: the_lighthouse_view
+Out of the tunnel, the light. Blinding. Gold. The afternoon sun. And a headland. With a lighthouse on it. White. Tall. And a viewpoint. A wide stone terrace with a wall. Where the whole coast is laid out below. Villages. Beaches. Cliffs. The sea. And at the end of it all, far off, the harbour town. Where the rally ends.
+And there's a crowd at the viewpoint. Hundreds. With cameras. Waiting. Because the rally queen always stands on the wall here. With the whole coast behind her. For the photograph.
+And Raffaele stops the car. And Margo looks up from her map for the first time all day.
+? Out of the tunnel at the lighthouse headland, the whole coast is laid out below, hundreds of people with cameras are waiting for the rally queen to stand on the viewpoint wall for the traditional photograph, and your friend has looked up from her map for the first time all day.
+* Stand on the viewpoint wall with your arms out and the whole coast behind you. [wall_arms]
+    You stand on the viewpoint wall. With your arms out. And the whole coast behind you. In red. With the white scarf. And hundreds of cameras go off. And Margo, by the car, says: Oh. That's what the map looks like.
+* Pull Margo up onto the wall with you for the photograph. [pulled_margo]
+    You pull Margo up onto the wall with you. With her map case. And her leather cap. And you stand together. With the whole coast behind you. And she looks at it. And laughs. And the cameras go off.
+* Sit on the wall with your legs over the cliff side and the lighthouse behind you. [sat_wall]
+    You sit on the wall. With your legs over the cliff side. And the lighthouse behind you. And look at the coast. And the crowd photographs you looking. And Raffaele, by the car, takes off his cap.
+-> the_harbour_town

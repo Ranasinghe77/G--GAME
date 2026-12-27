@@ -1,0 +1,74 @@
+== 4 | Evening | harbour-town
+
+:: the_harbour_town
+{if wall_arms}
+The photograph from the lighthouse wall goes round the rally faster than the cars, and by the time you reach the harbour town, people on the quay are holding it up on their phones as you pass.
+{elif pulled_margo}
+Margo doesn't open her map again for the rest of the road. She sits with it closed on her knee and looks at the sea all the way down to the harbour.
+{/if}
+The harbour town. At the end of the road. Old. Pink and yellow and white houses round a harbour full of boats. And the whole town is out. On the quay. On the boats. On the roofs. Thousands. Because the rally is coming in.
+And the red car comes in first. Down the hill. Into the harbour. With a hundred cars behind it. And the town roars.
+And a woman in a navy uniform with gold braid, sixty, the harbourmaster, Odile, meets the car at the quay. And points. Three ways.
+A yacht. At the end of the quay. White. Old. With its sails furled. Lit up.
+The casino. On the cliff above the harbour. Pink. Grand. With a terrace looking down over everything. Where the rally ends, officially.
+And the beach. At the far end of the harbour. Dark. Quiet. With a little bar under a palm tree.
+odile: The rally queen chooses where the night goes. Every year. Thirty years I've watched them choose.
+? The red car has led the rally down into the packed harbour town at the end of the road, and the harbourmaster is pointing three ways for the rally queen to choose: an old white yacht at the end of the quay, the grand pink casino terrace above the harbour, or the dark quiet beach at the far end.
+* Walk down the quay to the old yacht. [to_yacht] -> the_yacht
+* Ride the car up to the casino terrace. [to_casino] -> the_casino
+* Walk along the harbour to the dark beach. [to_beach] -> the_night_beach
+
+:: the_yacht
+The yacht. Old. Wooden. White. With brass and teak and furled sails and lanterns in the rigging. And its captain at the gangplank, bowing. And you go aboard. In red. Still with the scarf. And stand on the deck. At the bow. And the whole harbour can see you. On the white yacht. Lit by lanterns.
+And Raffaele comes aboard behind you. Slowly. With his cap in his hand. And stands beside you. And looks at the harbour. And at the red car, parked on the quay, with the crowd round it.
+raffaele: I'm eighty-four. Tonight's my last rally. I came on this yacht, forty years ago. After I won. With her.
+And he takes the car keys out of his pocket. And looks at them. And at you.
+? You're on the deck of the old white yacht at the end of the quay, lit by lanterns, with the whole harbour watching, and the old driver has come aboard and taken the red car's keys out of his pocket, saying tonight is his last rally.
+* Ask him what he wants to do with the keys. [asked_keys] -> car_end
+* Take the keys, run back down the gangplank and drive the red car out of town. [took_keys_drive] -> road_end
+* Stand at the bow with him and wave to the harbour together. [waved_together] -> car_end
+
+:: the_casino
+The car climbs the hill. Slowly. Through the crowd. To the casino. Pink. Grand. With columns and palms and a fountain. And a terrace. Wide. Marble. Over the harbour. Where the rally officially ends. And it's full. Drivers. Guests. Evening dress. Champagne. Waiting for the rally queen.
+And the red car pulls up at the bottom of the terrace steps. And you stand up. In the back. In red. And the terrace sees you. And the harbour below sees you. And cheers.
+And Raffaele, in the front, turns round. And holds up the keys. And says: Or. I could give you these. And go and sit down. My last rally.
+? The red car has pulled up at the foot of the grand casino terrace steps over the harbour where the rally officially ends, the terrace and the harbour are both cheering, and the old driver has turned round holding up the car keys.
+* Climb the steps to the terrace and take the cheers of the whole rally. [climbed_terrace] -> terrace_end
+* Take the keys and ask him what they're for. [took_keys] -> car_end
+* Stand on the back seat and wave down to the harbour before you go up. [waved_harbour] -> terrace_end
+
+:: the_night_beach
+The beach. At the far end of the harbour. Dark. Quiet. Away from the crowd. Sand. Palm trees. A little bar under one of them with one bulb and one barman. And the sea. Black. Calm. With the harbour lights reflected in it.
+And you walk out onto the sand. In red. With your sandals in your hand. And the noise of the town is behind you. And there's nobody here.
+And then there is. The red car. Rolling down onto the beach road. Slowly. And stopping. And Raffaele gets out. And leaves the engine running. And the lights on.
+raffaele: The car knows the way along the coast. In the dark. She did it forty years ago. After the rally. On her own.
+And the whole town, up on the quay, is looking down at the beach. At the red car with its lights on. And the rally queen.
+? You've walked away from the crowd to the dark quiet beach at the end of the harbour, and the old driver has rolled the red car down onto the beach road and left it running with its lights on, saying the old rally queen drove on along the coast alone forty years ago.
+* Get into the driver's seat and drive the red car away along the coast. [drove_away] -> road_end
+* Dance on the sand in the red car's headlights for the whole town to see. [danced_lights] -> terrace_end
+* Swim out into the dark sea and wave back at the town from the water. [swam_dark] -> road_end
+
+:: terrace_end
+You stand on the casino terrace over the harbour while the whole rally cheers you in.
+And they lift you. Onto the terrace wall. Over the harbour. In red. In the white scarf. With the whole town below. Thousands. On the quay. On the boats. And the hundred drivers on the terrace with their champagne. And the lights of the harbour. And the sea. And the last of the sunset going purple over it.
+And the drivers raise their glasses. And the town raises theirs. And the boats in the harbour sound their horns. All of them. At once. And the casino's band plays. And fireworks go up from the end of the quay.
+And Margo stands on the wall beside you. With her map. And tears it in half. And throws it into the air. And laughs. And the pieces flutter down over the harbour.
+And the next morning, the old photograph from forty years ago is in the town paper. A woman in a red swimsuit on the casino terrace wall. And beside it, a new one. The same wall. The same harbour. The same red.
+!end the_grand_terrace
+
+:: road_end
+You take the wheel of the old red car and drive on into the night along the coast, alone.
+And you drive. Out of the harbour town. Along the coast road. In the dark. In red. With the white scarf. And the headlights on the road. And the sea on one side. Black. With the moon in it. And the mountain on the other. And nobody. No crowds. No cheering. No hundred cars. Just you. And the old red car. And the road.
+And the engine sings. And the bends come. And go. And the villages are asleep. White in the moonlight. And you drive through them. Slowly. And a dog barks. And a window opens. And somebody looks out. And sees a red car go by with a woman in red at the wheel. And smiles. And closes the window.
+And at dawn, you're on a headland. Somewhere. With the sea going pink. And the car ticking as it cools. And on the seat beside you, an old photograph you found in the glovebox. A woman. In a red swimsuit. In this car. At dawn. On a headland. Smiling. With no name on the back.
+!end the_open_road
+
+:: car_end
+The old driver gives you the keys to the red convertible and next year's rally.
+raffaele: Forty years ago, I won this rally. With a rally queen standing in the back. She looked like you. I never told anyone her name. She drove away at the end. In this car. And brought it back to me a week later with a note that said: Next year, someone else.
+raffaele: I never found someone else. Until today.
+And he puts the keys in your hand. Old. Silver. On a little leather fob with a red bird stamped on it.
+raffaele: Drive her next year. At the front. With a rally queen in the back.
+And Margo, beside him, for the first time in ten years, puts her map case down on the ground and doesn't pick it up.
+And the next summer, the coast rally starts at the harbour garage. And the red convertible leads it. And at the wheel, in a white cap and driving gloves, is a woman who rode in the back the year before. And in the back, standing up, in a red swimsuit and a white headscarf, is somebody new. And in the passenger seat, very old, very happy, with his cap on his knee, is Raffaele.
+!end the_red_car
