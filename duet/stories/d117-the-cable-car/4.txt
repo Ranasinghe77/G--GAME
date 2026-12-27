@@ -1,0 +1,91 @@
+== 4 | The Summit | mountain-summit
+
+:: the_summit_scene
+The second car takes you to the top.
+Up the cliff. Over the gorge. Up the last long slope of rock and snow, into the thin bright air. And at the top, the summit station. A wooden building on a ridge, with a terrace, and the bell. A great bronze bell on a frame, that rings when the first car of the season arrives.
+And Anton rings it. Three times. And it booms out over the whole valley. And far below, on the lake shore, three thousand people hear it, and cheer.
+And the summit is the top of the world. Snow on the rocks. The sky dark blue. The whole range of mountains, peak after peak, going away in every direction. And the lake, a mile down, like a green coin. And the wind, cold, on your gold swimsuit, still damp.
+And three ways down.
+On the left, the zip line. A steel cable going straight down off the ridge, a mile, over the cliffs, to the middle station. A harness. A seat. And a long scream.
+On the right, a woman in a flying suit, sitting on the grass beside a great red paraglider wing, laid out on the slope. Paloma.
+And in the middle, on the terrace, a wooden hot tub. Steaming. Looking out over everything. And a bottle of something, on ice, beside it. And Greta, who has come up the second car with her eyes shut, sitting on the edge of it, looking very green.
+? You've reached the summit and the old driver has rung the bell over the valley, and you can take the zip line down, fly with the paraglider, or get into the hot tub on the terrace.
+* Go to the zip line on the left. [to_zip] -> zip_start
+* Go to Paloma and the paraglider on the right. [to_glide] -> glide_start
+* Get into the hot tub on the terrace with Greta. [to_tub] -> summit_tub
+
+:: zip_start
+The zip line crew clip you in. A harness over the gold swimsuit. A seat. A trolley on the steel cable. And they push you to the edge of the platform. On the ridge. Over the drop.
+And below you, the cable goes down. And down. Off the ridge. Over the cliffs. Over the gorge. Over the waterfall. A mile of it. To the middle station, which is a tiny brown dot on the edge of a cliff, far, far down.
+And the crowd at the middle station is looking up. And the crowd on the shore. With binoculars. At the gold dot on the ridge.
+And the crew chief says: Arms in, and it goes fast. Arms out, and it goes slower, and you can see. Lift your feet. Ready?
+? You're clipped onto the top of a mile-long zip line on the summit ridge, with the middle station a dot far below and the whole valley watching through binoculars.
+* Go with your arms out, slowly, to see everything on the way down. [arms_out_zip]
+    You go. Arms out. And the trolley runs. And you fly. Off the ridge. Over the cliff. Slowly. With your arms out like wings. In gold. Over the gorge. Over the waterfall, with its rainbow. Over the eagles. And you can see everything. And everything can see you.
+* Go with your arms in, as fast as it will go, screaming. [arms_in_zip]
+    You go. Arms in. Tucked. And the trolley screams. And you scream. Off the ridge. Down. Fast. Faster than anything. A gold streak on a steel thread down the side of a mountain. And the crowd at the middle station hears you coming before they see you.
+* Go facing backwards, waving to Anton at the top all the way down. [backwards_zip]
+    You go. Facing backwards. Waving to Anton at the top. All the way down. And he waves back. A tiny figure on the ridge, by the bell. And then the ridge is gone, and the cliffs, and you're still waving, at a mountain.
+-> zip_end
+
+:: glide_start
+Paloma stands up. Thirty-three. Tall. Sunburnt. In a blue flying suit. And looks at you. In the gold swimsuit. With the snow on the rocks round your trainers.
+paloma: Every morning I fly from here. I've never taken a passenger who wasn't in three layers. You'll be cold.
+paloma: But you'll be the first thing anyone in the valley has ever seen float down the mountain in gold.
+And she clips you into the tandem harness. In front of her. Your back to her chest. And shows you. Run. When I say run, run. Down the slope. Off the edge. And then sit back. And I'll do everything else.
+And the red wing lifts behind you. In the wind. Filling. Pulling.
+And she says: Run.
+? You're clipped into a tandem paraglider in your gold swimsuit with the red wing filling behind you, and the pilot has just told you to run off the edge of the summit.
+* Run hard, off the edge, and scream as the ground drops away. [ran_screamed]
+    You run. Hard. Down the slope. In the white trainers. And the wing pulls. And the ground drops away. And you're running on air. And you scream. And then you stop screaming. Because it's quiet. Completely quiet. And you're flying.
+* Run, and as your feet leave the ground, throw your arms out. [ran_arms]
+    You run. And as your feet leave the ground, you throw your arms out. And you're flying. In gold. Arms out. Under a red wing. Over the edge of the world. And Paloma, behind you, laughs, and says: Nobody does that. And then: Keep them out.
+* Run, and once you're up, wave to the summit terrace and Greta in the hot tub. [waved_terrace]
+    You run. And you're up. And you turn your head and wave. To the summit terrace. To Greta, on the edge of the hot tub, with her eyes open for once, waving back. And Anton by the bell. And then they're gone behind you, and it's just the sky.
+-> glide_end
+
+:: summit_tub
+You get into the hot tub.
+And after the cold, it's like falling into the sun. Hot. Steaming. With the snow on the rocks round the terrace and the wind on your face and the water up to your chin. And the whole range of mountains in front of you, peak after peak.
+And Greta, on the edge, looks at you. Green. Shaking.
+greta: I've run this cable car for ten years. I've never once looked down. I've never seen the view.
+And you hold out your hand.
+And from the terrace, the summit crowd, who came up in the cars behind you, are gathering at the rail. Watching. Because the woman in gold is in the hot tub on the top of the mountain.
+And Anton comes over. With the bottle from the ice. And three glasses.
+? You're in the steaming wooden hot tub on the summit terrace, your friend who has never once looked at the view is shaking on the edge, and the old driver is bringing over a bottle and three glasses.
+* Pull Greta into the hot tub, clothes and all, and make her look at the view. [pulled_greta]
+    You pull Greta in. Clothes and all. Company jacket and everything. And she shrieks. And then she's in. Up to her chin. In the hot water. And you turn her round. And make her look. At the view. And she does. With her eyes wide open. For the first time. And she starts to cry, and laugh, and the summit crowd at the rail cheers.
+* Stand up in the hot tub, in gold, steaming in the cold air, and toast the whole valley. [toasted_valley]
+    You stand up. In the hot tub. In gold. Steaming in the cold air like a dragon. And take a glass from Anton. And raise it. To the whole valley. And far below, on the shore, through binoculars, three thousand people see the gold figure steaming on the top of the mountain, and raise theirs back.
+* Ask Anton to get in too, and tell you about the day he rode on the roof. [anton_in]
+    You ask Anton to get in too. And he looks at the tub. And at you. And takes off his cap. And his boots. And rolls up his overalls. And sits on the edge with his feet in. And tells you. The day he rode the roof. Fifty years ago. With the wind. And the sky. And his wife watching from the shore and never knowing it was him.
+-> summit_end
+
+:: zip_end
+You fly the zip line down over the whole valley in gold.
+A mile. Off the summit. Over the snow. Over the cliffs. Over the gorge and the glass walkway, where the people standing on it look straight up at you passing over. Over the waterfall. Through the top of its rainbow. With the wind roaring and the cable singing and the lake coming up green below.
+And the whole valley follows you. On the shore. On the slopes. On the paths. Three thousand people, with binoculars, watching a gold streak come down the side of the mountain on a thread.
+And at the middle station, the crowd on the terrace runs to the landing platform. And you come in. Fast. And slow. And stop. And hang there, swinging, in gold, a foot off the platform, laughing so hard you can't speak.
+And they cheer. And unclip you. And lift you down.
+The next summer, the cable car company's poster is a photograph taken from the shore with a long lens. The whole mountain, green and grey and white. And halfway down it, on a thin black line, a tiny figure in gold with her arms out.
+And under it: Fifty Summers. Come Up.
+!end the_zip_line
+
+:: glide_end
+You float down the mountain with the paraglider, over the lake, in silence.
+That's the thing nobody tells you. It's silent. No engine. No wind, once you're in it. Just the creak of the lines and Paloma breathing behind you and the whole world spread out below, very slowly turning.
+And you float. Out from the summit. Over the ridge. Over the cliffs. In gold, under a red wing, in the blue sky. And the eagles come up beside you, curious, and circle, and go. And below, the valley. The glass walkway, glittering. The waterfall, a white thread. The middle station. The forests. The farms.
+And then the lake. Huge. Green. And the shore. And three thousand people. Looking up. At a red wing, coming down the sky, with a gold figure hanging under it.
+And Paloma takes you round. Slowly. Over the lake. Low. So low you can see their faces. And their hands, waving. And then down. Onto the grass by the shore. And you run. And stop. And the wing comes down behind you like a red curtain.
+And you're standing on the lake shore, in gold, where you started this morning. And the whole valley is running towards you.
+!end the_glide
+
+:: summit_end
+The old driver gives you the summit bell.
+Later, when the sun is going down, and the last car has gone, and the summit is empty except for the three of you, Anton takes you to the bell. The great bronze bell on its frame, that rings for the first car of the season.
+anton: Fifty years I've rung her. First car. Every summer. I'm seventy-six. My arms aren't what they were.
+anton: She should be rung by somebody who rides on the roof.
+And he puts the bell rope in your hand.
+And you ring it. In gold. On the top of the mountain. In the sunset. Once. Twice. Three times. And it booms out over the whole valley, long and deep, and far below, in the town, and on the farms, and on the lake shore, people stop what they're doing and look up.
+And every summer after that, on the first morning of the season, the first car goes up the mountain with a woman in gold standing on its roof, and when it reaches the top, she rings the bell.
+!end the_summit
