@@ -1,0 +1,41 @@
+== 2 | The Village | lavender-village-square
+
+:: the_square
+The square. In the middle of the village. Under huge old plane trees. Shady. Green. With a fountain in the middle. And cafés all round. Tables. Umbrellas. And the crowd. Packed. Ten thousand. Drinking. Eating. Dancing to an accordion.
+And when the lavender queen comes into the square, in lilac, under her straw hat, the accordion stops. And starts again. Louder. And the crowd makes a path. To the middle. To the fountain.
+And from the square, three ways off. The fountain itself, in the middle, with its stone basin and its bronze dolphins. The market, under the plane trees on the far side, with its long stalls. And a lane going down to the river, to the old mill with its great wooden wheel.
+And everyone is watching to see where the lavender queen goes.
+? You've walked into the village square under the huge plane trees where ten thousand people have made a path for you to the fountain, and from here you can go to the fountain with its bronze dolphins, the market under the trees, or down the lane to the old mill and its water wheel.
+* Go to the fountain in the middle of the square. [to_fountain] -> the_fountain
+* Go to the market under the plane trees. [to_market] -> the_market
+* Go down the lane to the old mill. [to_mill] -> the_mill
+
+:: the_fountain
+{if to_fountain}
+The crowd parts all the way across the square so that you walk to the fountain down a long aisle of people, and the accordion plays you the whole way.
+{/if}
+The fountain. Old. Stone. Wide. With four bronze dolphins spouting water into a round basin. Green with age. And cool. And the square round it. Packed. Hot. Ten thousand people. Fanning themselves with their hats.
+And you step up. Onto the rim. In lilac. And the crowd cheers. And then you step in. Into the basin. Up to your knees. Cool. Clear. And the dolphins spout water on you. From four sides. And you stand in the middle. Under the falling water. In the heat. With the lavender in your hat going dark with wet.
+And the crowd roars. And people start coming forward. To the rim. Dipping their hands in. Splashing you. Splashing each other. And the whole square is laughing.
+? You've stepped into the old stone fountain in the hot crowded square up to your knees in your lilac bodysuit, the four bronze dolphins are spouting water on you from every side, and the crowd has started splashing you and each other.
+* Splash the crowd back with both hands until the whole square is soaked. [splashed_crowd]
+    You splash the crowd back. With both hands. Until the whole square is soaked. And laughing. And the accordion player is soaked. And still playing. And the café waiters are soaked. And bring you a glass of something cold.
+* Stand perfectly still under the dolphins with your arms out as the water falls on you. [still_dolphins]
+    You stand perfectly still. Under the dolphins. With your arms out. As the water falls on you. And the square goes quiet. And watches. The lavender queen in the fountain. In lilac. Shining.
+* Sit down in the basin up to your shoulders and let the crowd crown you with wet lavender. [sat_basin]
+    You sit down in the basin. Up to your shoulders. In lilac. And the crowd crowds round the rim. And crowns you. With wet lavender. Handful after handful. Until your hat is a purple mountain.
+-> crowning_end
+
+:: the_market
+The market. Under the plane trees. Long stalls. Wooden. Striped awnings. And on them, everything lavender. Bunches. Bags. Soap. Honey. Oil in little blue bottles. Candles. And people selling. Shouting. And people buying. Thousands. And the smell so strong it makes your eyes water. And a man selling honey from a barrow insists on giving you a spoonful, and the crowd watches you eat it as if it were a ceremony.
+And at the end of the market, a stall different from the others. Old. Plain. Wood. With little brown bottles. And a hand-painted sign: Rolland. Distillers. Since forever. And nobody at it. Just an old woman minding it. Who sees you. And waves you over.
+And she says: The old man's up the hill. At the distillery. He never comes down. He sends the bottles. Somebody should take him back his money. He'd like that. Up there.
+And the crowd round the market has followed you. Watching.
+? You've walked through the crowded lavender market under the plane trees to a plain old stall selling the hill distillery's little brown bottles, and the old woman minding it says the old distiller never comes down and someone should take him his money.
+* Climb onto the market stall's counter and sell lavender to the crowd for the old man. [sold_lavender]
+    You climb onto the counter. In lilac. And sell. Lavender. To the crowd. Shouting. Like a market trader. And they buy. Everything. In ten minutes. The whole stall. And the old woman puts the money in a tin. And gives it to you.
+* Take the tin of money and walk with it through the whole market, the crowd following. [walked_market]
+    You take the tin of money. And walk with it. Through the whole market. And the crowd follows you. And people put coins in it as you pass. And by the end of the market, it's full.
+* Ask the old woman which way is quickest up the hill to the distillery. [asked_way]
+    You ask the old woman which way is quickest up the hill. And she points. Up a lane. Behind the market. And says: Through the bees. They won't hurt you. Ysolde will see you through.
+-> distillery_end

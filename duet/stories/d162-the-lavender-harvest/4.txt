@@ -1,0 +1,58 @@
+== 4 | Sunset | lavender-hilltop
+
+:: the_distillery_yard
+{if bees_hand}
+The three bees are still on your shoulder when you reach the top of the track, and they only fly off when the steam from the distillery chimney blows over you.
+{elif arms_hives}
+You walk up the last of the track with the humming still in your ears, and a single bee riding on the brim of your hat all the way.
+{/if}
+The distillery. At the very top of the hill. Old. Stone. Squat. With a tall brick chimney puffing white steam that smells of lavender. And copper stills inside. Huge. Gleaming. And a yard. Cobbled. Piled with cut lavender. Mountains of it. Purple. Waiting.
+And an old man. Eighty-one. Small. Stooped. In a blue work jacket and a cap. With arms like rope. Forking lavender into the still. Alone. Bastien.
+And he stops. And leans on his fork. And looks at you. In lilac. With the bees, maybe. With the cut lavender, maybe. And says: Nobody comes up. Sixty years. They all stay in the village.
+And below you, the whole valley. Purple. Gold in the late sun. And the village at the bottom. Tiny. Ten thousand people. Looking up.
+And beside the distillery, the last field. Uncut. The top row. Where nobody cuts till tomorrow.
+? You've reached the old stone distillery at the very top of the hill, where an old distiller alone among mountains of cut lavender says nobody has come up in sixty years, and beside it the last uncut row looks out over the whole purple valley in the late sun.
+* Ask Bastien to show you the copper stills. [asked_stills] -> distillery_end
+* Pick up a fork and help him load the still. [helped_load] -> distillery_end
+* Walk into the last uncut row and lie down in the lavender. [lay_row] -> rows_end
+
+:: crowning_end
+You are crowned lavender queen in the village square at dusk while ten thousand people cheer.
+And the sun goes down. Behind the hills. And the lavender goes from purple to blue to grey. And the square fills with lanterns. Hung in the plane trees. Hundreds. And the accordion plays. And a band. And the whole village comes into the square. Ten thousand people. Round the fountain.
+And Odette climbs onto the rim. With a crown. Lavender. Woven. Thick. Purple. With lilac ribbons. And you climb up beside her. Dripping. In lilac. With your hat full of wet lavender. And she takes off the hat. And puts on the crown.
+And ten thousand people cheer. And throw lavender. Into the air. Handfuls. Bunches. Armfuls. And it comes down over the whole square. Purple. Sweet. In the lantern light. Like a storm made of summer.
+And the accordion plays. And you dance. On the rim of the fountain. With Odette. And the village dances round you. All night. Until the lanterns go out and the stars come out over the purple hills.
+!end the_crowning
+
+:: rows_end
+You lie alone between the lavender rows on the hill as the sun goes down and the valley goes quiet.
+{if walked_river}
+You walk along the river out of the village and up into the hills, until you find a field nobody is cutting, and climb into it.
+{/if}
+{if lay_row}
+You leave the old distiller leaning on his fork and walk into the last uncut row beside the distillery, and he watches you go, and nods, as if that were the right answer too.
+{/if}
+And you lie down. Between the rows. On the warm earth. In lilac. With the lavender on both sides of you. Taller than you, lying down. Purple. Humming. And the sky above. Blue. Then gold. Then pink.
+And the bees go home. One by one. And the humming stops. And the pickers go home. And the machines stop. And down in the valley, the village lights its lanterns. Far away. Tiny. And the music comes up. Faint. And the voices.
+And it's quiet. And warm. And the smell. Everywhere. Like being inside a flower.
+And the first star comes out. And then all of them.
+And Odette finds you. At ten o'clock. With a torch. Walking up the rows. Having come up the hill at last. And lies down in the next row. And you can hear her breathing on the other side of the lavender.
+odette: Ten years. I sold it. I never came back up. I forgot what it smelled like at night.
+And the two of you lie there, in two rows of lavender, under the stars, until the dew comes.
+!end the_purple_rows
+
+:: distillery_end
+The old distiller gives you the distillery at the top of the hill.
+{if asked_way}
+You go up the lane behind the market, through the hives, with Ysolde seeing you through, and come out at the top with the tin of money, and Bastien looks at it, and at you, and laughs.
+{/if}
+{if helped_load}
+You fork lavender into the still beside him until your arms ache and your lilac is purple to the elbows, and he doesn't say a word the whole time, and then he says: Good. Enough. Come and see.
+{/if}
+Bastien shows you the stills. Copper. Huge. Gleaming. Hot. With the steam coming off them. And the little pipe at the end. Where the oil comes out. Drop by drop. Gold. Into a glass jar. And the smell. So strong it makes you dizzy.
+bastien: Sixty years. My father's. His father's. I'm eighty-one. My arms are going. And nobody wants to come up the hill.
+bastien: You came up.
+And he takes a key off a nail by the door. Iron. Big. Old. And puts it in your lilac hand.
+bastien: The distillery. And the top field. And the bees, if Ysolde will have you. Somebody has to bring the lavender up the hill and the oil down it.
+And the next summer, on harvest day, ten thousand people come to the village. And the lavender queen goes up the white track through the fields. And at the top of the hill, a woman in a blue work jacket with a big iron key on her belt is forking lavender into the copper still. And an old man in a cap sits on a bench in the yard in the sun and watches.
+!end the_distillery
