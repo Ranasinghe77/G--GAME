@@ -1,0 +1,33 @@
+== 5 | The Harbour | strait-swim-harbour
+
+:: the_harbour_mouth
+{if under_bow}
+You come out from under the ferry's bow with a woollen hat on your head that somebody threw from the deck, and you leave it on.
+{/if}
+The harbour mouth. Two walls. Stone. Old. With lights on the ends. Red. Green. And between them, the harbour. Calm. Flat. After the waves. And on the walls. People. Hundreds. Lining them. Both sides. Shouting. As you swim in. Between them. In scarlet.
+And the harbour. Ahead. Full of boats. Moored. And people on them. On the masts. And at the end, the steps. Old. Stone. Wide. Going down into the water. And above them, the whole town. Three thousand. Packed. On the quay.
+And on the bottom step, in the water to his knees, an old man. With a horn. Brass. Long.
+? You're swimming in scarlet between the two old stone harbour walls with their red and green lights, hundreds of people lining both walls shouting as you come in, the calm flat harbour full of moored boats with people even on the masts, and at the end the wide old stone steps with three thousand on the quay above and an old man standing knee-deep on the bottom step holding a long brass horn.
+* Swim the last of the harbour slowly so the whole town sees you come in. [swam_slow]
+    You swim the last of the harbour. Slowly. So the whole town sees you come in. In scarlet. Breaststroke. Head up. Looking at them. And they look at you. Three thousand. And go quiet. And then louder. And louder.
+* Sprint the last of the harbour as hard as you can. [sprinted_harbour]
+    You sprint. The last of the harbour. As hard as you can. In scarlet. Kicking. Splashing. And the town screams. Every stroke. And you reach the steps. And grab them.
+* Stop at the harbour mouth and wait for the last swimmers so you all come in together. [waited_swimmers]
+    You stop. At the harbour mouth. And wait. For the last swimmers. In scarlet. Treading water. Cold. And they come. One by one. And you all swim in together. A line. Behind the scarlet cap. And the town sees. And cheers every one.
+-> the_harbour_steps
+
+:: the_harbour_steps
+{if sprinted_harbour}
+You hang on the bottom step, gasping, and the old man beside you puts a hand on your scarlet cap and waits for you to get your breath.
+{/if}
+The steps. Stone. Old. Wide. Slippery. With weed. Going up. Out of the water. To the quay. And the town. Three thousand. Above. Waiting.
+And on the bottom step, the old man. Eighty-eight. Tall. Thin. In a cardigan. With his trousers rolled up. Standing in the water. With the horn. Brass. Long. Old. Dented. Anders.
+anders: Sixty years. I blow it. For every swimmer. When they touch the step. Every one.
+anders: And I swam it. Every midsummer. Till I was seventy. The long way.
+And he looks at you. In scarlet. In the water. At the bottom of his steps.
+anders: You came the long way. Come up. Or don't. Or go on. Or ask me something.
+? You've reached the wide old slippery stone harbour steps going up to the quay where three thousand people wait, and the tall thin eighty-eight-year-old swim master in a cardigan stands knee-deep on the bottom step with his long dented brass horn, says he has blown it for every swimmer for sixty years and swam the long way himself till seventy, and tells you to come up, or not, or go on, or ask him something.
+* Climb the steps out of the water to the quay as Anders blows the horn. [climbed_steps] -> steps_end
+* Touch the bottom step, then push off and swim on round the headland. [pushed_off] -> headland_end
+* Stay in the water on the bottom step beside Anders and watch the others come in. [stayed_step] -> jetty_end
+* Ask Anders who will blow the horn when he can't. [asked_horn] -> horn_end

@@ -1,0 +1,32 @@
+== 2 | The Short Way | strait-swim-channel
+
+:: the_straight_channel
+The channel. Straight across. Deep. Dark. Cold. And the current. Strong. Taking you. Sideways. And forwards. Fast. And you swim. In scarlet. Hard. And the cold. In your chest. In your arms. And the swimmers behind you. A long line. Following the scarlet cap.
+And the far side. Coming. Fast. Too fast. A little jetty. Wooden. At the edge of the town. Not the harbour. And on it, a few hundred people. Waving. And beyond, round the corner, the harbour. Where the rest are. Who can't see you.
+And Jonna. In the green boat. Rowing beside you. Shaking her head. Laughing.
+jonna: Quick. But they can't see you from the steps.
+? You're swimming hard in scarlet straight across the deep dark cold channel with the strong current taking you sideways and forwards fast and a long line of swimmers following your cap, the little wooden jetty at the edge of the far town is coming up too fast with a few hundred people waving on it while the harbour round the corner can't see you, and the boatwoman rows beside you laughing.
+* Swim on as fast as the current will take you. [rode_current]
+    You swim on. As fast as the current will take you. In scarlet. Flying. And the swimmers behind can't keep up. And the jetty comes. And you grab the ladder. First. By a mile.
+* Turn on your back and let the current carry you, waving to the boats. [back_current]
+    You turn on your back. And let the current carry you. In scarlet. Waving. To the boats. To the swimmers. To the sky. And the boats laugh. And row alongside. And the current brings you in. To the jetty. Gently.
+* Stop in the middle of the channel and tread water to look both ways along the strait. [looked_strait]
+    You stop. In the middle of the channel. And tread water. And look both ways. Along the strait. Blue. Long. The islands. The sea. The sun. Low. Gold. And the swimmers go past you. And the current takes you on. To the jetty.
+-> the_near_jetty
+
+:: the_near_jetty
+{if rode_current}
+You hang on the jetty ladder getting your breath back while the people above count the swimmers coming in behind you, and you were first by a long way.
+{elif looked_strait}
+You come in to the jetty last of the short-way swimmers, slowly, still looking back along the strait, and the people on the jetty cheer you in anyway.
+{/if}
+{if cut_across}
+You give up the long way at the seal rocks and cut straight across the channel with the current, and come in to the little jetty from the side, cold to the bone, and the people on it reach down for you.
+{/if}
+The near jetty. Wooden. Old. Small. At the edge of the far town. With a ladder. Into the water. And people on it. A few hundred. Who came here because it's close. And they cheer. And reach down. For the strait queen.
+And from the jetty, you can see. Round the corner. The harbour. The steps. The crowd. Three thousand. Waiting. For the long way. And the swimmers still coming round the islets.
+And the water. Still there. Behind you. The strait. And past the jetty, the headland. And the open sea.
+? You've reached the small old wooden jetty at the edge of the far town where a few hundred people cheer and reach down for the strait queen, from here you can see round the corner to the harbour steps where three thousand still wait for the long way, and behind you the strait runs on past the jetty and the headland to the open sea.
+* Climb the ladder onto the jetty and sit down. [sat_jetty] -> jetty_end
+* Push off from the jetty ladder and swim on round the headland. [on_headland] -> headland_end
+* Hang on the bottom of the ladder in the water for a while and watch the long way, then climb up. [hung_ladder] -> jetty_end
