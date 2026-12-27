@@ -1,0 +1,43 @@
+== 3 | Downstairs | yacht-lower-decks
+
+:: lower_decks
+You go down the spiral staircase. Down. Past the main deck. Past the cabins. And come out at the stern, low, at the waterline, where the yacht opens up at the back like a garage, onto the sea.
+And it's a different world down here. Quiet. The band faint, above. The water lapping. The harbour lights on the water all round. And small boats going past. Rowing boats. Fishing boats. Dinghies full of holidaymakers who have rowed out to look at the yacht. And a pleasure boat, going round the harbour with fifty people on it, who all turn to look.
+And there are two dares down here.
+At the very back, the swim platform. A flat teak deck, at the level of the sea, with a ladder down into the water, and the harbour lights reflected all round it.
+And through a glass door, the lounge. Below the waterline. With one wall all glass, looking out into the sea.
+? You've gone down to the yacht's stern at the waterline, with small boats going past, a swim platform at sea level, and a glass door to a lounge below the waterline.
+* Go out onto the swim platform at the back. [to_platform] -> swim_platform
+* Go out onto the platform and wave to the pleasure boat going past. [platform_wave] -> swim_platform
+* Go through the glass door into the lounge below the waterline. [to_lounge] -> glass_lounge
+
+:: swim_platform
+You walk out onto the swim platform. Teak. Warm from the day. At the level of the sea. With the water lapping at the edge. And the harbour all round you, lit.
+{if platform_wave}
+And you wave to the pleasure boat going past. And fifty people on it wave back. And the captain of the pleasure boat slows right down. And goes round again.
+{/if}
+And the small boats come closer. A rowing boat with two old men. A dinghy with three women in sunhats. A fishing boat, coming in late. And a kayak. All looking at the woman in gold on the yacht's swim platform.
+And the water is dark and clear and warm, and the ladder goes down into it.
+? You're standing on the yacht's swim platform at sea level in your gold kaftan, with small boats drifting closer to watch and the warm dark harbour water lapping at your feet.
+* Drop the kaftan on the platform and dive into the harbour in the white swimsuit. [dived_harbour]
+    You drop the kaftan on the platform. And dive. Into the harbour. In the white swimsuit. Into the warm dark water, lit gold by the harbour lights. And come up. And the small boats cheer. And the two old men in the rowing boat applaud. And you swim round the stern of the biggest yacht in the harbour, waving.
+* Sit on the edge with your feet in the water, in the kaftan, and talk to the people in the boats. [talked_boats]
+    You sit on the edge. With your feet in the water. In the kaftan. And talk to the people in the boats. The two old men. The three women in sunhats. The fisherman. And they talk back. And pass you a can of beer from the rowing boat. And you pass them champagne from the yacht. And for a while, the swim platform is the best party in the harbour.
+* Swim out to the pleasure boat, climb its ladder, and wave to the yacht from it. [swam_pleasure]
+    You drop the kaftan. And swim out. To the pleasure boat. In white. And climb its ladder. Dripping. And fifty people on board scream with delight. And you stand at its rail and wave back at the yacht. And five hundred guests on the yacht wave back at you. And the captain of the pleasure boat blows his horn.
+-> lower_meet
+
+:: glass_lounge
+You go through the glass door into the lounge.
+And it's like being inside the sea. One whole wall is glass. Thick. Curved. Below the waterline. And through it, the harbour. Green. Dark. Lit by the yacht's underwater lights, so you can see fish, silver, turning. And the hulls of the small boats overhead, dark shapes on the bright surface. And the ropes of the moorings, and weed, and light.
+And the lounge is soft and dim and full of cushions. And a few guests, lying on them, looking at the sea.
+And on the other side of the glass, a diver. In a wetsuit and mask. Who works on the yacht's hull. Waving at you. And holding up a sign, on a slate, that says: Come in.
+And beside the glass, a hatch, to the swim platform, and the water.
+? In the lounge below the waterline, with one whole wall of glass looking into the green harbour, a diver outside is waving and holding up a slate that says Come in.
+* Go out through the hatch, dive down, and wave at the guests through the glass from outside. [dived_outside]
+    You go out through the hatch. And drop the kaftan. And dive. Down. To the glass. In the white swimsuit. In the green water. With the fish. And press your hands on the glass. And look in. At the guests on the cushions. Looking out. At you. And they sit up. And scream. And the diver beside you gives you a thumbs up.
+* Lie on the cushions against the glass and let the diver and the fish look at you. [lay_glass]
+    You lie down on the cushions. Against the glass. In the gold kaftan. And let the diver look at you. And the fish. And the shadows of the small boats overhead. And the diver puts his slate against the glass. It says: Hello. And you write back on the glass with your finger, in the mist of your breath. Hello.
+* Write a message on the inside of the glass in lipstick, for the diver. [lipstick_glass]
+    You take out a lipstick. And write a message on the inside of the glass. Backwards, so the diver can read it. Meet me at the bow. Midnight. And he reads it. And laughs, in a cloud of bubbles. And swims up and away. And the guests on the cushions want to know who you're meeting.
+-> lower_meet
