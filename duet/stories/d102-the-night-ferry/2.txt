@@ -1,0 +1,45 @@
+== 2 | The Top Deck | midnight-sun
+
+:: top_deck
+You come out onto the top deck, and it's midnight, and the sun is still up.
+It's sitting on the edge of the sea. Huge. Red-gold. Not setting. Just resting there, on the horizon, as if it's thinking about it. And the whole sky is on fire, pink and orange and gold, and the sea is gold, and the wake of the ship is a long gold road going back to the town.
+And the top deck is full. Hundreds of people. Dancing to a band under a striped canopy. Drinking at a bar made of an old lifeboat. Lying on deckchairs in blankets, looking at the sun. And the wind, strong and cold, snapping the flags.
+{if opened_stairs}
+And behind you, up the stairs, three people are shouting: She's up here! She's gold! And the whole top deck turns round.
+{/if}
+At the front of the ship, the bow. A point of white steel, out over the sea, with a rail round it, and nobody on it, because it's windy and cold and you can't hear the band.
+At the back of the ship, on the stern, there's a hot tub. Steaming. In a little wooden enclosure, open to the sky, looking out at the sun. With three people in it, in swimsuits, and a waiter with champagne.
+? You're on the crowded top deck under the midnight sun, with the empty windswept bow at the front of the ship and a steaming hot tub at the back.
+* Walk through the whole crowd to the bow, still in the coat. [to_bow] -> the_bow
+* Walk to the bow and open the coat as you go, so the whole deck sees the gold pass. [to_bow_open] -> the_bow
+* Go to the hot tub on the stern. [to_tub] -> the_hot_tub
+
+:: the_bow
+You walk to the bow.
+Through the crowd. Past the band. Past the lifeboat bar. Out to the front of the ship, where the deck narrows to a point, and the wind hits you like a wall. Cold. Salty. Loud.
+{if to_bow_open}
+And the coat is open. And as you walk through the crowd, gold, sequins, catching the midnight sun, the whole top deck parts for you, and goes quiet, and then roars. She's here!
+{/if}
+And there's nobody on the bow. Just you. And the rail. And the sea, rushing under the point of the ship, white and gold. And ahead of you, nothing. Open water. The far coast, a dark line. And the sun, huge, on the horizon.
+And the coat is pulling at your shoulders in the wind. Trying to fly.
+And behind you, the whole top deck has come to the edge of the bow. Hundreds of people. Phones up. Waiting.
+? You're alone on the windswept bow of the ferry under the midnight sun, and hundreds of passengers are crowded behind you, waiting to see what the woman in the coat does.
+* Let the wind take the coat right off, and stand at the point of the bow in gold with your arms out. [arms_out_bow] -> harbour_end
+* Climb up onto the lowest rail at the point, and lean out over the sea in gold. [leaned_out] -> stars_end
+* Turn round, walk back through them all to the wheelhouse door, and knock. [knocked_wheelhouse] -> captain_end
+
+:: the_hot_tub
+You go to the stern.
+To the little wooden enclosure, out on the back of the ship, with the steam pouring off the hot tub into the cold air, and the gold wake stretching away behind it to the town, and the sun sitting on the sea beyond.
+There are three people in it. Two men and a woman, in their fifties, all in swimsuits, all with champagne, and all with the faces of people who have been in a hot tub on a ship for an hour and are very happy about it. And a waiter. With a tray.
+They look at you. At your coat. At your gold heels.
+And one of the men says: Are you her?
+And the woman says: Don't ask her, Raymond. Just look.
+{if opened_stairs}
+And behind you, the three people from the stairs have followed you all the way across the deck, and brought half the top deck with them.
+{/if}
+And the waiter, very politely, holds out a glass of champagne. And a towel. And a hook on the wall, for a coat.
+? You're at the steaming hot tub on the stern under the midnight sun, and three passengers in it and a waiter with champagne are looking at your coat.
+* Hang the coat on the hook, step into the hot tub in the gold bodysuit, and take the glass. [into_tub] -> harbour_end
+* Sit on the edge of the hot tub with the coat open and your feet in the water, and watch the sun. [edge_tub] -> stars_end
+* Take the champagne, keep the coat on, and ask the waiter to take you up to the captain. [asked_captain] -> captain_end

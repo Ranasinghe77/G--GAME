@@ -1,0 +1,48 @@
+== 3 | The Lounge | cabaret-lounge
+
+:: the_lounge
+You go down. Past deck six. Past deck five. Into the cabaret lounge.
+It's a big old room in the middle of the ship, with red velvet booths and little round tables with lamps, and a long bar, and a small round stage with a piano and a glitter curtain. And it's packed. Two hundred people, drinking, laughing, shouting at the stage.
+On the stage, a big man in a sequinned jacket two sizes too small is singing. Very loudly. In a voice that isn't as good as he thinks. And the audience loves him anyway.
+Fergus. The cabaret host.
+And when he sees you come in, in the coat and the gold heels, he stops singing. In the middle of a word. And looks at you. And the pianist stops too.
+And two hundred people turn round.
+fergus: Ladies and gentlemen. Unless I am very much mistaken.
+And at the side of the lounge, a narrow door says Crew Only, and through its little round window, you can see a stair going up and up, to the very front of the ship. To the wheelhouse.
+? You've walked into a packed cabaret lounge, the host has stopped singing to stare at you, and a crew stair to the captain's wheelhouse is just through a side door.
+* Walk straight up onto the stage. [onto_stage] -> the_cabaret
+* Let him sing you up onto the stage, one slow step at a time. [sung_up] -> the_cabaret
+* Slip through the Crew Only door and climb the stair to the wheelhouse. [crew_stair] -> the_bridge
+
+:: the_cabaret
+{if sung_up}
+Fergus starts to sing again. Slowly. A different song. A song you don't know. And holds out his hand. And you walk up to the stage one step at a time, while he sings, and two hundred people watch every step.
+{else}
+You walk straight up onto the stage. Through the tables. Past the booths. And two hundred people watch every step. And Fergus holds out his hand, and helps you up.
+{/if}
+And you're on the little round stage. Under the spotlight. In the coat. With the glitter curtain behind you and two hundred faces in front of you, in the lamplight, waiting.
+fergus: Years ago, I wrote a song. For a mystery guest. I never had anybody to sing it to.
+fergus: It's called The Woman in Gold.
+He looks at the coat.
+fergus: It doesn't work if she's in a coat.
+And the pianist plays a long low chord. And holds it. And two hundred people hold their breath.
+? You're on the little cabaret stage in the spotlight in your coat, and the host is waiting to sing a song he wrote years ago called The Woman in Gold.
+* Drop the coat on the stage and stand in gold while he sings it to you. [dropped_coat_stage] -> harbour_end
+* Take the microphone and sing it with him, still in the coat, and open it on the last line. [sang_with_him] -> stars_end
+* Ask him to sing it to the whole ship, from the wheelhouse, over the speakers. [asked_speakers] -> captain_end
+
+:: the_bridge
+You slip through the Crew Only door. Into a narrow steel stair. And climb. Up and up. Past deck six. Seven. Eight. To a heavy door at the top with a brass plate. Wheelhouse. No Entry.
+And you knock.
+And it opens. And a woman in a captain's uniform looks at you. Sixty-two. Short. Silver hair cut very short. Weathered face. Pale eyes. Ingrid Halvorsen.
+And behind her, the wheelhouse. A long room across the very front of the ship, high above everything, with windows all the way round, and the sea and the sky and the midnight sun filling all of them. Screens and dials and levers. Two officers. And in the middle, the wheel. Old. Brass and wood. Big as a cart wheel.
+ingrid: You're the mystery guest.
+ingrid: Rosalind told me. She said you might turn up anywhere. I said, not on my bridge.
+She looks at you for a long time.
+ingrid: It's my last crossing. Forty years. I retire in the morning.
+ingrid: Come in. Don't touch anything.
+And you step in. And the whole sea is in front of you.
+? You've climbed the crew stair to the wheelhouse, and the captain on her last crossing has let you onto the bridge with the whole sea in the windows.
+* Take off the coat, and stand at the great front window in gold, where the whole top deck can see you from below. [front_window] -> harbour_end
+* Ask her to open the side door onto the bridge wing, and stand out on it in the wind. [bridge_wing] -> stars_end
+* Ask her, very politely, if you can touch the wheel. [asked_wheel] -> captain_end
