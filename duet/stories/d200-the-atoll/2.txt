@@ -1,0 +1,34 @@
+== 2 | The Reef Side | atoll-reef
+
+:: the_ocean_reef
+The ocean reef. The outer side. Of the atoll. Where the lagoon ends. And the ocean begins. And the reef. Flat. Wide. Coral. Under ankle-deep water. And beyond it, the waves. Big. Breaking. White. Booming. On the edge. And spray. Silver. In the moonlight. Flying. Into the air.
+And people. Here. Fewer. On the beach. Watching the waves. And they see the lagoon queen. In yellow. Walking out onto the reef flat. And stand up.
+And Hina. Forty-two. In a faded shirt. With a fishing spear. Grinning.
+hina: Careful. The coral. Walk where it's sand. I'll show you.
+? You've crossed to the outer side of the atoll where the lagoon ends and the ocean begins, a wide flat coral reef lies under ankle-deep water and beyond it big waves break white and booming on the edge with silver spray flying in the moonlight, the few people on the beach stand up as the lagoon queen walks out onto the reef flat, and the fisherwoman with her spear grins and says she'll show you where to walk.
+* Follow Hina across the reef flat to the edge where the waves break. [to_edge]
+    You follow Hina. Across the reef flat. To the edge. Where the waves break. In yellow. Ankle-deep. Then knee-deep. And the waves. Huge. Right in front of you. Booming. And the spray. Soaking you. And the beach screams.
+* Stand still on the reef flat and let the last wash of each wave run over your feet. [stood_wash]
+    You stand still. On the reef flat. And let the last wash of each wave. Run over your feet. In yellow. Warm. Fizzing. Silver. And each one. Higher. To your knees. And the beach watches. And holds its breath.
+* Pick up a shell from the reef and hold it up to the beach. [held_shell]
+    You pick up a shell. From the reef. Big. Pink. Spiral. And hold it up. To the beach. In yellow. In the moonlight. And Hina laughs. And says that's the best one on the reef. And the beach cheers.
+-> the_blowhole
+
+:: the_blowhole
+{if held_shell}
+You give the big pink shell to Hina, and she tucks it into her shirt, and leads you along the reef to where the coral is full of holes.
+{elif stood_wash}
+The last wash of a big wave reaches your knees as you turn away from the reef's edge, and the beach shrieks, and Hina leads you along the reef.
+{/if}
+{if to_edge}
+You come back from the reef's edge soaked and laughing, and Hina leads you along the reef to where the coral is full of holes.
+{/if}
+The blowhole. A hole. In the coral. Round. On the reef flat. And under it, a cave. And when a wave comes in, under the reef, the water goes up. Through the hole. Whoosh. A column. White. Ten metres. Into the moonlight. And comes down. Rain. Salt.
+And the beach. Watching. Because the lagoon queen is standing right beside it.
+And from here, two ways. On. Past the blowhole. To the reef pass. Where the lagoon meets the ocean. A gap. Deep. Dark. Where the water goes out. And Hina goes. Every full moon. Or back. Across the atoll. And into the lagoon. And swim. To the little island. From the reef side.
+hina: The pass. My way. Out. Or swim the lagoon to the island. Or stand here and get wet.
+? You're standing in yellow beside a round blowhole in the coral where each wave coming in under the reef sends a white column of water whooshing ten metres up into the moonlight before it comes down as salt rain, the beach is watching, and the fisherwoman says you can go on to the reef pass where the lagoon water goes out to the ocean and where she swims every full moon, or cross back over the atoll and swim the lagoon to the little island from the reef side.
+* Go on to the reef pass and swim out into the ocean. [to_pass] -> pass_end
+* Cross back over the atoll and swim the lagoon to the little island. [reef_swim] -> the_little_island
+* Stand over the blowhole as it goes up, then swim the lagoon to the island. [stood_blowhole] -> the_little_island
+* Stand over the blowhole as it goes up, then go on to the reef pass. [blowhole_pass] -> pass_end
