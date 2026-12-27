@@ -1,0 +1,40 @@
+== 3 | The Gondola | airship-gondola
+
+:: the_gondola
+{if under_belly}
+The rope crews who saw you walk out under the ship's belly hand you up the gondola steps one by one, as if you were royalty.
+{/if}
+The gondola. Under the ship. Long. Glass. Like an old train carriage. With windows all round. And wood inside. Polished. And brass. And leather seats. And passengers. Fifty. The last ones. In their best. With champagne. And at the front, the control car. And the captain. Old. Eighty-four. White uniform. White beard. At the wheel. Bartolomeo.
+And the ship lifts. Gently. And the ground goes. And the passengers gasp, and press their faces to the glass like people seeing the world for the first time.
+And at the back of the gondola, two ways up into the ship.
+A ladder. To the observation deck. A long window. In the side of the envelope. Open.
+And a little door. And a walkway. Out. Along a strut. In the open air. To the engine car. Hanging off the side.
+? You're aboard the long glass gondola under the airship among fifty dressed-up passengers with champagne as the white-bearded old captain at the wheel lifts the ship gently off the ground, and at the back there are two ways up into the ship: a ladder to the long open observation window in the side of the envelope, or a little door onto a walkway along a strut in the open air to the engine car hanging off the side.
+* Climb the ladder to the observation deck. [to_observation] -> the_observation_deck
+* Go out along the strut to the engine car. [to_engine] -> the_engine_car
+* Walk the length of the gondola past every passenger first, then climb to the observation deck. [walked_gondola] -> the_observation_deck
+
+:: the_observation_deck
+{if walked_gondola}
+You walk the length of the gondola past every passenger, and they raise their glasses as you pass, and an old woman in pearls says she flew on the first flight too, and then you climb.
+{/if}
+The observation deck. Inside the envelope. A long narrow room. With a window. Open. Along the side. Long. Like a slot. And the wind coming in. And the view. The lake. Gold. Below. And the hills. And the sun. Going down. Orange. Huge.
+And you stand at the open window. In silver. And look down. And the shore sees a silver figure in the side of the airship. And waves.
+And the ship flies low. Over the lake. Very low. For the shore. And the water right there. Gold. Below the window.
+? You're standing at the long open slot of a window in the observation deck inside the airship's envelope in silver with the wind coming in, the gold lake, the hills and the huge orange setting sun outside, the shore waving up at the silver figure in the side of the ship, and the airship flying very low over the water for the crowd.
+* Sit in the open window with your legs out over the lake. [legs_out]
+    You sit in the open window. With your legs out. Over the lake. In silver. Clipped on. And the wind blows your boots. And the shore screams. And the lake goes by. Gold. Below your feet.
+* Stand at the window with your arms out to the sunset. [arms_sunset]
+    You stand at the window. With your arms out. To the sunset. In silver. Orange. Gold. And the light comes in. And fills the deck. And the shore sees you lit up. In the side of the ship.
+* Lean out of the window and wave to the boats on the lake below. [waved_boats]
+    You lean out of the window. And wave to the boats on the lake below. In silver. And they wave back. Hundreds. And blow their horns.
+-> the_top_catwalk
+
+:: the_engine_car
+The engine car. Hanging off the side of the ship. Small. Silver. With a propeller. Huge. Turning. Roaring. And you walk out to it. Along the strut. In the open air. In silver. Clipped on. With the wind tearing at you. And the lake far below. And the shore watching.
+And the engine mechanic. Old. Oily. In a leather cap. Grins. And shouts over the noise.
+And from the engine car, two ways. Back. Up a ladder. To the top catwalk. On top of the ship. Or down. A rope ladder. To a little platform under the car. Low. Over the lake. Very low now.
+? You've walked out along the strut in the open air in silver clipped on with the wind tearing at you to the small silver engine car hanging off the side of the ship with its huge roaring propeller, the grinning oily mechanic is shouting over the noise, and from here a ladder goes up to the top catwalk on the ship's back or a rope ladder goes down to a little platform very low over the lake.
+* Climb the ladder up to the top catwalk on the ship's back. [up_catwalk] -> the_top_catwalk
+* Climb down the rope ladder to the little platform over the lake. [down_platform] -> jump_end
+* Stand on the strut in the roaring wind and wave to the shore, then climb up to the catwalk. [waved_strut] -> the_top_catwalk
