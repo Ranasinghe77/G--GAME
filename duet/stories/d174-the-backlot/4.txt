@@ -1,0 +1,106 @@
+== 4 | The Castle | studio-castle-set
+
+:: the_castle_set
+The castle. A set. Huge. Stone walls. Painted. Towers. Wooden. Battlements. Plaster. And a drawbridge. Real. With chains. And a moat. Real water. Green. And torches. Burning. On the walls. And flags. Flying. In the wind from the fans.
+And guests. Crowded on the drawbridge. And along the moat. In their evening clothes. Pretending to be a medieval crowd.
+And at the top of the tallest tower, a window. Arched. With a balcony. Where the princess always stood. In every picture.
+And Josephine, in her harness again, by a rope hanging down the tower.
+josephine: The old stars climbed it. On the rope. Up to the balcony. Or swung across the moat on it. In front of everyone.
+? You're at the huge painted castle set with real torches burning on plaster walls and a green moat, guests in evening clothes crowd the drawbridge pretending to be a medieval crowd, a princess's arched balcony looks down from the tallest tower, and the stunt coordinator stands by a rope hanging down the tower.
+* Climb the rope up to the princess's balcony. [up_rope]
+    You climb the rope. Up to the princess's balcony. In white. Hand over hand. With Josephine's harness clipped on. And reach the top. And stand in the arched window. And the crowd on the drawbridge cheers like a medieval crowd.
+* Swing across the moat on the rope in front of everyone. [swung_moat]
+    You swing across the moat. On the rope. In front of everyone. In white. And the crowd screams. And you land on the far side. On the drawbridge. And bow.
+* Walk across the drawbridge through the crowd like a princess coming home. [princess_walk]
+    You walk across the drawbridge. Through the crowd. Like a princess coming home. In white. Slowly. And they bow. Every one. Laughing. And you nod to each of them.
+-> the_throne_room
+
+:: the_throne_room
+The throne room. Inside the castle set. Stone walls. Painted. Banners. Hanging. A long carpet. Red. Up to a throne. Gold. Wooden. Huge. On steps. And candles. Hundreds. In iron stands. And guests. Lining the carpet. On both sides.
+And an old man. Standing by a camera. Old. Wooden. On a tripod. With a crank handle. Eighty-two. In a cardigan. With white hair. Rupert.
+rupert: Sixty years I've shot on this lot. This camera shot the first picture ever made here. I've got one roll of film left for it.
+And behind the throne, two doors. One marked Stage One. And one small. Old. Marked Props. Out to the back of the lot.
+And the throne waiting. And the old camera.
+? In the throne room of the castle set with its red carpet up to a huge gold wooden throne and hundreds of candles, guests lining the carpet and the oldest cameraman beside an antique crank camera that shot the studio's first picture, he says he has one roll of film left for it, and behind the throne are a door marked Stage One and a little old props door out to the back lot.
+* Walk up the red carpet and sit on the throne while Rupert cranks the old camera. [on_throne] -> camera_end
+* Go through the door marked Stage One with Rupert. [castle_stage] -> the_soundstage
+* Slip out through the little props door to the back of the lot. [castle_exit] -> gates_end
+
+:: the_soundstage
+{if western_stage}
+You push through the door behind the saloon stage, and the ragtime starts again behind you, and you're in a long dark corridor that ends at a huge door.
+{elif tank_stage}
+You go through the door in the tank wall, dripping, and walk down a long dark corridor that ends at a huge door.
+{elif castle_stage}
+Rupert comes through the Stage One door with you, carrying the old camera on its tripod over his shoulder, slowly, and you walk the long dark corridor together.
+{/if}
+Stage One. The great soundstage. At the back of the lot. The biggest. The oldest. Empty. Dark. Huge. Like a cathedral. And then the lights come on. All of them. Hundreds. Hanging from the roof. Blinding. White. And the floor. Black. Shining. Bare. And at the far end, the big doors. Open. And through them, the guests. Coming in. Five thousand. Filling it. Following the bathing beauty.
+And a red carpet. Unrolling. Down the middle. To a little stage. With a microphone. Old. Silver.
+And Valentina. On the little stage. With her headset off. For once.
+And Rupert. By his old camera. In the middle of the floor.
+And at the side, a small door. Open. To the dark back lot. And the studio gates beyond it.
+? You've come into the huge old empty Stage One as hundreds of lights come on blinding white over its bare black floor and five thousand guests pour in through the big doors behind you, a red carpet unrolls to a little stage with an old silver microphone where your friend waits, the old cameraman stands by his antique camera, and a small side door leads out to the dark back lot and the studio gates.
+* Walk the red carpet to the little stage under all the lights. [walked_carpet] -> premiere_end
+* Go to Rupert and his old camera in the middle of the floor. [to_rupert] -> camera_end
+* Slip out through the small side door to the dark back lot. [stage_exit] -> gates_end
+
+:: premiere_end
+You walk the red carpet on the soundstage under the lights while five thousand guests applaud the bathing beauty as if it were an old premiere.
+{if down_stairs}
+You climb the stairs to nowhere in the saloon, and stop at the top, and turn, and come down slowly, one step at a time, like you own the place, and the saloon holds its breath until your heel touches the floor. And then it roars, and the guests pour in through the swinging doors and lift you up and carry you out, down the dusty street, across the whole lot, and in through the big doors of Stage One.
+{elif saloon_stage}
+You dance on the little saloon stage in the footlights, and the piano player plays faster and faster, and the saloon stamps its feet, and when the song ends the guests lift you off the stage and carry you out of the western town, across the whole lot, and in through the big doors of Stage One.
+{/if}
+And they set you down. On the red carpet. Under hundreds of lights. And five thousand people go quiet. And then applaud. As if it's an old premiere. The kind with searchlights. And furs. And photographers shouting.
+And you walk the carpet. In white. Slowly. In your heels. With the flower behind your ear. And the cameras flash. Thousands. And the guests call out the old star names. And then your name. Because by now they know it.
+And you reach the little stage. And Valentina is there. And she doesn't say anything. She just hugs you. And the old silver microphone catches her crying.
+And then she does something she's never done in eight years. She turns round. And faces the lights. And the five thousand. And all the cameras on the lot. And takes a bow. With you.
+And the next morning every paper in the city runs the same picture: a woman in an old-fashioned white swimsuit on a faded red carpet under a sky of studio lights, with her friend in a black suit bowing beside her.
+!end the_premiere
+
+:: gates_end
+You walk out through the old studio gates in your white swimsuit into the sleeping city and nobody stops you.
+{if western_exit}
+You slip out through the Exit door behind the saloon into the dark, and the ragtime fades behind you as you walk away between the backs of the western fronts, just wood and nails and nothing.
+{elif tank_exit}
+You climb down and walk out through the gap at the end of the painted sky, and behind it there's just scaffolding and dark and the hum of the wave machines.
+{elif castle_exit}
+You slip through the little props door behind the throne, into a dark yard full of plaster columns and wooden horses and a spare moon.
+{elif stage_exit}
+You slip out through the small side door of Stage One while five thousand people are looking at the red carpet, and the door swings shut on the light behind you.
+{/if}
+The back lot. Dark. Quiet. Empty. Old sets. Half built. Half fallen down. A street from a picture nobody remembers. A ship's deck. A railway platform. And the noise of the anniversary night far off. Behind you. Like a party in another town.
+And you walk. In white. In your heels. Then carrying them. Barefoot. On the cool tarmac. Past the dark soundstages. Past the old water tower with the studio's name on it.
+And then the gates. The old studio gates. Iron. Huge. With the name in an arch over the top. And a little gatehouse. And a guard. Old. Asleep. In his chair.
+And the gates are open. For the guests.
+And you walk through them. Out of the studio. Into the street. The city. Asleep. Three in the morning. Empty. Wet with sprinklers. Shining under the street lamps.
+And you walk down the middle of the empty street. In an old-fashioned white swimsuit. With your heels in your hand. Like someone who has walked out of a picture and kept going.
+And a taxi passes. And slows. And the driver stares. And you wave. And he waves back. And drives on. Shaking his head.
+!end the_studio_gates
+
+:: camera_end
+The old cameraman gives you the studio's first camera and the first shot of the next picture.
+{if on_throne}
+You walk up the red carpet between the guests and sit on the gold throne, and Rupert puts his eye to the old camera and starts to crank, slowly, steadily, the way it was done before there was sound, and the whole throne room holds still so as not to spoil the shot.
+{elif to_rupert}
+You leave the red carpet and walk across the bare black floor to Rupert and his old camera, and five thousand people watch you go, and the lights follow you, and he looks up and smiles and starts to crank.
+{/if}
+And the old camera whirs. Clicking. Ticking. Like a clock. And you hold still. In white. Looking straight into the lens. And nobody in the room breathes.
+And then the film runs out. With a flap. Flap. Flap.
+And Rupert straightens up. Slowly. And takes his hand off the crank. And pats the camera. Like a horse.
+rupert: That's the last roll. Sixty years. I'm eighty-two. My eye's going. I wanted the last frame on this camera to be a real star.
+rupert: It shot the first picture ever made here. It ought to shoot the next one too. And somebody ought to be the one who turns the handle.
+And he takes your hand. And puts it on the crank. Brass. Warm. Worn smooth.
+rupert: I'll teach you. Every week. And when the studio makes its next picture, you shoot the first frame on this.
+And a year later, on the anniversary night, the studio starts its next picture with one shot on its oldest camera, and the woman cranking the handle is wearing an old-fashioned white swimsuit, with an old man in a cardigan standing beside her, telling her to go slower.
+!end the_first_camera
+
+:: tank_end
+You float alone in the ocean tank under the painted sky as the lights of the old studio go out one by one.
+You climb down the tower ladder halfway. And then let go. And dive. Into the waves. And the stands scream. And you come up. And float. And stay.
+And the night goes on. Without you. The guests drift away. To the western town. The castle. Stage One. And the stands empty. One by one. And the wave machines slow down. And stop. And the waves get smaller. And smaller. And the tank goes still.
+And you float. On your back. In the middle of the tank. In white. Under the painted sky. Blue. Huge. With its painted clouds. That never move.
+And then the lights start going out. All over the lot. One by one. The searchlights. The street lamps. The loudspeakers go quiet. The big band stops. And at last the lights over the tank click off. And there's just the moon. Real. Over the top of the painted sky.
+And you float in the dark. In the still water. Under a painted sky with a real moon above it. And it's the quietest the lot has ever been.
+And the last thing you see before you close your eyes is the light in the cameraman's window, high on the side of Stage One, going out.
+!end the_painted_sea
