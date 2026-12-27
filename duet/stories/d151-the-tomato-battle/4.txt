@@ -1,0 +1,74 @@
+== 4 | Noon | hill-town-river
+
+:: the_town_hall
+{if threw_mayor}
+You throw the tomato at the mayor's white suit. And it hits. Square in the chest. And bursts. Red. On white. And the whole little square gasps. And the mayor looks down at his suit. For a long time. And then throws back his head and laughs. And beckons you up.
+{elif offered_mayor}
+You hold the tomato up to the mayor like an offering, and walk to the town hall steps, and the crowd goes quiet, and the mayor puts down his wine and comes to the top of the steps and takes it from you, and beckons you in.
+{elif asked_balcony}
+You ask him to come up to his balcony with you, and he looks at the stairs, and at you, red from head to foot, and puts on his white jacket over his gardening clothes, and takes your arm.
+{elif gentle_tomato}
+You throw one gentle tomato at his straw hat, and it bursts softly on the brim, and he takes the hat off and looks at it, and laughs until he has to sit down, and then takes your arm and goes up the stairs.
+{/if}
+The town hall balcony. Long. Stone. Over the little square. With iron railings and flags. And the square below, packed. Red. Thousands who have come down the slide. Looking up. At the queen of the battle. In red. On the mayor's balcony. With the mayor.
+And the clock on the town hall strikes twelve. And the battle stops. That's the rule. At noon, nobody throws.
+And the town goes quiet. Twenty thousand people. Red. Dripping. Looking up at the balcony.
+And Teodoro takes out of his pocket a ring of keys. Big. Old. Iron. And holds them up.
+? It's noon on the town hall balcony over the packed red square, the battle has stopped by the old rule, twenty thousand dripping people are looking up at you and the mayor, and he's holding up a big ring of old iron keys.
+* Stand at the balcony rail with him and raise both arms to the square. [raised_balcony]
+    You stand at the balcony rail with him. And raise both arms. To the square. In red. And twenty thousand people raise theirs. Red. Dripping. Silent. And then roar.
+* Take the keys from him and hold them up yourself. [held_keys]
+    You take the keys from him. And hold them up. Yourself. Over the square. Red hands. Iron keys. And the square doesn't know what it means. And cheers anyway.
+* Ask him what the keys open. [asked_keys]
+    You ask him what the keys open. And he says: Everything. The town hall. The church. The bell tower. The truck garage. The gate to the river. Everything in this town that locks.
+-> balcony_end
+
+:: the_river_lane
+{if caught_tomato}
+You throw the tomato straight up in the air, and catch it, and the little square cheers, and you walk on down the lane eating it.
+{elif to_gate}
+You kiss the old mayor's cheek, leaving a red mark on it, and he touches it, and laughs, and you go out through the garden gate.
+{/if}
+The lane goes down. Between gardens. Under trees. Out of the town. And the noise behind you gets smaller. And smaller. And the air gets cooler. And then the lane opens out. Onto a meadow. And the river.
+Wide. Clear. Fast. Cold. Coming down from the mountains. Green and white over the stones. And nobody there. Nobody at all. Just the sound of it. And a blue dragonfly over the water. And far behind you, up the hill, faint as a radio in another room, the roar of twenty thousand people still throwing tomatoes at each other.
+And a little pebble beach. And a willow.
+And you're red. Head to foot. Sticky. Seeds in your hair. Tomato in your ears. And the vine crown has slipped over one eye.
+? You've walked down the lane out of the town to a meadow by a wide, clear, cold mountain river with nobody there at all, and you're red and sticky with tomato from head to foot.
+* Run straight into the river and dive under. [dived_river]
+    You run. Straight into the river. And dive under. And it's cold. So cold. And the red comes off you. All at once. In a cloud. And floats away downstream. And you come up. Gasping. White again. Almost.
+* Wade in slowly and watch the red wash off you into the current. [waded_slowly]
+    You wade in slowly. Up to your knees. Your waist. Your shoulders. And watch the red wash off you. Into the current. In long pink ribbons. Going away down the river.
+* Lie back in the shallows and let the river wash over you while you look at the sky. [lay_shallows]
+    You lie back in the shallows. On the smooth stones. And let the river wash over you. While you look at the sky. Blue. Huge. And the red goes. Slowly. And the cold comes.
+-> river_end
+
+:: pole_end
+You climb the greasy pole and pull down the prize while twenty thousand people roar.
+{if pushed_leonor}
+You push Leonor up first. On your shoulders. And she climbs. And falls. And climbs. And falls. And on the fifth try, she reaches down for your hand instead, and pulls you up past her, and says: You. Go. You.
+{/if}
+It takes a long time. And a lot of falling. Into the tomatoes. Again. And again. And the pyramid falls down. And gets built again. Leonor at the bottom. Then three strangers. Then two more. And you on the top. Climbing. In red. Grease. Tomato. Slipping. Grabbing. And twenty thousand people stop throwing. And watch. And chant. Up! Up! Up!
+And you get higher. And higher. And the pole is slippery as glass. And then your hand is on the hook. And you pull. And the ham comes down. Huge. Heavy. And you come down with it. Into the arms of the pyramid. Into the tomatoes. And the square explodes.
+And Leonor, at the bottom of the pile, red from head to foot, is crying and laughing at once. And says: Twenty years. Twenty years. And you give her the ham. And she holds it up over her head. And the square roars louder than it has all day.
+And the queen of the battle that year is the first queen ever to get the ham. And her name goes on the board in the town hall, under the names of every greasy pole champion for sixty years.
+!end the_greasy_pole
+
+:: river_end
+You run down to the cold river at the bottom of the hill and float away from the battle, washed clean.
+And you float. On your back. In the cold clear water. Letting the current take you. Slowly. Down the river. Past the willow. Past the meadow. Under a little stone bridge. With the town on the hill above you, small now, red, steaming in the sun.
+And the white swimsuit is white again. Almost. Pink. Faintly. And the vine crown is floating beside you. And you let it go. And it floats on ahead.
+And far up the hill, the church bell rings for noon. And the battle stops. And twenty thousand people look round for the queen. And she isn't there.
+And at the next bend, there's a beach. And somebody sitting on it. Paloma. In her red steward's shirt. Without her radio. Holding a single tomato.
+paloma: I knew you'd come here. I came here my first year. To hide.
+And she throws the tomato. At you. Her first. Ever. And it misses. And lands in the river beside you. And floats away. And she laughs so hard she falls over on the pebbles.
+!end the_river
+
+:: balcony_end
+The old mayor gives you his balcony and the town's keys.
+teodoro: I'm stepping down this year. Sixty years of tomatoes. The town needs somebody who doesn't hide from them.
+teodoro: Every queen of the battle goes home and washes and forgets. You came to the balcony. Red.
+And he puts the ring of keys in your red hands. And closes your fingers round them.
+teodoro: The keys of the town. The balcony. And the first throw.
+And the next year, at the tomato battle, at eleven o'clock, the church bell rings. And the trucks tip. And twenty thousand people in goggles and shower caps look up. At the town hall balcony. Where a woman in a white swimsuit is standing. With a big ring of iron keys at her belt. And a single tomato in her hand. And she throws it. Down into the square. The first throw. And the battle begins.
+And beside her, on the balcony, an old man in a spotless white suit holds his glass of wine. And for the first time in sixty years, somebody throws one back up at him. And he lets it hit.
+!end the_balcony

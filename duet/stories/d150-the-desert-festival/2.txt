@@ -1,0 +1,48 @@
+== 2 | The Dunes and the Oasis | desert-night
+
+:: the_sand_slope
+{if jeep_dunes}
+The jeep roars up the torchlit track, slewing in the sand, with you standing in the back holding the roll bar, coins ringing, and everyone climbing the track stops and cheers as it goes past.
+{/if}
+The great dune. Huge. Steep. Smooth. Like a mountain made of gold flour. And the sand is still warm from the day. And on one side of it, a long slope. Going down into the dark. And a line of people at the top. With boards. Sandboards. Flat. Waxed. And they're riding down the slope. Screaming. In the dark. Into the torchlight at the bottom.
+And a crowd at the bottom. Hundreds. Cheering every rider.
+And the man with the boards, at the top, a lean man with a scarf over his face, holds one out to you.
+And says: Sit on it. Or stand on it. Or lie on it. The guest of honour always goes down once.
+? You're at the top of the steep slope of the great dune, still warm from the day, with riders screaming down it on sandboards into the torchlight, and the man at the top is holding a board out for the guest of honour's one ride down.
+* Sit on the board and slide all the way down with your scarf flying. [sat_board]
+    You sit on the board. And push off. And go. Down. Fast. Faster. Into the dark. With your scarf flying out behind you like a blue flag and the coins ringing like bells. And the crowd at the bottom screams. And you land in a heap of sand. Laughing.
+* Stand on the board and ride it down, arms out, coins ringing. [stood_board]
+    You stand on the board. And ride it down. Arms out. Coins ringing. Wobbling. Not falling. Not falling. Falling. At the bottom. In the sand. In front of hundreds. And they cheer louder than for anyone.
+* Lie face down on the board and go down headfirst with the scarf trailing. [headfirst]
+    You lie face down on the board. And go down headfirst. With the scarf trailing. Into the dark. Screaming. And the crowd at the bottom screams back. And you slide all the way into the torchlight and stop at their feet.
+-> the_camels
+
+:: the_camels
+{if sat_board}
+You shake the sand out of your coins at the bottom, and it pours out of them like sugar, and the crowd that has gathered round you laughs at the sound.
+{elif stood_board}
+A woman at the bottom of the slope picks you up out of the sand and dusts off your scarf and says she has watched people fall off that dune for thirty years and nobody ever fell off it better.
+{elif headfirst}
+You lie at the bottom of the slope for a moment, face down in the warm sand, while the crowd cheers, and then roll over, and look up at the stars, and laugh until somebody pulls you up.
+{/if}
+At the foot of the dune, the camels. A long line of them. Kneeling in the sand. Tall. Gold. Decorated with tassels and bells and woven blankets. Chewing. Looking at you down their long noses.
+And their handler, an old man in white, makes the first one stand. And it unfolds. Enormous. And kneels again. And he points at its back. And at the line of torches going up the dune to the bonfire.
+And off to the side, at the edge of the dunes, there's a building. Low. Old. Mud brick. With a flat roof and an outside stair going up to it. And lanterns on the roof. The caravan inn.
+? At the foot of the great dune, a line of decorated camels is kneeling in the sand, the handler is offering you the first one to ride up to the bonfire, and off to the side the old caravan inn's outside stair goes up to its lantern-lit roof.
+* Ride the first camel up the torchlit track to the bonfire. [rode_camel] -> the_dune_top
+* Stand up on the camel's saddle, held by the handler, as it rises. [stood_camel] -> the_dune_top
+* Walk across the sand to the caravan inn and climb its outside stair. [to_inn_dunes] -> the_inn_roof
+
+:: the_oasis_pool
+The oasis. A pool. Wide. Round. Still. Dark green. With palm trees round it, leaning over, hung with lanterns. And the lanterns are reflected in the water, so it looks like there are two sets of them. And the crowd is all round it. On the banks. Under the palms. Thousands. Sitting on carpets. Eating. Drinking mint tea.
+And on the far side, the drummers. A circle of them. Twenty. With big drums between their knees. Playing. Slowly.
+And there's a little stone jetty going out into the pool. And when the guest of honour walks out onto it, in indigo, coins ringing, the crowd goes quiet. And the drums go quiet.
+And the water is warm. From the springs underneath.
+? You've walked out onto the little stone jetty in the warm lantern-lit oasis pool in your indigo and silver coins, and the thousands on the banks and the drummers on the far side have all gone quiet to watch.
+* Step off the end of the jetty into the warm water and float under the lanterns. [floated_pool]
+    You step off the end of the jetty. Into the warm water. And float. On your back. Under the lanterns. In indigo. With the coins shining under the surface. And the crowd sighs. And the drums start again. Softly.
+* Stand at the end of the jetty with your scarf held out so it floats on the water. [scarf_water]
+    You stand at the end of the jetty. And hold your scarf out. So it floats on the water. Blue. Gauze. Spreading. And the lanterns shine through it. And the crowd gasps.
+* Wade across the pool through the lantern reflections to the drummers on the far side. [waded_across]
+    You wade across the pool. Through the lantern reflections. Up to your waist. In indigo. Coins ringing under the water. Towards the drummers. And they start drumming as you come. Faster. And faster.
+-> the_market_tents

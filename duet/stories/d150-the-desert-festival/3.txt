@@ -1,0 +1,73 @@
+== 3 | Midnight | desert-oasis-night
+
+:: the_market_tents
+{if floated_pool}
+When you climb out of the pool, the crowd on the banks holds out towels and scarves and carpets, a hundred of them, and you choose a striped one and wear it like a cape over your coins.
+{elif scarf_water}
+When you lift the scarf out of the pool, the water runs off it in a long silver line, and the crowd on the banks claps as if it were part of a dance.
+{elif waded_across}
+The drummers stop when you reach their side of the pool, all at once, and Ama points at you with her drumstick and says: Later. Come back later. And the whole oasis laughs.
+{/if}
+After the pool, the tents. A whole town of them. Under the palms. Woven. Striped. Red and black and gold. With carpets on the sand and cushions and brass lamps. And people in them. Selling. Silver. Spices. Carpets. Tea. And everyone calls out to the guest of honour. In indigo. Dripping. Coins ringing.
+And a woman in the silversmith's tent holds up a necklace. Old. Silver. Heavy. Covered in coins like yours. And says: For the guest of honour. If she wears it through the whole market.
+And at the edge of the tents, between two palms, there's the old caravan inn. Low. Mud brick. With its outside stair going up to the lantern-lit roof.
+? Dripping from the pool, you've reached the town of striped tents under the palms, a silversmith is holding up a heavy old coin necklace for you to wear through the whole market, and between two palms the old caravan inn's outside stair goes up to its roof.
+* Put on the silver necklace and walk the whole market in it, coins ringing twice as loud. [wore_necklace] -> the_drum_circle
+* Sit on the silversmith's carpet and let the whole market come to look at you. [sat_carpet] -> the_drum_circle
+* Thank the silversmith and climb the caravan inn's outside stair. [to_inn_oasis] -> the_inn_roof
+
+:: the_dune_top
+{if rode_camel}
+The camel carries you up the torchlit track, swaying, slow, and the people climbing beside it look up at the guest of honour going past above them, coins ringing in time with the camel's bells.
+{elif stood_camel}
+You stand on the camel's saddle as it rises, the handler holding your ankle, and for a moment you are higher than anyone on the dune, coins ringing, scarf flying, and the whole slope cheers.
+{/if}
+The top of the great dune. A wide ridge of sand. With the whole desert round it. Dark. Endless. Silver under the stars. And the town far below. Lights. Small. And on the ridge, the bonfire. Huge. Roaring. Higher than a house. Throwing sparks up into the stars.
+And round it, the crowd. Thousands. Who have climbed the dune. Sitting on the sand. In the firelight. And when the guest of honour comes over the top of the ridge, in indigo, coins catching the fire, they stand up.
+And a man by the fire starts to sing. And the crowd joins in.
+? You've come over the ridge of the great dune to the roaring bonfire throwing sparks into the stars, thousands who climbed the dune have stood up in the firelight, and they've started to sing.
+* Dance slowly round the whole bonfire so every part of the crowd sees you in the firelight. [danced_round]
+    You dance slowly round the whole bonfire. So every part of the crowd sees you. In the firelight. In indigo. Coins flashing gold now, not silver. And the singing follows you round.
+* Stand on the very crest of the dune between the fire and the stars with your arms up. [crest_arms]
+    You stand on the very crest of the dune. Between the fire and the stars. With your arms up. And the coins catch the fire. And the scarf lifts in the night wind. And the singing stops. And then starts again. Louder.
+* Pull Yasmin, who has climbed up behind you, into the firelight to dance with you. [pulled_yasmin]
+    You see Yasmin. Who has climbed up behind you. Out of breath. Scared of the dark. And pull her into the firelight. To dance with you. And she does. For the first time. On the dunes at night.
+-> bonfire_end
+
+:: the_drum_circle
+{if wore_necklace}
+You walk the whole market in the silversmith's necklace, coins ringing twice as loud, and every tent you pass bangs a pot or a bell in answer, so that you go through the market like a parade.
+{elif sat_carpet}
+You sit on the silversmith's carpet for an hour, and the whole market comes to look, and bring you tea, and dates, and an old woman brushes the sand from your feet with a little broom.
+{/if}
+The drummers. On the far side of the oasis. A circle of twenty. On carpets. With big drums. And in the middle of the circle, sand. Swept smooth. Lit by four brass lamps. A space for a dancer.
+And the leader of the drummers. Forty-seven. Strong. Short grey hair. A bright wrap. Ama. With the biggest drum.
+ama: Twenty years. I've never played for a dancer who didn't stop before I did.
+And she hits the drum. Once. And the whole oasis goes quiet.
+? You've reached the circle of twenty drummers on the far side of the oasis, where there's a space of swept sand lit by brass lamps for a dancer, and their leader has hit her drum once and said nobody has ever outlasted her.
+* Step into the circle and dance until the drummers stop. [danced_drums]
+    You step into the circle. And dance. And the drums start. And go faster. And faster. And you keep going. In indigo. Coins ringing. Sand flying. And the oasis watches. And Ama's arms ache. And she stops. And you're still dancing.
+* Step into the circle and dance slowly, making the drummers follow you. [slow_drums]
+    You step into the circle. And dance slowly. And make the drummers follow you. Not the other way. And they do. Slowing. To you. And the whole oasis leans in.
+* Sit down at a drum yourself and drum for Ama to dance instead. [drummed_ama]
+    You sit down at a drum yourself. And drum. Badly. And Ama looks at you. And laughs. And stands up. And dances. In the middle of the circle. For the first time in twenty years.
+-> oasis_end
+
+:: the_inn_roof
+{if to_inn_dunes}
+You climb the caravan inn's outside stair from the dune side, sand still falling out of your coins, and come out onto the roof.
+{elif to_inn_oasis}
+You climb the caravan inn's outside stair from the oasis side, still damp from the pool, and come out onto the roof.
+{/if}
+The roof of the caravan inn. Flat. Wide. Mud and straw. With a low wall. And carpets. And cushions. And lanterns on poles. And nobody on it. Nobody at all. Just an old man. On a cushion by the wall. In a white robe and a red cap. With a pot of tea. Eighty-two. Idris.
+And from up here, you can see everything. The dunes on one side, with the bonfire on the top. The oasis on the other, with its lanterns. And the town. And the stars. All the stars.
+And when people below see the guest of honour come out on the roof of the old inn, they stop. On both sides. The dunes. The oasis. And look up.
+idris: Two hundred years, my family kept this inn. When the caravans came, this roof was full every night. Now it's just me.
+? You've climbed up onto the flat lantern-lit roof of the old caravan inn between the dunes and the oasis, where only the old innkeeper sits with his tea, and the crowds on both sides have stopped to look up at you.
+* Stand on the roof's low wall and wave to the dunes and the oasis to come up. [waved_both]
+    You stand on the roof's low wall. And wave. To the dunes. And to the oasis. Both. Come up. And they come. From both sides. Up the stairs. Hundreds. Onto the roof.
+* Sit down on a cushion beside Idris and drink his tea with him while they watch. [drank_tea]
+    You sit down on a cushion beside Idris. And drink his tea with him. While they watch. From both sides. And he pours it from high up. And it doesn't spill. And he smiles.
+* Dance alone on the empty roof under the stars, coins ringing. [danced_roof]
+    You dance alone. On the empty roof. Under the stars. Coins ringing. And the crowds below, on both sides, hear it. And come closer. And look up. And Idris puts down his tea.
+-> inn_run

@@ -1,0 +1,49 @@
+== 3 | The Bottom of the Hill | hill-town-streets
+
+:: the_slide_bottom
+{if slid_back}
+You shoot off the bottom of the slide on your back, still screaming, and skid across the cobbles into a pile of people who were there before you, and they all cheer.
+{elif slid_front}
+You arrive at the bottom of the slide headfirst, like a seal, and slide to a stop at the feet of a steward, who looks down at you, and whistles, and helps you up.
+{elif slid_chain}
+The three of you come off the bottom of the slide in a knot and roll across the cobbles, and when you untangle yourselves, the two strangers each kiss you on a red cheek and run back up the hill to go again.
+{/if}
+At the bottom of the slide, a little square. Smaller. Below the town. With a fountain. And a heap of people who've slid down. Red. Gasping. Laughing. And on one side, the town hall. Old. Stone. With a long balcony over the square. And on the balcony, an old man. In a white suit. Untouched. Spotless. Watching. With a glass of wine.
+And everyone in the square knows who he is. The mayor. Who threw the first tomato sixty years ago.
+And on the other side of the little square, a lane. Going on down. Towards a sound. Water. The river.
+And the crowd in the little square sees the queen arrive. At the bottom of the slide. Red from head to foot. And looks at you. And then at the mayor. In his spotless white suit. And then back at you.
+And somebody hands you a tomato.
+? You've slid to the bottom of the hill into a little square where the old mayor stands spotless in a white suit on the town hall balcony, the crowd is looking from him to you, someone has put a tomato in your hand, and a lane goes on down towards the river.
+* Throw the tomato at the mayor's white suit. [threw_mayor] -> the_town_hall
+* Throw the tomato straight up in the air and catch it, and walk on down the lane to the river. [caught_tomato] -> the_river_lane
+* Hold the tomato up to the mayor like an offering and walk to the town hall steps. [offered_mayor] -> the_town_hall
+
+:: the_church_lane
+Round the side of the church, the noise drops. Just a little. A narrow lane. Between the church wall and the old houses. In the shade. With steps going down. Worn. Stone. And a few people. Escaping. Or sneaking round to ambush. With buckets of tomatoes.
+And they see the queen. In red. Coming down the lane. And stop. And grin. And lift their buckets.
+And at the bottom of the steps, the lane opens onto a little garden. Behind the town hall. With a fig tree. And a door into the town hall. Open. And a gardener sitting on a bench in it. Old. Peeling a fig.
+? You've slipped round the side of the church into a narrow shady lane of stone steps where a few people with buckets of tomatoes are waiting to ambush you, and at the bottom there's a little garden behind the town hall with an open door.
+* Walk down the steps through the ambush with your arms out and let them empty every bucket on you. [ambushed]
+    You walk down the steps. Through the ambush. With your arms out. And they empty every bucket on you. One after another. And you go down the steps red and redder and reddest. And they cheer.
+* Steal a bucket and ambush them back. [stole_bucket]
+    You steal a bucket. And ambush them back. And they scream. And run. And you chase them down the steps. Throwing. In red. Laughing.
+* Run down the steps so fast they all miss. [ran_steps]
+    You run down the steps. So fast they all miss. Tomatoes bursting on the walls round you. And at the bottom, you turn. And bow. And they throw the last ones. And you catch one.
+-> the_fig_garden
+
+:: the_fig_garden
+{if ambushed}
+You arrive at the bottom of the steps so red that a woman leaning out of a window above the lane crosses herself, and then laughs, and throws down a towel, which you don't use.
+{elif stole_bucket}
+You chase the ambushers all the way to the bottom of the steps, and they run off through the garden shrieking, and leave their buckets behind them.
+{/if}
+The little garden behind the town hall. Quiet. Green. A fig tree. Old. Huge. With its branches over a stone bench. And the gardener on the bench. Seventy-nine. Small. Brown. In a straw hat and old trousers. Peeling a fig. He looks at you. In red from head to foot. With a vine crown. And laughs. Very loudly.
+And then you see. Under the straw hat. He's the mayor. Teodoro. Without the white suit. Hiding in his own garden.
+teodoro: Sixty years ago. I dropped a box of tomatoes off a lorry. By accident. Into this town. And somebody threw one back. And that was the start of it.
+teodoro: I hide in the garden now. Every year. I'm seventy-nine. I'm too old to be red.
+And through the open door of the town hall behind him, a staircase. Up. To his balcony. Over the square.
+And down the garden, a gate. And a path to the river.
+? Hidden in the fig garden behind the town hall, the old gardener turns out to be the mayor himself, who started the battle by accident sixty years ago and now hides from it, and there's a staircase up to his balcony behind him and a gate down to the river.
+* Ask him to come up to his balcony with you. [asked_balcony] -> the_town_hall
+* Throw one gentle tomato at his straw hat, for old times' sake. [gentle_tomato] -> the_town_hall
+* Thank him, kiss his cheek, and go out through the gate to the river. [to_gate] -> the_river_lane
