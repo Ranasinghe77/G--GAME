@@ -1,0 +1,59 @@
+:: hook
+You're laying the table. One plate, one glass, one fork. You've got a towel round you, you've just had a bath.
+The fork turns.
+It's only a little. It's lying on the wood and is pointing at the door now.
+You put it straight. It turns again.
+There's a knock. "Sorry," says somebody through the wood. "I'm the new one from the third floor. This is going to sound silly. My *spoon* keeps pointing at your flat."
+You look down at yourself. The towel's got a small metal hook, for hanging it up. It's begun to tremble. It wants to go to the door, and it's taking the towel along.
+? You're holding on to it with one hand. It's surprisingly strong.
+* Let go of it. Open the door. [exposure+8, thrill+3]
+    The towel sticks to a spoon with a *clink*. You look at each other over it. "Ah," says the third floor.
+* "What have you got to eat?" [reputation+8]
+    "Soup," says the voice. "Too much. It's always too much."
+* Turn the fork round, and wait to see what the spoon does. [leverage+8]
+    There's a shriek from the landing. Something heavy has walked down the stairs by itself.
+
+:: echo_carmen {if end=stew or end=eight or end=turn or end=feast}
+~ carmen
+< I sat down today. For the whole of lunch. I didn't get up once
+* > What was it like? [reputation+8]
+    < There's a draught from the left. In twenty years nobody ever told me
+* > Did somebody clear away? [leverage+6]
+    < No. It's still standing there. I'm looking at it. It isn't doing ANYTHING
+* > Come out on the balcony [thrill+8]
+    < I'm there already
+    < You've got my earrings on
+
+:: echo_lorenzo {if end=only or end=eight or end=turn or end=water}
+~ lorenzo
+< Darling. I've been thinking. I've never met anybody like you
+* > Which number am I in your phone? [leverage+8]
+    < That's not fair
+    < Eleven. But I've put a little heart
+* > Say something true, Lorenzo. Just a small thing [reputation+8]
+    < I don't like olives
+    < I've never told anybody that. I'm sweating
+* > Are the teeth real? [thrill+7]
+    < The bottom ones
+
+:: echo_mikiel {if end=hallmark or end=water or end=feast or end=ninth}
+~ mikiel
+< Somebody's brought in a ring today. It's stuck. She's had it on since 1971. She said: take your time
+* > And? [thrill+7]
+    < I took my time
+    < She told me everything. By then it had come off by itself
+* > What did you do with it? [leverage+6]
+    < She wanted it made one size bigger
+* > Is there any tomato left? [reputation+8]
+    < There's half. I've cut it so that you get the bigger half
+
+:: echo_rita {if end=ninth or end=stew or end=only or end=hallmark}
+~ rita
+< This is Rita. I've got one of these telephones now. Where does one look when one's talking
+* > At the person [reputation+8]
+    < There's nobody there. There's just my thumb
+* > How was the bus? [thrill+6]
+    < I sat by the window. A young man got up for me
+    < I looked at his ankles. Nothing. A nice young man
+* > What do you do with all those prawns? [leverage+6]
+    < It keeps your hands busy. Otherwise you say something
