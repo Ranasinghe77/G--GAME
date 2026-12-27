@@ -1,0 +1,59 @@
+:: hook
+You get into the lift in your building. You've got your shopping. You press the third floor.
+"Good evening," says the lift.
+It's never done that before. It's forty years old. It's got a mirror, a smell and a sign from the inspection authority.
+You look into the mirror. You've got a bag in each hand and flour on your nose.
+"You didn't say good evening yesterday, either," says the lift. It isn't angry. It breathes in. "I've been carrying you for four years. I only wondered if you'd got something against me."
+It's stopped. You're hanging somewhere between the first floor and the second. The light's flickering.
+? The door's got a narrow pane of glass in it. There's somebody standing on the stairs with a bin bag, staring in.
+* "Good evening." [reputation+7]
+    It gives a jerk. "Good evening!" says the lift. You go up to the fifth, right past your floor, from sheer joy.
+* "What would you like?" [thrill+7]
+    "A star," says the lift. "Or if you haven't got one on you: somebody who breathes on the mirror and draws a face."
+* Take the stairs from now on. [leverage+6]
+    You hear it following you, floor by floor, on the other side of the wall. "*Mind the step,*" it says.
+
+:: echo_mei {if end=desk or end=ground or end=third or end=thirteen}
+~ mei
+< Your call is important to us. You are number one in the queue
+* > Mei, it's three in the morning [thrill+6]
+    < I know. I'm on until six. Say something, please. The line's so quiet
+* > How's your cold? [reputation+8]
+    < Better
+    < You ask that every time. I've started looking forward to it. It's very annoying
+* > How many stars did I get this week? [leverage+7]
+    < I'm not allowed to tell you that. Three and three quarters
+
+:: echo_kit {if end=rope or end=third or end=stairs or end=ground}
+~ kit
+< Evening. Don't look down
+< Your curtains are open. Third window from the left. I'm not looking
+* > Then how do you know? [thrill+7]
+    < It's on the bucket. It's a very shiny bucket
+* > Come in, it's going to rain [exposure+7]
+    < Does yours open?
+    < From the INSIDE? Blimey
+* > Is there a streak? [reputation+6]
+    < One. Shaped like a nose. I've left it
+
+:: echo_julian {if end=penthouse or end=desk or end=hum}
+~ julian
+< Darling, purely as a matter of form. You haven't kept a copy of anything, have you?
+* > One always keeps a copy, darling [leverage+9]
+    < Ha ha. How amusing. Where
+* > What do you like about me, Julian? One thing [reputation+7]
+    < I've had time to think about it. Your handwriting. It's so easy to
+    < I'll ring you
+* > What are you wearing? [thrill+7]
+    < An apron. She says I may have the shoes back when I can do the corners
+
+:: echo_bao {if end=hum or end=penthouse or end=stairs or end=ground}
+~ bao
+< This is Auntie Bao. My niece is typing. How are your knees
+* > Blue [reputation+7]
+    < You're kneeling wrong. Fold up a towel. Everybody who's proud kneels wrong
+* > I can do the third line now! [thrill+7]
+    < Sing it
+    < Louder. My niece says that you can't hear singing on this thing. I can
+* > Why are you so kind to me? [exposure+6]
+    < I'm not. I want to know if the edges are clean

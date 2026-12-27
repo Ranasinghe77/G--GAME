@@ -1,0 +1,196 @@
+== 3 | Twenty past eleven: floor sixty | a corridor, a door with a new lock, a woman with a bucket | bao calm, mei cold
+
+:: g1_sixty
+!show bao calm
+!sound door
+The doors open.
+It's been painted. It doesn't smell of anything any more. There's a corridor, and at the end of it there's a steel door, it's new, and in front of that there's a small woman with a bucket. She's humming.
+{if way=rope}
+{toldcurtain or letkitsee ? Kit's standing behind you. He hasn't said anything since the curtain. | Kit's standing right behind you. You can hear him chewing.}
+{/if}
+{if way=voice}
+{playedit ? The whole city's heard it already. There's a silence outside that's pressing against the glass. | The voice isn't saying anything. You can hear that it's listening.}
+{/if}
+{if way=counsel}
+{trappedjulian or refusedlie ? There's nobody left who could tell you what to say. | You've still got his sentence in your mouth. It tastes of cream.}
+{/if}
+"The cleaner on 60 hums," says Auntie Bao without turning round. "One star." She wrings out her cloth. "I've got it at home, in a frame. My sister thinks that it's a *medal*."
+!clue stars
+You step out. It's cold on the tiles. You've got hardly anything on, or nothing; a jacket perhaps, or a bit of ink. There's a camera over the door. There's always been a camera over the door. Thirty-six million.
+!heart
+You remember her. That's what's so bad. You remember a hand, small and wet, flat against the pane in that door. You'd thought: *that's going to leave marks.*
+"I was in there with eight others," says Auntie Bao. "I've got a bad knee. I thought, somebody'll come. We'd *knocked* so nicely."
+"I know," you say.
+"Then they gave me a paper. A young man with a pretty tie. He said, it'd be best for everybody. I can't read that kind of thing. I thought it was for the *insurance*." She's turned round. She's got a round, wrinkled face and very clear eyes. She's looking you over, from the bare feet up. "You're cold," she says.
+"This is the last stop, miss," says the voice from the lift. It isn't friendly any more. It isn't reading from a card. "She lost her flat. She's been sleeping at my place, on the sofa. My name's *Mei Zhou*. I sat at your desk for nine years. I'd rung you up, and you said that I'd got a tone. And now I'd like to hear one from you."
+!clue breath
+So it's a woman. There's a woman sitting in a booth on the ground floor. You see her before you all at once: grey jacket, size two, very straight. She used to say good morning. You'd used to lift one finger.
+? "You may begin," says Mei Zhou. Auntie Bao's put down her bucket, politely, as one does when somebody wants to say something.
+* On your knees, on the wet tiles. "I locked it. It was me. You knocked, and I heard it." [reputation+17, exposure+12, saidsixty] -> g2_vote
+    It's out. It isn't loud. It goes to the end of the corridor and comes back again.
+    "I'd turned the music up," you say. You're kneeling in soapy water, bare, with your hands on your thighs, and can't look at her, and do it all the same. "I'd seen your hand. I thought about the *pane*." You're shaking so much that there are little waves in the puddle. "And then I said that it was you. I'd cried while I was saying it. I'd practised that."
+    Nobody makes a sound. Not in the corridor, not along the river.
+    Auntie Bao's looking down at you. She's thinking about it for a long time. "You're kneeling in the *dirty* water," she says at last. "The clean's over there."
+* Take the cloth from her hand. Go to the door. Wash the pane. There's nothing on it any more. Wash it anyway. [reputation+13, thrill+8, washedpane] -> g2_vote
+    You've never washed anything. You wring it out much too weakly, it's running down your arms, down your bare front, it's dripping off your knees.
+    You rub. It's a new pane. There's nothing there. You rub until your shoulder hurts, in that place, where the hand was. You can see yourself in the glass, naked and blurred, with your mouth all crooked. And behind that there's the stairwell, there's a chair, somebody could have been sitting there.
+    "In circles," says Auntie Bao next to you. "You've got to go in *circles*, or you'll only push it about."
+    She puts her small wet hand on yours. She shows you. You go on, in circles, both of you, and she begins to hum. You know that tune. You'd given it one star.
+* "Lock me in. Behind that door. The way you were. And don't open it because I ask you to." [thrill+13, exposure+10, lockedin] -> g2_vote
+    "What for?" asks Auntie Bao, astonished.
+    "I want to know."
+    She doesn't like it. She does it, though. The key turns. There's a stairwell, there's a neon tube, it's concrete, it's icy. You're standing there naked, with your palm on the pane.
+    You'd thought that you'd be able to bear it for ten minutes, you'd chosen to, after all. After two you're knocking. After four you've forgotten that you've chosen it. You can see her out there, she's standing next to her bucket and looks at you, thirty-six million people are looking at you. You're hammering. You see your own mouth: *please*. You're so ashamed of how quickly it goes.
+    It's six minutes. Then it clicks. Auntie Bao's got tears in her eyes. "I can't do that," she says. "How did you do that?"
+* Refuse to do it for the cameras. Bucket over the lens. "Mei, switch it OFF. Please." [leverage+10, reputation+11] -> g2_vote
+    The river howls. Then it goes black, the entire river, and there's only the wind.
+    "That wasn't in the programme," says Mei Zhou from the ceiling.
+    You sit down on the floor next to Auntie Bao. It takes quite a long time. Nobody's ever found out what you said to her. The only ones who know are two women and a loudspeaker.
+    When the light comes back on, you've got a grey cardigan round your shoulders with a hole in the elbow. You've got a face like something that's been left out in the rain. Auntie Bao's peeling a tangerine. She gives you half. She counts the segments, so that it's fair.
+
+:: g2_vote
+!show mei worried
+!sound lift
+It's a quarter to twelve. You're back in the lift. The doors are still open.
+{saidsixty ? *It was me,* it's still running along the bank opposite, in letters forty metres high. | {washedpane ? You're smelling of floor soap. Your fingertips are all wrinkled. | {lockedin ? Your knuckles are bleeding a bit. You've left a hand on that pane. | They don't know what you've said. They're furious. They'd *paid* for that.}}}
+"The public's voting," says Mei Zhou. Her voice isn't steady.
+You can see it, on the other side of the river. The red arrow's growing. It's growing and growing. *UP, 60 per cent. UP, 75.* They're not laughing. They're not even shouting. You'd thought that if one said it, it'd get better.
+"They'd like you to go back up," says Mei. "Right to the top. They'd like to see you up there till midnight, in the light, with nothing on. And then they want me to play it, so that you've got to listen to it together with everybody." She breathes in. "I'd thought that I'd *enjoy* that."
+!heart
+"Would you?" asks Auntie Bao. She's standing in the corridor with her tangerine peel.
+"I've been looking forward to it for two years," says Mei Zhou.
+You're standing in the middle of the glass, with nothing in your hands. Thirty-eight million people have got their thumbs on red. That's more people than have ever been angry with anybody at the same time.
+? The lift's trembling. It'd like to go up. It's only waiting for one more word.
+* "They're right. Up. Take me up. And turn on all the lamps." Give Auntie Bao back whatever you've still got on. [exposure+18, thrill+14, wentup] -> g3_midnight
+    There's nothing left. There isn't even a drawer any more.
+    It shoots upwards. The city's falling away from under your bare feet. Somebody's turned on every searchlight on the river, there are eighteen of them, they've got you, you're going up the façade like a spark, and you're standing in it, naked, without a shadow, with your hands open.
+    Ninety. Ninety-five. A hundred. It stops with a gentle sigh.
+    Behind you there's your party, right behind the window. They've stopped dancing. They're all pressing up against the glass, in their silk, with their glasses, and look at you as at something in an aquarium. You know every one of them. Not one of them knocks.
+* "Mei. How's your cold?" Ask it. And wait till she answers. [reputation+14, leverage+6] -> g3_midnight
+    There's a silence of an entirely new kind.
+    "I'm sorry?" says Mei Zhou.
+    "You've been sniffing since ten o'clock. It's draughty down there, isn't it? In the booth. There's a memo from me. *No heaters.*" You're hugging yourself with your bare arms. Your face's glowing, that isn't for the river, it's quite private. "Are you warm enough?"
+    It takes a long time. "No," says Mei Zhou. It's got no tone at all. It's quite small.
+    Auntie Bao's taken off her cardigan. She's put it into the lift, onto the floor, folded. "Give her that," says Auntie Bao, "when you get *down*."
+* "What about the grey one? The third button. What does it DO? Has anybody ever asked?" [leverage+13, thrill+9] -> g3_midnight
+    "It's nothing," says Mei. "The system wanted three. I hadn't known what to call it."
+    "Then let them press it!"
+    "It doesn't lead to *anything*, miss."
+    You turn to the glass, you put both palms against it, you're standing there like a starfish, bare and scarlet, three hundred metres tall. "THE GREY ONE!" you shout. "I DON'T KNOW WHAT IT DOES, EITHER! TRY IT!"
+    It's quiet along the river. They look at their phones. It's human nature, one can't leave a button alone. Somewhere, there's a first one. *GREY, 1.* And the lift gives a tiny *ping* that it's never made before.
+* Refuse to go up. Get out. "I'll take the STAIRS. Barefoot. And I'll stop at every floor." [reputation+13, exposure+9, tookstairs] -> g3_midnight
+    There are one thousand and eighty steps from here. It's the stairwell behind the new door. Auntie Bao lends you her key.
+    You run. You haven't got anything on, it's draughty as hell; on each floor there's a door, you pull it open, there are people standing there who've been waiting with a one-star review in their hand, you gasp "I'm sorry", and what for, and run on. By the fortieth you've got a stitch. By the thirtieth they've understood it, and hold the doors open.
+    "*BISCUITS!*" somebody shouts after you on twenty-six. "YOU SAID THAT MY BISCUITS WERE *SAD*!"
+    "THEY WERE LOVELY!" you scream, and hit your shin.
+
+== 4 | Five to twelve: the countdown | the whole river, one tower, three buttons | julian smile, mei worried
+
+:: g3_midnight
+!show julian smile
+!sound engine
+And then all the lights go out. The lift's stuck.
+{wentup ? You're hanging at a hundred. | {tookstairs ? You're standing on the landing of the twelfth floor, soaked with sweat. The glass lift's come down next to you, on the outside. It's dark. | You're hanging somewhere in the forties.}}
+You're trembling. Everybody along the river's staring up at a black tower. "That isn't me," says Mei Zhou. Her voice is coming from very far away. "Somebody's locked me *out*."
+There's a hum. A screen's coming on. It's the only one along the whole river. It's Julian, and he's sitting in the control room, in your chair, with his feet up on the desk.
+"Good evening, Shanghai," says Julian Shore. "What a night! What a woman! She's confessed. I'm devastated, of course." He puts a hand on his buttonhole. "As her lawyer I've got to protect the company from her."
+~ julian
+< You've been marvellous, darling. I'd bet on floor 74, but you've held out right down to 60. I did tell Miss Zhou that you'd be *good* value
+~ julian
+< Who did you think had given her the recording? She only wanted an apology. I wanted the tower. We got on so well
+!heart
+You read it. You read it twice. There's ice running down your bare spine, over your bare shoulders. You're ashamed to your knees of having trusted him. He's the one who sold your secret. The blackmail was *his*.
+~ julian
+< And don't trust that voice, darling. She'd have sent the proof out anyway. I'd have seen to that
+"That's a lie," says Mei Zhou's voice. "He'd said that he was from the union. He'd told me that you'd pay for it with an apology. I'd never wanted any money."
+"There's a clause," says Julian to the camera. "If the owner's shown to be *unfit*. By midnight. I've got thirty-nine million witnesses. She only needs to do one more thing, and then it's all over, and nobody has to hear that dreadful recording again." He's holding up a sheet of paper to the lens. "Sign, {name}. On the glass. With your finger. I'll have you brought down, you'll get a coat, and somebody'll tell you what to say, for the rest of your life."
+~ julian
+< It's a fair price, darling. Your name on the contract, my silence for ever. I know everything about you, I've got proof of everything, and I'm the only person who'll ever look at you kindly again
+It's four minutes to twelve. It's got very cold. Everybody's staring at your bare shoulders. You've got no coat, you've got no phone battery. You've got a finger.
+? The glass's fogged up from your breath. It'd be quite easy to write on it.
+* Write on it. In big letters, back to front, for everybody: IT WAS ME. AND HE KNEW IT. [leverage+17, reputation+9, wroteboth] -> g4_floor
+    You need your whole arm for it. You're standing on tiptoe, naked, breathing on the pane and writing, breathing and writing; and one single searchlight finds you, somebody's turned it by hand.
+    It's as big as a house. They read it, along the river, and one can hear how it's going from mouth to mouth like a fuse. *And he knew it.* It gets to the control room. You can see it on his screen: how the smile stays there, and everything else on his face goes away.
+    "That isn't a *signature*," says Julian.
+    "Yes," you say. You're writing your name underneath. "It is."
+* "Mei! You don't need the system! You've got a VOICE! They've been listening to you all evening!" [reputation+13, thrill+10, calledmei] -> g4_floor
+    It's quiet. Then there's a door slamming, down there, very small. There's somebody running out on to the square, in a grey jacket, with a loudhailer.
+    "GOOD EVENING," says Mei Zhou, for real this time, without a ceiling, and it carries across the water. It's got a *tone*. It gives you gooseflesh all the way down. "THIS IS THE LIFT SPEAKING. MR SHORE HAS JUST TOLD YOU A LIE. PLEASE HOLD THE LINE."
+    They're holding the line. Four hundred thousand people on an embankment, they've turned round to a small woman with a cold, and she's telling them. She doesn't leave anything out. She doesn't leave you out, either. You're standing up there and listen, right to the end of every sentence.
+* Laugh. Right into his camera, with nothing on, until your stomach hurts. "UNFIT? Julian. Look at me. What else have you got?" [thrill+16, exposure+13, laughedathim] -> g4_floor
+    It's just come out of you. It isn't a pretty laugh. It hasn't got anything to do with the one on the recording.
+    "I'm *naked*," you gasp. "I'm standing in a glass box. I've been wearing whipped cream or ink or a window cleaner's foam all evening. They've seen my behind on the Bank of China. What do you want to threaten me with? A bad *photograph*?"
+    There's somebody along the river who's started laughing, too. It's catching. It's not at you, that's odd, you'd know that sound by now. It's rolling over the water, half a million, forty million; and Julian's sitting there on his screen in his good suit, with his little sheet of paper, and he's the only one who's *dressed*, and nobody's ever looked so undressed as he does.
+* Refuse to write anything. Wipe the pane clear with your bare arm, so that they can see you. And wait for midnight. [reputation+12, thrill+8] -> g4_floor
+    "You've got three minutes," says Julian.
+    You wipe. You take your time. Then you put both hands flat against the glass, and look at them. You look at the river, from left to right, as well as one can with wet eyes.
+    You're waiting. You're shivering. You haven't got anything to say that you haven't said.
+    "Two minutes," says Julian. He's got a shiny forehead. "They *hate* you. Can't you see that?"
+    "Yes," you say. And then there's a small light coming on, down there, a phone. It's grey. Then there's one next to it. They're not doing anything. They're only lighting you, so that you're not standing there in the dark.
+
+:: g4_floor
+!show mei calm, julian cold
+!sound crowd
+{wroteboth ? *AND HE KNEW IT.* It's running down the pane, it's getting longer and longer legs. | {calledmei ? There are half a million people standing round a small woman with a loudhailer. | {laughedathim ? They're still laughing. Somebody's just got hiccups on Channel Six. | There are more and more of those small grey lights down there.}}}
+"TEN!" shouts the river.
+And there's something on the bank opposite. The red arrow's still there. The blue one's there. And in between something's growing that nobody's ever seen before. It's grey, and it's quite round. *GREY, 4 per cent. GREY, 19.*
+"NINE!"
+"What's that?" shouts Julian. He's hammering on the keyboard. "What does that DO?"
+"EIGHT!"
+"I don't know," says Mei Zhou down there into her loudhailer, or up there out of the ceiling. She's laughing or crying. "I'd never thought that anyone would *press* it."
+"SEVEN! SIX!"
+!heart
+{if way=rope}
+Kit's got a crowbar. He's got it from his belt, he's jammed it into the doors, his neck's all veins. "I'm not looking!" he's shouting.
+{/if}
+{if way=voice}
+Mr Ferreira's standing at the control room door. One can see it on the screen, behind Julian's shoulder. He's got a very large key. He's looking at his watch.
+{/if}
+{if way=counsel}
+Miss Okafor's standing behind Julian, one can see it on the screen. She's holding his sheet of paper. She's got it between her teeth. She's *biting*.
+{/if}
+"FIVE! FOUR!"
+It gives a jerk. It's moving. You don't know in which direction. The whole sky's holding its breath, thousands of rockets are standing on their barges with burning fuses; and everybody's staring at you, half a million of them, and you're standing in the middle of your lift, barefoot, bare, blushing, with trembling knees, and notice that you're counting along.
+"THREE!"
+? You've got three seconds and a hundred buttons. This time *you're* the one who presses.
+* G. Right down to the very bottom. To all of them. [reputation+13, exposure+8] -> z_ground
+    "TWO!" It drops like a stone.
+* The intercom. "Mei? Move over. I'd like to answer that telephone." [leverage+11, reputation+7] -> z_desk
+    "ONE!" There's a second chair in that booth. There's always been one.
+* None of them. There's somebody whom you've still got to see. Not down there, with everybody. [thrill+9] -> g5_who
+    It stops by itself. It knows where.
+* Refuse to choose. Take your hands off the panel, step back, and let it go where it likes. [thrill+10, leverage+5] -> g6_where
+    "ONE!" The sky explodes.
+
+:: g5_who
+!show bao soft, mei soft
+!sound splash
+Everything's gold. Everything's crackling. It's raining light on both sides of the river, and nobody's looking at you for the first time in two hours. You'd nearly forgotten what that's like.
+The doors open.
+!heart
+? You're standing in the dark in your bare feet. They've got something ready for you.
+* {if way=rope} There's a rope hanging there, a new one, and somebody's holding out a harness. [thrill+13, exposure+6] -> z_rope
+    "It's only one size," says Kit.
+* {if way!=rope} There's a flight of stairs behind a steel door. Someone's put a pair of flat shoes there. [leverage+8] -> z_stairs
+    They're size thirty-eight. They're cleaner's shoes. They fit.
+* There's a bucket, and next to it there's a second one. "You can start with the corridor," says Auntie Bao. [reputation+13] -> z_hum
+    She's got a spare apron.
+* Refuse to get out. Press 100. You've still got a party up there. It's still your tower. [leverage+6] -> z_penthouse
+    Nobody's stopping you. That's what's strange about it.
+
+:: g6_where
+!sound thunder
+It's going down. It's going quite slowly. The rockets are bursting all round you, green, red, silver, they're reflected in the glass, and you're standing in it like something in a kaleidoscope, with coloured light on your bare skin.
+On the bank opposite there's only one colour left. *GREY,* it says. It's a hundred per cent. You don't understand it. You don't understand what it's doing to your chest, either.
+Sixteen. Fifteen. Fourteen.
+!heart
+It's slowing down. It always does that, between fourteen and twelve, you've had it looked at eleven times. There's no floor there. You'd had it taken out of the plans. *Unlucky*, you'd written.
+!clue gap
+The lift stops. Next to the 14 there's a place on the panel where the steel's a bit lighter. It's round. It's glowing from within.
+? There's a scratching, on the other side of the doors.
+* Put your finger on it. [thrill+13] -> z_thirteen
+    It's warm.
+* Hold on to the rail. On, further down, wherever the grey one leads. [reputation+10, exposure+7] -> z_third
+    "Going *on*," says Mei Zhou softly.
+* Refuse. You've had enough of lifts. Force the doors open, squeeze through the gap, and look for the stairs. [leverage+9] -> z_stairs
+    It's concrete, it's dark, there's a green sign with a little man on it. He's running.
