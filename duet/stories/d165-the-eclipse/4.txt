@@ -1,0 +1,102 @@
+== 4 | Noon | mountain-summit
+
+:: the_balloon_rise
+The balloon. Gold. Huge. Roaring. With a burner. And a pilot in the basket. Forty-seven. Weathered. In a leather jacket and sunglasses. Renata.
+renata: Twenty years I've flown. Once I saw one of these from above the clouds. Alone. Today I want somebody with me.
+And you climb into the basket. In gold. And she pulls the burner. Roar. And the tethers go. And you rise. Fast. Up. Over the meadow. Over twenty thousand people. Who look up. And see the gold balloon. With the gold queen in the basket. Going up.
+And up. Over the ridge. Over the summit. Higher. Until the mountain is small. And the whole range is spread out. Peaks. Valleys. Lakes. And you can see the edge of the world curving.
+And Renata points. West. And there, very far, on the horizon, the sky is going dark. A shadow. Coming.
+? You're rising fast in the gold balloon's basket over the meadow, the ridge and the summit until the whole mountain range is small below you, and the pilot is pointing west where, very far on the horizon, the sky is going dark as the moon's shadow comes.
+* Stand up on the edge of the basket holding the ropes, facing the shadow. [edge_basket]
+    You stand up. On the edge of the basket. Holding the ropes. Facing the shadow. In gold. And Renata holds your boot. And laughs. And the mountains below look up at a gold figure standing on the rim of a gold balloon.
+* Wave down at the twenty thousand on the mountain before they're too small to see. [waved_down]
+    You wave down. At the twenty thousand on the mountain. Before they're too small to see. And they wave back. A whole mountain. Waving.
+* Ask Renata to take you higher, above everything. [went_higher]
+    You ask Renata to take you higher. Above everything. And she pulls the burner. Long. And you rise. And rise. Until there's nothing above you but the sky. Going dark.
+-> the_balloon_basket
+
+:: the_summit
+{if arms_point}
+The slopes are still cheering the gold figure on the point when you come up over the last rise onto the summit, and the noise follows you up.
+{elif sat_point}
+You come back along the ledge with the rope in your hands and the valley still waving, and the people on the path cheer you up the last rise.
+{elif turned_point}
+Every slope you faced from the point is still cheering when you climb onto the summit, one after another, like a wave going round the mountain.
+{elif stayed_path}
+You come up the safe path to the summit with the crowd from the camp right behind you, and they spill out round the stone.
+{elif crescents_on}
+You come up onto the summit still covered in tiny crescent suns from the trees, and they slide off you one by one as you step into the open.
+{elif ran_up}
+You arrive at the summit running, out of breath, in the strange silver light, and the crowd parts for you all the way to the stone.
+{elif palm_crescents}
+You open your hand at the top of the path, and the crescents are gone, and the summit is right there in front of you.
+{elif waded_lake}
+You arrive at the summit with your boots still wet from the lake and leave gold-edged footprints across the rock.
+{elif asked_oskar}
+Oskar comes up onto the summit beside you, breathing hard, and stands at the edge of the crowd, and looks up.
+{/if}
+The summit. A flat top. Bare rock. And the stone. In the middle. Flat. Like a table. Waist high. And round it, people. Thousands. Packed. On the summit. And on every slope below. Twenty thousand. All looking up. Through their glasses. And then at you.
+And Wilhelmina, at the stone, waving you up.
+wilhelmina: Now. Get up. It's coming.
+And you climb onto the stone. In gold. And stand. And the light is going. Fast. Silver. Then grey. Then a deep strange blue. And the temperature drops. And the wind stops. And twenty thousand people go quiet.
+And the sun is a thread. A thin gold thread. And then a single bright bead. Like a diamond ring.
+And the balloon is coming down. Out of the darkening sky. Gold. Towards the summit. And Renata in the basket. Waving.
+And Oskar, by the stone, looking up. And then at you.
+? You're standing in gold on the flat summit stone with twenty thousand people silent around you as the light turns deep strange blue and the sun shrinks to a single diamond bead, the gold balloon is coming down out of the darkening sky towards you, and the old astronomer by the stone is looking at you.
+* Stay on the stone and stand in the dark as the sun goes out. [stayed_stone] -> totality_end
+* Take Oskar's hand and stand with him for his last eclipse. [with_oskar] -> observatory_end
+* Climb into the balloon basket as it touches the summit and go up into the dark. [late_balloon] -> the_balloon_basket
+
+:: the_balloon_basket
+{if edge_basket}
+You climb down off the rim when the air gets cold, and Renata wraps a blanket round your shoulders and says that's enough excitement for one morning, and then laughs, because it isn't.
+{elif waved_down}
+The mountain has gone too small to see anyone waving now, just a grey shape in the strange light with a speck of white stone at the top.
+{elif went_higher}
+You're so high now that the air is thin and the burner sounds far away, and Renata says nobody has ever flown this balloon this high.
+{elif late_balloon}
+The basket bumps onto the summit beside the stone and you step into it from the top of the stone, and Renata pulls the burner, and you lift off the mountain with twenty thousand people gasping below.
+{/if}
+The basket. High. Higher. The burner roaring. And then off. Silent. And you float. In the sky. Over the mountains. And the light is going. Deep blue. Then violet. And the stars come out. At noon. One. Then ten. Then hundreds.
+And the shadow. Coming. From the west. You can see it. Racing. Across the mountains. A wall of dark. Faster than anything. Eating the valleys. The lakes. The peaks.
+And Renata says, very quietly: Hold on to something.
+? You're floating silently in the balloon basket high over the mountains as noon turns violet and the stars come out, and you can see the moon's shadow racing across the peaks towards you from the west like a wall of dark.
+* Stand at the rim of the basket with your arms open to the shadow. [arms_shadow] -> shadow_end
+* Hold Renata's hand and watch it come. [held_renata] -> shadow_end
+* Lie back on the basket floor and look straight up at the sun. [lay_basket] -> shadow_end
+
+:: totality_end
+You stand on the summit stone in gold as the sun goes out and twenty thousand people on the mountain cheer the dark.
+The diamond bead goes out. And the sun is gone. And in its place, a black hole in the sky. Perfectly round. With a crown of white light round it. Streaming. Silver. Huge. And the sky is deep blue. With stars. And on every horizon, all the way round, a ring of orange. Like sunset. Everywhere at once.
+And twenty thousand people take off their glasses. And look. And scream. A sound like nothing. Rising off the mountain. And then they look at the stone. And there you are. In gold. Standing. With the black sun above you and its white crown. The only gold thing left in the world.
+And you raise your arms. And the crown of the sun is behind your hands. And the mountain roars.
+Three minutes. In the dark. In gold. On the top of the world.
+And then a single bright bead on the other side. The diamond ring again. And the light comes back. In a rush. And the birds start singing. All at once. Confused. And twenty thousand people cry. And hug. And cheer. And Wilhelmina, at the foot of the stone, is crying hardest of all. Ten years. Clouds every time. And not today.
+And in every photograph from that mountain, there's the black sun and its crown, and under it, small, on a stone, a woman in gold with her arms up.
+!end the_totality
+
+:: shadow_end
+You float in the balloon high over the mountains as the moon's shadow races across the world beneath you.
+And it reaches you. The shadow. And everything goes dark. In an instant. And you're floating. In the dark. In the sky. Over the dark mountains. In gold. With the black sun above you. And its crown of silver light. And the stars all round. And the whole horizon glowing orange in a ring.
+And below, a tiny light. The summit. Twenty thousand phones. Glowing. Pointing up. And a faint sound. Rising. Cheering. From the mountain far below.
+{if held_renata}
+And Renata is holding your hand very tight, and she whispers: Twenty years. And this time I'm not alone.
+{elif lay_basket}
+And you're lying on the floor of the basket looking straight up at the black sun, and the edge of the basket frames it like a window.
+{elif arms_shadow}
+And you're standing at the rim with your arms open, and the dark wraps round you like a cloak.
+{/if}
+And nobody can see you. You're just a dark balloon in a dark sky. With a gold figure in it. Watching the end of the world from above.
+And then the light. A single bead. On the far edge. And the shadow races on. East. Away. Across the mountains. And you watch it go. And the day comes back behind it. Gold. Like you.
+And Renata pulls the burner. And the balloon roars. And you float on. Over the peaks. With nowhere to be. And the whole sky to be in.
+!end above_the_shadow
+
+:: observatory_end
+The old astronomer gives you the key to his observatory and the next eclipse.
+You climb down from the stone. And take Oskar's hand. And stand with him. At the edge of the summit. And the sun goes out. And he looks up. Through his thick glasses. At the black sun. And its crown. And you watch him watch it. And he doesn't say anything. For three minutes.
+And when the light comes back, he takes his glasses off. And wipes his eyes. And takes a key out of his pocket. Brass. Old. Heavy.
+oskar: The observatory. Fifty years. I'm seventy-nine. My eyes can't do the telescope any more. That was my last one. And I didn't watch it alone.
+oskar: The next one over these mountains is in eleven years. Somebody should be there with the telescope. And the door open.
+And he puts the key in your hand.
+And eleven years later, on the morning of the next eclipse over the mountains, the white observatory above the lake has its door open for the first time. And people queue down the path to look through the brass telescope. And a woman in gold stands by it. And tells each of them to look at the little black bite on the edge of the sun.
+!end the_observatory
