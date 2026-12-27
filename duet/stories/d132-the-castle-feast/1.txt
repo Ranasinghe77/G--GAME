@@ -1,0 +1,33 @@
+== 1 | Sunset | castle-gatehouse
+
+:: the_gatehouse
+The castle sits on its hill like a crown. Grey stone. Old. Huge. With towers and battlements and flags flying from every one, and the midsummer sun going down behind it, gold and red. And a road winding up to it. Full of people. In costumes. In their best clothes. With lanterns. Five hundred of them. The whole county, come to the feast.
+And you're in the gatehouse. A cold stone room in the thickness of the wall, with arrow slits and an iron gate and a portcullis hanging over the arch.
+In a bodysuit. Red velvet. Deep. Rich. Long sleeves. High neck. Close. With a gold belt low on the hips. And red slippers. And a circlet of gold on your head that Rowena has just put there.
+Rowena, thirty-nine, in a long green gown with her hair in plaits, steps back to look at you.
+rowena: The old records say the queen of the feast danced on the high table, rode in the tilting yard, and swam the moat at midnight. Every year. For three hundred years. Then they got respectable.
+rowena: Tonight, we're not respectable.
+rowena: The chapel's open all night. Quiet. If you want it.
+And in the gatehouse, an old man in a tweed jacket and a guide's badge is sitting on a stool by the portcullis winch, with a big iron key on his belt.
+? You're in the castle gatehouse in a red velvet bodysuit and a gold circlet as five hundred people in costume come up the road to the feast, and an old guide with an iron key on his belt is sitting by the portcullis.
+* Ask the old guide what the iron key on his belt opens. [asked_key]
+    You ask the old guide what the key opens. And he looks up. Eighty-one. White hair. Bright eyes. And touches the key.
+    cuthbert: Cuthbert. Fifty years I've been the guide here. And this opens the tower room. The only room in the castle nobody's been in for a hundred years. They won't let me open it.
+    cuthbert: You're the queen of the feast. They'd let you.
+    And he unhooks it from his belt. And puts it in your hand. Heavy. Cold. Old.
+* Look out through an arrow slit at the crowd coming up the hill. [arrow_slit]
+    You look out through an arrow slit. At the crowd coming up the hill. Five hundred people. With lanterns. In the sunset. And one of them, at the front, a woman in a paper crown, sees your face at the slit, and points, and waves. And you wave back through the slit.
+* Ask Rowena what the old records say about the queen. [asked_records]
+    rowena: That she was chosen from the guests. Never from the family. That she arrived by the gate or the walls, never the same as last year. That she danced on the table till the candles shook. And that one year, a queen opened the tower room. And nobody wrote down what she found.
+-> the_way_in
+
+:: the_way_in
+Rowena takes you to the inner door of the gatehouse.
+rowena: Two ways in to the great hall. The old ways.
+rowena: Through the gate. Under the portcullis. Across the courtyard. Through the crowd. Every guest sees the queen arrive.
+rowena: Or the walls. Up the gatehouse stair. Along the battlements. In the sunset. Against the sky. Every guest in the courtyard looks up. And you come down the tower stair into the hall from above.
+And the herald's trumpet sounds again. From the great hall. Impatient.
+? Your friend says you can enter the castle as queen of the feast through the gate and across the crowded courtyard, or along the battlements against the sunset sky.
+* Go through the gate, under the portcullis, across the courtyard. [by_gate] -> the_courtyard
+* Go up onto the battlements and along the walls. [by_walls] -> the_battlements
+* Go through the gate, and ask Cuthbert to raise the portcullis slowly as you walk under it. [slow_portcullis] -> the_courtyard

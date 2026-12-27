@@ -1,0 +1,42 @@
+== 3 | The Feast | castle-great-hall
+
+:: great_hall
+The great hall is long and high and gold with candlelight. Stone walls hung with tapestries. A great fireplace at one end with a fire in it big enough to stand in. A minstrels' gallery at the other, with musicians playing pipes and drums and fiddles. And down the middle, long tables. Wooden. Old. Groaning. With food. Roast meat. Bread. Pies. Fruit. Flagons of wine. And five hundred people sitting at them. Shouting. Laughing. Eating with their hands.
+And at the top of the hall, on a raised platform, the high table. Across the hall. With a great carved chair in the middle. For the queen.
+And you sit in it. In red velvet and gold. Over the whole hall.
+And Peregrine, the herald, bangs his staff on the floor. And bellows: The old custom! The queen of the feast dances on the table!
+And five hundred people bang their cups on the tables. Dance! Dance! Dance!
+? You're sitting in the great carved chair at the high table over the candlelit great hall, and five hundred people are banging their cups and chanting for the queen to dance on the table.
+* Climb onto the high table and dance down its whole length among the dishes. [danced_high] -> after_dancing
+    You climb onto the high table. And dance. Down its whole length. Among the dishes. In red velvet. In red slippers. Kicking. Spinning. And the candles shake. And the flagons rattle. And five hundred people stamp in time. And at the end, you jump down into the arms of a man dressed as a monk, who staggers, and laughs.
+* Climb down and dance along the longest of the guests' tables, through the middle of the hall. [danced_long] -> minstrels_gallery
+    You climb down. And up onto the longest of the guests' tables. In the middle of the hall. And dance along it. Through everybody. Over the pies. Past the bread. With five hundred people pulling their plates out of the way and cheering. And the candles shake, just like the records said.
+* Pull Rowena up onto the high table to dance it with you. [pulled_rowena] -> after_dancing
+    You climb onto the high table. And pull Rowena up with you. In her long green gown. And she shrieks. And dances. Badly. Gloriously. And the hall roars for both of you. And she says, breathless: The records said the queen never danced alone.
+-> after_dancing
+
+:: minstrels_gallery
+At the end of the longest table, right under the minstrels' gallery, you stop. And look up. And the musicians are leaning over the carved wooden rail. Pipes and drums and fiddles. Grinning down at you. And one of them, an old drummer with a grey beard, holds out his hand.
+And you climb. Up the carved post at the end of the table. Onto the gallery rail. And over. Into the minstrels' gallery. High over the great hall. In red velvet. Among the musicians. And the whole hall turns to look up at the queen in the gallery.
+And the drummer hands you his sticks.
+And the drummer says: The queen used to play the last dance. It's in the old songs.
+And below you, five hundred people are waiting. With their cups in the air. Looking up.
+? You've climbed up into the minstrels' gallery high over the great hall in red velvet, and the old drummer has handed you his sticks for the last dance.
+* Play the big drum as loud as you can while the whole hall dances below. [played_drum]
+    You play the big drum. As loud as you can. Badly. Gloriously. And the musicians follow you. And the whole hall gets up and dances. Below you. Five hundred people. Round the tables. Stamping. And you look down at them from the gallery and can't stop laughing.
+* Stand on the gallery rail, holding a post, and conduct the whole hall with the drumsticks. [conducted_hall]
+    You stand on the gallery rail. Holding a carved post. And conduct the whole hall. With the drumsticks. Like a queen with two sceptres. And the musicians follow you. And the hall follows them. And the candles shake.
+* Sit on the edge of the gallery with your legs over and sing the old song the drummer starts. [sang_gallery]
+    You sit on the edge of the gallery. With your legs over. In red velvet. And the drummer starts an old song. And you sing it. Not knowing the words. And the whole hall sings it back up at you, because they do.
+-> after_dancing
+
+:: after_dancing
+After the dancing, the hall settles. Food. Wine. The fire. The musicians playing something slower. And the guests come up to the high table one by one, to bow to the queen, and to tell her she's the best one in three hundred years, which they say every year.
+And Cuthbert, the old guide, comes up the hall. Slowly. On his stick. And stands below the high table. And looks at you.
+And above the minstrels' gallery, high in the wall, there's a little door. Old. Black. Iron-studded. At the top of a narrow stair. The tower room.
+And through the windows of the great hall, the tilting yard. Torches. A crowd gathering. For the crowning, at midnight.
+? After the table dancing, the great hall has settled, the old guide has come to stand below the high table, and above the minstrels' gallery you can see the little iron-studded door to the tower room.
+* Go down to the tilting yard for the crowning. [to_yard] -> tilting_yard
+* Go and sit with Cuthbert by the great fire for a while. [sat_cuthbert] -> tilting_yard
+* {if asked_key} Show Cuthbert the iron key and go up the narrow stair to the tower room. [opened_tower] -> tower_room
+* Slip out of a side door towards the moat. [to_moat] -> moat_path
