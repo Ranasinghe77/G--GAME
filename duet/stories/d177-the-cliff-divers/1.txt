@@ -1,0 +1,37 @@
+== 1 | The Boathouse | bay-boathouse
+
+:: the_boathouse
+The boathouse is old wood on the harbour, smelling of tar and salt and sun, with oars on the walls and a little window. And through the window, the bay. Blue. Bright. Round. With cliffs all round it. White. Tall. And on every rock, on every ledge, on the harbour wall, on the roofs of the town, people. Twenty thousand. And on the water, boats. Two hundred. Packed. Every one full.
+And the sun. Hot. Blazing. Midday. Bouncing off the water so bright it hurts to look.
+And you're in a swimsuit. Black. One piece. Long sleeves. High neck. Close. And bare feet. And a black ribbon round your wrist.
+And Isadora, thirty, in a white shirt and shorts and a straw hat with a megaphone under her arm, ties the ribbon.
+isadora: Guest of honour. You dive first. Before the champions. Your choice of dive. Round by the harbour. Or up through the old town. Then a low ledge. Or a high platform.
+isadora: Rescue swimmers under every one. And cliff steps. You can always climb down instead. Five years. Never jumped off anything higher than the harbour steps.
+And outside, the town band strikes up. On the harbour wall. Brass. Loud. And twenty thousand people cheer.
+? You're in the old tar-smelling boathouse on the harbour in a black long-sleeved swimsuit and bare feet, twenty thousand people fill every rock, ledge and roof round the blazing blue bay with two hundred packed boats on the water, and the town band has just struck up on the harbour wall.
+* Walk out of the boathouse along the front of the harbour crowd. [along_harbour]
+    You walk out of the boathouse. Along the front of the harbour crowd. In black. Barefoot. On the hot stones. And twenty thousand people see the guest of honour. And roar.
+* Climb onto the boathouse roof and wave to the whole bay. [on_roof]
+    You climb onto the boathouse roof. And wave to the whole bay. In black. Against the white cliffs. And the boats blow their horns. All two hundred. And the cliffs echo.
+* Jump straight off the end of the boathouse slip into the harbour and climb out. [jumped_slip]
+    You jump straight off the end of the boathouse slip. Into the harbour. And come up. And climb out. Dripping. And the harbour wall laughs. And cheers. And the band plays faster.
+-> the_harbour_steps
+
+:: the_harbour_steps
+{if on_roof}
+The boats are still blowing their horns when you climb down off the boathouse roof, and the cliffs throw the sound back at them.
+{elif jumped_slip}
+You walk to the harbour steps leaving wet footprints on the hot stone, and they dry behind you almost as fast as you make them.
+{elif along_harbour}
+An old woman at the end of the harbour crowd grabs your hand as you pass and tells you to point your toes, and lets go.
+{/if}
+The harbour steps. Stone. Worn. Going down to the water on one side. And up to the town on the other. And people on every step.
+And from here, two ways round the bay to the cliffs.
+Along the harbour wall. Long. Stone. Out into the bay. Packed with people. To the cliffs on the east side.
+Or up. Through the old town. Narrow streets. White houses. Steps. To the clifftop. On the west side.
+And Maren, forty-five, in a red rescue vest, at the bottom of the steps. With her boat.
+maren: East or west. Both have a low ledge. And a high platform. I'll be under whichever one you pick.
+? On the worn stone harbour steps with people on every step, the rescue skipper in her red vest says there are two ways round the bay to the cliffs, east along the long packed harbour wall or west up through the narrow white streets of the old town to the clifftop, and each side has a low ledge and a high platform.
+* Go east along the harbour wall. [east_wall] -> the_harbour_wall
+* Go west up through the old town. [west_town] -> the_old_town
+* Ask Maren which side she'd choose, and go that way. [asked_maren] -> the_old_town

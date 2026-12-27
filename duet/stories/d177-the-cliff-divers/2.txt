@@ -1,0 +1,26 @@
+== 2 | Round the Bay | bay-two-ways
+
+:: the_harbour_wall
+The harbour wall. Long. Stone. Wide. Running out into the bay. And packed. Both sides. People sitting with their legs over the edge. Fishing. Eating. Shouting. And the boats tied up along it. And the sea. Blue. Clear. Deep. On both sides.
+And you walk. Along the top. In black. In the sun. And the people stand up. As you pass. And clap. And the boats blow their horns.
+And at the end of the wall, the east cliffs. And two places.
+A low ledge. Ten metres. Just above the water. Flat. Wide. With people on it.
+And above it, high, a platform. Wooden. Bolted to the cliff. Twenty-five metres. Small. Over the deep water.
+? You've walked the whole length of the packed stone harbour wall in black with people standing to clap and boats blowing their horns, and at its end on the east cliffs there's a wide flat low ledge ten metres above the water and, high above it, a small wooden platform bolted to the cliff twenty-five metres over the deep water.
+* Go to the low ledge on the east cliffs. [east_low] -> the_east_ledge
+* Climb to the high platform on the east cliffs. [east_high] -> the_east_platform
+* Stand at the end of the harbour wall and look up at both, then climb to the high platform. [looked_up] -> the_east_platform
+
+:: the_old_town
+{if asked_maren}
+Maren grins and says west, because the old town has the best view of whoever is mad enough to climb the high platform, and points you up the steps.
+{/if}
+The old town. Up the hill. Narrow streets. White houses. Blue doors. Flowers in pots. Cats. And steps. Hundreds. Steep. And people in every doorway. Every window. Every balcony. Leaning out. Calling. Throwing petals.
+And you climb. In black. Barefoot. On the hot white stone. Through the streets. And the old women on the doorsteps cross themselves and laugh. And the men in the cafés stand up. And the windows fill.
+And at the top, the clifftop. And the west cliffs. And two places.
+A low ledge. Ten metres. Reached by a path down the cliff. With people on it.
+And a high platform. Twenty-five metres. Stone. Old. Carved out of the cliff itself. Ancient. Where they've dived for hundreds of years.
+? You've climbed barefoot in black through the narrow white streets and steep steps of the old town with people leaning out of every doorway, window and balcony calling and throwing petals, and at the clifftop on the west side there's a low ledge ten metres up reached by a cliff path and an ancient stone high platform carved out of the cliff itself twenty-five metres above the water.
+* Take the cliff path down to the low ledge on the west side. [west_low] -> the_west_ledge
+* Go out onto the ancient stone high platform. [west_high] -> the_west_platform
+* Stop at the top of the town and wave to the whole bay, then go out to the high platform. [waved_top] -> the_west_platform

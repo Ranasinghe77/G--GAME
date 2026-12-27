@@ -1,0 +1,87 @@
+== 4 | The Finale | quarry-lake
+
+:: the_water_stage
+{if between_players}
+You walk between the players, and a cellist winks at you, and you pass the conductor's box, and Emeric nods to you once without opening his eyes, and you go on down.
+{elif thanked_down}
+Emeric lets go of your hand, and smiles, and turns back to the orchestra, and brings the music back in, and you go down the steps to the water.
+{/if}
+The water stage. Floating. On the lake. Wooden. Lit. With a backdrop of painted rocks. And the singers. In costumes. Old. Rich. And a little jetty at the back. Leading to the edge of the stage. Where the water is. Black. Deep. Still.
+And Ottilie. At the jetty. With her headset.
+ottilie: You go under at the back. Swim under the stage. Come up in the middle of the lake. At the last chord. In the light.
+ottilie: Or. There's the swimmers' raft. Out there. In the dark. Where the divers wait for the finale. Nobody watches it.
+And she points. Out. Over the black water. To a little raft. Floating. Alone. In the dark. Past the edge of the light.
+? You've come down to the jetty at the back of the floating lit water stage where costumed singers stand before painted rocks over the black deep lake, and your friend says you go under at the back and come up in the middle of the lake in the light at the last chord, or there's a little raft floating alone out in the dark past the edge of the light where nobody watches.
+* Slip into the water at the back of the stage and wait for the last chord. [waited_chord] -> the_last_chord
+* Swim out to the little raft in the dark. [to_raft] -> the_raft
+* Stand on the edge of the jetty in the light so the audience sees you, then slip into the water. [stood_jetty] -> the_last_chord
+
+:: the_raft
+The raft. Small. Wooden. Floating. Out on the lake. In the dark. Past the edge of the light. And you swim to it. In silver. Through the black water. Warm. Soft. And climb onto it. And lie down. On the wet wood.
+And the opera is behind you. The stage. Lit. Gold. Far off. And the singers. Small. And the orchestra on the terrace. And the four thousand on the stone terraces. All looking at the stage. Not at you.
+And the stars. Above. Thousands. And the lake. Dark. Rocking you. Gently.
+And the music. Coming across the water. Clear. Huge. Echoing off the quarry walls. The finale. Starting.
+? You've swum through the warm black water to the little wooden raft floating alone in the dark past the edge of the light and you're lying on it under thousands of stars while the gold-lit stage, the orchestra and four thousand people are all looking the other way, and the finale is starting, its music echoing across the water off the quarry walls.
+* Lie on your back on the raft and listen to the finale under the stars. [listened_raft] -> water_end
+* Slip off the raft and float in the dark water as the finale plays. [floated_dark] -> water_end
+* Swim back towards the light and rise in the middle of the lake for the last chord after all. [swam_back] -> the_last_chord
+
+:: the_last_chord
+{if stood_jetty}
+You stand on the edge of the jetty in the light for a long moment, and four thousand people see the water spirit at the edge of the lake, and then you slip into the black water without a splash.
+{elif swam_back}
+You slide off the raft and swim back towards the light, under the water most of the way, and nobody on the terraces sees you coming.
+{/if}
+Under the water. Black. Warm. Silent. Under the stage. You can hear the music. Muffled. Through the water. Deep. Like a heart. And you swim. Holding your breath. Out. Into the middle of the lake. Under the light. And wait. Just under the surface. And the music builds. And builds.
+And you hear it. Through the water. The last chord. Coming.
+And you rise.
+Out of the lake. In the middle. In the light. In silver. Slowly. Streaming water. Arms rising. Face up. And the last chord sounds. Huge. The whole orchestra. Every voice. Echoing round the quarry. And the light. Hedda's light. Finding you. White. Gold. Blazing on the silver. On the water. On you.
+And four thousand people rise to their feet. On the stone terraces. All at once. And the sound they make. The cheer. Bigger than the chord. Echoing off the walls. Round and round the quarry. And up. Into the stars.
+And you stand in the water. In the light. In silver. With the water streaming off you. And let them look.
+And on the orchestra terrace, Emeric has turned round on his box, and is applauding you, with his baton under his arm.
+And Ottilie, on the jetty, has her headset off. And is crying. Because for the first time in eight years she saw the finale.
+!end the_last_chord
+
+:: water_end
+You float alone on a raft on the dark quarry lake and hear the finale sung without you.
+{if floated_dark}
+You slip off the raft into the black water and float beside it with one hand on the wood, and the lake holds you up, warm, and the music comes over the water and goes through you.
+{/if}
+And the finale plays. Across the lake. And the singers sing. And the orchestra swells. And the last chord comes. Huge. And the light swings. Out. Over the middle of the lake. Looking for the water spirit. Where she should be.
+And she isn't there.
+And the light holds. On empty water. And the chord holds. And four thousand people look. At the empty water. In the light. And it's the strangest, saddest, most beautiful moment of the whole opera. And nobody knows it wasn't meant.
+And then the chord ends. And the light goes out. And the quarry cheers. For the singers. For the orchestra. For the empty water.
+And you lie on the raft in the dark. In silver. Under the stars. And listen to them cheer. And the lake rocks you. And nobody can see you.
+And then the terraces empty. Slowly. Torches. Going up the paths. Out of the quarry. And the stage lights go off. One by one. And the orchestra packs up. And it's dark. And quiet. And just you. And the raft. And the stars. And the lake.
+And someone, far off, on the rim, alone, sings the finale again, softly, for nobody. And you think it might be Ottilie.
+!end the_dark_water
+
+:: meadows_end
+You walk out of the far side of the quarry through the old tunnel into the moonlit meadows while the opera goes on behind you.
+{if listened_hill}
+You sit at the tunnel mouth for a long time listening to the voice singing faintly through the hill, and when it stops, and the faint cheer comes through the rock after it, you stand up and go.
+{elif picked_grass}
+You pick a long stem of silver meadow grass, and put it between your teeth, and walk.
+{/if}
+You walk. Down. Into the meadows. In silver. Barefoot. Through the long grass. Wet. Warm. Up to your knees. And the moon on everything. Silver. Like you. And the stars. And the crickets. And an owl.
+And behind you, the hill. Dark. And the quarry on the other side of it. And four thousand people. And the opera. And the finale. Somewhere in there. Without you. And they don't know where the water spirit went.
+And you walk on. Down the valley. Past a stream. A gate. A barn. Dark. A sleeping horse. Who lifts its head. And looks at you. A silver woman walking through its field at midnight. And puts its head down again.
+And the valley opens. And there's a lake at the bottom. Not the quarry lake. A real one. Small. Round. With reeds. And the moon in it. And nobody.
+And you walk into it. And swim. In the moon's reflection. Alone. In silver. A water spirit after all, in a lake that nobody has ever sung about.
+And far off, over the hill, the last cheer of the quarry opera goes up, very faint, and you float on your back and listen to it end.
+!end the_far_meadows
+
+:: baton_end
+The old conductor gives you his baton and his box for next summer's opera.
+{if watched_box}
+Emeric laughs when you ask, and says nobody has ever asked to watch him, they only ever asked to replace him, and helps you up onto the box behind him.
+{/if}
+You step up onto the box. Beside him. Wooden. Worn. Warm. And it's small. And you're very close. And he puts one arm round you. And raises the other. With the baton.
+And from up here, you see what he sees. The whole quarry. The orchestra. Sixty faces. Looking up at you both. Waiting. The water stage. The singers. The lake. The four thousand on the terraces. And the stars. All of it. Waiting for the baton.
+And he brings it down.
+And the finale starts. And you feel it. Through the box. Through your bare feet. The whole orchestra. Sixty instruments. Coming up through the wood. And the voices. And the quarry ringing.
+And at the last chord, he stops. And takes your hand. And puts the baton in it. And lifts your hand. And brings it down. With yours. On the last chord. Together.
+emeric: Forty years. I'm eighty-four. That was my last finale. I wanted somebody to feel it from here. Just once.
+emeric: Next summer you stand here. I'll teach you. All winter. And I'll sit in the front row. With my eyes closed.
+And four thousand people cheer the old conductor and the water spirit on his box. And the next summer, on the first night of the quarry opera, a woman in silver steps up onto the old worn wooden box, and an old man in the front row closes his eyes.
+!end the_baton

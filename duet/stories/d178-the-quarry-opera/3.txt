@@ -1,0 +1,62 @@
+== 3 | The Rim and the Lights | quarry-rim
+
+:: the_rim_path
+{if looked_tunnel}
+You look into the tunnel for a moment, and the cold breath of it touches your face, and then you turn and go on up the path towards the music.
+{elif in_mouth}
+The audience who found you in the dark of the cave mouth follows you with their eyes all the way up the path to the rim.
+{/if}
+The rim. The top edge of the quarry. A path. Narrow. Stone. Running all the way round. With a drop. On the inside. Down. Past the terraces. Past the four thousand people. To the lake. Black. Far down. And on the outside, the night. Fields. Trees. Stars.
+And you walk it. In silver. Barefoot. Slowly. And a spotlight finds you. White. And follows. And four thousand people turn. And look up. At the water spirit. Walking the rim of the world.
+And the orchestra plays. Something slow. And the singer on the water stage looks up at you too. And sings to you.
+And the rim goes on. Round. Until it comes down. To the orchestra terrace.
+? You're walking barefoot in silver along the narrow stone path on the very rim of the quarry with the drop past four thousand people to the black lake on one side and the starry night on the other, a white spotlight has found you and follows, and the singer on the floating stage is looking up and singing to you.
+* Walk the rim slowly with your arms out like the spirit of the quarry. [arms_rim]
+    You walk the rim. Slowly. With your arms out. Like the spirit of the quarry. In silver. In the spotlight. And four thousand people don't breathe. And the singer's voice rises.
+* Stop on the highest point of the rim and stand perfectly still in the spotlight. [still_rim]
+    You stop. On the highest point of the rim. And stand perfectly still. In the spotlight. In silver. And the orchestra holds a note. Long. And nobody moves.
+* Walk the rim on your toes along the very edge of the drop. [toes_rim]
+    You walk the rim. On your toes. Along the very edge of the drop. In silver. And the front terraces gasp. And a stagehand on the path behind you holds her breath.
+-> the_orchestra_terrace
+
+:: the_orchestra_terrace
+The orchestra terrace. Cut into the quarry wall. Halfway down. Wide. Stone. With the orchestra. Sixty players. In black. On chairs. With music stands lit by little lamps. And a box. Wooden. At the front. Raised. Where the conductor stands. An old man. Eighty-four. White hair. Wild. Arms going. Emeric.
+And you come down onto the terrace. In silver. Behind the orchestra. And the players see you. And keep playing. And smile.
+And above the terrace, a tower. Steel. Thin. Tall. With lights on top. And a ladder. And someone up there. Waving.
+And below, the water stage. And the lake.
+And Emeric, without turning round, says: Ah. The spirit. Good.
+? You've come down off the rim onto the wide stone orchestra terrace halfway down the quarry wall behind sixty players in black at lamp-lit stands, the wild-haired old conductor on his raised wooden box says without turning round that the spirit is here, a thin steel lighting tower rises above the terrace with someone waving from the top, and the water stage waits below.
+* Go on down the steps to the water stage. [down_water] -> the_water_stage
+* Climb the ladder of the lighting tower. [up_tower] -> the_lighting_tower
+* Walk between the players to the conductor's box, then go on down to the water. [between_players] -> the_water_stage
+
+:: the_lighting_tower
+The lighting tower. Steel. Thin. Swaying. A ladder up the middle. And you climb. In silver. Up. Past the orchestra. Past the terraces. Up into the dark. With the whole quarry falling away below. And at the top, a platform. Small. Crowded. With lights. Huge. Hot. And a desk. With sliders. And a woman. Fifty-one. In black. With short grey hair and headphones. Hedda.
+hedda: Twenty years up here. Nobody climbs it. I light everything from here. The rim. The water. The finale.
+hedda: Stand there. In front of the big one. I want to see you lit properly.
+And she points. At the biggest light. And you stand in front of it. And she pushes a slider. And the light comes up behind you. Huge. White.
+And four thousand people look up. And see a silver figure on top of the lighting tower. With a sun behind her.
+? You've climbed the swaying steel ladder up the thin lighting tower to its small crowded platform of hot lights high over the whole quarry, the grey-haired lighting designer who has lit the quarry from up here alone for twenty years has stood you in front of the biggest light, and four thousand people are looking up at a silver figure with a sun behind her.
+* Stand in front of the light with your arms out while Hedda brings it up full. [arms_light]
+    You stand in front of the light. With your arms out. While Hedda brings it up full. And you blaze. Silver. White. On top of the tower. And four thousand people gasp. And your shadow falls across the whole quarry.
+* Ask Hedda to show you how she lights the finale. [asked_hedda]
+    You ask Hedda to show you how she lights the finale. And she shows you. The sliders. The cues. The moment. And she lets you push one. And the rim lights up gold. And the audience sighs.
+* Wave down to the conductor from the top of the tower. [waved_conductor]
+    You wave down to the conductor. From the top of the tower. And Emeric, far below, on his box, looks up. Without stopping. And waves his baton at you. And the orchestra laughs.
+-> the_conductors_box
+
+:: the_conductors_box
+{if arms_light}
+Hedda brings the light down slowly, and you climb down the tower in the dark with your eyes full of white, and the orchestra applauds you with their bows on their stands.
+{elif asked_hedda}
+Hedda tells you as you climb down that the finale cue is hers, but next summer it could be yours, and you laugh, and she doesn't.
+{/if}
+The conductor's box. At the front of the orchestra terrace. Wooden. Old. Raised. Worn smooth on top. Where his feet have stood for forty years. And Emeric on it. Conducting. Arms wide. Hair wild. Eyes closed.
+And the orchestra stops. A pause. In the music. A rest. Silence. And he opens his eyes. And sees you. Standing beside his box.
+emeric: Forty years. Nobody has ever stood on this box but me.
+emeric: The finale is in twenty minutes. Go down to the water. Or. Stand up here. With me. And see what I see.
+And he holds out his hand.
+? At the front of the orchestra terrace beside the old worn wooden conductor's box, the music has paused in a silent rest, and the wild-haired old conductor has opened his eyes, said nobody but him has stood on it in forty years, and is holding out his hand for you to stand up there with him.
+* Take his hand and step up onto the box beside him. [on_box] -> baton_end
+* Thank him and go down to the water stage for the finale. [thanked_down] -> the_water_stage
+* Ask him to conduct the finale while you watch from the box. [watched_box] -> baton_end
