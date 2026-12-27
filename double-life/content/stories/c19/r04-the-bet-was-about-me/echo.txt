@@ -1,0 +1,58 @@
+:: hook
+You're getting dressed. It's a perfectly normal morning. You've got one leg in your trousers.
+"I'd say the left sock's next," says somebody.
+"Never," says another voice. "The bra. I've got fifty on it."
+You freeze. There's nobody there. There's just the wardrobe. The door's open a crack.
+"She's stopped," whispers the first one. "Nobody had *that*."
+There are your coats in there. They're hanging close together, shoulder to shoulder. The one with the fur collar's leaning forward a bit.
+? You're standing there on one leg, half in, half out. It's very quiet in the wardrobe.
+* Take off everything again. Get back into bed. [exposure+7, thrill+4]
+    There's an uproar. Hangers are rattling. "THAT was mine!" shouts the raincoat, beside itself. "Forty to one! I'm RICH!"
+* "Who's keeping the stakes?" [leverage+7]
+    There's an embarrassed rustling. "The *handbag*," says somebody at last. "But she never opens."
+* Fetch the sock. Slowly. Hold it up. Put it on your hand. [reputation+6, thrill+4]
+    "Is that ALLOWED?" asks the dressing gown.
+
+:: echo_khoa {if end=odds or end=payout or end=stop or end=page}
+~ khoa
+< I've put something on you again. 20,000. I thought you ought to know
+* > On what? [leverage+7]
+    < That you'll read this in the bathroom
+    < And?
+* > Never [thrill+8]
+    < Is that an answer or a quotation?
+    < My ears are red. I'm on a bus
+* > Come home, you loser [reputation+8]
+    < I've got on the wrong bus. I'd bet that it was the right one
+
+:: echo_thuy {if end=seam or end=payout or end=south or end=firstfoot}
+~ hoa
+< Those trousers from Tuesday. The left dart
+* > Too high? [reputation+8]
+    < No
+    < I only wanted to say it: no
+* > Iron or needle, just now? [thrill+7]
+    < Needle. Since 2 o'clock. It's a record
+* > I'm sorry, Thuy [leverage+5]
+    < You said that on Monday
+    < You can go on saying it. I'll tell you when it's enough
+
+:: echo_quang {if end=thirteen or end=firstfoot or end=stop or end=payout}
+~ quang
+< Minutes. Item one: nobody's said anything about anybody today. Item two: it was very quiet
+* > Item three? [leverage+6]
+    < We talked about the weather. It was exhausting
+* > How are your daughters? [reputation+8]
+    < I've asked them. They said nobody'd ever asked them. We were on the phone for three hours. I've got it all in writing
+* > What do you say in your sleep now? [thrill+7]
+    < My wife won't tell me. She's smiling
+
+:: echo_bich {if end=odds or end=seam or end=south or end=thirteen or end=page}
+~ bich
+< I've found a mistake. Last year, column four. It was me. I've entered it now, under my own name. In red
+* > How does it feel? [reputation+8]
+    < Heavier on the left, lighter on the right. It comes out at zero
+* > What does the tattoo say these days? [thrill+7]
+    < Still nine. I've stopped checking. That's a lie. I checked it just now
+* > Did you put your cardigan on again? [leverage+6]
+    < On Fridays I don't. The till has never been so popular

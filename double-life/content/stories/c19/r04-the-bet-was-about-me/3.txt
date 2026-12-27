@@ -1,0 +1,199 @@
+== 3 | The last page but one | New Year's Eve, the company dinner, a drum | khoa worried, quang worried, bich calm
+
+:: g1_dinner
+!show quang worried
+!sound crowd
+*Rip.* "One," says Quang. You can hardly hear him.
+It's the last demand, and it's the price of everything. The company dinner's always on the evening of the thirtieth. There are nine round tables in the cutting room, there's boiled chicken, there's rice wine in teapots. All the customers are invited, all the neighbours, half of Silk Street's sitting on bales. There's a stage made of cutting boards. There's a drum.
+You're standing on it. You've ticked off eleven items. You've got nothing on but the list, it's pinned to a ribbon round your neck.
+{if way=work}
+{toldthuy or droppedlettuce ? The twelve can't look at each other. There's an empty chair at table four, nobody knows who put it there. | The twelve are sitting at table four. They've all got something in their eye.}
+{/if}
+{if way=him}
+{backtoback or soldkhoa ? Khoa's sitting right at the front. He's got his good jacket on. He's holding a red envelope and is kneading it. | Khoa's standing by the door with an envelope in his hand. He looks as if he were waiting for a train.}
+{/if}
+{if way=street}
+{playedtruth or satinrow ? At table four one chair's empty. The twelve have laid a place there. | There are four hundred people in there. They've all got betting slips.}
+{/if}
+"Item twelve," reads Quang. He's sweating. "'*Payout. With a drum roll.*' It's from the Bank."
+A tin's being passed forward over their heads. It's heavy. It isn't short of a single dong.
+!clue exact
+!heart
+~ bank
+< Good evening. The Bank's pleased. Everything's settled except for one item. It's from last year, it's got interest on it. You'll open the lid now, {name}. There's a sheet of paper on top
+~ bank
+< You'll read that out. Loudly, standing up, as you are. With a drum roll. Or you'll close the lid, then the Bank will do it. The truth costs the same in both cases. It's only the voice that's different
+*Doomdoomdoomdoomdoom.* That's the apprentice. He's sixty-two, he's got two sticks, and he's crying.
+? You lift the lid. The proof's lying there. You know every line of it. Four hundred people have stopped chewing.
+* Read it out. All thirteen lines. Your own one the loudest. [reputation+18, exposure+14, readthirteen] -> g2_never
+    "'*Subject: Thuy, alterations,*'" you read. "'*Question: when does she break?*'"
+    You read the names. With each of them somebody at table four gives a start. *She'll drop something. She'll ask for leave. She'll stop eating with us.* You hadn't remembered that it was so precise. You're standing there naked with a sheet of paper in your hands and it's shaking so much that the drum could stop.
+    "'*Number thirteen. {name}. She'll cry before New Year.*'"
+    You let it sink. There's nothing between you and four hundred people. You feel that blush coming, it's got a long way to go, it takes everything with it. "I had a drink with her that evening," you say. "I held her hand. I'd wanted to see if she's *started* yet."
+    Nobody makes a sound. Somebody's chopsticks are rolling off a table.
+* Hand each of the twelve his own line. "Everybody reads his own. UP on the table." [leverage+17, thrill+13, eachownline] -> g2_never
+    They climb up. The tables creak. There's chicken under their shoes.
+    "'*Bich. Three hundred. She'll make a mistake with the money,*'" reads Bich. She's got her cardigan buttoned up wrong. "I'd *made* that mistake," says Bich. "I'd put it in her column." "'*Loc. She'll faint.*'" He's hidden her lunch. "'*Quang. She'll hand in her notice, in tears, on a Friday.*'"
+    It goes round, one after the other, it's like a rope being pulled out of a well. You're standing there bare in the middle, scarlet, and point to the next one.
+    Then there's nobody left up there. They're all looking at you. There are four hundred people, there's one sheet left. You climb on the last table. It's cold and greasy under your naked soles. "'*Number thirteen,*'" you say, and your voice isn't there. You need three *tries*.
+* Hold it up. Say nothing. Go from table to table with it, bare, and let every single one of them read it. [exposure+16, reputation+14, carriedlist] -> g2_never
+    It's a very long way, nine tables.
+    You stop at each chair. You hold it out with both hands, as one hands over a visiting card. They put on their glasses. They read down to the bottom. Then they look at the ribbon round your neck, and at the other list that's hanging there, over your naked breastbone, and compare.
+    "That's the same *paper*," says the leek.
+    You nod. You're blushing the whole time, it doesn't ebb, you go on, past knees, past teapots. Somebody's hand touches your bare arm. It's an old man you made a coat for. He's shaking his head. He isn't angry. That's *worse*.
+    When you get to table four, there's an empty chair. You lay the sheet on the plate. You don't know how you know that it belongs there.
+* Refuse to read it from the page. "I know it by heart. Drum! I'll SING it. You'll do the CHORUS!" [thrill+16, leverage+13] -> g2_never
+    *Doomdoom, doom.* The apprentice has got it at once.
+    "*Number ONE put a tack on her chair,*" you sing. You're stamping, bare, on a cutting board. "*Number TWO said the till wasn't square!*" You see the twelve sinking under the table. "*And what did they SAY?*" you scream at four hundred people.
+    "*IT WAS ONLY A JOKE!*" they roar back. They know that one. Everyone knows it.
+    It's got twelve verses. The chorus is getting louder every time, and nastier, they're banging their teapots. You're dripping with sweat, you're scarlet, you're naked, you could bring down the ceiling with it.
+    "*Number THIRTEEN,*" you sing. The drum stops. "*...had bought herself shoes.*"
+    You wait for the chorus. It doesn't come. Nobody's *joining in*.
+
+:: g2_never
+!show khoa worried
+!sound paper
+{readthirteen ? You're still holding the sheet. It's got wet spots on it. | {eachownline ? Thirteen people are standing on tables, and nobody knows how to get down. | {carriedlist ? You're standing by an empty chair. You've got both hands on the back of it. | It's so quiet that you hear the drum humming all by itself.}}}
+"There's still the payout," says Bich. She can't help it. She's got her calculator out. "It's this year's. Number nine. Forty million, less..." She stops. She holds the slip closer. She holds it further off. "There's a thirteenth name on this one, *too*."
+Quang takes it from her. He puts on his second pair of glasses. "'*Khoa, cutter,*'" he reads. "'*Two million.*'" That's his whole wages. "'Bet:'" says Quang.
+!heart
+He doesn't go on. He's looking at you. He's looking over his glasses at a pale man by the door.
+"Read it," you say. You're standing there bare with your chin up. You thought that you'd got all of it behind you. "Come on! *When* did he say? Before lunch or after?"
+"'Never,'" reads Quang.
+!clue floor
+You don't understand it. Nobody understands it. "'*She's much too clever for that. Two million that she'll never fall for me. If I'm wrong, I'll be glad to lose it.*'"
+Four hundred heads turn round.
+Khoa's standing there with his ears on fire. He's kneaded that envelope till it's come apart, there's nothing in it but a pin. "They asked me on the third day," he says. "I'd thought, if there's one on it who's betting on *you*. Then it isn't quite so..." He's looking straight at you. "I didn't tell you, because it'd have sounded like an advertisement."
+So that was his secret. He'd paid for you with everything he'd got. You've been in a rage with him for seven days. You're standing on a cutting board with nothing to put it in.
+? "The gentleman's lost," says Bich into the silence. She's checked it twice. "Completely. He's got *nothing* left."
+* Go to him. Between all of the tables. Put your forehead on his chest, and hit him with your fist. Twice. [thrill+16, reputation+12, hitkhoa] -> g3_bank
+    They make way. You're walking through an entire company dinner, naked, and it's not until the last table that you notice that you're running.
+    Thump. "You IDIOT." Thump. "Two MILLION."
+    "Ow," says Khoa. He's holding his arms out from his sides, he doesn't know where he's allowed to put them, there's bare skin everywhere. You're crying into his good jacket. You're blushing so much that it must be coming off on the lining.
+    "It was a bad bet," says Khoa into your hair. "I've never been so..."
+    "Shut UP."
+    Four hundred people breathe out through their noses. Somebody's knocked over a teapot. "I'd have given you eleven to *one*," says the birdcage to nobody in particular, moved.
+* "Did all of you HEAR that? That's how one does it! THAT'S how one bets on somebody!" Turn on the twelve. [leverage+17, thrill+14, turnedtwelve] -> g3_bank
+    You've swung round. You're standing on that board in your bare skin with your arm outstretched, and there's a wind coming from you.
+    "He's been here for THREE DAYS! You've known me for four YEARS! You've had your tape measure on me every single morning! You know my HIP SIZE!" They're sitting there like twelve pincushions. "And not ONE of you put a coin on it that I'm worth more than a lunch break!"
+    "We'd thought that you'd *laugh*," whispers Bich.
+    "I DID laugh!" you yell. "Last YEAR!"
+    It rings. You hear it yourself. You've got your own finger pointing at twelve people, and it's shaking. The blush comes up like water in a lock. You turn the finger round, very slowly. It's touching your own naked breastbone. "*Thirteen*," you say.
+* "I'd have liked to know that BEFORE. On the bridge. In the soup. You let me be furious for a WEEK!" [reputation+13, thrill+13, scoldedkhoa] -> g3_bank
+    "Yes," says Khoa.
+    "Is that all? YES?"
+    "You were so *good* at it," says Khoa helplessly.
+    There's a snort at table seven. You throw a bun at him. It bounces off his forehead. You throw a second one, you're standing up there stark naked with a basket of buns under your arm, crimson, and you don't miss. "You should! Have! TOLD me!"
+    "I tried! You'd got a LETTUCE in your mouth!" "I had NOT!" "Somebody had!"
+    Four hundred people are going left, right, left. He's picked up a bun. He looks at it. He looks at you, all of you, just for a second, he goes the colour of a lantern. He takes a bite, so as to have something to *do*.
+* Refuse to be moved by it. Not yet. "That's twelve items. There's one open. Who's the BANK?" [leverage+18, reputation+12] -> g3_bank
+    It's a good question. Everyone had forgotten it.
+    "Somebody was here last year," you say. You're walking up and down on that board, bare, hands on your back, like a detective who's lost his coat. "Somebody's got the list. Somebody sees me when I'm standing at the calendar. Somebody never cheats, not by one dong, though she'd have every *right*."
+    You've stopped.
+    "She," you say.
+    There's an empty chair at table four. There's a bowl on it, somebody's laid chopsticks beside it. They're lying on the left. "She was left-handed," says Mr Loc in a voice like paper. All the blood's gone from your face, and then all of it comes back at once. Outside in the street there's somebody packing up a *stool*.
+    !clue mask
+
+== 4 | The last page | eleven at night, the big crossroads, ten thousand mopeds | hoa cold, quang worried, khoa calm
+
+:: g3_bank
+!show hoa cold
+!sound engine
+{hitkhoa ? You've got his jacket on now. You've left it open, you'd forgotten. | {turnedtwelve ? You ran out first. They came after you, all twelve, in their socks. | {scoldedkhoa ? You've got crumbs in your hair, you've got a bun in each hand. | You're running. *She was left-handed.* She'd threaded it with her left.}}}
+There's a crossroads where Silk Street ends. Six roads run into it, there isn't a light. On New Year's Eve it's one single roar, ten thousand mopeds, all of them on their way to somebody.
+She's in the middle of it. She's got her stool under her arm and the tickets in a bag. She's walking quite slowly, and the traffic flows round her as if round a stone.
+"THUY!" you scream.
+The cone hat stops.
+You go in. You go into ten thousand mopeds in your bare skin. You've got to do it as one always does it there: walk, don't run, don't stop, *trust*. They swerve. There's wind on your naked hips to the left and right, there are mirrors, there are eyes. The twelve are behind you, in a row, each with a hand on the next one's shoulder.
+!heart
+She's put down the stool. She undoes the ribbon under her chin. She takes off the hat, and then she takes off the mask, one ear, the other ear.
+She's thirty-one. She's got a very straight fringe. She's got a needle stuck in her collar.
+!clue needle
+!clue mask
+"I couldn't go home," says Thuy. You've never heard her full voice, not in all that year. "I'd told my mother about you. That I'd found a *friend* there." She isn't shouting. You can hear it all the same, the mopeds have slowed down. "So I bought a stool. I thought, I'll sit there till somebody notices. You bought a ticket from me every Friday, {name}. Forty-eight tickets. You always said, *thank you, Auntie*."
+She's got a phone in her hand. All those messages, all those threats, there they are. It's the Bank.
+"I never made a single mistake with the money," says Thuy.
+!clue exact
+Ten thousand engines are ticking over. Nobody's hooting.
+You're standing opposite each other in the middle of a crossroads, a blackmailer with her hat in her hand and you, naked, wet, trembling, with your secret out.
+? She looks as though *she* were the one with nothing on.
+* Kneel down. On the asphalt. You first. And then turn round to the twelve. "Well?" [reputation+18, exposure+14, kneltfirst] -> g4_twelve
+    It's wet, it's gritty, it's still warm from the exhausts. You feel each grain under your bare knees.
+    You don't say anything. You turn your head.
+    Quang takes off his scissors. He gets down like an old camel, first the front, then the back. Then it's Bich, she's spread out a handkerchief, she folds it up again and puts it away. *Thud. Thud. Thud.* Twelve tailors are kneeling in a row in the middle of the biggest crossroads in Hanoi, and there are ten thousand mopeds standing round them with their headlights on.
+    You're in front, naked, blinded, scarlet in the light. Your hands are lying on your thighs. You're trembling like an engine.
+    "That's thirteen," says Thuy after a long while. She's counted. She can't help it, *either*.
+* "And what did you want tonight? What was supposed to come AFTER the last item? Tell me what you'd put on it." [leverage+15, thrill+13, askedthuy] -> g4_twelve
+    She hadn't expected that. She's looking at the phone.
+    "I'd put it on you crying," says Thuy. "Before New Year." She smiles a bit. It's not a nice one. "It's ten to twelve."
+    "How much?"
+    "Everything," says Thuy. "The whole Bank."
+    There's a rustle through ten thousand helmets. You're standing there with nothing on, there's drizzle on your eyelashes, there's something else as well. You could do it. It'd be so easy. You've got it right up to here.
+    "I've been crying since *Tuesday*," you say. "I cried in the lake, I cried in the soup. You'd have WON days ago!" Your voice tips over. You're bawling at her, bright red, with your nose running. "Didn't you SEE it?"
+    She did. It's written all over her. "It wasn't as *nice*," says Thuy slowly, "as I'd thought."
+* Turn to the ten thousand. "THIS is the best hand in Hanoi! We drove her OUT! Who's got a HOLE in something?" [thrill+16, leverage+14, besthand] -> g4_twelve
+    "What are you doing?" hisses Thuy.
+    "ME!" shouts somebody from the back. "In my JACKET!" "My SEAT'S split!" "My STRAP!"
+    They're passing it forward over their helmets. You catch it, bare, arms up, you're buried under jackets, bags, trousers. You're holding one out to her. You've got gooseflesh, you've got tears on your chin, and grin like a mad thing.
+    Thuy looks at the tear. She looks at it as others look at a glass of water. "That's been *botched*," she says.
+    She takes the needle out of her collar. She sits down on her stool, in the middle of the crossroads. She threads it. She isn't looking. Ten thousand headlamps are lighting it for her. It's so quiet that you can hear the thread being pulled *through*.
+* Refuse to ask for forgiveness. "I want you to HIT me with something. Out loud. Here." [exposure+15, reputation+14] -> g4_twelve
+    She's got the stool in her hand. It's plastic. It'd hurt a bit.
+    You're standing there with your arms at your sides, bare from top to toe, in the light of ten thousand lamps. You've shut your eyes. You're so ashamed that it hums.
+    Nothing comes. Then there's something very close to your ear.
+    "*You've got horrible feet,*" says Thuy.
+    You open one eye.
+    "You can't tell raw silk from boiled silk. You've been selling it wrong for four years. You sing when you go to the toilet. That dress with the pins, the darts are at the WRONG HEIGHT, I saw it from OUTSIDE!" She's getting louder. She's got red spots on her cheeks. "I sat out there in the RAIN and couldn't SAY it! It nearly KILLED me! The DARTS!"
+    She's screaming. She's got a year in there. You nod and nod, naked, scarlet. "And the hem," sobs Thuy. "In that window."
+
+:: g4_twelve
+!show hoa soft
+!sound chip
+{kneltfirst ? You're still kneeling. You can't feel your feet any more. | {askedthuy ? "Paid out," says Thuy and puts the phone in your hand. It's quite warm. | {besthand ? She's done nineteen jackets. She hasn't looked up. | She's hoarse. She's sitting on her stool and holds your ankle. She's looking at a cut on your heel. "Who bandaged that?" she sniffs. "Oh. Me."}}}
+"It's five to," says Quang. He's got the calendar under his arm. He'd torn it off the wall as he ran. There's one page left on it.
+~ bank
+< This account's been closed
+Nobody's got anything on anybody now. No proof, no price, no threat. The tin's standing on the asphalt between your bare knees, open. There are forty million in it. Everybody in this city's seen you naked this week: at the lake, on the bridge, in the window. They know your secret. They know what you're worth in raw silk.
+You look down at yourself in the headlamps, all that shivering, blushing skin, and look for the woman who bought those shoes. You can't find her at once.
+!heart
+Ten thousand people are staring at your bare skin, and you blush, and let them. In five minutes it'll be a new year. Whatever you do in the first one of them, they say, that's what you'll do for all the rest.
+? Quang's got hold of the corner of the last page. "Shall I?" he asks. For the first time he's asking *you*.
+* "Wait. What's in there? Forty million? I'll put ALL of it on one night. Thuy, how many machines have we got?" [thrill+15, leverage+13] -> z_payout
+    "Forty," says Thuy. She's stood up. "*Why?*"
+* Look at the street with its lit doors. "Who's going to be the first one over your threshold this year?" [leverage+18, thrill+9] -> z_firstfoot
+    It gets very quiet. They look at each other. They hadn't *settled* that yet.
+* Hand him back the tin. It isn't yours. There's somebody here you'd like to stay with, till it's struck twelve. [reputation+7] -> g5_five
+    The tin's surprisingly light, when somebody else is carrying it.
+* Refuse to wait for the page. You can't stand it when it's so quiet. There's a gap between the mopeds. [exposure+6, thrill+4] -> g6_station
+    They swerve. They *always* swerve. It's only you who's running this time.
+
+:: g5_five
+!show khoa soft, hoa soft
+Khoa's standing on the kerb. He's got nothing left, no money, no jacket, he's got a pin in his hand. He looks as happy as a wet dog.
+Thuy's squatting by her stool, sorting her thread. There's an old, very crooked sewing machine on the pavement in front of the alterations shop opposite. It's got a cloth over it. There are two chairs.
+And there's a crowd of ten thousand sitting on their mopeds, gazing at your naked shoulders. Their engines are on. They'd be able to go now. They don't.
+!heart
+You've got nothing on. You're blushing in three directions.
+? There are four minutes left. You can cross this street in four minutes. It depends on *where to*.
+* To the kerb. "You've lost everything because of me. How would you like to be PAID?" [thrill+15, exposure+6] -> z_odds
+    "In instalments," says Khoa. It took him a moment.
+* To the stool. "Teach me the darts." [reputation+17] -> z_seam
+    "You haven't got any *talent*," says Thuy. She doesn't say no.
+* Refuse to cross it. Stay in the middle. Turn off the first ignition key yourself. "And if we just STAYED here?" [thrill+13, leverage+9] -> z_stop
+    The man on that Honda's looking at the key in your hand. "I *was* on my way to my mother-in-law," he says. He's thinking about it.
+
+:: g6_station
+!show quang cold
+You've stopped by the station. There's steam, there are families, there's a train standing there with its doors open. SAIGON, it says. You've got a stitch, bare feet, and nothing on. Everybody's staring.
+"There you are!" That's old Mr Vinh, the owner. You've seen him twice in four years. He's sitting in a black car with the window down. "Everybody's talking about you. Splendid. The shop's never done so well. Such *spirit* in the workforce! I'd like you to run it. You'd have an office with a door." He's holding out a contract and a tin. It's brand new. It's still empty. "It does need somebody to keep it all going. There's a new one starting on Monday. She's got a very nice laugh."
+Behind you somebody's hammering at the big clock with a pole. It's stuck. Beneath it there's a tear-off calendar, a red one. The last page is gone. There's one more underneath. There isn't any number on it.
+!heart
+? The conductor's got the whistle between his lips. The car door's open, it's warm in there.
+* "An office with a door," you repeat. It's been such a cold week. [leverage+7, reputation+3] -> z_thirteen
+    "And underfloor *heating*," says Mr Vinh.
+* Get on the train. It's got a window seat. It takes a day and a half. [thrill+13, exposure+6] -> z_south
+    "Ticket?" says the conductor. You find one stuck to your bare back. It's a lottery ticket. He *punches* it.
+* Refuse both. Go back to the crossroads, take the key out of the first ignition. "Hey! What's the HURRY?" [thrill+12, reputation+10] -> z_stop
+    There's a splutter. The man looks at his silent moped. "I can hear something," he says.
+* Go up to the calendar. Lift up that page. [thrill+13] -> z_page
+    It's thin and it's as warm as a hand. There's a draught *coming out* from behind it.
