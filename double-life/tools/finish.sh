@@ -17,6 +17,12 @@ git commit -q -m "Story $ID: $TITLE" -m "Co-Authored-By: Claude Opus 5.6 <norepl
 Claude-Session: https://claude.ai/code/session_01XJ9br5wADxYaxm3MeMwjU2" -- "$DIR" content/index.json content/INDEX.md PROGRESS.md || { echo "nothing new to commit"; exit 0; }
 BRANCH="$(git rev-parse --abbrev-ref HEAD)"
 # One normal attempt. If GitHub refuses, the commit stays here and the next story carries it along.
-if timeout 60 git push -q -u origin "$BRANCH" 2>/tmp/double-life-push.log; then echo "pushed $ID"
-else echo "committed $ID locally (push refused, see BLOCKERS.md). That is expected, carry on with the next story."; fi
+# Duet works on main at the same time: take in its commits first, but only if they stay inside duet/.
+git fetch -q origin main 2>/dev/null
+if [ -z "$(git diff --name-only HEAD...origin/main | grep -v '^duet/')" ]; then
+  git merge -q --no-edit -m "Take in Duet's new stories" -m "Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01XJ9br5wADxYaxm3MeMwjU2" origin/main || { git merge --abort; echo "merge with main failed, look at it"; }
+else echo "LOOK: main has changes outside duet/, not merged"; fi
+if timeout 60 git push -q -u origin "$BRANCH" "$BRANCH:main" 2>/tmp/double-life-push.log; then echo "pushed $ID"
+else echo "committed $ID locally, push failed: $(tail -1 /tmp/double-life-push.log)"; fi
 exit 0

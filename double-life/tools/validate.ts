@@ -93,6 +93,15 @@ export function costs(story: Story, block: number): Cost {
   return { fall: cost, exits };
 }
 
+/** How many ways lead out of each scene, scenes with exactly one way left out. */
+function outline(story: Story): string {
+  return Object.values(story.nodes).filter(n => n[1] >= 0).map(([b]) => {
+    const to = new Set<string>();
+    walk(story, b, op => { if (op[0] === 'g') to.add(op[1]); });
+    return to.size;
+  }).filter(n => n !== 1).join();
+}
+
 export function check(f: Found, opts: { index?: IndexEntry[]; plays?: number } = {}): Report {
   const { story, notes, problems, where } = loadStory(f);
   const errors = problems.map(p => `${p.at}  ${p.msg}`);
@@ -319,6 +328,12 @@ export function check(f: Found, opts: { index?: IndexEntry[]; plays?: number } =
   for (const [c, t] of byChap) {
     const n = story.themes.reduce((a, th) => a + ((t.match(LEX[th]) ?? []).length), 0) / Math.max(1, countWords(t)) * 100;
     if (n < 1.2) err(`theme check: chapter "${story.chapters[c].title}" is not clearly about ${story.themes.join(' / ')}`);
+  }
+
+  // --- outline: where the story splits. The first 117 stories used one outline 39 times, never again. ---
+  if (floor === 20) {
+    const mine = outline(story), same = findStories().filter(x => x.id !== f.id && outline(loadStory(x).story) === mine);
+    if (same.length >= 10) err(`same outline as ${same.length} other stories (${same.slice(0, 4).map(x => x.id).join(', ')}...): let it split and join somewhere else`);
   }
 
   // --- names already used elsewhere ---
