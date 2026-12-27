@@ -1,0 +1,50 @@
+== 2 | The Way In | waterpark-entrance
+
+:: the_zipline
+{if asked_tallulah}
+Tallulah says: The zipline. Every one of them will be looking up. And she says it without looking up herself.
+{/if}
+The zipline. A wire. Long. Strung from a tower behind the park all the way over the main entrance to a platform by the first pool. High. Over the heads of three thousand people.
+And you climb the tower. And a staff member clips you on. A harness. Round the waist. Round the legs. And a handle. And you stand at the edge of the platform. In neon pink. Over the queue. Over the gates. In the floodlights.
+And the guests look up. Three thousand. And see the first rider at the top of the zipline. And start to chant. Go! Go! Go!
+? You're clipped into a harness at the top of the zipline tower high over the main entrance in your neon pink swimsuit, and three thousand guests below are looking up and chanting for you to go.
+* Step off and fly over them with your arms out. [arms_zip]
+    You step off. And fly. Over them. With your arms out. In neon pink. In the floodlights. Over three thousand faces. And they scream. All the way. And you land on the platform by the first pool. And the gates open. And they come pouring in.
+* Step off and spin round and round on the wire as you go. [spun_zip]
+    You step off. And spin. Round and round. On the wire. As you go. Over the crowd. Neon pink. Flashing. And they cheer every spin. And you land dizzy. Laughing.
+* Step off and let go of the handle with one hand to wave the whole way. [waved_zip]
+    You step off. And let go with one hand. And wave. The whole way. Over the crowd. And three thousand people wave back. And the gates open below you as you pass.
+-> the_first_pool
+
+:: the_foam_gate
+The foam cannon gate. At the front. The main entrance. A big arch. Neon. And on top of the arch, two huge cannons. And when the gates open, they fire. Foam. White. Tons of it. Down over the entrance. And everyone who comes in has to come through the foam.
+And the first one through is the first rider.
+And you stand in the gateway. In neon pink. Facing the cannons. With three thousand people behind you. Waiting. And the countdown starts. On the loudspeakers. Ten. Nine. Eight.
+? You're standing in the main entrance arch in your neon pink swimsuit facing two huge foam cannons with three thousand guests behind you, and the countdown to the gates opening has started on the loudspeakers.
+* Stand still with your arms up and let the foam bury you. [buried_foam]
+    You stand still. With your arms up. And the cannons fire. And the foam comes down. White. Warm. Tons of it. And buries you. Completely. And three thousand people scream. And then a neon pink arm comes out of the top. And they scream louder.
+* Run through the foam as it comes down, and burst out the other side. [ran_foam]
+    You run. Through the foam. As it comes down. And burst out the other side. Neon pink. Covered in white. And three thousand people come running after you.
+* Dance in the foam as it piles up round you, until the guests reach you. [danced_foam]
+    You dance. In the foam. As it piles up round you. And the gates open. And the guests reach you. And dance too. Three thousand people. In the foam. In the floodlights.
+-> the_first_pool
+
+:: the_first_pool
+The first pool. In the middle of the park. Round. Glowing blue from below. With a fountain in the middle. And three thousand people round it. Dripping. Excited. Waiting to see where the first rider goes next.
+{if arms_zip}
+You landed on the platform by this pool with your arms still out, and the gates opened behind you, and three thousand people came running in after the woman who'd flown over their heads.
+{elif buried_foam}
+You walked out of the foam mountain into the floodlight, white from head to foot except for one neon pink arm, and three thousand people followed you through the foam to this pool, laughing.
+{elif danced_foam}
+You danced through the foam all the way to this pool with three thousand people dancing behind you, and the foam is still on your cap, and on everyone.
+{/if}
+And a staff member runs up with a towel and you wave it away, and she laughs and drapes it over the fountain instead, like a flag.
+And from the pool, three ways.
+The wave pool. Huge. Like a beach. With waves rolling in from one end. Every few minutes. Getting bigger. Lit pink and blue.
+The lazy river. Winding off into a jungle of palm trees and fake rocks and waterfalls. With rubber rings floating slowly round it. A long way round.
+And the tower. Thirty metres. Blue. With stairs going up round it. And slides coming out of it at every level. And at the very top, the drop. A slide that goes straight down. Almost vertical. Into the dark.
+And Tallulah's voice in your ear, on the headset she gave you: Pick one. You've got the whole night.
+? You're by the glowing first pool in the middle of the park with three thousand guests round you waiting to see where the first rider goes, and you can choose the huge wave pool, the long lazy river through the jungle, or the thirty-metre slide tower with its near-vertical drop.
+* Go to the wave pool. [to_waves] -> the_wave_pool
+* Go to the lazy river. [to_river] -> the_lazy_river
+* Go to the tower. [to_tower] -> the_tower_stairs

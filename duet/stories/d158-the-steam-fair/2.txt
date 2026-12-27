@@ -1,0 +1,66 @@
+== 2 | The Way In | steam-fair-field
+
+:: the_traction_engine
+{if picked_photo}
+You pick a photograph of a woman sitting on the chimney of a traction engine, laughing, with her boots kicking, and Henrietta laughs and says: Her. Of course her.
+{elif on_steps}
+You step out onto the painted wagon steps in red and gold, and the nearest people in the field see you, and point, and a whistle blows somewhere, and then a dozen more.
+{/if}
+The traction engine. Huge. Green. With red wheels taller than you, and a chimney at the front, and brass everywhere. Polished like gold. And a canopy on top. Flat. Painted. And the driver on the footplate. A woman. Sixty-three. Strong. Grey hair under a cap. Overalls black with coal. Maude.
+maude: The steam queen arrives on the engine. Up top. On the canopy. Hold the rail.
+And she gives you a hand up. Onto the wheel. Onto the footplate. Up the little ladder. Onto the canopy roof. Flat. Hot from the boiler underneath. With a little rail round it. And you stand. In red and gold. On top of the engine.
+And she pulls the whistle. And the engine moves. Slowly. Rumbling. Shaking. Into the field. Through thirty thousand people.
+? You're standing on the hot flat canopy roof of a huge green traction engine in your red and gold bodysuit, holding the little rail, as its driver pulls the whistle and rumbles it slowly into the field through thirty thousand people.
+* Stand with one hand on the rail and wave your top hat to the crowd. [waved_hat]
+    You stand. With one hand on the rail. And wave your top hat. To the crowd. And they cheer. All the way across the field. And every engine you pass blows its whistle.
+* Sit on the edge of the canopy with your boots kicking, like the old photograph. [boots_kicking]
+    You sit on the edge of the canopy. With your boots kicking. Like the old photograph. And the crowd sees. And laughs. And Henrietta, running alongside, holds up the photograph for them to compare.
+* Ask Maude to let you blow the whistle all the way across the field. [blew_whistle]
+    You ask Maude to let you blow the whistle. And she hands you the cord. And you pull. All the way across the field. And thirty thousand people cover their ears. And cheer.
+-> the_three_rides
+
+:: the_railway
+The little steam railway. Narrow. A tiny track running round the edge of the field. And a tiny engine. Red. Puffing. With a brass dome and a tall chimney. And three open carriages behind it. Painted. With wooden benches.
+And Henrietta climbs in. And you climb up. Not into a carriage. Onto the engine. On the little platform at the front. In red and gold. And the driver, an old man in a waistcoat, grins. And pulls the regulator.
+And it goes. Puffing. Round the edge of the field. Past the engines. Past the stalls. And thirty thousand people turn to watch the steam queen go by on the front of the little train.
+And the smoke blows back over you. And the bell clangs.
+? You're riding on the little platform at the front of a tiny red steam engine pulling open carriages round the edge of the field, smoke blowing back over your red and gold, while thirty thousand people turn to watch you go by.
+* Stand at the very front holding the brass rail with your hat in your other hand. [front_rail]
+    You stand at the very front. Holding the brass rail. With your hat in your other hand. Waving it. And the people along the track wave back. And the driver rings the bell. Every hundred yards.
+* Ring the train's bell yourself at every crowd you pass. [rang_bell]
+    You ring the train's bell yourself. At every crowd you pass. Clang. Clang. And they cheer. And by the end, the whole field is clanging back. With spoons. With buckets.
+* Make Henrietta stand up in the carriage and wave her photographs. [henrietta_stood]
+    You make Henrietta stand up in the carriage. And wave her photographs. And she does. Laughing. And the crowd cheers her. A steam fair organiser. In her bowler hat. On her own train.
+-> the_three_rides
+
+:: the_three_rides
+{if waved_hat}
+Maude brings the engine to a stop in the middle of the field with a long hiss of steam, and the crowd round it is so thick you have to be handed down from the canopy over their heads.
+{elif boots_kicking}
+Henrietta is still holding up the old photograph when Maude brings the engine to a stop, and people are queuing to look from it to you and back again.
+{elif rang_bell}
+By the time the little train stops in the middle of the field, there's a whole band of people following it banging pots and buckets, and they bang you all the way to the rides.
+{elif henrietta_stood}
+Henrietta climbs down from the carriage pink in the face, clutching her photographs, and says: I've never been cheered. Not once. And she can't stop smiling.
+{/if}
+In the middle of the field, the rides. Old. Painted. Gold and red and green. Steam-driven. With organs playing. And three of them, in a row, waiting for the steam queen.
+The helter skelter. A tall painted tower with a wooden slide spiralling round the outside. And a coconut mat.
+The big wheel. Tall. Gold. Turning slowly. With little swinging seats.
+The swing boats. Boats on long poles, hanging from a frame, that you pull on a rope to swing higher and higher.
+And Henrietta, with her photographs, says: Every steam queen rode one. Pick.
+? In the middle of the steam fair, three old painted steam rides are waiting for you: the tall helter skelter with its wooden spiral slide, the slowly turning golden big wheel, and the swing boats that you pull higher and higher on a rope.
+* Climb the helter skelter. [to_helter] -> the_helter_skelter
+* Ride the big wheel. [to_wheel] -> the_big_wheel
+* Take the swing boats. [to_swings] -> the_swing_boats
+
+:: the_helter_skelter
+The helter skelter. Tall. Painted in red and white stripes like a barber's pole. With a little door at the bottom. And stairs inside. Round and round. Up. To the top. Where there's a little window. And a mat. And the slide. Wooden. Polished. Spiralling round and round the outside. All the way down.
+And you climb. Inside. In the dark. Round and round. And come out at the top. In the wind. Over the whole field. In red and gold. And thirty thousand people look up. And see the steam queen at the top of the helter skelter. With a coconut mat.
+? You've climbed the dark stairs inside the striped helter skelter and come out at the top in the wind over the whole steam fair, with a coconut mat under your arm and thirty thousand people looking up.
+* Sit on the mat and go down feet first with your arms up, screaming. [helter_arms]
+    You sit on the mat. And go. Feet first. Arms up. Round. And round. And round. Faster. Screaming. In red and gold. And the crowd at the bottom screams. And you shoot off the end. And land in the grass. And they cheer.
+* Go down lying back on the mat with your top hat held to your chest. [helter_hat]
+    You go down lying back. On the mat. With your top hat held to your chest. Round and round. And the sky spins. And the crowd spins. And you land at the bottom. And put your hat back on. And bow.
+* Stand at the top and wave to the whole field before you go down. [helter_wave]
+    You stand at the top. And wave. To the whole field. In red and gold. And thirty thousand people wave back. And then you sit. And go. Round and round. All the way down.
+-> the_two_shows

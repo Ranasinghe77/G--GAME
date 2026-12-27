@@ -1,0 +1,78 @@
+== 4 | The Parade | steam-fair-dusk
+
+:: the_steam_organ_show
+{if asked_which_show}
+Henrietta flips through the folder and pulls out a photograph without even looking, and it's a woman in a long striped costume dancing in front of a carved organ, and she says: That one. Always that one.
+{/if}
+The steam organ. Huge. Taller than a house. Carved. Gold. Red. With pipes like a church organ. Drums. Cymbals. Bells. And little painted wooden figures on the front. Ladies. Soldiers. A conductor. That move their arms when it plays. And a crowd round it. Thousands.
+And beside it, the showman. Eighty-eight. Small. Bent. In a red velvet waistcoat with a gold watch chain. And a white moustache. Cornelius.
+cornelius: My father's. Seventy years I've played it. The steam queen always danced in front of it. On the platform. The organ played for her. Nobody's danced in front of it for fifty years.
+And he presses a lever. And the organ starts. Loud. Huge. Bright. A waltz. And the little wooden figures start to move.
+? At the huge carved steam organ, the ancient showman says the steam queens always danced on the platform in front of it and nobody has for fifty years, and he's just started it playing a huge bright waltz.
+* Dance on the platform in front of the organ while it plays. [danced_organ]
+    You dance. On the platform. In front of the organ. While it plays. In red and gold. And the little wooden figures move behind you. And the crowd watches. And Cornelius, beside the organ, wipes his eyes.
+* Ask Cornelius to dance one waltz with you in front of his organ. [waltzed_cornelius]
+    You ask Cornelius to dance one waltz with you. In front of his organ. And he takes your hand. And dances. Slowly. Eighty-eight. In his velvet waistcoat. And the crowd falls silent.
+* Copy the moves of the little wooden figures on the organ, one by one. [copied_figures]
+    You copy the moves of the little wooden figures on the organ. One by one. The lady with the fan. The soldier. The conductor. And the crowd laughs. And claps. And Cornelius laughs too.
+-> the_parade_field
+
+:: the_coconut_shy
+The coconut shy. A long red stall. With a row of coconuts on posts at the back. And wooden balls. And a showman. Loud. Red-faced. In a bowler hat. Shouting: Three balls a go! Knock one off and keep it!
+And when the steam queen comes, he stops shouting. And grins. And says: The old rule. The steam queen doesn't throw. She stands with the coconuts. And they throw at the coconuts round her.
+And the crowd roars. And queues. Hundreds.
+And he points. To a little wooden stand. In the middle of the coconut row. With a post. For you to stand by. In red and gold.
+? At the coconut shy, the showman says the old rule is that the steam queen stands in the middle of the row of coconuts while everyone throws at the coconuts around her, and hundreds have queued to throw.
+* Stand by the post in the middle of the coconuts, perfectly still, while they throw. [stood_coconuts]
+    You stand by the post. In the middle of the coconuts. Perfectly still. In red and gold. While they throw. And the balls fly past you. Left. Right. And coconuts fall. And you don't flinch. And the crowd roars every time.
+* Stand by the post and catch a ball as it flies past. [caught_ball]
+    You stand by the post. And catch a ball. As it flies past. One-handed. And the crowd goes mad. And the showman throws his bowler hat in the air.
+* Pick up a coconut that falls and hand it to the oldest person in the queue. [gave_coconut]
+    You pick up a coconut that falls. And hand it to the oldest person in the queue. A woman of ninety. In a headscarf. Who holds it like treasure. And the crowd cheers her.
+-> the_parade_field
+
+:: the_parade_field
+{if danced_organ}
+The organ played on after you finished, and Cornelius left his hand on its carved side as if it were a horse that had run well.
+{elif waltzed_cornelius}
+Cornelius bowed when the waltz ended, very slowly, and sat down on his little stool beside the organ, and didn't say anything, and didn't need to.
+{elif stood_coconuts}
+The coconut showman gives you the last coconut on the row, the one nobody knocked down, and says the steam queen always gets the last one.
+{elif caught_ball}
+The coconut showman has found his bowler hat again and keeps telling everyone who passes about the catch.
+{/if}
+At dusk, the grand parade. Every engine on the field. A hundred. Lit up. Bulbs on every canopy. Steam. Smoke. Whistles. Lining up in a great circle round the field. And thirty thousand people inside the circle. And at the head, the biggest engine. Maude's. Green. Gleaming. With its canopy lit with a hundred bulbs.
+And at the edge of the field, the little railway. Its last train. Waiting. Lit with lanterns. Ready to go out into the dusk, along the track that leads away from the fair through the meadows to the station.
+And the steam organ at the far end, still playing. And Cornelius beside it, looking at you.
+And Maude, on the footplate, holds out her hand.
+? At dusk, a hundred lit-up engines are lining up for the grand parade with the biggest one at the head waiting for you, the little railway's last train is lit with lanterns ready to leave the fair through the meadows, and the old showman is looking at you from beside his steam organ.
+* Climb up onto the roof of the biggest engine to lead the parade. [led_parade] -> parade_end
+* Walk to the little railway and get on the last train. [last_train] -> train_end
+* Walk back across the field to Cornelius and his organ. [to_cornelius] -> organ_end
+
+:: parade_end
+You stand on the roof of the biggest engine at the head of the grand parade while thirty thousand people cheer.
+You climb up. Onto the canopy. Lit with a hundred bulbs. In red and gold. And stand. With one hand on the rail. And Maude pulls the whistle. And the engine moves. And behind it, a hundred engines. Lit up. Puffing. Whistling. In a great circle round the field. And thirty thousand people inside the circle. Cheering. Turning. To watch the steam queen go round. At the head of everything.
+And every engine blows its whistle. All at once. A hundred whistles. A sound you can feel in your teeth. And the smoke goes up. Gold in the bulbs. And the sky is purple. And the first stars.
+And Henrietta runs alongside. With her camera. And takes the picture. The one she's wanted all her life. A steam queen on the canopy of a traction engine at dusk. In red and gold. With a hundred engines behind her.
+And it goes in the folder. At the front. And the next year, it's on the poster.
+!end the_grand_parade
+
+:: train_end
+You ride the little steam railway off into the dusk on the last train, alone in the open carriage.
+You walk to the little railway. While the parade lines up. And get into the last carriage. Open. Painted. Empty. And the driver looks back. And raises his cap. And pulls the regulator. And the little train puffs. And goes. Out of the fair. Away from the lights and the whistles and the thirty thousand. Along the narrow track. Into the meadows.
+And it's quiet. Suddenly. Just the puff of the little engine. And the clack of the wheels. And the smell of smoke. And long grass. And the dusk. Purple. And a hare in the long meadow grass. Running alongside. And then stopping. And watching.
+And behind you, the fair. Getting smaller. All its lights. And the parade starting. A hundred engines going round. And a hundred whistles. Faint now. Like birds.
+And you sit in the open carriage. In red and gold. With your top hat on the seat beside you. And watch it go. And the little train takes you through the meadows to the old station. Where the lamp is lit. And nobody is waiting. And the driver says: End of the line, your majesty. And you laugh.
+!end the_last_train
+
+:: organ_end
+The old showman gives you his steam organ and its music.
+You walk back across the field. While the parade goes round without its queen. To the steam organ. Still playing. And Cornelius. Beside it. Small. In his velvet waistcoat.
+cornelius: Seventy years. I'm eighty-eight. My hands won't do the levers much longer. And nobody wants an old steam organ. They want speakers.
+cornelius: You danced in front of it. Or you came back to it. That's enough.
+And he takes a key out of his waistcoat pocket. Brass. Big. On the end of his gold watch chain. And unhooks it. And puts it in your hand.
+cornelius: The organ. And the music books. All of them. My father's. Seventy years of tunes.
+And he shows you the levers. One by one. While the parade goes round. And you play it. Badly. And the little wooden figures move. And the parade, going past, hears the organ playing a tune nobody has heard in fifty years, and every engine blows its whistle in answer.
+And the next year, at the steam fair, a woman in red and gold plays the steam organ at dusk. And a new steam queen dances in front of it. And an old man in a velvet waistcoat sits in a deckchair and listens.
+!end the_steam_organ

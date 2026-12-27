@@ -1,0 +1,47 @@
+== 3 | The Night | waterpark-night
+
+:: the_wave_pool
+The wave pool. Huge. Shallow at one end, where the beach is. Deep at the other, where the waves come from. Lit from below. Pink. Blue. Shifting.
+{if to_waves}
+And on your way to the wave pool, people come up out of every other pool to follow you, dripping across the paving in a long wet procession.
+{/if}
+And the guests pour in. Thousands. Onto the beach. Into the shallows. Waiting.
+And you walk out. Into the water. In neon pink. Past them all. To the deep end. Where the waves start. And stand there. In the water up to your chest. Facing the beach. With your back to the wave machine.
+And the horn goes. And the first wave comes. Huge. Behind you. Lifting you up. And three thousand people on the beach scream.
+? You're standing chest-deep at the deep end of the huge glowing wave pool in your neon pink swimsuit with your back to the wave machine, thousands of guests are packed on the beach, and the horn has just sounded for the first huge wave.
+* Let the wave lift you and ride it all the way to the beach. [rode_wave]
+    You let the wave lift you. And ride it. All the way. To the beach. On your front. Arms out. Neon pink. Surfing on nothing. And it drops you on the sand at the guests' feet. And they roar. And pick you up.
+* Dive under the wave and come up behind it as it hits the beach. [dived_wave]
+    You dive under the wave. And come up behind it. As it hits the beach. And three thousand people get soaked. And look round for you. And you're standing in the deep end. Grinning.
+* Stand your ground and let the wave crash right over you. [stood_wave]
+    You stand your ground. And let the wave crash. Right over you. And you disappear. In pink and blue. And come up. Still standing. And three thousand people cheer the first rider who didn't move.
+-> waves_end
+
+:: the_lazy_river
+The lazy river. Wide. Slow. Warm. Winding off through the jungle. Palm trees. Fake rocks. Ferns. Little waterfalls coming down off the rocks. Caves. Lit green and gold. And rubber rings. Floating. And you climb into one. In neon pink. And float. Slowly. Into the jungle.
+And the guests follow you. In their own rings. Hundreds. A long line of floating people. Behind the first rider. Going round. Slowly.
+And on the banks, the guests who aren't floating walk along beside you. Watching. And the river goes under a waterfall. A curtain of water. Lit gold.
+? You're floating in a rubber ring down the warm lazy river through the lit jungle in your neon pink swimsuit with hundreds of guests floating behind you in a long line, and the river is about to go under a curtain of gold-lit waterfall.
+* Stand up in the shallows under the waterfall and let it pour over you while the line floats past. [stood_waterfall]
+    You stand up. In the shallows. Under the waterfall. And let it pour over you. Gold. Warm. While the whole line floats past. Hundreds of people. Watching the first rider in the waterfall. And cheering.
+* Float under the waterfall lying back in the ring with your arms out. [arms_waterfall]
+    You float under the waterfall. Lying back in the ring. With your arms out. And it comes down on you. And you go through it. And come out the other side. Soaked. Laughing. And the line follows you through.
+* Climb out onto the rocks by the river and dive back in, in front of the whole line. [dived_rocks]
+    You climb out onto the rocks by the river. And stand there. In neon pink. Over the line. And dive back in. And the line cheers. And splashes. And the ring floats on without you, and you swim after it.
+-> the_river_cave
+
+:: the_river_cave
+{if stood_waterfall}
+The line of rings floats on past you round the bend, every face turned back to see you under the waterfall, and you climb into an empty ring and float after them.
+{elif dived_rocks}
+You catch up with your ring at the next bend, swimming hard, and climb back in to applause from the whole line.
+{/if}
+Round the bend, the river goes into a cave. Dark. Cool. With glowing blue lights in the roof like stars. And the river slows. Almost stops. And the hundreds of rings bump together gently in the dark. And it's quiet. Just the water. And somebody laughing softly. And the drip of the cave roof. And far off, through the rock, the muffled screams from the slides, like a party in another house.
+And in the middle of the cave, on a rock, sitting with his feet in the water, an old man. In a white shirt. Trousers rolled up. Sixty-seven. With a gold wristband. Gideon. Who built the park.
+gideon: I never learned to swim. That's why I built it. So people who can't swim could still be in the water.
+gideon: I come in here. On my own. Feet in. That's as far as I go.
+And at the back of the cave, a staff door. Marked: Tower. Shortcut.
+? In the quiet dark cave on the lazy river with blue lights like stars in the roof, the owner who built the park because he never learned to swim is sitting on a rock with his feet in the water, and there's a staff shortcut door to the tower at the back.
+* Help Gideon into a ring and float the rest of the river with him. [floated_gideon] -> band_end
+* Sit on the rock beside him with your feet in the water too. [sat_gideon] -> band_end
+* Slip through the staff door to the tower. [cave_shortcut] -> the_tower_top

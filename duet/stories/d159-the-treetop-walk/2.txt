@@ -1,0 +1,55 @@
+== 2 | Going Up | forest-canopy-climb
+
+:: the_zipline
+The zipline goes up. Not down. A winch pulls you. Clipped into a harness. Up a wire strung at an angle through the trees. From the forest floor to the main platform. Slowly. Up through the green. Past the trunks. Through the beams of light. Higher and higher.
+And ten thousand people on the forest floor watch the forest spirit rise. In moss green. With her crown. Up through the trees. Like a leaf going the wrong way.
+And the birds in the branches go up with you. Startled. Wheeling.
+? You're being winched slowly up a zipline wire through the ancient trees in your harness and moss-green bodysuit, rising through the beams of light while ten thousand people on the forest floor watch.
+* Hold your arms out like wings as you rise. [arms_rise]
+    You hold your arms out. Like wings. As you rise. Through the light. Through the leaves. And the people below see the forest spirit flying upwards. And a sound comes up from the forest floor. Ten thousand people sighing.
+* Spin slowly on the wire so the whole forest floor sees you. [spun_wire]
+    You spin slowly on the wire. Round and round. So the whole forest floor sees you. And the crown catches the light. And they cheer. All the way up.
+* Reach out and touch the leaves of every tree you pass. [touched_leaves]
+    You reach out. And touch the leaves of every tree you pass. Oak. Beech. Pine. Like greeting them. And the forest floor watches you do it. And goes quiet.
+-> the_main_platform
+
+:: the_rope_ladder
+{if asked_sorrel}
+Sorrel says: The ladder. Always the ladder. You feel the trees that way. And she clips you to the safety line herself.
+{/if}
+The rope ladder. Long. Old. Thick ropes and wooden rungs. Going up the side of a giant beech. Up and up. With a safety line. And you climb. Rung by rung. In moss green. With the bark beside you. Grey. Smooth. And the forest floor going away below.
+And the people below see the forest spirit climbing. Slowly. Up the old tree. And cheer every ten rungs.
+And halfway up, the ladder passes another tree. Huge. Ancient. An oak. With a great split in its trunk. Dark. A hollow. Big enough to step into. And a smell coming out of it. Earth. Wood. Old leaves. And warmth.
+And a ranger on the ladder above you calls down: That's the old hollow oak. They say it keeps people.
+? Halfway up the long rope ladder on a giant beech, you've come level with the great dark split in the trunk of an ancient hollow oak, warm and smelling of earth, and the ranger above says it's known to keep people.
+* Keep climbing past the hollow oak, waving down to the forest floor. [climbed_past] -> the_rope_bridge
+* Swing across from the ladder and step into the hollow of the old oak. [into_hollow] -> hollow_run
+* Hang from the ladder by one hand beside the hollow and wave, then climb on. [hung_ladder] -> the_rope_bridge
+
+:: hollow_run
+You swing across. From the ladder. On the safety line. And step into the hollow of the old oak. And it's dark. And warm. And big. Bigger inside than outside. A room. Made of wood. Living wood. With the walls going up into darkness. And moss on the floor. Soft. And little holes in the bark that let in pinpricks of green light.
+And outside, the forest floor goes quiet. Because the forest spirit has gone into the tree. And nobody can see her.
+And the ranger on the ladder calls: Are you all right?
+And you are.
+? You've stepped from the rope ladder into the warm dark hollow of the ancient oak, a living room of wood with moss underfoot and pinpricks of green light, and the forest floor has gone silent because nobody can see you any more.
+* Sit down on the moss in the heart of the tree and stay. [sat_hollow]
+    You sit down. On the moss. In the heart of the tree. And stay. And the tree creaks round you. Slowly. Like breathing. And the voices outside go far away.
+* Climb up inside the hollow towards the light. [climbed_inside]
+    You climb up. Inside the hollow. Towards the light. Using the ridges of the wood. And find a little ledge. Near the top. With a hole in the bark looking out over the forest. And sit on it.
+* Lean out of the split and wave down to the forest floor once, then go back inside. [waved_hollow]
+    You lean out of the split. And wave down to the forest floor. Once. And ten thousand people cheer. And then you go back inside. Into the dark. And they never see you again that day.
+-> hollow_end
+
+:: the_rope_bridge
+At the top of the ladder, a rope bridge. Long. Swaying. Planks and ropes. Strung between two giant trees. High. Very high. Over a gap where there are no branches. Just air. And the forest floor far below. And ten thousand people looking up.
+And a red squirrel runs across the bridge ahead of you, along the top rope, as if to show you how it's done, and the forest floor laughs.
+And at the other end, the main platform. Round. Wooden. Built round the trunk of the biggest tree. With a ribbon across its entrance.
+And the bridge sways. In the wind. And the ranger at your end says: Walk. Don't look down. Or do. It's your day.
+? At the top of the rope ladder, a long swaying rope bridge crosses a high gap with no branches between two giant trees, ten thousand people are looking up from far below, and the main platform with its ribbon is at the other end.
+* Walk across slowly with your arms out, not holding the ropes. [arms_bridge]
+    You walk across. Slowly. With your arms out. Not holding the ropes. In moss green. With the bridge swaying under you. And ten thousand people below hold their breath. All the way. And breathe out when you reach the other side.
+* Stop in the middle of the bridge and sit on the planks with your legs over the edge. [sat_bridge]
+    You stop in the middle of the bridge. And sit on the planks. With your legs over the edge. Swinging. Over the drop. In moss green. And the forest floor gasps. And then cheers. And you sit there a while. Looking down.
+* Run across the bridge so it bounces under you. [ran_bridge]
+    You run across the bridge. So it bounces under you. Up and down. Swaying. And you laugh. And the forest floor screams. And you jump off the end onto the main platform.
+-> the_main_platform
