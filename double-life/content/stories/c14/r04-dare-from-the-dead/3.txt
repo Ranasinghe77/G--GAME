@@ -1,0 +1,184 @@
+== 3 | The graveside | half past four, the light's going | vesna worried, dino worried, zlata calm
+
+:: g1_letters
+!show vesna worried
+!sound thunder
+The hole's very black in all that snow. Everybody's there again, all three hundred, and a good two thousand more who've simply come along behind. There are fishwives, tourists, clowns. They're standing between the graves up to the wall.
+You're standing at the edge, naked, with your toes over nothing.
+{if way=band}
+{newspeech or tolddino ? Dino's got his trombone under his arm. He nods to you, once. | Dino's blowing into his hands. He looks at you as if you might fall.}
+{/if}
+{if way=papers}
+{underbed or crossexamined ? Vesna Kralj's biting her lip till it goes white. You think of red envelopes. | Vesna Kralj's unlocking her briefcase. The key was in the horse's nosebag, she says. He'd thought of everything.}
+{/if}
+{if way=aunts}
+{dancedcoffin or lieddeath ? The coffin's hanging over the hole on two ropes. It's swinging. It's swinging much too *easily*. | The aunts are standing in a row like crows. The biggest one's got a muff.}
+{/if}
+Three dots.
+!heart
+~ zvonko
+< Nearly done! There's a shoebox on my lid. Those are your thank-you letters. There are 71 of them. You'll read them out to me now
+~ zvonko
+< ALOUD, sweetie. I liked them so much. I only noticed after a while
+You open the box. You've got numb fingers. *Dear Uncle Zvonko,* you read, *thank you from the bottom of my heart for the 800 euros. You've no idea what it means to me. The sun was shining when I went home.* You take the next one. *Dear Uncle Zvonko, thank you from the bottom of my heart for the 9,000 euros. You've no idea what it means to me. The sun was shining when I went home.*
+You take the next.
+You'd got it on your computer. You only ever changed the figure.
+"*The sun was shining,*" mutter three hundred mourners. They've caught on. "In *November*?" says somebody. The blush is so hot that steam rises from your bare shoulders, everybody can see it.
+There's a note clipped to the last one, in his handwriting, with a seven that wears a hat. *I'd have liked one with a mistake in it.*
+!clue seven
+? Seventy-one letters. Seventy-one times the same sun. They're all watching you, and the hole's waiting.
+* Read all of them. All seventy-one. Until your voice breaks. [exposure+14, reputation+14, readall] -> g2_dots
+    It takes an hour. It gets dark. Somebody lights the torches.
+    By the tenth they laugh. By the thirtieth nobody laughs any more, it's like a drill. "*The sun was shining when I went home.*" You're naked, you can't feel your feet, your lips are blue and your cheeks are burning. By the fiftieth the front rows are speaking it with you. By the sixtieth they beg you to stop.
+    You go on. You don't know why. You read the seventy-first, and your voice breaks in the middle of *bottom*, it just snaps like a twig.
+    "It was raining," you say. "It nearly always rained. I ran to the taxi."
+* Throw the box in the hole. Kneel in the snow, and write him the seventy-second. Without a computer. [reputation+16, thrill+8, wrote72] -> g2_dots
+    You haven't got a pen. You've got lipstick, you've got the back of the loan agreement, Vesna gives it to you without a word.
+    You're kneeling bare in the snow with your tongue between your teeth. Two thousand people lean over your shoulder. "*Dear Uncle,*" you write, and read it out as you go. "*I don't know how to begin. You had hair in your ears. I should have asked about your hip. I was ashamed, so I was charming.*" You've got gooseflesh like a plucked hen. "*There never was a cat. But I'd got used to him. When you asked how he was, I sometimes went and thought about it.*"
+    You've got to stop there. There's a blot. It isn't snow.
+    "There are *two* mistakes in it," says the lawyer hoarsely.
+* "SEVENTY-ONE times! And you never SAID anything! You sat there and FILED them!" Yell it into the grave. [thrill+15, leverage+11, yelledgrave] -> g2_dots
+    You're standing with your bare feet apart at the edge of the hole, fists clenched, snow on your hair, and shout at a box.
+    "You KNEW! You could have thrown me OUT! You could have said, SIT DOWN, you little BEAST, and drink your COFFEE! But you got your CHEQUE book! You thought I was only coming for that, so you made SURE that I only came for THAT!"
+    It rolls over the cemetery. The crows fly up. You're naked and purple and beside yourself, you've never shouted at him, you were always so *sweet*.
+    "And your coffee was DREADFUL!" you scream. It turns into something else in your throat. You clap your hand over your mouth, in front of two thousand people. It's coming out at the top.
+* Refuse to read. Hand them out. One letter each. "You read them. I want to HEAR what he heard." [leverage+13, exposure+11] -> g2_dots
+    The fishwives take one. The judge, or a clown, or the vet takes one. They step forward, one after the other, and read by torchlight.
+    You stand there, bare, with your arms round yourself, and listen. In a bass voice: *you've no idea what it means to me*. In a lisp. With a Dalmatian accent. "*From the bottom of my heart for the 11,000 euros,*" reads Tomo with a red neck. It's as smooth as a tile. There isn't a person in it anywhere.
+    You start shivering at about the fortieth. By the end your whole naked body's shaking. You look like somebody who's being shown a film of herself.
+    "Is that really all of them?" you ask. "Isn't there a *nice* one?" The lawyer turns the box upside down. She shakes it.
+
+:: g2_dots
+!show zlata worried
+!sound ring
+{readall ? They've put a horse blanket over your shoulders. It's slipped off, and you haven't noticed. | {wrote72 ? You fold up the letter. You let it drop. It lands on the lid with a small tap. | {yelledgrave ? "...dreadful," says the echo, from the far wall. | "You were *bad*," says Tomo. He says it almost gently.}}}
+And then it happens. It isn't at all what you'd ordered. Your nose runs. Your mouth goes crooked. Something comes up from below like a hiccup, and another one, and you're standing at a grave in front of the whole of Zagreb in your bare skin, and *howl*. You howl like a dog. There's nothing pretty about it. Snot hangs from your chin.
+Three dots.
+You see them through your tears. They dance, they stop. They dance again. Somebody's trying to write something and can't.
+"They're *scheduled*," you sob. "Why's he... why does he..."
+!clue typing
+And in that silence, very softly, there's a tapping. Thumbs on glass. It's coming from behind you.
+You turn round.
+!heart
+Third from the left, in the row of aunts, there's Aunt Zlata from Buenos Aires. She's got both hands in her muff. The muff is *shining*. It's blue inside.
+You walk up to her. You leave bare footprints. Two thousand people are holding their breath. You take hold of the veil, and lift it.
+There's powder. There's rouge. There's a moustache underneath, it's been shaved, but it's coming through. There are two brown eyes, and they're streaming. It's all running down together, pink and grey, into the lace.
+"I was just going to write *there, there, {name}*," says Zvonko Barić.
+There's a thud. It's Aunt Jagoda. She's lost her bet, she'd put a twenty on *stroke*. Then there's another, that's the priest.
+"I'm so sorry," says your dead uncle. He's holding his telephone in one huge hand and pulls off a black lace glove with his teeth. "It was only a game. I only wanted to know if anybody would. I've been standing there for *six hours*, sweetie. I looked at my shoes the whole time, I swear, ask Jagoda. I only wanted my things back. I was so angry about the *hip*. They all looked so nice. They all looked at their watches."
+? He's alive. He's wearing a corset. He's had you driven through the entire town with nothing on. And you've still got snot on your chin.
+* Slap him. As hard as you can. And then don't let go of his cheek. [thrill+15, reputation+11, slappeduncle] -> g3_page
+    It cracks like a whip. Two thousand people say *oh*.
+    There's a cloud of powder. His wig's crooked. He stands there and blinks, and your palm's still lying on that fat, wet, stubbly, warm cheek. You can't get it off. It's as if it were frozen on.
+    "You're warm," you say. You're trembling from head to foot, bare, blazing. "You BASTARD. You're *warm*."
+    "It's the corset," says Zvonko in a strangled voice. He's put his hand over yours. It used to have a cheque in it at this point.
+* "Take it off. The dress. The corset. All of it. You've had ME at it since ELEVEN O'CLOCK!" [leverage+16, thrill+13, stripuncle] -> g3_page
+    "Here?" says Zvonko.
+    "Say what it's CALLED!"
+    "It's *minus six*, sweetie."
+    "I KNOW!"
+    Two thousand people start stamping. He looks round. He unhooks the lace with thick fingers. "This is, *I don't need anybody*," says the Mattress King in a small voice and lets it fall. He undoes the corset, it takes three aunts. "This is, *she's only young, she'll grow out of it*." He's standing there in long johns with a pattern of little sheep. He's got a stomach like a drum and he's blushing up to the wig. You're facing each other, bare and nearly bare, at an open grave. "Now you know what that's *like*," you say.
+* You can't say anything. Fall round his neck. It's the first time. You don't know where the arms go. [reputation+16, exposure+9, huggeduncle] -> g3_page
+    You bang your forehead against a brooch.
+    He's as wide as a bed. He smells of glue, powder and cream cake. You're hanging on him, stark naked, with your feet off the ground, and you're ruining his lace. You bawl into his collar, and you feel something rumbling in there, deep down: it's him, he's bawling, too.
+    "That's *enough*," sobs Zvonko. "People are looking."
+    "They've been looking ALL DAY!" you howl.
+    He takes off the fur. He puts it round you. It isn't yours, it's the other one, it's his, it's your grandmother's. It's warm down to your knees. You'd forgotten what that is, a *hem*.
+* Refuse to believe in him. Push him into the hole. "You're DEAD! You've got a CERTIFICATE!" [thrill+17, leverage+12] -> g3_page
+    It isn't deep. He lands on his own coffin with a splintering sound. The lid gives way.
+    You look over the edge, naked, panting, with your hair in your eyes. He's sitting in there, legs in the air, in white satin and black lace. The rest of the coffin's full of *sacks*. Three hundredweight of old mattress stuffing... no. Not even that. It's feathers.
+    They rise. They come up out of the grave in one big soft cloud, in the torchlight, and sink down with the snow, on the clowns, on the aunts, on your bare shoulders. Nobody can tell which is which.
+    "It's rather *comfortable*," says a voice from below. It sounds quite small. "Would you like to come in?"
+
+== 4 | The reading | by torchlight, with feathers | zvonko worried, vesna soft, dino soft
+
+:: g3_page
+!show zvonko worried
+!sound paper
+"And the money?" says Tomo.
+He's the first one to think of it. You've got to hand him that. "If he isn't dead," says Tomo Barić, "who gets the *money*?"
+{slappeduncle ? There are five white fingers on your uncle's cheek. He's touching them as if they were a medal. | {stripuncle ? The Mattress King's standing there in sheep and goose pimples. He opens his mouth and shuts it. | {huggeduncle ? He holds you a bit tighter for a second. You notice it. | They've pulled him out with the ropes. He's got feathers in his ears.}}}
+"Vesna," says Zvonko. "Page four. Please."
+The lawyer opens her briefcase. She breathes in. She's been waiting for this since Tuesday. "'*He leaves her everything,*'" reads Vesna Kralj. "'*That is: a factory without any orders. Eleven shops with eleven mortgages. A tax demand. Four hundred workers who haven't been paid since New Year.*'" She turns the page. "'*Total: two million, three hundred thousand euros.*'" She takes off her glasses. "'*Owed.*'"
+!clue everything
+You hear the snow falling.
+!clue unpaid
+!heart
+"I've been bankrupt for three years," says Zvonko to his long, wet, black shoes. "People buy foam. From the internet. It comes in a tube." He's wiping his nose with a lace glove. "Your last cheques, sweetie, I got from a pawnshop. The hip was really the hip. I'd saved up for it."
+The fishwives aren't stirring. You feel your nakedness like something quite new. It's got inside.
+"But why did you go on PAYING?" you ask.
+"You'd have stopped coming," says your uncle.
+Tomo's already on his way to the gate. You can hear his handmade shoes. "I never signed anything!" he shouts. Half the furs go with him, quite quickly, not looking round.
+And from the other side there's a gentleman in grey, with a folder. He's lifting his hat. He was in the window, he was at the table. "I'm sorry to disturb you," says your adviser. "It's about the loan. *Payable on the death of Z. Barić.*" He looks at Z. Barić. He looks at you, all of you, down to your frozen toes. "There seems to be a certain lack of clarity."
+? Everything you ever lied for was already gone. Two thousand people are staring at your bare skin, and you've inherited a *minus*.
+* Laugh. You can't help it. "I've been stealing from a BANKRUPT! We've been robbing each OTHER!" [thrill+15, leverage+9, laughedgrave] -> g4_snow
+    It starts as a hiccup. Then it's got you.
+    You're bending over with it, bare, with your hands on your knees. "He'd PAWNED it!" you gasp. "I bought SILK! I couldn't even RETURN it!" You're crying, you're slapping your naked thigh. Your uncle looks frightened. Then his stomach begins to shake, all by itself. It sounds like a tuba.
+    You're holding each other up. You're howling with laughter beside a hole with a coffin in it, a bankrupt in rouge and a swindler in nothing at all. "The CAT!" roars Zvonko. "I sold my WATCH for the CAT!" The gentleman in grey has written *lack of clarity* and underlined it *twice*.
+* "The hip. You'd saved up for the hip." Kneel down. Put your hands round his bad leg. [reputation+16, exposure+10, kneltouncle] -> g4_snow
+    You don't know what else one could do. You're kneeling in the snow, bare, in front of a pair of ladies' boots size forty-six.
+    "Get *up*," says Zvonko, horrified. "They're all watching."
+    "Does it hurt?"
+    "Only when it snows," says Zvonko. It's snowing.
+    You've got your forehead against his knee. You're so ashamed that there's no room for anything else in you. It's got to the very bottom, and then it's strange, it's quite firm there. You can stand on it. "I'll get it back," you say into the lace. "The hip. I don't know how. I'll get you a *hip*."
+    There's a sniff above you. It's got a moustache.
+* Go to the gentleman in grey. "He's not dead. So I don't owe you a cent. Isn't that RIGHT?" [leverage+17, thrill+10, beatbank] -> g4_snow
+    He leafs. He leafs again. He's got cold fingers.
+    You're standing in front of him, naked, with your hands on your hips and your nose right up to his tie. You're blushing, but you're blushing with your chin out. "'*On the death of,*'" reads the gentleman. "Hm. '*Until then free of interest.*'"
+    "HOW long till then?" you ask.
+    Everybody looks at Zvonko. He's standing there in rouge, he's straightening his wig. "My mother lived to a hundred and *three*," says Zvonko.
+    There's a noise from the fishwives that's not suitable for a cemetery. The gentleman closes his folder. "I'd recommend," he says, "that he takes care of himself."
+* Refuse the inheritance. "I don't want it! I've never wanted any of it! I wanted..." You can't get any further. [exposure+12, reputation+11] -> g4_snow
+    Two thousand people lean forward. The torches crackle.
+    What did you want? You've got your mouth open. You look down at yourself, as though it might be written there. There's nothing there: skin, gooseflesh, a mark from a brass handle, a feather.
+    "I wanted somebody to say that it's *all right*," you say. "Every time. That's what I bought with it." You're blushing so hard that it hurts. "It never lasted till I got to the taxi."
+    Nobody says anything. Then someone does. It's the vet. "It's *not* all right," says the small old man sternly. He's taking off his scarf. "But come here, you'll catch your death."
+
+:: g4_snow
+!show zvonko soft
+!sound rain
+{laughedgrave ? You've still got the hiccups, both of you, in turns. | {kneltouncle ? You've got two round red knees. He's holding your hand. There's nothing in it. | {beatbank ? The gentleman in grey has stayed. He'd like to know what happens next. | You're wearing a vet's scarf. It's long. It isn't *that* long.}}}
+The torches are burning low. The grave's still open. There's a whole band, there's a horse, there's a broken coffin full of feathers. There are four hundred workers in the last rows, you hadn't noticed them before. They're standing there with their caps in their hands and look at Zvonko, and then, since he's looking at you, at you.
+There's nothing left that anybody could blackmail you with. There's not one lie that hasn't had its turn. You're naked and frozen and hoarse, you're the best-known behind in Croatia.
+"I've run out of dares," says your uncle. He's turning his phone over. "I'd only planned the game as far as *here*."
+!heart
+? They're all waiting for you: the living, the bankrupt and the brass section. What does somebody do who's got nothing left to lose?
+* "Give me page four. I accept. All two million. Who knows how to stuff a MATTRESS?" [reputation+15, thrill+10] -> z_heir
+    Four hundred caps go up.
+* "Vesna? Is that death certificate valid?" Hold out your hand. "Then sit DOWN, Uncle. You've got no say here." [leverage+18, thrill+9] -> z_dead
+    "I've *stamped* it," says the lawyer. Something like happiness spreads over her face.
+* You don't want two million of anything. There's just one person here you'd like to go home with. [reputation+7] -> g5_home
+    You wipe your nose on the back of your hand.
+* Refuse. All of it. Turn round and go, quickly, before they're nice to you. [thrill+7] -> g6_gate
+    The snow squeaks under your bare soles.
+
+:: g5_home
+!show dino soft, zvonko soft
+Dino Marić has packed up his trombone. He's standing by the horse. He's got one glove on, and he's holding out the other. It's a small thing, for somebody with nothing on.
+Behind you your uncle's sitting on the edge of his grave, in a crooked wig. He's got nowhere to go either. They sealed his flat on Tuesday.
+!heart
+You're naked, you're blushing in the dark. You've asked people for money seventy-one times. You've never asked for anything *else*.
+? How do you do it, without the eyes, without the quivering lip?
+* "I'm cold. That's not a trick." Take the glove. Take the hand as well. [thrill+14, exposure+5] -> z_slide
+    "Which one of you?" says Dino. He means the fingers. They're all blue.
+* "Uncle? Is there any of that dreadful coffee left?" [reputation+15] -> z_sunday
+    He looks up. "It's Friday," says Zvonko.
+* Refuse to go home. "It's paid for, the hole, isn't it? Nobody's used it! WHO WANTS A GO?" [thrill+12, leverage+8] -> z_wake
+    There's a murmur. A fishwife rolls up her sleeves.
+
+:: g6_gate
+!show tomo cold
+You've got as far as the gate. You can hear them calling, and you walk faster, bare, with your arms round yourself.
+Tomo's standing under the arcade with the gentleman in grey. They've got their heads together. "Ah, cousin," says Tomo. He's smiling with all of his teeth. "We've been thinking. The bank's prepared to be generous. There's a shop window. There's a *bed* in it. You were so good today."
+In front of the gate there's the hearse, the real one, the car. The driver has gone for a sausage. The key's in it. The heater's running.
+And next to the gate, in the snow, sits a cat. It's grey. It's got one white paw. It's looking at you like somebody who's been waiting in a car park for *six years*.
+!heart
+? Your teeth are chattering so much that you can hardly think. Behind you there are torches coming.
+* "How generous?" You're so tired. You'd so like to lie down. [leverage+5, reputation+4] -> z_window
+    "It's got *seven zones*," says the gentleman in grey.
+* The hearse. It's warm, it's long, it's got a full tank. [thrill+14, exposure+6] -> z_south
+    The seat's heated. You could weep.
+* Refuse to run. Turn back. "The hole's PAID for! It's a shame to waste it! Who wants a go?" [thrill+12, reputation+9] -> z_wake
+    The torches stop. Two thousand people look at each other.
+* Crouch down. Hold out your hand. "...Bruno?" [thrill+13] -> z_bruno
+    He's got a scar on his flank, exactly where the kidney is. And another one.

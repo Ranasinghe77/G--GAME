@@ -1,0 +1,61 @@
+:: hook
+There's a text on your phone. *Your parcel could not be delivered. The recipient is deceased.*
+You're the recipient.
+You touch your face. It's warm. You're standing in the hall in your bare feet.
+*If this is an error,* it says, *please reply ALIVE.*
+You type it. Your thumb hovers. It's a ridiculous thing to have to prove.
+*Thank you,* the parcel service writes. *Can anybody confirm that?*
+Down in the street the van's got its engine running. The driver's leaning out and looks up along the windows, one after the other.
+? It's got a very small box on the front seat. There are holes in the lid.
+* Go to the window as you are. Wave. [exposure+7, thrill+4]
+    He looks. He ticks something off. "*That'll do*," he shouts.
+* "Yes. Me. I noticed it only yesterday." [reputation+8]
+    *Congratulations,* writes the parcel service. *Most people never get back to us.*
+* "What's in the parcel?" [leverage+7]
+    *We're not allowed to look. It's sneezed twice.*
+
+:: echo_zvonko {if end=heir or end=dead or end=wake or end=south}
+~ zvonko
+< I've got a new telephone. I don't know how one switches off the dots
+* > You don't. They stay [thrill+7]
+    < Then everybody can see that I'm thinking about what to say
+    < That's worse than being naked
+* > How's the hip? [reputation+8]
+    < It clicks. I say it's the castanets
+* > Are you eating anything except eggs? [leverage+5]
+    < I've made soup. I had to call the fire brigade. Nice people. They had two helpings
+
+:: echo_dino {if end=slide or end=wake or end=heir or end=bruno}
+~ dino
+< We've got an anniversary, a wedding and a retirement. Nobody's dead this week. The tuba's quite depressed
+* > Play something slowly [thrill+8]
+    < On my own?
+    < The tuba's gone home now
+* > Did you get paid? [leverage+6]
+    < In dumplings. I've saved you nine. Eight
+* > I dreamt about mackerel [reputation+7]
+    < So do I. In mine you're not cold
+
+:: echo_vesna {if end=dead or end=window or end=sunday or end=bruno}
+~ vesna
+< I've had the chain cut off my wrist. I keep looking for my briefcase
+* > What's in it now? [leverage+7]
+    < A sandwich. It's all mine
+* > Do you miss the swearing? [thrill+7]
+    < I've got a list. I read it out in the bath
+* > Page two was the worst, wasn't it? [reputation+7]
+    < No. There was a page nine. He'd crossed it out himself
+    < It just said: "she's got my laugh, tell her that some time"
+
+:: echo_tomo {if end=slide or end=sunday or end=window or end=south}
+~ tomo
+< Cousin. I've got this sign. BARIĆ & SON. It's three metres long. Nobody wants to buy it
+* > Take off the "& SON" [leverage+7]
+    < Then it just says Barić
+    < That's what I'm called
+    < Funny, I'd never thought of that
+* > Send him a card [reputation+8]
+    < What do you write on it?
+    < I've written "It's Tomo". Is that enough?
+* > Can you still dance? [thrill+7]
+    < There's a pole in the garage. I'm not saying any more than that
