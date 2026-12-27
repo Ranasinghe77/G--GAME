@@ -1,0 +1,51 @@
+== 1 | Before Dawn | floating-market-boathouse
+
+:: the_boathouse_steps
+The boathouse steps go down into the canal, stone, wet, in the grey before dawn, and the canal is full. Boats. Long. Narrow. Wooden. Hundreds. Thousands. Moored. Side by side. Bow to stern. From bank to bank. And in them, the sellers. In wide straw hats. Fruit. Flowers. Noodles. Coconuts. Getting ready. And mist. White. On the water. Between the boats.
+And on the banks, people. Five thousand. On the steps. On the bridges. On the balconies of the old houses. Waiting.
+And you're in a swimsuit. Saffron. Bright. Like marigolds. Long sleeves. High neck. Close. And bare feet. And a saffron ribbon in your hair.
+And Mali, thirty-one, in a loose shirt and a straw hat, ties the ribbon.
+mali: Dawn queen. Across the market. Boat to boat. Your feet don't touch land. To the junction. To Somchai's boat. And the gong.
+mali: Four places on the water. The bridge. The fruit boats. The customs steps. The junction. All joined. Each one has a way out.
+mali: Boatwomen everywhere. Five years. Never once crossed it on the water.
+And out on the misty water, the first lanterns on the boats come on. One. Ten. A hundred.
+? You're on the wet stone boathouse steps going down into a canal packed bank to bank with thousands of long narrow wooden boats where sellers in wide straw hats get their fruit, flowers and noodles ready in the grey mist before dawn, five thousand people wait on the banks, bridges and balconies, and the first lanterns are coming on across the water.
+* Step straight from the bottom step onto the nearest boat. [first_step]
+    You step straight from the bottom step. Onto the nearest boat. And it rocks. And the seller in it, an old woman with a basket of mangoes, grabs your arm. And laughs. And the bank cheers.
+* Wait on the steps until a hundred lanterns are lit, then step onto a boat. [waited_lanterns]
+    You wait on the steps. Until a hundred lanterns are lit. Gold. In the mist. All over the water. And then you step onto a boat. In saffron. And the bank sighs.
+* Run down the steps and leap onto a boat two out from the bank. [leapt_boat]
+    You run down the steps. And leap. Onto a boat. Two out from the bank. In saffron. And land. In a pile of flowers. And the flower seller screams. And then laughs. And the bank roars.
+-> the_lantern_canal
+
+:: the_lantern_canal
+{if first_step}
+The old woman with the mangoes keeps hold of your arm for the first three boats, and then lets go, and tells you that you'll do, and sits back down.
+{elif leapt_boat}
+You climb out of the pile of flowers with petals stuck all over your saffron, and the flower seller brushes them off you, still laughing, and points you on.
+{/if}
+The lantern canal. The first stretch. Narrow. Between the old houses. And the boats packed so tight you could walk across them like a floor. And every boat has a lantern now. Hanging. From a pole. Paper. Red. Yellow. Glowing. In the mist. And their light on the water. And on you.
+And you step. Boat to boat. In saffron. And the sellers hold their lanterns up. To light your feet. And the houses on both sides. Their windows open. And faces. Leaning out. Calling. Good morning, dawn queen.
+And one boat has a monkey on it. Small. In a little red coat. Sitting on a pile of bananas. Watching you.
+And at the end of the lantern canal, the first bridge. Grey. In the mist.
+? You're stepping in saffron boat to boat down the narrow lantern canal between old houses where the boats are packed so tight they make a floor, every seller holds up a glowing paper lantern to light your feet, faces lean out of the open windows on both sides calling good morning to the dawn queen, and a small monkey in a red coat watches you from a pile of bananas.
+* Bow to the monkey on the bananas as you pass. [bowed_monkey]
+    You bow to the monkey. On the bananas. As you pass. And it looks at you. And bows back. Or seems to. And the whole canal laughs. And the seller says it's never done that before.
+* Take a lantern from a seller and carry it ahead of you down the canal. [carried_lantern]
+    You take a lantern. From a seller. Red. Paper. Glowing. And carry it ahead of you. Down the canal. In saffron. And the faces in the windows see the dawn queen bringing a light. And cheer.
+* Call good morning back to every window. [called_windows]
+    You call good morning back. To every window. In saffron. Left. Right. Left. Up. And the windows laugh. And call back. And the canal is full of good mornings.
+-> the_first_bridge
+
+:: the_first_bridge
+{if carried_lantern}
+You hand the red lantern back to a seller at the foot of the first bridge, and she hangs it on her pole, and says it's the luckiest lantern on the river now.
+{/if}
+The first bridge. Old. Stone. Arched. Over the canal. With people on it. Packed. Leaning over. And under it, the boats. Squeezed. Packed. And you cross under the bridge. Boat to boat. In saffron. Stepping. From bow to bow. And the bridge above sees you. Right below. And reaches down. And drops flowers.
+And past the bridge, the canal splits. Two ways.
+Left. The fruit boats. Big ones. Piled. Bright. Mangoes. Pineapples. Rambutans. A crossing of boats. Wide.
+Right. The flower barges. Slow. Low. And beyond them, the old customs house steps.
+? You're crossing in saffron from bow to bow of the packed boats under the old arched stone first bridge as the crowd on it leans over to drop flowers on you, and past the bridge the canal splits: left to the wide crossing of big boats piled with mangoes, pineapples and rambutans, or right past the slow low flower barges to the old customs house steps.
+* Go left across the fruit boats. [to_fruit] -> the_fruit_way
+* Go right across the flower barges towards the customs steps. [to_flowers] -> the_flower_barges
+* Climb up and stand on the bridge's arch for a moment, then go left across the fruit boats. [on_arch] -> the_fruit_way

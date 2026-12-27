@@ -1,0 +1,31 @@
+== 2 | The Fruit Boats | floating-market-fruit
+
+:: the_fruit_way
+{if on_arch}
+You climb up the bridge's carved side and stand on the very top of the arch in saffron in the mist, and five thousand people see the dawn queen on the bridge, and then you climb down onto a fruit boat to a roar.
+{/if}
+The way to the fruit boats. A line of boats. Long. Narrow. Low. Selling coconuts. With the tops cut off. And straws. And you step along them. Bow to bow. And each seller holds out a coconut. And you drink. Or don't. And step on.
+And the mist lifting. A little. And the sky. Pink. In the east.
+? You're stepping in saffron from bow to bow along a line of long low boats selling coconuts with their tops cut off and straws in them towards the fruit boats, each seller holding one out to you as you pass, while the mist lifts a little and the sky turns pink in the east.
+* Drink from one coconut and pass it to the next seller. [drank_coconut]
+    You drink from one coconut. Cool. Sweet. And pass it to the next seller. And she drinks. And laughs. And passes it on. And it goes all the way down the line.
+* Step along the boats without touching anything, balancing on the gunwales. [balanced_gunwales]
+    You step along the boats. Without touching anything. Balancing on the gunwales. In saffron. Arms out. And the sellers lean back. To keep the boats steady. And cheer every step.
+* Help a seller push her coconut boat out of the way of the next one. [pushed_boat]
+    You help a seller. Push her coconut boat. Out of the way of the next one. With your feet. And it swings. And she laughs. And the next boat swings into its place.
+-> the_fruit_boats
+
+:: the_fruit_boats
+{if balanced_gunwales}
+You step off the last coconut boat's gunwale onto the fruit boats with the sellers behind you still holding their boats steady out of habit.
+{elif pushed_boat}
+The coconut seller you helped waves her paddle at you as you step on to the fruit boats, and shouts that you can work for her any morning.
+{/if}
+The fruit boats. A crossing. Wide. Where four canals meet. And the boats. Big. Wooden. Piled. Mountains of fruit. Mangoes. Yellow. Pineapples. Rambutans. Red. Hairy. Durian. Spiky. Papaya. Dragon fruit. Pink. And the smell. Sweet. Everywhere. And the biggest boat in the middle. With a woman. Fifty. Strong. In a wide hat. Laughing. Pornthip.
+pornthip: Thirty years I've sold fruit here. Climb up. Stand on the pile. Everyone does on opening day. No one does it in a swimsuit.
+And from the fruit boats, three ways. Across. To the customs steps. On. Down the main canal. To the junction. Or off. Down a quiet back canal. Narrow. Empty. Where nobody goes.
+? You've reached the wide crossing where four canals meet and big wooden boats are piled with mountains of mangoes, pineapples, rambutans, durian, papaya and pink dragon fruit, and the strong laughing fruit seller on the biggest boat says everyone stands on the pile on opening day but nobody in a swimsuit, and from here you can cross to the customs steps, go on down the main canal to the junction, or slip off down a quiet empty back canal.
+* Cross the boats to the old customs house steps. [fruit_to_customs] -> the_noodle_boats
+* Go on down the main canal towards the junction. [fruit_to_junction] -> the_main_canal
+* Slip off down the quiet back canal. [back_canal] -> canal_end
+* Climb Pornthip's mountain of mangoes first, then go on towards the junction. [climbed_mangoes] -> the_main_canal

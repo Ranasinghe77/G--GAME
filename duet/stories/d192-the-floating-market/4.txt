@@ -1,0 +1,42 @@
+== 4 | The Steps and the Canal | floating-market-junction
+
+:: the_customs_steps
+{if wore_garlands}
+You come off the flower barges still wearing a dozen garlands, and the people on the customs steps reach out to touch the marigolds.
+{elif lay_jasmine}
+The jasmine barge drifts in against the customs steps with you still lying in it, and the women push it the last few feet and help you up.
+{elif ate_noodles}
+You hand back your empty bowl to the cook and step off the last noodle boat with the taste of ginger in your mouth.
+{/if}
+The old customs house steps. Stone. Wide. Old. Going down to the water. In front of an old building. Yellow. With shutters. And a clock. Stopped. And the steps. Packed. With people. Sitting. Watching the market.
+And the rule. Your feet don't touch the land. And the steps are land.
+And from the customs steps, two ways. On. Along the boats. To the junction. Or stop. And sit. On the steps. And let the market go on without you.
+And the sun. Coming up. Over the roofs. Red. And the mist burning off the water.
+? You've come to the wide old stone customs house steps in front of a yellow shuttered building with a stopped clock, packed with people sitting to watch the market, and your feet mustn't touch the land, so you can go on along the boats to the junction or stop, sit on the steps and let the market go on without you as the red sun comes up and the mist burns off.
+* Go on along the boats to the junction. [customs_to_junction] -> the_main_canal
+* Step off the boat onto the steps and sit down. [sat_steps] -> steps_end
+* Stand on the very edge of the last boat in front of the steps and wave, then go on to the junction. [waved_steps] -> the_main_canal
+
+:: the_main_canal
+{if climbed_mangoes}
+You climb Pornthip's mountain of mangoes, in saffron, and stand on top, and the whole crossing roars, and then you slide down the other side of it and step on.
+{elif waved_steps}
+The people on the customs steps wave back at you all at once, hundreds of hands, and you turn and go on along the boats.
+{elif ladled_soup}
+The buyer you served is still telling everyone near the customs steps that the dawn queen ladled his soup when you step out into the main canal.
+{elif gave_garlands}
+Half the people on the bank behind you are wearing your garlands when you step out into the main canal.
+{elif fruit_to_junction}
+Pornthip shouts after you from the top of her fruit pile that she'll be watching from the junction, and pushes her big boat off to follow you down the main canal, paddling hard.
+{elif customs_to_junction}
+The people on the customs steps stand up, all of them, and follow you along the bank, so that the dawn queen comes down the main canal with a crowd walking beside her.
+{elif drank_coconut}
+The coconut is still going down the line of sellers behind you when you step out into the main canal.
+{/if}
+The main canal. Wide. Long. Straight. And packed. Boats. Every kind. Fruit. Flowers. Noodles. Fish. Pots. Hats. Bright. Colours. Everywhere. And the banks. Both sides. Five thousand people. And the sun. Up now. Gold. On the water. And the mist gone.
+And you cross. Boat to boat. In saffron. Down the main canal. And the boats make a path. Pushing. Pulling. So you can step from one to the next. And the sellers cheer. And the banks cheer.
+And ahead, the junction. Where the great canals meet. And in the middle, a boat. Painted. Red. Gold. Old. With a gong. Hanging. Bronze. And an old man. Standing. With a hammer.
+? You're crossing in saffron boat to boat down the wide packed main canal of fruit, flower, noodle, fish, pot and hat boats in the gold sunrise with the mist gone, the sellers pushing and pulling their boats to make a path for you as both banks cheer, and ahead at the junction of the great canals an old painted red and gold boat carries a bronze gong and an old man with a hammer.
+* Cross the last boats to the market master's boat. [to_master] -> the_junction
+* Run the last boats as fast as you can to the junction. [ran_last] -> the_junction
+* Stop on the last boat before the junction and let the market master see you coming. [stopped_last] -> the_junction

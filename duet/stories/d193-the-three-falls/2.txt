@@ -1,0 +1,40 @@
+== 2 | The Veil and the Thunder | three-falls-middle
+
+:: the_veil_ledge
+The Veil ledge. A shelf of rock. Narrow. Halfway down the cliff. Beside the Veil fall. And the water. Thin. White. Falling past you. So close you could touch it. And the spray. Cold. Fine. Like smoke. On your arms. In coral.
+And a rope. Fixed. To the rock. Along the ledge. And you hold it. And go. Step by step. And the terraces. Across the gorge. Watching. Four thousand. Silent now. Because the ledge is narrow. And the drop is long.
+And at the end of the ledge, two ways.
+Behind the Veil. Through the falling water. Into the cave. Dark. Hidden. Where nobody can see you.
+Or across. Along a crack in the rock. To the Thunder. Where the rocks are. And the noise. And everyone sees.
+? You're edging along the narrow rope-fixed rock shelf halfway down the cliff beside the thin white Veil fall with its cold spray on your coral sleeves while four thousand people on the terraces go silent at the drop, and at the end of the ledge you can step through the falling water into the hidden cave behind the Veil or cross along a crack in the rock towards the roaring Thunder.
+* Step through the Veil into the cave behind it. [into_cave] -> the_veil_cave
+* Cross along the crack in the rock to the Thunder. [veil_to_thunder] -> the_thunder_shelf
+* Let go of the rope and stand on the very edge of the ledge in the spray, then step into the cave. [edge_spray] -> the_veil_cave
+
+:: the_thunder_lip
+The Thunder lip. The very edge. Where the fall goes over. A shelf of rock. Smooth. Wet. And the river above. Brown. Fast. Coming. Out of the jungle. Over the edge. Right beside you. A wall of water. Going down. And the sound. Not a roar here. A rush. Huge. Like wind.
+And a ladder. Old. Wood. Bamboo. Tied with vines. Going down. Beside the fall. To the rocks. And a guide. At the top. Twenty-six. Holding it steady. Grinning.
+And the terraces. Across the gorge. See the rain queen. At the lip of the Thunder. Right where the water goes over. In coral. And four thousand people stand up.
+And the spray. Rising. From below. Up past you. And the light in it. Rainbows. Little ones. Everywhere.
+? You've come to the smooth wet lip of rock where the fast brown river pours over the edge as the Thunder fall right beside you with a huge rushing sound, a guide holds steady an old bamboo ladder tied with vines that goes down beside the fall to the rocks, little rainbows hang in the rising spray, and four thousand people on the terraces stand up to see the rain queen at the very edge.
+* Lie flat on the lip and look straight down the fall before you climb down. [looked_down]
+    You lie flat. On the lip. In coral. And look straight down. The fall. All the way. To the pool. Far. White. Churning. And the terraces gasp. And you get up. And climb down the ladder. And they breathe again.
+* Climb down the bamboo ladder facing out, towards the terraces. [ladder_out]
+    You climb down the bamboo ladder. Facing out. Towards the terraces. In coral. Your back to the rungs. Feeling for each one with your heels. And four thousand people see the rain queen coming down the cliff looking straight at them. And roar.
+* Put a hand into the river where it goes over, then climb down the ladder. [hand_river]
+    You put a hand. Into the river. Where it goes over. And it pulls. Hard. At your fingers. At your arm. And the guide grabs your other hand. And you pull back. Laughing. And climb down the ladder.
+-> the_thunder_rocks
+
+:: the_thunder_rocks
+{if ladder_out}
+You step off the bottom of the bamboo ladder still facing the terraces, and turn round to the rocks, and the guide at the top whoops.
+{/if}
+The Thunder rocks. Big. Black. Round. Wet. Beside the Thunder fall. Going down. Like giant steps. And the fall. Right there. Huge. Pouring. Brown. Roaring. So loud you can't hear yourself. And the spray. A storm of it. Blowing. Sideways. And the rocks shake.
+And you go down. Rock to rock. In coral. Climbing. Jumping. Sliding. And the terraces see you. Close to the Thunder. A coral spot in the spray. And roar. But you can't hear them. Only the Thunder.
+And at the bottom of the rocks, two ways.
+On. Down. To the shelf above the Thunder pool. Where Rara waits.
+Or across. A ledge. Low. Wet. Under an overhang. To the Stair. Where the water's gentle. And the terraces are closest.
+? You're climbing, jumping and sliding in coral down the big round black rocks beside the huge roaring brown Thunder fall in a sideways storm of spray so loud you can't hear the terraces cheering, and at the bottom of the rocks you can go on down to the shelf above the Thunder pool where the guide waits or cross a low wet ledge under an overhang towards the gentle Stair.
+* Go on down to the shelf above the Thunder pool. [to_shelf] -> the_thunder_shelf
+* Cross the low ledge under the overhang to the Stair. [thunder_to_stair] -> the_stair_pool
+* Climb right into the edge of the fall for a moment, then go on down to the shelf. [into_fall] -> the_thunder_shelf
