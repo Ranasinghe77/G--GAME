@@ -1,0 +1,62 @@
+== 3 | The Reef and the Jellies | aquarium-reef
+
+:: the_reef_hall
+{if to_platform}
+From the platform, you climb back down the ladder and slip through the keepers' sluice gate into the next tank, and two hundred people come running down the gallery stairs to find out where you've gone.
+{elif swam_turtle}
+You swam the whole length of the tunnel with the old turtle beside you, slow and calm, and the guests underneath followed you along the tunnel like a crowd following a parade.
+{elif hand_glass}
+You swam down and pressed your hand flat to the top of the tunnel, and underneath, a hundred hands came up and pressed against the other side of the glass, against yours.
+{/if}
+The reef hall. A long dark room with one whole wall of glass. And behind it, a coral reef. Pink. Orange. Purple. Yellow. Fish in every colour. Clownish ones and striped ones and ones like little blue jewels. All lit like a summer day under the sea.
+And the guests fill the hall. On the dark side of the glass. Sitting on benches. Standing. Leaning on the glass with their champagne.
+And you swim into the reef. In silver. With Rosalind. And float. In the middle of all the colour. And the little fish come. Hundreds. And swirl round you.
+And at the back of the reef, a little gap in the rocks. And through it, light. The penguin beach.
+? You're floating in the middle of the brightly lit coral reef behind the long glass wall, with hundreds of little fish swirling round your silver swimsuit and the guests in the dark hall pressed to the glass.
+* Float perfectly still in the middle of the reef and let the fish settle round you. [floated_still] -> the_jellyfish
+* Swim right up to the glass and look at the guests the way they're looking at you. [looked_back] -> the_jellyfish
+* Swim through the gap at the back of the reef towards the light. [through_gap] -> the_penguin_beach
+
+:: the_penguin_beach
+The gap opens onto the penguin beach. A pool. And a fake rocky shore. And a beach of white pebbles. And penguins. Forty of them. Black and white. Standing about. Waddling. Diving off the rocks. And a window on the far side, where the guests have run round to look.
+And you come up through the water. In silver. And climb out. Onto the beach. Among the penguins.
+And they look at you. All forty. With their heads on one side. And then one of them waddles up. And stands next to you. And looks at the guests too.
+And the guests on the other side of the window laugh until they cry.
+? You've surfaced in the penguin pool and climbed out onto the pebble beach in your silver swimsuit, forty penguins are looking at you with their heads on one side, and the guests have run round to the window and are crying with laughter.
+* Waddle along the beach with the penguins, the way they do. [waddled]
+    You waddle along the beach. With the penguins. The way they do. Arms out. Little steps. In silver. And they waddle with you. A line of them. Behind you. And the guests at the window are helpless with laughter.
+* Stand at the top of the rocks and dive in when the penguins do. [dived_penguins]
+    You climb to the top of the rocks. With the penguins. And when they dive, you dive. All together. A splash of black and white and silver. And come up together. And the guests at the window cheer.
+* Sit on the pebbles very still and let the penguins come to you. [sat_pebbles]
+    You sit on the pebbles. Very still. In silver. And let the penguins come. One by one. Curious. And they stand round you. Close. Forty of them. And one of them puts its beak on your knee. And the guests sigh.
+-> the_jellyfish
+
+:: the_jellyfish
+{if through_gap}
+From the penguin beach, a keeper wraps a towel round your shoulders and walks you down a corridor that smells of fish and salt, and opens a door, and the dark of the jellyfish room swallows you both.
+{/if}
+The jellyfish room is dark. Completely. Except for the tanks. Round. Glowing. Blue and purple and pink. Full of jellyfish. Drifting. Pulsing. Trailing long threads. Like slow lights in the dark.
+And in the middle of the room, a tank like the others. But empty. Round. Clear. Lit blue. Waiting.
+And Rosalind says: The empty one's for you. No jellies. Just water. And you, glowing.
+And you slip in. In silver. And float. In the middle of the dark room. In a round tank of blue light. Surrounded by tanks of jellyfish. Glowing. And your scales catch the blue. And the purple. And the pink. And you glow too.
+And the guests stand in the dark round you. Silent. Eight hundred. In evening dress. Like people in a church.
+And in the corner of the room, behind a curtain, a brass diving bell. Old. With a round window. On a chain. Over a deep shaft of water.
+? You're floating in a round tank of blue light in the middle of the dark jellyfish room, glowing among the drifting jellies, with eight hundred guests standing silent in the dark round you.
+* Drift slowly round and round the tank with your arms out like a jellyfish. [drifted_jelly] -> the_ballroom
+* Float upside down in the middle of the tank, perfectly still, glowing. [upside_jelly] -> the_ballroom
+* Climb out and go behind the curtain to the old brass diving bell. [to_bell] -> the_diving_bell
+
+:: the_diving_bell
+Behind the curtain, a little round room. Brass and rivets. Old. And the diving bell. A great brass ball with a round window in the front, hanging on a chain over a deep shaft of seawater. The old way the aquarium's founder used to go down into the tanks, fifty years ago, before scuba.
+And beside it, an old man. Seventy-nine. Thin. Bent. In a dinner jacket too big for him. With a stick. And very bright eyes. Sylvester Quayle. Who built the aquarium.
+sylvester: I built the great tank. Fifty years ago. With my own hands. And I've never been inside it. Never once.
+sylvester: This bell goes down the shaft and along to the ballroom. Under the floor. Up into the big window. I built it for my wife. She never used it.
+And he opens the hatch of the bell.
+? Behind the curtain in the jellyfish room, the old founder of the aquarium has opened the hatch of the brass diving bell that runs under the floor to the ballroom's great window, and told you he has never been inside his own tank.
+* Climb into the diving bell and ride it down the shaft to the ballroom. [rode_bell]
+    You climb into the diving bell. Through the hatch. In silver. And it's small. Brass. Warm. With a little seat. And the round window. And he closes the hatch. And it goes down. Into the water. Into the dark. Along. Under the floor. With bubbles going past the window. And then up. Into blue.
+* Ask Sylvester to ride down in the diving bell with you. [asked_sylvester]
+    You ask Sylvester to ride down with you. And he looks at the bell. For a long time. And then gets in. Slowly. And sits beside you. And the hatch closes. And it goes down. And he puts his old hand on the window. And says: Oh.
+* Ask him to tell you about his wife before you go down. [asked_wife]
+    You ask him about his wife. And he tells you. That she was a swimmer. That she wanted to swim in the great tank. That he built the bell so she could go down without getting wet. And she laughed and said: I want to get wet. And then you climb in.
+-> the_ballroom

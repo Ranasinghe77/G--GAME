@@ -1,0 +1,50 @@
+== 3 | The Second Act | circus-rings
+
+:: horses_two
+{if pie_self}
+You put the pie in your own face. And take a bow. With custard dripping off your plume. And Otto takes off his top hat to you. And the twelve clowns all fall over at once. And two thousand people laugh until they cry.
+{elif sat_hoop}
+You sat in the gold hoop at the top of the tent, turning slowly in the spotlight, in scarlet and gold, and two thousand people watched you go round with their mouths open. And then you climbed down.
+{elif hung_hoop}
+You hung from the gold hoop by your hands over the net, for a moment, in scarlet, in the spotlight, and two thousand people screamed. And then you dropped into the net and bounced, and they cheered.
+{/if}
+Act two. The horse ring. And this time, the horses are running. Fast. All six. Round and round. With Esperanza standing on two of them, one foot on each. And the band playing something wild.
+And she sees you come in. And whistles. And the horses slow. And she jumps down. And leads out Lucero. The old one. And says: Second act. Ride him through the hoops.
+And there are hoops. Paper. Held up on poles by circus hands round the ring. Painted with stars.
+? It's the second act, you're back in the horse ring, and the rider wants you on her old horse Lucero to ride him through the paper hoops held up round the ring.
+* Ride Lucero through every paper hoop, sitting up, waving. [rode_hoops] -> hoop_three
+* Stand up on Lucero's back and go through the last paper hoop standing. [stood_hoops] -> clowns_three
+* Ride Lucero round the outside of the ring, past the front benches, so everyone can touch his mane. [touched_mane] -> hoop_three
+
+:: clowns_two
+{if stood_lucero}
+You stood on Lucero's back with your arms out while Esperanza led him round the ring, slow, steady, in scarlet and gold, and two thousand people stood up. And Esperanza said: That's how I stood on him when he was two.
+{elif lay_lucero}
+You lay back along Lucero's back with your plume hanging down while he walked round, and the old horse walked so gently that the benches went quiet, and then sighed, all of them, together.
+{elif stood_platform}
+You stood on the platform at the top of the tent with the catcher and waved down at two thousand people, a scarlet figure high in the roof, and they waved back, all of them, and then you climbed down.
+{/if}
+Act two. The clown ring. And the clowns are ready this time. They've built something. A seesaw. A long wooden plank on a barrel. And at one end, a chair. And at the other end, a very fat clown on a stepladder, about to jump.
+And Otto, in his top hat, points at the chair. And bows.
+And you understand. You sit in the chair. The fat clown jumps. And you fly. Up. Into a big pile of foam on the other side.
+And two thousand people start chanting: Sit! Sit! Sit!
+? It's the second act in the clown ring, where the clowns have built a seesaw with a chair on one end and a large clown about to jump on the other, and two thousand people are chanting for you to sit.
+* Sit in the chair and fly into the foam. [flew_foam] -> horses_three
+* Swap places and make Otto sit in the chair while you jump on the seesaw. [swapped_otto] -> hoop_three
+* Sit in the chair holding Otto's hand, and fly together. [flew_otto] -> horses_three
+
+:: hoop_two
+{if sidesaddle_lucero}
+You sat side-saddle on Lucero and waved to the benches as he went round, and he stopped by the front row, every few steps, so people could reach out and stroke his nose.
+{elif pie_otto}
+You threw the pie straight back in Otto's face. And he stood there. Dripping. For a very long time. And then took off his top hat and bowed. And two thousand people screamed with laughter.
+{elif confetti_buckets}
+You stood still with your arms out and twelve clowns threw twelve buckets of confetti at you, and you disappeared in a storm of colour, and came out the other side glittering, with confetti stuck to every sequin.
+{/if}
+Act two. The aerial ring. And the hoop has come down. To just above the net. And the catcher is standing beside it. And he says: This time it goes up with you in it. All the way. And I let go of the rope, and you turn on your own.
+And he holds the hoop still. Gold. Wide enough to sit in.
+And the spotlight finds you. And the band goes quiet. Just a drum roll.
+? It's the second act in the aerial ring, the catcher is holding the gold hoop just above the net, and this time he'll pull it all the way to the top of the tent with you in it and let you turn on your own.
+* Sit in the hoop and let him pull you all the way up to the top of the tent. [rose_hoop] -> horses_three
+* Stand in the hoop, holding the rope above it, and let him pull you up standing. [stood_rising] -> clowns_three
+* Lie back across the bottom of the hoop with your arms hanging down as it rises. [lay_rising] -> horses_three
