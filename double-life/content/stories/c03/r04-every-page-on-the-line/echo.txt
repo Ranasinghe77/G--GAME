@@ -1,0 +1,57 @@
+:: hook
+There's a bed sheet hanging in front of your window.
+It wasn't there yesterday. It's hanging on a line that you've never seen, right across the street, from your gutter to the one opposite. The wind's blowing into it. There's something printed on it, big and blue.
+*YOU. Third floor. Eats standing up. Laughs at things on her phone, and then looks round to see if anybody's there to show it to. 7 out of 10.*
+You stand there with your toothbrush in your mouth. Down there people are stopping. A cyclist's getting off.
+*Goes to the window now,* it says in the next line. *Goes red.*
+You touch your face.
+? There are two pegs holding it. One's blue. You could reach it.
+* Read on. [thrill+7]
+    There's only one more line. *Has stayed standing there. 8.*
+* Pull it in and wrap yourself in it. [exposure+8]
+    It's still warm from the sun. Down there somebody says "*oh*", disappointed.
+* Take the lipstick. Write underneath: AND WHO'S ASKING? [leverage+7]
+    By the evening there's an answer. It's in pencil. *Somebody with cold feet. Fourth floor. 5.*
+
+:: echo_rafael {if end=ten or end=his or end=song or end=sold}
+~ rafael
+< Good morning. This is your boiler
+* > I haven't got a boiler! [thrill+7]
+    < I know. I just wanted to see how that feels from the other side
+* > Two sugars? [reputation+7]
+    < Stirred
+    < I'm standing at the front door with it. I've been saying my name into this thing for ten minutes. There's an old lady here who says that I ought to say it with more FEELING
+* > What have you got on, Washerman? [leverage+8]
+    < Everything. Why
+    < Oh
+
+:: echo_macarena {if end=friend or end=ten or end=song or end=board}
+~ macarena
+< DARE
+* > It's three in the morning, Macarena [reputation+6]
+    < Then nobody'll see you. Balcony. Fandango. My garter. You've still got it, I KNOW you've still got it
+* > You're a respectable woman! [leverage+6]
+    < My husband's holding the ladder
+* > What do I get for it? [thrill+9]
+    < A seven. Maybe. It depends on the finish
+
+:: echo_curro {if end=tower or end=other or end=friend}
+~ curro
+< There is a pigeon sitting on your window sill. It is a grey one. Please don't pretend to take anything away from her
+* > What does she want? [thrill+6]
+    < To see if you still look out
+* > She's got a note on her leg [reputation+7]
+    < Yes. I wasn't sure about the telephone
+    < It says "soup"
+* > Can you see me from up there? [exposure+8]
+    < Yes. I'm not looking the other way
+
+:: echo_encarna {if end=other or end=board or end=his or end=sold or end=ten}
+~ encarna
+< It isn't "alot", it's "a lot". Two words
+* > You're reading my messages?! [thrill+7]
+    < I was changing the bed. The phone was lying there
+* > What mark do I get today? [reputation+7]
+    < You left the towel on the floor. 6. You picked it up again. 7
+* > Is it dry yet, Encarna? [leverage+6]
+    < Nearly
