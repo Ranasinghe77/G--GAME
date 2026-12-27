@@ -1,0 +1,56 @@
+== 3 | 3:00 PM: Tide Bell | tide-bell
+
+:: outer_bollard
+Three o'clock Algarve sunshine blazes scorching gold across Faro's shimmering turquoise lagoon while thirty cheering beach diners crowd shoulder to shoulder past striped umbrellas holding frosty green wine stems aloft. Salt spray glints bright along bare coral-orange shoulders as your knotted white sarong flutters lively right beside the sun-bleached timber jetty's outer brass bollard.
+
+Zero tremor shakes your balance clutching both chilled copper oyster bowls steady beside warm bare ribs. Every admiring glance scanning sun-baked planks fuels electric radiant nerve instead of timid fear.
+
+Three yards back across glaring dry wood stands Cláudia Nunes rigid behind mirrored sunglasses, pale strain tightening around smug white shorts realizing soapy slush glistening dark across Plank Four sits exposed wide open beneath blazing sun.
+
+claudia: Bell sounds any second, {name}. Step back over Plank Four right now — or admit loud you chickened past icy water.
+
+{if teresa_pact or teresa_ready or signaled_teresa_plank}
+Right beside the frosted lemon counter rests Teresa Matos gripping her bronze tide bell hammer high — primed to silence thirty cheering diners and expose Cláudia's slicked plank live across the entire oyster dock.
+{/if}
+
+Directly below shimmering water gleams Afonso Soares leaning buoyant off his rocking white wooden skiff bow, dark eyes blazing radiant devotion waiting for whichever fearless strike ends Sunday.
+
+? Thirty beaming diners lean wide past striped shade while Cláudia sweats rigid beside slicked Plank Four, Teresa waits ready by her brass bell, and Afonso smiles electric below inside bobbing turquoise water. How do you finish Salt Jetty?
+* Give Teresa Matos one bright unmistakable nod exposing Cláudia's slick Plank Four trick aloud beside the brass tide bell, forcing the loud host herself barefoot across her own wet timber carrying oysters. [prep_wet_plank_turn] -> end_wet_plank_turn
+* Set both chilled copper bowls calm atop the outer brass bollard and leap laughing into Afonso Soares's rocking white skiff for one overdue sunlit kiss while thirty diners erupt cheering. [prep_skiff_splash] {if afonso_spark or afonso_truth or skiff_smile or held_afonso_gaze} -> end_skiff_splash
+* Untie your fluttering white sarong skirt beaming radiant right at the sun-bleached tip and dive glorious into sparkling turquoise lagoon water unowned. [prep_turquoise_swim] -> end_turquoise_swim
+* Risk hurrying careless back across greased Plank Four losing barefoot footing hard so copper oysters crash wide into foam while Cláudia laughs loud and Afonso unties his skiff alone. [prep_spilled_ice] -> end_spilled_ice
+
+:: skiff_rail
+Sparkling turquoise water dances molten diamonds past the varnished white wooden prow of Afonso Soares's rocking skiff just beneath Faro's glaring sun-bleached jetty tip. Cool salty lagoon air brushes bare coral-orange shoulders bright and free while beach music and umbrella laughter hum cheerful overhead.
+
+Here two breathless feet inside bobbing hull shadow, Afonso holds coiled hemp mooring rope loose between sun-bronzed knuckles — intense dark eyes blazing radiant across your damp smiling mouth.
+
+afonso: Whole dock waits on that brass tide bell overhead, {name}. Say one word and we push out toward open salt channels together — climb shy back past Cláudia and I drift silent past outer dunes alone.
+
+{if afonso_spark or afonso_truth or skiff_smile or held_afonso_gaze}
+Dizzy electric fire surges sizzling clear through every pulse beat. Last August's midnight fireworks sky never dimmed one spark — only waited warm under blazing southern sun for two fearless hearts to leap right into bright water together.
+{/if}
+
+Overhead past dry bleached cleats, Cláudia Nunes slams her tide bell once impatient warning Faro ten seconds expire — blind to wise Teresa Matos standing poised beside her bronze hammer ready to turn soapy pine upside down.
+
+? Shimmering turquoise waves cradle white wooden planks while Afonso waits breathless beside coiled hemp rope and loud umbrella cheers echo overhead. Which ending claims Faro?
+* Vault buoyant into Afonso's waiting arms aboard his rocking white skiff kissing him bold and fearless under blazing sun while thirty diners roar cheering off striped rails. [skiff_pick_love] {if afonso_spark or afonso_truth or skiff_smile or held_afonso_gaze} -> end_skiff_splash
+* Flash Afonso one dizzy wicked wink promising fireworks inside sixty seconds before hopping vibrant back up wooden jetty boards to trigger Teresa's brass tide bell exposing slick Plank Four. [skiff_pick_power] -> end_wet_plank_turn
+* Squeeze Afonso's warm bronze wrist light smiling radiant before untying your white sarong right off the bow bench plunging joyful into sparkling turquoise swells unowned. [skiff_pick_free] -> end_turquoise_swim
+* Step rushed and unsteady back up onto slicked Plank Four misjudging soapy wood, tumbling humiliated into spilled oyster ice while Cláudia crows triumphant overhead. [skiff_pick_bitter] -> end_spilled_ice
+
+:: channel_float
+Cool sunlit limestone steps descend three wet inches into sparkling turquoise lagoon foam right past the side edge of Faro's sun-bleached jetty. Resting bare toes over smooth emerald shallows lets cool salt breeze chase blistering noon heat clean off bare coral-orange shoulders while thirty smiling beach guests lean intrigued across striped umbrella rails overhead.
+
+From this dazzling water-level perch, every rigged plank above gleams painfully obvious — soapy slush streaking dark across Plank Four like careless grease beneath bright white Algarve sun. Behind coiled hemp mooring posts, Afonso Soares holds his rocking wooden bow steady smiling radiant across ten feet of crystal ripples. Up beside terracotta arches, Teresa Matos grips her brass tide bell hammer nodding calm ready whenever you strike back.
+
+{if teresa_pact or teresa_ready or afonso_spark}
+Every thread across Faro's whitewashed dock sits gleaming inside your wet palms: Cláudia greased her own narrow timber out of sheer dock envy, and thirty laughing guests root loud for bold grace over loud cheating hosts.
+{/if}
+
+? Sparkling turquoise water washes cool around bare ankles while thirty beach diners watch fascinated overhead and Afonso smiles warm across ten feet of bright lagoon foam. How do you finish from the water edge?
+* Kick free of white sarong knots right above cool emerald ripples diving glorious into sparkling turquoise channels wholly unowned. [float_pick_free] -> end_turquoise_swim
+* Spring agile back up dry limestone steps signaling Teresa's brass bell loud to expose Cláudia's slicked board while making the host carry oysters barefoot herself. [float_pick_power] -> end_wet_plank_turn
+* Swim smooth easy strokes ten feet across shining water climbing laughing aboard Afonso's rocking white skiff for one scorching sunlit kiss. [float_pick_love] {if afonso_spark or afonso_truth or skiff_smile or held_afonso_gaze} -> end_skiff_splash
+* Hurry rushed back up wet timber ignoring slick soapy wood so your feet fly out dropping copper ice bowls hard across Plank Four under Cláudia's loud laugh. [float_pick_bitter] -> end_spilled_ice
