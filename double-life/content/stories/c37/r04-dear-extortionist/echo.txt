@@ -1,0 +1,57 @@
+:: hook
+There's a luggage tag tied to your big toe.
+You notice it when you wake up. It's brown cardboard, it's got a string. *CONTENTS*, it says: *1 (one), warm*.
+"We've got to know who it BELONGS to," squeaks somebody at the foot of the bed. "It's been lying around here since midnight."
+"It's got nothing ON," says somebody else.
+"That's how they come."
+The blanket's slipped. There's a cool draught from the window, on your knee, your hip, the whole length of you.
+? A very small pencil's hovering over a very small form. Somebody's cleared his throat. "Is anyone claiming this?"
+* "I am. It's mine." [reputation+7]
+    There's a rustling. "She'll have to SIGN for it," says the squeak, relieved.
+* Hold still. See who else puts his hand up. [thrill+7]
+    There's a pause. Then you hear the lamp, the alarm clock, both slippers and a sock. "Me," they whisper.
+* Refuse. "Return to sender. Five more minutes." [exposure+7]
+    They're pulling. They've got you by the blanket. It's the blanket that's going.
+
+:: echo_josua {if end=hand or end=claim or end=belt or end=address}
+~ josua
+< Hello
+* > Hello [reputation+7]
+    < That's all, actually
+    < I only wanted to see if it still worked
+* > Hello what? [leverage+7]
+    < Hello, {name}. There's no otherwise. I've looked everywhere
+* > What are you ironing? [thrill+7]
+    < Nothing. I'm wearing it
+    < That's the problem
+
+:: echo_magda {if end=victim or end=reply or end=claim}
+~ magda
+< We're live in ten seconds and I've got NOTHING. Say something, darling
+* > I'm in the bath [exposure+8]
+    < DEAR LISTENERS
+* > It isn't all right [reputation+7]
+    < Good. Say it again. Louder. I've got all night
+* > The B1 is clear [leverage+6]
+    < You've made four thousand people very happy and one cow
+
+:: echo_tuli {if end=declare or end=belt or end=address}
+~ tuli
+< It says that you're allowed one item. What do you need?
+* > Nothing [thrill+7]
+    < Too heavy. You said it with a full stop
+* > A hat [exposure+8]
+    < Just the hat? All right. You're cleared for eight hundred metres
+* > You [reputation+7]
+    < I'm the pilot
+    < Oh
+
+:: echo_festus {if end=reply or end=victim or end=hand}
+~ festus
+< I'd like to report something. I've been singing in the shower. Somebody clapped
+* > Who was it? [leverage+7]
+    < I'm investigating. The suspect's on the balcony opposite. She's thrown a rose
+* > Encore! [thrill+7]
+    < I've got shampoo in my eyes. But all right
+* > Blow your whistle [reputation+7]
+    < I did. Now there are five of them
