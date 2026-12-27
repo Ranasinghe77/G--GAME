@@ -1,0 +1,64 @@
+== 4 | Sunset | villa-roof-and-cinema
+
+:: roof_stairs
+After the board or the lawn, there's a white staircase. Outside. Running up the side of the villa. Concrete. Floating. With no rail. To the roof terrace.
+And you climb it. In white. Wet or dry. And the guests follow you up. All of them. Three hundred. Onto the roof.
+And the roof terrace is the top of the villa. Flat. White. Huge. With nothing on it but a long low wall at the edge, and the whole bay below. And the sun going down over the sea. Red. Gold. Enormous.
+And Raymond, slowly, on his cane, is the last up the stairs. And stands at the top. And looks at you. At the edge. Against the sunset.
+raymond: That's the last sketch. The roof. The sunset. Her. At the edge. I drew it sixty years ago and never saw it.
+And down the hill, in the bedrooms of the villa, the guest rooms are open. Cool. Quiet. With white sheets and views of the bay.
+? You've climbed the floating white staircase onto the roof terrace with the whole party behind you, the sun is going down over the bay, and the old architect says this is his last sketch.
+* Stand on the low wall at the very edge of the roof, against the sunset, and raise your arms. [stood_wall] -> roof_end
+* Raise a glass to Raymond, in front of everyone, against the sunset. [toasted_raymond] -> roof_end
+* Slip away down the stairs to a guest room while everyone watches the sunset. [slipped_room] -> bedroom_end
+
+:: cinema_stairs
+After the bar or the pavilion, there's a white staircase. Inside. Going down. Under the villa. Into the hill.
+And at the bottom, the cinema room. Sunk into the rock. A long low room with a curved white screen at one end, and the floor stepped down towards it in deep wide steps covered in white cushions, and a projector at the back, old and silver. And a little window at the side looking out at the bay, at the level of the pool's underwater lights.
+And the guests follow you down. Some of them. Fifty. The curious ones. And lie on the cushions.
+And Delia comes down last. And looks round. And says: My aunt showed films here after midnight. To whoever was left. She chose them. Nobody's switched the projector on since she died.
+And the projector is there. Silver. Waiting. And beside it, a box of old film reels with handwritten labels.
+And upstairs, in the villa, the guest rooms are open. Cool. Quiet.
+? You've gone down into the villa's sunken cinema room cut into the hill, with fifty guests lying on the white cushions, and your friend says nobody has switched her aunt's projector on since she died.
+* Switch on the projector, choose a reel, and stand in front of the screen in its light. [stood_screen] -> cinema_end
+* Choose a reel, switch it on, and lie on the front cushions to watch with everyone. [lay_watched] -> cinema_end
+* Slip away up the stairs to a guest room while they watch the blank screen. [slipped_up] -> bedroom_end
+
+:: roof_end
+You stand on the roof terrace over the bay at sunset as the whole party raises its glasses to you.
+{if stood_wall}
+On the low wall at the very edge. Against the sun. In white. With your arms up. And three hundred guests behind you. And the bay below. And the red sun behind you so that from the roof you're a white shape cut out of fire.
+{else}
+With your glass raised to Raymond. And three hundred glasses raised behind you. And the old man, against the sunset, raising his cane.
+{/if}
+And down on the lawn, Sol has stopped the music. And in the pool, the guests at the sunken bar have turned round on their stools. And the old woman with the silver cane has stood up from her white chair.
+And the party goes quiet. And then three hundred glasses go up. All at once. To the woman in white on the roof. And they drink. And the sun goes down into the sea.
+And Raymond sits down on the low wall. Slowly. And opens his sketchbook. And draws. Fast. In the last of the light. And when he's finished, he tears out the page and gives it to you. The roof. The sunset. And a woman at the edge with her arms up. And this time, she has a face.
+The next year, Delia's party is in all the magazines. And on the cover of every one, the same picture. A drawing, in pencil, of a glass villa on a hill, and a woman on the roof at sunset.
+!end the_roof
+
+:: bedroom_end
+You slip away into a guest room with a view of the bay and the party goes on below you.
+Down the stairs. Along a white corridor. Through a door. Into a room. White. Cool. Quiet. With a low white bed, and white sheets, and a whole wall of glass looking out over the bay. And the sun going down in it. And nobody else.
+And you lie down. On the white bed. In white. Wet or dry. And look at the bay.
+And from below, faint, through the floor, you can hear the party. The music. The glasses. The laughing. The splashes from the pool. Three hundred people, wondering where the woman in white went.
+And you don't tell them. And the sound of them looking for you is one of the nicest sounds you have ever heard. Somebody calling up the stairs. Somebody laughing in the corridor. Somebody opening the wrong door and shutting it again with an apology.
+And after a while, the door opens. Quietly. And it's Delia. In her green dress. And her aunt's pearls. And she lies down on the bed beside you. And looks at the bay.
+delia: My aunt used to do this too. Halfway through. Vanish. Everybody thought she was off having an adventure.
+delia: She was just in here. Looking at the view.
+And the two of you lie there, and watch the sun go into the sea, while the party goes on without you.
+!end the_bedroom
+
+:: cinema_end
+You take over the sunken cinema room and the villa's next party is yours to throw.
+{if stood_screen}
+You switch on the projector. And choose a reel. And the light comes on. And you walk down the cushioned steps to the screen. And stand in front of it. In white. With the old film flickering over you, black and white, a party, sixty years ago, on this hill, in this house. And fifty guests on the cushions watch the film play on you.
+{else}
+You switch on the projector. And choose a reel. And lie down on the front cushions. With everyone. And the film comes on. Black and white. A party. Sixty years ago. On this hill. In this house. And a woman diving off the board. And everybody in the room gasps.
+{/if}
+And Delia, in the dark, says: That's her. My aunt. That's the first party.
+And when the reel ends, and the light comes up, Delia looks at you. In the glow of the projector.
+delia: I can't do what she did. I'll host. But I can't be the one they watch.
+delia: Next year, you choose the films. You choose the dares. You throw it. I'll pour the drinks.
+And every summer after that, the glass villa on the hill throws its party, and after midnight, in the cinema under the hill, a woman in white silk chooses the film, and stands in front of the screen while it starts.
+!end the_cinema

@@ -8,11 +8,11 @@ And you walk out into the spotlight. Glowing. On lane ten. With the blue ball.
 And Rita, the champion, steps up beside you. And says, very quietly: Four steps. Swing straight. Let go at the line. Look at the arrows, not the pins.
 And an old man, seventy-seven, in a cardigan and a tie, is standing at the end of the lane, beside the pins, in the gap, very small, with his hands in his pockets. Gus. Who opened the alley. Watching.
 ? You're in the spotlight on lane ten with the anniversary ball, two hundred people are silent, and if you bowl a strike the drinks are on the house.
-* Take four steps, swing straight, and bowl it exactly as Rita said. [rita_way]
+* Take four steps, swing straight, and bowl it exactly as Rita said. [rita_way] -> the_slide
     You take four steps. And swing straight. And let go at the line. Looking at the arrows. And the ball rolls. Glowing. Down the lane. Straight. True. And hits. And all ten pins go over at once. A strike. And the alley explodes. Two hundred people. And Gus, at the end of the lane, takes his hands out of his pockets and claps.
-* Bowl it backwards, between your legs, the way nobody would. [between_legs]
+* Bowl it backwards, between your legs, the way nobody would. [between_legs] -> the_slide
     You turn round. With your back to the pins. And bowl it backwards. Between your legs. And the alley gasps. And the ball rolls. Wobbling. Down the lane. And hits. And nine go over. And the tenth wobbles. And wobbles. And falls. And the alley goes completely mad.
-* Close your eyes in the spotlight and bowl it blind. [eyes_closed]
+* Close your eyes in the spotlight and bowl it blind. [eyes_closed] -> the_three_ways
     You close your eyes. In the spotlight. And bowl it blind. And you hear it roll. All the way down. And hit. And the crash of pins. And then silence. And then the roar. And you open your eyes and they're all down. And Rita has her hands over her mouth.
 -> the_slide
 
@@ -33,7 +33,11 @@ And Nell, by the light switch, raises an eyebrow. One flick, and the house light
 -> the_three_ways
 
 :: the_three_ways
+{if eyes_closed}
+The alley chants for you to slide, but you shake your head, laughing, and walk down the side of the lane instead, to the pins, where Gus is waiting.
+{else}
 At the end of the lane, among the pins, Gus helps you up.
+{/if}
 And behind the pins, there's the dark. The space behind the lanes. Where the old pinsetter machines are. Huge. Iron. Clanking. Sixty years old. Picking up the pins and setting them down again, all night long.
 gus: Nobody comes back here but me. Sixty years. Want to see?
 And up in the alley, Nell is calling. The roof. The neon pin. Its sixtieth birthday too. The whole town can see it from the bypass. And there's a ladder from the storeroom.

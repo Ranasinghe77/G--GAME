@@ -1,0 +1,58 @@
+== 2 | The Wings | villa-wings
+
+:: pool_wing
+{if asked_sketch}
+Raymond opens his sketchbook. And there's the house. In pencil. Sixty years old. And on the end of the diving board, a woman, diving, with her arms out. In every sketch. On every page.
+raymond: I always drew her. I never knew who she was.
+{/if}
+The glass corridor runs out along the edge of the hill. And at the end, the pool. Long. Blue. Hanging out over the drop, so that from the end of it there's nothing but sky and sea. And a diving board at the near end. White. Long. Springy. Over the deep water. And along one side, the bar. Sunk into the pool wall. With stools under the water. And guests sitting on them. With drinks. Up to their waists in blue.
+And three hundred guests have followed you along the corridor. And are standing round the pool. Waiting.
+? You've come out to the long pool hanging over the edge of the hill, with a white diving board at one end and a bar sunk into the side, and three hundred guests are standing round the pool.
+* Go to the diving board. [to_board] -> the_board
+* Go to the diving board, dropping the silk shirt on the way. [board_shirt] -> the_board
+* Go to the sunken bar and slip into the water there. [to_bar] -> the_bar
+
+:: garden_wing
+You slide open the glass doors and step out onto the lawn.
+And it's green and cool and shaded by pines, with the bay glittering through them. And on the lawn, the sculptures. White stone. Smooth. Huge. Curves and holes and shapes like bones or waves, taller than a person. And the guests wandering among them with their drinks.
+And by the pines, in a booth made of an old boat, the DJ. Thirty-five. With a beard and sunglasses. Playing something soft. Sol. And nobody is dancing.
+And at the end of the lawn, under the trees, a little pavilion. All glass. Square. With a white floor and nothing in it but a daybed and a pot of lemons.
+And the guests on the lawn are the quieter ones. Older. In panama hats and long dresses. Sitting on white wooden chairs in the shade with their drinks, talking about the house. And they stop talking when they see you. And one of them, an old woman with a silver cane and a great many rings, says, quite loudly: Oh, at last. Somebody's going to do something.
+And the guests turn round. And look at the woman in white silk on the lawn.
+? You're on the shaded sculpture lawn of the garden wing among huge white stone shapes, with the DJ playing to nobody dancing and a little glass pavilion at the end under the pines.
+* Go out among the sculptures. [to_sculptures] -> the_lawn
+* Go to the DJ booth and ask him to play something to dance to. [to_dj] -> the_lawn
+* Go to the little glass pavilion under the pines. [to_pavilion] -> the_pavilion
+
+:: the_board
+{if board_shirt}
+You drop the silk shirt on the tiles. On the way. And walk to the diving board. In the white swimsuit.
+{else}
+You walk to the diving board. In the long white silk shirt.
+{/if}
+And climb the little ladder. And walk out. Along the board. White. Springy. Over the deep blue water. To the end. Where it bounces under your feet. And below you, the pool. And beyond the end of the pool, the edge of the hill. And beyond that, nothing. The sea. The bay. The sky.
+And three hundred guests round the pool. Looking up.
+And Raymond, at the end of the glass corridor, with his sketchbook open. Looking up.
+And the board bounces.
+? You're standing at the springy end of the villa's diving board over the deep blue pool hanging off the hill, with three hundred guests and the old architect looking up at you.
+* Bounce three times and dive, arms out, the way the woman in his sketches dives. [dived_sketch]
+    You bounce. Once. Twice. Three times. And dive. Arms out. Like the woman in his sketches. Out. Over the pool. Flying. In white. And into the water. And under. And up. And the pool roars. Three hundred guests. And Raymond drops his sketchbook into the pool.
+* Do a slow handstand on the end of the board, then fall in. [handstand]
+    You put your hands on the end of the board. And kick up. Slowly. Into a handstand. Wobbling. Over the water. With the shirt, if you're still wearing it, falling down round your shoulders. And hold it. One. Two. Three. And fall in. And the whole pool cheers.
+* Sit on the end of the board with your feet over the water, and wave to the whole party. [sat_board]
+    You sit down. On the end of the board. With your bare feet over the water. Bouncing gently. And wave. To the whole party. Three hundred guests. And they wave back. And somebody shouts: Jump! And you shake your head. And they laugh. And you jump anyway.
+-> roof_stairs
+
+:: the_bar
+You walk along the edge of the pool to the sunken bar. And slip into the water. In the silk shirt. And it floats up round you. White. Like a cloud on blue. And you wade to a stool under the water. And sit. With the water at your waist and the bar at your elbows and the bay behind you.
+And the barman, in a white jacket, standing on the dry side, puts a glass in front of you. Pink. With a cherry.
+And the guests on the other stools, up to their waists, turn to look. And the guests round the pool. And the ones on the terrace above.
+And the shirt, wet now, clinging, is not hiding very much at all.
+? You've slipped into the pool in the silk shirt and sat on a stool at the bar sunk into the side, with the wet silk clinging and everyone round the pool watching.
+* Take the shirt off, hang it on the bar, and sit there in the swimsuit drinking. [hung_shirt]
+    You take the shirt off. Under the water. And wring it out. And hang it on the bar. Over the edge. Dripping. And sit there. In the white swimsuit. With the pink drink. And the guests on the other stools raise their glasses to you. And the barman says: That's exactly what her aunt used to do.
+* Swim from the bar to the very far end of the pool, over the drop, and back. [swam_edge]
+    You swim. From the bar. To the very far end of the pool. Where it hangs over the drop. And look over. At the hill falling away. At the bay. And swim back. In the floating silk. And the guests round the pool watch you go to the edge of the world and come back, and cheer.
+* Invite the guests on the terrace down into the pool to the bar with you. [invited_guests]
+    You invite the guests on the terrace down into the pool. To the bar. With you. And they come. In their linen. In their silk. In their straw hats. Into the water. Laughing. And soon the sunken bar has twenty people on its stools, all dripping, and the barman is pouring as fast as he can.
+-> cinema_stairs
