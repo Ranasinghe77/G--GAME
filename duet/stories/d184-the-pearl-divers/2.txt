@@ -1,0 +1,30 @@
+== 2 | By Boat | island-dive-boat
+
+:: the_dive_boat
+{if ran_jetty}
+You run the whole length of the jetty and dive off the end in white beside the dive boat, and the beach screams, and twenty divers in red caps haul you over the side laughing.
+{/if}
+The dive boat. Painted. Red and white. Long. With an eye on the bow. And an outrigger. And twenty divers. In red caps. With baskets. And knives. And masks. And they paddle. Out. Across the lagoon. And the beach watches the boat go. With the pearl maiden standing in the bow.
+And the water below. Clear. So clear you can see the bottom. Sand. Coral. Fish. Bright. And then darker. Deeper.
+And Noa points. Two ways.
+Left, the reef. And the pearl beds. Under the reef wall. Where the shells are. And the boats.
+Right, the gap in the reef. And beyond it, the deep water. Dark blue. Open. Where nobody dives on opening day.
+? You're standing in the bow of the long red and white outrigger dive boat as twenty red-capped divers paddle it out across the clear lagoon with the whole beach watching, and the head diver points two ways: left to the reef wall and the pearl beds where the other boats are, or right through the gap in the reef to the dark open deep water where nobody dives on opening day.
+* Go left to the reef and the pearl beds. [to_reef] -> the_reef_wall
+* Go right through the gap to the deep water. [to_deep] -> the_deep_water
+* Stand on the outrigger as the boat turns, then go to the reef. [on_outrigger] -> the_reef_wall
+
+:: the_deep_water
+The gap in the reef. And through it. And the water changes. From turquoise. To blue. To dark blue. Deep. And the bottom is gone. Just blue. Going down. Forever. And the swell. Big. Lifting the boat. And the beach far away. Small. And the divers quiet.
+And Noa. Pulling her mask down.
+noa: Every first morning. I swim out here. Alone. Before the festival. Nobody's ever come with me.
+And she goes over the side. And you go with her. In white. Into the deep blue. And it's warm. And huge. And under you, nothing. Just blue. And light. In rays. Going down.
+And then a shape. Big. Slow. Coming up. A turtle.
+? You've gone through the gap in the reef into the dark open deep water where the bottom has gone and the big swell lifts the boat, the head diver has gone over the side saying she has always swum out here alone, you've followed her in white into the warm endless blue, and a big slow turtle is coming up out of the deep towards you.
+* Swim alongside the turtle as it rises. [with_turtle]
+    You swim alongside the turtle. As it rises. In white. Slowly. Its shell beside you. Old. Brown. Huge. And it looks at you. With one eye. And doesn't hurry. And neither do you.
+* Hold your breath and dive down beneath the turtle into the blue. [dove_under]
+    You hold your breath. And dive down. Beneath the turtle. Into the blue. In white. Down. And down. And look up. And it's above you. Dark. Against the light. And the rays round it.
+* Float still on the surface and let the turtle come right up beside you. [floated_still]
+    You float still. On the surface. And let the turtle come. Right up beside you. And it does. And breathes. Out. Loud. Like a sigh. And looks at you. And you look back.
+-> the_beyond_reef

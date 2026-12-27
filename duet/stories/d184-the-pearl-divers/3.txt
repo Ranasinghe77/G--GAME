@@ -1,0 +1,28 @@
+== 3 | Out Beyond | island-ocean
+
+:: the_beyond_reef
+The open water. Beyond the reef. And more of them. Turtles. Three. Five. Ten. Rising out of the blue. Slowly. Round you. And Noa. Treading water. Laughing. Into her mask.
+And the dive boat. Behind. With the divers leaning over the side. Watching. And beyond it, the reef. And the lagoon. And the beach. Small. And the festival. Far off. And the drums. Very faint.
+And the turtles. Going. Out. Away from the island. Slowly. Into the deep blue. And the ocean. Open. Going on. To the edge of the world.
+And Noa says: They go out every first morning. I always turn back here.
+? Beyond the reef in the open blue more turtles are rising round you, ten of them, the head diver is laughing into her mask, the dive boat and the faraway beach and festival lie behind you with the drums very faint, and the turtles are slowly heading out into the deep ocean while she says she always turns back here.
+* Swim out with the turtles and don't turn back. [with_turtles] -> ocean_end
+* Swim out with the turtles a long way, then let the boat come for you much later. [far_out] -> ocean_end
+* Ask Noa to come out with the turtles too, just this once. [asked_noa] -> ocean_end
+
+:: the_reef_wall
+{if on_outrigger}
+You stand on the outrigger as the boat swings round towards the reef, balancing on the thin pole over the water in white, and the beach sees you and cheers, and the divers hold their breath.
+{/if}
+The reef wall. A wall of coral. Going down. Under the water. Pink. Orange. Purple. Alive. With fish. Thousands. Every colour. And at the bottom of it, sand. White. And on the sand, the beds. Rows. Of shells. Big. Grey. Closed. The pearl shells.
+And the boats. All round. The whole island. On the water. Over the reef. Leaning over. Looking down. Through the clear water. At the pearl maiden.
+And you go over the side. In white. And float. Face down. Over the reef. And the fish come up round you. And the coral below. And the shells.
+And the divers come in after you. In their red caps. And wait.
+? You've gone over the side of the dive boat in white and are floating face down over the living pink, orange and purple coral of the reef wall with thousands of bright fish rising round you and rows of big grey closed pearl shells on the white sand far below, while the whole island leans over from the boats all round to look down at you.
+* Dive straight down the reef wall to the shells. [down_wall]
+    You dive. Straight down the reef wall. To the shells. In white. Kicking. Down past the coral. Past the fish. And the boats above see a white shape going down. And go silent.
+* Swim along the top of the reef with the fish all round you first. [along_reef]
+    You swim along the top of the reef. With the fish all round you. First. In white. Clouds of them. Blue. Yellow. Striped. And the boats follow you along. Looking down.
+* Lift your head and wave to all the boats before you dive. [waved_boats]
+    You lift your head. And wave to all the boats. In white. Dripping. And the whole island waves back. From every boat. And then you dive.
+-> the_pearl_beds

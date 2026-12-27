@@ -1,0 +1,104 @@
+== 5 | The Pearl Beds | island-pearl-beds
+
+:: the_pearl_beds
+{if down_wall}
+You reach the bottom of the reef wall in one breath and touch the white sand, and the boats above see you there among the shells.
+{elif sat_women}
+The old women divers swim out with you from the rocks, without masks, slowly, singing under their breath, to the edge of the beds.
+{elif old_way}
+You swim the last of the lagoon the old way, with nothing, and come to the pearl beds with your eyes stinging and the old women still singing behind you.
+{/if}
+The pearl beds. On the white sand. Under the reef wall. Where the lagoon side and the reef side meet. Rows. Of shells. Big. Grey. Closed. Hundreds. Old. And the light coming down through the clear water. In rays. Moving. And the fish. And the boats above. Shadows. On the water. The whole island. Looking down.
+And two places.
+In the middle of the beds, a great shell. Bigger than the rest. Old. Alone. On a little mound of sand.
+And at the edge of the beds, a rock. Black. Rising out of the water. Flat on top. With an old man sitting on it. Thin. Brown. In a faded red cap. Watching.
+And the divers. All round. Waiting. For the pearl maiden to choose.
+? You've come to the pearl beds on the white sand under the reef wall where the reef side and the lagoon side meet, hundreds of old grey closed shells lie in rows in the moving rays of light with the island's boats shadowing the water above, and there are two places: the great old shell alone on a little mound in the middle, or the flat black rock at the edge where an old man in a faded red cap sits watching.
+* Dive for the great shell in the middle of the beds. [to_shell] -> the_great_shell_dive
+* Swim to the old man on the black rock. [to_rock] -> the_old_rock
+* Surface and wave to the boats first, then dive for the great shell. [surfaced_first] -> the_great_shell_dive
+
+:: the_great_shell_dive
+{if surfaced_first}
+You come up in the middle of the boats and wave, and the island waves back, and then you take the deepest breath of your life and go down.
+{/if}
+The great shell. On its mound. In the middle of the beds. Huge. Old. Grey. Rough. Closed. As big as a plate. And you dive. Down. In white. Through the rays. And the fish part. And you reach it. And put your hands on it. And it's heavy. Stuck. In the sand.
+And your breath. Going. And the boats above. Silent.
+And the divers round you. In their red caps. Watching. Not helping. It's yours.
+? You've dived down in white through the rays of light to the great old shell on its mound in the middle of the beds, as big as a plate, heavy and stuck in the sand, your breath is running out, the boats above have gone silent, and the red-capped divers round you are watching without helping because it's yours.
+* Pull the great shell free and kick for the surface with it. [pulled_shell] -> shell_end
+* Twist the shell gently out of the sand the way the divers do. [twisted_shell] -> shell_end
+* Go up for one more breath and come back down for it. [second_breath] -> shell_end
+
+:: the_old_rock
+The rock. Black. Flat. At the edge of the beds. And you climb up onto it. In white. Dripping. And the old man is there. Eighty-six. Thin. Brown. In a faded red cap. With a basket. Empty. And hands like knotted rope. Ruben.
+ruben: Fifty years I dived these. I found the biggest pearl the island ever saw. Right there. Under that great shell's mother.
+ruben: I sit here every opening day. Nobody dives from my rock any more. They all go from the boats.
+And he looks at you. And at the water. And the beds below. And the whole island in the boats. Looking at the rock now. At the old diver and the pearl maiden.
+? You've climbed up onto the flat black rock at the edge of the pearl beds beside the thin old diver in a faded red cap with an empty basket and hands like knotted rope, who says he found the biggest pearl the island ever saw right there in fifty years of diving, and nobody dives from his rock any more, while the whole island in the boats turns to look at you both.
+* Dive from his rock the old way, into the beds. [dove_rock] -> rock_end
+* Sit beside him and ask him to tell you how he found the great pearl. [asked_pearl] -> rock_end
+* Ask him to dive one more time, with you, from his rock. [dove_together] -> rock_end
+
+:: shell_end
+You come up from the pearl beds with the first pearl of the season and the whole island on the beach cheers the pearl maiden.
+{if twisted_shell}
+You twist the shell gently, the way the divers do, left, right, left, and it comes out of the sand all at once, and you kick for the light with it held against you.
+{elif second_breath}
+You go up for one more breath, gasping, and the boats groan, and then you go back down, and this time it comes free.
+{/if}
+And you come up. Out of the water. In white. With the great shell in your arms. Huge. Grey. Dripping. And the island roars. Every boat. Every paddle banging. And the beach. Thousands. On their feet. Drums.
+And the divers lift you into the dive boat. And Noa takes out her knife. And opens the shell. Slowly. Carefully. And the whole lagoon goes quiet. Thousands of people. Holding their breath.
+And inside, on the grey flesh, a pearl. White. Round. Glowing. As big as your thumbnail. The first pearl of the season.
+And Noa puts it in your hand. And you hold it up. In the sun. And it shines. White. Like you.
+And the island goes mad. Drums. Conch shells. Singing. The boats racing back to the beach. And Malia, on the jetty, in her crown of flowers, jumping up and down, and then, without thinking, jumping in, and swimming out to you, badly, laughing, in water deeper than her height.
+And the first pearl of the season goes into the island's little museum, on a white cushion, with a photograph beside it of a woman in white holding it up in the sun.
+!end the_great_shell
+
+:: ocean_end
+You swim out beyond the reef into the open ocean with the turtles and leave the festival far behind.
+{if asked_noa}
+Noa looks at you for a long moment through her mask, and then at the boat, and then she waves the boat back, and turns, and swims out with you.
+{elif far_out}
+You tell the divers in the boat to come for you at sunset, and they shake their heads and laugh, and then they promise.
+{/if}
+And you swim. Out. With the turtles. In white. Into the deep blue. And the reef falls behind. And the lagoon. And the beach. And the drums. Until there's nothing. Just blue. Above. Below. All round. And the turtles. Slow. Old. Beside you. Going somewhere they've always gone.
+And the swell lifts you. Up. And down. And from the top of each swell, you can see the island. Smaller. Green. With a white line of beach. And then you can't.
+And it's just the ocean. And the sky. And the sun. Hot on your back. And the turtles. And you.
+And you roll over. And float. On your back. In the open ocean. And a turtle comes up beside you. And breathes. And floats too. And the two of you lie there. On the swell. Under the sky.
+And somewhere behind, far, the island is finding its first pearl. And cheering. And you can't hear any of it.
+And you float with the turtles until the sun goes low and gold, and the dive boat's red and white sail comes out over the swell to find you.
+!end the_open_ocean
+
+:: pool_end
+You float alone in a hidden pool inside the sea caves and hear the festival find its pearl without you.
+{if found_space}
+You swim to the wall and find a little space among the old marks, and scratch a shell into the stone with a sharp piece of rock, small, next to a turtle that someone else drew a long time ago.
+{elif in_shaft}
+You float in the shaft of sunlight in the middle of the glowing pool, gold above and blue below, and it's like floating between two skies.
+{/if}
+And you stay. In the pool. In the cave. In the silence. And the shaft of sunlight moves. Slowly. Across the water. And up the wall. And the blue glows. And you float.
+And far off, through the rock, very faint, a sound. A roar. The island. Cheering. Someone has found the first pearl. And the drums. Faint. Like a heartbeat through the cliff. And then the conch shells. And singing.
+And it's somebody else. And you missed it. And it's a little sad.
+And it's beautiful. In here. Where nobody comes. Where the marks on the walls are older than anyone on the island. And the light comes down once a day. And you're in it.
+And the shaft of light goes off the water. And up the wall. And out. And the pool goes dark blue. Glowing. From below.
+And you swim out. Slowly. Through the gap. Down. And up. Into the cave. And the boom of the sea. And out. Into the evening. And the diver in the red cap is still waiting at the mouth of the cave, treading water, and she says: Well? And you just smile, and she doesn't ask again.
+!end the_hidden_pool
+
+:: rock_end
+The old diver gives you his place on the divers' rock and the first dive of every season.
+{if asked_pearl}
+Ruben tells you how he found the great pearl: the deepest breath of his life, the old shell under the rock, his knife, his hands shaking, and the pearl rolling out into his palm like a moon.
+{elif dove_together}
+Ruben looks at you for a long time, and then he stands up, slowly, and takes off his faded red cap, and the whole island in the boats goes silent, and he dives from his rock beside you, one last time, the old way.
+{elif dove_rock}
+You stand on the edge of his rock and dive the old way into the beds, with nothing, and come up, and he is standing, clapping his knotted hands.
+{/if}
+And afterwards, on the rock, in the sun, dripping, he puts his hand on your shoulder.
+ruben: Fifty years. I'm eighty-six. My chest won't hold a breath any more. That was my last opening day.
+ruben: Nobody dives from this rock now. They should. It's the best rock on the island. The beds are right under it.
+ruben: Next season. You dive first. From here. Every season. And I'll sit here and tell you you're too slow.
+And he takes off his faded red cap. And puts it on your head.
+And the whole island in the boats sees the old diver give his cap to the pearl maiden on his rock. And cheers. And bangs every paddle on the water.
+And every opening day after that, the first dive of the season is from the black rock at the edge of the pearl beds, by a woman in white in a faded red cap, with an old man sitting beside her, telling her she's too slow.
+!end the_divers_rock

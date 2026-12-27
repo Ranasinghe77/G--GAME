@@ -1,0 +1,50 @@
+== 4 | Along the Shore | island-shore
+
+:: the_shore_path
+The shore path. Along the beach. Round the point. Sand. Then rock. Black. Then water. Shallow. And you walk. Then wade. In white. And the island follows. Along the beach. Thousands. And the boats follow. Along the water.
+And round the point, two ways.
+In, the lagoon. Calm. Shallow. Warm. Green. Going round to the pearl beds from the other side. Where the women dive. In the old way. From the rocks.
+And out, the sea caves. In the cliff of the point. Dark. Openings. With the sea going in and out of them. Breathing. And nobody goes in.
+And a diver in a red cap swims up beside you. And waits.
+? You've walked and waded in white along the shore path round the point with thousands following along the beach and the boats following on the water, and there are two ways: in through the calm warm green lagoon round to the pearl beds from the other side where the women dive the old way from the rocks, or out to the dark sea caves breathing in the cliff of the point where nobody goes.
+* Swim into the calm lagoon towards the pearl beds. [to_lagoon] -> the_lagoon
+* Swim out to the sea caves. [to_caves] -> the_sea_caves
+* Climb onto the black rocks of the point and wave to the beach, then swim into the lagoon. [on_point] -> the_lagoon
+
+:: the_lagoon
+{if on_point}
+You climb onto the black rocks of the point and stand there in white, dripping, and the whole beach waves, and the boats bang their paddles, and then you slide back into the lagoon.
+{/if}
+The lagoon. Calm. Shallow. Green. Warm. Like a bath. And the bottom. White sand. And sea grass. Waving. And little fish. And rocks. Round the edge. And on the rocks, women. Older. Divers. The old way. No masks. No caps. Just baskets. Sitting. Waiting. For the pearl maiden.
+And they see you swim in. In white. And sing. A diving song. Old. Slow. And the boats stop. To listen.
+And beyond the lagoon, the reef. And the pearl beds.
+? You're swimming in white across the calm warm shallow green lagoon over white sand and waving sea grass, and on the rocks round its edge older women divers who dive the old way with no masks, only baskets, are singing you an old slow diving song while the boats stop to listen, with the reef and the pearl beds beyond.
+* Swim to the rocks and sit with the old women divers while they sing. [sat_women]
+    You swim to the rocks. And sit with the old women divers. While they sing. In white. Dripping. And they touch your hands. And teach you the last verse. And you sing it with them.
+* Take off your mask and swim on the old way, with nothing. [old_way]
+    You take off your mask. And swim on. The old way. With nothing. In white. And the old women on the rocks stop singing. And nod. And start again. Louder.
+* Float on your back in the lagoon and listen to the whole song. [listened_song]
+    You float on your back. In the lagoon. And listen to the whole song. In white. In the warm water. And the boats are silent. And the song goes on. And on.
+-> the_pearl_beds
+
+:: the_sea_caves
+The sea caves. In the cliff of the point. Dark. Openings. Three. And the sea going in. And out. Swell. Breathing. Booming. And you swim in. In white. Through the biggest. And the light goes. Green. Then dark. And the walls. Close. Wet. Shining. And the boom of the sea behind you.
+And the cave goes in. And in. And the diver in the red cap behind you stops at the mouth. And waits. And calls: I don't go further.
+And ahead, a light. Blue. Coming up. From under the water. From somewhere.
+? You've swum in white through the biggest of three dark booming openings into the sea caves in the cliff of the point where the light turns green and then dark between close wet shining walls, the diver behind you has stopped at the mouth calling that she doesn't go further, and ahead a blue light is coming up from somewhere under the water.
+* Swim towards the blue light deeper into the cave. [to_light]
+    You swim towards the blue light. Deeper into the cave. In white. And the boom of the sea gets fainter. And the blue gets brighter. Coming up from below.
+* Dive under the water and follow the blue light down. [followed_down]
+    You dive. Under the water. And follow the blue light down. In white. Through a gap in the rock. Under. And up. Into somewhere else.
+* Call back to the diver that you're fine, then swim on into the dark. [called_back]
+    You call back to the diver. That you're fine. And your voice booms round the cave. And she calls back. Be careful. And you swim on. Into the dark.
+-> the_hidden_pool_cave
+
+:: the_hidden_pool_cave
+A pool. Inside the cliff. Round. A cave. With a hole in the roof. High up. And sunlight. Coming down. In a single shaft. Gold. Onto the water. And the water. Blue. Glowing. Lit from below. Where the sea comes in. Under the rock.
+And it's silent. Completely. The boom of the sea gone. The festival gone. Just the water. And the light. And you.
+And on the wall, marks. Scratched. Old. Hundreds. Names. Or not names. Shapes. Shells. Fish. Turtles.
+? You've come up inside the cliff into a round silent cave pool where a single gold shaft of sunlight falls through a hole high in the roof onto water glowing blue from the sea coming in underneath, the boom and the festival are gone, and the walls are covered in hundreds of old scratched marks of shells, fish and turtles.
+* Float in the shaft of sunlight in the middle of the glowing pool. [in_shaft] -> pool_end
+* Swim to the wall and find a space among the old marks. [found_space] -> pool_end
+* Stay until the shaft of sunlight moves off the water. [stayed_light] -> pool_end
