@@ -1,0 +1,89 @@
+== 4 | Before Dawn | park-dawn
+
+:: the_four_ways
+Near dawn, the park is quiet. The lanterns are burning low. Half the fifty thousand are asleep on their blankets. And the petals are still falling. On everything.
+And four ways to finish the night.
+The koi pond. Shallow. Lit from below. Full of great slow orange fish.
+The blossom swing. Hanging from the oldest tree in the park. A wooden seat on two ropes. Under a cloud of white.
+The bell tower. Old. Stone. At the edge of the park. With a bell that rings the dawn.
+And the hill. With the great tree on top. Alone. The biggest in the park. And an old man sitting under it.
+And somewhere a nightingale is singing in the blossom, and nobody on the blankets wants to move in case it stops.
+And Juniper, beside you, tired, happy, says: Four. Last choice. Then it's morning.
+? It's nearly dawn, the lanterns are burning low and half the crowd is asleep under the falling petals, and there are four ways to finish the night: the lit koi pond, the blossom swing on the oldest tree, the old stone bell tower that rings the dawn, or the hill with the great tree where an old man is sitting.
+* Go to the koi pond. [to_koi] -> the_koi_pond
+* Go to the blossom swing. [to_swing] -> the_swing
+* Go to the bell tower. [to_tower] -> the_bell_tower
+* Climb the hill to the great tree. [to_hill] -> the_hill
+
+:: the_koi_pond
+The koi pond. Round. Shallow. Lit from below. Gold. With great orange and white fish moving slowly through it. And petals floating on the surface. And you step in. Into the water. In pale pink. Up to your knees. And the koi come. Slowly. Curious. Round your legs. And the cape floats out behind you on the water.
+And the people sleeping round the pond wake up. One by one. And sit up. And see the blossom queen standing in the glowing pond with the fish. And wake the people next to them.
+And then the dawn starts. Grey. Over the trees.
+And from the moon bridge, across the lake, Juniper's voice: Come back to the bridge! Everyone's waking up!
+? You're standing knee-deep in the glowing koi pond with the great fish circling your legs and your cape floating behind you, the sleepers round the pond are waking up one by one, and dawn is starting while your friend calls you back to the moon bridge.
+* Wade out and go back to the moon bridge for the dawn. [koi_to_bridge] -> petal_end
+* Stay in the pond and let the fish circle you as the sun comes up. [stayed_koi] -> petal_end
+* Climb out the far side of the pond and walk away up the hill alone. [koi_to_hill] -> tree_end
+
+:: the_swing
+The blossom swing. On the oldest tree in the park. Its branches so heavy with white blossom they nearly touch the ground. And under them, the swing. Wooden. Old. On two ropes that go up into the white.
+And you sit on it. And push off. And swing. Up. Into the blossom. Through it. Out the other side. And back. And every time, the branches shake. And the petals pour down. And the cape flies out behind you. Pink. Silk. Through the white.
+And the crowd round the tree, waking up, sees the blossom queen swinging through the oldest tree in the park.
+? You're on the old wooden swing under the oldest tree in the park, swinging up through its white blossom and out the other side, shaking petals down over yourself and the waking crowd with every swing.
+* Swing higher and higher until the whole tree is shaking blossom over everyone. [swung_high]
+    You swing higher. And higher. Until the whole tree is shaking blossom. Over everyone. A white storm. And they stand up in it. And laugh. And then the sun comes up through it.
+* Swing slowly and let your cape brush the grass at the bottom of every swing. [swung_slow]
+    You swing slowly. And let your cape brush the grass at the bottom of every swing. Gathering petals. Leaving a trail. And the crowd watches. Half asleep. Smiling.
+* Ask Juniper to come and sit on the swing with you under the oldest tree. [swung_juniper]
+    You call Juniper over. And make her sit on the swing. With you. Under the oldest tree. And she does. And says: Five years. First time I've sat down. And you swing together as the sun comes up.
+-> petal_end
+
+:: the_bell_tower
+The bell tower. Old. Stone. Square. At the edge of the park. With a wooden door. Open. And a stair. Spiral. Up. And you climb. In pale pink. The cape trailing up the stone steps behind you. To the top. Where the bell hangs. Bronze. Old. Huge. And the open arches look out over the whole park. Pink. White. A thousand trees. In the grey light. And the city beyond.
+And at the top, waiting, an old man. Eighty-seven. Small. In a green keeper's coat older than anyone in the park. With earth on his hands. Wilfred. The keeper.
+wilfred: The bell rings the dawn. The blossom queen rings it. Then I go and plant this year's tree.
+? You've climbed the old stone bell tower at the edge of the park to the huge bronze bell, the whole park of a thousand blossom trees is spread out pink and white below you in the grey light, and the old keeper is waiting to have you ring the dawn.
+* Ring the bell for the dawn. [rang_dawn] -> new_tree_end
+* Ring the bell, then ask Wilfred if you can help plant this year's tree. [asked_plant] -> new_tree_end
+* Stand in the open arch beside the bell so the whole waking park sees you first. [stood_arch] -> new_tree_end
+
+:: the_hill
+The hill. Gentle. Green. In the middle of the park. And on top of it, the great tree. Alone. The biggest blossom tree in the park. A hundred years old. Its branches spreading out wider than a house. Its blossom so thick and white it glows in the grey light. And under it, the grass is white with fallen petals. Deep. Soft.
+And nobody here. The old man who was sitting under it has gone. Down the other side of the hill. With a spade.
+And it's just you. And the tree. And the dawn coming.
+And the petals falling. All the time. Slowly. On the white grass.
+? You've climbed the gentle hill to the great hundred-year-old blossom tree standing alone, the grass under it is deep and white with fallen petals, nobody else is there, and dawn is coming.
+* Lie down on the white petals under the tree and look up into the blossom. [lay_down]
+    You lie down. On the white petals. Under the tree. And look up. Into the blossom. Thick. White. Glowing. With the grey sky coming through it. And the petals falling. On your face. On the cape spread round you.
+* Sit with your back against the trunk and watch the dawn come over the park. [sat_trunk]
+    You sit with your back against the trunk. And watch the dawn come over the park. Grey. Then pink. Then gold. Over a thousand blossom trees. And the petals falling on you.
+* Stand in the middle of the falling petals with your arms out and your eyes shut. [arms_shut]
+    You stand in the middle of the falling petals. With your arms out. And your eyes shut. And feel them. On your face. Your hands. Your shoulders. Soft. Cool. Endless.
+-> tree_end
+
+:: petal_end
+You stand on the moon bridge at dawn while the whole park shakes the trees and the petals pour down on you.
+You go back to the moon bridge. And climb to the top. As the sun comes up. Gold. Over the lake. And the whole park is waking up. Fifty thousand people. Sitting up on their blankets. Seeing the blossom queen on top of the moon.
+And Juniper shouts. Into a megaphone. Shake the trees!
+And they do. Fifty thousand people. Get up. And go to the nearest tree. And shake it. All at once. A thousand trees. And the blossom comes off. All of it. At once. Into the air. A storm of pink and white. Over the whole park. Over the lake. Over the moon bridge.
+And it pours down on you. At the top of the bridge. In the gold light. So thick you can't see. Pink. White. Gold. Silk. Petals. And when it clears, you're standing on the bridge up to your knees in blossom, and the lake below is white with it, and fifty thousand people are cheering.
+!end the_petal_shower
+
+:: tree_end
+You lie alone under the great tree on the hill as the blossom falls on you till morning.
+And you stay. Under the great tree. In the white petals. As the sun comes up. Gold. Through the blossom. And the park wakes up below the hill. Fifty thousand people. Packing up their blankets. Going home. And nobody comes up the hill.
+And the petals keep falling. On you. Slowly. All morning. Until you're covered. The cape. The pale pink. Your hands. Your face. All white. Soft. Like you're part of the hill.
+And at noon, Juniper comes up. Slowly. Tired. With two cups of tea from the pavilion. And sees you. Lying under the great tree. Covered in blossom. Almost invisible.
+And she lies down beside you. In the petals. And says: Five years. I've never lain under a single tree.
+And the two of you lie there under the great tree till the sun goes over, and the petals keep coming down, covering you both.
+!end the_great_tree
+
+:: new_tree_end
+The old keeper gives you his spade and the next tree on the hill.
+After the bell, Wilfred takes you down the stair. And out of the tower. And across the waking park. To the hill. And on the slope below the great tree, there's a hole. Freshly dug. And beside it, a young tree. A blossom tree. Thin. In a pot. With one branch of white flowers.
+wilfred: I planted my first one at twenty-five. One every spring since. Sixty-two trees. I'm eighty-seven. My back's gone. I can't dig any more.
+And he holds out his spade. Old. Wooden handle worn smooth. And the young tree.
+wilfred: You plant this one. And next year's. And the year after. Until you've done as many as me.
+And you plant it. In pale pink. With his spade. In front of fifty thousand people who have come up the hill to watch. And he waters it. And pats the earth. And nods.
+And every blossom night after that, the blossom queen rings the dawn from the bell tower, and then walks down to the hill with an old wooden spade over her shoulder, and plants the next tree.
+!end the_new_tree
