@@ -1,0 +1,59 @@
+:: hook
+There's a drum roll in the bathroom.
+You put your head round the door. It's your toothbrush. He's standing on the edge of the basin in a cape made of dental floss.
+"PREVIOUSLY," he cries, "on YOUR TEETH! She'd sworn that she'd go to bed at ten! She'd LIED!"
+There's an organ. It's the drain.
+"And here she comes," whispers the toothbrush, "barefoot. In that T-shirt. She doesn't know yet that the hot water's GONE!"
+"BOO!" shout the towels. They've been waiting for that all day.
+? The mirror's holding its breath. It's already got you in it, but it looks as if it knew how this is going to *end*.
+* Step on the mat. Bow. "Good evening, worms." [thrill+8]
+    The towels are throwing themselves at you. One of them's damp.
+* "And who's going to be unmasked tonight?" [leverage+7]
+    There's a silence. The flannel's gone red.
+* Refuse. Turn on the tap. [reputation+6]
+    It is cold. TA-DAAA, goes the drain.
+
+:: echo_socorro {if end=season or end=pen or end=recipe or end=deadair}
+~ socorro
+< I have been given a telephone. It is vulgar. What are you wearing
+* > Nothing green, mama [thrill+7]
+    < Good
+    < You look like a salad in it
+* > Give me something nasty for today [leverage+7]
+    < Your excuses have the consistency of cold gravy
+    < That was for you. Did you want one for somebody else
+* > Have you eaten? [reputation+7]
+    < Don't be nice to me when I am writing. It makes the ink run
+
+:: echo_lisandro {if end=season or end=continued or end=mask or end=pen}
+~ lisandro
+< INT. A ROOM. EVENING. She's reading this. (She smiles.)
+* > (She doesn't.) [leverage+7]
+    < (She does now.)
+* > You promised: no more stage directions [reputation+7]
+    < Sorry. I'm sitting on ONE cushion. I'm practising
+* > What does she do next? [thrill+7]
+    < I don't know. I've got my eyes shut. You have to tell me
+
+:: echo_santiago {if end=fanmail or end=recipe or end=mask}
+~ santiago
+< Dear Dona Cicuta, I'm sitting in a meeting and
+* > And what? [leverage+7]
+    < and I've stopped listening. That's the whole sentence. I finished it
+* > Come home, worm [thrill+8]
+    < They're all looking at me. I've gone red
+    < I've stood up
+* > This is your wife speaking [reputation+7]
+    < Oh good. Her as well
+
+:: echo_fidelia {if end=deadair or end=continued or end=fanmail}
+~ fidelia
+< Hold the phone out of the window. I want to hear your street
+* > Like this? [reputation+7]
+    < Yes
+    < Somebody's got squeaky shoes. He's in love
+* > Do me a horse [thrill+7]
+    < Clop clop
+    < That was my tongue. I've eaten the coconuts
+* > What does it sound like when somebody blushes? [leverage+7]
+    < Like a gas flame. Turn yours down a bit, I'm getting it all over the line
