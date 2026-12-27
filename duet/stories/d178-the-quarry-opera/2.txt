@@ -1,0 +1,43 @@
+== 2 | The Long Side Path | quarry-tunnels
+
+:: the_miners_tunnel
+The tunnel. Dark. Cold. Square. Low. And the lamp the stagehand gave you. Swinging. And the rails. Rusty. On the floor. And the walls. Rough. With the marks of picks. And water. Dripping. Somewhere.
+And the overture. Behind you. Getting fainter. Muffled. By the rock. And then just a hum. And then nothing.
+And you walk. In silver. Barefoot. On the cold stone. Between the rails. And your lamp makes your shadow huge on the walls.
+And there are old things. A cart. Tipped over. A helmet. A pick. Left. Where someone put them down a hundred years ago.
+And the tunnel forks. Once. And the sign says Far Face. With an arrow. Down.
+? You're walking barefoot in silver through the cold low dark miners' tunnel by the light of a swinging lamp past a tipped-over cart, an old helmet and a pick left a hundred years ago, the overture has faded to nothing behind you, and a sign at a fork points down to the Far Face.
+* Sit in the old tipped-over cart for a moment in the silence. [sat_cart]
+    You sit in the old cart. For a moment. In the silence. In silver. And it's so quiet you can hear your own heart. And the water dripping. And nothing else in the world.
+* Put on the old miner's helmet and walk on wearing it. [wore_helmet]
+    You put on the old miner's helmet. Rusty. Heavy. And walk on. Wearing it. In silver. And your lamp swings. And you laugh. Alone. In the dark.
+* Follow the arrow down without stopping. [followed_arrow]
+    You follow the arrow. Down. Without stopping. In silver. Faster. The rails going down. And the air getting colder. And wetter.
+-> the_underground_pool
+
+:: the_underground_pool
+A cave. At the bottom of the tunnel. Round. Low. And a pool. In the middle. Black. Still. Clear. So clear that when you hold the lamp over it, you can see the bottom. Far down. White stone. And the light goes down into it. Blue. And the roof of the cave above it. Covered in little crystals. Glittering.
+And the tunnel goes on. On the other side of the pool. You have to swim it. Or walk round the edge. On a ledge. Narrow.
+And it's silent. And it's beautiful. And nobody has been here for years.
+? At the bottom of the tunnel you've found a low round cave with a black, still, perfectly clear pool you can see far down into by lamplight under a roof of glittering crystals, the tunnel goes on beyond it, and you'll have to swim across or edge round a narrow ledge.
+* Swim across the black pool holding the lamp above the water. [swam_pool]
+    You swim across the black pool. Holding the lamp above the water. In silver. And the light goes down into the pool. Blue. And you can see your own shadow on the white stone far below. Swimming with you.
+* Edge round the narrow ledge with your back to the wall. [edged_round]
+    You edge round the narrow ledge. With your back to the wall. In silver. Step by step. With the lamp. And the crystals glitter above you. And the black water below. And you don't fall.
+* Float on your back in the pool for a while and look up at the crystals. [floated_crystals]
+    You float on your back. In the pool. For a while. And look up at the crystals. Glittering. In the lamplight. In silver. And it's like floating in the night sky.
+-> the_far_face
+
+:: the_far_face
+{if swam_pool}
+You climb out of the black pool on the far side dripping and cold, and walk the last of the tunnel with your silver shining wet in the lamplight.
+{elif floated_crystals}
+You climb out of the pool reluctantly, with the crystals still glittering in your eyes, and walk on.
+{/if}
+The far face. The tunnel comes out. Into the night. On the other side of the hill. And it's a quarry face. Old. Abandoned. Grown over. With ivy. And ferns. And at the foot of it, meadows. Long grass. Silver. In the moon. Going away. Down. Into a valley. With nobody in it.
+And behind you, through the hill, very faint, the opera. A voice. Singing. High. And four thousand people listening. On the other side.
+And the meadows in front of you. And the moon. And the warm night.
+? You've come out of the far end of the tunnel into the night at an old abandoned ivy-grown quarry face on the other side of the hill, moonlit silver meadows of long grass go away into an empty valley in front of you, and very faint behind you through the hill a voice is singing to four thousand people.
+* Walk down into the moonlit meadows and keep going. [into_meadows] -> meadows_end
+* Sit at the tunnel mouth and listen to the faint singing through the hill. [listened_hill] -> meadows_end
+* Pick a stem of meadow grass and walk away with it into the valley. [picked_grass] -> meadows_end
