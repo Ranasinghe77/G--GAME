@@ -1,0 +1,54 @@
+== 3 | Up Through the Ship | liner-decks
+
+:: the_swimming_bath
+{if on_trolley}
+The laundry women wheel you the length of the crew corridor and tip you off the trolley at the doors of the swimming bath, and run back the way they came, laughing.
+{elif asked_crew}
+The dozen crew who argued about the way up bring you to the swimming bath together, and leave you at its doors, and go back to work.
+{/if}
+The swimming bath. Low in the ship. Huge. Tiled. White and blue. With pillars. And a pool. Long. Green. Glowing. Lit from underneath. And a gallery round the top. With people. Passengers. Who came down to see it. In their evening clothes. Leaning over.
+And the water. Still. Perfect. Never been swum in. The first night.
+And a steward at the edge. With a towel. Smiling.
+And at the far end, a stair. Up. Through the ship.
+? You've come into the huge white and blue tiled swimming bath low in the liner where the long green pool lit from below has never been swum in, passengers in evening clothes lean over the gallery above, and a smiling steward waits at the edge with a towel by the stair up through the ship.
+* Dive into the pool so you're the first person ever to swim in it. [first_swim]
+    You dive into the pool. So you're the first person ever to swim in it. In white. And the water's warm. And the gallery cheers. And you swim one length. And climb out. Dripping.
+* Walk along the edge of the pool so the gallery sees you reflected in it. [along_edge]
+    You walk along the edge of the pool. So the gallery sees you reflected in it. In white. On the still green water. And they go quiet. And then clap.
+* Sit on the edge with your feet in the water and wave up at the gallery. [feet_in]
+    You sit on the edge. With your feet in the water. And wave up at the gallery. In white. And they wave back. And the water ripples out. The first ripples ever.
+-> the_grand_staircase
+
+:: the_grand_staircase
+{if waved_gap}
+You walk on in through the great door with the photographers still shouting behind you, and the officers close the door on the noise.
+{elif first_swim}
+You climb the stair from the swimming bath still dripping, and leave wet footprints on every step, and passengers coming down point at them.
+{/if}
+The grand staircase. In the middle of the ship. Huge. Sweeping. Oak. Carved. With a glass dome. And a clock. And chandeliers. And passengers. Hundreds. On every landing. Leaning over. In gowns. In white ties.
+And you climb. In white. And they part. And clap. And follow. Up. And up.
+And at one landing, a lift. Brass. With a gate. And a lift operator. An old one. In a red jacket. Holding the gate open.
+? You're climbing the huge sweeping carved oak grand staircase under its glass dome and clock with hundreds of passengers in gowns and white ties on every landing clapping and following, and on one landing an old lift operator in a red jacket holds open the gate of a brass lift.
+* Keep climbing the staircase all the way up through the ship. [kept_climbing] -> the_ballroom
+* Take the brass lift straight up to the top deck. [took_lift] -> the_sun_deck
+* Stop on the landing under the dome and turn for all the passengers. [turned_dome] -> the_ballroom
+
+:: the_ballroom
+{if turned_dome}
+You stop on the landing under the glass dome and turn, slowly, and every passenger on every landing applauds, and the old lift operator closes his gate and claps too.
+{elif waved_swing}
+You come in through the high door from the rope ladder with the quay's scream still in your ears, and the stewards inside give you a round of applause of their own.
+{elif climbed_fast}
+You come in through the high door from the rope ladder breathing hard, and two stewards set you on your feet and straighten your rosette.
+{/if}
+The ballroom. High in the ship. Huge. Gold. Mirrors. Chandeliers. A floor. Polished. Shining. And an orchestra. On a stage. And dancers. Hundreds. In gowns. Waltzing. And windows. Tall. All along one side. With the harbour outside. And the sunset.
+And the orchestra sees you come in. In white. And stops. Mid-waltz. And the dancers stop. And turn.
+And then the conductor raises his baton. And starts again. Slower. For you.
+? You've come into the huge gold mirrored ballroom high in the ship where hundreds of dancers in gowns have stopped mid-waltz and turned to look at you, and the conductor has raised his baton and started the orchestra again, slower, for you.
+* Dance the waltz alone across the whole floor. [waltzed_alone]
+    You dance the waltz. Alone. Across the whole floor. In white. And the dancers stand round the edge. And watch. And the mirrors show you a hundred times. And the sunset comes in through the windows.
+* Ask the commodore's first officer at the edge of the floor to dance. [danced_officer]
+    You ask the first officer at the edge of the floor to dance. And he bows. Very correctly. And dances very badly. And the whole ballroom laughs. And claps.
+* Walk straight across the dance floor through the dancers to the far door. [through_dancers]
+    You walk straight across the dance floor. Through the dancers. In white. And they part. Waltzing round you. As if you're the pole they turn on. And you reach the far door.
+-> the_sun_deck
