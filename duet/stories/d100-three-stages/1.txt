@@ -1,0 +1,30 @@
+== 1 | Nine O'Clock | backstage-tent
+
+:: the_tent
+Backstage at the festival is a big white tent full of cables and cases and racks of clothes and people running, and behind its canvas, a noise like the sea. Forty thousand people. The last night.
+Marnie, in a headset and a festival T-shirt, is holding up three costumes.
+The first is a bodysuit. Long sleeves. High neck. Covered all over in tiny mirrors, thousands of them, like a disco ball. It shines even in the dim tent.
+The second is a slip dress. Short. Thin. White silk. Woven all through with tiny lights, like stars, that glow soft blue in the dark.
+The third is a swimsuit. Silver. Simple. Very bright.
+marnie: Three stages. Three dares. Main stage: you walk out in the mirrors in front of forty thousand people at the end of the last song, and you jump. Into the crowd. And they carry you.
+marnie: Woodland stage: there's a silent disco in the trees. Three thousand people in headphones. You lead them. In the lights. Through the woods. Till dawn.
+marnie: The lake: at midnight, somebody swims out to the floating stage. The whole festival watches from the shore. It's the oldest tradition we have.
+marnie: Pick one. You can only do one. They're all at the same time.
+And beyond the canvas, forty thousand people roar.
+? Your friend is holding up three costumes for three dares at three stages, and you can only pick one.
+* Take the mirrored bodysuit: the main stage, and forty thousand people. [chose_mirrors] -> the_mirrors
+* Take the glowing slip: the woods, and the silent disco. [chose_lights] -> the_lights
+* Take the silver swimsuit: the lake, at midnight. [chose_silver] -> the_silver
+* Ask her which one she'd pick, and take that. [asked_marnie] -> marnie_picks
+
+:: marnie_picks
+Marnie looks at the three costumes. And at you. And bites her lip.
+marnie: Honestly?
+marnie: The lake. Nobody's reached the floating stage at midnight for fifty years. Pearl did, at the first festival. She's seventy now. She asked me this morning if anyone would try this year.
+marnie: But the main stage is the biggest thing you'll ever do. And the woods are the most beautiful.
+She holds all three out.
+marnie: Don't pick mine. Pick yours.
+? Your friend says she'd pick the lake, but tells you to pick your own.
+* Take the silver swimsuit anyway. [took_her_advice] -> the_silver
+* Take the mirrored bodysuit. [went_big] -> the_mirrors
+* Take the glowing slip. [went_woods] -> the_lights
