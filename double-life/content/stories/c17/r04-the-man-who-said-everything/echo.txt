@@ -1,0 +1,59 @@
+:: hook
+You're in bed. There's no light on. You've got nothing on, it's a warm night.
+"She's lying on her left side," says somebody.
+It's coming from the radio. It isn't plugged in.
+"Now she's opening her eyes," says the voice. It's a friendly voice, a bit hoarse. "She's wondering if she heard something. She's holding her breath."
+You are.
+"She's thinking that that's impossible," says the radio. There's a rustling, as if of a great many people moving forward on their seats. "She's pulling the sheet up to her chin. *Ohhh*, say the listeners. That's a pity."
+? There's a small dial on it. It's glowing very faintly.
+* Push the sheet down again. As far as your hips. [exposure+8, thrill+3]
+    There's applause, a long way off. "Thank you," says the voice. "We've got people here who came on foot."
+* "And what's she going to do next?" [leverage+7]
+    You hear pages being turned. "It doesn't *say*," says the voice, quite nervous. "Somebody's torn it out."
+* "Who's telling this?" [reputation+8]
+    There's a silence. "Nobody's ever asked me that," says the radio. "I'm Kevin. I'm off at six."
+
+:: echo_finbar {if end=orders or end=teller or end=road or end=stool}
+~ finbar
+< I've written you a message. It was nine pages long. I've deleted it. This is what's left:
+< Are you coming?
+* > Go on [thrill+8]
+    < I haven't got any more
+    < That's all there was underneath
+* > Is it true? [leverage+6]
+    < I owe you a shirt either way
+* > I'm at the corner [reputation+8]
+    < I know. I can hear you walking. You've got one heel that clicks
+
+:: echo_donal {if end=van or end=road or end=round or end=ballad}
+~ donal
+< Hello. It's Donal. I'll be quick.
+< That's it, really.
+* > Take your time, Donal [reputation+8]
+    < Thank you.
+    < I've got a new recipe. It takes three days. You can't hurry it.
+* > Is everything all right? [thrill+6]
+    < Yes. I only wanted to see how it feels when I'm the one who begins.
+* > Not now, Donal [leverage+7]
+    < Ha.
+    < I've told herself that one. She had to sit down.
+
+:: echo_maeve {if end=round or end=dark or end=teller or end=ballad}
+~ maeve
+< There's a stain on the ceiling and it looks like you
+* > From the front? [thrill+7]
+    < From behind. Peadar's drawn a frame round it
+* > Is it leaking? [leverage+6]
+    < It's stout. It's been dripping since the third of November. It's still good
+* > Are there still sandwiches? [reputation+8]
+    < Ham and mustard. I always make one too many now. You never know who's buying
+
+:: echo_bridie {if end=orders or end=van or end=dark or end=stool}
+~ bridie
+< It's Bridie. I've unpicked it, the jumper. It took me nine evenings. It was a lot of wool
+* > What are you making out of it? [reputation+8]
+    < Socks. A pair. A LEFT one AND a right one
+* > Are you still angry? [leverage+6]
+    < On Tuesdays. I like to have something on Tuesdays
+* > Does it still scratch? [thrill+6]
+    < Of course it scratches. It's wool. What do you want, silk?

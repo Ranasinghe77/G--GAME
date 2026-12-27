@@ -1,0 +1,198 @@
+== 3 | The third candle | eleven o'clock, the end of the story | finbar calm, bridie worried, donal worried
+
+:: g1_crash
+!show finbar calm
+!sound rain
+They've put the stool in the middle of the room. It's got one candle beside it, the thick one. There are people on the tables, on the bar, on the window sill, there are faces outside on the pane. You're sitting up there in your bare skin with your hands between your knees.
+{if way=bar}
+{listenedbar or sangown ? Maeve's put the sandwich down on the counter, right next to you. She's looking at you as if she were adding something up. | Maeve's standing on the hatch with her arms folded.}
+{/if}
+{if way=snug}
+{dancedbridie or askedletter ? They've stopped smiling at you. They haven't stopped looking. | Bridie Quill's sitting in the front row. She's got both hands on her stick.}
+{/if}
+{if way=window}
+{insidevan or swungnames ? You've got rust on your thighs and a number nine going round in your head. | There's drizzle drying on your bare shoulders. The whole street's come in behind you.}
+{/if}
+Finbar Quill stands in front of you. He isn't smiling. He's put the shoe on the bar, beside the candle, where everybody can see it.
+"There was a man," he says, "and he had a van. And there was a woman, and she had a car. We've had all that. It was ten past four." He's talking very quietly. Eight hundred people are leaning forward. "The man climbed out. He'd got blood on his lip. He saw her. She was standing in the rain with one shoe on, and her mouth was open. And he said to her..."
+He stops.
+"What did he say?" whispers Oonagh.
+"I'm not going to tell you that yet," says Finbar. He looks at you. "I bet the lady that she'd ask me to go on. That was the bet. It's the last round. She can win it, she's only got to keep quiet. *Glasses*."
+!heart
+Eight hundred glasses. They don't go up, they don't go down. They're all hanging in the air in front of their chests, and wait for you.
+~ finbar
+< Ask me. If you ask me, I'll say your name next. If you don't, I'll stop, and you can go.
+~ finbar
+< I'll give you the shoe, all the proof. The street comes down at eight, and nobody'll ever know. I mean it. I'm sick of threats
+He means it. You can see that he does. You could get up now. There's the door.
+? It's so quiet that you hear the wax running down. The truth's lying there between you like something that somebody's dropped.
+* "Go on." [reputation+18, exposure+12, saidgoon] -> g2_donal
+    You hardly said it. It went right to the back wall.
+    Every glass goes up.
+    Finbar shuts his eyes for a moment. "It was her," he says. "It's {name}. It's the woman on the stool. It was her car. And it's her name on the letters, too, right at the bottom, in the small print."
+    You'd thought there'd be shouting. There's no shouting. There's a sound like a big animal turning over in its sleep. You're sitting there naked in the light, and they look at you, eight hundred of them, those who'd danced with you, those whose sentences you know. The blush begins at your heels. You don't hold anything in front of yourself. "Yes," you say. "That's *true*."
+* Take the candle away from him. "I'll go on. It's MY story. Sit down." [leverage+15, thrill+13, tookcandle] -> g2_donal
+    He sits down on the floor, just like that.
+    "I'm {name}," you say. You're holding the candle at your chest, it's lighting you from below, bare, trembling, all of you. "I've got a silver car. I *had* one. I'd been crying, and I looked at my phone. I drove into him. And I ran."
+    Wax drips on your knee. You don't feel it.
+    "And I bought your street," you say. "That was before. That's not even connected. I'm simply somebody who does *both*." There's a groan, right through the pub. Maeve's holding on to the taps. "At eight there's a wrecking ball. I paid extra for that." You've never been so naked in your life. You blow out the candle. Then you think better of it, and hold it out to somebody to be lit *again*.
+* Get down from the stool. Put on the shoe. It fits. Say nothing. Just stand there on one leg. [exposure+15, reputation+12, woreshoe] -> g2_donal
+    It pinches a bit. The strap's broken, you've got to curl up your toes.
+    You're standing in front of eight hundred people, stark naked, with one silver shoe on, and you're a hand's breadth taller on the left than on the right. Clack, goes the heel on the boards. *Clack.*
+    It takes three seconds. You can see it going round the room from face to face, like a draught that blows out the lamps one by one.
+    "Oh no," says Oonagh. "Oh no. Not her. I liked her."
+    That's the worst thing. You'd been prepared for everything else. You're standing there crooked, on fire from top to toe. Finbar's got the last sentence ready on his tongue, you see it, and he swallows it. There's *nothing left* to say.
+* Refuse to play for it any more. "Keep the shoe, Finbar. And I don't want you to STOP." [thrill+14, leverage+13] -> g2_donal
+    "That's the same as *go on*," says Finbar.
+    "No. It isn't. I'm not asking you. I'm TELLING you." You've stood up on the stool, bare, wobbling, eight hundred faces turn up. "I'm the one who did it! I'm the one with the letters! You needn't make such a long face about it! You've been wanting to say it for a YEAR!"
+    He's opened his mouth. He's got nothing to say. It's yours now.
+    "And I'd do it again," you hear yourself say, and you're shocked. "Run. I'd run again. I'm such a *coward*. I'd only like to be somebody who comes BACK." You're scarlet, your knees are knocking, the stool's tapping on the boards like a small drum.
+
+:: g2_donal
+!show bridie cold
+!sound steps
+{saidgoon ? Somebody's put down his glass. It's a very small sound. | {tookcandle ? The candle's shaking in your hand. | {woreshoe ? You're still standing on one leg. | The stool's stopped drumming.}}}
+The stick hits the floor. *Tock.*
+Bridie Quill stands up. She comes towards you, step by step. She's got a grey woollen thing over her arm. "My son," she says, "stood at the window at three in the morning."
+"I know," you say. You turn to Finbar. You've got to look him in the eye now, there's nothing for it. "I'm so sorry. I took everything from you. The van, the round. If you want to hit me..."
+"*Me*?" says Finbar.
+He's looking at you strangely.
+"It wasn't me," he says. "I can't even drive." He rubs his face. "I never said that it was me. I always said, *the man*. You'd have noticed, if you'd been listening." His voice has gone quite rough. "It was my brother. He won't talk about it. He says that it's all right. I couldn't bear it any more. So I went and found you. I thought, somebody's got to *say* it, if he won't."
+!clue wasthere
+"Then where is he?" you ask.
+!heart
+Nobody answers. Everybody looks round.
+And beside the thick candle, there where he's been standing the whole evening, a quiet man with flour on his cuffs puts up one finger.
+"Would it be all right *now*?" asks Donal.
+You could hear a crumb fall.
+!clue flour
+"I didn't want to interrupt," says Donal Quill. He's turned his hat round and round until it's got no shape. "I sent her a message. A few. I don't know if they arrived."
+~ unknown
+< It's all right. I wanted to tell you that on the first night, but you were such a fast runner.
+~ unknown
+< I had sixty loaves on board and no brakes for a month. I'd have ended up in that wall anyway. You were just there first.
+"I said that it was me," says Donal. "To the police. You'd got no shoes on. You'd looked so..." He's searching. He's got all the time in the world, they've never let him get so far. "I thought, she's having a bad enough *day*."
+!clue statement
+He's gone dark red. "And I hated it, the van," he says to his hat. "Twenty years. Three in the morning. I bake at home now, with herself. I sleep till six." He looks up. "I've been meaning to thank you. I just never got a word in."
+? He's holding out his hand to you. There's flour on it. You've run away from that hand for a year.
+* Take it. Don't let go. And cry till it's dough. [reputation+17, exposure+9, tookhand] -> g3_letter
+    It's warm, it's dry, it's terribly friendly.
+    You'd held out against blackmail, threats and the truth tonight. You'd held out against eight hundred people. You can't hold out against that. It's coming up from your naked soles, it's got a year's run-up, you're standing there with your nose running and howl like a siren.
+    "There, there," says Donal. He pats you. He leaves white handprints on your bare shoulder, one, and another. "There, now. Is somebody looking after her *feet*?"
+    Somebody blows his nose. Then it's half the pub. Bridie's lowered her stick. She's looking at you with fury, she's looking at him, and her chin's trembling. "How can you be so stupid," says Bridie Quill. It sounds like something quite different this time.
+* "All RIGHT? It's not all right! SHOUT at me! At least throw something!" Push a loaf into his hand. [thrill+15, leverage+11, askedthrow] -> g3_letter
+    "I'd rather not," says Donal.
+    "THROW it!"
+    You've planted yourself in front of him, stark naked, arms wide, chest out, eyes shut. Eight hundred people are holding their breath. He weighs the loaf in his hand. He's a baker, he can't help it, he presses the crust to hear if it's *done*.
+    "It'd be a waste," says Donal. He breaks it. He holds half of it out to you.
+    You open one eye. You're so angry with him that you could scream. You're so ashamed. You take it, you bite into it, you haven't eaten bread for a year. It's yesterday's. It's the best thing that you've ever had in your mouth, and you're standing there bare and crimson, chewing and sobbing, with crumbs stuck to your front.
+* Turn round to them all. "He's been wanting to say something since half past nine! And who told him: NOT NOW, DONAL?" [leverage+16, reputation+13, whosaidnot] -> g3_letter
+    It gets very, very embarrassed in there.
+    They look at the ceiling. They look at the drummer. The drummer looks at his sticks. "I'd only got the candle to..." begins Maeve and stops.
+    You're standing beside him, naked, with one finger pointing at eight hundred people. For once you're not the reddest in the room. "He's been standing there ALL EVENING!" you shout. "He's got FLOUR on him! You sang about him! You asked what he LOOKED like!"
+    "He's so quiet," says Oonagh in a small voice.
+    "How long's he been like that?" you ask.
+    They think about it. "Since *always*," says somebody. There's a shuffling. Then they all put down their glasses and fold their hands, and look at him, eight hundred of them. "What was it, Donal?" asks Maeve softly. He's gone pale. "Oh, dear," says Donal. "Now I've *forgotten* it."
+* Refuse the hand. Put the shoe in it instead. "Hit me with that. But don't be NICE." [thrill+12, exposure+13] -> g3_letter
+    He looks at the shoe. It's got a scratch at the heel.
+    "It's a good shoe," says Donal. He's kneeling down. He's got a handkerchief, he spits on it. He's wiping your left foot, very carefully, in front of everybody, the soot, the stout, the blood. You're standing there, bare, on one leg, one hand on his hat so as not to fall over.
+    You've had eight hundred people staring at your naked skin all night. You hadn't minded so much. *That* you can hardly bear.
+    He puts the shoe on you. He does it up, the strap's broken, he ties a bit of flour-sack string round it. "There," he says. "Now you can run again if you want to." You look down at him. You're blushing so hard that you're dizzy. "I don't think I *want* to," you say.
+
+== 4 | The fourth candle | midnight, the ball, eight hundred people | maeve calm, finbar soft, donal soft
+
+:: g3_letter
+!show maeve cold
+!sound paper
+"That's between you two," says Maeve Doran. "And that was very nice. I've had a cry." She's come out from behind the bar. You've never seen her without a bar in front of her, she's got slippers on. She's holding a piece of paper. "But I've still got *this*."
+*Dear Occupier.*
+{tookhand ? You've got two white handprints on your bare shoulders. They don't help you now. | {askedthrow ? You swallow the last of the bread. | {whosaidnot ? They're all glad to have somebody to look at again. | You're standing there in one shoe. It's tied on with string.}}}
+It's gone quiet again. It's another kind of quiet. That with the van's an old story, a year old, it's got a good ending now. This one's got an alarm set for *eight*.
+"I've lived up there for fifty-four years," says Maeve. "I was born in the room over the snug. You've been behind my counter. Or on it. Or you've seen it through the window. You've drunk my whiskey." She's not shouting. "You'd like to tell me *what* it's going to be?"
+"A car park," you say. "And a glass front."
+"Aha," says Maeve.
+!heart
+Everybody's staring at you. Eight hundred people, and your bare skin's the brightest thing in the room. You're blushing down to your knees. Nobody helps you. Finbar's looking at the floor. He could say something, he can always say something.
+You've still got the contract. It's in your coat, somewhere under two hundred others. It's got a clause, if you call it off, that'll cost you nineteen million. You feel cold. You're naked, there's a crowd round you with burning candles in its hands, and suddenly it looks a bit like a different kind of story.
+? Maeve's holding out the sandwich to you. "I said I'd give it to whoever's knocking it down," she says. "I keep my *word*."
+* Eat it. All of it. In front of them. And then ring up the crane driver. On loudspeaker. [reputation+17, thrill+10, atesandwich] -> g4_eight
+    Ham. Mustard. You chew. You look at her while you're doing it. You've got to swallow very hard.
+    You ring. It takes a while. "'S midnight," says a sleepy voice.
+    "This is {name}. It's off."
+    "What is?"
+    "All of it. The ball. The glass." You're standing there bare with mustard on your chin, eight hundred people are holding their breath. "Go back to sleep."
+    There's a pause. "Thank *Christ*," says the crane driver. "My aunt lives in number four."
+    You hang up. Nineteen million. You wait for it to hurt. It's like waiting for a train on a line that they've taken up. You're blushing, though. You've still got the *napkin* in your hand.
+* "Dear Maeve Doran." Get down on the floor. Write the letter again. All of them. With names. [reputation+16, exposure+12, rewroteletters] -> g4_eight
+    Somebody finds you a pencil. You're lying on your bare stomach on the boards, between eight hundred pairs of shoes, and use the backs.
+    "*Dear Maeve Doran. My name's {name}. I'd like to ask you something.*" You look up. "How do I go on?"
+    "You ask," says Maeve.
+    "*Would you like to sell me your house?*" you write.
+    She reads it. She takes a long time over it. "No," says Maeve Doran.
+    "*Thank you for your reply,*" you write. She takes the pencil out of your hand. She's got something in her eye. "Next!" calls somebody. There's a queue. "Dear Oonagh." "No." "Dear Peadar." "NO!" They're grinning. You're lying there naked and black with lead, with a pencil behind your ear and your ears on fire, and collect *noes*, nineteen, forty, a whole street full.
+* "I've got a clause that costs me nineteen million. What have YOU got?" Turn it into a vote. Glasses! [leverage+17, thrill+12, votedclause] -> g4_eight
+    You explain it to them. You're standing on the bar, naked, with a contract in your hand, reading out the small print by candlelight. They're quite expert at that by now.
+    "'*In the event of force majeure,*'" you read. "'*Flood, war, or an uninterrupted public assembly on the site.*'" You stop. You read it again.
+    "What's *uninterrupted*?" asks Oonagh.
+    "Nobody's allowed to go home," you say slowly.
+    It's so quiet. You feel the grin starting in your bare toes. It's coming up over your knees. You see it on eight hundred faces at the same time. Somebody bolts the door. "How *long* for?" asks Maeve.
+    "Thirty days."
+    Eight hundred glasses go up in the air. The ceiling drips. It's never been so glad of anything.
+* Refuse to be their fairy godmother. "You'd say THANK YOU. Take it AWAY from me!" [thrill+15, leverage+13] -> g4_eight
+    They don't understand at first.
+    "I bought it from a bank!" you shout. You're standing there in your bare skin with your coat in one hand and a bundle of papers in the other. "They'd bought it from another bank! Nobody ASKED anybody! So why are you asking ME?" You throw it up in the air. All of it. Deeds, seals, plans. "I've lost it! Look! I'm so CARELESS!"
+    It's snowing paper. Nobody moves.
+    Then the quiet man bends down. He picks up a sheet. "Number nine," he reads. He folds it up and puts it under his hat. He's blushing. It's the first thing that he's ever *stolen*.
+    There's a rush. You're in the middle of it, naked, spinning, shrieking with laughter, being robbed by eight hundred people.
+
+:: g4_eight
+!show finbar soft
+!sound chip
+{atesandwich ? You've folded up the napkin. You don't know why you're keeping it. | {rewroteletters ? There are forty-one noes hanging on the washing line over the bar. | {votedclause ? They're already making up a rota for the beds. | You haven't got a street any more. You've got a very light feeling round the shoulders.}}}
+The thick candle's burnt down to a stump. Outside it's stopped raining. It's still dark, from here to the shipyard. There isn't a star that isn't there.
+You've got nothing on. Everybody's looking at you, bare shoulders, bare knees, bare everything, and you blush, and let them look. You've got no secret left either. There's nobody in this room who could blackmail you with anything, they know it all. They've heard the truth, sung it, danced it, and got the proof folded up under their hats. You can't be threatened. It's an odd feeling, like being barefoot on warm stone.
+"So that's the end of the game," says Finbar. "I've won the bet, and I feel as if I'd lost it." He's sitting on the floor with his back against the bar. He's turning the matchbox over. "I've never got to the end of one before. I usually stop at the best bit."
+"And what happens now?" asks Oonagh.
+He looks up at you. "I've got no *idea*," says the man who said everything.
+!heart
+? They're all looking at you. Bare, sooty, barefoot. What does somebody do who's asked for it to go on?
+* Go behind the counter. Tie on the cloth. "Who's still got nothing to drink?" [reputation+15, thrill+9] -> z_round
+    Maeve looks at you. She moves over by one tap.
+* "MY turn. Finbar, on the stool. Give me the matches." [leverage+18, thrill+10] -> z_teller
+    There's a hum of joy. He's turned pale right down to his collar.
+* You don't want to stand in the middle any more. You'd like to stand beside somebody. [thrill+7] -> g5_side
+    You climb down.
+* Refuse to let it end so nicely. You don't trust it. Go, before they change their minds. [exposure+6, thrill+4] -> g6_yard
+    There's the door to the yard. There's nobody standing in front of it any more.
+
+:: g5_side
+!show finbar soft, donal soft
+Finbar's still sitting on the floor. He's got his curls full of candle wax, and hasn't said a word for four minutes. People are worried.
+Donal's standing at the door with his hat on. He's looking at the clock. "It's nearly three," he says to nobody. "I ought to put the dough on. There's nobody to *deliver* it, that's the only thing."
+!heart
+You're standing between two brothers, bare, shivering, with string round your ankle, and the whole crowd's gazing at your naked back. You're blushing. Nobody's asked you to.
+? You've got something to say to one of them. It isn't sorry. You've said that.
+* Sit down on the floor beside Finbar. "You've known everything about me for a year. Now what?" [thrill+15, exposure+5] -> z_orders
+    He opens his mouth. He shuts it.
+* "I've still got a licence, Donal." [reputation+17] -> z_van
+    He takes off his hat. "It's very *early*," he says.
+* Refuse to choose. Go to the switch by the door. "When the power comes back, who's going to be GLAD?" [thrill+12, leverage+9] -> z_dark
+    They look at one another in the candlelight. Nobody puts up his hand.
+
+:: g6_yard
+!show finbar calm
+It smells of wet stone. There's the wall, it's got moss on it. Behind you they've started to sing. It's that song. It's got nineteen verses.
+There's a man in a leather jacket standing beside the bins, with a recording machine. "I got ALL of it," he says. "The ballad! It's a *hit*! I've got a chain of pubs, in airports, all over the world. We'll build this one up again, plank by plank, in glass. We only need the woman."
+On the other side of the wall there's a street. It goes to the harbour. It's empty and wet and shines.
+And there's a bar stool standing in the yard, all by itself, in the drizzle. There's another one next to it. There's somebody sitting on that one. You can't see the face. A match flares up.
+!heart
+"I bet you," says a voice, "that I can tell you everything you're *going* to do."
+? You're standing there in one shoe. Your bare skin's steaming.
+* "All over the world?" You'd always wanted that. That people know who you are. [leverage+6, reputation+4] -> z_ballad
+    "In nineteen countries," says the leather jacket.
+* Over the wall. But not the way you did last time. [thrill+12, exposure+6] -> z_road
+    You take off the shoe first. You put it down on top, where it can be seen.
+* Refuse to go anywhere without them. Turn round, push the door open. "Leave the light OFF!" [thrill+12, reputation+10] -> z_dark
+    "What light?" says Maeve. And at that moment there's a *hum*.
+* Sit down on the empty stool. [thrill+13] -> z_stool
+    It's dry. In all that drizzle it's completely dry.

@@ -1,0 +1,41 @@
+title: The Man Who Said Everything
+tagline: He bets he can tell the whole pub everything you've ever done. He bets you'll beg him to go on.
+themes: dares blackmail exhibitionism
+mood: candlelit, sly, roaring
+setting: Belfast in November, a power cut across the whole east side, the last pub in Lantern Street, one room, two hundred people, candles in every bottle
+premise: You've bought Lantern Street. All of it. Tomorrow at eight the wrecking ball comes for the last pub, and nobody knows that the buyer's you. You only came in to have a look. Then the lights went out, and a man on a bar stool struck a match. He tells stories for a living. Tonight he's telling yours. He knows about the street. He knows about the silver car, the bread van and the night you ran away barefoot. Every time he says something true, you pay. In clothes. And the pub votes with its glasses whether he should go on.
+opening: "I bet you," says the man with the match, "that I can tell this whole pub everything you've ever done."
+meters: thrill 45, exposure 35, reputation 70, leverage 5
+
+[cast]
+finbar | Finbar Quill | 37 | - | - | storyteller, black curls, a voice you could spread on bread | wants to hear you say "go on" | has had your left shoe on his mantelpiece for a year
+maeve | Maeve Doran | 54 | - | - | landlady, arms like a docker, one gold tooth | wants to know who the buyer is | has made a sandwich for whoever drives the wrecking ball
+donal | Donal | 42 | - | - | a quiet man with flour on his cuffs, raises one finger and never gets a word in | wants to say something, if it's no trouble | has been trying to say it since half past nine
+bridie | Bridie Quill | 71 | - | - | the storyteller's mother, a blackthorn stick, a corner seat | wants the truth and a small sherry | has been keeping a chair free for a woman with one shoe
+unknown | No Name | 42 | - | - | a number you don't know, texts very politely | wants to know if now's a bad time | uses full stops, and says sorry
+
+[routes]
+bar | The Counter | The way out through the cellar. Maeve's standing in front of it.
+snug | The Snug | The way out through the yard. There's a family sitting in front of it. His family.
+window | The Window | The way out to the street. It's the only light in half of Belfast.
+
+[clues]
+shoe | The shoe | Silver, left, size thirty-eight. He keeps it in a biscuit tin.
+flour | Flour on his cuffs | A quiet man keeps lifting one finger. Everybody says: not now, Donal.
+texts | The polite messages | The blackmailer's texts are bold. These aren't. They say sorry, and they've got no price.
+wasthere | He never says "I" | When he tells the part with the crash, the storyteller says "the man". He never once says "I".
+statement | The police statement | It says that the baker drove into the wall by himself. He signed it. Nobody forced him to.
+
+[twists]
+g1_crash | Finbar isn't the man you ruined. He's his brother | planted: a2_shoe, a1_match
+g2_donal | The man is Donal. He forgave you on the first night, and he's been trying to tell you so for a year | planted: a1_match, a3_exits
+
+[endings]
+round | On the House | triumph | You own a pub. It turns out that it owns you.
+teller | And Then He Said | power | Now you've got the match. He's got the stool.
+orders | Last Orders | romance | The man who said everything can't think of a single word.
+van | The Passenger Seat | bittersweet | Four in the morning, sixty loaves. He never talks much.
+ballad | The Ballad of You | ruin | Nineteen verses. They all know it. You've got to be there for the chorus.
+road | One Shoe | escape | Out through the yard, over the wall, and this time not running.
+dark | Leave It Off | freedom | The power's back. A whole city goes and pulls the plug.
+*stool | The Next Stool | mystery | There's somebody sitting beside you who knows what you're going to do tomorrow.
