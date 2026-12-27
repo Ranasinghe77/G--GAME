@@ -1,0 +1,30 @@
+== 5 | The Flooded Passage and the Echo | glowworm-caves-echo
+
+:: the_flooded_passage
+The flooded passage. A hole. In the rock. Round. Low. Full of water. Black. Cold. And the rope. Going in. And you hold it. In emerald. And breathe. In. Deep. And go under.
+And the dark. Total. Cold. Freezing. In your ears. Your eyes. And the rope. In your hands. And you pull. Along it. Under the rock. One. Two. Three. Four. Five metres. And your lungs. And the rock. Above. Touching your back. And then.
+Light.
+And you come up. In the middle. A pocket. Air. A tiny chamber. Halfway. With a light. And a ledge. And you breathe. Gasping. And the passage. Goes on. Both ways. To both rivers.
+? You've pulled yourself underwater in emerald along the rope through the cold black flooded passage under the rock with it touching your back for five metres in total darkness until you come up gasping in a tiny air pocket chamber halfway with a light and a ledge, and the passage goes on from here both ways, to both rivers.
+* Go on through to the White River side and the great hall. [through_x_white] -> the_great_hall_doors
+* Go on through to the Black River side and the echo chamber. [through_x_black] -> the_echo_chamber
+* Sit on the ledge in the air pocket to get your breath, then go on to the echo chamber. [sat_pocket] -> the_echo_chamber
+
+:: the_echo_chamber
+{if through_x_black}
+You come up out of the flooded passage on the Black River side, gasping, in emerald, in the dark, and a lamp swings towards you from across the water, and an old voice says: There you are.
+{elif sat_pocket}
+You sit on the ledge in the tiny air pocket until your breath comes back, alone under the hill, and then take the rope and go under again, and come up on the Black River side.
+{elif eel_hand}
+You put your hand in the black water under the red light and an eel comes up and touches your fingers, cold, smooth, slow, and goes down again, and the people on the walkway can't breathe, and then you drift on.
+{/if}
+The echo chamber. The end of the Black River. Where it goes into the rock. A chamber. Round. High. Smooth. Like the inside of a bell. And dark. Except a lamp. Brass. Old. On a ledge. And beside it, an old man. Eighty-eight. In a tweed coat. And a cap. Sitting. On a stool. Ambrose.
+And the glowworms. On the roof. Here too. A few. Blue-green.
+And the sound. Through the rock. Far. The orchestra. Starting. In the great hall. You can hear it. Faint. Every note. Because the chamber catches it. Like a shell.
+ambrose: Sixty-five years. Fifty of them in here on concert night. Best seat in the caves. Nobody comes the Black way.
+And he lifts the lamp. And looks at you.
+? You've come to the round high smooth echo chamber at the end of the Black River like the inside of a bell, dark but for a few glowworms and an old brass lamp on a ledge beside an eighty-eight-year-old guide in a tweed coat on a stool, the orchestra starting far off in the great hall comes through the rock note by note because the chamber catches it like a shell, and he lifts the lamp and says this is the best seat in the caves and nobody comes the Black way.
+* Sit on the floor of the echo chamber and listen to the concert through the rock. [listened_rock] -> dark_end
+* Ask Ambrose who will sit here with the lamp when he can't. [asked_lamp] -> lamp_end
+* Sit beside Ambrose and ask him to tell you about the caves. [asked_caves] -> lamp_end
+* Put your own green lamp out and stay in the dark with the glowworms. [lamp_out] -> dark_end

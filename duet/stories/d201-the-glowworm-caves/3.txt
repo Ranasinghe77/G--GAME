@@ -1,0 +1,28 @@
+== 3 | The White River | glowworm-caves-white
+
+:: the_crystal_gallery
+{if under_fall}
+You come out of the waterfall pool with your ears still ringing, and follow the river down through the gap into the crystal gallery.
+{/if}
+The crystal gallery. A passage. Long. Narrow. And the walls. Crystals. White. Clear. Sharp. Like ice. Like glass. Growing. Out of the rock. Everywhere. Millions. And the lights. On them. So the whole passage glitters. And the river. Running. Down the middle. Shallow. Fast. Clear. Over white stones.
+And the walkway. Along one side. Narrow. People. In single file. Slow. Staring.
+And halfway along, in the far wall, a hole. Low. Round. Dark. With water in it. Black water. The flooded passage. To the Black River. And a rope. Tied. Going into it. And a sign. Hand-painted. Short. Hold your breath.
+? You're wading down the shallow fast clear White River over white stones through the long narrow crystal gallery where millions of sharp clear crystals like ice grow out of every wall and glitter under the lights, people in single file on the narrow walkway stare, and halfway along a low round dark hole full of black water in the far wall is the flooded passage to the Black River with a rope going into it and a hand-painted sign saying hold your breath.
+* Go on down the White River to the great hall. [on_hall] -> the_great_hall_doors
+* Take the flooded passage through to the Black River. [from_white] -> the_flooded_passage
+* Lie down in the shallow river in the middle of the glittering gallery, then go on to the hall. [lay_crystals] -> the_great_hall_doors
+
+:: the_great_hall_doors
+{if lay_crystals}
+You lie down in the shallow cold water in the middle of the crystal gallery, in emerald, and the crystals glitter above you like a night sky, and the single file on the walkway stops and looks, and then you get up and go on.
+{elif through_x_white}
+You come up out of the flooded passage on the White River side, gasping, in emerald, in the glittering crystals, and the walkway shrieks, and you wade on down to the hall.
+{/if}
+The great hall. The river. Comes into it. Through an arch. Wide. And the hall. Huge. Huge. The biggest chamber. Bigger than any building. And lights. Everywhere. Gold. On the walls. The roof. A hundred metres up. And the floor. Stone. And seats. Two thousand. Packed. And at the far end, a stage. And an orchestra. Tuned. Waiting.
+And the river. Running. Through the middle of the hall. Down a channel. Between the seats. Lit. Gold. To the stage.
+And two thousand people. Turn. And see the cave queen. In emerald. In the arch. In the river.
+And beyond the stage, the river goes on. Into the dark. Into a low hole. Out of the hall. To where it comes out of the hill.
+? You've reached the arch where the White River runs into the vast gold-lit great hall, bigger than any building, with its roof a hundred metres up, two thousand people packed in seats, an orchestra tuned and waiting on a stage at the far end, and the river running in a lit channel down the middle between the seats to the stage and on beyond it into a low dark hole towards where it comes out of the hill, and two thousand people turn to see the cave queen in the arch.
+* Float down the lit channel through the hall to the stage. [floated_hall] -> hall_end
+* Swim the whole channel past the stage and on out through the dark hole. [swam_out] -> resurgence_end
+* Wade slowly down the channel in front of everyone and stop at the stage. [waded_hall] -> hall_end
