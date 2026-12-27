@@ -1,0 +1,47 @@
+== 3 | The Ledges | bay-ledges
+
+:: the_east_ledge
+The east ledge. Low. Ten metres. Flat. Wide. Warm rock. And people on it. Sitting. Sunbathing. Dangling their feet. And they make room. At the edge. For you.
+And below, the water. Clear. Green. Then blue. Deep. With the rescue swimmer treading water. Waving up.
+And ten metres doesn't look far. Until you stand at the edge. And look down.
+And the whole bay is watching. The boats. The harbour wall. The town.
+? You're at the edge of the wide warm low ledge on the east cliffs where the sunbathers have made room for you, ten metres above clear green-blue water with a rescue swimmer treading water and waving below, and the whole bay is watching.
+* Dive straight in, head first, arms out. [dove_east]
+    You dive. Straight in. Head first. Arms out. In black. And fall. Ten metres. And hit the water. And go under. Cold. Green. And come up. And the whole bay cheers.
+* Jump feet first with a shout. [jumped_east]
+    You jump. Feet first. With a shout. In black. And the shout goes all the way down with you. And the bay laughs. And cheers. And the water closes over your head.
+* Sit on the edge with your feet over until the boats start chanting, then dive. [chanted_east]
+    You sit on the edge. With your feet over. Until the boats start chanting. Dive. Dive. Dive. Two hundred boats. And then you stand. And dive. And the chant turns into a roar.
+-> the_cove
+
+:: the_west_ledge
+The west ledge. Low. Ten metres. Reached by a narrow path down the cliff. And at the bottom, a ledge. Small. Rough. With a little pool in it. Rock pool. Warm. And people sitting round it. Locals. Fishermen.
+And the old fishermen look at you. In black. And one of them says: Everyone starts here. My father started here. So did I.
+And below, the water. Dark. Deep. Very clear. You can see the bottom. Far down. Rocks. Fish.
+? You've come down the narrow cliff path to the small rough west ledge with its warm rock pool where old local fishermen sit, one of them says everyone starts here, and ten metres below the water is so dark and clear you can see the rocks and fish far down on the bottom.
+* Dive in the old way the fishermen tell you, arms by your sides. [old_way]
+    You dive in the old way. The fishermen tell you. Arms by your sides. Straight. Like a knife. In black. And the water takes you. Clean. Hardly a splash. And the fishermen nod. And clap. Once each.
+* Do a running jump off the ledge into the deep water. [running_jump]
+    You do a running jump. Off the ledge. Into the deep water. In black. Arms going. And the fishermen shout. And you hit the water. And come up laughing.
+* Sit in the warm rock pool with the fishermen first, then dive. [rock_pool]
+    You sit in the warm rock pool. With the fishermen. First. And they tell you about the old dives. And the old divers. And then you stand. And dive. And they cheer.
+-> the_cove
+
+:: the_cove
+{if dove_east}
+You surface from your dive off the east ledge and swim round the point with the rescue swimmer beside you, and the bay is still cheering when the cove opens up in front of you.
+{elif chanted_east}
+The boats are still chanting when you come up, and they follow you, slowly, round the point to the cove.
+{elif old_way}
+You surface from the fishermen's dive with hardly a ripple behind you, and swim round the rocks into the cove.
+{elif rock_pool}
+The old fishermen wave you off from their rock pool as you swim away round the point into the cove.
+{/if}
+The cove. Small. Round. Hidden. Round the point. Under the cliffs. With a beach. Tiny. Pebbles. White. And the water. Turquoise. Still. Warm. And nobody here. Almost. A few. Who swam round. And the noise of the bay. Behind the rocks. Muffled.
+And you swim in. And stand up. In the shallows. In black. Dripping. And the sun on you.
+And at the mouth of the cove, the open sea. Blue. Going on. Forever.
+And on the warm rocks at the side, a flat place. In the sun. Where you could sit. And see the high rock. Far off. Where the champions will dive.
+? You've swum round the point into the small hidden turquoise cove with its tiny white pebble beach under the cliffs, almost nobody is here and the noise of the bay is muffled behind the rocks, the open blue sea stretches away from the cove's mouth, and there's a warm flat rock in the sun where you could sit and watch the champions far off.
+* Swim out of the mouth of the cove into the open sea. [swam_out] -> sea_end
+* Sit on the warm flat rock and watch the champions dive from far off. [sat_rock] -> cove_end
+* Lie on the white pebbles in the sun for a while, then swim out to sea. [lay_pebbles] -> sea_end
