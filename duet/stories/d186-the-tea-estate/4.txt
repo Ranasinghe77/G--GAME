@@ -1,0 +1,114 @@
+== 4 | The Factory | tea-estate-factory
+
+:: the_rolling_room
+{if in_trough}
+You lie down in an empty trough among the spread leaves, and the warm air blows over you, and the visitors on the walkway laugh, and the workers cover you in leaves up to your chin, and then you climb out and slide down the chute.
+{/if}
+The rolling room. Old. Dark. Loud. With machines. Iron. Round. Turning. Rolling the leaves. Twisting them. Pressing them. And the smell. Stronger. Sweet. And the noise. Rumbling. Clanking. And the leaves coming out. Dark. Twisted. Wet.
+And an old man. Standing by the oldest machine. Eighty-eight. Thin. In a white sarong and a white shirt. With tea-stained hands. Somapala.
+somapala: Seventy years. In this room. I can tell what the tea will be by the smell of the rolling.
+And he holds out his hands. Full of twisted leaves. For you to smell.
+? You've slid down the chute into the dark loud old rolling room where iron machines rumble and clank twisting and pressing the leaves dark and the smell is stronger and sweeter, and the eighty-eight-year-old tea maker in white, with tea-stained hands, holds out a handful of twisted leaves for you to smell, saying he can tell the tea by the smell of the rolling after seventy years in this room.
+* Smell the leaves in his hands and tell him what you think. [smelled_leaves]
+    You smell the leaves in his hands. And tell him what you think. Flowers. Honey. Rain. And he laughs. And says nobody has ever said rain. And that you're right.
+* Ask him to show you how the old machine rolls. [asked_machine]
+    You ask him to show you how the old machine rolls. And he does. Slowly. With his hands on it. Like it's alive. And you put yours beside his. And feel it turn.
+* Take a handful of rolled leaves and carry them down to the drying floor yourself. [carried_leaves]
+    You take a handful of rolled leaves. And carry them down to the drying floor yourself. In green. With Somapala behind you. Slowly. On the stair.
+-> the_drying_floor
+
+:: the_drying_floor
+{if stair}
+You take the stair straight down past the rumbling rolling room, and the door is open, and you see the old man in white inside by the oldest machine, and he lifts a hand to you as you pass.
+{elif smelled_leaves}
+Somapala is still smiling about the rain when he walks down with you to the drying floor.
+{/if}
+The drying floor. The bottom of the factory. Hot. Huge. With the ovens. And the tea coming out. Black. Dry. Crisp. On long belts. And the smell. Rich. Dark. Like caramel. And the big doors. Open. To the lawn. And the light. And the flags. And the crowd.
+And the workers. Sweeping. Sorting. Packing. And they stop. And look up. At the tea queen. In green. On the drying floor.
+And you walk to the big doors. And look out at the lawn.
+? You've come down to the hot huge drying floor at the bottom of the factory where the tea comes out of the ovens black and crisp on long belts smelling like caramel, the workers have stopped sweeping and packing to look up at you, and through the big open doors the lawn, the flags and the crowd are waiting.
+* Walk out through the big doors onto the lawn in the sunlight. [out_doors]
+    You walk out through the big doors. Onto the lawn. In the sunlight. In green. And the crowd turns. And sees the tea queen come out of the factory. And roars.
+* Take a handful of the black dried tea and throw it up into the air as you walk out. [threw_tea]
+    You take a handful of the black dried tea. And throw it up into the air. As you walk out. And it rains down round you. Black. Fragrant. And the workers cheer. And the crowd outside laughs.
+* Ask the workers to walk out with you onto the lawn. [with_workers]
+    You ask the workers to walk out with you. Onto the lawn. And they do. Thirty of them. In their aprons. And the crowd cheers them too.
+-> the_bungalow_lawn
+
+:: the_bungalow_lawn
+{if carried_cup}
+You set the clay cup of tea down on the lawn without a drop spilled, and the visitors who counted your steps all the way give you a round of applause.
+{elif smashed_cup}
+The stall woman's cheer is still ringing behind you as you step off the path onto the lawn.
+{elif threw_tea}
+You walk out onto the lawn still shaking black tea leaves off your sleeves, and they scatter on the grass behind you.
+{elif with_workers}
+The thirty factory workers walk out onto the lawn beside you, and the pickers on the hillside cheer them as loud as they cheer you.
+{/if}
+The bungalow lawn. Green. Wide. Flat. At the bottom of the estate. With the white bungalow. And its red roof. And its veranda. And flags. And a band. Playing. And four thousand people. Round the edge. On the slopes above. Cheering.
+And four ways from the lawn.
+Up. A path. Steep. To the high terrace. Where the first leaf is picked. At noon. In front of everyone.
+Out. A gate. At the edge of the lawn. Into the cloud forest. Dark. Green. Misty. Wild.
+In. The old factory. Back. Where an old man is waiting. By a door you haven't seen.
+And away. A path. Back up. To the rock above the waterfall. Where nobody will be.
+And Anjali. On the veranda. Waving.
+? You've reached the wide green bungalow lawn at the bottom of the estate with its white red-roofed bungalow, a band playing and four thousand people cheering round the edges and on the slopes, and there are four ways from here: up the steep path to the high terrace for the first leaf at noon, out through a gate into the dark misty cloud forest, back into the old factory where the old man waits by a door you haven't seen, or away up to the empty rock above the waterfall.
+* Go up the steep path to the high terrace. [to_terrace] -> the_high_terrace
+* Go out through the gate into the cloud forest. [to_forest] -> forest_end
+* Go back into the old factory to the old man. [to_somapala] -> bush_end
+* Go away up to the rock above the waterfall. [to_rock] -> rock_end
+
+:: the_high_terrace
+You climb. Up the steep path. To the high terrace. A flat place. Cut into the hill. Above the lawn. With one row of tea. Old. Perfect. Green. And the whole estate below. And the hills. And the valley. And four thousand people. Turning. Looking up.
+And the sun. At noon. Straight above. And the band stops. And the hillside goes quiet.
+And Kumudu is there. Waiting. With an empty basket. Small. Silver. Old.
+kumudu: Two leaves and a bud. Like I showed you. Take your time. They'll wait. They've waited all year.
+And the row of old bushes in front of you. And the first one. At the end. Waiting.
+? You've climbed the steep path to the high terrace cut into the hill above the lawn with its one old perfect row of tea, four thousand people have turned to look up and the band has stopped in the noon sun, and the head picker waits with a small old silver basket, telling you to take your time and pick two leaves and a bud from the first bush.
+* Stand at the edge of the terrace and raise your hand to the hillside before you pick. [raised_hand] -> leaf_end
+    You stand at the edge of the terrace. And raise your hand. To the hillside. In green. And four thousand hands go up in answer. And then you turn to the bush.
+* Kneel at the first bush and pick slowly, the way the oldest pickers do. [knelt_bush] -> leaf_end
+    You kneel at the first bush. And pick slowly. The way the oldest pickers do. And the hillside is so quiet you can hear the leaf come away from the stem.
+* Ask Kumudu to hold the silver basket under your hand while you pick. [kumudu_basket] -> leaf_end
+    You ask Kumudu to hold the silver basket under your hand while you pick. And she does. And her hands are shaking. And she laughs at herself.
+
+:: leaf_end
+You pick the first leaf of the first flush on the high terrace and four thousand people on the hillside cheer the tea queen.
+And you reach out. In green. To the first bush in the row. And find it. Two leaves and a bud. New. Bright. Soft. And pick it. And hold it up. In the sun.
+And four thousand people roar. From every slope. Every path. Every row. The pickers. The visitors. The workers at the factory doors. And the band crashes in. And drums. And the pickers on the hillside sing. All of them. At once.
+And you put the first leaf in the little silver basket. And Kumudu takes it. And bows. And carries it down the hill to the factory. Where Somapala will make it into the first tea of the year.
+And Anjali, on the veranda, takes off her shawl, and comes running up the path, and picks the second leaf herself, laughing, for the first time in six years.
+!end the_first_leaf
+
+:: forest_end
+You walk off the edge of the estate into the cloud forest and the mist closes behind you.
+You walk to the gate. At the edge of the lawn. Old. Wooden. And open it. And step through. In green. And the noise of the festival is behind you. And in front, the forest.
+Old. Huge. Trees. Covered in moss. And ferns. Taller than you. And orchids. And everything wet. Dripping. And the mist. Coming down. Through the trees. White. Soft. Cool. And birds. Calling. Strange. And a stream. Somewhere.
+And you walk. In. And the mist closes behind you. And the estate is gone. The lawn. The flags. The four thousand. Gone. Just white. And green. And the drip of the trees.
+And you walk on. On a path. Narrow. Old. Mossy. Up. Into the hills. In green. Like the forest. Like you belong in it.
+And somewhere behind you, faint, through the mist, a roar. Someone has picked the first leaf. And the drums. And the singing. Very faint. Like a dream of a festival.
+And you walk on into the cloud, and a bird with a long blue tail crosses the path in front of you and looks at you, and you stop, and it stops, and then it's gone, and you go on.
+!end the_cloud_forest
+
+:: bush_end
+The old tea maker shows you the first bush ever planted on the estate and gives it into your keeping.
+You go back. Into the factory. And Somapala is there. By a door. Small. Low. At the back of the drying floor. You didn't see it before. And he opens it. And it goes out. Behind the factory. To a little garden. Walled. Old. Overgrown. And in the middle of it, a bush. Tea. Huge. Old. Taller than you. Gnarled. With a trunk like a tree.
+somapala: The first one. Planted on this estate. A hundred and forty years ago. Nobody knows it's here. Only me. And my father knew. And his.
+somapala: Every first flush, the first leaf of this bush is picked. By the one who keeps it. Before anyone else. Before the festival.
+And he looks at you.
+somapala: I'm eighty-eight. My hands can't reach the top any more. And there's nobody. I wanted somebody who'd come back into the factory. Not go up the hill.
+And he lifts your hand. To the bush. And you find it. Two leaves and a bud. At the very top. And pick it.
+And he puts it in your palm. And closes your fingers over it.
+And every first-flush morning after that, before the festival, before the mist lifts, a woman in green goes through a little door at the back of the old factory and picks the first leaf of the first bush, with an old man in white sitting on a stool beside it, smelling the air.
+!end the_first_bush
+
+:: rock_end
+You sit alone on the rock above the waterfall and watch the festival from above as the mist comes back.
+You walk away. Up the path. Back up the hill. Through the rows. Empty now. The pickers all at the lawn. To the waterfall. And climb. To the rock above it. And sit. In green. Alone.
+And below, the whole festival. The lawn. The flags. The band. Tiny. And four thousand people. And the high terrace. And someone climbing to it. Not you. And picking the first leaf. And the roar coming up the hill. Late. Faint.
+And it's somebody else. And it's a little sad.
+And the waterfall below you. Falling. White. Into the pool. Where Kumudu swam. Where you swam. Or didn't.
+And the mist comes back. In the afternoon. Slowly. From the valley. Up the hill. White. Over the lawn first. And the bungalow. And the flags. Gone. And the band. Muffled. And then the factory. And then the rows. And then the waterfall below you. And then you. In white. In the cloud.
+And it's beautiful. The silence. The white. The sound of the water you can't see.
+And you sit there in the cloud until the sun goes down behind it, and Kumudu finds you there on her way home, with a torch and a flask of tea, and sits down beside you without a word.
+!end the_waterfall_rock
