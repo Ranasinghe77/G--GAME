@@ -1,0 +1,57 @@
+:: hook
+*Drip.*
+It's on your forehead. *Drip.* It's on your nose. You open one eye. There's an icicle hanging above your bed, as long as an arm, with a very small face.
+"Don't mind me," says the icicle. "I'm only looking."
+*Drip.* That's your collarbone. The blanket's on the floor. It got too warm for you in the night, one can see that.
+"You're to blame for that," says the icicle, and it's got shorter. "You were dreaming. You went PINK."
+? It's hanging by a thread. It's looking down the whole length of you with great interest and is getting smaller and smaller.
+* "What did I dream?" [reputation+7]
+    "I'd have to whisper it," it says. *Drip.* It's landed in your ear. It's rather a good one.
+* Lie still. Let it finish. [exposure+7]
+    It's a slow reader. It's got as far as your knee.
+* Refuse. Pull up the blanket. [thrill+7]
+    The blanket's frozen into the shape of somebody waving. It's waving at you.
+
+:: echo_malik {if end=names or end=thaw or end=water or end=air}
+~ malik
+< Would you like something? I'm only asking
+* > What have you got? [thrill+7]
+    < Coffee. A sandwich. A window
+    < I've cut the sandwich diagonally
+* > What's this line for? [reputation+7]
+    < Which one?
+    < Oh, {name}. That's a hair. That's really a hair
+* > Come and look at the light [exposure+8]
+    < I know where it is
+    < You're lying in it
+
+:: echo_pipaluk {if end=injured or end=water or end=names or end=frost}
+~ pipaluk
+< I've got a block left over. As big as a door. What do you want out of it?
+* > A door [leverage+7]
+    < That's what I like about you. No imagination
+* > Me [exposure+8]
+    < Again? The dogs won't walk past the last one without bowing
+* > Leave it as it is [reputation+7]
+    < Then it's finished. That'll be nine hundred kroner
+
+:: echo_aputsiaq {if end=drift or end=air or end=thaw}
+~ aputsiaq
+< Listen. Do you hear that?
+* > No [reputation+6]
+    < That's it. That's the piece
+    < It's taken me all winter to get it so quiet
+* > It's dripping [thrill+7]
+    < That's the encore
+* > I'm in the bath, singing [exposure+8]
+    < I KNOW. It's a quarter-tone flat, {name}. Don't change it
+
+:: echo_ingalill {if end=frost or end=injured or end=drift}
+~ ingalill
+< I've only got one question
+* > What? [leverage+7]
+    < Are you warm enough?
+* > I don't know [reputation+7]
+    < That's the best answer that I've ever had. I'm printing it
+* > I've got nothing on [exposure+8]
+    < I didn't ask for the façade
