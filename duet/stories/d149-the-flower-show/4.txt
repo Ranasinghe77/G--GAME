@@ -1,0 +1,78 @@
+== 4 | Evening | palace-gardens-evening
+
+:: the_long_tunnel
+The long rose tunnel. Round the palace wall. A mile of iron hoops with roses climbing over them, every colour, and the evening sun coming through them, gold. And the crowd. Following you in. Thousands. And the tunnel fills behind you.
+And you walk. In your petals. In your rose crown. Slowly. The whole mile. With the roses over your head and the crowd behind you. And people waiting at every gap in the tunnel to see you pass. And the scent of a hundred thousand roses.
+And halfway along, a gap. In the roses. And through it, the old hedge. And a little wooden gate. And a field beyond.
+And at the far end of the tunnel, the great lawn. And the judges' tent. And a crowd round it, waiting for the announcement.
+? You're walking the mile-long tunnel of climbing roses round the palace wall in the evening sun with thousands following you, and halfway along there's a gap in the roses with a little gate to an empty field, while the judges' announcement waits at the far end.
+* Walk the whole tunnel to the great lawn for the announcement. [whole_tunnel] -> best_end
+* Slip through the gap and the little gate into the empty field. [tunnel_gate] -> meadow_end
+* Stop in the middle and let the crowd pass you, and then walk on to the lawn last. [let_pass] -> best_end
+
+:: the_flower_clock
+The flower clock. On the great lawn. Huge. Thirty metres across. A clock face made of flowers. Thousands of them. Red and white and yellow and blue. With numbers made of marigolds. And two great hands. Moving. Slowly. Made of iron and covered in moss and flowers.
+And the whole show is round it. On the lawn. Waiting for the announcement. A hundred thousand people. And the judges' tent at one side.
+And you walk out onto the clock. Along the paths between the flowers. To the middle. Where the hands meet. And step up onto the minute hand. Moss and flowers. Wide enough to stand on. And it carries you. Slowly. Round. Over the flower numbers.
+And a hundred thousand people see the woman made of petals riding the minute hand round the giant flower clock.
+? You're standing on the moss-covered minute hand of the giant flower clock on the great lawn, being carried slowly round over the flower numbers while a hundred thousand people wait for the judges' announcement.
+* Ride the minute hand all the way round to the hour, arms out. [rode_hand]
+    You ride the minute hand. All the way round. To the hour. With your arms out. In your petals. Over the marigold numbers. And the whole show counts the minutes with you. And when it reaches the top, they cheer.
+* Sit on the minute hand with your legs over the flowers and wave to the lawn as you go round. [sat_hand]
+    You sit on the minute hand. With your legs over the flowers. And wave to the lawn. As you go round. And they wave back. A hundred thousand. Section by section. As you pass each number.
+* Step off onto the twelve, made of marigolds, and stand there as the hour strikes. [stood_twelve]
+    You step off. Onto the twelve. Made of marigolds. And stand there. In petals. As the hour strikes. From the palace clock. Six times. And the whole show goes quiet for the bells.
+-> best_end
+
+:: the_walled_gate
+The walled garden. Behind the palace. A high old brick wall. Covered in ivy. With one door in it. Wooden. Green. Peeling. With a sign: Private. And nobody near it. The crowd has stayed on the lawns.
+And sitting on a bench by the door, an old man. Eighty-four. In a battered hat and a waistcoat and boots caked in earth. With a hoe across his knees. Ambrose Fitch. The head gardener.
+And he looks at you. In your petals. And your rose crown. And doesn't say anything for a long time.
+ambrose: Sixty years. I've never let a visitor in. They'd trample it. Pick things. Talk.
+ambrose: You've been standing still among flowers all day. Not picking. Not trampling. I watched.
+And he stands up. Slowly. And takes a big iron key out of his waistcoat.
+? Behind the palace, the old head gardener who has never let a visitor into the walled garden in sixty years has watched you stand among the flowers all day, and now he's standing up with a big iron key in his hand.
+* Wait for him to open the door, and walk in behind him. [walked_behind]
+    You wait. And he opens the door. And you walk in behind him. Into the walled garden. And it's the most beautiful garden you've ever seen. Old. Wild. Tended. Full of things you don't have names for. And quiet.
+* Ask him to let you open the door yourself. [opened_myself]
+    You ask him to let you open the door yourself. And he looks at you. And then gives you the key. And you open it. And it creaks. And the walled garden is there. Golden. In the evening. Waiting.
+* Sit down on the bench beside him first, and ask him what's inside. [asked_inside]
+    You sit down on the bench beside him. And ask him what's inside. And he tells you. For a long time. Every bed. Every tree. Every plant his teacher planted before him. And then he stands up and opens the door.
+-> walled_end
+
+:: best_end
+Your friend's living garden wins best in show and you stand in it under the gold rosette while the crowd cheers.
+{if whole_tunnel}
+You walk the whole mile of roses and come out at the far end onto the great lawn with thousands of people pouring out of the tunnel behind you, just as the judges' tent flap opens.
+{elif let_pass}
+You stand in the middle of the tunnel while thousands of people go past you towards the lawn, every one of them turning to look, and then you walk the last of the roses alone, and come out onto the lawn last, and the whole show turns round.
+{elif rode_hand}
+You step off the minute hand at the top of the hour into a hundred thousand people cheering.
+{/if}
+At six o'clock, the judges come out of their tent. And Celestine walks to the microphone on the great lawn. In her straw hat. With two roses in it now, if you gave her one. And a hundred thousand people go quiet.
+celestine: Forty years. I have given every prize to roses. This year, I am giving best in show to a garden with a woman in it.
+And she reads out Primrose's name.
+And Primrose, nine years of nothing, sits down on the grass and puts her hands over her face.
+And you go back. To the garden. To the flagstone circle among the hollyhocks. And stand in it. One more time. And Celestine pins the gold rosette, best in show, to the garden's little gate. And the crowd comes. Not a hundred thousand this time. More. From all over the show. To see. The garden. And the woman in the middle of it, made of petals, under a gold rosette, while the evening light turns every flower gold.
+And Primrose stands up. And comes into the garden. And stands in the circle with you. In her dungarees. With soil on her knees. And the crowd cheers her louder than anything all day.
+!end the_best_in_show
+
+:: meadow_end
+You slip through the hedge gate into the wild meadow beyond the palace and lie in the long grass till sunset.
+And the gate closes behind you. And the show is gone. The crowd. The noise. The judges. A hundred thousand people. Gone. Behind the hedge.
+And in front of you, a meadow. Wild. Nobody's. Long grass up to your waist. Buttercups. Poppies. Clover. Grasshoppers. And a hill. And the evening sun.
+And you walk out into it. In your petals. Some of them wet. Some of them torn. Your crown of roses tipped over one ear. And lie down. In the long grass. And look up. At the sky. And the grass closes over you. And you disappear.
+And far away, beyond the hedge, you hear the announcement. Faint. A name. Cheering. And you don't get up.
+And the sun goes down. Gold. Then red. And a skylark goes up out of the grass right next to you, singing, higher and higher, until you can't see it.
+And when Primrose finds you, at dark, with a torch, she lies down in the long grass beside you without saying anything. And you both look at the stars coming out over the meadow, while behind the hedge they take down the show.
+!end the_wild_meadow
+
+:: walled_end
+The old head gardener gives you the key to the walled garden.
+And you walk through it with him. Slowly. Along the old paths. Between the beds. Under the fruit trees trained flat against the warm brick walls. Past the beehives. Past the old glasshouse with the vine in it. Past the pond with the stone heron. And he names everything. Every plant. Every tree. And who planted it. And when.
+And at the end, by the far wall, a bench. And he sits down on it. And looks round at his garden. In the last of the light.
+ambrose: Eighty-four. My knees are gone. I can't kneel any more. A garden like this, you have to kneel.
+ambrose: You stood still among flowers all day and didn't pick one. That's the whole of it. That's all I ever wanted from anyone.
+And he puts the big iron key in your hand. And closes your fingers over it.
+And the next year, at the flower show, there's a new garden on the map. The walled garden. Open. For the first time in sixty years. For one day. And at its green door, keeping it, letting people in a few at a time, is a woman in a bodysuit of silk petals with a big iron key, and an old man sitting on the bench beside her with his hoe across his knees.
+!end the_walled_garden

@@ -1,0 +1,55 @@
+== 3 | The Judging | palace-lawn
+
+:: the_judging
+{if statue_morning}
+After the scream, nobody leaves Primrose's garden for an hour. They stand three deep on the path, waiting for you to blink again, and every time you do, the front row jumps.
+{elif tended_flowers}
+By lunchtime, people are bringing you things over the little fence. A watering can. A trowel. A packet of seeds. And you take them, and use them, and the crowd watches you plant a row of seeds in your friend's garden as if it were the most natural thing in the world.
+{elif sat_bench}
+By lunchtime, there is a queue along the path of people who want to sit on the bench beside you for a minute. Primrose lets them, one at a time, and every one of them gets up looking slightly dazed.
+{/if}
+In the afternoon, the judges. A row of them. In hats and linen. With clipboards. Walking along the show gardens. Slowly. Stopping at each one. Making notes. And the crowd follows them. Thousands. To see.
+And at the front, the head judge. Sixty-one. Tall. Silver hair. A huge straw hat with a single rose on it. Celestine Marlowe. Who has given every prize for forty years to roses.
+And they reach Primrose's garden. And stop. And Celestine looks at the flowers. And then at you. In the middle. In your petals. And raises her eyebrows. Very high.
+celestine: Is the figure part of the planting?
+primrose: She's the centrepiece.
+celestine: Then she must be judged as a plant. Turn round, please.
+And the crowd holds its breath.
+? The head judge of the flower show has stopped at your friend's garden with thousands of people behind her and announced that, as the centrepiece, you must be judged as a plant, and asked you to turn round.
+* Turn round slowly, once, so the judge sees every petal. [turned_judge]
+    You turn round. Slowly. Once. So the judge sees every petal. And she writes something on her clipboard. And then looks up. And says: Hand-stitched? And Primrose says: Every one. And Celestine writes something else.
+* Turn round slowly, then bend and smell a rose, the way a flower turns to the sun. [smelled_rose]
+    You turn round. Slowly. And then bend. And smell a rose. The way a flower turns to the sun. And Celestine watches. And something happens to her face. And she writes, and underlines it twice.
+* Step out of the circle and walk up to the judge and offer her a rose from your crown. [offered_rose]
+    You step out of the circle. And walk up to the judge. And take a rose from your crown. And offer it to her. And she looks at it. For a long time. And then takes it. And puts it in her hat next to the other one.
+-> the_four_gardens
+
+:: the_four_gardens
+{if offered_rose}
+Celestine walks away down the row of gardens with two roses in her hat, and the crowd that follows her keeps looking back at you.
+{/if}
+After the judging, the judges go away to decide. And the crowd stays. And Primrose comes and takes your hand.
+primrose: That's it. You've done it. Wherever you want to end the day. Four gardens round the palace. Pick one.
+And she points. With her pencil.
+primrose: The water garden. Down by the lake. Pools and lilies. The rose tunnel, the long one round the palace wall, with the crowd. The flower clock on the big lawn, with the whole show watching. Or the old walled garden behind the palace. Nobody goes there. The head gardener won't let anyone in.
+And the crowd is waiting to see where the woman made of petals will go.
+? After the judging, your friend says you can end the day in any of four gardens round the palace: the water garden down by the lake, the long rose tunnel by the palace wall, the giant flower clock on the big lawn, or the old walled garden the head gardener won't let anyone into.
+* Go down to the water garden by the lake. [to_water] -> the_water_garden
+* Walk the long rose tunnel round the palace wall. [to_tunnel] -> the_long_tunnel
+* Go to the giant flower clock on the big lawn. [to_clock] -> the_flower_clock
+* Go to the old walled garden behind the palace. [to_walled] -> the_walled_gate
+
+:: the_water_garden
+The water garden. Down by the lake. Pools. Stepping stones. A little waterfall. Lilies. Huge. Pink and white. Floating. And reeds. And dragonflies. And the crowd comes down the slope behind you. Thousands. And sits on the grass. Watching.
+And you step out onto the stepping stones. In your petals. One. Two. Three. Into the middle of the biggest pool. Among the lilies.
+And then you step off the last stone. Into the water. Up to your waist. Cool. And the silk petals float up round you on the surface. Pink and cream. Among the lilies. So you can't tell where you end and the lilies begin.
+And the crowd on the slope goes completely quiet.
+And at the edge of the pool, a hedge. Old. Thick. With a little wooden gate in it, half hidden. And beyond it, long grass. And no people at all.
+? You've stepped off the stepping stones into the biggest lily pool in the water garden up to your waist, your silk petals are floating up among the lilies, thousands on the slope have gone silent, and at the pool's edge there's a half-hidden gate in the hedge to a field with nobody in it.
+* Float on your back among the lilies with the petals spread around you. [floated_lilies]
+    You float on your back. Among the lilies. With the petals spread round you. Looking up at the sky. And the crowd on the slope watches the woman made of petals become part of the pool. And nobody says a word.
+* Wade to the edge of the pool and slip out through the little gate in the hedge. [slipped_gate]
+    You wade to the edge of the pool. And climb out. Dripping. Petals clinging. And slip through the little gate in the hedge. And it closes behind you. And the crowd on the slope sees you go, and gasps, and nobody follows.
+* Stand in the middle of the pool and lift the lily pads up round you one by one. [lifted_lilies]
+    You stand in the middle of the pool. And lift the lily pads up round you. One by one. Gently. And set them down closer. Until you're standing in a ring of lilies. And the crowd claps. Softly.
+-> meadow_end
