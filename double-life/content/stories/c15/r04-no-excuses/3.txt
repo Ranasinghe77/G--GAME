@@ -1,0 +1,193 @@
+== 3 | The fourth bench | nine o'clock sharp, the start | juhan calm, kaisa worried, piret smile
+
+:: g1_start
+!show juhan calm
+!sound thunder
+Eleven thousand runners. They're standing in a pen as long as an airfield, shoulder to shoulder, and steam. There are helicopters. There's a grandstand with the President of the Republic in it.
+And in front of the line, all by yourself, there's you. They've hung a number on you, with string. It's a 1. It covers rather less than you'd hoped, and it flaps.
+{if way=bus}
+{brokestatue or huggedstatue ? Up on the hill the sun's shining on a stump of ice. | There's a yellow bus behind the barrier. Piret's holding up two thumbs and two phones.}
+{/if}
+{if way=groomer}
+{jumpedtwo or martspeaks ? There's a snow groomer at the edge of the forest. He's got the headlights on, although it's light. | There's a snow groomer at the edge of the forest. The track's like velvet.}
+{/if}
+{if way=hands}
+{twotable or icecrowd ? You're looking for Kaisa. She's in the ninth row. She's staring at her laces. | Kaisa's in the ninth row. She's got number 300. She isn't looking at you.}
+{/if}
+On the starter's platform stands Juhan Rebane, in his cap, pistol in one hand and watch in the other. He bends down to the microphone.
+~ unknown
+< Last message, {name}. Look up
+You look up. It's him. He's the one who's been blackmailing you all night. He's putting his phone away.
+"The fourth bench," he says. It booms over eleven thousand heads. "That's me."
+!heart
+"I'd paid forty euros," says Juhan. "Three years ago, the gym in Põlva. It was your first seminar. I sat in the front row. My phone kept ringing. You came over to me, and you asked who it was. I said, my sister, our father's ill." He's got his thumb on the glass, on the scratch. "Do you remember what you said?"
+!clue seminar
+You don't. That's the horrible thing. You really don't remember it.
+"'*Family's the best excuse of all,*'" says Juhan Rebane. "They all clapped. You took the phone out of my hand and turned it off. I stayed till the end. It was very *inspiring*." It's so quiet that you hear the flags. "I was there at ten past four. He'd gone at ten to."
+!clue watch
+Eleven thousand people. The number's flapping against your bare stomach. You've gone so cold that the air feels warm.
+"I haven't been late since," says Juhan. "I don't say *because*, either. I'd only like to know one thing. I've been wanting to ask you for three years." He takes off his cap. "Did you believe it?"
+~ unknown
+< No price. No threat. Just the truth, please
+? He isn't shouting. He's got red eyes and a loaded pistol. It's one minute to nine.
+* "No. I'd made it up that morning. In the car. It sounded good." Look at him while you say it. [reputation+16, exposure+11, saidno] -> g2_thirty
+    There's a sound from eleven thousand throats. It isn't a word.
+    You're standing there in the snow, naked, with a number on a string. You'd give all nineteen million for a *because*. You keep your mouth shut till it hurts. Your knees are knocking, the blush is crawling up your bare throat, and you don't look away.
+    Juhan nods. He nods for a long time.
+    "Thank you," he says. "I'd always thought that at least you'd *believed* it." It's the worst thing that anybody's ever said to you, and he's said it quite gently.
+* "I'd never have dared to say it to anybody who was brave. I saw you were soft. I'm so SORRY." [reputation+15, thrill+8, sawsoft] -> g2_thirty
+    It bursts out of you. It isn't a reason. It's just what was there underneath.
+    "You had such a kind face," you say into eleven thousand silences. "I was so afraid that they'd all see I don't know anything. And there you sat, and you *believed* me." You're crying, it freezes on the way down. You've got your bare arms round yourself, the number's crumpled. "I needed one. For the first row. I'd have said it to a dog."
+    He's put his hand over his eyes. The pistol's hanging down at his side.
+    "He'd asked where I was," says Juhan. "My sister said, *in the traffic*." He breathes in. "That one's on the wall as well. It's right at the *top*."
+* Walk to the platform. Climb up, bare as you are. Turn off his microphone. Take his hand off the watch. [exposure+13, thrill+12, tookwatch] -> g2_thirty
+    There are nine steps. The cameras follow you. You've got eleven thousand people behind your naked back, and the President of the Republic opposite.
+    You don't know what you're going to say, so you don't. You take his thumb. You lift it off the glass. It's left a small round dent in his skin, it must have been there for years.
+    "It's stopped," you say.
+    "It goes," says Juhan. "It's never been wrong."
+    "No. You've *stopped* it."
+    You're shivering so hard that he takes off his gown without noticing it. He holds it there between the two of you. He doesn't put it round you, he doesn't take it away. He's looking at the watch. It's nine o'clock. It's one second past. It's two. Nobody shoots. For the first time in three years Juhan Rebane is *late*.
+* Refuse the question. "You wanted forty minutes of me. You could have LEFT. There was a DOOR!" [leverage+14, thrill+13] -> g2_thirty
+    You're horrified while you're still saying it. Eleven thousand people gasp.
+    "Yes," says Juhan Rebane. It's quite toneless. "There was a door."
+    He's looked at it for three years, you can tell. He knows each hinge.
+    "I'd have needed an *excuse*," he says. Something's giving way in his face, the scar's gone white. "I hadn't got one. You'd just explained to us that there aren't any."
+    You've got no answer. You're standing in the snow, bare, with your finger still pointing at him, and it's trembling, and you see that it's *your* door too. You'd both been in that gym. Neither of you walked out.
+
+:: g2_thirty
+!show kaisa worried
+!sound crowd
+The shot cracks. Nobody can say afterwards who fired it.
+{saidno ? You run. You don't know what else to do with something like that. | {sawsoft ? You run. There's ice on your cheeks. | {tookwatch ? He's laid the watch on the platform. He's running, too, in a student cap and ordinary shoes. | You run. You're running away from your own finger.}}}
+You're barefoot, on snow like icing sugar, eleven thousand people behind you, and then beside you, and then in front of you. They're overtaking you left and right. Every one of them turns round. "That's HER!" You've got a number on a string and nothing else, everything's bouncing, your breath's like broken glass. You're not fast. You've never been fast.
+At kilometre nine you want to stop. At eighteen you've got a stitch. The villages are standing at the roadside with cowbells. Whole families in fur hats see you coming, bare and scarlet and puffing like a steam engine, and stop ringing.
+Someone's put felt boots on your feet. You don't know who or when.
+At kilometre thirty there's a tree.
+You sit down.
+!heart
+It's the same place. It's the same snow. You look at your naked thighs, they're violet, they're twitching by themselves. That's *it*, then. You really can't go any further. You'd have liked to know how it goes on.
+There are steps coming. Long ones. They stop.
+"Get up," says Kaisa.
+"I can't. Run on."
+"No."
+"Run ON! You've got to, you always DID! Somebody's got to have FINISHED that bloody thing!" You're yelling at her, bare, in the snow, with people streaming past on both sides. "You ran to the END! That's the only good thing in the whole story!"
+Kaisa doesn't move. She's unzipping a pocket. Her fingers are shaking. She's holding something out to you, on her palm. It's yellow. It's lost a corner.
+*Line 4. 14.02. Single.* The number ends in 18.
+!clue second
+!clue ticket
+"That's MY secret," says Kaisa Tamm. "I'd waited at the bend. I thought that you'd limp round it. And you didn't come. So I went back. And there was just the hollow in the snow." She's crying, she's laughing, it's dreadful to look at. "I took the *next* one. I thought, I'll get off one stop before and say that I'd run. And there you were on the podium already. With a medal. And I thought: she's done it. On a broken foot. And I..."
+"You took the TRAM?" you say.
+"And then you said on television that I'd given up," says Kaisa. "And I thought: *that's true*."
+? They're running past, thousands of them. Nobody understands why there are two women screaming at each other under a tree, and one of them's naked.
+* Laugh till you fall over. "Three YEARS! Neither of us! NOBODY finished!" [thrill+17, reputation+9, laughedtree] -> g3_wall
+    It throws you on your back. You're lying in the snow, bare, drumming with your felt boots.
+    "I bought you a DOMAIN!" you howl. "For NOTHING!"
+    "I've got the DOORMAT!" shrieks Kaisa. She's bent double, she's holding on to the tree. "I gave my mother the MUG!" You can't breathe. Tears are running into your ears. You're so red, all of you, you're steaming like a pudding, and people stop, one, then ten, then a whole club from Võru, and start grinning without knowing why.
+    "What's *happened*?" they ask.
+    "We took the TRAM!" you scream, both at the same time. It's incredible how good it sounds in the plural.
+* "You KNEW that you hadn't? And you let me carry that around by MYSELF?" [leverage+14, thrill+11, angrykaisa] -> g3_wall
+    "I thought you'd WON!" yells Kaisa.
+    "And I thought YOU had!"
+    "Then why did you say that I'd SAT DOWN?"
+    "So that nobody'd ask who DIDN'T!"
+    You've got up. You're standing nose to nose, a naked one and one with a 300 on her chest, both purple, spit's flying. There's a traffic jam. Several hundred people have formed a ring. "You could have rung UP!" "YOU could have rung up!" "There's a MACHINE on it!"
+    You stare at each other. Your chests are heaving. It's coming from her stomach, you can see it climbing. She's pressing her lips together. "*What's your excuse,*" says Kaisa in your recorded voice, and the two of you go off like a *pressure cooker*.
+* Give her your number. The 1. Hang it round her neck. Without a word. [reputation+17, exposure+13, gavenumber] -> g3_wall
+    The string's caught in your hair. You've got to bow your head. Now you've got nothing on at all, there were ten centimetres of paper, you'd never have believed how much that had been.
+    It's hanging on her chest, next to the 300. She's looking down at it.
+    "I haven't deserved that," says Kaisa.
+    "No," you say. "Me neither. It's just a *number*."
+    You're standing in front of her with your bare arms hanging down, scarlet, snowflakes are landing on your shoulders and going out. People have slowed down. They're walking, they're nudging each other. And then somebody takes off his own, an old man with a beard, and hangs it round *your* neck. It's got a 7,412 on it. "I'm only doing it for the soup, anyway," says the old man.
+* Refuse to cry about it. Hold out your hand. "Twelve kilometres left. I've never seen what they LOOK like." [thrill+14, reputation+14] -> g3_wall
+    She looks at the hand. She looks at the ticket.
+    "I haven't, either," says Kaisa.
+    You go. It isn't running, it's a kind of falling with interruptions. You're barefoot in felt boots, bare in all the rest, you've got your arm round her neck and she's got hers round your naked hip. "There's a hill," you say after a while, astonished. "Nobody *told* me there was a hill!"
+    "And a pig farm," says Kaisa.
+    There are people standing at the roadside, they've got their caps in their hands. You blush at them, you haven't got the breath for more. It smells of pig and of blueberries. It's all *new*. You keep pointing things out to each other, like tourists.
+
+== 4 | The wall | noon, all four benches | juhan soft, kaisa soft, mart soft
+
+:: g3_wall
+!show juhan worried
+!sound applause
+They've brought the wall. That's what you see first.
+{laughedtree ? You come round the last bend arm in arm, hiccuping. | {angrykaisa ? You come round the last bend hoarse and hand in hand. | {gavenumber ? You come round the last bend, a 1 and a 7,412. | You come round the last bend like a three-legged animal.}}}
+It isn't the finish. The finish is still far off, there are twenty-one kilometres of forest in between, for this marathon's a longer one than yours was. It's a clearing at kilometre forty-two. They've set up the wall there, all ten metres of it, on a lorry. The slips flutter in the sun. Two hundred student caps stand in front of it, and behind them there are ten thousand people who've stopped. They're just standing there on their tired legs. Nobody wants to miss it.
+!heart
+"Kilometre forty-two," says Juhan Rebane. He's there already. He's got one shoe on. "The bench has reached a verdict."
+You're standing before them in felt boots. You've been bare since last night, but now you're salty, blue, scratched and burnt by the sun as well. You couldn't pull in your stomach if you tried. Ten thousand people are gazing at you, and you let them, it's all you can do to stay on your feet.
+"We find you guilty," says Juhan, "of everything." He clears his throat. "That was the easy bit. We don't know what to do *now*. In two hundred years nobody's ever come back."
+He's holding out a hammer and a nail to you. In the other hand he's got your page. *Because I don't know how to give up.*
+"You can take it down," says Juhan Rebane. "Or you can hang up a new one."
+? The hammer's cold. It's gone so quiet that you hear thousands of excuses rustling.
+* Take down your page. Eat it. This time it's the original. [thrill+13, leverage+11, atepage] -> g4_verdict
+    It's good paper, a hundred and twenty grams. You chew with your mouth open. You're standing there naked in the sun with ink on your lips.
+    "Nineteen languages," you say with your mouth full. "It tastes of *nothing*."
+    A titter goes through the caps. Kaisa takes the other half. She bites into *kilometre thirty*. She's got a thoughtful look on her face. "Needs salt," says Kaisa.
+    You wipe your bare shoulder and offer it to her. It's a joke. You've got salt all over you. Ten thousand people are laughing, and you're blushing, it's quite a new sort, it doesn't hurt. It only *tickles*.
+* Hang up a new one. Only four words. "I was afraid of you." And give Kaisa the hammer. [reputation+18, exposure+9, hungnew] -> g4_verdict
+    You write it on the back of the 7,412. You've got to use Juhan's back as a desk.
+    You read it out. You're so tired that your voice is quite flat. There's no *because* in it anywhere, you've checked.
+    Kaisa takes the hammer. She sets the nail. She looks at the slip, she looks at you, bare and swaying, with chilblains on your knees. She doesn't hit it. She takes the pencil out of your hand. She crosses out *you*, and writes over it. *I was afraid of us.*
+    "Better," says Kaisa.
+    *Bang.* It goes in at one go. She's always had strong hands.
+* "I want to read them. All of them. Aloud. They're all hanging there, and nobody's ever ANSWERED them." [leverage+13, thrill+11, readwall] -> g4_verdict
+    You climb up on the lorry, bare, in boots. You tear them off by the handful.
+    "'*I didn't want to hurt you!*'" you read. "WHO wrote that?"
+    There's nothing. It's from 1954. And then an old woman's voice says, from quite far back: "That was for me."
+    It's as if somebody'd opened a dovecote. "'*I thought you'd know!*'" "I DIDN'T know!" "'*My phone was off!*'" "It was NOT, Peeter!" They're calling back, from all over the clearing, for themselves, for their mothers, for people who aren't there any more. You read and read, naked, hoarse, sunburnt, paper's flying round your shoulders like snow. At the very top there's one that says *in the traffic*. You look down. You look at Juhan. You hand it to him *folded*.
+* Refuse the hammer. "Nobody nails anything up here any more. Who's got a MATCH?" [thrill+16, leverage+12] -> g4_verdict
+    "It's *two hundred years old*," whispers the clerk with the horsehair wig.
+    "Yes," you say. "Aren't you cold?"
+    It's very quiet. You're standing there in felt boots and gooseflesh, holding out an open hand. They look at each other, two hundred caps. Then Juhan Rebane reaches into his gown.
+    It goes up like a dry forest. *Whoosh.* The heat hits your bare front like a hug, you scream, you throw up your arms, you're gold from head to foot. Ten thousand frozen runners come closer. They hold out their hands. "The tram was late," murmurs somebody, watching it go. "I had a cold." They're warming themselves on it. It's the first time it's been *good* for anything.
+
+:: g4_verdict
+!show kaisa soft
+!sound rain
+{atepage ? You've got a black tongue. Kaisa's got one, too. | {hungnew ? *I was afraid of us.* It's hanging there in the wind, it's holding. | {readwall ? The lorry's nearly bare. It looks like an old, freckled back. | There's a warm black heap in the snow. Somebody's put potatoes in it.}}}
+Your phone rings. It's Piret, you've got it from a man in a cap. "You're trending in nineteen countries," says Piret. "The mugs are SOLD OUT. Don't you dare put anything on!"
+You hang up.
+There isn't any ticket any more that could frighten you. Everybody knows. There's no proof left to send, no lie, no secret, no price. You've got nothing on your body and nothing up your sleeve. You haven't got a sleeve. "What happens to her now?" asks the clerk.
+"She's free," says Juhan. "She always was. There was a *door*."
+!heart
+The sun's shining. In front of you there are twenty-one kilometres of white track. They go uphill.
+? Ten thousand people, four benches, one friend. They're all waiting to hear what you've got to say for yourself. You've got nothing to say for yourself.
+* "I'm going to finish it. I'm not going to be good at it." Tighten your boots. [reputation+13, thrill+10] -> z_finish
+    "That takes another four hours," says Kaisa. "At *least*."
+* "You need somebody for the fourth bench, Juhan. You've been sitting on it alone for too long. Move OVER." [leverage+18, reputation+8] -> z_bench
+    He looks at you. He moves over.
+* Look round. There are two people standing there whom you'd like to go to, and you've only got two feet. [thrill+7] -> g5_track
+    They're sound, both of them. It's been certified.
+* Refuse to go on. Refuse to stay. Just turn off, into the trees. [exposure+6, leverage+5] -> g6_siding
+    The snow's deep there. It's never been combed.
+
+:: g5_track
+!show mart soft, kaisa soft
+There's a snow groomer at the edge of the clearing, its engine's ticking over. He's sitting on the track with his cap pushed back. He's got a red glove on one knee. It's only the one.
+And Kaisa's standing on the course. She's hopping from one foot to the other. She's looking up the hill. You know that look. She'd like to *run*.
+!heart
+You're standing between them in felt boots, bare, with a number that isn't yours. You're blushing. You used to have a sentence for every situation.
+? What do people say, when they haven't got a slogan?
+* Go over to the machine. Hold out your bare hand. "I think you've got something of mine." [thrill+15, exposure+5] -> z_tram
+    "Yes," says Mart Oja. He doesn't give it to you. "It's only... it's got *used* to me."
+* "Run, Kaisa. No, really. I'll be standing there. With tea." [reputation+16] -> z_tea
+    She looks at you quickly. She's checking whether that's one of your sentences.
+* Refuse to let it be about a finish. "What time is it?" "Twelve," says Juhan. "Are you SURE?" [thrill+12, leverage+9] -> z_late
+    He lifts his wrist. He looks at it for a long time. It's bare.
+
+:: g6_siding
+!show piret smile
+Behind the trees there's a forest road. The yellow bus is standing there, with its engine running and its door open. "Darling!" calls Piret Saar. "It's even BETTER now! You're *broken*! I've got a tour. Forty towns. You come on, you're naked, you confess. We'll call it SORRY."
+A bit further on there's a stop, a wooden one, with a bench. There's another bus coming. It's old, it's blue, there's nothing on it. The sign over the windscreen's gone out. You can't read where it's going.
+And in the snow, right by your boot, there's a slip of paper. It's got a nail hole. The wind must have carried it. It's got tomorrow's date on it, and your *name*.
+!heart
+? You're standing naked at a crossroads in the forest. Behind you ten thousand people are singing something.
+* "Forty towns?" You're so cold. It's so warm in there. [leverage+7, reputation+4] -> z_brand
+    "And a book," says Piret. "And a *mug*, naturally."
+* The blue bus. Put out your arm. [thrill+11, exposure+6] -> z_ferry
+    It stops. The door folds open with a sigh. "In or out?" asks the driver.
+* Refuse to get in anywhere. Go back. Ask them what time it is, and don't believe them. [thrill+10, reputation+10] -> z_late
+    "Twelve," says everybody. "So what?" you say.
+* Pick up the slip. [thrill+13] -> z_slip
+    It's warm on one side, as though somebody'd been holding it in his hand till just now.

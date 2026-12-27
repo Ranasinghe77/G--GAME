@@ -1,0 +1,60 @@
+:: hook
+The lift in your building's stuck. There's a voice in the ceiling.
+"We apologise for the delay," it says. "Would you like to hear the reason?"
+You've got a dressing gown on. You'd only wanted to fetch the post. "No, thank you," you say.
+There's a pause. "Really not?" asks the voice. It sounds hurt. "It's a very *good* one."
+The lights flicker. There's a mirror in here, it goes down to the floor. Your dressing gown's come open. You close it. It comes open.
+"There are nine other people waiting on nine floors," says the voice. "They can see you on the screen. They'd all *love* to know what's keeping you."
+? The needle over the door's pointing exactly between two numbers.
+* "Tell them it's me. I'm just standing here." [reputation+8]
+    You can hear somebody laughing on the fourth. It's a nice laugh. The lift goes up by a hand's breadth.
+* Leave it open. Turn once round for the screen. [exposure+7, thrill+3]
+    Nine floors whistle. The voice says, "*Thank* you. That's a load off my mind."
+* "All right. What's the reason?" [leverage+7]
+    It takes a deep breath. It goes on till Thursday. There's an otter in it.
+
+:: echo_kaisa {if end=tea or end=finish or end=slip or end=brand}
+~ kaisa
+< There was a man here today with a twisted ankle. He looked at the door plate and said: Kaisa! Like the runner?
+* > What did you say? [thrill+7]
+    < Yes
+    < Then I had to go into the back room for a moment
+* > Did you charge him double? [leverage+6]
+    < Half. I'm not made of stone
+* > Friday? [reputation+8]
+    < I've got the stove on already. You bring the sausages. The RIGHT ones this time
+
+:: echo_mart {if end=tram or end=finish or end=late or end=ferry}
+~ mart
+< It snowed
+* > And? [thrill+7]
+    < I combed it
+    < Then I drove over it again. It looked so lonely
+* > Did you write something in it? [reputation+8]
+    < Only one letter
+    < You'd have to look from above
+* > How's Heino? [leverage+5]
+    < Retired. He's got his own tram stop in the garden. Nobody comes. He says it's wonderful
+
+:: echo_juhan {if end=bench or end=late or end=slip or end=ferry}
+~ juhan
+< Good evening. I'd meant to write this at eight. It's twenty past
+* > What happened? [leverage+6]
+    < Nothing
+    < I stood at my father's grave and told him about the traffic. The real one
+* > I was too late as well [reputation+8]
+    < I know. I kept you a seat
+* > Did you laugh today? [thrill+6]
+    < Once. At a duck. It was running so badly
+
+:: echo_piret {if end=brand or end=tram or end=tea or end=bench}
+~ piret
+< Darling. I've got nine thousand mugs in my garage. I've had an idea
+* > No [leverage+8]
+    < You don't even know what it is
+    < All right. It was a bad one
+* > Drink out of them [reputation+7]
+    < I am. One every morning. I turn the writing to the wall
+* > Do you ever get cold, Piret? [thrill+6]
+    < What a question
+    < Yes. Since Tuesday. It's rather nice, isn't it, one puts something on
