@@ -1,0 +1,49 @@
+== 4 | The Race | race-circuit-night
+
+:: the_podium
+The podium is a white platform over the pit lane, with three steps, and a balcony looking down over the start line and the grandstand. And it's lit up. Gold.
+{if bowed_first}
+And the grandstand is still cheering the bow you took on the back seat when you climb the steps.
+{/if}
+And you climb up. With Tilly. And Ray. And Simone, below, hands you a bottle. Champagne. Huge. As big as your arm.
+And you stand on the top step. In chequers. With the three-time champion on one side of you, and the man who has driven the parade car slowly for twenty-five years on the other side, and twenty thousand people below.
+And Tilly says: Go on.
+? You're on the top step of the podium with the champion and the old parade driver, holding a huge bottle of champagne over the pit lane and the grandstand.
+* Shake the bottle and spray the whole pit lane below, mechanics and all. [sprayed_lane] -> podium_end
+* Spray Tilly and Ray first, then the crowd. [sprayed_them] -> podium_end
+* Hand the bottle to Ray, and let him do it, for once. [gave_ray] -> podium_end
+
+:: podium_end
+You spray the champagne from the top of the podium over the whole pit lane.
+{if gave_ray}
+Well, Ray does. With his flat cap off and his cream suit soaked and his face lit up like a birthday. Twenty-five years of slow laps. And he sprays it everywhere. Over the mechanics. Over the photographers. Over you. And you laugh so hard you have to hold on to Tilly.
+{else}
+It goes everywhere. Over the mechanics. Over the photographers. Over Tilly, who doesn't move. Over Ray, who shrieks. Over the front of the grandstand. And they cheer every drop.
+{/if}
+And then the race starts. Twenty cars, roaring off the grid below you, and you stand on the podium balcony in your soaked chequers, and watch every lap, with a glass in your hand and the champion beside you, explaining every overtake.
+And at the end of the race, the winner comes up to the podium. And finds you already standing on the top step. And laughs. And stands on the second step instead.
+The next morning, the sports pages have two photographs side by side. The winner, holding a trophy. And next to it, bigger, an old silver car sliding sideways round a hairpin in a cloud of smoke, with the three-time champion waving at the wheel, and a woman in chequers in the back with one hand in the air.
+!end the_podium
+
+:: pit_wall_end
+You watch the race from the pit wall with your feet dangling over the track.
+You climb out on the line. And the grandstand cheers anyway. One lap, in chequers, standing up in the back of the parade car. That was plenty. And Tilly nods, as if that was the right answer, and puts her helmet on, and goes back to the garage.
+And Simone helps you up onto the pit wall. The long concrete wall between the pit lane and the track, right on the start line, with the timing screens and the team managers in headsets. And you sit on the top. In chequers. With your trainers dangling over the track side.
+And the race starts. Twenty cars. Right in front of you. Inches away. So loud you feel it in your chest. So fast you feel the wind of them in your hair. Lap after lap.
+And every lap, as they come past, the main grandstand looks across at the woman in chequers sitting on the pit wall. And so do the drivers. You can see their helmets turn.
+And at the end of the race, the winner, on her slowing-down lap, pulls up in front of the pit wall. And climbs out. And hands you her gloves. And says: You were on every lap. I saw you every time.
+And Ray brings you a cup of tea in a paper cup, and sits on the wall beside you, and takes his flat cap off, and says: Next year. Two laps.
+!end the_pit_wall
+
+:: flag_end
+You wave the flag that starts the race.
+The race director is a tall grey man with a clipboard. And he unrolls the flag. And it's chequered. Black and white. Just like you.
+He says: Simone's idea. Nobody but me has started this race in thirty years. She says you've earned it.
+And he walks you out onto the gantry. The narrow steel bridge over the start line. High. With the grid below. Twenty cars. Engines screaming. And the main grandstand right in front of you. And the night sky. And the floodlights.
+And the lights on the gantry go red. One. Two. Three. Four. Five.
+And you hold up the flag. In chequers. Over the grid. With eighty thousand people watching you, not the cars.
+And the lights go out.
+And you wave it.
+And twenty cars leave the grid at once, with a sound like the sky tearing, and go underneath you, and away, and the whole circuit roars.
+And every year after that, the race starts the same way. A woman on the gantry, in chequers, with a flag.
+!end the_flag
