@@ -1,0 +1,47 @@
+== 5 | The Island | salt-flats-island
+
+:: the_salt_island
+{if clapped_flock}
+Flamingo feathers are still drifting down onto the water round you when you reach the island.
+{elif danced_roof}
+Rosa stops the lead truck at the island's shore and you jump down from the roof into the water, and the convoy turns its lights onto the island for you.
+{elif walked_lights}
+The convoy's headlights stay on you all the way to the island, and the people on the roofs are still throwing paper flowers when you reach its shore.
+{elif one_leg}
+You walk the last stretch to the island with the camp still laughing about the moon queen who stood on one leg among the flamingos.
+{elif held_still}
+The photographers' shutters are still clicking behind you, far off, when you reach the island.
+{/if}
+The cactus island. In the middle of the flat. Rock. Dark. Rising out of the mirror. With cactus. Giant. Tall. Taller than houses. Hundreds. Spiky. Silver in the moonlight. And a path. Up. Between them.
+And at the shore, an old man. Eighty-nine. Small. In a poncho. With a lamp. Unlit. And a stick. Eusebio.
+eusebio: Seventy years. I cut salt. Sixty full moons I've slept on this island. Every moon queen comes here. And then chooses.
+eusebio: Up the island. Out on the mirror to the moon. Off into the dark. Or ask me something.
+And the camp. Far. Lights. A line. On the edge of the world.
+? You've reached the dark rock island of giant silver cactus taller than houses rising out of the middle of the mirror, an eighty-nine-year-old salt cutter in a poncho stands at the shore with an unlit lamp and a stick and says every moon queen comes here and then chooses, and the camp is a far line of lights at the edge of the world.
+* Climb the path up through the cactus to the top of the island. [to_summit] -> the_cactus_path
+* Walk out from the island onto the mirror to stand on the moon. [to_moon] -> the_moon_walk
+* Run off from the island into the dark across the flat. [to_dark] -> the_dark_flat
+* Ask Eusebio why he sleeps on the island. [asked_island] -> lamp_end
+
+:: the_cactus_path
+The path. Up. Between the cactus. Narrow. Rock. And the cactus. Huge. On both sides. Spines. Long. White. Shining. And the shadows. Black. On the rock. And the higher you go, the wider the flat. Below. And the moon. Above. And in the water. Both.
+? You're climbing the narrow rock path up between giant cactus with long white shining spines and black shadows, and the higher you go the wider the moonlit mirror spreads below you.
+* Climb on to the top alone. [climbed_alone] -> summit_end
+* Stop halfway and wave down to the camp, then climb on. [waved_halfway] -> summit_end
+* Ask Eusebio to come up with you, slowly, then climb on alone when he stops. [asked_eusebio] -> summit_end
+
+:: the_moon_walk
+The mirror. Past the island. Nothing. Just water. And the moon. In it. Ahead. Huge. White. And you walk towards it. In silver. And it doesn't move away. Because it's a reflection. And you walk into it. And stand on it. And the moon is under your feet.
+And behind you, the camp sees. Three thousand. And every truck. Turns its lights. Towards you.
+? You walk in silver out past the island across the empty mirror into the moon's reflection until the moon is under your feet, and behind you the whole camp sees and every truck turns its lights towards you.
+* Stand still on the moon with your arms up. [arms_moon] -> moon_end
+* Turn slowly round and round on the moon. [turned_moon] -> moon_end
+* Lie down on your back in the water on the moon. [lay_moon] -> moon_end
+
+:: the_dark_flat
+The dark. Away from the camp. Away from the island. Away from the moon's reflection. Just flat. Water. Salt. Black. And the stars in it. And the stars above. And nothing else. And you run. In silver. Splashing.
+And behind you, an engine. Starts. And stops. Rosa. In her red truck. Watching. Not following.
+? You run in silver away from the camp, the island and the moon's reflection into the black water and salt with stars above and below, and behind you the red truck's engine starts and stops as its driver watches and does not follow.
+* Run on until the camp is gone. [ran_on] -> run_end
+* Wave back once to Rosa and run on. [waved_rosa] -> run_end
+* Stop, shout into the dark, then run on. [shouted_dark] -> run_end
