@@ -1,0 +1,89 @@
+== 4 | The Tower | waterpark-tower
+
+:: the_tower_stairs
+The tower. Thirty metres. Blue. With stairs going up round the outside. Round and round. And slides coming out at every level. And the guests queuing on the stairs. Hundreds. All the way up. Waiting to see the first rider go up.
+And it's windy up here. Warm wind off the sea. Smelling of salt. And the stairs are wet from the feet of everyone who's been up before, and they ring under your sandals like a bell.
+And you climb. In neon pink. Up the stairs. Round. And round. Past the queue. And they cheer you as you pass. And make room. And the park gets smaller below you. And the floodlights get closer. And the sea, beyond the park, dark.
+And at the halfway platform, a lifeguard. In red. Thirty-nine. Strong. With a whistle. Ximena. The chief.
+ximena: Four hundred people I've pulled out of the sea. I've never ridden a slide. Not one.
+And she looks up. At the top. And down. At you.
+? You're halfway up the thirty-metre slide tower in your neon pink swimsuit with hundreds of guests cheering you on the stairs, and the chief lifeguard on the halfway platform says she has never ridden a single slide.
+* Ask Ximena to climb the rest of the way to the top with you. [asked_ximena]
+    You ask Ximena to climb the rest of the way to the top with you. And she looks at you. And at the whistle. And hands it to another lifeguard. And says: Fine. And climbs.
+* Ride the halfway slide first, to warm up, then run back up to the top. [halfway_slide]
+    You ride the halfway slide first. To warm up. Fast. Twisting. Neon pink in a blue tube. And come out at the bottom. Into a pool. And run back up. All the way. Past the cheering queue. To the top.
+* Keep climbing alone, waving down to the park from every turn of the stairs. [waved_stairs]
+    You keep climbing. Alone. Waving down to the park. From every turn of the stairs. And the park waves back. Three thousand. Smaller every turn.
+-> the_tower_window
+
+:: the_tower_window
+Two levels below the top, the stairs pass a window. A big round hole in the side of the tower, where one of the slides comes out into the air for a few metres before it goes back in. A clear tube. Glass. Hanging out over the park. And the guests queuing on the stairs stop here. To look down through the glass tube at the pools far below.
+{if asked_ximena}
+And Ximena stops here too. Halfway between the bottom and the top. And looks down through the glass. And goes pale. And laughs. And says: Four hundred people. Out of the sea. In storms. And this is what frightens me.
+{elif halfway_slide}
+And you're still dripping from the halfway slide, and the queue on the stairs is still cheering you for running all the way back up.
+{/if}
+And a lifeguard at the slide's entrance, above the window, calls down: The glass one! The first rider has to do the glass one! So the park can see her go through the sky!
+And three thousand people below look up at the glass tube hanging out of the side of the tower.
+? Two levels below the top of the tower, a slide comes out through a round window into a clear glass tube hanging over the park, and the lifeguard says the first rider has to go down it so the whole park can watch her go through the sky.
+* Ride the glass tube slide feet first with your arms up so the park sees you pass. [glass_arms]
+    You ride the glass tube. Feet first. Arms up. And for three seconds you're in the sky. In a glass tube. Neon pink. Over the whole park. And three thousand people see you go through it. And scream. And then you're back inside the tower. And out at the bottom. And running back up the stairs again, to the very top.
+* Stand inside the mouth of the glass tube for a moment and wave down before you go. [glass_wave]
+    You stand inside the mouth of the glass tube. For a moment. Holding the sides. Over the park. And wave down. And three thousand people wave back. And then you sit. And go. And come out at the bottom. And climb all the way up again.
+* Skip the glass tube and climb straight on to the top of the tower. [skipped_glass]
+    You skip the glass tube. And climb straight on. To the top. And the queue cheers anyway. And the lifeguard at the glass tube says: Fair enough. Save it for the big one.
+-> the_tower_top
+
+:: the_tower_top
+{if glass_arms}
+You come up the last flight still breathless from the glass tube, and the guests at the top have seen it on the big screen by the pools and give you a round of applause before you even reach the platform.
+{elif asked_ximena}
+Ximena climbs the last flight beside you, slowly, gripping the rail, and when she reaches the top she grips your arm instead, and doesn't let go.
+{elif cave_shortcut}
+The staff door in the cave leads to a lift, small and humming, that goes straight up the inside of the tower, and opens at the very top with a ping, and the guests queuing at the top all turn round to see the first rider come out of the wall.
+{/if}
+The top of the tower. A platform. Small. High. In the wind. With a rail. And the whole park below. Lit. Glowing. Every pool. Every slide. And three thousand people. Tiny. Looking up. And the sea beyond. Black. With the moon on it.
+And the drop. A slide. Blue. Going straight down. Almost vertical. Into the dark. Thirty metres. And you can't see the bottom.
+And a lifeguard at the top opens a little gate. And says: Lie down. Arms crossed. Feet first. Close your eyes if you want.
+And Tallulah, in your headset, from the bottom, says, very quietly: I designed it. I've never been up there. Tell me what it looks like.
+And three thousand people below go quiet.
+? You're on the small windy platform at the very top of the thirty-metre tower with the whole glowing park and the moonlit sea below you, the lifeguard has opened the gate to the near-vertical drop slide, and three thousand people have gone quiet.
+* Tell Tallulah what it looks like, lie down, cross your arms, and go. [told_tallulah]
+    You tell Tallulah what it looks like. The park. The pools. The sea. The moon. All of it. And she's crying in your ear. And you lie down. And cross your arms. And go.
+* Stand at the top of the drop with your arms out over the park before you lie down. [arms_top]
+    You stand at the top of the drop. With your arms out. Over the park. In neon pink. In the wind. And three thousand people see the first rider at the top of the world. And roar. And then you lie down. And go.
+* Go down the drop with your eyes open the whole way. [eyes_open]
+    You lie down. And cross your arms. And go. With your eyes open. The whole way. And the world falls past you. Blue. Dark. Fast. And you scream. And three thousand people scream with you.
+-> drop_end
+
+:: waves_end
+You float alone in the empty wave pool under the stars after the last guest has gone.
+The waves go on. All night. And you ride them. Again and again. With three thousand people. Then two thousand. Then a few hundred. Then the last guests, drifting out through the gates at two in the morning, wrapped in towels, waving.
+And then the park is empty. And the staff come out with long nets and skim the pools for lost sunglasses and hair ties, and nod at you floating, and leave you be.
+And then they go too. And the floodlights go off. One by one. And the slides go dark. And the neon goes off. And it's just the pools. Lit from below. Glowing. Blue and pink. And the stars.
+And the wave machine stops. And the wave pool goes flat. And still. Like glass.
+And you float. In the middle of it. On your back. In neon pink. Alone. In a pool the size of a beach. With the stars above. And the sea beyond the fence, breathing.
+And at three, Ximena comes. In her red. Off duty. And sits on the edge of the pool. With her feet in the water.
+ximena: Four hundred people I've pulled out of the sea. Never once just floated.
+And she slides in. And floats beside you. And the two of you lie in the empty glowing pool till the sky goes grey.
+!end the_empty_pool
+
+:: band_end
+The owner gives you the park's golden wristband and the first swim of every day.
+You float the rest of the river with Gideon. Him in a ring. Holding on tight. You beside him. Out of the cave. Through the jungle. Under the waterfalls. And the guests in the rings behind see the owner floating. For the first time. And start to cheer. And it goes all the way round the river. Hundreds of people. Cheering an old man in a rubber ring.
+And at the end of the river, he climbs out. Slowly. Dripping. Laughing. And takes off his wristband. Gold. The only gold one in the park.
+gideon: The first swim. Every morning. Before the gates open. That's what this is. I built the park for it. And I've never once used it.
+gideon: You use it. Every day. As long as the park is open.
+And he puts the gold band on your wrist. Next to the neon one.
+And every morning after that, at seven, before the gates open, the waterpark is empty and still and glowing. And a woman in neon pink with a gold wristband walks out across the park in the early light, and dives into the wave pool, and has the whole place to herself. And sometimes an old man in a rubber ring floats past on the river, very slowly, waving.
+!end the_golden_band
+
+:: drop_end
+You ride the tallest drop slide in the dark while three thousand people scream for you.
+And you fall. Straight down. Thirty metres. In the dark tube. Faster than anything. Your stomach left at the top. And the water. And the noise. And the scream. Yours. And three thousand others. Echoing up the tube.
+And then the curve. And the slide flattens. And you shoot out of the bottom. Into the splash pool. In a great explosion of water. Neon pink. Under the floodlights. And come up.
+And the noise. Three thousand people. Round the splash pool. On the stairs. On the walkways. Screaming. Cheering. Throwing towels in the air.
+And Tallulah is at the edge of the splash pool. Crying. And laughing. And she jumps in. In her staff polo shirt. With her radio. And swims to you. And hugs you.
+tallulah: What did it look like? Tell me again. Tell me everything.
+And the next morning, the waterpark's first poster goes up all along the coast road. A figure in neon pink. Coming out of the bottom of the drop slide. In an explosion of water. Under the floodlights. With three thousand people behind her, every one of them screaming.
+!end the_big_drop
