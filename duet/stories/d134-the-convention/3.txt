@@ -1,0 +1,47 @@
+== 3 | Afternoon | convention-panel-room
+
+:: panel_room
+The panel room is a hall with rows of chairs and a long table on a little stage, with microphones, and a banner that says Heroes Who Don't Exist Yet. And the chairs are full. Two thousand people. And at the table, four artists. And in the middle of them, Lucille Mbatha. Sixty-six. Famous. A voice everyone in the room has heard a hundred times. In a purple jacket. With silver hair. And she's the head judge of tonight's contest.
+And when the Night Comet comes in at the back, in blue and silver, Lucille sees you. And stops talking. Mid-sentence. And points. And says, into her microphone, in the voice everyone knows: Now. Who is that.
+And two thousand people turn round in their chairs.
+lucille: Come up here. Come on. Up on the table. Let them see you.
+? You've walked in at the back of a packed panel about new heroes, and the famous voice actress who is the contest's head judge has stopped mid-sentence and is calling the Night Comet up onto the table.
+* Walk up the aisle, climb onto the panel table, and stand among the microphones. [on_table] -> contest_final
+* Walk up and sit on the edge of the table next to Lucille and let her ask you questions. [sat_lucille] -> lobby_party
+* Walk up and hand Lucille the microphone back, and ask her to do the Night Comet's voice. [asked_voice] -> contest_final
+
+:: lobby_party
+{if run_poses}
+The photographer shows you the back of his camera. A hundred pictures. The Night Comet flying, landing, punching, pointing, every one with the cape in the air. And he says: That's the best hour of my year.
+{elif phone_lights}
+Two hundred phone lights. Glittering. Like stars. And you stand in the middle of them in midnight blue and silver. And the photographer turns off his big lights and shoots you by the light of the crowd.
+{elif sat_lucille}
+Lucille asks you questions for half an hour. Where she's from. What she can do. Why she's only seen at night. And you make it up. All of it. And two thousand people listen. And laugh. And when you leave, Lucille says: I'll be watching tonight.
+{/if}
+By evening, the convention spills over into the hotel next door. Into the lobby. A great glass room with marble floors and palm trees and a fountain in the middle, a wide round pool with jets of water. And it's full. Hundreds of people in costume. Music. Drinks. A party nobody organised.
+And when the Night Comet comes in, the lobby cheers. Because by now, everyone has heard about her. The new hero. From nothing.
+And somebody has turned the fountain jets up. And somebody is already standing in the pool. In armour. Laughing.
+And through the glass wall, across the plaza, the main stage is lit up for the costume contest.
+And the people in the lobby make a path for you to the fountain without being asked. A pirate holds out a paper cup of something fizzy. A woman in a cloud costume, all white wadding, hugs you and leaves bits of cloud on your silver gloves. And the water in the fountain glows blue and gold from lights under the surface, and the jets go up higher than the palm trees and come down like rain.
+? It's evening and the convention has spilled into the hotel's glass lobby, where hundreds of people in costume are partying round a fountain, and the main stage across the plaza is lit up for the costume contest.
+* Step up onto the rim of the fountain and dance there in front of the whole lobby. [danced_rim] -> lobby_run
+* Wade into the fountain among the jets in your silver boots. [waded_fountain] -> lobby_run
+* Leave the party and walk across the plaza to the contest in the evening light. [crossed_plaza] -> poster_run
+
+:: contest_final
+{if lay_backdrop}
+The picture of the Night Comet lying on the white backdrop with her cape spread out round her goes round the whole building in an hour. Everyone has it on their phone. And when you walk to the main stage, people stop you to show it to you.
+{elif on_table}
+You stand on the panel table among the microphones in midnight blue and silver, and two thousand people stand up and cheer. And Lucille, below you, laughs out loud. Really laughs. And says: That. That's what I wanted to see.
+{elif asked_voice}
+Lucille does the Night Comet's voice. On the spot. Into the microphone. Low. Starry. Wonderful. And two thousand people scream. And you stand beside her and do the pose while she speaks for you.
+{/if}
+At night, the costume contest. The main stage. Forty thousand people. Every person in the building. Packed into the hall and the corridors and the balconies. And on stage, the finalists. Ten of them. In a row. Armour and wings and monsters and robots and a dragon three metres tall. And the Night Comet. In midnight blue and silver. At the end of the row.
+And the judges at a table at the front. Lucille in the middle.
+And each finalist gets one minute in the centre of the stage. Under a spotlight. To do anything at all.
+And beside you, the dragon three metres tall shifts from foot to foot and whispers, from somewhere inside its neck: Good luck. And the robot on your other side gives you a thumbs up with a hand that whirrs.
+And then it's you.
+? It's the costume contest on the main stage at night in front of forty thousand people, and it's the Night Comet's turn for one minute alone in the spotlight to do anything at all.
+* Use your minute to bring Tamsin on stage with her sketchbook and show the crowd where the Night Comet came from. [showed_tamsin] -> poster_run
+* Use your minute to stand perfectly still while the lights go down, so only the silver stars shine. [lights_down] -> winner_run
+* Use your minute to run along the front of the stage with the cape flying and leap into the spotlight. [leaped_spotlight] -> winner_run
