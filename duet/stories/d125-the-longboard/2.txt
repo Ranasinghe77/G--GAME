@@ -1,0 +1,63 @@
+== 2 | The First Wave | surf-line-up
+
+:: paddle_out
+And then you paddle out.
+On the old board. Lying on it. On your front. In red polka dots. Through the white water. Through the first wave, which hits you in the face and nearly takes the board. Through the second. Paddling. Arms burning. With Bex beside you on her own board. Out. Past the break. To where the water is smooth and green and lifting, and the line-up is.
+And the line-up is twenty surfers. On boards. Sitting. Waiting. Old men with white beards. Young women with tattoos. All on old wooden longboards. All turned to look at you as you paddle up. And making room. In the middle.
+And from out here, the beach is a long gold strip. Three thousand dots. All looking at the sea.
+And Bex, sitting on her board, says: The first set's coming. Look.
+And the surfers in the line-up go quiet. Every one. And sit up on their boards. And watch the horizon. Because this is the first set of the festival, and the first wave of it is yours, and nobody will take it.
+And the young woman with tattoos on the board beside you says, without looking at you: Breathe out. Then paddle.
+And the old man with the white beard on your other side says: Look at the beach. Not the wave.
+And out to sea, a line of waves is rising.
+? You've paddled the hundred-year-old board out past the break into the middle of the line-up of surfers, and the first set of the day is rising out to sea.
+* Sit up on the board and wave to the beach before the set arrives. [waved_beach]
+    You sit up. On the board. Wobbling. And wave. To the beach. Both arms. In red. And the beach, three thousand dots, waves back. And the surfers in the line-up laugh. And then Bex says: Now. Down. Paddle.
+* Lie down and get ready, and don't look at anybody. [got_ready]
+    You lie down. And get ready. And don't look at anybody. Not the line-up. Not the beach. Just the wave. Coming. Green. Rising. And Bex beside you, saying: Now. Paddle. Paddle.
+* Ask the old man with the white beard next to you to tell you when. [asked_old_man]
+    You ask the old man with the white beard next to you to tell you when. And he nods. And watches the wave. And says nothing. And nothing. And then, very quietly: Now.
+-> first_wave
+
+:: first_wave
+And the wave comes. And lifts you. From behind. The whole board. Up. And forward. And you feel it. The sea, picking you up. And you're moving. Fast. Faster. Down the face of the wave. Towards the beach.
+And Bex shouts: Up!
+And you push. Hands under your shoulders. And bring your feet under you.
+And the whole beach, three thousand people, holds its breath.
+? The first wave of the day has picked up the old board and you're flying down its face towards the beach, and the coach is shouting at you to stand up.
+* Push up and stand, arms out, looking at the beach, and ride it. [stood_first] -> the_ride
+* Push up, wobble, and go for it anyway. [wobbled_first] -> wipeout
+* Push up too fast, and feel the board go out from under you. [fell_first] -> wipeout
+
+:: wipeout
+And you go.
+Off the board. Sideways. Into the wave. And it takes you. Rolls you. Under. Green and white. Spinning. Sand. Salt. And you don't know which way is up. And then you do. And you come up. Gasping. Laughing. With your scarf gone and your hair in your face. In the white water. And the board, on its leash, comes bobbing back to you.
+And on the beach, three thousand people go: Ohhhh. And then cheer. Because everybody falls.
+And Bex paddles over. Grinning.
+bex: Forty times. Remember. That's one.
+bex: Next set's in two minutes. Or we paddle in. Bonfire. Nobody minds.
+And on the beach, three thousand people are shouting. Again! Again! And somebody has started a chant with your name in it, wrongly. And Wyn, at the water's edge, up to her knees in her board shorts, is waving both arms over her head.
+And the surfers in the line-up, out past the break, are sitting up on their boards and looking back at you. Waiting. Because the second set is yours too, if you want it.
+And you look at the beach. And at the sea. Where the next set is already starting to rise.
+? You've fallen off the old board and been rolled by the wave, the beach is cheering anyway, and the coach says the next set is in two minutes or you can paddle in.
+* Climb back on, paddle out, and try the next set. [tried_again] -> second_wave
+* Climb back on, wave to the beach to show you're fine, and try again. [waved_fine] -> second_wave
+* Laugh, and paddle in to the beach and the bonfire. [paddled_in] -> bonfire_end
+
+:: second_wave
+You paddle back out. On the old board. Through the white water. Past the break. To the line-up. And the surfers make room again. And one of them, a young woman with tattoos, says: Everybody falls first. Then they don't.
+{if waved_fine}
+And on the beach, they're still clapping from when you waved. A long, slow clap. Three thousand people.
+{/if}
+And the second set comes. Bigger. Smoother. A long green wall, lifting.
+And this time you don't need anybody to tell you when.
+And it lifts you. And you paddle. And it takes you. And you push up. Hands. Feet. And you're standing. Wobbling. Arms out. And standing. On the old wooden board. On the wave. And the board is flying.
+And three thousand people on the beach are on their feet.
+? On the second set, you've pushed up and you're standing, wobbling, arms out, on the hundred-year-old board as the wave carries you towards the beach.
+* Hold your arms out wide and ride it all the way in. [rode_wide]
+    You hold your arms out. Wide. And ride it. All the way in. Standing. Wobbling. Not falling. Down the face of the wave. Along it. Towards the beach. And the beach screams.
+* Crouch low, grab the rail, and just hang on. [crouched]
+    You crouch. Low. And grab the rail of the board. And just hang on. And it carries you. In. Fast. Over the white water. And you're still on. And the beach is screaming.
+* Stand tall and look straight at the beach, the way Bex said. [looked_beach]
+    You stand tall. And look straight at the beach. The way Bex said. Not your feet. The beach. And the board goes straight. Like it knows. And carries you in.
+-> the_ride
