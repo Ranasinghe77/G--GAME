@@ -1,0 +1,59 @@
+:: hook
+You can't sleep. It's too hot. You go into the kitchen in what you've got on, that's not much, and open the fridge, so that something shines on you.
+"BEHOLD," says the fridge.
+You look at it. It's got a hum, it always has. There's half a lemon in there, there's an egg.
+"BEHOLD," it says once more, a bit less sure of itself. It's a voice like a cello. "THE KEEPER OF THE LEMON."
+You're standing on cold tiles with bare legs. There's a light on you, white, square, very flattering.
+In the flat opposite somebody's coughed. He's got a kitchen chair at the window. He's got a ticket in his hand.
+? It's clearly your cue.
+* Lift the lemon with both hands. "I AM SHE." [thrill+9]
+    The fridge does a thunderclap. It's a bit thin, there's a *yoghurt* rattling.
+* "What does it cost to watch?" [leverage+7]
+    The man opposite holds up five fingers. Then he turns the hand over, embarrassed. He'd have paid more.
+* Shut the door. Stand in the dark. [reputation+7]
+    It's quiet. After a while, on the other side of the yard, somebody begins to clap. He's got it exactly *right*.
+
+:: echo_nadia {if end=refund or end=court or end=noshow or end=extended}
+~ nadia
+< I've slept for eleven hours. I thought I ought to tell somebody
+* > On your back? [thrill+6]
+    < On my stomach. Like a STARFISH
+* > Do you still have the box? [leverage+7]
+    < I only use it for the greengrocer. He gives me the good tomatoes
+* > What did you dream? [reputation+8]
+    < There was a gate
+    < Somebody'd left it open. I went to shut it, and I thought: oh, let them
+
+:: echo_samir {if end=stub or end=refund or end=river or end=extended}
+~ samir
+< Good evening. I've cleaned out the shoebox. There was still one in it. It was stuck to the bottom
+* > Whose was it? [reputation+8]
+    < Mine
+    < I'd never noticed that I'd got one
+* > Have you got a sentence for me, too? [thrill+7]
+    < I'd have liked to say: it wasn't so bad
+    < But it was. I'd rather say: I was glad that you put on lipstick
+* > How's the blue door? [leverage+5]
+    < It sticks. My brother says that it's always done that. He's so happy about it
+
+:: echo_younis {if end=spot or end=noshow or end=court or end=eighth}
+~ younis
+< I'm up on the tower. It's dark. I've switched it on for a minute, there's a moth
+* > Follow it [thrill+7]
+    < I am. She's very difficult
+    < She's got no idea how good she is
+* > Is the third rung repaired? [leverage+6]
+    < I've painted a fourth one
+* > What can you see without it? [reputation+8]
+    < A window with a light on
+    < I'm coming down
+
+:: echo_yuki {if end=river or end=spot or end=stub or end=eighth}
+~ unknown
+< Dear Queen. This is Yuki Tanaka, row 1, seat 2. I've finished the crossword from August
+* > What was the word? [thrill+7]
+    < UNARMED. It fits very well. I'd read the clue wrongly
+* > Do you still have your fan? [reputation+7]
+    < You've got it. I've bought another. I bring it with me everywhere, in case there's somebody again who needs one
+* > I'm sorry about the gate [exposure+6]
+    < You've said that. I'd like to say something as well. I had a very nice time out there

@@ -1,0 +1,187 @@
+== 3 | Act three: the scene | four o'clock in the morning, the steps | samir calm, nadia worried, younis worried
+
+:: g1_agent
+!show samir calm
+!sound thunder
+"O QUEEN," says the loudspeaker. "IT IS TIME."
+You're back on your steps. You're standing up there with nothing on, there's no crown any more, no belt, there's not a thread of gold left. The columns have stopped changing colour. They're just stone.
+{if way=light}
+{answeredcliff or younissays ? The light finds you before you've got to the top. It's softer than usual. He must have breathed on the lens. | The light finds you before you've got to the top.}
+{/if}
+{if way=wings}
+{twomummies or nadiawears ? Nadia's standing by the falcon column. For the first time she's looking straight at you. | Nadia's standing by the falcon column. She's got the prompt book pressed to her chest with both arms.}
+{/if}
+{if way=seat}
+{stampedherself or returnedthings ? There's still a stamp on your thigh. RECEIVED. | Samir's gone to his seat. He's put his jacket back on and buttoned it.}
+{/if}
+In row one, seat one, there's a man in linen. He's got his shoebox on his knees.
+"Gate seven," he says. He says it quite quietly, and it can be heard up to the last row. "The lie."
+"What do you want to hear?" you ask.
+"You know the sentence," says Samir.
+You do know it. *I took what was not mine.* It's a line. You've got a hundred lines. You put your hand on your bare heart, you let your voice sink. "I took," you say, "what was not..."
+"No," says Samir.
+!heart
+He's stood up. He's opened the box. He turns it over. Four thousand ticket stubs come sliding out, they go over his shoes, over the gravel, there's a wind and they're running up the steps towards you like leaves.
+!clue stubs
+"I'm not an admirer," says Samir. "I'm sorry. I thought that you'd worked that out. I had a travel agency. With my brother. I'd bought your whole summer, for my people. They're not rich people. It was to be the high point." He wipes his forehead. "They came with my coach. I'd told them on the way what they were going to see. And then there was a gate."
+FAHMY BROS. So that's what it was.
+"I gave them their money back," says Samir. "It took the coach, and the office, and my brother's house. After that I'd got the tickets left. I thought, somebody ought to go. They're *paid* for."
+!clue sentence
+You're standing there. You've got a stub stuck to your bare ankle. *Yuki T.*, it says. There's gooseflesh running over you from your heels to your scalp, and there's nothing at all that you could draw round yourself.
+He's sat there for a hundred and twelve nights with the proof on his knees. You'd thought that he came because you're so good.
+He isn't angry. That's the worst of it. He's just standing in a heap of paper.
+? He's looking at you, bare as you are, and he's waiting.
+* Say it. The sentence. Not to the back row. To him. As if you'd just thought of it. [reputation+17, exposure+12, saidsentence] -> g2_metres
+    You open your mouth. It doesn't come. You've got the gesture ready, and you've got to put it away first, and the voice, and the profile.
+    What's left is rather small. It's got its bare arms hanging down.
+    "I took what wasn't mine," you say. It's hoarse. It's got a hiccup in the middle. "I'd lie in the bath and hear them knocking. I turned on the tap so as not to hear it."
+    You're so ashamed that your knees are knocking. It isn't in the least majestic. The light's trembling on the tower.
+    Samir shuts his eyes. He's standing there with his face lifted like somebody who feels the first rain. "Thank you," says Samir. "That was it. That was worth the *money*."
+* "Why didn't you SHOUT at me? You sat there for a hundred and twelve nights, and you didn't say a WORD!" [thrill+13, leverage+11, shoutedsamir] -> g2_metres
+    "I'd been brought up that one doesn't interrupt," says Samir.
+    "I'd have STOPPED!"
+    "Would you?" he asks. He really wants to know.
+    You're running up and down on the steps, naked, beside yourself, with ticket stubs stuck to your damp skin. "You looked so NICE! I'd thought: at least there's ONE who likes it! I did it for YOU! I'd put on LIPSTICK for you!"
+    It echoes among the columns. *For you. For you.* You stop. You're standing there with your fists clenched, blushing down to your bare toes. He's turned red as well. "I'd noticed that," says Samir. "I didn't know what to do with it. I'd *ironed* my suit."
+* Kneel. Pick them up. All four thousand. In your bare skin, on the gravel, one by one. [exposure+13, reputation+14, pickedstubs] -> g2_metres
+    It hurts. It's sharp gravel.
+    You crawl over the forecourt on your hands and knees. You read each one before you put it into the box. "Row seven, seat twelve. Paulo's mother." He doesn't help you. After a while he does. You're crawling side by side, a man in linen and a naked queen, bumping heads.
+    There's somebody else. It's a woman with a fan. They've stayed, some of them, they were asleep in the back rows. They come down in their socks, yawning, they kneel down, thirty, fifty people. Everybody's looking for himself. "Here I *am*!" says somebody, delighted. You're kneeling in the middle, scarlet, with bleeding knees. You've never seen anybody be so happy about a bit of paper.
+* Refuse to give him the sentence for nothing. "You KNEW, and you let the next lot come, and the next!" [leverage+14, thrill+10] -> g2_metres
+    It hits him. You see it.
+    "Yes," says Samir after a long while. He sits down. "In July. I could have hung up a sign. I'd thought, if there are enough of them, she'll have to *open*." He's looking at his hands. "I took what wasn't mine. I took their three journeys."
+    That's the sentence. He's said it himself. He's quite astonished.
+    You're standing on the lowest step. You're naked, you've got your finger still pointing at him. You lower it. You feel the blush go up and the anger go down, they meet about halfway. "You do it better than *me*," you say.
+
+:: g2_metres
+!show nadia worried
+!sound click
+{saidsentence ? "AT LAST," says the loudspeaker, and its voice cracks. | {shoutedsamir ? "NOW, NOW," says the loudspeaker. It sounds quite hoarse. | {pickedstubs ? "THERE IS ONE UNDER THE SPHINX," says the loudspeaker. It sniffs. | "THAT WAS NOT IN THE SCRIPT," says the loudspeaker. It sounds shaken.}}}
+Then there's a click, and a squeak like chalk. The dead man's voice starts again, but it's got no cello in it any more. It's high, it's tired. It's got one ear.
+"I can't do that all night," it says. "I've got a *cold*."
+You turn your head. So does everybody.
+There's a wire coming from the bottom loudspeaker. It goes over the steps, behind the falcon column, up a pair of legs in black trousers. Nadia Rashwan's holding a microphone in her hand. She's got a small grey box round her neck, next to the scissors. It makes a dead man out of whoever speaks into it.
+!clue tape
+"It was a present for my nephew's band," says Nadia into the microphone. It booms over the river. She lowers it, startled.
+!heart
+"YOU?" you say. "You put me on a TABLE? You wrapped me up in LINEN? You had me stand in front of three hundred COOKS?"
+"The gown ran out," says Nadia. She's crying, she does it without moving her face. "I'd started in June. I couldn't sleep. I'd shut the gate, you see. You'd only *said* it. I was the one who turned the key." She opens the prompt book. It's full of pink slips, there are hundreds of them, they come falling out. OSAKA. LEEDS. LYON. "I cut off a hand's breadth every night. I sold it. I'd send them the money back. One a day. Two, if there were sequins on it."
+!clue receipts
+"But he'd already..." you say.
+"I didn't know that," says Nadia. "I've paid thirteen hundred people for the *second* time."
+Samir makes a sound.
+"And then there wasn't any hem left," says Nadia. "There was just you. And I thought: she's worth more than the gown is. If she'd only..." She looks at you, at all of you, for the first time in eleven years. "I'm *sorry*. I got carried away. One gets so big with that thing."
+You've been blackmailed by your own prompter. She'd known every secret of yours for eleven years.
+? She's holding out the microphone to you with a shaking hand. A hundred people in socks are staring at you.
+* Take the microphone. Give HER a cue. "O Nadia! What hast thou LOST?" [leverage+13, reputation+13, askednadia] -> g3_four
+    It comes out as thunder, it's still switched on. There's a flock of birds going up from the pylon.
+    She jumps. "Eleven years," says Nadia without thinking about it. "My sleep. My glasses, twice. A man called Hossam who didn't want to wait until the end of the *season*."
+    "SPEAK LOUDER, O NADIA."
+    "I WANTED TO BE AN ACTRESS!" screams Nadia Rashwan. It's got no box in front of it. It goes round the temple three times. She claps both hands over her mouth. She's turned purple. You're standing opposite her, bare, with a dead man's voice in your hand. Somebody in his socks begins to clap.
+* Hug her. Just like that, as you are. She smells of peppermint and stamps. [reputation+15, exposure+11, huggednadia] -> g3_four
+    She goes stiff as a broom. "You've got nothing on," says Nadia into your shoulder.
+    "No. You've *sold* it."
+    There's a hiccup. You feel it on your bare collarbone. It could be anything. Then she's got her arms round you, the scissors are pressing into your stomach, they're ice-cold; and she's howling, right next to the microphone, so that it's rolling over the valley like the end of the world. They think there's a storm coming, in Luxor. They're taking in their washing.
+    You're blushing. You're holding a blackmailer in your arms. You ought to be furious. You are, too. It'll have to queue.
+* "Page nine. Give it here. Read it out YOURSELF, and I'll stand next to you, and then YOU take something off." [thrill+15, leverage+12, nadiapagenine] -> g3_four
+    "Me?" says Nadia.
+    "It's got your key in it, hasn't it?"
+    She puts on her glasses. She takes the sheet. "*Nadia Rashwan,*" she reads in a tiny voice. "*Shut the gate a hundred and four times. Said: sandstorm.*" She takes off the headset. She reads on. She takes off a shoe. By the bottom of the page she's standing there in her slip, with sunburnt arms and a scissors string, trembling all over.
+    You're side by side on the steps. You've got more practice at it. "Where does one put one's *hands*?" whispers Nadia, scarlet. "Nowhere," you whisper back. "That's the whole trick. Chin up. They're only looking until they've looked."
+* Refuse to forgive her now. "Later. You've been paying back the wrong ones. Who's NOT had anything yet? Give me that list." [leverage+14, reputation+11] -> g3_four
+    She pushes up her glasses. She's a stage manager. It's like pressing a button.
+    "He's paid the first lot," says Nadia. "All four thousand. I've paid thirteen hundred of the same. The second lot hasn't had anything. Nor the third." She's flicking through slips. "That's eight thousand seats. Less no-shows."
+    You're squatting on the steps, naked, with a pencil behind your ear, and add up. There's dust on your bare thighs, there are figures in it. "And how many of them are in Egypt?"
+    She looks at Samir. Samir looks at Nadia.
+    "They're outside," says Nadia. "I've been sending out invitations for a *week*. In your name."
+
+== 4 | Act four: sunrise | four thousand seats, four thousand people | samir soft, younis soft, nadia calm
+
+:: g3_four
+!show younis worried
+!sound crowd
+You hear it now. You'd thought it was the river.
+{askednadia ? Nadia's still got both hands over her mouth. | {huggednadia ? Your shoulder's wet. You don't know whose that is. | {nadiapagenine ? Nadia's standing beside you in her slip. She's got a chin like a figurehead. | You've got figures in the dust up to your navel.}}}
+The gate opens, both wings. They're standing there with their printouts. There's no end to them, they're standing back to the road, back to the canal, with folding chairs, with neck cushions, with bandaged feet. The coaches are parked as far as the bridge. They've come from everywhere, some for the fourth time.
+Nobody's running. They come in very slowly, as one comes into a church. They look for their rows. "Excuse me. Is that nineteen? I think I'm sitting on your *seat*." "So do I." Two people for every place. They look at one another. They begin to understand it, all of them, at the same time, and four thousand faces turn round to the steps.
+And there you're standing, naked, with everybody looking at you.
+!heart
+You've stood up here for a hundred and twelve nights and longed for that. That sound, when it's full.
+You've got no crown on. You've got no gown on, it's been sold. The sky behind the cliff's going green and then pink, and it's getting so light that no spotlight could do anything about it. You're naked in front of four thousand people whom you've robbed. You feel them. It's like standing at an oven door. You're blushing from your shoulders to your knees.
+"That's *her*," says somebody. It isn't loud.
+And it's silent. You'd have known what to do with booing.
+? It's your stage. It's their money. You've got about ten seconds until somebody throws the first bottle.
+* "The seventh gate." Go through it. Down the steps, right into the middle of them, without an arm in front of yourself. [exposure+17, reputation+14, throughgate] -> g4_sun
+    It's thirty-three steps. You count them.
+    They make way for you. It isn't out of respect, they simply don't want to touch you. You walk through four thousand people in your bare skin, up the centre aisle, row by row. You look at each of them, for that's what the gate's for. You see sunburn and rage, and somebody who's still hoping that it's a show.
+    "I took your money," you say. You say it at every row. Your voice gets hoarser and hoarser. You're red and blue with shame. "I took your money. There wasn't any sandstorm. I took your money."
+    In row thirty somebody spits on the floor in front of your bare feet. You nod. In row forty somebody gives you some water. By the last row you can't speak any more. You've turned round. They're all standing. They've got their backs to the stage, and they're looking at *you*.
+* "TWO to a seat? Then sit on each other's KNEES! You're going to see it now! All of it! From the BEGINNING!" [thrill+15, leverage+12, playedforall] -> g4_sun
+    Nobody'd reckoned with that.
+    You run up the steps, bare as you are. You spread your arms. "I AM THE LAST QUEEN," you cry. It cracks. You go on. You play it for them, all five acts, without a costume, without colours, without a dead man; Nadia's doing the thunder with a baking tray.
+    You're bad. You're too fast. You're sweating, you've got scabs on your knees, you're blushing at every line that isn't true, and you notice that that's most of them. They're sitting on one another's laps, eight thousand buttocks on four thousand seats, with their arms folded. In the second act there's a snore.
+    And then come the gates. You've got nothing to give up any more. You're standing at the first one with your empty hands held out. It's got so quiet. They're all leaning *forward*.
+* "I can't pay you back! I haven't GOT it! But I've got hands! What do you NEED?" [reputation+16, leverage+8, offeredhands] -> g4_sun
+    "A toilet," says somebody at once.
+    There's a snort of laughter, and a hundred people join in who've been thinking of nothing else for hours.
+    You run. You're racing about in the sunrise, naked, with buckets, with bandages. You're showing people to the actresses' bathroom, you're dragging the mattress out of your dressing room. Somebody needs shade, there's a painted sky, you pull it down. Somebody needs a doctor. "Is there a DOCTOR?" There are nineteen.
+    They're watching you. Some of them with their arms crossed. "She's got quite a *turn* of speed," says the man from Leeds. You're kneeling in front of an old lady and wash her feet with the queen's sponge. You're so red that she puts her hand on your forehead. "Have you got a temperature, dear?" asks Maureen Holt. It was their *silver wedding*.
+* Refuse to say sorry up here where it looks good. Go to the gate. Shut it. Stand OUTSIDE. And knock. [thrill+12, reputation+14] -> g4_sun
+    It's heavy. It closes behind you with a sound that you know only from the other side.
+    You're standing on the road. There's dust, there's a sleeping dog, there are forty empty coaches. You're naked on a main road at sunrise, and there's a farmer coming by on a donkey. You raise your fist. You knock.
+    There's nothing.
+    You knock. You hear them in there, four thousand people. They're all holding their breath. "Please," you say to the wood. "I've come such a long way." You're blushing in front of a *door*. You knock for ten minutes, for half an hour. Your knuckles are bleeding a bit. You begin to understand what sort of a sound that is.
+    Then somebody clears her throat, on the inside. "It's cancelled," says a voice with a Japanese accent. "There's a *sandstorm*." There's a pause. And then there's a roar of laughter, it nearly takes the gate off its hinges.
+
+:: g4_sun
+!show samir soft
+!sound applause
+The sun's up. It comes over the river all at once, it goes up the columns, it goes over you.
+{throughgate ? You're standing at the very top, behind the last row. Someone's laid a towel over your shoulder without a word. | {playedforall ? You've got to the end. Nobody's clapped. Then somebody did, and then it was like a cloudburst. | {offeredhands ? You're sitting on an upturned bucket. Someone's washing YOUR feet. You're too tired to stop them. | They've let you in. It took an hour. "Now you know," Yuki Tanaka's said, and has given you her fan.}}}
+In the sky there are balloons, thirty of them, orange, red, quite silent. They're hanging over the temple. There are people leaning over the baskets, looking down. It must look like a stadium with one bare pink spot in it.
+Everybody's stared at you till there's nothing left to stare at. There's nothing that anybody could blackmail you with. There's no secret, there's no page ten.
+"I've got to do the accounts," says Nadia. "And there's the question of tonight."
+"Tonight?" you say.
+"They've *paid*," says Nadia Rashwan.
+!heart
+On the bottom step there's your crown. Somebody must have found it. It's gilded tin. In the light of day one can see where it's soldered.
+? You pick it up. It weighs nearly nothing. They're all looking at what you're going to do with it.
+* Pass it round. "It's a hat now. And we've got a SHOW. Every night, till they're all paid." [reputation+16, thrill+9] -> z_refund
+    "With what *costume*?" asks Nadia.
+* Put it on. Sit down on the throne. "And who ELSE has cheated these people? The taxis? The papyrus? The camel? HERE!" [leverage+17, thrill+10] -> z_court
+    There's a stir down at the gate. Quite a few gentlemen would like to go home now.
+* Look for somebody. There's one person whom you owe more than money. [thrill+8] -> g5_two
+    You hold your hand up against the sun.
+* Refuse to touch it. Leave it lying there. Go off, behind the columns. [exposure+6] -> g6_landing
+    The falcon's still looking the other way.
+
+:: g5_two
+!show younis soft, samir soft
+There's a ladder at the tower, with a painted rung. There's a pair of gloves hanging on it. He's sitting at the top, dangling his legs, the lamp's off. He's looking down at you without it. He looks quite lost.
+And there's a man in linen in row one, seat one. There are people from Leeds sitting on both sides of him. He's got an empty shoebox on his knees.
+!heart
+You're standing between the two of them, bare, blushing, in full daylight, and everybody's watching. You've got dust up to your thighs. You've been stared at by everybody in Upper Egypt. It's odd that one can still be *shy*.
+? What did you do with your hands, when you still had a text?
+* Climb the ladder. "Is there still room up there?" [thrill+14, exposure+6] -> z_spot
+    "It's got no railing," says Younis hopefully.
+* Row one. "Samir? Where are you going to drive to now, without a coach?" [reputation+14] -> z_stub
+    "I'd thought: home," says Samir. "Then I remembered that it's got a brown *door*."
+* Refuse to go to either. Climb on a seat. "Does anybody know a SONG? Without me in it?" [thrill+10, exposure+8] -> z_noshow
+    A pensioner from Leeds stands up. "*We booked it in the winter*," he begins.
+
+:: g6_landing
+!show nadia calm
+It's cool behind the temple. You've got sweat drying on your bare skin, and gooseflesh under it. There's a small door that leads down to the water. You've never noticed it.
+There's a gentleman in sunglasses standing there. He's from the ministry, or from a hotel chain, or both. "Phenomenal," he says. "The *begging*! We've had it counted: eleven minutes, and not a dry eye. We want that every night. Exactly like that. Two shows on Fridays. We'd have the blood on the knees done by make-up."
+Behind him there's a boat with a patched sail, tied up with a bit of string. There's nobody in it. The current's tugging at it.
+And in the wall, next to the door, between two columns, there's a gate. It's low. It's got a figure scratched over it. You know the plan of this temple by heart. There are seven of them.
+!heart
+? You're standing there barefoot in the damp sand, with trembling knees and gooseflesh on your bare shoulders. Nobody's giving you a cue.
+* "How MANY nights?" [leverage+7, reputation+4] -> z_extended
+    "How old are you?" asks the gentleman in sunglasses. "Twenty-four? *Splendid*."
+* The string. It's only a bow. [thrill+10, leverage+7] -> z_river
+    The boat gives a little sigh when it comes loose.
+* Refuse all of it. Go back in, and pull out the main plug. "It's OFF! Stay, if you like!" [thrill+12, exposure+10] -> z_noshow
+    It goes quiet in a way that it hasn't been for fifty years.
+* Bend down. The eighth gate. It's warm in there. [thrill+12] -> z_eighth
+    You've got to take a very deep breath, and make yourself quite small.
