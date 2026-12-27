@@ -1,0 +1,76 @@
+== 6 | The Lantern Bastion | sea-fort-lantern
+
+:: the_lantern_bastion
+{if stood_outside}
+You climb back in through the opening, windblown, with the lamp still lit, and the pilot's horn is still sounding below as you reach the end of the gallery.
+{elif lamp_openings}
+The harbour has counted to twenty-three by the time you reach the last opening, and it cheers the last one loudest of all.
+{/if}
+The lantern bastion. The west point. The end of the tunnel. Steps. Up. Out of the rock. Onto the bastion. Small. Stone. With a little room. And a lantern. On a hook. Old. Brass. Unlit. And an old man. Eighty-nine. In a jacket. With a ring of keys. Iron. Huge. On his belt. Sitting. On a bench. Waiting. Bruno.
+bruno: Sixty years. I walk the tunnel. Every night. With a lamp. Nobody walks it on open night. Except the ones who want to see what's at the end.
+bruno: And at the end is me.
+And he holds out his hand. For your lamp.
+? You've climbed the steps out of the rock onto the small stone lantern bastion at the west point of the fort where an old brass lantern hangs unlit on a hook by a little room, and the eighty-nine-year-old keeper with a huge ring of iron keys on his belt sits waiting on a bench, says he walks the tunnel every night and nobody walks it on open night except those who want to see what's at the end, and holds out his hand for your lamp.
+* Give him the lamp and light the old lantern together. [lit_lantern] -> keys_end
+* Ask Bruno who will walk the tunnel when he can't. [asked_bruno] -> keys_end
+* Sit down on the bench beside him and ask about the keys. [asked_keys] -> keys_end
+
+:: port_end
+You dive out of the little sea door at the foot of the walls and swim away from the fort across the dark bay.
+{if stood_door}
+You stand in the sea door in gold with the torchlight of the passage behind you, and across the bay ten thousand people see the beacon queen framed in the little door, and roar, and then you dive.
+{elif slid_in}
+You sit on the worn step with your feet in the warm sea for a moment, and then slide in, slowly, in gold, and push off.
+{/if}
+And the sea. Warm. Black. Soft. And you swim. In gold. Away. From the walls. The fort. Huge. Behind you. Dark. Its torches. Along the top. And the music. Fading.
+And the bay. Wide. Open. And the stars. Above. And in the water. Little lights. Green. Plankton. Glowing. Where your hands go. Every stroke. Sparks.
+And the harbour. Across the bay. Lit up. Ten thousand people. Watching the beacon queen swim away from the fort. And then not watching. Because the beacon is lit. Somebody else. On the south bastion. And the harbour cheers that.
+And you float. In the middle of the bay. On your back. In the dark. Between the fort and the town. With green sparks round your fingers. Alone.
+And a light comes across the water. Slowly. Teresa's boat. And stops. And she dives in. And swims beside you. And says she swims round the whole rock every open night and never once met anyone out here.
+!end the_sally_port
+
+:: tower_end
+You stay alone at the top of the old powder tower and watch the open night go on below you without you.
+{if waved_roof}
+You stand on the tower roof in gold and wave to the harbour, and the boats flash their lights back, and then you sit down on the warm stone and stay.
+{elif on_roof}
+You climb the ladder through the trapdoor and sit on the round tower roof with your back against the little parapet.
+{/if}
+And you watch. The fort. Below. The courtyard. The music. The people. The barracks yard. Its lanterns. The moat. Steaming. With its floating lights. And the south bastion. Where somebody else lights the beacon. And it flares. Gold. Huge. And the harbour across the bay cheers. Ten thousand. Faint.
+And it's not you. Not the beacon queen. Just someone.
+And it's sad. A little. That you stopped.
+And it's beautiful. Up here. Alone. With the stars. And the sea. All round. And the fort. Like a star itself. Lit up. And the harbour. And the hills. And the warm wind.
+And far below, at the foot of the west wall, a small gold light goes along the gun gallery opening by opening, Bruno with his lamp, the way he walks it every night, and you watch it until it reaches the end and stops.
+!end the_powder_tower
+
+:: beacon_end
+You light the great beacon on the south bastion and the whole harbour across the water cheers the beacon queen.
+{if lit_climb}
+You take the torch and climb the iron ladder up the beacon pole, in gold, high over the bastion, with the whole fort watching, and push the torch into the dry wood.
+{elif lit_below}
+You fix the torch to the end of a long pole and lift it, high, in gold, and push it into the dry wood of the basket from below.
+{elif lit_together}
+You give the torch to the oldest woman on the bastion, and put your hands over hers, and together you lift it to the dry wood.
+{/if}
+And the wood catches. Crackles. Smokes. And flares. Gold. Huge. Roaring. The beacon. Flames. Ten metres. Into the night. And the light. On the bastion. On the walls. On the sea. On you. Gold. In gold.
+And across the bay. The harbour. Ten thousand people. Roar. And the boats. Every boat. Sound their horns. And the church bells. In the town. Ring. And fireworks. From the quay. Go up. Gold. Red. White. Over the bay.
+And the fort. Two thousand people. On the walls. Cheering. Stamping.
+And you stand. On the bastion. Under the beacon. In its light. And the heat. On your face. And the whole coast sees the beacon queen.
+And Lucia, who has never been through any of the four gates, comes running up the bastion steps from the moat, soaked to the waist, having swum it in her white linen dress, laughing.
+!end the_great_beacon
+
+:: keys_end
+The old keeper puts the fort's iron keys in your hands at the end of the tunnel and gives you the open night for next year.
+{if lit_lantern}
+You give Bruno the lamp, and he opens its little glass door and takes the flame into the old brass lantern on the hook, and the lantern bastion glows gold.
+{elif asked_bruno}
+You ask him, and Bruno looks at the lamp in your hand, and at the tunnel behind you, for a long time.
+{/if}
+bruno: Sixty years. I'm eighty-nine. My knees. The steps. The wet. Every year it's longer.
+bruno: Every beacon queen goes to the beacon. Or the tower. Or the sea. Nobody comes the long way. You came the long way.
+And he takes the keys off his belt. Iron. Huge. Old. A ring of them. Heavy. Every door in the fort. And holds them out.
+bruno: Next year. You open the gates. All four. And walk the tunnel. Every night if you like. And open night, you choose who goes which way.
+And you take them. Heavy. Cold. Old. In both hands. In gold.
+And far off, on the south bastion, somebody lights the beacon. And it flares. And the harbour cheers. And the light reaches you. Here. On the west point. And Bruno. On his bench. Laughing.
+And the next open night, when the beacon queen stands in the parade courtyard choosing her gate, a woman in gold with a ring of iron keys unlocks all four of them for her, and an old man on a bench in the courtyard tells her to take the tunnel.
+!end the_fort_keys

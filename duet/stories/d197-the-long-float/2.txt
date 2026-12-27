@@ -1,0 +1,35 @@
+== 2 | The River | long-float-river
+
+:: the_old_bridge
+{if swung_rope}
+The rope swingers are still chanting your name behind you as you drift away from the big tree towards the bridge.
+{elif hung_rope}
+The guide brings your orange ring back to you round the bend, and you climb on, still laughing, and float on towards the bridge.
+{/if}
+The old bridge. Stone. Three arches. Old. Very old. With people on it. Packed. Leaning over. With flowers. And water. In buckets. And as the floaters come under the arches, they throw it. Water. Flowers. Petals. Down. On everyone.
+And the river queen. In orange. Coming. And the bridge sees. And gets ready.
+And the arches. Three. Left. Middle. Right. And the middle one's the narrowest. And the fastest.
+? You're floating in orange on your ring towards an old three-arched stone bridge packed with people leaning over with buckets of water, flowers and petals that they throw down on every floater passing under the arches, and the bridge sees the river queen coming and gets ready while the middle arch is the narrowest and the fastest.
+* Float through the narrow middle arch where the water's fastest. [middle_arch]
+    You float through the narrow middle arch. Where the water's fastest. In orange. Spinning. And the bridge throws everything. Water. Petals. Flowers. Buckets. All at once. On you. And you come out the other side. Soaked. Covered. In petals. And the bridge roars.
+* Stand up on your ring under the bridge and catch the flowers they throw. [caught_flowers]
+    You stand up. On your ring. Under the bridge. Wobbling. In orange. And catch the flowers they throw. One. Two. Ten. And fall off. And the bridge screams. And you come up. With an armful of flowers.
+* Climb out onto the bridge pier and throw water back up at them. [threw_back]
+    You climb out. Onto the bridge pier. In orange. And throw water. Back up. At them. With your hands. And they scream. And throw more. And you get soaked. And climb back on your ring. Laughing.
+-> the_island_point
+
+:: the_island_point
+{if middle_arch}
+You come out of the middle arch spinning, covered in petals, and you're still picking them off your orange sleeves when you reach the island.
+{elif caught_flowers}
+You float down to the island with the flowers you caught piled on your lap, giving them away to the floaters round you one by one.
+{/if}
+The island point. The river. Splitting. Round a long island. Green. With trees. And the point. A beach. Pebbles. And a sign. Wooden. Old. With two arrows. West. East.
+And the floaters. Four thousand. Behind you. Waiting. To see which way the river queen goes. Because they follow.
+And Margaux. Forty-six. In the lead canoe. With a paddle. And a hat. Grinning.
+margaux: West. The cave. The beach. The rapids. The town. Everyone's there. East. The swimming hole. The cliffs. The weir. Gaspard. Wilder. Lonelier. Either way, once you're in it, you're in it. The arms don't meet.
+And the sun. High. Hot. And the water. Warm.
+? You've floated down to the pebble point of a long green wooded island where the river splits round it and an old wooden sign points west and east, four thousand floaters behind wait to see which way the river queen goes so they can follow, and the lead guide in her canoe grins and says west goes by the cave, the beach and the rapids to the town while the wilder, lonelier east arm goes by the swimming hole and the cliffs to the old weir, and once you're in an arm you're in it.
+* Go down the west arm. [west] -> the_cave_arch
+* Go down the east arm. [east] -> the_swimming_hole
+* Stand on the island point and split the floaters in half before going down the east arm. [split_floaters] -> the_swimming_hole

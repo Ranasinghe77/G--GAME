@@ -1,0 +1,33 @@
+== 4 | The South | sea-fort-south
+
+:: the_moat_bath
+{if to_moat}
+You walk the rest of the barracks yard with people raising their glasses to you all the way down the tables, and step through the gate into the steam.
+{/if}
+{if danced_table}
+You climb up onto the longest table and dance its whole length in gold between the plates and the glasses, and the yard sings and bangs the table under your feet, and you jump down at the end into a dozen hands.
+{/if}
+The moat. Inside the south wall. Flooded. For the night. With seawater. Warmed. By the day. And lanterns. Floating. On it. Hundreds. Paper. Gold. Red. And steam. Rising. In the cool night air. And people. In the moat. Bathing. In swimsuits. Up to their chests. And on the edges. Watching.
+And the moat. Runs. Along the inside of the wall. To the south bastion. At the end. Where the beacon is. A great iron basket. On a pole. Dark. Unlit.
+? You've come to the moat inside the south wall flooded for the night with sea water warmed by the day, hundreds of floating paper lanterns and rising steam on it, people bathing chest-deep and watching from the edges, and the moat runs along the inside of the wall to the south bastion where the great dark iron beacon basket stands unlit on its pole.
+* Swim the whole moat to the bastion between the floating lanterns. [swam_moat]
+    You swim. The whole moat. To the bastion. Between the floating lanterns. In gold. Slowly. Pushing them aside. Gently. And they bob. And turn. And the bathers watch. And the people on the edges walk along with you.
+* Walk along the narrow edge of the moat with one foot in the water. [walked_edge]
+    You walk. Along the narrow edge. Of the moat. With one foot in the water. In gold. Balancing. And the bathers splash you. And you splash back. And nearly fall in. And don't.
+* Float on your back down the moat with a lantern on your stomach. [lantern_float]
+    You float. On your back. Down the moat. With a lantern. On your stomach. Gold. Glowing. In gold. And the bathers make way. And the people on the edges see the beacon queen floating. With a light. And go quiet.
+-> the_south_bastion
+
+:: the_south_bastion
+{if cistern_cross}
+You climb the old iron ladder out of the cistern up a shaft in the rock, and come out through a grate in the floor of the south bastion, dripping, and the crowd there jumps back.
+{elif lantern_float}
+You climb out at the end of the moat with the lantern still in your hands, and you carry it up the steps onto the bastion.
+{/if}
+The south bastion. The point of the star. Sticking out. Into the sea. Stone. Flat. Big. With a parapet. And the beacon. In the middle. An iron basket. On a pole. High. Full of wood. Dry. Waiting.
+And the people. On the bastion. Hundreds. And below, on the water, boats. And across the bay, the harbour. Ten thousand. Facing this way. Because the beacon is what they wait for.
+And a torch. In a holder. By the pole. Burning.
+? You've come up onto the big flat stone south bastion at the point of the star sticking out into the sea where the great iron beacon basket full of dry wood stands high on its pole with a burning torch in a holder beside it, hundreds of people on the bastion and boats on the water below wait, and ten thousand across the bay face this way because the beacon is what they're waiting for.
+* Climb the pole's ladder and light the beacon with the torch. [lit_climb] -> beacon_end
+* Light the beacon from below with the torch on a long pole. [lit_below] -> beacon_end
+* Hand the torch to the oldest person on the bastion and light it together. [lit_together] -> beacon_end

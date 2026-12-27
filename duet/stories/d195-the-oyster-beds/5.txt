@@ -1,0 +1,34 @@
+== 5 | The Beds and the Raft | oyster-beds-raft
+
+:: the_oyster_beds
+{if ran_causeway}
+You're still out of breath from running the causeway when the boats reach the beds.
+{elif stood_gunwale}
+You step down off the gunwale into the boat as it slows over the beds, and the wall lets out its breath all at once.
+{elif stood_causeway}
+The wall is still talking about the tide queen who stood in the middle of the sea as the boats reach the beds.
+{/if}
+The oyster beds. Under the channel. Racks. Iron. In rows. With bags. Mesh. Full of oysters. Just under the water now. And the oyster people. Lifting the bags. Shaking them. Turning them. And the oysters. Grey. Rough. Clattering.
+And Nessa stops the boat. And grins.
+nessa: Tradition. The tide queen brings up the first bag. With her own hands.
+And she points. Down. Into the water. Cold. Grey. Waist-deep.
+? The boats have stopped over the oyster beds where rows of iron racks hold mesh bags full of rough grey clattering oysters just under the water, oyster people lift and shake the bags, and the boatwoman grins and says the tide queen brings up the first bag with her own hands from the cold grey waist-deep water.
+* Jump in and bring up the first bag in front of the wall. [brought_bag]
+    You jump in. Waist-deep. Cold. Grey. In navy. And reach down. And find a bag. Heavy. And lift it. Up. Out. Over your head. Streaming. And the oysters clatter. And the wall roars.
+* Dive under and bring up a bag from the deepest rack. [dove_rack]
+    You dive under. To the deepest rack. In navy. Cold. Dark. And find a bag. And pull. And come up. With it. Gasping. And hold it up. And the oyster people cheer. And Nessa says that's the best bag on the river.
+* Lift a bag together with all the oyster people at once. [lifted_together]
+    You lift a bag. Together. With all the oyster people. At once. In navy. In the water. Everyone. Hands. On the same bag. And lift. And it comes up. And everybody cheers.
+-> the_tasting_raft
+
+:: the_tasting_raft
+The tasting raft. Moored. In the channel. Wooden. Square. With a flag. And a table. And a bench. And on the bench, an old man. Ninety. In a tweed jacket. And a flat cap. With a knife. Short. Old. Worn. Tomás.
+And the wall. Right beside. Three thousand people. Silent. Waiting for the first oyster.
+tomas: Sixty-five years. I open the first one. Every year. When the tide queen brings the bag.
+And he looks at you. Dripping. In navy. With the bag.
+tomas: Most of them hand me the bag. One or two ask to open it. Nobody's ever asked me about the knife.
+? You've climbed onto the square wooden tasting raft moored in the channel beside the silent harbour wall where a ninety-year-old oyster keeper in a tweed jacket and flat cap sits on the bench with a short old worn knife, and he says he's opened the first oyster every year for sixty-five years and that nobody has ever asked him about the knife.
+* Hand Tomás the bag and stand beside him as he opens the first oyster. [handed_bag] -> oyster_end
+* Ask Tomás if you may open the first oyster yourself. [asked_open] -> oyster_end
+* Ask Tomás about his knife. [asked_knife] -> knife_end
+* Sit beside Tomás on the bench and ask him who will open the oysters when he can't. [asked_who] -> knife_end

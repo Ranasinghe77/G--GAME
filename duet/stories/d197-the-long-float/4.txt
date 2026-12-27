@@ -1,0 +1,49 @@
+== 4 | The East Arm | long-float-east
+
+:: the_swimming_hole
+{if split_floaters}
+You stand on the island point in orange and point half the floaters west and half east, and four thousand people split down the middle like a parade, and then you lead your half down the east arm.
+{/if}
+The swimming hole. Down the east arm. Quieter. The river. Narrower. Between cliffs. High. White. And then it opens. Into a pool. Deep. Round. Green. Clear. So clear you can see the bottom. Far down. Stones. Fish. And the cliffs. All round. With trees. And ledges. And people. On the ledges. Sitting. Lying. Watching.
+And the floaters. Fewer here. A few hundred. Drifting. Round the pool. Slowly.
+And a ledge. Low. Over the pool. Two metres. Easy.
+? You've floated in orange down the quieter, narrower east arm between high white cliffs into a deep round clear green swimming hole where you can see stones and fish far down, people sit and lie on ledges in the cliffs all round, a few hundred floaters drift slowly round the pool, and a low ledge stands two metres over the water.
+* Jump off the low ledge into the swimming hole. [jumped_ledge]
+    You jump. Off the low ledge. Into the swimming hole. In orange. Feet first. And go down. Deep. Clear. Green. And see the bottom. And come up. And the ledges cheer.
+* Dive down from your ring to touch the bottom of the hole. [touched_bottom]
+    You dive down. From your ring. To touch the bottom of the hole. In orange. Down. Down. Green. Cold. Colder. And touch the stones. And come up. Gasping. Holding one. And the ledges cheer.
+* Float in the middle of the pool on your back and let everyone on the ledges look. [floated_middle]
+    You float. In the middle of the pool. On your back. In orange. On the clear green water. And let everyone on the ledges look. And they do. And clap. Slowly. And the floaters drift round you. In a circle.
+-> the_cliff_ledge
+
+:: the_cliff_ledge
+{if touched_bottom}
+You keep the stone from the bottom of the swimming hole in your hand all the way to the cliffs, and then give it to a woman on a ledge who asked for it.
+{/if}
+The cliff ledge. Higher. Above the river. After the swimming hole. Where the east arm narrows again. Eight metres. A rock. Flat. Sticking out. Over deep water. And people. On the cliff. Above. And below. In boats. And on the far bank. Watching. Because the river queen jumps here. If she wants.
+And from the river below the ledge, a side creek. Small. Cold. Clear. Coming down out of the hills. Through a gap in the cliff. Into the river. And nobody goes up it.
+And Margaux. In her canoe. Below. Looking up. At you. On the ledge.
+margaux: Jump. Or don't. Or the creek. That's my way. Every midsummer evening. Up into the hills.
+And downriver, the old mill. And the weir. And Gaspard.
+? You've climbed in orange to a flat rock jutting out eight metres above deep water where the east arm narrows again with people watching from the cliff, the boats and the far bank, a small cold clear side creek comes down out of the hills through a gap in the cliff below where nobody goes, the lead guide looks up from her canoe and says her own way every midsummer evening is up the creek into the hills, and downriver lie the old mill and the weir.
+* Jump off the cliff ledge and float on down to the weir. [jumped_cliff] -> the_mill_weir
+* Swim off up the cold side creek into the hills. [up_creek] -> creek_end
+* Climb back down from the ledge and float on to the weir. [climbed_down] -> the_mill_weir
+* Jump off the ledge and swim straight into the side creek. [jump_creek] -> creek_end
+
+:: the_mill_weir
+{if climbed_down}
+You climb back down off the ledge, carefully, in orange, and the cliffs clap you down anyway, and you float on to the weir.
+{/if}
+{if jumped_cliff}
+You jump from the ledge in orange, eight metres, and the cliffs and the boats scream all the way down, and you come up laughing and climb back onto your ring and float on.
+{/if}
+The mill weir. At the end of the east arm. Old. Stone. A wall. Across the river. And the water. Pouring over it. In a smooth green sheet. And the mill. Beside it. Old. Stone. Wheel. Turning. Slowly. And a gate. In the weir. Wooden. Closed. With a wheel. Iron. To open it.
+And the floaters. Waiting. Above the weir. Bunched. Because the gate opens. When the river queen comes. And they all go through. Down the chute. Into the pool below.
+And on the weir, an old man. Eighty-seven. In braces. And a flat cap. With his hand on the iron wheel. Gaspard.
+gaspard: Sixty years. I turn it. When the river queen comes. Nobody else.
+And he looks at you. In orange. On your ring.
+? You've floated to the end of the east arm at an old stone weir where the river pours over in a smooth green sheet beside a mill with a slowly turning wheel, the floaters are bunched above the closed wooden gate waiting for it to open when the river queen comes, and the eighty-seven-year-old river master in braces and a flat cap stands on the weir with his hand on the iron gate wheel saying he alone has turned it for sixty years.
+* Ask Gaspard to open the gate and ride the chute first. [rode_chute] -> wheel_end
+* Ask Gaspard who will turn the wheel when he can't. [asked_wheel] -> wheel_end
+* Climb up on the weir and help Gaspard turn the wheel. [helped_wheel] -> wheel_end

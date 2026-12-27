@@ -1,0 +1,32 @@
+== 3 | The Wreck | oyster-beds-wreck
+
+:: the_wreck
+{if filled_basket}
+The harvesters wave their rakes at you as you leave the seaweed beds, and one of them shouts that the tide queen can rake for them any low tide she likes.
+{/if}
+The wreck. In the sand. Old. Wooden. A fishing boat. Half buried. Ribs. Black. Sticking up. Like a skeleton. And the mud round it. Firmer. Sand now. Ridged. By the sea.
+And it only shows at the lowest tides. Once in a few years. And people come out to see it. A few. Standing round. Taking photos. And they see the tide queen. In navy. Coming. And step back.
+And the bow. Still standing. Pointing at the sea. High. Like a mast.
+? You've reached the old wooden fishing boat wreck half-buried in the firmer ridged sand, its black ribs sticking up like a skeleton that only shows at the lowest tides, a few people standing round taking photos step back as the tide queen comes in navy, and its bow still stands high pointing at the sea.
+* Climb the wreck's bow and stand at the top pointing out to sea. [climbed_bow]
+    You climb the wreck's bow. Old. Black. Slippery. In navy. Up. To the top. And stand. Pointing out to sea. Like a figurehead. And the people round the wreck take a hundred photos. And the wall, a mile back, sees. And cheers.
+* Walk the line of the wreck's ribs, stepping from one to the next. [walked_ribs]
+    You walk the line. Of the wreck's ribs. Stepping. From one to the next. In navy. Balancing. Black wood. Slippery. And the people round the wreck hold their breath. And you reach the bow. And jump down. And they clap.
+* Sit inside the wreck's ribs for a moment and look up at the sky. [sat_wreck]
+    You sit. Inside the wreck's ribs. For a moment. On the sand. In navy. And look up. At the sky. Through the black wood. Grey. Clouds. Gulls. And it's quiet. In here. And then you climb out.
+-> the_far_sandbar
+
+:: the_far_sandbar
+{if climbed_bow}
+You climb down from the wreck's bow and walk the last stretch to the sandbar with the people at the wreck still talking about the figurehead.
+{elif weed_sash}
+You reach the sandbar still wearing the gold rope of seaweed over your navy, and it's started to dry in the wind.
+{/if}
+The far sandbar. Sand. Yellow. Firm. Dry. Rising out of the flats. Long. Narrow. And on the far side, the sea. Low. Grey. Waves. Small. Breaking. And the tide. Turning. You can see it. The waves creeping. Further. Each one.
+And the town. A mile back. Small. The wall. A line. And the boats. East. In the channel now. Floating. With the tide coming in under them. And the raft. Moored. In the channel. With a flag.
+And from the end of the sandbar, the causeway. Old. Stone. Grey. Slimy. A line of it. Running east. Across the flats. To the boats. And the water already lapping at it.
+? You've reached the long firm yellow sandbar rising out of the flats with the low grey sea breaking on its far side and the tide visibly turning, the town is a small line a mile back, the oyster boats float east in the channel by the flagged tasting raft, and from the end of the sandbar the old slimy stone causeway runs east across the flats towards the boats with the water already lapping at it.
+* Cross the old causeway to the oyster boats before the tide covers it. [crossed_causeway] -> the_causeway
+* Stay on the sandbar and watch the tide come in. [stayed_bar] -> bar_end
+* Swim off the sandbar into the turning tide. [swam_tide] -> sea_end
+* Run the length of the sandbar along the waterline first, then cross the causeway. [ran_bar] -> the_causeway

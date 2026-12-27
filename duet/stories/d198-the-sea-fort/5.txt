@@ -1,0 +1,42 @@
+== 5 | The West Tunnel | sea-fort-tunnel
+
+:: the_tunnel_mouth
+The tunnel. The west gate. Opens. Into the rock. A hole. Arched. Dark. Cut. Into the stone. Hundreds of years ago. And going down. And in. Under the fort. And a lamp. On a hook. At the mouth. Burning. And nobody else. Going in. Because it's long. And dark. And wet.
+And you take the lamp. In gold. And go in.
+And the noise of the courtyard. Behind you. Fading. And the drip. Of water. On the rock. And your steps. Echoing.
+? You've taken the burning lamp from its hook at the arched dark mouth of the old tunnel cut into the rock through the west gate, and you go in alone in gold down under the fort as the noise of the courtyard fades behind you and only the drip of water and the echo of your steps are left.
+* Hold the lamp high and walk down the middle of the tunnel. [lamp_high]
+    You hold the lamp high. And walk. Down the middle. Of the tunnel. In gold. And the light. On the rock. Wet. Shining. And your shadow. Huge. Behind you. And the people at the mouth watch you go. A gold light. Getting smaller.
+* Put the lamp out for a moment and stand in the dark. [lamp_out]
+    You put the lamp out. For a moment. And stand. In the dark. Total. In gold. And listen. The drip. The sea. Somewhere. Below. Breathing. And then you light it again. With shaking hands.
+* Sing as you walk so the tunnel sings back. [sang_tunnel]
+    You sing. As you walk. So the tunnel sings back. In gold. And your voice goes ahead of you. Round the corners. And comes back. Bigger. And the people at the mouth hear the beacon queen singing under the rock.
+-> the_cistern
+
+:: the_cistern
+The cistern. Under the fort. A cave. Cut. Huge. Square. With pillars. Stone. Holding up the roof. And water. Black. Still. Deep. Filling the floor. From wall to wall. And the tunnel goes along one side. On a ledge. Narrow.
+And the lamp. On the water. A gold light. Broken. Moving. And the pillars. Going down. Into it. And their reflections.
+And in the corner, a shaft. Going up. With an iron ladder. To a grate. And light. Torchlight. And voices. The south bastion. Above.
+And the tunnel. Going on. Along the ledge. Into the dark. West.
+? You've come into the huge square cistern cut under the fort where stone pillars hold up the roof over black, still, deep water from wall to wall and your lamp's gold light breaks on its surface, the tunnel goes on west along a narrow ledge into the dark, and in the corner an iron ladder climbs a shaft to a grate full of torchlight and voices from the south bastion above.
+* Go on along the ledge into the dark. [on_ledge] -> the_gun_gallery
+* Swim across the cistern to the shaft and climb up to the south bastion. [cistern_cross] -> the_south_bastion
+* Swim once round the nearest pillar with the lamp held up, then go on along the ledge. [swam_pillar] -> the_gun_gallery
+
+:: the_gun_gallery
+{if swam_pillar}
+You set the lamp on the ledge, slip into the black water in gold, swim once round the nearest pillar, cold, silent, and climb out, and pick the lamp up, and go on.
+{elif lamp_out}
+Your hands have stopped shaking from the dark by the time the ledge ends and the gun gallery begins, but you hold the lamp a little closer.
+{/if}
+The gun gallery. A long passage. In the rock. Under the west wall. With openings. Arched. Square. Every few metres. Facing the sea. Where the guns were. And through each one, the night. The bay. The stars. The harbour. Lit up. And the sea. Below. Breaking.
+And the wind. Through the openings. Cool. Salty. And your lamp. Flickering.
+And the harbour. Across the bay. Sees a gold light. Moving. Along the bottom of the west wall. Opening by opening. And wonders.
+? You're walking in gold along the long gun gallery cut in the rock under the west wall where arched openings every few metres face the bay, the stars, the lit-up harbour and the sea breaking below, a cool salty wind makes your lamp flicker, and across the bay the harbour sees a gold light moving opening by opening along the bottom of the wall.
+* Stop in every opening and hold the lamp out over the sea. [lamp_openings]
+    You stop. In every opening. And hold the lamp out. Over the sea. In gold. One. Two. Twenty. And across the bay, the harbour counts. You can hear it. Faint. Counting. And cheering every one.
+* Climb out of one opening and stand on the rock outside in the wind. [stood_outside]
+    You climb out. Of one opening. And stand. On the rock. Outside. In the wind. In gold. With the lamp. Above the sea. And the harbour sees. And the boats flash their lights. And Teresa's boat. Below. Sounds its horn.
+* Walk straight through without stopping. [walked_through]
+    You walk straight through. Without stopping. In gold. Fast. And the lamp streaks past the openings. Like a comet. And the harbour sees it. And roars.
+-> the_lantern_bastion

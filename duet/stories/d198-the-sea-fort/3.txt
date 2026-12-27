@@ -1,0 +1,27 @@
+== 3 | The Tower and the Barracks | sea-fort-tower
+
+:: the_powder_tower
+{if via_yard}
+You come up the old passage from the barracks yard into the bottom of the powder tower, dusty, in gold, and climb the stair.
+{elif talked_couples}
+The old couple from the rampart wave you into the powder tower, and tell you to look out of the south window, and you promise you will.
+{elif walked_parapet}
+You come off the parapet into the powder tower still shaking a little, and climb the stair.
+{/if}
+The powder tower. Round. Stone. Dark. A stair. Spiral. Narrow. Going up. Inside the wall. And at the top, a room. Small. Round. With windows. Slits. Four. Looking out. North. East. South. West. And the roof. Above. Open. A trapdoor. And a ladder.
+And it's quiet. Up here. The music. Far. The courtyard. Below. The sea. Round. And through the slits, the night. The fort. The bay. The harbour.
+And nobody else. Up here.
+? You've climbed the narrow spiral stair inside the wall of the round dark stone powder tower to the small round room at the top with four slit windows looking north, east, south and west and a ladder up to an open trapdoor in the roof, and it's quiet up here with the music far below and nobody else there.
+* Climb the ladder through the trapdoor and sit on the tower roof. [on_roof] -> tower_end
+* Stay in the little round room and look out through all four windows. [stayed_room] -> tower_end
+* Stand on the tower roof in gold and wave to the harbour, then sit down. [waved_roof] -> tower_end
+
+:: the_barracks_yard
+The barracks yard. Long. Narrow. Between the old soldiers' barracks. Stone. Two storeys. Arched windows. And the yard. Full. Of stalls. Food. Fish. Bread. Wine. Lanterns. Strings of them. And long tables. And people. Eating. Drinking. Singing.
+And they see the beacon queen. In gold. Coming through. And stand up. And raise their glasses. And bang the tables.
+And at the end of the yard, steam. Rising. Over a wall. The moat.
+And in the barracks wall, a door. Low. Old. Open. With a sign. To the tower. A passage. Through the walls.
+? You're walking in gold through the long narrow barracks yard between old two-storey stone barracks with arched windows where food and wine stalls, strings of lanterns and long tables of eating, drinking, singing people stand and bang the tables for the beacon queen, steam rises over the wall at the end where the moat is, and a low old door in the barracks wall opens on a passage through the walls to the tower.
+* Go on to the moat. [to_moat] -> the_moat_bath
+* Take the low passage through the walls to the powder tower. [via_yard] -> the_powder_tower
+* Dance along the top of a long table, then go on to the moat. [danced_table] -> the_moat_bath
