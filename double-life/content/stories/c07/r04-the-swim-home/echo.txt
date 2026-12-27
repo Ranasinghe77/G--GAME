@@ -1,0 +1,59 @@
+:: hook
+You're lying in the bath. It's your bath, it's got a rubber duck and a crack in the third tile.
+You've put a candle on the edge, because it was a long day.
+You slide down until the water's in your ears. It's very quiet. You hear your heart, and the pipes. And then you hear somebody singing.
+It's quite far away. It comes from the plughole.
+You hold your breath. It's a lot of voices. They come to the end of the verse, and stop, and wait. They seem to be waiting for something.
+You notice that the candle isn't standing on the edge any more. It's floating. It's coming towards you over the water, very slowly, and there's no draught.
+? They're still waiting. Somebody down there clears her throat.
+* Sing the next line. You don't know it. Sing it anyway. [thrill+9]
+    There's a silence. Then somebody down there says, quite distinctly: "Faithless. Not rotten."
+* Pull out the plug. [leverage+7]
+    It gurgles. It takes longer than usual. In the end there's a sunflower seed lying on the enamel.
+* Lie back. Let it come. Let it float right up to your chin. [reputation+7, exposure+4]
+    It stops there. It's warm on your face. You've never been so awake in a bath.
+
+:: echo_biljana {if end=landfall or end=safetyboat or end=recount or end=statue or end=bells}
+~ rower
+< 5.40. The lake is 13 degrees. I'm at the jetty. I'm not waiting for you, I just happen to be standing here
+* > I'm coming! [thrill+8]
+    < Bring the towel. Not one from the hotel. They don't dry
+* > It's DARK, Biljana [reputation+6]
+    < You've done it in the dark. You only don't like it when nobody's watching
+* > I've still got your logbook [leverage+7]
+    < Keep it
+    < There are empty pages at the back. Write down your times. I need something to laugh at
+
+:: echo_goran {if end=eelsoup or end=floating or end=albania or end=landfall}
+~ goran
+< There's something in my net that belongs to you
+* > What is it? [thrill+7]
+    < A cork
+    < There were eight. I've got five now. I'm not collecting them
+* > Keep it. Is there any soup? [reputation+8]
+    < There's always soup. There's one spoon
+* > Sing something [exposure+6]
+    < I don't sing
+    < Open the window
+
+:: echo_slavko {if end=statue or end=recount or end=eelsoup or end=floating}
+~ slavko
+< Purely theoretically: how does one tell one's wife that one can't swim? We've been going to the seaside for thirty-one years
+* > In the water. She'll believe you there [reputation+8]
+    < I've told her. She said: neither can I
+* > You could buy her silence [leverage+7]
+    < Ha ha
+    < What does something like that cost
+* > Do you still wear the life jacket? [thrill+6]
+    < Only in the bath
+
+:: echo_ljubica {if end=safetyboat or end=floating or end=recount or end=statue or end=albania}
+~ ljubica
+< THIS IS LJUBICA. HOW DO I TURN OFF THE BIG LETTERS
+* > Leave them on. They suit you [reputation+7]
+    < I THOUGHT SO TOO
+* > What's your hair like? [thrill+8]
+    < WET. EVERY MORNING. THE NEIGHBOURS THINK I AM GAGA
+* > You owe me one, for the eels [leverage+7]
+    < I HAVE PUT A BAG OF SEEDS ON YOUR DOORSTEP
+    < THE POSTMAN ATE THEM. I WILL SEND MORE

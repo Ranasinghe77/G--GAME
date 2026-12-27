@@ -1,0 +1,187 @@
+== 3 | Fifteen hundred metres | the exact middle of the lake | rower cold, goran worried, slavko worried
+
+:: g1_middle
+!show rower calm
+!sound splash
+There's a buoy. It's white, it's got a 1500 on it. This is the middle.
+{if way=safety}
+{askedname or refusedname ? The hood hasn't said another word. You've got her voice in your ear, like water. | The song's still going round in your head, or in hers.}
+{/if}
+{if way=eel}
+{kissedgoran or refusedmic ? Goran's rowing. He looks at you, and looks away, and looks at you. | Goran's rowing as if he had something against the water.}
+{/if}
+{if way=press}
+{satwindow or gaveblanket ? You can still taste the brandy. The orange window's a long way behind you now. | The launch keeps a certain distance. Slavko's sitting on the deck and has got his head in his hands.}
+{/if}
+You hold on to the buoy with both arms. You've got nothing on. You've got a candle, and a watch, and about four hundred more strokes in you. You need fifteen hundred.
+"I can't," you say. You say it quite quietly, to yourself, as you've been saying things to yourself all night. "I can't, I've bought it, I can't even swim. I've stolen it from her, and I can't even *do* it."
+And from the shore, one and a half kilometres away, out of forty loudspeakers, your own voice says: "*...and I can't even do it.*"
+There's an echo. It comes off the mountains.
+!heart
+You stop breathing. So do the loudspeakers.
+You put up your hand to the candle. There's a wire in there, next to the wick. It doesn't get hot. You've been wondering about that since the first stroke.
+!clue wire
+"*Oh no,*" you whisper.
+"*Oh no,*" whispers the whole town.
+It's a microphone. It's been one the entire time. They've heard it all, four thousand people, with their lanterns, from the first *please* on: everything that you've muttered and wailed and confessed into the dark. Every name. You feel it running through you, hotter than any searchlight has been. You've thought that you were naked since two thousand metres. You've been naked since the rocks.
+The safety boat has come up. The rower lays the oars down. The black gloves reach up, and push back the hood.
+There's cropped dark hair. There are very broad shoulders. She's thirty-four, she's got salt on her cheeks. You've seen her exactly once, on a plastic chair, with a folder on her knees.
+"Good evening," says Biljana Ristova.
+~ unknown
+< I thought that you two ought to meet
+? Four thousand people hear you swallow.
+* Let go of the buoy. Hold the candle out to her. "It's yours. YOU swim it. Now." [reputation+15, exposure+11, offeredcandle] -> g2_dark
+    It's dripping on your bare arm. You're sinking while you say it.
+    She looks at the candle. You see that she's wanted that for ten years. You see it in her throat. The whole shore's holding its breath, one can hear it over the loudspeakers, it's *your* breath that they haven't got any more.
+    "I don't want to be given it," says Biljana.
+    She catches you by the wrist when the water's got to your eyes. She doesn't pull you up. She only holds you there, at arm's length, so that your nose is out. "You're going to swim that," says Biljana. "Every single metre. And I'm going to *watch*."
+* Turn to the shore, and say it into the wick, so that nobody's got to guess. Her name, yours, what you did. [reputation+14, thrill+10, saidintowick] -> g2_dark
+    "This is {name}," you say into the flame. It comes back from the mountains, with a delay, like a second woman. "You voted for Biljana Ristova. Three thousand and eleven of you. I paid for it that nobody counts them. I had her shed pulled down. I've got her logbook in my bedroom."
+    You've got your bare arms round a buoy, your teeth are chattering, one hears *that* as well. "She's here," you say. "She's been rowing next to me the whole time. She's held the rope. I'd have let go of it."
+    It's silent. Then, very far away, a woman's voice shouts something. You can't make it out. "What does she say?" you ask.
+    "She says *SHAME*," says Biljana. She listens. "She says it to all of us."
+* "You've HEARD it? All of it? And you let me go on TALKING?" Splash her. Scream it, into four thousand ears. [leverage+13, thrill+13, yelledatshore] -> g2_dark
+    "YOU COULD HAVE SAID SOMETHING!" It comes back like a thunderclap. On the steps they're ducking.
+    "I did want to," says Biljana, with water running down her face, "at the *voucher*."
+    "I've told you all that I wear a RUBBER RING! I've sung! I've PRAYED!" You're naked and beside yourself, you're hitting the water with your flat hands, and each slap comes back from the mountains. "I've been crying since eight o'clock and nobody..."
+    You break off. You've got a hiccup. The mountains have got it, too. It's quite quiet, and then there's one person laughing, over there, an old man; and then it's four thousand, it rolls to you across the lake, warm and dreadful, and you sink up to your eyes in the water and blow bubbles, scarlet, and one can hear those *as well*.
+* Refuse to say another word. Lips shut. Look at her. She doesn't need a loudspeaker. [reputation+10, exposure+9] -> g2_dark
+    There's only your breathing now, out of forty loudspeakers. In, out. It's very fast. It sounds like an animal in a box.
+    You look at her. You've got no hands free for covering anything, and you wouldn't know what. She looks at you: the wax on your shoulder, the gooseflesh, the blue mouth. She takes her time.
+    There's a drop running down from her chin. You could say so much. You shake your head. *I can't put it right,* it's supposed to mean. *I know that I can't.*
+    She's a woman who's used to getting by without words. She nods. Four thousand people have heard nothing but a sort of sob, and nobody knows whose it was.
+
+:: g2_dark
+!show rower calm, slavko cold
+!sound thunder
+{offeredcandle ? You've got it on your head again. Biljana's put it back on herself. She pressed rather hard. | {saidintowick ? *This is {name}.* The mountains keep it for quite some time. | {yelledatshore ? You've still got the hiccups. They're counting them on the shore. | You haven't said anything for five minutes. They've turned up the loudspeakers so as not to miss it.}}}
+Then somebody does what somebody always does at such moments. "*Boo*," it says from the shore. It's one voice. It's a second one. It spreads along the steps like oil.
+"Out with the light!" somebody's shouting. "She's no candle of ours!"
+You see it happen. The first lantern goes out. Then there are ten, a hundred, a whole row. It's as if someone were pulling a cloth over the town. There are four thousand lights on the horizon, they're the only thing that you can swim towards, and they're going out, one after the other, because of you.
+!heart
+"Turn round," Mayor Slavko calls through his megaphone. "It's over! We're bringing in the boats!" The searchlight swings away. There's the launch, there's its stern lamp, it's getting smaller. It's leaving you here.
+It's dark. It's so dark that you can't see your own arms. You've got one candle, it lights up half a metre of black water and your bare shoulders.
+~ unknown
+< They're ashamed of you. That's understandable. You can climb into her boat now. Nobody'd blame you, there's nobody looking any more
+~ unknown
+< This isn't a threat. I've got nothing left to threaten you with. They know it all. I'd only like to know what you do when it doesn't pay any more
+? There's no shore. There's Biljana's breath, somewhere to your left. "I can't tell you the direction," she says. "I've promised that. It's the rule."
+* Swim. Into the black. Naked, without a direction, with nobody watching. Just because it's not finished. [thrill+16, reputation+11, swumblind] -> g3_dry
+    You let go of the buoy. It's the most frightening thing that you've ever done, and nobody's filming it.
+    *In. Out. Breathe.* You do it as the oar's shown you. The water's running along your bare sides like a hand. There's nothing before you and nothing behind you, you don't know if you're swimming to the town or in a circle; and at some point, at about the hundredth stroke, you notice that you're not ashamed. There isn't anybody there for whom you'd do it.
+    It's just you, and a lake. You're quite small, and it doesn't mind.
+    "You're pulling to the left," says Biljana out of the dark, after a very long time. "That's not a direction. That's style."
+* Blow out the candle. "Now tell me what you wanted to say to me in the lobby." [leverage+9, reputation+12, blewitout] -> g3_dry
+    It hisses. And then there's nothing at all, no light, no microphone, no watch, it's gone under.
+    You hear her catch her breath. That flame's been burning for a hundred years, from one summer to the next.
+    "I wanted to ask you for eight hundred euros," says Biljana. "For a new wetsuit. I'd written it all down. I'd *practised*."
+    You're hanging there in black water, invisible, stark naked, and nobody in the world can hear you. "I'd have given it to you," you say. "That's what's so awful. I'd have given you eight thousand, if you'd been wearing something nicer."
+    There's a silence. Then there's a scratching, and a match. She's got a whole box of them, wrapped in oilskin. She's always got them with her. She's thought of that every year.
+* "Then I'll sing. If they can still hear me, they'll have to SWITCH ME OFF." [thrill+13, exposure+8, sangdark] -> g3_dry
+    You haven't got much of a voice left. You use up all of it.
+    "*Faithless heart,*" you croak into the wick, "*the water's wide,*" and it comes back from the mountains, cracked and off key. You swim while you're doing it. Two strokes, a line, a mouthful of lake. You cough into forty loudspeakers. You sing the verse about the man who isn't worth it, and you sing it about *yourself*.
+    Somebody shouts, "Turn that off!" Nobody does.
+    And a long way off there's a second voice, it's an old one. It sings the next line. You've forgotten it. It gives it to you, like someone holding out a hand from a quay. You swim *there*. It's not a light. But it's a direction.
+* Refuse to be left there like a dog. "BILJANA! Get IN here! Swim with me! Nobody's watching!" [thrill+12, leverage+8] -> g3_dry
+    "I'm the *safety boat*," says Biljana.
+    "You've trained for ten YEARS!"
+    It's quiet. Then there's an oilskin landing on wood. A boot, the other one. There's no splash, there's only a sort of a whisper, and all at once there's somebody next to you in the dark, warm and big, and the water closes round the two of you as if it had been waiting for her.
+    "Fourteen degrees," says Biljana Ristova. She's laughing. You've never heard anybody laugh like that. You swim, side by side, one's naked and can't do it, one's in her underthings and can't do anything else; and every few strokes a shoulder pushes you back to where the shore must be.
+
+== 4 | Six hundred metres | somebody eats sunflower seeds | ljubica calm, rower calm
+
+:: g3_dry
+!show ljubica calm
+{swumblind ? You don't know how long it's been. Your arms are doing it on their own. | {blewitout ? Biljana's lit it again. "I'm going to have to confess that," she says. | {sangdark ? You've got no voice left at all. You're only moving your lips. | "Seven hundred," says Biljana beside you. "Six-fifty. Don't *thank* me. Breathe."}}}
+There's a husk on your lip. It's a sunflower seed. There's another one. They're coming in a line, like in a fairy tale.
+!clue seeds
+Then your knee hits wood.
+It's a tiny boat, without a light, anchored in the middle of nowhere. There's an old woman sitting in it, in a headscarf, no bigger than a sack of flour. She's got a bag of seeds in her lap, a pair of headphones on, and a mobile telephone with very big buttons.
+*Crack,* go her teeth. She spits the husk over the side.
+"You're late," says Ljubica Stoyanova.
+!heart
+You're trembling. Your bare shoulders are shaking against her boat. You know that face. You've got it over your bed. It's fifty years older. It's the woman of 1974, the legend, the one who swam it in a storm with the flame alight, they've named the harbour after her. You're hanging at her gunwale, naked, blue, half dead. You look at the telephone. On the display there's *...when it doesn't pay any more.*
+"*You?*" you say. There isn't more than a croak. "You're the *Candle*?"
+"My grand-nephew set it up," says Ljubica. "I do it with one finger."
+Biljana's stopped moving. "Aunt Ljubica?" she says. "You taught me to swim."
+"I taught you to swim," says Ljubica, "because I couldn't." *Crack.* "There was a storm. I got a hundred metres. There was a fisherman, he had a tarpaulin. I sat under it till five in the morning, and then he put me back in, up to the waist." She looks at the two of you, from one to the other, with very black eyes. "Dry hair. Fifty years. Nobody's ever *noticed*. They kissed my feet. I've waited for it every single year that somebody comes and says, Ljubica, your hair."
+!clue year
+She turns off the telephone. She hasn't got any threat left, {name}, or any secret, or anybody to blackmail. She looks tiny, and she's blushing.
+"So I thought: this one's bought it," says Ljubica. "She's got no shame. I'll take everything off her, and let's see if there's something under it that can *swim*. Then I'd know if I could have done it."
+? She's looking at you as one looks at an exam result. You haven't got anything on. She's never had so much on in her life.
+* "And? What's under it?" Straighten up as far as you can. Let her look. All of it. [thrill+13, exposure+12, askedresult] -> g4_lanterns
+    You hold on to the boat with one hand and push yourself up out of the water, to the hips, into the light of your own candle. You're shaking. You've got scratches, wax, a graze from the buoy, eel on you or brandy or rope marks. It's all there.
+    The old woman looks. She doesn't hurry. She puts out a dry brown finger and pokes you in the bare shoulder, as one tests a melon.
+    "Not much," says Ljubica. "It's *stubborn*, though." Her chin has begun to tremble. "I'd had shoulders like that," she says. "I could have done it. Couldn't I? If I'd only got out from under that tarpaulin."
+* "Take off your headscarf. There's a microphone in here. TELL them." Hold the candle out to her. [leverage+14, reputation+9, madeljubicatell] -> g4_lanterns
+    She recoils. She's not afraid of anything, she's outlived three presidents, and she looks at a candle as though it were a gun.
+    "They've named the *harbour* after me," says Ljubica.
+    "I know. I own it."
+    You're holding it out to her with a trembling bare arm. The wax's running over your fingers. It takes a long time, and you nearly let go. Then she unties her scarf. Her hair's white, it's a thin little plait. She leans over the side and puts her head into the lake, all of it, right down to the collar. She comes up again. She's streaming. "This is Ljubica," she says into the flame, "and my hair's *wet* now. I've got to tell you something."
+* "You had me lie among EELS for that? You could have ASKED me!" Rock her boat. [thrill+13, leverage+9, rockedljubica] -> g4_lanterns
+    "What would you have said?" asks Ljubica, holding on to her seeds.
+    "I'd have had you thrown OUT!"
+    "*Well*, then," says Ljubica.
+    You rock harder. You're beside yourself, you're naked and three hundred metres deep and somebody's grand-aunt is explaining to you why. There's a shriek, there are sunflower seeds everywhere; and then there's a very small splash.
+    You and Biljana get hold of her at the same time. She weighs nothing. She's hanging between the two of you, with her skirt floating up around her like a jellyfish, spluttering, and all at once she isn't. She's looking down at her feet. They're kicking. "*Look* at that," says the legend of 1974, amazed. "Look, it holds one."
+* Refuse to be her exam. "I don't know if I can, either. Move your boat, please." [reputation+13] -> g4_lanterns
+    It's quite silent. *Crack.*
+    "It's in her way," says Ljubica to Biljana. Something's going on in all those wrinkles.
+    She pulls up the anchor herself, hand over hand, it takes for ever. You hang there and wait, with your bare back to the wind. When you push off, she's standing in her boat, a little old woman, and she's taken off her headscarf.
+    She doesn't say anything clever. She holds it up, like a flag. "To the *right* of the church!" cries Ljubica Stoyanova, in spite of all the rules. "There's a current! I've had fifty years to look at it!"
+
+:: g4_lanterns
+!show rower soft
+!sound crowd
+Six hundred metres. There's nothing there. There's a black town, on a black hill.
+{askedresult ? *It's stubborn, though.* You say it to yourself in time with the strokes. | {madeljubicatell ? She's been talking for a quarter of an hour, behind you, in her boat, into nothing. They must have heard it all. | {rockedljubica ? Ljubica's sitting in the safety boat, wrapped in an oilskin, and shouts at you what your legs are doing wrong. | To the right of the church, she'd said. You can't even *see* a church.}}}
+Your bare shoulders are burning with cold, your knees won't bend any more. You've got no strength left. That isn't a manner of speaking. Your arm goes forward and doesn't pull, it just lies there. The candle's burnt down to a stump, it's licking at the wire. You swallow. You swallow again.
+"Somebody," you say. It isn't meant for anyone. "Is there somebody there?"
+The wire's still alive. It says it, out of forty loudspeakers, quite small. *Is there somebody there?*
+!heart
+Nothing.
+Then there's a light.
+It's on the far right, at the bottom of the steps. It's just one. Somebody's holding it up very high, with both arms. Then there's one next to it. They're being lit from one another, you can see how somebody bends down to somebody else. It goes along the quay and up the steps, row by row. Nobody's singing. Nobody shouts. There are four thousand people, and they aren't making a sound; they're only holding up their lanterns, as high as they can, so that you can see where you've got to go.
+Everybody's looking at you. You're hanging there naked, trembling, ashamed, in the light of four thousand strangers, and can't swim any more, because you're crying so much.
+? It isn't forgiveness. You can feel that. It's only what one does when there's somebody out there in the dark.
+* Swim there. Every metre. Until you've got ground, and then get up, just as you are. [thrill+15, exposure+13] -> z_landfall
+    *In. Out. Breathe.* Six hundred. Five hundred and ninety-nine.
+* "SLAVKO! Everybody who's lied tonight goes into the WATER! All of you! I'm not doing this ALONE!" [leverage+16, thrill+11] -> z_recount
+    The launch stops. One hears him swallow, too. He's got a microphone on, he's always got one on.
+* You won't get there. Not alone. Look round at who's next to you. [reputation+8] -> g5_who
+    There are two boats now. They've been there the whole time.
+* Refuse to swim there. It's their light. You haven't earned it. Stop. [exposure+7, thrill+6] -> g6_stop
+    You stop moving your arms. It's quite easy.
+
+:: g5_who
+!show goran worried, rower calm
+!sound engine
+On the right it smells of onions. On the left somebody's stopped rowing.
+"You're not allowed to get *in*," says Goran. He's hoarse. He's got the lantern down off the mast, he's holding it over you. "But nobody's said that somebody mustn't get out."
+"Three hundred," says Biljana. "You could do three hundred. I've seen worse. Not *much*."
+!heart
+You're hanging in the middle, trembling, with bare shoulders, done for, with your last bit of candle, and there's a hand on either side.
+? They both look at you. They've got such different faces.
+* The hand on the right. The one that smells. [thrill+13, exposure+7] -> z_eelsoup
+    It pulls. And then it doesn't pull you up. *He* comes down.
+* The hand on the left. "Come in here. Let's do the last bit together. And you'll go FIRST." [reputation+15] -> z_safetyboat
+    She's got her oilskin off already.
+* Refuse both hands. Hold on to the two boats, one arm each, and let yourself hang there. "Just one minute." [reputation+7, exposure+7] -> z_safetyboat
+    Nobody says anything. After one minute Biljana says: "*Now*."
+
+:: g6_stop
+!show slavko smile
+!sound engine
+The launch has come up without a light. "Psst," says somebody. It's Slavko. He's got the dry gown over his arm. "They've forgiven you! Did you see that? It's a miracle! It's *gold*!" He's quite beside himself. "Two hundred metres in the cabin, and then you'll step out, dry, with a new candle. I've spoken to the TV people. They'll say the sound was faulty. Nobody's got any proof. By tomorrow it'll have been a legend!"
+You're floating, bare, ashamed, with trembling knees. On your left there's the town, holding its breath. Everybody's watching. On your right there's nothing, there's a black line of hills that belong to another country, with one single light on it.
+And below you, quite far down, there's something ringing.
+!heart
+? Your legs are hanging straight down. You've got four directions.
+* Up the ladder. Into the dry gown. It's what you'd wanted, after all. [exposure+6, leverage+6] -> z_statue
+    It's so *warm*, that linen.
+* Away. To the one light on the other side. Nobody there knows who you are. [thrill+10, leverage+8] -> z_albania
+    You turn your back on four thousand people. It's a very bare back.
+* Refuse all of it. Lie down on your back, let your arms go, and don't do anything any more. [thrill+9, reputation+9] -> z_floating
+    You're waiting to go under.
+* Take a deep breath, and look at what's ringing. [thrill+13] -> z_bells
+    The candle goes out with a little *tsk*.
