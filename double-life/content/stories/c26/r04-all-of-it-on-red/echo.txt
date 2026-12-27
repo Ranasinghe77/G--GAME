@@ -1,0 +1,59 @@
+:: hook
+There's a quizmaster in your fridge. He's sitting between the milk and the mustard, in a small red dinner jacket.
+"For one thousand," he says. "What were you looking for in here?"
+You've got no idea. You're standing there barefoot in the light, in nothing but a T-shirt. You'd only opened it.
+"The clock's running!" He's got a very small horn. Behind you your whole kitchen begins to hum tension music, the kettle's doing the bass.
+"Cheese?" you say.
+"WRONG!" cries the quizmaster. "The T-SHIRT!"
+? The eggs are holding up paddles. They're all red. The light's awfully bright.
+* Give it to him. He can use it as a blanket. [exposure+8, thrill+4]
+    "And for TWO thousand," he says out of the collar, "what's that behind the *pickles*?"
+* "What were YOU looking for in there?" [leverage+8]
+    He lowers the horn. "It's so nice and cool," he says. "And the light goes off. I think."
+* Refuse. Close the door. [reputation+7]
+    It goes dark in there. "CORRECT!" you hear, quite *muffled*.
+
+:: echo_birute {if end=birute or end=walk or end=control or end=shoe}
+~ birute
+< Is this on? I'm at the sea. It's still here
+* > What are you doing? [reputation+7]
+    < Sitting
+    < A young man asked if I'd like an ice cream. I said I'd have to ask. Then I noticed that there wasn't anybody there
+* > I made the dumplings again [thrill+6]
+    < Did they bounce?
+* > What should I be asking you? [leverage+7]
+    < Whether I'm coming back
+    < Thursday. Not before
+
+:: echo_vilte {if end=van or end=credits or end=control or end=jumps}
+~ vilte
+< Legal question. If somebody confesses something in a dream, and I was there, am I a witness?
+* > What did they confess? [leverage+7]
+    < That they'd never read page nine
+    < It was me. I've just looked. There IS no page nine
+* > Were you wearing the sequins? [thrill+7]
+    < To court. The judge cried
+* > You're the best one I've got [reputation+7]
+    < I'm the ONLY one you've got. That'll be six euros forty
+
+:: echo_matas {if end=shoe or end=below or end=credits or end=van}
+~ matas
+< I'm standing on a bridge. Somebody's just dropped a glove. She said "damn". That's a D. I'm staying where I am
+* > Good [reputation+7]
+    < I shouted. Four people came. One of them had a net with him, just like that
+* > What am I, today? [thrill+7]
+    < Ring up and say something
+    < Hm. F sharp. Did you sleep badly?
+* > Have you got your armbands on? [leverage+6]
+    < They suit me. The duck says so as well
+
+:: echo_kajus {if end=credits or end=walk or end=below or end=jumps}
+~ kajus
+< Tower four. 21 degrees, light wind. One swimmer. He's waving. I'm looking to see if he's waving or WAVING
+* > And? [thrill+7]
+    < He's got a sandwich in his hand. He's only happy
+* > May I ask you something? [leverage+6]
+    < You've got twenty seconds
+    < That was a joke. It was my first one. Take your time
+* > How's the hand? [reputation+8]
+    < It hurts when the weather changes. Then I know what I've got it for
