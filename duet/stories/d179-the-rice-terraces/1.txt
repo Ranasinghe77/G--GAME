@@ -1,0 +1,38 @@
+== 1 | Moonrise | terraces-top-house
+
+:: the_top_house
+The top house is wooden, on stilts, at the very top of the mountain, and from its porch you can see the whole of it. The terraces. Hundreds. Steps. Carved into the mountain. Going down. And down. Each one flooded. Each one a mirror. Silver. Black. And on the opposite slope, across the valley, people. Thousands. The whole valley. Sitting on the grass. With lanterns. Waiting.
+And three streams. Coming out of the rock beside the house. Running down the terraces. Spilling from one to the next. Glittering.
+And you're in a swimsuit. Green. Like young rice. Long sleeves. High neck. Close. And bare feet. And a seedling behind your ear.
+And Sari, twenty-nine, in a woven skirt and a blouse with a lantern in one hand, tucks the seedling.
+sari: Planting queen. Down to the great terrace. At the bottom. And plant the first one. When the moon's full up.
+sari: Three streams. The little one. The middle one. Or the long one. They spill into each other. You'll see.
+sari: The women are on every wall. Shawls. Lanterns. Four years. I've never once gone down in the water.
+And over the far ridge, the moon. Huge. Gold. Rising. And the valley on the far slope sighs.
+? You're on the porch of the wooden stilt house at the very top of the mountain in a young-rice-green long-sleeved swimsuit with a seedling behind your ear, hundreds of flooded terraces go down the mountain below you like mirrors, the whole valley waits with lanterns on the opposite slope, and the huge gold full moon has started to rise.
+* Stand at the edge of the porch so the far slope sees the planting queen. [on_porch]
+    You stand at the edge of the porch. So the far slope sees the planting queen. In green. In the moonrise. And the valley sees. And a sound comes across. A long cheer. And lanterns waving.
+* Walk down the porch steps straight into the first flooded terrace. [into_first]
+    You walk down the porch steps. Straight into the first flooded terrace. In green. And the water is warm. From the day. And the mud is soft. And the moon is in the water round your ankles.
+* Ask Sari to come down the first step with you. [asked_sari]
+    You ask Sari to come down the first step with you. And she looks at the water. And at you. And takes off her sandals. And steps in. Just one step. And laughs.
+-> the_three_streams
+
+:: the_three_streams
+{if on_porch}
+The cheer from the far slope is still coming across the valley when you leave the porch and walk round to the back of the house where the streams begin.
+{elif into_first}
+You wade out of the first terrace with mud between your toes and the moon round your ankles, to the rock where the streams begin.
+{elif asked_sari}
+Sari steps back out of the water onto the porch with her skirt dripping and says that was enough for one year, and waves you on to the streams.
+{/if}
+The three streams. Coming out of the rock. Side by side. And going down. In different ways.
+The little stream. On the left. Short. Steep. Down a bamboo chute. Fast. Then out. Off the side of the terraces. Into the forest.
+The middle stream. Down the stepping stones. Across the terraces. To a high pool. And then a sluice.
+And the long stream. On the right. The longest. Down every terrace. One by one. All the way. To the great terrace at the bottom.
+And Imelda, fifty-four, strong, in a wide hat and a planter's sarong, standing on the wall with a lantern.
+imelda: The little one spills into the middle. The middle one into the long. Everything ends up at the bottom. If you want it to.
+? Beside the rock where the three streams come out, the head planter on the wall with her lantern says the little stream goes fast down a bamboo chute off into the forest, the middle one goes by stepping stones to a high pool and a sluice, and the long one goes down every terrace to the great terrace at the bottom, and each one spills into the next.
+* Take the little stream down the bamboo chute. [little_stream] -> the_bamboo_chute
+* Take the middle stream by the stepping stones. [middle_stream] -> the_stepping_stones
+* Take the long stream down every terrace. [long_stream] -> the_first_terraces

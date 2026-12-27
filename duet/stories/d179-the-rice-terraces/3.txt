@@ -1,0 +1,43 @@
+== 3 | The Middle Stream | terraces-stepping-stones
+
+:: the_stepping_stones
+The stepping stones. Flat. Black. Wet. Going across the terraces. From wall to wall. Over the flooded paddies. With the middle stream running between them. And the moon on the water all round. And you step. In green. Barefoot. From stone to stone. Balancing. Arms out.
+And the women on the walls hold up their lanterns. To light the stones for you. And the far slope sees a green figure stepping across the silver water. And goes quiet. And watches.
+And halfway across, a stone is missing. A gap. Water. Knee deep. Or a long jump.
+? You're stepping barefoot in green from flat wet black stone to stone across the moonlit flooded terraces with the middle stream running between them and the women on the walls holding up their lanterns to light your way, and halfway across a stone is missing, leaving a knee-deep gap or a long jump.
+* Make the long jump to the next stone. [long_jump]
+    You make the long jump. To the next stone. In green. Arms out. And land. And wobble. And don't fall. And the women on the walls scream. And the far slope cheers.
+* Wade through the knee-deep gap in the warm water. [waded_gap]
+    You wade through the knee-deep gap. In the warm water. In green. With the moon round your knees. And the mud soft. And climb back onto the next stone. And go on.
+* Stop on the last stone before the gap and stand still in the moonlight for the far slope. [stood_stone]
+    You stop on the last stone before the gap. And stand still. In the moonlight. In green. For the far slope. And the whole valley sees. And the lanterns on the far slope wave. Thousands.
+-> the_high_pool
+
+:: the_high_pool
+{if into_middle}
+You wade along the little cut channel from the bottom of the chute, through the reeds, and come out into the middle stream just above the high pool.
+{elif long_jump}
+The women on the walls are still talking about your jump when you step off the last stone onto the edge of the high pool.
+{/if}
+The high pool. Halfway down the mountain. Round. Stone. Old. Deep. Where the middle stream pools before the sluice. Clear. Warm. With lilies. White. Open. In the moon. And a little stone seat. Under the water. Round the edge.
+And from here, the whole planting below. The terraces. The long stream. The great terrace at the bottom. And the women. With their lanterns. Going down. And the far slope.
+And at the far side of the pool, a sluice. Stone. With a wooden gate. And the water going through it. Into the long stream. Fast.
+? You've reached the old round stone high pool halfway down the mountain where the middle stream gathers clear and warm among white moonlit lilies with a stone seat under the water round its edge, you can see the whole planting going on below, and at the far side a stone sluice with a wooden gate pours the water fast into the long stream.
+* Sit on the underwater seat among the lilies. [sat_lilies]
+    You sit on the underwater seat. Among the lilies. In green. Up to your shoulders. In the warm water. And the lilies float round you. White. And the moon is in the pool with you.
+* Swim across the pool through the lilies to the sluice. [swam_lilies]
+    You swim across the pool. Through the lilies. In green. And they part. And close. Behind you. And you reach the sluice. And hold the wooden gate. And the water pulls.
+* Stand on the rim of the pool so the far slope sees you among the lilies. [rim_lilies]
+    You stand on the rim of the pool. So the far slope sees you. Among the lilies. In green. And the valley sees. And cheers. And the lilies rock on the water.
+-> the_sluice
+
+:: the_sluice
+The sluice. Stone. Old. With the wooden gate. Half open. And the water roaring through it. White. Down a stone slope. Into the long stream. On the terraces below. Far down.
+And an old man. On the stone beside the gate. Eighty-six. Thin. In a faded shirt. With a big wooden key. On a cord. Round his neck. Bayani.
+bayani: Sixty-five years. I open these. In the right order. Every planting. Nobody else knows it.
+bayani: Go through, if you like. Down the slope. Into the long stream. It takes you to the bottom. Or stay. In the pool. And watch. Or sit with me.
+And the water roars through the gate. And below, the long stream. And the great terrace. And the moon. Nearly full up.
+? At the old stone sluice where water roars white through a half-open wooden gate down a stone slope into the long stream far below, the eighty-six-year-old water-keeper with a big wooden key round his neck says only he knows the order of the gates and you can go through down the slope, stay in the pool and watch, or sit with him.
+* Go through the sluice gate and slide down the stone slope into the long stream. [through_sluice] -> the_last_terraces
+* Stay in the high pool and watch the planting from above. [stayed_pool] -> pool_end
+* Sit with Bayani by the gate and ask him the order of the gates. [asked_order] -> gates_end
