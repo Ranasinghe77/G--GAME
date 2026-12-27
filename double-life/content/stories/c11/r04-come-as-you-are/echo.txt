@@ -1,0 +1,62 @@
+:: hook
+There's a letter for you downstairs. It's got your name on it. It's your handwriting.
+You haven't written yourself a letter.
+You turn it over. On the back it says *sender*, and there's your name again, only a bit better. The loops are rounder. You feel yourself standing up straighter.
+You open it at the kitchen table. There's an invitation in it, with a gold edge. *You're cordially invited to yourself. Dress: as usual. Please bring proof.*
+You go to the hall. You look at the mirror. She's already got her coat on.
+? She's holding the door open for you.
+* "After you." [reputation+7]
+    She hesitates. She'd been going to say *that*.
+* Go in your socks. As you are. [thrill+9]
+    She looks at your socks. She looks at her own shoes. She sits down on the hall chair and begins to undo the laces, with a sigh like a tyre.
+* Ask her for proof. [leverage+8]
+    She opens her mouth. She thinks about it for a long time. "I once cried at an advertisement for *butter*," she says at last.
+
+:: echo_blaz {if end=lift or end=bare or end=runner or end=thirteen}
+~ blaz
+< Good evening, miss. It's ten past three. The lift came down by itself just now. There was nobody in it
+* > What did you do? [thrill+7]
+    < I said good evening
+    < It waited for a bit
+* > What have I left lying about today? [reputation+8]
+    < A yawn, by the rubber plant
+    < I couldn't get the label to stick
+* > How's Third Floor? [exposure+5]
+    < It's learnt the second part of your song
+    < I didn't know there WAS a second part
+
+:: echo_zala {if end=places or end=twelve or end=prize or end=nobody}
+~ zala
+< I snorted in church
+* > Whose church? [thrill+7]
+    < Mine. I was getting married. He laughed so hard that they had to stop
+* > Are you holding your stomach in right now? [reputation+8]
+    < NO
+    < ...
+    < Not any more
+* > Did you find the notebook again? [leverage+7]
+    < Yes. I've crossed something out. "She's lonely". I wasn't sure whether that still holds. Does it?
+
+:: echo_vida {if end=twelve or end=bare or end=prize or end=places}
+~ vida
+< Tuesday, six o'clock. You're coming late
+* > It's only Monday, Vida [thrill+6]
+    < I know you. I'm saying it early
+* > Was I good last time? [reputation+8]
+    < No
+    < You fell over. It was a very honest fall
+* > My elbow's up [leverage+7]
+    < I'm writing to you. I can't see you
+    < Higher
+
+:: echo_rules {if end=runner or end=lift or end=nobody or end=thirteen}
+~ unknown
+< Good evening. We've met. I was just thinking about your left eyebrow
+* > Matej, it's midnight [leverage+8]
+    < It's nearly midnight
+* > What does YOURS do when nobody's looking? [thrill+8]
+    < I don't understand the question
+    < I've been standing in front of the mirror for an hour now. It just hangs there
+* > I've got jam on my chin, and I'm leaving it there [reputation+8]
+    < On which side?
+    < No. Don't tell me. Please don't tell me

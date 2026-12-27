@@ -1,0 +1,195 @@
+== 3 | Round six: the skin | eleven o'clock, a dais, candles, a magnifying glass | matej smile, zala worried, vida worried
+
+:: g1_skin
+!show matej smile
+!sound applause
+There's a dais in the ballroom now, a long one, with a white cloth on it. They put you all on it in a row, from one to twelve.
+"Round six!" cries the footman. "*The skin!*"
+{if way=hat}
+{didthree or satporter ? Blaž is standing next to you with his hat in front of his long johns. He's humming, so that you know which end of the row you belong to. | Blaž is standing at the end of the row, with his hat in front of him, and looks at his feet.}
+{/if}
+{if way=one}
+{dideachother or undidmorning ? Zala's got her parting in the wrong place. She hasn't corrected it. | Zala's standing on your right. She doesn't look at you. Her little finger's touching yours.}
+{/if}
+{if way=judge}
+{swornvida or loweredpoint ? Vida's sitting at the jury table. She's got one bare hand and one gloved one. | Vida's sitting at the jury table, very straight. She keeps on looking at your elbow.}
+{/if}
+~ unknown
+< No hooks this time, no bows. All twelve. As God made you. The gentlemen of the jury have got candles and a magnifying glass.
+~ unknown
+< The real {name}'s got a mole, two centimetres under her left shoulder blade. Whoever's got a false one is out
+You know what that means. There are eleven who've drawn theirs on. In a minute it'll be over, all of it, he'll put his thumb on yours and rub, and it'll *stay*. You could sing with relief.
+Eleven gowns fall. The twelfth is yours.
+!heart
+You're standing bare in a row of bare women. Two hundred people come closer with their glasses. You feel the candle before you feel the thumb: a small warmth, travelling, along eleven backs. Everybody's blushing. One can see it from behind, says somebody, how pretty, like a sunrise in *instalments*.
+"False," says the gentleman with the monocle. He's got a black thumb. That was number one. "False." That was two. "False. Number four."
+You don't understand it at first.
+You turn your head. You look at the mirror over the fireplace. There's a smudge under your left shoulder blade.
+And then you remember it. It was in the second week. You were lying on your stomach, and he'd run his finger down your back and stopped. *What a pity,* he'd said. *There ought to be one just there.* You'd laughed. In the morning you'd taken your eyebrow pencil. Just as a joke. You've done it every morning since.
+!clue mole
+"He said that to me, too," says a voice. It's number seven.
+"In the second *week*," says number three.
+It's getting very quiet on the dais. Twelve people look at each other, stark naked, with twelve smudges. "The laugh," says number nine slowly. "I used to laugh downwards." "The hand on the sleeve." "I never said a word about Paris until he..." "I've never even *been* in Paris!"
+They haven't learnt you by heart. That's the thing. They'd already been like that before you came.
+He's made ten of them. You're number eleven.
+? Matej's leaning against the fireplace, looking along the row of bare backs like a man in front of a picture that he's *nearly* got right.
+* Step forward. Turn your back to the hall. "RUB it. All of you. Off with it! I'd like to see what's THERE." [exposure+15, thrill+13, rubbedoff] -> g2_cards
+    You hold your hair up out of the way. The gentleman with the monocle's too shy. It's number seven who does it, with champagne and a corner of the tablecloth.
+    It's cold, it runs down your bare spine. You're scarlet to your shoulder blades, two hundred people are looking at one spot on you. "It's off," says number seven.
+    "And? What's there?"
+    It's quiet. She bends closer. "Nothing," says number seven. "A bit of *skin*." And then, very quickly, as if she were ashamed of it: "It's quite pretty."
+    There's a rustling. They're turning round, all of them. It goes on down the row, everyone's rubbing the next one's back. It looks like a carwash. You hear somebody giggle. It goes *down* at the end.
+* Go to Matej. Naked. Hold out the pencil to him. "Go on, then. Draw. What else is there still missing?" [leverage+14, reputation+10, gavepencil] -> g2_cards
+    He takes it. That's what you'll never forget. He really takes it.
+    You're standing in front of him in your bare skin, trembling, and he looks at you, with narrowed eyes, so attentively, so tenderly. He lifts the pencil. "If the collarbone were just a..." says Matej. "And here, a tiny shadow. You see? And you'd be..." There's a small cold point at your throat. It's touching you.
+    Two hundred people are looking on. Someone's put down a glass.
+    You don't move. You let him go on. He draws. He's got no idea how quiet it's become. He draws a line on your bare shoulder, and another one, his tongue's between his teeth, and you see over his head how the bishop crosses himself. "*Nearly*," says Matej happily.
+* Laugh. The one from before. From before HIM. See if it's still there. [thrill+12, reputation+13, laughedown] -> g2_cards
+    You've got to look for it. You open your mouth. You're standing there with nothing on, and everybody's waiting.
+    It's dusty. It starts somewhere in your stomach. It gets stuck, you've got to cough. And then it comes, and it's *awful*: it's low, it's got a bark in it, and then a kind of a hiccup. You clap your hands over your mouth. You turn red like a stop light.
+    "Was that a dog?" asks the bishop.
+    Somebody on your left answers. It's a squeal. It's from number two. Number eight's got one like a door. They're trying them out, all along the dais, bare, shaking, with their arms round their own ribs, ten laughs that nobody's heard for years, and yours. Blaž Oman's got one like a cello. He's just joined in so that nobody has to laugh *alone*.
+* Refuse to be the eleventh. "Who was the FIRST? Hands up! Where did he GET her from?" [leverage+12, reputation+12] -> g2_cards
+    They look at each other. Number eleven points to number ten. Ten points to nine. It runs along the row, naked arm after naked arm, like something falling over.
+    It stops at a small woman with grey at her temples. She's number two. She's standing there with her hands folded over her bare stomach. "It was me," says number two. "Fourteen years ago. But I'd..." She clears her throat. "He had a photograph in his wallet. I was to be like that. I'd thought it was his mother."
+    "And who was it?" you ask. You've got gooseflesh from top to toe.
+    "It was cut out of a *catalogue*," says number two. "For kitchens."
+
+:: g2_cards
+!show zala worried
+!sound paper
+{rubbedoff ? There are twelve bare backs with a red spot on them. It looks like a rash. | {gavepencil ? You've got lines on you, on your throat, on your shoulders, like a pattern for a dress. | {laughedown ? You've still got the hiccups. | *For kitchens.* You've got to say it to yourself again.}}}
+"How *interesting*," says Matej. He puts down his glass. "But we've still got to choose a winner."
+He's got a box under his arm. It's a small one, with a gold edge.
+You've known that box since eight o'clock. You've only ever seen it from the inside, so to speak. It takes a moment until it fits together: the box, the threats, the price, the full stops, *darling*. Your blackmailer's got such beautiful hands.
+"I didn't want to do that," says Matej Hribar regretfully. "I'd so hoped that you'd... But you've talked. That was against the rules." He opens it. "Ladies! You've been wondering for a year who sent you flowers."
+!clue flowers
+!heart
+It's so quiet that you can hear the candles. Eleven naked women and a night porter are standing on a white cloth, and one of them isn't breathing any more.
+"*With thanks for keeping him warm,*" reads Matej. He's got a lovely voice. "Tulips. To Zala Rozman. *With thanks for keeping him warm.* Lilies. To Nika..." He's reading it out. He goes on reading it out. He reads it ten times. So much for silence. So much for all that you've paid for it tonight, in skin.
+And with each one there's a woman beside you who turns her head.
+You've got nothing on. You've got nothing that you could look at. You've been stared at by six hundred, by four thousand people tonight, and that was *nothing*, nothing at all, compared with those ten faces.
+"She'd laughed when she wrote them," says Matej. "I'd thought that you ought to know what she's really like." He looks at you with sorrow. "I'd have forgiven you. I only want you to be..."
+? You could say that he's a blackmailer. It'd be true. You could say that he'd found it out and enjoyed it. It'd all be true.
+* "It's true. I wrote them. I was so happy that it was ME. I'd wanted you to know that you'd lost." [reputation+17, exposure+14, ownedcards] -> g3_seal
+    You say it to them, not to him. You've turned round. You're standing before ten women, bare, hands down, with your shoulders shaking.
+    "I'd looked at your photos, one after the other. I thought, I'm prettier than that one. I thought, she's got thick ankles. I'd bought the most expensive ones, so that it'd hurt more." Nobody spares you anything, they look at you, twenty eyes, at your bare face, your bare stomach. "I'm so ashamed. I can't even say it so that it sounds *nice*."
+    It takes such a long time.
+    "I do have thick ankles," says number three.
+    "I know," you whisper. "They're lovely." Someone snorts. It isn't forgiveness. It's only a small crack.
+* Go along the row. Ask each one what the flowers were. What she'd done with them. Listen. [reputation+15, exposure+11, listenedflowers] -> g3_seal
+    You go from one to the next, barefoot on the white cloth. It's the longest dais in the world.
+    "Lilies," says Nika. "I'm allergic. I kept them for nine days. I'd thought that he was coming *back*."
+    "Gerbera." "I threw them out of the window. They hit a cyclist." "Roses. I'd put them on my mother's grave. I'd said to her, look, Mum, somebody's thinking of me." You're standing in front of her with your naked arms hanging down. You're crying so much that you can hardly make her out. You don't wipe it away. You go on to the next one.
+    The last one's Zala. "Tulips," she says. "They'd kept so well. I dried one." She thinks for a moment. "I'd wanted to stick it in your *cake*," says Zala. "On Saturday."
+* "And who told me where he kept that address book? Who'd left it open? Who'd bought the CHAMPAGNE?" [leverage+15, thrill+11, caughtmatej] -> g3_seal
+    It comes to you while you're saying it. You've got your finger stretched out. It's trembling.
+    It had been lying on the kitchen table. Open. He'd gone out to get cigarettes; he doesn't smoke.
+    Matej's smile stays where it is. Something behind it goes away. "I don't know what you..."
+    "Mine was lying on the piano," says number seven. It's gone so quiet. "I'd written a letter. To Nika. I'd told her that she was *old*."
+    "I'd sent a cactus," says number five.
+    You look at each other. You're all of you naked, you're all turning red, one after the other, up and down the whole row, it's not a sunrise any more, it's a *fire*. He's had each of you do it. He's got a box for every one.
+* Refuse to let him read. Take the box, and read the last one yourself. There's one too MANY. [leverage+13, thrill+13] -> g3_seal
+    You've come down off the dais. You just take it from him, you're faster than he'd thought.
+    You're standing in the middle of the ballroom, naked, with a box. You count. There are ten in your handwriting. There's one that isn't. The ink's quite fresh. The envelope says: *for Saturday week.*
+    "*To {name},*" you read aloud. "*With thanks for keeping him warm.*"
+    You read it once more. You feel two hundred people behind you, all that breathing. Your bare back's ice-cold and your face is on fire. "There's no signature," you say. You turn it over. "Who's supposed to sign that, Matej? Who's coming *after* me? Have you got her measurements already?"
+
+== 4 | Round seven: the signature | half past eleven, a notary, a pen | matej cold, blaz worried, zala soft
+
+:: g3_seal
+!show matej cold
+!sound knock
+"That's enough now," says somebody through his nose.
+It's the notary. He's got up. He's got his briefcase in his arms. "I'm sorry," says the notary and sneezes. "I've got a train. I was ordered for a *certification*. Five witnesses, one signature. So who's {name}, please?"
+!clue notary
+Matej's got his voice back at once. "Number one, naturally," he says. "The jury's decided. Zala... {name}, darling, would you?"
+He's holding out a pen to Zala.
+It lies there, four pages, a seal, a red ribbon. You can read it upside down, you've learnt that. *Transfer of all shares. The forests. The four companies. To my future husband.* And at the bottom there's a line. There's nothing on it yet.
+So that's the prize.
+!heart
+{ownedcards ? They know what you are now. You'd understand it if they simply went home. | {listenedflowers ? You've still got their flowers in your ears. | {caughtmatej ? They're all standing so close together, those bare shoulders. | You've got the eleventh card in your hand. It's getting damp.}}}
+Five jurors have been shown eleven women all evening who are more like you than you are. They'd swear to it. They'd swear to it in good faith.
+Zala's got the pen in her hand. She's looking at it. She's standing there naked, with your face and a red smudge on her back, and she's trembling.
+"I'd get out," says Zala quietly. "He's promised me. I'd have my letters back. Everything that I'd written him. I'd only have to be you *once*."
+She lays the pen on the paper. You see the point.
+Then number two coughs, the small one with the grey temples. "Now," says number two.
+And ten bare arms reach out at the same time. There are ten pens. They've had them behind their backs, in their hair; number eight's had hers in her *shoe*.
+"I'm {name}," says number seven. "No, I am," says number three. "I've got five witnesses, too," says Nika. They're crowding round the table, shoving with their hips, blotchy, furious, and each of them's putting her pen to the line.
+!clue porter
+"We'd got wind of it at Christmas," says number two to you. She isn't smiling. "We'd thought: if there's one of her, he's won. If there are twelve, it's *paper*. We didn't do it for you. You sent me carnations."
+"There's also this," says a deep voice. It's Blaž. He's got a thick grey book under his arm, over his long johns. "The porter's book, sir. She signs for her keys every night. Four years." He puts it on the table. "That's what it looks like when she's *tired*."
+The notary's looking from one to the other. He's looking at the clock. "But one of you," he says desperately, "must be it."
+? They're all looking at you. Twelve naked people round a table, and one line.
+* "Give me that pen. I'll sign it. All of us will. One UNDERNEATH the other." [leverage+13, thrill+13, signedall] -> g4_midnight
+    You bend over the table. You've got a bare hip against yours on the left, and one on the right. It's warm in the middle of that crowd.
+    You write your name. It's your tired one, the one from three in the morning, with the end hanging down. Nika writes yours below. Number five does it with a flourish. By the eighth there's no line left, they go on in the margin, on the seal, on the notary's *cuff*.
+    "But that's... that's void," says the notary. "Ten times over."
+    "Twelve," says Blaž Oman. He's the last. He writes very slowly, he's got big hands. He's written *Third Floor*.
+* "I'm nobody. Cross me out. I don't own anything that he could want. Write: the lady's a STRANGER." [reputation+13, exposure+12, saidnobody] -> g4_midnight
+    It gets very quiet round the table.
+    "You'd lose *everything*," says the notary. He's taken out his handkerchief.
+    "I'd lose fourteen suits," you say. You're standing there bare, with your arms at your sides. Your teeth are chattering. "And him."
+    Matej laughs. It's a short one. "She doesn't mean it," he says. "She's upset, she's..." He's looking at you. You see it in his eyes for the first time: he doesn't know what you're going to do next. He's never had that. He steps back a bit, as one does from an animal that's got loose. You feel yourself getting quite warm.
+* Look at Zala. "Do it. If it gets you out. Sign." And mean it. [reputation+16, leverage+8, letzalasign] -> g4_midnight
+    Ten pens stop.
+    "You're *mad*," says number two.
+    You've got gooseflesh all over, you hear yourself breathing. "I've got more than I need," you say. "She's only got that." You're looking at that face, it's so tired round the eyes, one only sees that when one knows where the tape goes. "I took him away from you. Now take something of mine."
+    Zala's got the point of the pen on the paper. There's a small black dot there, it's getting bigger. She looks at you. The blush comes up on her, from below, over her bare chest, over her neck, till she's got it in her eyes.
+    "I can't do your *signature*," says Zala hoarsely. "I've practised for a month. I always put in an R."
+* Refuse to sign, to beg, to prove anything. Take the contract, and make something to WEAR out of it. [thrill+14, leverage+12] -> g4_midnight
+    You've got nothing on, after all, and it's chilly.
+    You tear it down the middle. It's good, stiff paper. The transfer of shares goes round your hips, it's held by the red ribbon. The forests go across your chest. You stick on the seal where the mole was. "There," you say. You turn round once on your bare heels, scarlet, rustling. "How do I *look*?"
+    Nobody says anything. Matej's lips are moving. You know what he's saying.
+    "Say it," you say. "Go on! Aloud!"
+    "It's..." says Matej. He can't help it. He's quite white. "If it were only a tiny bit shorter..." And ten women begin to laugh, ten different ways, till the notary has to hold on to his briefcase.
+
+:: g4_midnight
+!show vida smile, blaz soft
+!sound thunder
+It's striking twelve. They let off the cannon on the bastion, the snow jumps from the sills.
+{signedall ? The contract's got twelve names on it, and an ink blot in the shape of a dragon. | {saidnobody ? The notary's crossed something out. He isn't quite sure what. | {letzalasign ? She's put down the pen. There's a dot on the line, and that's all that's there. | You rustle when you breathe.}}}
+"There's no winner, then," says the footman miserably. He's got a little crown on a cushion.
+Two hundred guests are standing round you in your own four walls of silence. They've all come as somebody. The bishop's come as the mayor, the mayor's come as the bishop. You see it now for the first time: how they're holding their stomachs in.
+Matej's put the box under his arm. He looks very handsome and rather small. He's lost his secret, he's got no proof, no threat and no signature. He's going to go, and by next week there'll be another one, with a pencil.
+!heart
+You're standing there in what you are. There are ten women beside you who don't like you very much, and there's a man in long johns and a hat. The crown's glittering. It belongs to the best {name}.
+? What'll you do with her?
+* Keep her. All twelve of her. "Notary! We'll need a NEW contract. With twelve lines." [leverage+14, reputation+13] -> z_twelve
+    "Oh no," says the notary, and unscrews his pen.
+* "The ball's not over. There's a round eight. It's called: come as MATEJ." [leverage+16, thrill+12] -> z_prize
+    Ten heads come up. Somebody cracks her knuckles.
+* First there's something else. You've got a question, for somebody in this row. [thrill+8] -> g5_row
+    You feel yourself blushing before you know who it's for.
+* Refuse the crown. Put it on the suit of armour. Go out. You need air. [exposure+7] -> g6_gate
+    They make way for you. Someone's holding the door.
+
+:: g5_row
+!show blaz soft, zala soft
+They're the last two on the dais. He's sitting on the edge with his long legs, and is trying to get the porter's book dry. She's standing behind him, with her arms round herself and her own parting.
+!heart
+You're standing in front of them in your bare skin. You've been judged by everybody tonight. These are the only two whose opinion you're afraid of.
+? You've got no laugh ready, no hand on anybody's sleeve. You've just got your voice, it's a bit low.
+* "Blaž. When does your shift start?" [thrill+13, reputation+7] -> z_lift
+    "At one," says Blaž. He puts on his hat. He takes it off again.
+* "Zala. Your letters. Where does he keep them?" [reputation+13, leverage+8] -> z_places
+    "In the *piano*," says Zala. "We'd need a second person. For the lid."
+* Refuse to choose. "I don't want anyone to do me ever again. Is there anything to EAT here?" [thrill+9, exposure+8] -> z_bare
+    "There's potica," says Blaž. "It's meant for after the winner." You look at the crown. You look at the cake.
+
+:: g6_gate
+!show matej calm
+!sound steps
+It's stopped snowing. The town's lying down there with all its lights on. You're standing under the castle gate, barefoot in the snow, bare, and you've never seen it so clearly.
+Matej's leaning against the wall. He's got a coat over his arm, it's yours. "You're upset," he says kindly. "That's my fault. I went too far. We'll forget it. You'll sleep, and in the morning we'll look at what's still to be..." He's holding the coat out. It's lined with silk, it's warm. One would only have to slip in.
+Below the wall the night train's whistling, the one to the sea. And on the path, between the bare trees, there's somebody coming up through the snow, very slowly, with a stick. She's got a white gown on. She's got a number on her arm.
+!heart
+? The bells have stopped. You're so cold, and you're so awake.
+* The coat. "What's still to be done?" [reputation+6, exposure+4] -> z_runner
+    "Oh," says Matej, and he's so happy. "Only *trifles*."
+* The train. You've got eight minutes, no luggage and no name. [thrill+12, leverage+9] -> z_nobody
+    There's a sledge leaning against the wall. It's a very steep hill.
+* Refuse both. Turn round on your bare heel. Back in, into the light. "Who's coming OUT of it with me?" [thrill+13, exposure+12] -> z_bare
+    You push both wings of the door open with your hands.
+* Go to meet her. The one with the stick. [thrill+12] -> z_thirteen
+    You see the number when you're quite close. It's a thirteen.
