@@ -1,0 +1,53 @@
+== 3 | The Middle Stretch | river-bridge
+
+:: the_bridge
+{if shouted_crew}
+The umpire's launch drops back, and then races round the outside of the crews to the bridge, and Imelda puts you ashore at the bridge steps, and the crowd hauls you up onto the bridge by the arms, cheering, so you can see the boats come through.
+{elif called_race}
+Imelda takes the megaphone back at the bridge and puts you ashore, and as you go up the steps, the whole bridge is chanting the last thing you called: Emerald a length!
+{elif leaned_out}
+Imelda puts you ashore at the bridge steps, soaked with spray, and says: Forty years and that's the first time I've seen the race from the front of my own boat.
+{elif held_long}
+You held the flag up for a long, long moment while the bridge held its breath, and then dropped it, and the two eights went off like greyhounds.
+{elif on_post}
+You climbed onto the post at the end of the pontoon and dropped the flag from up there, and the bridge saw you against the sky in emerald and gold, and the boats went.
+{elif dived_after}
+You dropped the flag and dived off the pontoon after the boats, and the bridge screamed, and the umpire's launch fished you out and brought you down the river dripping.
+{/if}
+The stone bridge in the middle of the race. Old. With five arches. And the boats go under it. And everyone wants to be on it. And they are. Thousands. Packed along the parapet. And under the middle arch, the river runs fast.
+And you're on the bridge. In emerald and gold. And they make room for you. At the parapet. Over the middle arch. Right above where the boats will come through.
+And down the river, they're coming. Two eights. Side by side. Emerald and navy. Neck and neck.
+And the crowd on the bridge says: Up! Up on the parapet! So they can see you!
+? You're at the parapet over the middle arch of the packed stone bridge in your emerald and gold rowing suit, the two racing eights are coming neck and neck towards you, and the crowd wants you up on the parapet.
+* Climb up and stand on the parapet with your arms up as the boats come under. [stood_parapet] -> the_bend
+* Lean over the parapet as far as you can and shout down at Hattie as they pass under. [leaned_parapet] -> the_bend
+* Run across the bridge to the other side to see them come out from under the arch. [ran_across] -> the_bend
+
+:: the_river_bus
+The river bus is crammed. Two decks. Hundreds of people. All in their club colours. All squashed together. And when the guest of honour gets on, in emerald and gold, the whole bus cheers. And they push you up the stairs to the open top deck. And to the front. To the rail.
+And the bus pulls out. Down the river. Ahead of the race. Fast. Past the start. Past the bridge. Not stopping. With the banks going by. And people on the banks see the river bus go past with the guest of honour at the front of the top deck. And cheer.
+And the people on the bus start singing. The club song. And then the rival club's song. And then both at once.
+And the captain of the bus, in a white cap, looks up at you from the wheelhouse. And beckons.
+? You're at the front rail of the crammed open top deck of the river bus going straight down the river ahead of the race, with hundreds of people singing club songs round you, and the bus captain is beckoning you down to the wheelhouse.
+* Go down to the wheelhouse and let the captain show you how to steer. [steered_bus]
+    You go down to the wheelhouse. And the captain lets you steer. The whole river bus. Hundreds of people. Down the middle of the river. In emerald and gold. And the people on deck see who's steering, and cheer.
+* Stay at the front rail and lead the top deck in the club song. [led_song]
+    You stay at the front rail. And lead the top deck in the club song. Arms waving. In emerald and gold. And the whole bus sings. And the banks sing back. And the river echoes with it.
+* Climb up onto the wheelhouse roof so both banks can see you. [on_roof]
+    You climb up onto the wheelhouse roof. In emerald and gold. Over the whole bus. And both banks see you. And roar. And the captain, below, toots his horn.
+-> the_pub_terrace
+
+:: the_bend
+The long bend. Where the river curves. And on the outside of the curve, a row of old pubs with terraces right on the water, crammed. And on the inside, a park, crammed. And it's here, every year, that the race is won or lost. Because the crew on the inside of the bend has less to row.
+And emerald is on the outside.
+And you're on a terrace. Leaning on the rail. Over the water. With five hundred people round you. And the boats are coming. Neck and neck. Into the bend.
+And somebody says: If she's in the water when they come round, they'll see her. They'll row for her.
+And the terrace has a ladder. Down to the water. And a rope.
+? You're on a crowded pub terrace at the long bend where the race is always won or lost, the emerald crew is on the slow outside of the curve, and somebody says if you're in the water when they come round they'll row harder for you.
+* Climb down the ladder into the river and hold the rope, waving, as they come round. [in_bend]
+    You climb down the ladder. Into the river. In emerald and gold. And hold the rope. And wave. As they come round. And Hattie sees you. Everyone in the boat sees you. And they go. And go. And come out of the bend half a length up.
+* Stand on the terrace rail, holding a post, and scream for them. [stood_rail]
+    You stand on the terrace rail. Holding a post. In emerald and gold. Over the water. And scream. And five hundred people scream with you. And the emerald crew comes out of the bend level.
+* Throw your gold cap into the river in front of them for luck. [threw_cap]
+    You take off your gold cap. And throw it. Into the river. In front of them. For luck. And it floats. And the emerald boat goes right over it. And comes out of the bend a canvas up.
+-> the_finish
