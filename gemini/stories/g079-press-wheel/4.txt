@@ -1,0 +1,125 @@
+== 4 | 3:15 PM: Spiced Pear | spiced-pear
+
+:: cider_table
+Three-fifteen molten autumn gold gleams warm across stacked pine barrels holding overflowing stoneware jugs of foaming apple cider while all ten neighbors lean expectant around rough cobbles catching sweet fermented aroma and cool mountain gusts across bare wine-red off-shoulder knit and high-slit camel wool. Zero cloud shadows the stone yard today — bright alpine clarity strips every excuse thin leaving nothing left except bold nerve standing out in daylight.
+
+Tobias Brandner rests one tanned palm rigid beside the brass barrel spigot — confident smirk thinned stiff beneath bright sky knowing ten keen locals wait to hear why Verena paid orchard flour out of pocket all autumn. Across beside warm brick oven eaves glows Verena Stadler wearing flour-dusted linen over dark sleeves, fierce hazel eyes burning steady right toward your poised stance waiting only for whichever turn claims this ridge.
+
+{if jakob_payout_tip or drove_turn_three}
+You hold every strong card glowing bright in warm knuckles — aware one fearless offer beside overflowing jugs forces August's overdue share right out into daylight and puts Verena firmly beside you on top.
+{/if}
+
+? Bright golden alpine glare illuminates ten smiling locals, Tobias waits stiff beside the brass cider spigot, and Verena watches blazing beside warm stone oven bricks. How do you finish Press Wheel?
+* Expose Tobias's overdue August harvest payout loud beside foaming jugs, claiming joint control over both the cider press and bakery counter alongside Verena's wicked grin. [pick_double_split] {if jakob_payout_tip or drove_turn_three or left_oven_table} -> end_double_split
+* Toss one bright defiant laugh across ten thrilled mugs stepping clear off sunlit cobbles right inside Verena's warm stone bake-oven doorway to claim Sunday's spiced-pear kiss bold. [pick_oven_kiss] -> end_oven_kiss
+* Smile serene barefoot across ten charmed neighbors in wine-red knit and camel wool, striding buoyant past sunlit golden apple rows down Salzburg's hillside trail unowned. [pick_crisp_hill] -> end_crisp_hill
+* Drop stiff silent eyes past the wooden barrel leaving Sunday's note unspoken while Tobias claims loud press cheers and Verena packs copper pans alone behind dark stone. [pick_cold_crates] -> end_cold_crates
+
+:: warm_oven
+Glowing river-stone oven warmth hugs bare wine-red off-shoulder knit and high-slit camel wool five calm paces inside rustic timber eaves smelling glorious of caramelized pear, toasted cinnamon, and warm yeast crust. Outside across sunlit cobbles, ten smiling locals clink stoneware cider mugs trading lively autumn stories while golden leaves whirl brisk past weathered cedar barrels.
+
+Standing barely two breathless feet inside cozy amber glow, Verena Stadler sets one warm glazed pear tart smooth onto dark oak wood letting flour-dusted fingertips hover gentle beside your bare wrist without pushing one single breath.
+
+verena: Three-fifteen hit right outside that barrel, {name}. Tell ten neighbors about August's overdue payout together — or step right inside this warm stone doorway with me tonight because Sunday's note tasted far sweeter once you showed up bold like this.
+
+{if kissed_verena_bench or verena_tart_truth or verena_oven_yes}
+Dizzy electric fire from that scorching breathless moment beside glowing oven bricks still pulses radiant high behind your ribs — hotter than warm baked cardamom or bright alpine sunlight.
+{/if}
+
+Out beside the oak screw-press, Tobias snaps his stoneware mug loud onto weathered timber warning ten locals final cider pouring starts inside two minutes.
+
+? Warm glowing oven stone bathes flaky golden pear crust and bare wine-red knit while Verena holds breathless heat inches away and ten joyful locals laugh outside. Which ending claims Salzburg?
+* Step warm inside Verena's open reach lacing bare fingers tight beside glowing oak racks before claiming one slow scorching kiss right inside warm spiced-pear light. [oven_pick_love] -> end_oven_kiss
+* Flash Verena one electric wicked wink swearing Tobias pays up inside sixty seconds before striding radiant beside foaming barrels to seize joint control of the press together. [oven_pick_split] {if jakob_payout_tip or drove_turn_three or left_oven_table} -> end_double_split
+* Squeeze Verena's warm knuckles radiant once smiling serene before drifting buoyant past sunlit golden apple rows down Salzburg's brisk alpine ridge unowned. [oven_pick_free] -> end_crisp_hill
+* Step stiff away from glowing oven stone letting sudden weary silence smother both spiced-pear spark and bright cider daylight tonight. [oven_pick_ruin] -> end_cold_crates
+
+:: end_oven_kiss
+You skip counting barrel turns or sparring another noisy minute over flannel sleeves and overdue tallies.
+
+Luminous and unashamed barefoot on warm cobbles in wine-red off-shoulder knit and high-slit camel wool, you flash Tobias Brandner one dry amused wave, stride five unhurried glowing paces across sunlit stone past ten delighted neighbors, and step bold inside Verena Stadler's warm stone bake-oven doorway.
+
+"Keep your oak press wheel spinning, Tobias," you call vibrant, clear, and fearless back across clinking stoneware mugs. "Turns out Sunday's spiced-pear tart didn't come from the barrel at all — and I'm walking behind the oven to claim the baker properly."
+
+Astonished delighted whistles and booming happy cheers explode brisk around foaming brass buckets! Carpenter Jakob Pichler chuckles dry lifting his wooden plane high in salute while Tobias freezes sheepish beside an empty spigot wholly robbed of his favorite joke!
+
+Behind arched river-stone bricks glowing warm with cinnamon heat, Verena breaks out into one breathtaking unstoppable grin setting her flour-dusted towel neat atop dark oak. Wrapping warm steady palms tight around your slit camel wool waist, she pulls your mouth blazing, slow, and fearless onto hers right beneath golden timber eaves!
+
+Outside across sunlit cobbles, ten thrilled locals clap warm joyful applause ringing clear over yellow orchard rows while sweet pear crust cools golden beside glowing coals.
+
+verena: Last cider jug empties inside twenty minutes, {name}. Once neighbors wander downhill past the gate, I leave oven embers glowing warm over fresh spiced tarts just for us.
+
+? Warm glowing brick heat and joyful courtyard cheers wrap bare wine-red knit while Verena holds steady heat around your waist and snowy alpine peaks gleam behind golden trees. How do you seal the bake?
+* Laugh breathless against her warm flour-dusted collar promising never to leave another unsigned Sunday tart unanswered past dusk. [kept_verena_bake]
+    Warm cinnamon light glows rich, fearless, and electric beside one overdue yes.
+* Break one warm flaky corner of caramelized pear crust together stealing a fierce second kiss beneath glowing eaves as locals grin encore. [second_kiss_bake]
+    Salzburg shines golden, unguarded, and wholly yours beneath wide October sky.
+* Lift one chilled stoneware cider mug bright toward Jakob Pichler thanking him dry for oak timber solid enough to outlast loud bluffs. [saluted_jakob_bake]
+    The trail carpenter nods proud smiling easy beside fragrant sawdust piles.
+
+!end oven_kiss
+
+:: end_double_split
+You refuse to let one loud orchard owner hide unpaid harvest fruit money behind joking dares about Sunday tarts while Verena pays bakery flour right out of pocket.
+
+Standing poised and unblinking beside overflowing brass cider buckets in bright golden afternoon sun, you lift one heavy stoneware mug calm right beside Verena Stadler's proud hazel gaze turning squarely toward ten attentive locals.
+
+"Before anybody finishes guessing Sunday's tart box, quick courtyard math," you speak vibrant, clear, and unmistakable over brisk mountain wind. "Yes, Verena baked Sunday's spiced pear — and yes, I'm thrilled she did. Now ask Tobias Brandner why three months of August orchard stall payouts still sit missing while Verena keeps funding every sack of flour on this ridge."
+
+Instant stunned gasps snap tight across ten smiling mugs! Every single local turns keen skeptical eyes onto Tobias paling hard beneath rolled flannel sleeves as Jakob Pichler nods blunt from timber steps confirming dry: *"Saw August's stall tally Wednesday, Tobias. Settle her share today or I bolt the press spigot shut till spring."*
+
+"I — cash flow stalls between harvest crates!" Tobias stammers breathless backing awkward off warm stone while brisk annoyed murmurs ripple around neighbors setting stoneware mugs loud down on wood demanding fair share right beside the barrel.
+
+Grinning fierce and unstoppable beside your bare wine-red knit shoulder, Verena slaps both flour-dusted palms bold right onto the oak screw-press wheel sealing joint command over cider press and bakery counter alike as ten cheering locals roar wild approval under blazing October sky!
+
+? Golden afternoon sunlight blazes triumphant across foaming brass cider jugs while Tobias retreats sheepish beside stacked crates and Verena grins wicked beside your bare knit strap. How do you crown the split?
+* Put both warm palms over Verena's steady knuckles cranking one proud victory turn through foaming golden juice as ten locals toast loud. [cranked_victory_split]
+    Fair harvest share gleams proud, bold, and firmly yours above Salzburg steeples.
+* Clink heavy stoneware mugs brisk with Jakob Pichler honoring honest timber craft and zero stalled fruit payouts. [toasted_jakob_split]
+    The cobbled hillside hums bright, fair, and electric under wide blue sky.
+* Steal one sizzling triumphant grin beside Verena promising Sunday's spiced-pear note just earned its very own double bake-house sign. [promised_sign_split]
+    Autumn wind whips yellow orchard leaves joyful past glowing oak barrels.
+
+!end double_split
+
+:: end_crisp_hill
+Clear pale October sunlight glimmers wide across rolling green apple hills and distant snowy alpine peaks as you realize neither loud oak wheel dares nor overdue payout arguments own one radiant breath of your Saturday afternoon.
+
+Standing luminous and poised beside warm gray cobbles in wine-red off-shoulder knit and high-slit camel wool, you pick up your tucked leather ankle boots cheerful in one hand, flash Verena one radiant knowing wink and Jakob one dry salute — then glide serene right past Tobias's stiff flannel cuff toward weathered cedar fence rails wholly unashamed without reaching once for any borrowed coat, shawl, or sweater.
+
+"Keep the cider flowing bright, Salzburg," you laugh buoyant, bold, and untamed above ten smiling mugs. "Golden apple lanes call far louder past these rails than wheel dares ever did."
+
+Without rushing one shy stride or glancing nervous backward across foaming brass buckets, you slip your ankle boots neat on beside the mossy cedar post and stroll light downhill between fragrant red-gold orchard rows inhaling bright pine-fresh wind electric and freer than you felt all season. Back across warm slate roofs, ten delighted neighbors send soft surprised cheers floating bright over yellow leaves.
+
+? Clear pale autumn light washes golden apple rows tumbling downhill toward Salzburg's gleaming church steeples. How do you ride the freedom?
+* Breeze unhurried down sunny gravel lanes smiling easy wholly unbothered by loud courtyard bets fading behind cedar rails. [walked_orchard_free]
+    Zero stalled fruit payouts hold one ounce of weight beneath open mountain sky.
+* Pause calm beside a mossy dry-stone bend watching pale snowy peaks shimmer serene above yellow larch slopes. [watched_peaks_free]
+    Afternoon hums vibrant, fearless, and shaped solely by your own calm boots.
+* Turn grinning under arching golden branches spotting Verena jogging cheerful downhill carrying two warm spiced-pear tarts wrapped in brown linen twine. [spotted_verena_free]
+    Some bold exits pull the very best spice right down sunny gravel lanes.
+
+!end crisp_hill
+
+:: end_cold_crates
+Bright golden courtyard sunlight turns stark and exhausting across bare wine-red off-shoulder knit as sudden bitter weariness smothers every fierce spark pulsing behind your ribs. Distant cowbells drift muffled up the orchard slope while the warm press smells suddenly sour around spilled mash.
+
+Sparring loud over oak press wheels and unsigned Sunday tarts beneath ten watching neighbors feels far too steep tonight — even knowing silence hands Tobias Brandner loud easy laughter while hiding Verena's overdue August payout one more week.
+
+Lowering stiff eyes downward toward spilled apple mash without calling out August's stalled harvest tally or walking warm inside Verena's glowing bake-oven doorway, you step quiet backward off the warm stone platform while Tobias glides smooth forward slapping the ash press bar loud.
+
+"Pour the rest calm without me, Tobias," you murmur hollow and tired past his rolled flannel cuff. "Keep Sunday's tart quiet — I'm stepping down past the barrels."
+
+A swift triumphant smirk blooms wide across Tobias's tanned mouth as he spins the heavy press wheel flamboyant shouting playful victory across ten startled neighbors letting every local assume timid shyness drove you silent off sunny cobbles.
+
+High on timber steps, Jakob Pichler shakes his blunt head slow folding his wooden plane away without forcing one battle you refused to claim yourself. Beside glowing river-stone oven bricks, Verena Stadler holds your retreating silhouette silent two long aching heartbeats — heavy disappointed shadow dimming fierce hazel eyes before latching her warm copper pans neatly inside wooden crates, closing stone oven doors quiet alone tonight.
+
+? Cheerful barrel applause honors Tobias's flannel sleeve beneath bright sky while brisk mountain draft chills bare knit retreating silent past cedar fence rails. How do you absorb the quiet loss?
+* Walk numb down pale gravel orchard rows admitting bitterly silence only handed a loud orchard host another free week dodging fair pay. [walked_cold_ruin]
+    Cool alpine breeze bites keen past bare shoulders beneath rustling yellow leaves.
+* Watch soft bake-oven smoke curl quiet above slate roofs knowing Sunday's spiced-pear spark dimmed muted inside silence today. [watched_smoke_ruin]
+    Some warm invitations snap cold once fear refuses to step bold into sunlight.
+* Promise fiercely beside your sunny apartment pane never to yield bright cobbles silent to loud distractions again. [swore_window_ruin]
+    Salzburg settles bright, golden, and unforgiving beneath wide October sky.
+
+!end cold_crates
