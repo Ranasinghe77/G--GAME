@@ -1,0 +1,31 @@
+== 3 | Down Below | showboat-saloon
+
+:: the_saloon_theatre
+The saloon theatre. Down below. The heart of the boat. Red. Gold. Velvet seats. Rows of them. Packed. Eight hundred. And boxes. Gilded. On the sides. And chandeliers. Crystal. Swinging gently with the boat. And a stage. Small. With footlights. And a red curtain. Closed.
+And the band. In the pit. Brass. Playing.
+And when you come down the stairs, in silver, the whole theatre stands up. And turns. And cheers.
+And there's an aisle. Down the middle. To the stage. And a little door by the stage. Backstage. And Magnolia at it. Waving you over.
+? You've come down into the packed red and gold saloon theatre where eight hundred people in velvet seats under swinging crystal chandeliers have stood up and turned to cheer you, there's an aisle down the middle to the curtained stage, and the stage manager is waving you over to the little backstage door.
+* Walk the aisle slowly through the standing audience to the backstage door. [walked_aisle]
+    You walk the aisle. Slowly. Through the standing audience. In silver. And they reach out. And touch your sleeves. And the band plays louder. And you reach the door.
+* Climb into one of the gilded boxes and wave to the whole theatre first. [in_box]
+    You climb into one of the gilded boxes. And wave to the whole theatre. In silver. Like a queen. And eight hundred people wave back. And then you climb down. And go to the door.
+* Dance down the aisle to the band and through the backstage door. [danced_aisle]
+    You dance down the aisle. To the band. In silver. Spinning. And the audience claps in time. And you dance right through the backstage door. And it swings shut behind you.
+-> the_backstage
+
+:: the_backstage
+{if in_box}
+The people in the gilded box you climbed into are still waving at the theatre when the backstage door closes behind you.
+{elif danced_aisle}
+You're still spinning when the backstage door swings shut, and Magnolia catches your arm in the dark to stop you falling over a coil of rope.
+{/if}
+The backstage. Dark. Narrow. Ropes. Pulleys. Flats. Painted. Old. Scenery from a hundred shows. And costumes on rails. Feathers. Sequins. And the smell. Dust. Greasepaint. Sawdust. And through the gap in the curtain, the light. And the noise. Eight hundred people.
+And Magnolia. Beside you. In the dark. With her headset.
+magnolia: The finale's yours. Out there. Alone. In the spot. Last show of the season. Or.
+And she points. To the back of the backstage. Where a door opens onto the cargo deck. Low. Close to the water. Where the gangway is. And the boat is slowing. For a little landing. In the dark.
+magnolia: I nearly went that way. The year I did the act. Never did. Always wondered.
+? You're in the dark narrow backstage among ropes, painted scenery and rails of old feathered costumes with the light and noise of eight hundred people through the gap in the curtain, and the stage manager says the finale in the spotlight is yours, or there's the door to the low cargo deck where the gangway is as the boat slows for a little dark landing, the way she nearly went herself.
+* Step through the curtain onto the stage for the finale. [to_stage] -> the_stage
+* Go out through the back door to the cargo deck and the gangway. [to_cargo] -> the_cargo_deck
+* Ask Magnolia what the old finale was, then go out onto the stage. [asked_finale] -> the_stage

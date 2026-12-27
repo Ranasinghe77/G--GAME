@@ -1,0 +1,51 @@
+== 1 | The Last Night | showboat-dressing-cabin
+
+:: the_dressing_cabin
+The dressing cabin is small, with a round porthole and a lamp and a mirror and the smell of greasepaint and river, and through the porthole, the river. Wide. Brown. Warm. Slow. With the last of the sunset on it. Pink. And the bank. Green. Trees. Willows. Going by. Slowly.
+And above you, below you, all round, the boat. Wooden. Old. Creaking. Eight hundred people on it. Laughing. Drinking. And a band somewhere. Brass. Playing old songs.
+And you're in a swimsuit. Sequined. Silver. Long sleeves. High neck. Close. Covered in sequins that catch the lamp and throw it round the cabin. The old bathing act. And silver shoes. And a silver feather in your hair.
+And Lorna, thirty-seven, in a long blue dress with a clipboard, fastens the last sequin.
+lorna: Star turn. The whole boat. Everybody follows you. Then you choose. Up on deck. Or down below. And then once more. And wherever you end up, that's how the season ends.
+lorna: Stewards at every door. Robes. Ten years. I've never once seen the show from the front.
+And the great paddlewheel at the back starts to turn. Slowly. And the whole boat shudders. And moves. And eight hundred people cheer.
+? You're in the small greasepaint-smelling dressing cabin of the old paddle steamer in a silver sequined long-sleeved swimsuit with a silver feather in your hair, the warm brown river is sliding past the porthole in the last pink sunset, eight hundred guests are aboard, and the great paddlewheel has just started to turn.
+* Open the cabin door and step straight out into the corridor. [stepped_out]
+    You open the cabin door. And step straight out. Into the corridor. In silver. And the sequins catch the corridor lamps. And the stewards at the end of it turn. And stare.
+* Stand at the porthole first so the people on the bank see a silver flash go by. [at_porthole]
+    You stand at the porthole first. So the people on the bank see a silver flash go by. And a fisherman on the bank drops his rod. And waves.
+* Ask Lorna to walk out with you, so she sees the show from the front for once. [with_lorna]
+    You ask Lorna to walk out with you. So she sees the show from the front. For once. And she laughs. And puts down her clipboard. And comes.
+-> the_corridor
+
+:: the_corridor
+{if at_porthole}
+The fisherman on the bank is still waving when you turn away from the porthole, and you wave back through the glass before you open the door.
+{elif with_lorna}
+Lorna walks beside you down the corridor without her clipboard, holding her hands together as if she doesn't know what to do with them.
+{/if}
+The corridor. Narrow. Panelled. With brass lamps. And doors to cabins. And at the end, the grand staircase. Curving. Up. To the promenade deck. And down. To the saloon theatre. And people on it. On every step. Guests. In their best. Waiting. For the star turn.
+And when you come out, in silver, they part. And look. And clap. And follow.
+And Magnolia, sixty-six, small, with grey curls and half-moon glasses and a headset, at the foot of the stairs.
+magnolia: I did this act. Long ago. When I was thirty. Same suit, near enough. Walk the whole staircase. Top to bottom. Slow. Or. The banister. We used to slide it.
+? You've come out of the narrow panelled corridor to the foot of the curving grand staircase crowded with guests in their best who part and clap and follow, and the small grey-curled stage manager says she did this act herself at thirty and you can walk the whole staircase slowly or slide the banister like they used to.
+* Walk the grand staircase slowly from top to bottom with everyone watching. [walked_stairs]
+    You walk the grand staircase. Slowly. From top to bottom. In silver. One step at a time. And every guest on every step turns to watch you pass. And Magnolia nods. And nods.
+* Slide down the polished banister from the top in front of everyone. [slid_banister]
+    You slide down the polished banister. From the top. In silver. In front of everyone. Fast. Faster. And they scream. And you land at the bottom. And Magnolia catches you. Laughing.
+* Stop in the middle of the stairs and turn once so every sequin catches the light. [turned_stairs]
+    You stop in the middle of the stairs. And turn once. So every sequin catches the light. And the staircase fills with silver spots. Dancing. On the walls. On the faces. And everyone gasps.
+-> the_crossroads
+
+:: the_crossroads
+{if slid_banister}
+Magnolia is still laughing when you set off back up the stairs, and she says that in her day they got fined a week's wages for that.
+{elif turned_stairs}
+The silver spots from your sequins are still dancing on the walls as you climb back up to the landing.
+{/if}
+The landing. Halfway. Where the staircase splits. One flight up. To the deck. Open. With the warm night air coming down it. And the stars. And one flight down. To the saloon theatre. With the band. And the lights. And the noise.
+And eight hundred people on the stairs. Above and below. Waiting. To see which way you go. And follow.
+And the boat creaks. And the paddlewheel thumps. Behind. Steady. Like a heart.
+? You're on the landing halfway up where the grand staircase splits, one flight going up to the open starlit deck with warm night air coming down it and one going down to the bright noisy saloon theatre with the band, and eight hundred people above and below are waiting to see which way you go.
+* Go up to the deck. [up_deck] -> the_promenade_deck
+* Go down to the saloon theatre. [down_below] -> the_saloon_theatre
+* Lean over the rail of the landing so both flights see you, then go up to the deck. [leaned_landing] -> the_promenade_deck

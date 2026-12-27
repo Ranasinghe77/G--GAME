@@ -1,0 +1,94 @@
+== 4 | The Finale | showboat-stage
+
+:: the_stage
+{if asked_finale}
+Magnolia tells you, quickly, in the dark: one walk to the front, one turn, one bow, and then stand there and let them look at you until the spotlight goes out, and don't move, whatever they do.
+{/if}
+The stage. Small. Old. Wooden. Scuffed. And the curtain opening. Slowly. Red. And the footlights. Coming up. Gold. And the spotlight. From the back of the theatre. White. Finding you. In the middle of the stage. In silver.
+And eight hundred people. In the dark. Beyond the footlights. Silent.
+And the sequins. Catching the spotlight. Every one. And throwing it. Out. Over the audience. Over the boxes. Over the chandeliers. Silver. Like stars. All over the theatre.
+And the band in the pit waiting. Looking up at you. For a sign.
+? You're alone in the white spotlight in the middle of the small old wooden stage as the red curtain opens and the gold footlights come up, eight hundred people are silent in the dark, your sequins are throwing silver light like stars all over the theatre, and the band is looking up at you for a sign.
+* Walk to the front of the stage, turn once and bow, the old way. [old_finale]
+    You walk to the front of the stage. Slowly. And turn once. And bow. The old way. And then stand there. And let them look. And the theatre holds its breath.
+* Nod to the band and dance the finale. [danced_finale]
+    You nod to the band. And they play. And you dance the finale. In the spotlight. In silver. Every sequin flashing. And the theatre claps. In time. Louder. And louder.
+* Pull Magnolia out onto the stage with you for the finale. [pulled_magnolia]
+    You pull Magnolia out onto the stage. With you. For the finale. In her headset. In her cardigan. And she stands. In the spotlight. For the first time in thirty-six years. And bows. With you.
+-> spotlight_end
+
+:: the_cargo_deck
+The cargo deck. Low. Dark. At the back of the boat. Barrels. Crates. Coils of rope. And the water. Right there. Close. Brown. Warm. Sliding past. And the paddlewheel's thump. Loud here.
+And the boat is slowing. Slowing. And a landing. Wooden. A little jetty. In the dark. On the bank. With one lamp. And nobody on it. Just willows. And the night.
+And a deckhand. Old. Swinging the gangway out. Over the gap. Onto the jetty. For a delivery. Two crates.
+And he sees you. In silver. On the cargo deck. And grins.
+And the gangway is there. Out. Over the water. To the bank.
+? You've come out onto the low dark cargo deck among barrels and rope coils with the warm brown water sliding close past and the paddlewheel thumping, the boat has slowed at a little dark wooden landing with one lamp and nobody on it, and an old deckhand has swung the gangway out over the water to the bank and grins at you.
+* Walk down the gangway onto the jetty and keep walking. [down_gangway]
+    You walk down the gangway. Onto the jetty. In silver. And keep walking. And the deckhand watches you go. And doesn't say anything. And then calls after you: Good luck.
+* Ask the deckhand to wait while you step off, then wave him on. [waved_on]
+    You ask the deckhand to wait. While you step off. And then wave him on. And he pulls the gangway in. And the boat moves. And you're on the bank. And the boat's on the river.
+* Help the deckhand carry the crates down, then stay on the jetty. [carried_crates]
+    You help the deckhand carry the crates down. In silver. One each. And set them on the jetty. And he goes back. And you stay. And he looks at you. And understands. And pulls the gangway in.
+-> riverbank_end
+
+:: spotlight_end
+You close the season's last show alone in the spotlight while eight hundred guests stand and cheer.
+{if pulled_magnolia}
+And Magnolia stands beside you in her headset and cardigan, in the spotlight for the first time in thirty-six years, and takes her glasses off, and bows again, and the theatre goes wild for her.
+{elif danced_finale}
+And the band plays the last chord, and you stop, dead, in the middle of the stage, arms up, every sequin still swinging.
+{/if}
+And the spotlight holds you. White. And the sequins blaze. And eight hundred people stand up. All at once. In the dark. And cheer.
+And it's the loudest sound the old boat has ever held. The chandeliers shake. The boxes shake. The band stands up in the pit. And plays. And the audience throws flowers. Roses. Onto the stage. Round your feet. Hundreds.
+And you stand. In the middle. In silver. And don't move. And let them look. And cheer. Like Magnolia said. Whatever they do.
+And then Lorna comes running down the aisle. In her long blue dress. Without her clipboard. And stands in the front row. With everyone else. And cheers. Watching the show from the front. For the first time in ten years.
+And the spotlight goes out.
+And in the dark, eight hundred people go on cheering. And the paddlewheel thumps. And the boat goes on down the river. Lit up like a birthday cake.
+And all winter, in every town along the river, people talk about the last night of the season, and the star turn in silver who stood in the spotlight and never moved.
+!end the_spotlight
+
+:: riverbank_end
+You step off the gangway onto the dark riverbank and walk away into the warm night as the showboat sails on.
+{if carried_crates}
+The deckhand touches his cap to you as he pulls the gangway in, and tells the river, not you, that he never saw a thing.
+{elif waved_on}
+You wave the deckhand on, and he waves back, and pulls the gangway in, slowly, as if he's giving you time to change your mind.
+{/if}
+And the paddlewheel thumps. Faster. And the boat moves. Away from the jetty. Out. Into the river. Lit up. Every window. Every deck. Every lantern. And the band playing. And eight hundred people inside. Who don't know yet that the star turn has gone.
+And you stand. On the little jetty. In the dark. In silver. Under one lamp. And watch it go. Down the river. Round the bend. A floating palace. Getting smaller. And the music getting fainter. And then gone.
+And it's quiet. Crickets. Frogs. The river. Lapping. Warm. And the willows. And the moon.
+And you walk. Off the jetty. Up the bank. Through the long grass. Wet. Warm. Your silver shoes in your hand. And there's a path. And it goes somewhere. And you follow it.
+And behind you, very faint, from far down the river, the steam whistle. Long. Twice. And you know that's Eustace. Saying goodbye. Or saying he knows.
+And you walk on. In silver. Under the moon. Along a river path in the middle of nowhere, in the warm, on the last night of the season.
+!end the_riverbank
+
+:: wheel_end
+The old captain puts your hands on the wheel and gives you the river for next season.
+{if pulled_whistle}
+The whistle is still echoing off the dark banks when Eustace steps back from the wheel, and every farmhouse light on the bank has come on to see what the fuss is.
+{elif front_window}
+The guests below are still cheering the silver figure in the wheelhouse window when Eustace steps back from the wheel.
+{/if}
+And Eustace puts your hands on the wheel. And his over them. Old. Rough. Warm. And the bend comes. Big. The river curving. Hard. Between two banks. And he says: Now. Slowly. And you turn. And the wheel is heavy. And you lean on it. And the whole boat turns. Eight hundred people. Lit up. Turning. Because you turned it.
+And the guests on the deck below cheer. And the bend goes by. And the river opens out. Wide. Silver. Ahead.
+And Eustace takes his hands away. And you're steering. On your own. And he stands back. And lights his pipe. For the first time all night.
+eustace: Fifty years. I'm eighty. This was my last season. I was going to sell her.
+eustace: I won't now. You'll come back next spring. And I'll teach you the river. Every bend. Every sandbank. And on the last night of next season, you'll be at this wheel. And I'll be in a deckchair down there. Watching.
+And next season, on the last night, the guests on the promenade deck look up at the wheelhouse and see a woman at the great wooden wheel with a white cap on, and an old man in a deckchair below, pointing up at her, telling everyone who'll listen.
+!end the_captains_wheel
+
+:: paddle_end
+You sit high on the paddlewheel box and watch the river go by as the last night of the season ends without you.
+{if waved_up}
+The few brave guests who climbed up to sit beside you go back down one by one as it gets late, and the last of them squeezes your hand before she goes.
+{elif arms_spray}
+You sit down again after a while, soaked through with warm river spray, and stay.
+{/if}
+And you stay. Up there. On the paddlewheel box. As the night goes on. Below you. Without you.
+And you can hear it. The band in the saloon. The finale. Someone else in the spotlight. The cheering. Muffled. Through the deck. And then the end of the show. And then the guests coming out onto the deck. Hundreds. With their drinks. Looking at the moon. Not looking up.
+And the wheel turns below you. Thump. Thump. And the wake goes back. Silver. Into the dark. And every bend you pass is one more bend you'll never see again this season. And then the season's over.
+And it's sad. A little. And it's beautiful. The river. The moon. The spray. The old red wheel turning under you like it has every night for fifty years.
+And at two in the morning, the boat ties up at the last landing of the season. And the lights go out. One by one. And the guests go home. And you're still up there. In silver. On the box. With the wheel still at last.
+And Magnolia climbs the ladder. Slowly. With two cups of tea. And sits beside you. And says: I used to come up here too. After. And doesn't say anything else.
+!end the_paddlewheel
