@@ -1,0 +1,76 @@
+== 4 | Midnight | manor-midnight
+
+:: the_tower
+The ruined tower. On its little hill. Grey stone. Broken. Half its roof gone. Ivy. And a door. Low. Iron-bound. Shut. And at the top, the one lit window. Small. Yellow.
+And the door opens before you touch it. And there's an old woman. Eighty-three. Tiny. In a long white dressing gown. With white hair down to her waist. And a candle.
+cordelia: Cordelia Penhallow. It's my house. I live in the east wing. I come up here on the longest night. I was the White Lady once. At twenty-five. Sixty years ago. I've never forgotten it.
+cordelia: Come up. You can see the whole ghost walk from the top.
+And she leads you up. A spiral stair. Stone. To the room at the top. With the one window. And from it, the whole grounds. And the house. And the lake. And four hundred lanterns.
+? At the ruined tower, the old owner of the manor, who played the White Lady sixty years ago, has opened the door with a candle and led you up the spiral stair to the one lit room, where you can see the whole ghost walk from the window.
+* Stand in the lit window so all four hundred lanterns below see the White Lady in the tower. [lit_window]
+    You stand in the lit window. So all four hundred lanterns below see you. And they do. All of them. At once. The White Lady. In the tower. In the one light. And a sound comes up from the grounds. Four hundred people. Oh.
+* Ask Cordelia to stand in the window with you. [asked_cordelia]
+    You ask Cordelia to stand in the window with you. And she does. In her white dressing gown. With her white hair. And from below, there are two White Ladies in the tower. And the grounds go silent.
+* Ask Cordelia what it was like sixty years ago. [asked_sixty]
+    You ask Cordelia what it was like. Sixty years ago. And she tells you. About the cold. The lanterns. The screaming. And the one man who followed her all the way to the tower. And she married him.
+-> tower_end
+
+:: rooftop_run
+{if slipped_unseen}
+You slip through the little door at the end of the gallery without being seen at all, and up the narrow stair, and the guests in the gallery never know you were there.
+{/if}
+And then you're alone in the attic. And the round window. And you open it. And outside, the roof. Slates. Frost. Chimneys. Lots of them. Tall. And the moon. And the whole roof of the manor spread out. Silver.
+And you climb out. Carefully. Onto the leads. A flat walkway between the slopes of the roof. With a little parapet. And walk along it. In white. Between the chimneys. High over the grounds.
+And below, four hundred lanterns. Looking up. Because somebody saw the window open. And now they see the White Lady. Walking on the roof. In the moon.
+? You've climbed out of the attic's round window onto the flat frosty leads between the chimneys high on the manor roof, and four hundred lanterns below have looked up to see the White Lady walking on the roof in the moonlight.
+* Walk the whole length of the roof slowly so every lantern below follows you. [walked_roof]
+    You walk the whole length of the roof. Slowly. In white. Between the chimneys. And every lantern below follows you. Along the lawns. Four hundred little lights. Moving with you.
+* Stand on the parapet by the tallest chimney with your veil blowing in the wind. [parapet_veil]
+    You stand on the parapet. By the tallest chimney. With your veil blowing in the wind. In white. Against the moon. And four hundred people below see it. And never forget it.
+* Sit down behind a chimney where nobody can see you and wait for the lanterns to give up. [hid_chimney]
+    You sit down. Behind a chimney. Where nobody can see you. And wait. And the lanterns look. And look. And give up. One by one. And go back to the house. And you're alone. On the roof.
+-> rooftop_end
+
+:: the_grand_stair_landing
+{if waited_lantern}
+You come up the path from the boathouse in the dark, still smelling of lantern smoke, and slip in through a garden door.
+{elif left_lantern}
+You come up the path from the boathouse, and behind you, far down by the lake, the lantern is still burning on the ice, and two hundred people are standing round it.
+{elif danced_mirrors}
+You leave the ballroom by the far doors with the mirrors still dancing behind you, and a hundred lanterns still turning round and round in the dark.
+{/if}
+The grand staircase. In the great hall. Wide. Oak. Carved. Going up from the hall to a landing under a huge window, and then splitting, left and right, to the upper floors. And at midnight, the ghost walk ends here. In the great hall. Four hundred people. With their lanterns. Gathered at the foot of the stairs. Waiting. Because Silas has told them: At midnight, she comes down.
+And you're on the landing. Under the great window. In the moon. In white. And they can't see you yet. Because the landing is dark.
+And the stable clock begins to strike twelve.
+? It's midnight and you're standing in the dark on the landing of the grand staircase under the great window, while four hundred people with lanterns in the great hall below wait for the White Lady to come down as the stable clock begins to strike twelve.
+* Step into the moonlight on the landing and come slowly down the stairs. [came_down] -> walk_end
+* Come down the stairs slowly, and stop halfway, and look at them all. [stopped_halfway] -> walk_end
+* Come down the banister side, gliding, with the gauze trailing over the rail. [glided_banister] -> walk_end
+
+:: walk_end
+You come down the grand staircase at midnight and four hundred people with lanterns hold their breath.
+And the moon comes through the great window behind you. And you step into it. In white. On the landing. And four hundred people see you. At once. And nobody screams. Nobody makes a sound. And the clock strikes. Four. Five. Six.
+And you come down. Slowly. Step by step. With the gauze trailing behind you on the oak. And the veil. And the lanterns. Four hundred. Rising. Lifted up. So they can see. And the light comes up the stairs to meet you.
+And at the bottom, Silas. The guide. Fifty-eight. Who has told the story six hundred times. Standing very still. With his lantern. And his face is white. Because he's frightened. For the first time.
+And on the last stroke, you reach the bottom. And walk through them. Four hundred people. Making a path. With their lanterns. And nobody touches you. And you go out through the great doors into the frost. And the doors close behind you.
+And then the noise. Four hundred people. Who don't know whether to laugh or cry. And Silas sits down on the bottom stair and laughs until he does both.
+!end the_ghost_walk
+
+:: rooftop_end
+You climb out of the attic window and watch the dawn come up over the frosty rooftops alone.
+And you stay. On the roof. Among the chimneys. In white. Wrapped in the gauze. While the ghost walk ends below. While four hundred lanterns go back up the drive. While the cars go. While the house goes dark. Window by window.
+And it's quiet. And cold. And clear. And the stars are enormous, more of them than you have ever seen.
+And you sit with your back against the warm chimney. Because somewhere below, in the east wing, a fire is burning. And the warmth comes up through the stone. And you watch the sky.
+And at six, it starts to go grey. And then pink. Over the frozen lake. Over the frosty lawns. Over the tower. And the frost on the roof turns pink. And gold. And the sun comes up. On the longest night. Over.
+And Morwenna finds you there at seven. Climbing out of the attic window in her black coat with two cups of tea. And sits beside you against the chimney. And says: I heard footsteps up here all night. I thought it was her.
+!end the_rooftops
+
+:: tower_end
+The old owner gives you the key to the ruined tower and the manor's ghost.
+cordelia: Sixty years. I've watched every White Lady from this window. Not one of them came to the tower. They all go to the stairs.
+cordelia: I'm eighty-three. I'm leaving the house in the spring. To my nephew, who doesn't want it. Except for one thing. The ghost walk. And the tower. I want those to go to the White Lady.
+And she takes a key from the pocket of her dressing gown. Iron. Old. Long. And puts it in your hand.
+cordelia: The tower. And the ghost. Every longest night. You choose who wears the veil.
+And she blows out her candle. And the window goes dark. And four hundred lanterns below, who were looking up at it, gasp.
+And the next winter, on the longest night, four hundred people come up the drive with lanterns. And a new White Lady walks the house. And in the one lit window at the top of the ruined tower, a woman with an iron key watches her, and remembers.
+!end the_tower_key

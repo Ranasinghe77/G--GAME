@@ -1,0 +1,49 @@
+== 3 | The Grounds | manor-grounds-frost
+
+:: the_frost_garden
+{if waited_name}
+You wait in the cold doorway until Silas says her name, deep and slow, and four hundred lanterns go still, and you step out onto the frosty lawn at that very moment.
+{/if}
+The garden. Behind the house. Huge. Formal. Hedges cut into shapes. Statues. Gravel paths. A fountain, frozen. And everything white. Frost. On every leaf. Every blade of grass. Every statue. Glittering in the moon.
+And the guests are coming across the lawn. With their lanterns. A long line of little lights. Two hundred. Quiet. Listening to Silas. Looking at the dark.
+And you're at the end of the long hedge walk. In white. In the frost. With the statues on either side of you. Stone. White. And from where the guests are, you're just one more statue.
+Until you move.
+? You're standing at the end of the long frosty hedge walk among white stone statues in your white veil and gauze, and two hundred guests with lanterns are coming across the lawn, unable to tell you from the statues until you move.
+* Stay among the statues, perfectly still, until a guest comes close, then turn your head. [turned_head]
+    You stay among the statues. Perfectly still. Until a guest comes close. A man. Peering. At the statues. And then you turn your head. Slowly. And look at him. And he screams so loud the whole lawn screams.
+* Glide slowly across the frosty lawn in front of all the lanterns and into the dark trees. [glided_lawn]
+    You glide slowly across the frosty lawn. In front of all the lanterns. In white. With the gauze floating. Leaving footprints in the frost. And two hundred people watch you go. Into the dark trees. And then follow the footprints.
+* Stand on the rim of the frozen fountain in the moonlight with your arms out. [fountain_rim]
+    You stand on the rim of the frozen fountain. In the moonlight. With your arms out. In white. And the lanterns stop. And nobody moves. And then you step down behind the fountain. And you're gone.
+-> the_lake_path
+
+:: the_lake_path
+Beyond the garden, the lake. Frozen. Silver. Huge. Flat. With mist lying on it. And on one side, the old boathouse. Wooden. Leaning. And on the other side, on a little hill, the ruined tower. Grey. Broken. With one lit window at the top that nobody can explain.
+{if turned_head}
+The man who screamed is still being laughed at by his friends all the way down to the lake, and keeps turning round to look at every statue he passes.
+{elif glided_lawn}
+Your footprints in the frost go across the lawn and into the trees and out the other side, and the guests follow them in a long careful line, as if they might be a trap.
+{/if}
+And the guests are coming. Down the path to the lake. With their lanterns. Following the footprints in the frost.
+And Silas's voice, deep, carrying over the ice: She drowned in the lake. Or she fell from the tower. Nobody knows which.
+? You've reached the frozen silver lake with mist lying on it, the old leaning boathouse on one side and the ruined tower with one unexplained lit window on the other, while the guests follow your footprints down the path and the guide says nobody knows if she drowned or fell.
+* Go to the old boathouse on the edge of the ice. [to_boathouse] -> the_boathouse
+* Go up the little hill to the ruined tower. [to_tower] -> the_tower
+* Walk out a little way onto the edge of the ice in the mist, then go to the boathouse. [ice_edge] -> the_boathouse
+
+:: the_boathouse
+{if ice_edge}
+You walk out a little way onto the edge of the ice. In the mist. In white. And the guests on the shore see a white figure standing on the frozen lake. In the mist. And go completely silent. And then you walk back. To the boathouse. And they breathe.
+{/if}
+The boathouse. Old. Wooden. Leaning over the ice. With its doors open. And inside, darkness. And an old rowing boat. Frozen in. And a lantern. Unlit. Hanging from a hook.
+And you go in. And light the lantern. And stand in the doorway of the boathouse. In white. With the lantern. Looking out at the lake.
+And the guests on the shore see a light in the boathouse doorway. And a White Lady holding it. And they come. Slowly. Along the shore. Two hundred lanterns. Towards the boathouse.
+And behind the boathouse, a path. Up through the trees. Back towards the house. To the grand staircase. Where the ghost walk ends.
+? You're standing in the doorway of the old leaning boathouse holding a lantern you've lit, looking out over the frozen lake, while two hundred guests come slowly along the shore towards your light.
+* Hold the lantern up and wait for them to come all the way to the boathouse. [waited_lantern]
+    You hold the lantern up. And wait. For them to come. All the way. To the boathouse. And they do. Two hundred. Slowly. And stop. At the doorway. And you look at them. And blow the lantern out. And in the dark, you go.
+* Swing the lantern slowly from side to side like a signal across the ice. [swung_lantern]
+    You swing the lantern slowly. From side to side. Like a signal. Across the ice. And the guests stop. And watch it swing. And somebody across the lake swings a lantern back. And you put yours out. And go.
+* Set the lantern down on the ice and walk away up the path, leaving it burning. [left_lantern]
+    You set the lantern down. On the ice. In front of the boathouse. And walk away up the path. Leaving it burning. And the guests reach it. And find only a lantern. Burning on the ice. And footprints going up into the trees.
+-> the_grand_stair_landing
