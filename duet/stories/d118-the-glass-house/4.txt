@@ -1,0 +1,62 @@
+== 4 | Midnight | glass-roof-night
+
+:: roof_garden
+At a quarter to midnight, Harper comes up the ladder. And Barty behind her, with his drawing.
+harper: The last fifteen minutes. The floodlight on the town hall comes round onto the roof at midnight. Barty's idea. Whatever's on the roof when it comes round, the whole city sees.
+And Barty unrolls the drawing. And points to the pencil figure on the roof, with its arms up.
+barty: That's what I drew. Thirty years ago. That was the whole point of the house.
+And the square below is filling. More people than before. Three thousand now. Four. Because word has gone round. And the church clock starts to chime the quarter.
+And Lorna, in her coat, has gone down the ladder. And is standing at the bottom, at the front door, holding it open. And looking up at you.
+lorna: Or you could let them all in.
+? It's a quarter to midnight on the glass roof, the town hall floodlight will swing round onto you at midnight, and the old woman from the bench is holding the front door open below.
+* Wait at the middle of the roof for the floodlight. [waited_light]
+    You wait. At the middle of the roof. Standing. In the slip. On the glass. With the house lit under you and the square full round you and the church clock counting down. And you don't move. And the crowd, seeing you wait, goes quiet. And waits with you.
+* Wait for it with Harper and Barty, the three of you in a line. [waited_three]
+    You wait for it with Harper and Barty. The three of you in a line. At the edge of the roof. Holding hands. Harper in her black jumper. Barty in his suit, with the drawing under his arm. You in the slip. And the crowd, seeing the three of you, starts to clap slowly, in time with the clock.
+* Go to the top of the ladder and look down at Lorna holding the door. [looked_lorna]
+    You go to the top of the ladder. And look down. Through the house. Through every floor. To the front door. Where Lorna is standing. Holding it open. And behind her, the whole square. Waiting. And she looks up at you, through the glass, and smiles.
+-> the_floodlight
+
+:: the_floodlight
+And the church clock begins to strike midnight.
+And on the town hall roof, the great floodlight starts to turn.
+And the square knows. And goes completely silent. Four thousand people. Watching the beam swing slowly round the square. Across the café. Across the fountain. Across the church. Towards the glass house.
+And at the front door, Lorna is still holding it open.
+And at the hatch, Harper and Barty are waiting.
+And you are on the roof.
+? The church clock is striking midnight and the town hall floodlight is swinging round towards the glass roof, with four thousand people silent in the square.
+* Stand in the middle of the roof with your arms up as the light hits you. [arms_up_light] -> roof_light_end
+* Throw open the hatch and every red door and wave the whole square in. [opened_house] -> open_house_end
+* Stand in the middle with your arms up, and then, when the light hits, wave them all in. [both] -> roof_light_end
+
+:: red_door_end
+You step out of the red door onto the cobbles, and the city lets you go.
+And that's it. The door closes behind you. And you're standing on the cobbles of the square. In the night air. Barefoot. In whatever you were wearing when you opened it. And two thousand people turn to look at you. And then they do something you don't expect. They step back. And make a path. Across the square. And clap. Softly. All the way.
+And you walk through them. And they let you go.
+And on the edge of the square, by her bench, Lorna, in her green coat, holds out your long coat. Which she has fetched from the glass hall, somehow. And puts it round your shoulders.
+lorna: Forty years. Nobody's ever done it at all. You did some of it. That's more than anyone.
+And you sit on her bench with her. And watch the glass house. Lit up. Empty now. Glowing in the middle of the square like a lantern with nobody in it.
+And after a while, Barty comes and sits on the other side of you, with his drawing on his knee, and says: That's how I always imagined it, actually. Empty. With somebody just gone.
+!end the_red_door
+
+:: roof_light_end
+You stand on the glass roof in the floodlight over the whole square.
+And the light comes round. And hits you. White. Blazing. On the glass roof. On the slip. On your arms, up. And the whole house lights up under you, every floor, every pane of glass, throwing the floodlight back out over the square, so that for one moment the glass house is the brightest thing in the city, and you're standing on top of it.
+And four thousand people roar.
+And you can hear it through the glass under your feet. The whole house hums with it, every pane, like a glass when you run a wet finger round the rim. And in the café chairs, people are standing on the tables. And on the fountain, people are standing on each other's shoulders. And on the town hall steps, the mayor has taken off her chain and is waving it over her head.
+{if both}
+And then you wave them in. And they come.
+{/if}
+And the floodlight stays. Harper has arranged it. It doesn't move on. It stays on you. On the roof. For the whole of the midnight chimes. Twelve. And past them. And you stand there, arms up, for as long as it shines.
+And Barty, at the hatch, unrolls his drawing. And holds it up. Next to you. So the square can see both. The pencil figure on the roof, with its arms up. And you.
+The next week, the city council asks if the glass house can stay. For a year. And Barty, for the first time in thirty years, says yes.
+!end the_roof_light
+
+:: open_house_end
+You open every door, and the city comes into the glass house.
+You throw open the hatch. And run down the ladder. Through the sitting room, opening the red door. Down the landing, opening the bathroom's. Down the glass stairs. Through the kitchen, opening the third. To the front door, where Lorna is waiting. And you stand beside her. In the slip. And wave.
+And they come in.
+All of them. Four thousand people. Through the front door. Through the red doors. Up the glass stairs. Into the kitchen, where they eat the rest of the food. Into the bathroom, where somebody gets into the bath in their clothes. Into the sitting room, where three people play the piano at once. Onto the roof, among the lemon trees. Everybody in the city, in a house made of glass, lit up, in the middle of the square.
+And at midnight, the floodlight comes round. And hits the house. And lights up four thousand people inside it, on every floor, on the stairs, on the roof, all at once, seen from outside by nobody, because everybody is in.
+And Lorna, in the kitchen, eating an omelette someone has made her, says: Forty years. And somebody finally looked.
+!end the_open_house

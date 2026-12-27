@@ -1,0 +1,62 @@
+== 2 | The Bathroom | glass-bathroom
+
+:: glass_stairs
+{if cooked_dancing}
+You cooked dancing. In the red apron. With the radio on. And the crowd on the town hall side danced with you through the glass, and somebody passed a bottle of wine in through the little window, and you ate your omelette sitting on the glass counter, cross-legged, with two thousand people watching you chew.
+{else}
+You cooked an omelette. Slowly. In the red apron. And the crowd watched every egg. And when you flipped it, they cheered. And you ate it at the glass table, very politely, with a napkin, and they applauded when you finished.
+{/if}
+And then you take off the apron, and hang it on its hook, and go to the stairs.
+The stairs are glass. Every step. Clear. Floating. With no rail on one side. Going up through the middle of the house. And from the square, from every side, the crowd can see you climb them. In the black swimsuit. Barefoot on glass. With nothing under your feet but light.
+And halfway up, there's a little glass landing. A step wider than the rest. Hanging in the middle of the house. Where everybody can see.
+And the crowd, on all four sides, is waiting to see what you do on it.
+? You're halfway up the floating glass stairs in the middle of the house, in your black swimsuit, on a little glass landing that the whole square can see from every side.
+* Stop on the landing and turn slowly round, once, so every side of the square sees you. [turned_landing]
+    You stop on the landing. And turn. Slowly. Once. So every side of the square sees you. The town hall side. The fountain side. The café side. The church side. And each side cheers as you face it. A wave of cheering going round the square with you.
+* Sit down on the landing with your feet dangling and wave down at the crowd below. [sat_landing]
+    You sit down on the landing. With your bare feet dangling over the hall. And wave. Down. Through the glass. At the crowd. And they wave back up. Two thousand of them. And somebody holds up a sign that says: Marry Me. And you shake your head, and laugh, and they all laugh.
+* Run up the rest of the stairs two at a time, laughing. [ran_stairs]
+    You run up the rest of the stairs. Two at a time. Laughing. Barefoot on the glass. And the crowd gasps every step, because from below it looks like you're running up nothing. And at the top, you turn round and bow, and they breathe out.
+-> the_bathroom
+
+:: the_bathroom
+At the top of the stairs is the bathroom. On the first floor. At the side facing the fountain. And it's the most glass of all. Glass walls. Glass floor. A glass sink. And in the middle, a bath. A long, deep bath. Made of glass. Clear as water. Already full. Steaming. With bubbles.
+And the crowd on the fountain side, and below, through the glass floor, can see all of it.
+And Harper's note, on the glass shelf: Have a bath. In your swimsuit. Take your time.
+And beside the bath, a red door. Out onto a little glass balcony, and a stair down to the square.
+? You're in the glass bathroom where a clear glass bath full of bubbles is steaming in front of the whole square, and a note says to have a bath in your swimsuit.
+* Climb into the glass bath in the swimsuit and lie back in the bubbles. [lay_bath] -> the_landing
+* Climb in, and blow bubbles at the crowd on the fountain side. [blew_bubbles] -> the_landing
+* Step out of the red door onto the balcony and go down to the square. [out_bathroom] -> red_door_end
+
+:: the_landing
+{if blew_bubbles}
+You climbed into the glass bath and blew bubbles at the crowd. Handfuls of them. Against the glass. And they blew kisses back. And you stayed in until the water went cool, and the bubbles went, and the whole fountain side of the square could see you lying in a clear glass bath in a black swimsuit, laughing.
+{else}
+You climbed into the glass bath and lay back in the bubbles. With your eyes closed. For a long time. And the crowd watched, very quietly, the way you watch somebody sleep. And when you opened your eyes, Lorna was at the front of the fountain side, and waved.
+{/if}
+And then you get out. Dripping. And Barty, the architect, is at the bathroom's glass wall, outside, on the balcony, tapping on the glass. Sixty. Tall. Grey. In a black suit. Holding a rolled-up drawing.
+And Harper lets him in. Through the red door. And he stands there, in the glass bathroom, looking round it. At the bath. At the steam on the walls. At you, in a towel.
+barty: Thirty years ago I drew this. For me. I was going to live in it. I never built it. I wasn't brave enough.
+barty: I wanted to see somebody live in it. Properly. Not perform. Live.
+And he unrolls the drawing. Old. Yellow. And it's this house. Exactly. Every room. And on the roof, in pencil, a little figure, with its arms up.
+? The architect has come into the glass bathroom with the thirty-year-old drawing of the house, and on its roof there's a pencil figure with its arms up.
+* Ask him to sign the drawing and tape it to the bathroom glass for the crowd to see. [taped_drawing]
+    You ask him to sign it. And he does. And you tape it to the bathroom wall. Facing out. So the crowd on the fountain side can see it. The drawing of the house. In the house. And they come right up to the glass to read it, and somebody reads it out loud to the rest.
+* Ask him who the pencil figure on the roof is meant to be. [asked_figure]
+    barty: Me. It was always meant to be me. Up there. Arms up. Over the square. Not hiding.
+    And he looks at you.
+    barty: But I think it's you, now.
+* Hand him a towel and tell him to sit on the edge of the glass bath for a minute, in front of everybody. [barty_bath]
+    You hand him a towel. And tell him to sit. On the edge of the glass bath. For a minute. In front of everybody. And he hesitates. And then sits. In his black suit. On the edge of a glass bath in the middle of the city. And the crowd cheers him. And he goes very red, and laughs, and doesn't get up for a long time.
+-> the_sitting_room
+
+:: the_sitting_room
+And then you put on the slip. From the bag. Satin. Black. Thin. To the knee. Over the damp swimsuit. And go across the landing to the sitting room.
+It faces the café side. Glass walls. A glass floor over the kitchen. A deep velvet sofa, the only soft thing in the house. And a piano. A small black upright. And a lamp. And Harper's note, on the piano: Play something. Anything. Badly is fine.
+And the crowd on the café side, who have been waiting all night, put down their drinks.
+And beside the piano, the third red door.
+? You're in the glass sitting room in a thin black satin slip over your damp swimsuit, with a piano, a velvet sofa, the café crowd putting down their drinks, and a third red door.
+* Sit at the piano and play something, badly, with the whole café side watching. [played_piano] -> the_roof
+* Lie on the velvet sofa and read a book, like an ordinary evening, as if nobody's there. [read_book] -> the_roof
+* Open the red door and go down to the café. [out_sitting] -> red_door_end
