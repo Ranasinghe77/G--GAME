@@ -1,0 +1,74 @@
+== 4 | The Sea | winter-sea
+
+:: the_waves
+And then you're in it. All of it. Up to your neck. In the freezing grey-green sea. On New Year's morning. With three thousand people round you, screaming and laughing and splashing, in fancy dress, and the lifeboat crew in their yellow drysuits in a line, and the promenade roaring, and the sun low and white on the water.
+And it stops being cold. That's the strange thing. After a minute. It stops. And you feel warm. And alive. And enormous.
+And Hamid, in his drysuit, wades over. And says: Two minutes. Then out. That's the rule.
+And out beyond the waves, past the last of the swimmers, there's the red buoy. Bobbing. A long way out. Alone.
+And all round you, the fancy dress is falling apart in the sea. A pirate's hat floating away. A mermaid's tail coming off. The bananas, holding hands in a ring, singing. The cardboard knight, dissolving slowly, piece by piece, still holding up his sword. And everybody laughing so hard they can't breathe.
+And Hamid looks at it. And at you. And says: Or the buoy. But I'll be with you.
+? You're up to your neck in the freezing sea among three thousand screaming swimmers, it has suddenly stopped feeling cold, and the doctor says it's two minutes then out, or the red buoy far out past everyone.
+* Swim out towards the red buoy, past everyone, with Hamid beside you. [to_buoy] -> the_buoy_swim
+* Stay with the crowd, and when Hamid says time, lead them all out. [stayed_crowd] -> the_shore
+* Float on your back among the crowd and wait for the lifeboat to come round. [waited_lifeboat] -> the_shore
+
+:: the_buoy_swim
+You swim out. Past the last of the swimmers. Past the line of lifeboat crew. Into the open bay. With Hamid beside you, in his drysuit, swimming strongly. And the noise of the beach falls away behind you. Three thousand people. Ten thousand. Fainter.
+And the red buoy gets closer. Bobbing. Big. With a little flag on top. And barnacles. And a gull sitting on it, who looks at you and doesn't move.
+And you reach it. And hold on. And turn round.
+And the whole beach is there. Small. Far away. Three thousand dots in the shallows. Ten thousand on the promenade. And the pier. And the beach huts. And the town. All looking out at the red buoy and the gold dot holding it.
+And Hamid, holding the other side, says: Forty years ago, I was pulled out of this sea. Just here. I've never swum out here since.
+? You've swum out to the red buoy far past everyone and you're holding on to it, looking back at the whole tiny beach, with the doctor beside you.
+* Let go and float on your back beside the buoy, alone in the bay. [floated_buoy]
+    You let go. And float. On your back. Beside the buoy. Alone in the bay. Looking up at the blue sky. In gold. With the cold gone and the sun on your face. And the beach very far away. And Hamid, holding the buoy, watching you. And the gull, on the buoy, watching both of you.
+* Climb up and sit on the buoy, crown on, and wave to the whole town. [sat_buoy]
+    You climb up. Onto the buoy. And the gull flies off, offended. And you sit on it. Wet. Gold. Crown on. In the middle of the bay. And wave. To the whole town. And far away, ten thousand people on the promenade see the tiny figure on the red buoy, and their cheer comes over the water a second later.
+* Tell Hamid to hold on, and swim once all the way round the buoy for him. [round_buoy]
+    You tell Hamid to hold on. And swim once. All the way round the buoy. For him. Slowly. In gold. And come back. And he's crying. In the freezing sea. And laughing. And says: That's the bravest thing I've seen in forty years.
+-> buoy_end
+
+:: the_shore
+{if waited_lifeboat}
+You float on your back. Among the crowd. And wait. And the lifeboat comes round. Orange. Close. And the crew look down at you.
+{/if}
+And then Hamid blows his whistle. Two minutes. And three thousand people come out of the sea.
+And you lead them. Out of the waves. Up the beach. In gold. Dripping. Shaking. With your tinsel crown on sideways. And behind you, three thousand pirates and penguins and bananas and mermaids, all screaming and laughing and wrapped in towels.
+And the promenade is on its feet. Ten thousand people. Cheering. Throwing hats. Banging on the railings.
+And at the bottom of the steps, Bridget. In her fleece. With a towel. Shaking. Crying.
+And beside her, the warming tent, with soup and a fire.
+And out in the shallows, the lifeboat, turning. With its crew waving to you.
+? You're leading three thousand dripping swimmers up the beach to the cheering promenade, your friend is waiting with a towel, and the lifeboat crew are waving to you from the shallows.
+* Run up the beach to the steps and let the whole town see you come out. [ran_steps] -> front_end
+* Pull Bridget into the sea before she can give you the towel. [pulled_bridget] -> front_end
+* Wave back to the lifeboat and wade out to it. [to_lifeboat] -> lifeboat_end
+
+:: front_end
+You lead three thousand people out of the sea and up the beach to the whole town's cheering.
+{if pulled_bridget}
+And before Bridget can give you the towel, you grab her hand. And pull her. Fleece and bobble hat and all. Into the sea. And she screams. And goes under. And comes up. For the first time in her life. In the sea on New Year's morning. And the whole promenade cheers her louder than anyone.
+{else}
+And you run up the beach. To the steps. And up them. In gold. Dripping. In front of the whole town. And turn round at the top. And bow. And ten thousand people cheer.
+{/if}
+And later, in the warming tent, with soup and a blanket and a fire, Bridget counts the money. And it's more than any year. By double. Because the photographs went round the town before you were even out of the water.
+And the next New Year's morning, on the poster for the dip, there's a photograph of a woman in gold, dripping, with a tinsel crown on sideways, running up a frozen beach at the head of three thousand pirates and penguins, with her arms up.
+!end the_front
+
+:: buoy_end
+You swim out to the red buoy and float there alone, past everyone, in the winter sun.
+And you stay. Longer than two minutes. Much longer. Floating. Beside the buoy. In the middle of the bay. With Hamid holding on, watching. And the beach far away. And the town. And the noise. And the sun. And the sky.
+And it isn't cold. It's quiet. Completely quiet. Out here. Just the water lapping at the buoy, and the gull, who has come back, and your breathing.
+And eventually Hamid says, gently: Now. And you swim back. Slowly. Side by side. To the beach. Which has emptied. The three thousand have gone to the warming tent. The promenade has gone home for lunch. And there's just Bridget, at the water's edge, with a towel, and Ethel, in her robe, with a flask of tea.
+ethel: Sixty years. Nobody's gone out to the buoy. Not even me.
+And she gives you the flask. And it's the best tea in the world.
+And the three of you sit on the steps of the beach huts, in the low sun, wrapped in towels, a woman in gold, a woman in a bobble hat and a woman of eighty-eight in a flowered cap, and pass the flask round, and watch the red buoy bobbing far out in the bay, with the gull back on top of it, until the tea is gone.
+!end the_buoy
+
+:: lifeboat_end
+The lifeboat crew pull you aboard and give you the honour of firing the last maroon.
+You wade out. To the lifeboat. And the crew lean over. And pull you aboard. Dripping. In gold. Into the orange boat. And wrap you in a foil blanket. And sit you in the bow. And the coxswain, a big woman in a yellow drysuit, hands you a long tube with a cap on it.
+The coxswain says: The last maroon. Ends the dip. Always fired by the crew. Today, by you.
+And you hold it up. Over the bay. In the foil blanket. With your crown on. And pull the cord.
+Bang. And a puff of red smoke. High over the sea. And the whole town looks up. And on the beach, three thousand people in towels and torn fancy dress cheer as if it were midnight all over again.
+And then the lifeboat takes you round the bay. Slowly. Past the pier. Past the buoy. Past the whole promenade. With you standing in the bow, in gold, wrapped in silver foil, waving. And ten thousand people waving back.
+And the next year, the lifeboat crew vote. And make you an honorary member. And every New Year's morning after that, the dip ends with the same bang, fired from the bow by a woman in a tinsel crown.
+!end the_lifeboat
