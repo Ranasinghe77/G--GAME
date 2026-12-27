@@ -1,0 +1,64 @@
+== 3 | Half Past Eleven | palace-corridors
+
+:: lucian
+At half past eleven, in a quiet corridor off the ballroom, the old man in the plain black mask is waiting for you.
+He takes his mask off. He's seventy. Tall and thin and very straight, with white hair and a face like an old map, and a ring of iron keys on his belt.
+lucian: Lucian. I keep the palace. I've kept it thirty years. Before that, I was a footman here. I carried trays at the last great ball. Forty years ago.
+lucian: There was a woman at that ball in a gown of feathers. Nobody knew who she was. At midnight, she was gone. Nobody ever found out.
+lucian: You have half an hour before midnight. I know every door in this palace. I can show you three things nobody at this ball has seen.
+lucian: Or you can go back to the ballroom, and let them keep looking.
+He holds up the ring of keys.
+? The old keeper of the palace has taken off his mask and is offering to show you secret parts of the palace before midnight.
+* Go back to the ballroom, and find Odette, who made your gown. [back_to_ballroom] -> odette
+* Ask him to take you down to the old wine cellar. [to_cellar] -> the_cellar
+* Ask him to take you up to the roof. [to_roof] -> the_roof
+
+:: odette
+In the ballroom, by a pillar, a woman in a plain silver mask is watching you come back.
+Odette Marlowe. Sixty-six. Small and grey-haired, with pins still stuck in the front of her dress and a tape measure round her neck. She made the gown. She's been watching it all night, Isadora told you, from behind a pillar.
+She takes off her mask. Her eyes are wet.
+odette: Forty years ago, I made a gown like that. For myself. Black feathers. For the last great ball in this palace. I sewed every feather myself.
+odette: I put it on. I stood at the top of those stairs. And I couldn't go down. I went home. I hung it in a wardrobe. It's still there.
+odette: I wanted to see somebody go down. In feathers. And let them look.
+She reaches out, and smooths a feather on your shoulder.
+? The woman who made your feather gown has told you she once made one for herself and couldn't wear it, and she's been watching you all night.
+* Ask her to dance with you, in the middle of the floor, in front of everyone. [danced_odette]
+    You ask her to dance. In the middle of the floor. In front of everyone. And she shakes her head. And you hold out your hand anyway. And she takes it. And you dance with her, the woman in feathers and the woman with pins in her dress, under the chandelier, and the whole ballroom makes room, and watches.
+* Take off one of your feathers and put it in her hair. [feather_hair]
+    You take off one of your feathers. A long black one, from the shoulder. And put it in her grey hair. Above her ear. And she touches it. And laughs. And cries. And says: There. Now I've worn it. And the people round you, who heard, clap, very softly.
+* Ask her to go home and fetch her gown, and wear it to the unmasking. [fetch_gown]
+    You ask her to go home and fetch her gown. And wear it. Tonight. To the unmasking. And she stares at you. And then she looks at the clock. And says: I live ten minutes away. And she runs. In her pins. Out of the ballroom. And comes back at five to twelve, in black feathers, out of breath, at the top of the stairs.
+-> midnight_waltz
+
+:: the_cellar
+Lucian takes you down. Down and down. Stone stairs, in the dark, with a candle. Into the cellars under the palace.
+And it's cold. After the hot ballroom. Cold stone, and the smell of old wine and earth, and racks of bottles going back into the dark, hundreds of years of them, covered in dust.
+And at the end of the cellar, a table. Old. Long. And on it, candles. And a bottle. Very old.
+lucian: The last bottle from the last great ball. Forty years in this cellar. Isadora's prize is its brother.
+lucian: The woman in feathers forty years ago came down here. Before midnight. With a footman. She drank one glass from this bottle, and left the rest. And was gone.
+He looks at you.
+lucian: I was the footman.
+He pours two glasses.
+? The old keeper has taken you to the cold palace cellar and poured two glasses from a forty-year-old bottle, and told you he was the footman forty years ago.
+* Drink a glass with him, and ask who the woman was. [asked_who]
+    You drink a glass with him. In the cold. By the candles. And ask him who the woman was. And he smiles. A very old, very slow smile. And says: I never knew. She never took her mask off. She said: Some things should stay mysteries. And then he looks at you, in your mask, and says: But not you, I think.
+* Drink a glass, and sit up on the old table in your feathers, and toast the woman. [toasted]
+    You drink a glass. And sit up on the old table. In your feathers. In the candlelight. In the cold cellar. And raise your glass. To the woman forty years ago. And he raises his. And you drink. And he says, very quietly: She sat exactly there. Exactly like that.
+* Take the bottle, and carry it back up to the ballroom to share with everybody. [took_bottle]
+    You take the bottle. And carry it back up. Up the stone stairs, out of the dark, into the hot gold ballroom. In your feathers. Holding a forty-year-old bottle over your head. And give a sip to everybody you pass. Until it's empty. And Lucian, behind you, is laughing for the first time in years.
+-> midnight_waltz
+
+:: the_roof
+Lucian takes you up. Up and up. Narrow stairs, then a ladder, then a little door. Onto the roof of the palace.
+And it's the whole night. The roof is flat, lead, with stone urns along the edge and a low balustrade, and above it the whole sky, full of stars, and a full moon. And below, the palace gardens, silver, with their hedges and fountains and statues. And the town, far off, lit. And the warm wind.
+And through the great glass dome in the middle of the roof, you can see straight down into the ballroom. The chandeliers. The black floor. Four hundred masks, dancing, tiny, gold.
+lucian: The dome. If you stand on the glass, they can see you from below. A shape. Against the moon.
+lucian: The woman in feathers did, forty years ago. For one minute. Everybody looked up.
+? The old keeper has taken you onto the palace roof, and through the glass dome you can see the masked ball dancing far below.
+* Step out onto the glass of the dome, in the moonlight, and stand there for a minute. [stood_dome]
+    You step out onto the glass of the dome. Carefully. In your heels. Onto the old iron frame. In the moonlight. And stand there. A black feathered shape, against the moon, on the glass. And below, in the ballroom, somebody looks up. And points. And then four hundred masks are looking up at you. And the band stops.
+* Dance on the roof in the moonlight, where nobody can see you but Lucian. [danced_roof]
+    You dance on the roof. In the moonlight. Where nobody can see you. Nobody but Lucian, and the moon. Slowly. To the music coming up faintly through the dome. In your feathers. Barefoot on the warm lead. And he leans on the balustrade and watches. And says nothing. And you dance until the music stops.
+* Lie down on the edge of the glass dome, and look down at them through it. [lay_on_dome]
+    You lie down on the edge of the glass dome. On your front. In your feathers. And look down at them through it. Four hundred masks, dancing, far below, under the chandeliers. Not knowing you're there. And you watch them for a long time. And then one of them looks up. And sees you. And waves.
+-> midnight_waltz

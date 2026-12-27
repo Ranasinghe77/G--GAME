@@ -1,0 +1,99 @@
+== 4 | Midnight | ballroom-midnight
+
+:: midnight_waltz
+At five to midnight, the band plays the last waltz before the unmasking.
+And everybody dances. All four hundred. Under the three chandeliers. On the black glass floor. In their masks. For the last time tonight.
+{if fetch_gown}
+And at the top of the stairs, out of breath, there's a second woman in black feathers. Odette. In the gown she made forty years ago. Coming down. Slowly.
+{/if}
+And Isadora finds you on the floor. And takes your hands. And says, very fast: Five minutes. At midnight, the bell rings. Everybody unmasks. If you're going to go, go now. The garden door's at the end of the mirror room. Or there's the balcony, over the fountain court. Or you can stay. In the middle. And let them see.
+And all round you, four hundred masks are turning to look at the woman in feathers. Because they know. It's nearly time.
+? It's five to midnight, the last waltz is playing, and your friend says you can stay in the middle for the unmasking, or slip away.
+* Stay in the middle of the floor, under the chandelier, and wait for the bell. [stayed_middle] -> the_clock
+* Slip through the mirror room and out into the fountain court. [to_fountain_court] -> the_fountain_court
+* Run up to the balcony over the fountain court, where the whole ball can see you from below. [to_balcony] -> the_balcony
+
+:: the_clock
+You stay in the middle of the floor. Under the great chandelier. In the black feathers. And the ball makes a circle round you. Four hundred masks. And the band stops.
+And the clock in the gallery begins to strike.
+One. Two. Three.
+And on every stroke, a mask comes off somewhere in the circle. A wolf. A sun. A peacock. A devil. Faces, under them. Laughing. Flushed. People you half know, and people you don't.
+Nine. Ten. Eleven.
+And everybody is looking at you.
+Twelve.
+? The clock has struck twelve, everybody in the circle has unmasked, and four hundred faces are waiting for you.
+* Take the mask off slowly, with both hands, and look at them all. [slow_unmask]
+    You take the mask off slowly. With both hands. Feather by feather. And lower it. And look at them. All of them. Four hundred faces. With your own face. And there's a silence. And then somebody, at the back, shouts your name. And it's right. And the whole ballroom roars.
+* Toss the mask straight up into the chandelier, and laugh. [tossed_mask]
+    You toss the mask straight up. Into the air. Towards the chandelier. And it catches on the crystals. And hangs there. A black feathered bird's face, swinging in the light, above you. And you laugh. Bare-faced. In the middle of four hundred people. And they laugh with you, and cheer, and the band plays a fanfare.
+* Ask Isadora to take it off for you, in front of everyone. [isadora_unmasks]
+    You ask Isadora to take it off for you. In front of everyone. And she comes into the middle of the circle. And reaches up. And unties the ribbon at the back. Very slowly. And lifts it away. And four hundred people see your face. And Isadora whispers: Nobody guessed. Not one. And the room explodes.
+-> the_end
+
+:: the_fountain_court
+You slip through the mirror room, past the candles, out through a little glass door, into the fountain court.
+It's a courtyard in the heart of the palace. Open to the sky. Paved in old stone. With a fountain in the middle, a stone woman pouring water from a jar. And moonlight. And roses climbing the walls. And it's empty.
+And behind you, through the windows, you can hear the clock start to strike. And the ballroom cheer, mask after mask.
+And you're alone. In the moonlight. By the fountain. In your feathers and your mask.
+And then the windows of the ballroom fill with faces. Unmasked. Looking out. Looking for the woman in feathers. And seeing her. Down there. By the fountain. In the moon.
+? You've slipped out into the moonlit fountain court as midnight strikes, and the whole unmasked ball is crowding the windows to look down at you.
+* Step into the fountain, under the stone woman's jar, and let the water pour on you, still masked. [into_fountain]
+    You step into the fountain. Over the stone rim. Under the stone woman's jar. And let the water pour on you. On your mask and your feathers and your bare back. Still masked. In the moonlight. And four hundred faces at the windows gasp. And the feathers go dark and sleek and heavy, and you tip your face up, and laugh.
+* Wave up at the windows, still masked, and blow them a kiss. [waved_masked]
+    You wave up at the windows. Still masked. And blow them a kiss. And four hundred faces wave back. And shout. Take it off! Take it off! And you shake your head. And put your finger to your lips. And they groan. And laugh. And keep shouting.
+* Take off the mask, alone in the courtyard, where only the windows can see. [unmasked_alone]
+    You take off the mask. Alone. In the moonlit courtyard. Where only the windows can see. And look up at them. And they're very far up, and the moon is in their eyes, and they can't quite see your face. And they lean out further. And you smile. And they still can't be sure.
+-> the_end
+
+:: the_balcony
+You run up the little stairs to the balcony over the fountain court.
+It's stone. Carved. Hanging over the courtyard and the moonlit fountain. And the ballroom's tall windows open onto it. So that when the clock starts to strike, and the ball turns round, the first thing four hundred people see through the windows is you. On the balcony. In the moonlight. In your feathers. With your back to the courtyard. Facing them.
+One. Two. Three.
+And they come to the windows. And through them. Out onto the balcony. Unmasking as they come. Crowding round you. Close. Very close.
+Eleven. Twelve.
+? You're on the balcony over the moonlit fountain court as midnight strikes, and the unmasked ball is crowding out onto it round you.
+* Climb up onto the balustrade, and take the mask off standing on it, above the courtyard. [on_balustrade]
+    You climb up onto the stone balustrade. Above the courtyard. In your heels. In the moonlight. And stand on it. And take the mask off. Standing. Above everybody. And four hundred faces look up at yours. And then you drop the mask. Over the edge. Into the fountain below. And the balcony roars.
+* Let the crowd guess one last time, and take the mask off when somebody gets it right. [last_guess]
+    You hold up your hand. And let them guess. One last time. And they shout names. Dozens. Hundreds. And you shake your head, and shake your head, and then a quiet voice at the back says your name. And it's the old man. Lucian. And you take your mask off, and look at him, and the balcony goes mad.
+* Keep the mask on, and walk through them all back into the ballroom, and out the other side. [kept_on]
+    You keep the mask on. And walk through them all. Back through the window. Into the ballroom. Across the black glass floor. Through four hundred unmasked people, who part for you, and stare, and say nothing. Still masked. The only one. And up the great staircase. And at the top, you turn. And look down at them all.
+-> the_end
+
+:: the_end
+It's past midnight. The ball is roaring. Isadora is holding up the forty-year-old champagne. The garden door is open to the moonlit hedges. And Lucian has taken the ring of iron keys off his belt.
+? The masked ball is over, and you can choose how it ends.
+* Let the whole ball see who you are, and take your bow. -> unmasked_end
+* Slip out through the garden door into the night. -> the_gardens
+* Go to Lucian and his keys. -> the_keys
+
+:: unmasked_end
+You let them see.
+Whatever you did with the mask, it's off now. And you walk back into the middle of the ballroom, under the chandelier, bare-faced, in your black feathers, and four hundred people make a circle, and cheer, and Isadora hands you the forty-year-old champagne, because nobody guessed, so the prize goes to the mystery.
+And you open it. And share it. With everybody. A thimbleful each, from four hundred glasses.
+And the band plays until four. And you dance with everybody. The wolf. The sun. The peacock. The fox who caught the feather. Odette. Lucian, very slowly.
+The next week, the town paper has a whole page on the ball. And in the middle, a photograph. Taken from the gallery, at the stroke of twelve. A circle of four hundred people with their masks in their hands. And in the middle, a woman in black feathers, with her face lifted, laughing.
+Underneath, it says: She was the mystery. Nobody guessed. Everybody will remember.
+!end the_unmasking
+
+:: the_gardens
+You slip out through the garden door.
+Down the back steps. Out into the night. Into the palace gardens. Silver in the moonlight. With tall clipped hedges and stone statues and fountains and gravel paths that crunch under your heels, and then don't, because you've taken them off.
+And behind you, the palace. All its windows blazing gold. The music. The cheering. Four hundred people, unmasked, looking for the woman in feathers. Who's gone.
+And you walk. Barefoot. Through the hedges. Into the maze. In the black feathers. With the mask still on. In the moonlight. Alone. And nobody follows. And nobody finds you.
+And at the heart of the maze, there's a little stone bench. And you sit on it. And take off the mask. And put it on the bench beside you. And look up at the moon.
+The next day, the whole town is talking about the woman in feathers who vanished at midnight. Just like forty years ago. And nobody ever finds out who she was.
+Except Lucian. Who finds the mask on the bench in the maze in the morning. And keeps it. In a drawer. With another one, just like it, forty years old.
+!end the_gardens
+
+:: the_keys
+You go to Lucian.
+And he holds out the ring of iron keys. All of them. Heavy. Old. Rusty and polished at once.
+lucian: Thirty years I've kept this palace. And for thirty years, it's been empty. Dust and pigeons. The family can't afford it. They want to sell it to a hotel.
+lucian: Tonight, it was full. Because of the woman in feathers. Isadora says the family has been here all night, watching. They've changed their minds. They want a ball. Every midsummer. And a keeper who will throw it.
+lucian: I'm seventy. I can't throw a ball. I can only open doors.
+lucian: You'd have every key. Every door. The ballroom. The mirror room. The cellar. The roof. And every midsummer, you'd choose who comes down the staircase in feathers.
+He puts the keys in your hands.
+Odette, beside him, says: I'll make the gowns. Every year.
+And every midsummer after that, the old palace blazes with light, and four hundred masks dance under the chandeliers, and at nine o'clock somebody new appears at the top of the great staircase in black feathers, and the whole room stops. And you watch from the gallery, with a ring of iron keys on your belt.
+!end the_keys
