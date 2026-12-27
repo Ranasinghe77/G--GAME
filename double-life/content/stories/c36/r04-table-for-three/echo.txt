@@ -1,0 +1,58 @@
+:: hook
+There are place cards on your kitchen table. They're cut out of a cornflakes packet.
+KETTLE, says one. TOASTER. THE GOOD KNIFE. They're all sitting there already, dead straight, with napkins round them. There's one chair free. *YOU*, it says there. *EVENING DRESS*.
+"She's in the long T-shirt," whispers the toaster. "Is that evening dress?"
+"It is on HER," breathes the kettle.
+"Don't STARE."
+You've got bare legs and one sock. The lamp over the table's turned itself a little so that you've got better light.
+? They're all looking straight ahead, extremely politely. The good knife's blushing right up to the handle.
+* Sit down. "Good evening." Cross your legs. [exposure+7]
+    The toaster's popped. "Sorry," it says. "Sorry. Sorry."
+* Swap the cards. Put the kettle next to the knife. [leverage+7]
+    There's a silence. "We've never really TALKED," says the knife.
+* Refuse. Take off the sock. "Now it matches." [thrill+7]
+    Somewhere a teaspoon's fainted.
+
+:: echo_chiahao {if end=small or end=seventeen or end=takeaway or end=one}
+~ chiahao
+< It's the 15th
+* > I haven't got any money [leverage+7]
+    < Then I'll have to take tomatoes
+    < I'm downstairs. I've been downstairs since the 14th
+* > What are you wearing? [exposure+8]
+    < Overalls. There's a button missing. I've written down where
+* > Have you eaten? [reputation+7]
+    < No
+    < I mean, that's why I'm writing
+
+:: echo_wenling {if end=glass or end=plan or end=seventeen}
+~ wenling
+< A question of form, {name}. If somebody has fallen asleep on one's shoulder and is snoring. How long does one hold still?
+* > Till he wakes up [reputation+7]
+    < That's what I thought. It's been four hours. My arm has died. It was a good arm
+* > Snore back [thrill+7]
+    < He's smiling
+* > You could blackmail him with it [leverage+7]
+    < I've recorded it. For myself
+
+:: echo_bowen {if end=view or end=glass or end=takeaway or end=plan}
+~ bowen
+< HOW DO YOU TURN OFF CAPITALS
+* > Why would you want to? [reputation+6]
+    < SHE SAYS IT'S LIKE SITTING NEXT TO A LOUDSPEAKER
+    < SHE SAID IT NICELY
+* > Fold her something [thrill+7]
+    < I'VE GOT 212 CRANES. WE CAN'T OPEN THE CUPBOARD
+* > Shift key, left [leverage+7]
+    < oh
+    < now i feel naked
+
+:: echo_hsiang {if end=one or end=view or end=plan or end=takeaway}
+~ hsiang
+< There's still soup. I'm only saying
+* > What sort? [thrill+6]
+    < The sort that one eats sitting down
+* > I'm not dressed [exposure+8]
+    < It's soup, {name}. It's seen worse. It's seen the general
+* > Save me some [reputation+7]
+    < I've been saving it since 1983
