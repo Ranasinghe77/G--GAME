@@ -1,0 +1,155 @@
+== 3 | Six o'clock | the power's back, the chandeliers, all of it at once | wilhelmina calm, joost calm, tijmen calm
+
+:: g1_unveiling
+!show wilhelmina calm
+!sound applause
+At six the light comes on.
+Four hundred bulbs, all at the same time. You'd nearly got used to the dark. You've played eight hours of statues, and nobody's caught you, or nobody's said so. You're standing back on your plinth, by the entrance, hat at your shoulder, and there's not a shadow left on you for as much as a freckle to hide in.
+The doors have been opened. They've been invited for the unveiling: the mayor, the papers, two television teams, everyone who's got a clean shirt left. Behind them the square's looking in. At the very front, in the place of honour, stand the forty. They're filthy, they're dead tired, and they've got their deeds in their hands.
+{if way=window}
+{readledger or squeakedtijmen ? The ledger's lying in the glass case, a heap of grey pulp. One can still make out *widow*. | You've still got water in your ear. The policeman's saluting you.}
+{/if}
+{if way=banquet}
+{gavegeesje or boreminutes ? Geesje's put on lipstick. She's done it without a mirror. There aren't any left. | Napoleon's standing next to you again. He's shorter than he used to be.}
+{/if}
+{if way=workshop}
+{protectedwax or hidledger ? Wilhelmina isn't looking at you. She's got plaster on her eyelashes. | The other plinth's empty. Nobody can say since when.}
+{/if}
+!heart
+~ label
+< Last line, {name}. I'm going to pull the cord, and they'll all hold up their deeds. And you'll STAND there. Wax. You'll have done it. I'll sell you as my masterpiece, and you'll come back every night. Or you move, and it's prison
+~ label
+< Nobody'll ever know. You win, I win. You've only got to keep your mouth shut while forty people cry. You could always do *that*
+"Ladies and gentlemen!" cries Wilhelmina. "The woman who sold a bridge!"
+? The cord hisses through the rings. Four hundred bulbs, a thousand faces, forty deeds. You can feel a drop of sweat setting off.
+* Stand still. One second longer. Then lower the hat, step down and say: "Good morning. That's me." [reputation+18, exposure+15, steppeddown] -> g2_voice
+    It's only a hand's breadth down. It's the highest step you've ever taken.
+    Your bare foot's on the marble. It's cold. It makes a noise: pat. A dummy doesn't go pat.
+    "Good morning," you say. Your voice's rusty, it's been standing for eight hours. "I'm {name}. I'm not wax. I sold it to you, all of you. I knew every time that I was going to do it *again*."
+    You hold the hat in both hands in front of you and notice it, and put it down on the floor. So. A thousand people. Nobody takes a picture. You're standing there, naked in the light of four hundred bulbs, with dirty feet, and the blush rises from there right up into your hair, slowly, everybody can watch it, there's no mechanism in the world that can do *that*.
+* Stand still and SCREAM. Without moving a muscle. Let them find out for themselves where that's coming from. [thrill+17, exposure+15, screamedstill] -> g2_voice
+    It begins very low. The mayor thinks that it's the air conditioning.
+    It gets louder. You're standing there, bare, one foot forward, hat at your shoulder, chin up, mouth closed at first and then not any more. It's been in there since ten o'clock last night. It's got forty hands in it and forty sums, a sob on your shoulder. It comes out of you like steam. The chandeliers are jingling. A thousand people have clapped their hands to their ears.
+    You haven't got any words. It just goes on till you're empty.
+    Then it's still. You haven't moved an inch. Only you're scarlet from your forehead to your toes, and tears are dripping from your chin, *plip, plip*, on to the brass plate.
+    "That," says Tijmen into the silence, "wasn't the *heat*."
+* "Hold your deeds higher. And now read out what's written there, all at once. LOUDLY." [leverage+16, reputation+15, choirdeeds] -> g2_voice
+    The statue's talking. They're so tired that they do it.
+    "'*THE UNDERSIGNED,*'" read forty voices, ragged, hoarse, "'*OWNER OF THE BLUE BRIDGE, SELLS THE SAME, WITH ALL ITS LAMPS...*'" The mayor's lips are moving. The television people are reading along. You've climbed down among them, you're walking through the rows, naked, from one to the other, and look at the sheets over their shoulders. *Your* signature. It's so elegant. It's got a swirl.
+    "'*...TO THE BEARER, FOR EVER.*'" It echoes.
+    You're standing in the middle of forty people with nothing on you except for what they've left on you during the night. You're blushing, you've got to hold on to somebody, it's Dirk.
+    "I did that," you say. "Forty times. It's *me*." "We know," says the baker. He's gone red, too. "We've known since the soup."
+* Refuse the last line. Kick the label right through the hall. "Read out what's been written there ALL NIGHT!" [leverage+18, thrill+16] -> g2_voice
+    *Ping!* It skids over the marble, sparks fly from it, it stops right between the mayor's shoes.
+    He bends down. He adjusts his glasses. It's got a memory. "'*If you flinch, I'll read your ledger out loud,*'" reads the mayor. He scrolls. "'*Forty people who don't know that you can hear them.*' '*Page one.*' '*I decide who opens you.*'" He's looking up. "What IS this?"
+    "That's a private correspondence," says Wilhelmina, as white as her coat.
+    "It's BLACKMAIL," says the policeman, delighted.
+    You've got your foot in your hand. It hurts. You're hopping on one leg in front of the press of the entire province, bare, burning, swearing. "It's all TRUE, though!" you shout. "What she's got on me! I DID it! She's a beast, and I'm a *crook*, you can write that down in one line!"
+
+:: g2_voice
+!show joost worried
+!sound click
+{steppeddown ? The hat's lying on the floor between you and them. | {screamedstill ? Your ears are ringing. | {choirdeeds ? Dirk's still holding you up. | You've broken your little toe.}}}
+It crackles. It's in the headsets. All forty have still got them on, round their necks, over their ears.
+"The, er," says the dark voice. "The guide would like to say something. It isn't in the *script*."
+!clue live
+Somewhere there's a creaking. A flap opens in the floor, just next to Napoleon. A man's climbing out, blinking, tall, stooped, with a headset and a notebook, and a glass with one green eye in it. He's got cobwebs on his shoulder. He's holding a microphone in front of his mouth, and when he opens it, it comes out of forty headsets at *once*.
+!heart
+"I'm not a recording," says Joost. "They'd run out of money for a recording. I've been sitting down there for three years. I've got a periscope." He's turned a dark red. "I noticed it at eighteen minutes past ten. She'd got gooseflesh. I know every figure in here, none of them's ever done that. I ought to have rung the police."
+He looks at his notes. They're blank.
+"I've lied to you the whole night. *The wax reacts to the heat. It's a mechanism. They found it in the Vatican.*" He swallows. "I've never made up so much in my life. I don't know why. She was standing there and *listening* to you. None of them has ever done that, either."
+He hasn't looked at you yet, he's been looking at the floor. Now he does. He sees you straight ahead, not from below, not through a tube, with nothing on and dirty feet, a metre away. His microphone picks up how he *breathes in*. A thousand people hear it.
+You know that voice. You've had it in your ear for eight hours. It had said, *there's a glass of water.*
+? The blush comes, and this time you'd like to hold the *hat* in front of it.
+* Take the microphone out of his hand. "He's lied because of ME. Put it all on my account." [reputation+17, thrill+13, clearedjoost] -> g3_bridge
+    "There's no need to..." says Joost, without a microphone. He's got a much smaller voice like that.
+    "Forty-one," you say. "That's him. Put him down. I've made him a liar in a single night, and he'd been an honest man for three *years*." It's echoing out of forty headsets. You're standing next to him, bare, shoulder to shoulder, he smells of cellar and pencil. You feel the hairs on his arm.
+    "It was really quite nice," says Joost.
+    "What?"
+    "The lying." He's looking at your ear, very hard. "I'd never been so *awake*."
+    You've got to laugh. It goes out over the microphone, a thousand people get to hear it, a bit wet. You're blushing from your naked shoulder outwards, exactly where he's standing. He hands you the glass with the eye in it. It's a green one. You don't know *what* for.
+* "What did you see? From down there? Say it. On the air. You're the only one who was watching the whole time." [exposure+16, leverage+14, askedjoost] -> g3_bridge
+    He looks at the mayor. He looks at you. You nod. You've put your arms down.
+    "Figure 41," says Joost. He's closed his eyes, he can do it better like that. "Height one metre seventy. Naked. Scar on the right. At 22.40 somebody puts a hand on her cheek, and she stops breathing. At one she thinks that she's alone, and practises a sentence. I couldn't make it out. It began with *I'd*." It's as quiet as a museum. "She had a great many chances to run away. I counted seven doors. Three weren't locked."
+    You hadn't known that.
+    You're standing in the light, bare from top to toe, and listen to yourself being described, and it isn't at all like the label did it. You're blushing so much that he opens his eyes, as though he'd felt it.
+    "Colour," says Joost to a thousand people. He's searching for it. "I'd have to... I haven't got a *word* for it."
+* Turn to the forty. "You KNEW it. The soup. The caravan. The peppermint. Since when? Why did none of you say anything?" [reputation+16, exposure+14, askedforty] -> g3_bridge
+    They're looking at their shoes. It's extraordinarily embarrassing for them.
+    "I felt your pulse," says Tijmen. "At the beginning."
+    "I thought: *that sweats like a person,*" says the fish woman. "But then I'd have had to be so *angry*."
+    "It's not so easy," says the baker, "to shout at somebody who's got nothing on."
+    You stare at them. Forty people, and you'd thought that you were the one with the secret. You're naked, you'd been as naked as that the whole time, for people who'd known *precisely* what they were looking at. It catches up with you all at once. You're going red in layers.
+    "I wanted to see how long you'd hold out," says Dirk. "And then I hoped that you'd stay." Geesje pats her hair. "I'd noticed nothing at all," says Geesje. "I just thought that you were a nice *figure*."
+* Refuse to let him off. "You had a TELEPHONE down there, and WATCHED?" Go for him. [thrill+17, leverage+13] -> g3_bridge
+    "I put out a glass of WATER!" says Joost.
+    "ONE!"
+    You've got him by the lapels. He's a head taller than you, and he's backing away, past Napoleon, "I said *tension in the calves*! I was IMPROVISING!" It's all coming out of the headsets, a thousand people are listening in. "I said the VATICAN!" "I had HONEY in my NAVEL!" "I KNOW!" shouts Joost, crimson. "I had to turn the PERISCOPE round!"
+    You stop. You're holding on to him, bare, panting, on tiptoe, nose to nose with a stranger whom you've got to thank for not being in prison. His heart's going like yours.
+    "You turned it round?" you say.
+    "To the wall," says Joost. "For four minutes. It's a very *nice* wall."
+    You notice that you've got nothing on. It's ridiculous. You've known it for eight hours. You let go of his lapels as if they'd been turned on.
+
+== 4 | The stamp | twenty past six, a very old lady with very good glasses | geesje smile, wilhelmina calm, joost soft
+
+:: g3_bridge
+!show geesje calm
+!sound paper
+{clearedjoost ? Someone's hung a tablecloth round you. It slips off. You leave it. | {askedjoost ? He's writing something down. He crosses it out. He's looking for that word. | {askedforty ? "So you all *watched*," you say. They nod. They're blushing in rows. | There's a button in your hand. It's his.}}}
+"May I say something, too?" asks Geesje.
+She's put on her other glasses. She's got her deed, it's in a plastic cover. She's got something else from her handbag, it's yellow and has been folded eight times.
+"I only noticed it last night," says Geesje. "When I was sitting there with her. I was looking at the stamp. Henk had one just like it at work. They were only given to..." She's searching for it on her hand. "*Owners*," she reads.
+!clue stamp
+!heart
+"That's Henk's list," says Geesje. "Bridge department, private crossings. There aren't many. Number nineteen: *Blue Footbridge, iron, one lever. Owner:* and there's a name, and it's hers. It's her grandfather's." She's pushing it over to the mayor. "He painted it himself every spring. Henk used to hold the pot for him."
+!clue blue
+You see him in front of you. Blue fingernails at every Sunday lunch. *The boat*, he'd said. He hadn't had a boat. You'd never asked.
+It's so quiet that one can hear the wax.
+"Then that means," says the mayor slowly. He's comparing them, signature, stamp, seal. "Then these contracts are... I'm afraid that they're *valid*." He looks at the forty. "You own a bridge. All of you. You've owned it for a year."
+"But I LIED!" you say. "I was SWINDLING you!"
+"You did that very badly, then," says the mayor.
+You're standing there in the light, bare and bright red. You'd lied to them forty times, and every time it'd been the truth. You've never been so *ashamed* of anything.
+Wilhelmina has sat down on the empty plinth. "Share number one," she says to nobody. "I could've put him up."
+Forty people are holding a sheet of paper as if it were alive.
+? They're looking at you. Outside a swing bridge's bell is ringing, it's very small, it's very *blue*.
+* "Then what are you standing there for? It's YOURS! Has any of you ever OPENED it?" Out, everybody! [thrill+16, reputation+14] -> z_company
+    "Is there a lever?" asks the baker.
+* You need some air. Through the crowd, over the square, to the water. It's too much, it's too hot, everybody's looking. [exposure+9, thrill+7] -> g4_canal
+    They let you through. A bare woman with wax in her hair. It's *Saturday*.
+* Refuse to be out of it because of a stamp. It's still fraud. Down through the flap, into the cellar. [leverage+9, reputation+7] -> g4_cellar
+    It smells of pencils. It's cool.
+
+:: g4_canal
+!show geesje soft
+You're sitting on the edge of the quay, your naked behind on warm stone, feet dangling over black water. It's a quarter to seven, and it's already thirty-one degrees. People are going past you to buy bread. "Good morning," they say, stare, and say it again. Your shoulders are burning. You blush at every single one of them, out of sheer politeness.
+A hundred metres further on, there it is. It's really small. It's got a railing, three lamps, and it's as blue as something out of a paintbox. There's a crowd on it already. They're all looking for the *lever*.
+!heart
+A lighter's lying under it, long, low, white, steaming. ICE FOR THE NORTH, it says. The skipper's scratching his head because he can't get through.
+Next to you somebody's sitting down, with a lot of rustling. A sun hat, a handbag. "I've written it down," says Geesje, and shows you her wrist. SHE WAS SORRY. "Otherwise I'll have forgotten by tomorrow. I forget such a lot, you know. I'll be angry again *tomorrow*."
+In your hat, which somebody's brought after you, there's a card. A gentleman from an investment house. *Brilliant. We've got a lighthouse. Fifty-fifty?*
+? You've got four things in front of you, and nothing on. The water smells of tar and cucumber. Somebody up there on the bridge is shouting your *name*.
+* Geesje. "What time do you get up? I'll come and tell you again. Every morning, if you've forgotten it." [reputation+19, thrill+6] -> z_peppermint
+    "At nine," says Geesje. "Bring rolls."
+* The card. A lighthouse. You could just look at it. It wouldn't even be a lie. [leverage+11, thrill+6] -> z_nobody
+    You've got such a *trustworthy* face now. It's been in the papers.
+* The lighter. Forty tonnes of ice, and the skipper's looking for somebody to steer. [thrill+15, exposure+5] -> z_barge
+    "Have you got any experience?" he asks. "With ice," you say, "yes."
+* Refuse to decide anything at thirty-one degrees. Just let yourself fall forward. [exposure+9, thrill+12] -> z_swim
+    It's a metre and a half down. It takes a *lovely* long time.
+
+:: g4_cellar
+!show joost calm
+So this is where he's been. A stool, a lamp, a brass periscope with a cushion on its handle, forty small switches. A thermos flask. On the wall there are three hundred pieces of paper, each with one figure on it, and what one could say about it if anybody ever *listened*.
+Number 41 has got a whole row to herself. He'd written it tonight, in the dark. The pencil's gone through in one place.
+You're standing there, bare, on a cold stone floor, and read what it says. *Knee: left one's nicer. Laughs inside. Took the shawl off a queen. Shoulders like somebody who's never had to carry anything and has started today.* You can feel each of the lines on your skin as you're reading it. You blush, all by yourself, by the light of a forty-watt bulb.
+!heart
+He's come down after you. He's stopped on the third rung. "I'm no good at being looked at," says Joost.
+Overhead they're walking about, a thousand feet, somebody's crying, somebody's laughing. The bell. On the desk lies the key to the bridge, it was on Henk's list, stuck on with tape. And through the far end of the cellar runs a set of footprints, bare, narrow. They're going to the coal hatch. They've got a slight gloss to them, like *candles*.
+!clue second
+? The bulb's humming. He's reached for the switch. "On or off?" he asks. It's the first question all night that nobody else can hear.
+* "Off. And then say it again. The bit with the knee. From close up." [thrill+17, exposure+8] -> z_voice
+    *Click.* "Figure 41," says somebody, very near and rather *hoarse*.
+* The key. "I sold it, so I'll look after it. And I know now what I'd like to be PAID with." [leverage+18, reputation+8] -> z_toll
+    "What with?" asks Joost. He's already got his pencil out.
+* Refuse the bulb and the key. Follow the footprints. Crawl out through the coal hatch. [thrill+15, leverage+8] -> z_rotterdam
+    There's a bit of real hair on the *latch*.

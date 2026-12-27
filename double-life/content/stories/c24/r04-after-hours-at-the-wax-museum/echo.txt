@@ -1,0 +1,61 @@
+:: hook
+There's a shop window mannequin in the lift. She's got on your winter coat.
+"Fourth floor, please," she says.
+You press the button. You look straight ahead, as one does. You're on your way down from the sauna, in a towel. It's a small one.
+"That's *mine*," you say after a while.
+"I know," says the mannequin. "It's a swap. You get the looks."
+You look down. The towel's lying on the floor. You can't bend. You've got one arm out and the other on your hip, and you've got a price tag on your little finger.
+"Going up," says the lift. *Ping.* It's the entire bowling team.
+? Your nose itches. They're coming closer. "How *lifelike*," says one.
+* Stand still. You've always had good posture. [exposure+8, thrill+4]
+    They put a hat on you. It suits you. "We'll take her," says the team.
+* Read the price tag out of the corner of your eye. [leverage+7]
+    REDUCED, it says. You're so outraged that you *move*.
+* Refuse. "Boo." [reputation+4, thrill+6]
+    Nine bowling balls roll through the stairwell all the way down to the cellar. One by one.
+
+:: echo_joost {if end=voice or end=toll or end=rotterdam or end=swim}
+~ joost
+< I'm standing in front of the bakery. There are eleven people in it. The guide's been considering the door for a quarter of an hour
+* > What can the guide see? [reputation+7]
+    < A cinnamon bun. Late baroque. Slightly leaning
+* > Go in. I'm on the line [thrill+7]
+    < I'm in
+    < They all said good morning. I said it as well. It came out LIVE
+* > Have you got the colour? [leverage+7]
+    < Not quite. I've got it narrowed down to four hundred words
+
+:: echo_geesje {if end=company or end=peppermint or end=barge or end=nobody}
+~ geesje
+< Who is this? It says on my arm that I'm to write to this number at eight
+* > I sold you a bridge [reputation+8]
+    < Oh, THAT was you. I'm sitting on it. It's humming
+* > Ask me something [thrill+6]
+    < Do you like poppy seeds?
+    < I've got a lot of rolls here. Somebody always brings them
+* > What else does it say? [leverage+6]
+    < Milk. Batteries. SHE'S ALL RIGHT, underlined twice
+    < I don't know who that means. I hope it's you
+
+:: echo_tijmen {if end=company or end=swim or end=barge or end=toll}
+~ tijmen
+< Caravan's been standing in the yard since yesterday. Somebody's painted it blue. The whole thing, underneath as well
+* > No idea who that could've been [thrill+7]
+    < Ten to one it was you
+    < You squeaked. I could hear it down the phone
+* > Does it leak? [reputation+6]
+    < Like a sieve. It's perfect
+* > What do you want for it? [leverage+7]
+    < Very funny
+    < A bottle of champagne. REAL this time
+
+:: echo_label {if end=nobody or end=rotterdam or end=voice or end=peppermint}
+~ label
+< Wilhelmina here. I've still got this device. It only knows how to make short sentences. I'd like to say something nice and don't know how one does it
+* > Try [reputation+7]
+    < Your knee was better than mine
+* > What are you working on? [leverage+6]
+    < Bronze. An old man with a lever. I've made the ears average
+* > Stand still for a moment [thrill+7]
+    < Why?
+    < Oh. It's rather nice, that. When nobody wants anything from you
