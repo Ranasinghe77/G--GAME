@@ -1,0 +1,58 @@
+:: hook
+You find a drawing in your letterbox. It's on the back of a receipt, in pencil. It shows your kitchen. You're standing at the stove in it, in a T-shirt and thick socks, tasting something from a wooden spoon.
+It's quite good. It's even got the burn on the tea towel.
+You take it upstairs, and you're already cross, and you want to draw the curtains. There's nobody living opposite. There's a wall.
+You're hungry. You make yourself some soup. You've got a T-shirt on and thick socks, because the floor's cold. You taste it.
+You stand there with the wooden spoon in your mouth. You look at the receipt.
+In the drawing somebody's standing right behind you now, in the doorway. It's only an outline. It's holding out a bowl.
+? The floorboard behind you creaks. It always creaks when somebody's standing on it.
+* Ladle out a second portion without turning round. [reputation+8]
+    It takes the bowl from you very politely. You hear somebody blowing on it.
+* Turn round. [thrill+9]
+    There's nobody there. There's a pencil lying on the floor. It's been chewed.
+* Rub out the outline with your thumb. [leverage+6]
+    It doesn't come off. It gets a bit blurred, and looks *offended*.
+
+:: echo_odette {if end=mine or end=returned or end=hands or end=pockets or end=canal}
+~ odette
+< It's eleven o'clock. I haven't rung anybody. I just thought I'd tell you that I haven't
+* > What am I doing right now? [thrill+7]
+    < I don't know
+    < I really don't know. I've drawn the curtain. It's dreadful. What ARE you doing?
+* > Your hair looks nice today [reputation+8]
+    < You haven't even seen it
+    < Have you? Wait. I'm on the stairs
+* > Come up. Bring your mug [exposure+5]
+    < It's YOUR mug
+
+:: echo_wannes {if end=canal or end=thirtyfirst or end=barge or end=hands}
+~ wannes
+< I've painted an egg. It took me nine days. I'd like you to be honest
+* > It looks sad [reputation+7]
+    < It was. It knew
+* > Paint me instead. I'm within a metre [thrill+9]
+    < You're four streets away
+    < I've put on a clean shirt
+* > How many red dots so far? [leverage+6]
+    < One. I stuck it on myself, so that it doesn't feel left out
+
+:: echo_philippa {if end=returned or end=hands or end=barge or end=pockets or end=mine}
+~ philippa
+< Have you by any chance got my good scissors? I'm only asking. I'm asking EVERYBODY
+* > No. Look in the dog basket [reputation+8]
+    < Oh
+    < They were in the dog basket
+* > No. But thank you for asking me [exposure+6]
+    < I'd rather ask than wonder. I've done such a lot of wondering
+* > Tomas has got them [leverage+7]
+    < TOMAS
+
+:: echo_goossens {if end=private or end=thirtyfirst or end=barge or end=pockets}
+~ goossens
+< Madame, purely hypothetically. If somebody had an empty plinth and a very good lamp
+* > Then he could stand on it himself [leverage+9]
+    < I do. On Sundays. With the shutters down
+* > What's the lamp doing now? [thrill+6]
+    < It's looking for you, I believe. It keeps turning to the left
+* > My coat, Mr Goossens. Is it still on that hook? [reputation+7]
+    < It is. I've returned everything that was in the pockets. It took me until Easter

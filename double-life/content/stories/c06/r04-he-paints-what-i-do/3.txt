@@ -1,0 +1,194 @@
+== 3 | Friday, ten o'clock | the interval is over | wannes calm, odette calm, goossens smile
+
+:: g1_ten
+!show wannes calm
+!sound glass
+Somebody strikes a glass with a fork. The interval's over.
+{if way=atelier}
+{onlyring ? You look at number thirty once more. In the corner of it, very small, there's a light on the water: that's the boat. | {askedhistheft ? *You,* he'd said. *Thirty times. I never asked.* | {woreall ? Somebody's laughing in front of number thirty. It's you, in two hats. Then the laughter stops, as yours did. | Number thirty is almost black. One has to stand in front of it for a long time before one sees that there's somebody in there.}}}
+{/if}
+{if way=friends}
+{playeddinner ? Your friends come back in a group. Someone has brought you a napkin. It's folded into a swan. | {washorrible ? Berthe has changed her dress. She's wearing something that doesn't look like a sofa at all. | {toldrules ? Constance walks past the plinth. "You look *awful*," she whispers lovingly, from sheer habit. | Philippa's got her telephone in her hand. She's been trying to ring Tomas since yesterday. He's standing four metres away from her.}}}
+{/if}
+{if way=gallery}
+{didrehearsal ? You know where you shine. You've got a chalk mark between your feet. | {goossensup ? Goossens looks up at you and rubs his bare hands. He hasn't put the gloves back on. | {askedstreet ? The lady with the trolley is here. She's put on a brooch. She nods at you: *stomach.* | Goossens has had a small stove put behind the plinth. He hasn't said anything about it. It's just there.}}}
+{/if}
+They gather round you again. You've got a silk scarf knotted round your hips, and a ring, and everybody has had time to talk about both of them.
+The scarf belongs to Ines. Ines teaches law. She holds out her hand and doesn't come any closer.
+But the telephone on the wall rings.
+It rings right beside the man with the patch. He picks it up without feeling about for it, he's known where it was. He listens. And then he does something odd: he takes a pencil out of his pocket and begins to draw on the white wall of the gallery. He draws you. He draws the lamp, the hand that's stretched out, the tilt of your head. He's got his back to you.
+!clue receiver
+He's got his *back* to you.
+"You can't see me," you say.
+Everybody turns round.
+"No," says Wannes Claes. He lowers the pencil. "From my attic you're on the left. I've got nothing on the left." He touches the patch. "And the right one's good for one metre. I've never seen you, Madame. I'm *told* you."
+!heart
+"By whom?" You've got both arms round your bare shoulders, all of a sudden. For half a year you've stood in front of a blind man. For half a year somebody else stood there and looked, and put it into words, and he wrote it down with a brush.
+He holds out the receiver. The cord won't reach.
+"She rings at eleven," says Wannes. "She never says her name. She's very exact, and she loves you a great deal. I thought that it was *you*."
+~ unknown
+< The scarf, please
+Somewhere in this room somebody has just put a telephone into her bag. Everybody's staring at everybody.
+? Ines is still holding out her hand.
+* Undo the knot. Slowly. And look into each face as it falls. One of them won't be surprised. [thrill+14, exposure+13, searchedfaces] -> g2_ring
+    It's a tight little knot. You take your time over it. You aren't doing it for them now, you're *hunting*.
+    You look at the notary. He looks at the ceiling. You look at Constance, who closes her eyes. The silk slides, it's warm from you, it falls over your hip and down your thigh and lies round your ankles, and you're standing there under the lamp with one ring on, bare in front of all of Ghent, blushing from your hair to your heels, and you go on looking, face after face.
+    They're all shocked. They're all a little out of breath. All but one, who bends down, picks up the scarf, folds it neatly in four, and hands it to Ines. She's just being helpful. She's always been like that.
+* "Describe me, then. Now. You, whoever you are. ALOUD. Don't hide in his ear." [leverage+13, thrill+9, dareddescribe] -> g2_ring
+    Nobody says a word. There's a rustling. Ines steps back again.
+    "Then I'll do it," you say. "She's cold," you say, to a man who's got his back to you. "She's got gooseflesh up to her elbows. She's got her arms crossed in front of her, because you know now what you've never known. She's undoing the knot." You do it while you're saying it, your voice shakes, the silk falls. "Now she hasn't got her arms there any more. Now she hasn't got anything. Is that *exact* enough?"
+    He draws it. One hears the pencil on the plaster. "There's something missing," says Wannes after a while.
+    "What?"
+    "The other one," he says, "always used to say what you were hoping for."
+* One foot off the plinth. Take his hand, and put it against your face. "THAT's me." [thrill+12, reputation+10, touchedhim] -> g2_ring
+    ~ unknown
+    < You're not to step down, {name}
+    You've got one foot on the plinth and one on the parquet, like a heron. The scarf has given up on the way; Ines has got it, or the floor has. You take hold of the painter's wrist and lay his fingers on your cheek.
+    He stands quite still. Then he starts to look, in the only way he can: over your eyebrow, over your wet cheekbone, down to your chin, which won't keep still. You're naked and two hundred people are watching, and what makes your knees go weak is that he's *surprised*.
+    "Your mouth's all wrong," whispers Wannes. "I've got it wrong thirty times. She always told me that you smile."
+* Refuse. "Nobody gets one more THING until I know who's been watching me. Goossens, lock the door." [leverage+14] -> g2_ring
+    Goossens looks at the envelope in his hand. He looks at you. He turns the key.
+    It clicks. Two hundred people become aware that they're locked in with a naked woman, and that she's the calmest person in the room. You aren't calm. You're holding on to the knot at your hip as if it were a hand grenade.
+    "I'm waiting," you say.
+    It takes a whole minute. Then it's Ines who can't bear it any more. "Oh, *keep* the wretched thing!" she cries. "It's got soup on it!" And in the great, relieved laughter the knot comes undone by itself, as knots do when they're needed; and you're standing there scarlet with a piece of silk round your ankles, and still don't know.
+
+:: g2_ring
+!show philippa worried
+!sound lift
+{searchedfaces ? One face wasn't surprised. You had it for a second, and lost it again among the others. | {dareddescribe ? He's drawn you on the wall. One can see that you're hoping for something. | {touchedhim ? There's a smudge of pencil on your cheek, in the shape of a thumb. | The door's still locked. The key's in Goossens's glove.}}}
+Now you've got a ring on. That's all that's left between you and being nobody.
+It's turned inwards. You've clenched your fist round it for so long that your fingers have gone white.
+Philippa comes through the crowd. She's got her everyday shoes on. She's never known how to dress for that kind of thing. She stops at the foot of the plinth, and she doesn't look at your bare knees or your bare shoulders, she looks at your fist, as one looks at a dog that's got something in its mouth.
+"That's not a pretty game," says Philippa. She says it to the room, quite loud. "She's ill. Can't you see that? Somebody's *making* her do it. Give her a coat!"
+Nobody moves.
+"I've had nothing taken," says Philippa to you, more quietly. "So I can take you home now. Can't I?"
+!heart
+{if way=friends}
+You've had her ring in your handbag, in your fist, in your mouth. You've had it in your hand while she was holding you. You've had every chance in the world.
+{/if}
+{if way!=friends}
+You've had it since May. You've drunk coffee with her, with that in your pocket. You've picked her up off her kitchen floor, and it was in your shoe.
+{/if}
+~ unknown
+< The last one. Let me tell you what I'd like: that you say it to HER. Then you've paid. Then I'll have nothing left on you, and nor will anybody else
+~ unknown
+< Or take her hand, get down and go home with her. She'd never ask. I'd publish it tomorrow, and she'd STILL not believe it
+? She's holding out her hand to you. It's got a white stripe on the ring finger, even now, after five months.
+* Open your fist. Turn the stone outwards. Don't say anything. She's got eyes. [exposure+12, thrill+9, showedfist] -> g3_nothing
+    You see it reach her. It takes a long time, as with thunder; first there's the light, and then one counts.
+    "Oh," says Philippa. "You've *found* it."
+    You shake your head. That's all. You're standing over her, naked, with your hand held out flat, and shake your head, and the tears drip from your chin on to your bare knees.
+    "But you've..." says Philippa. She turns round, to Tomas, to the wall, to the woman in the pictures who's got everything on that's ever got lost. She's counting. "The whole time?" she asks. She asks it as if there might be some other answer still. "While we were *looking*? You held the torch."
+* Say it. All of it. From the shoe to the basin to the coffee. Leave nothing out that's ugly. [reputation+16, exposure+9, saidring] -> g3_nothing
+    "It was on the edge of the sink," you say. "You were washing the lettuce. I put it into my shoe. You cried, and I held the torch for you while you looked. I'd got a blister from it."
+    It's so quiet that you hear the greyhounds outside in the car.
+    "I thought: tomorrow. And then you'd quarrelled. And then he'd left. And then you needed me *so much*, Philippa." Your voice slips. You're naked in front of two hundred people, and there's one that counts. "You rang me every night. Nobody'd ever rung me every night. If I'd given it back, you'd have had him."
+    She doesn't slap you. You'd so counted on that. She's just looking up, with her honest, wide-apart eyes, and they're filling very slowly, like footprints in wet sand.
+* "Tomas. YOU put it on her." Pull it off, and hold it out to HIM. [leverage+9, reputation+11, gavetomas] -> g3_nothing
+    It won't come off. It's been five months. You've got to put your finger in your mouth, in front of everybody, you pull and twist, you stand there naked on one leg and tug at your best friend's happiness. It hurts. It leaves some skin behind.
+    You hold it out to him over Philippa's head. He looks at it lying there, wet, on your palm.
+    "She said that she'd lost it," says Tomas slowly.
+    "She *had*," you say.
+    "I didn't believe her."
+    "No," you say. "I'd seen to that." There's a woman standing between the two of you, and she looks from one to the other, and her face is quite empty. Then she says: "You wore your *watch* that evening, Tomas. I'd told you that you'd get over it." And they both look at you, at the same time.
+* Refuse to make her hear it in public. Get down, kneel next to her, say it into her ear. [reputation+12, thrill+8] -> g3_nothing
+    You step down. That's the end of the bargain, you know that. The parquet's warmer than the plinth.
+    You put your bare arms round her neck. She pats your back at once, *there, there*; and you say it into her hair, seven or eight words, nobody else hears them.
+    The hand on your back stops moving.
+    It lies there. It doesn't pat, and it doesn't leave. You feel how it grows heavy. You're kneeling on the floor of the gallery, naked, holding on to a woman who's turning to wood in your arms, and two hundred people are watching and don't know what they're watching. "Say it again," whispers Philippa. "I think I've *misheard* you."
+
+== 4 | Friday, half past ten | nothing left to return | odette calm, philippa cold, wannes worried
+
+:: g3_nothing
+!show odette calm
+{showedfist ? Philippa's taken the ring. She's holding it a little away from her, as one holds something that's been found in the drain. | {saidring ? You've said it. It's lying there on the floor between you and doesn't get any smaller. | {gavetomas ? Tomas has put the ring into his waistcoat pocket. He's buttoned it up. He's put his hand over it. | You've said it twice now. Philippa's got up. She's got paint on her knees from the plinth.}}}
+You've got nothing on any more. You've got nothing that belongs to anyone. So that's what it looks like.
+Everybody's staring at your bare skin as if there were something written on it. You're trembling from your shoulders down to your knees. It's over, you think. The blackmail's over, the secret's out, you've paid the price. You look at your phone. It's dark.
+"Lot thirty-one is *empty*," says Goossens, perplexed. He's got the list. He runs a finger down it. "That is... no. There's still one name. There's nothing beside it. I took it for a misprint."
+!clue list
+"Read it out," says somebody.
+"'*Odette Baert,*'" reads Goossens. "'*Nothing.*'"
+There's a small clink. Odette has put her glass of water down on the edge of the plinth, right next to your bare foot. She's standing where she's been standing the entire evening, at the front, a little to the side, with her handbag over her arm. It's open. There's a pair of opera glasses in it, mother-of-pearl.
+!clue glasses
+!heart
+"I've got quite nice things," says Odette. Her voice is pleasant and a little husky, you'd recognise it anywhere, you hear it every morning on the stairs. "I bought a scarf specially. In March. I put it over the chair when you came. You looked at it." She smiles. "I'd left the door open for you, {name}. I went down to the cellar for wine, I stayed there for a quarter of an hour, and I thought: *now*."
+You can't get any air.
+"You took nothing," says Odette. "You never took anything from me. Three years. I'd counted the spoons." Her hands are quite steady. "From all of them. Even from that awful notary. I sat downstairs and heard you walking up and down above my head in other people's things. And then I looked up one evening, and there you were. You were reflected in his window. All of you. You were so beautiful, and you'd got *Berthe's* hat on."
+"You rang me up," says Wannes from the wall.
+"I had to tell somebody," says Odette.
+Your blackmailer's got a cardigan on, and a name. She's never asked you for anything, in five years.
+? You stand there without a stitch on, and *she's* the one who's trembling now.
+* "I never took anything from you because I'd never LOOKED. You were just there. Like the stairs." It's the truth. Say it. [reputation+15, exposure+11, saidstairs] -> g4_after
+    It goes in. You see it. She nods, like someone who's had a letter for a long time and has now had it read to her.
+    "Yes," says Odette. "Like the stairs."
+    "Everybody else had something that I wanted," you say. You're so ashamed that you can hardly stand. You've been ashamed all evening, before two hundred people, of your skin and of the hat and the ring; and all that was nothing, it was a kind of a bath. "I thought that you'd got nothing. I'd never *asked*." Your bare arms hang down. "You always brought me the post."
+    "Somebody had to," says Odette. A tear's running down beside her nose. She lets it run. She's just as naked as you are, and nobody's put a lamp on her.
+* "So you did all THIS? You had me stand here with nothing on, so that I'd ask what you're CALLED?" [leverage+14, thrill+12, shoutedodette] -> g4_after
+    "You know what I'm called," says Odette.
+    "NO!" you shout. "I DON'T! I know that you water my plants!" You're screaming at her from up there, naked, furious, with your fists clenched, and it echoes from all of the thirty pictures. "You could have rung my *bell*! You could have said, I'm lonely, you cow, look at me!"
+    "I said good morning," says Odette. "I said it every day."
+    It takes your breath away. You see that it's true. You see how you go past her on the stairs, with your phone, with your earrings, and lift one hand. The rage has nothing left to stand on. You're simply a red-faced woman without clothes who's lost the thread.
+    "I didn't *hear* it," you say.
+* Step down. Hold out your hand. "Give me something. Now. Something that you're really fond of. I want to have it." [thrill+11, reputation+12, askedthing] -> g4_after
+    She stares at your hand. It's empty. It's got a red mark on it from the ring.
+    "You don't need to do that now," says Odette.
+    "I know."
+    She opens her handbag. She rummages. She's quite flustered, she gives you a comb, takes it back, gives you a tram ticket; she's been waiting for that for three years, and now she's got the wrong bag with her. "I haven't got anything *nice* on me," she says desperately. Two hundred people are holding their breath. You're standing in front of her, bare and cold, with your hand out, like somebody at a church door.
+    Then she takes off her cardigan button. She bites through the thread. It's brown, it's got four holes. She lays it on your palm and closes your fingers over it.
+* Refuse to be sorry for her. "You hung me up naked, Odette. Now look at me. Look PROPERLY." [leverage+12, exposure+9] -> g4_after
+    She looks. She's only ever seen you in a window pane, back to front, sixty metres away.
+    You hold still for it. You're close enough for her to see the pores, the gooseflesh, the scratch on your thigh, the knees that won't stop. You're shaking with cold and with rage. "That's what it's like," you say. "That's what you bought. It's not beautiful. It's freezing. It's got a runny nose."
+    It lasts for a long time. All at once Odette puts her hands in front of her face.
+    "I'm sorry," she says into her fingers. "Oh God. You were always so small. I never thought that you'd be *life-size*."
+
+:: g4_after
+!show philippa cold, odette worried, wannes calm
+{saidstairs ? *Like the stairs.* It's still hanging in the room. Odette's said it to herself twice more. | {shoutedodette ? You're hoarse. Your ears are still burning from your own voice. | {askedthing ? You've got a brown button in your fist. It's the only thing you own just now. | Odette's put the opera glasses down on the plinth. She doesn't want to touch them any more.}}}
+Nobody goes home. It's as though they'd been invited to a funeral and the dead woman were standing in the middle of the room, breathing.
+{kneltberthe or refusedberthe ? Berthe's sitting on the ladder. She's got her hat on her lap, and strokes it. | Berthe's put on her hat, and taken it off, and put it on again.} Tomas and Philippa are standing in front of number five. They aren't speaking, but they're standing in front of the same picture. Constance is putting on her gloves. The lamp's still burning.
+You've got nothing on, nothing in your hands, and nobody's got anything on you any more: no secret, no threat, no proof. You're bare from your shoulders to your knees, everybody's looking at you, and you're still blushing. It feels like the moment after a tooth's been pulled. You keep going back to the place with your tongue.
+!heart
+You notice that you're looking at the notary's lighter. It's lying there on the window sill. It's got a small dent in it, it's nice and heavy. Your fingers move.
+You look at them. You blush again. That one's only for you.
+? "And what becomes of *these*?" asks Goossens. He means the pictures. He's looking at Odette, she's paid for them. Odette's looking at you.
+* "I've got sixty-three more things at home behind the furs. I'll bring them back. Each one. Tomorrow. In person." [reputation+14, exposure+8] -> z_returned
+    "Dressed?" asks the notary hopefully or anxiously. "As I am," you say.
+* "One moment. Before you go home. What have YOU got of MINE?" [leverage+15, thrill+10] -> z_pockets
+    It's quite quiet. Then somebody coughs, and two hundred people start to look at the ceiling.
+* There's somebody here to whom you haven't spoken yet. Not properly. Go to him, or to her. [thrill+8] -> g5_who
+    You step off the plinth. It leaves two white footprints on the parquet, then ten, then twenty.
+* Refuse to decide it here. You need air. Out, through the back. [exposure+6] -> g6_back
+    Nobody stops you. They make a path. It's a very wide one.
+
+:: g5_who
+!show wannes worried, odette worried
+They're standing on either side of the telephone. He's got the pencil, she's got the opera glasses. They've spoken to each other every night for half a year and have never met.
+"You sound taller," says Odette.
+"You sound exactly like that," says Wannes.
+Then they notice you. You're standing in front of them, bare all over, with white feet, and you've got no more lines.
+!heart
+? You could reach out with your left hand, or with your right.
+* To him. "You said that my mouth's wrong. Come home with me and get it right." [thrill+13, exposure+7] -> z_canal
+    The pencil breaks.
+* To her. "Is there any of that wine left? From the cellar?" [reputation+12] -> z_mine
+    "Nineteen bottles," says Odette. "I went down there quite *often*."
+* Refuse to choose. Stand between them, and pick up the receiver. "Hello? Is there anybody there? It's me." [thrill+9, leverage+5] -> z_mine
+    There's only a hum. "Eleven o'clock," says Odette automatically, very softly, next to your ear. "She's got nothing on. She's talking to *nobody*." And then she begins to cry.
+
+:: g6_back
+!show goossens smile
+!sound door
+The back office is narrow. Your camel coat's hanging there on its hook. Behind the coat there's a door to the quay. Beside that there's another one, it's low and has got no handle, only a keyhole with light coming through it.
+Goossens is standing in front of them with an envelope. It's a white one. It isn't from Odette.
+"I've had an offer," says Goossens, "for the thirty-first." He's put his gloves back on. "From a private collector. He's very discreet. He's got a house by the sea, with a north light. You'd have a room there. You'd have nothing to do. Nobody'd ever ask you to give anything back again." He clears his throat. "You'd only have to *stand*."
+!heart
+It's awful, how good that sounds. You're so tired. You feel the plaster cold against your bare back.
+? The coat's got pockets. There's something in every one of them that isn't yours. Outside a barge is tooting.
+* "How long do I have to stand each day?" [exposure+9, thrill+4] -> z_private
+    "One gets used to it," says Goossens. "They all say that."
+* The barge. Leave the coat. Leave the name with it, it's sewn into the lining. [leverage+9, thrill+9] -> z_barge
+    The door to the quay sticks a little. You use your shoulder.
+* Refuse both. Back out through the front, through all of them, and home on foot, just like that. [exposure+13, thrill+12] -> z_hands
+    "Your *coat*!" calls Goossens. "It's not mine," you say. You'd nearly forgotten that.
+* Bend down. Look through the keyhole. [thrill+12] -> z_thirtyfirst
+    The light on the other side's reddish. It smells of fresh paint.
