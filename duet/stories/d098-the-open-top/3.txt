@@ -1,0 +1,69 @@
+== 3 | Four O'Clock | castle-hill
+
+:: the_hill
+Every route ends at the bottom of the castle hill.
+{if chose_harbour}
+You come up from the harbour, dripping from the lifeboat welcome, with the smell of the sea still on you.
+{elif chose_oldtown}
+You come down out of the old town, with the mayor's welcome still ringing in your ears.
+{else}
+You come along from the beach, sticky with ice cream, with sand on your feet.
+{/if}
+And the hill goes up in front of the bus. Steep. Winding. To the castle at the top. And halfway up, the road splits three ways. Honor, behind you with her notebook, reads them out.
+honor: Left goes up to the castle gate. Where the town gathers for the heatwave fair. Five hundred people on the green.
+honor: Straight on goes to the lookout. The highest point in the town. Where you can see the whole coast. Nobody's there but the wind.
+honor: Right goes down to the fountain in the gardens. Where the brass band plays on Sundays.
+Reggie, in his cab, calls up the stairs: Your choice, guide.
+And behind the bus, following it all the way from the depot, there's a long line of people on foot. A hundred. Who've walked the whole route. Waiting to see where you'll go.
+? The open-top bus has reached the castle hill, the road splits three ways, and a hundred people who've followed you on foot are waiting to see which you choose.
+* Point left: The castle gate, and the fair. [to_castle] -> castle_gate
+* Point straight on: The lookout, at the top of the town. [to_lookout] -> the_lookout
+* Point right: The fountain in the gardens. [to_fountain] -> the_fountain
+
+:: castle_gate
+At the castle gate, there's a fair on the green, and five hundred people at it.
+Stalls and tents and a coconut shy and a dog show and a tug of war. And a stage. With a microphone. And a banner over it that says HEATWAVE QUEEN.
+And as the open-top bus pulls up beside the green, five hundred people turn round.
+The woman on the stage, with the microphone, says: And here she is. Our guide. Who has come all the way round the town on the top deck in this heat. Ladies and gentlemen, there's only one person for Heatwave Queen this year.
+And the whole green cheers.
+And she holds up a crown. Gold paper. With plastic jewels.
+And there's a little ladder, from the top deck of the bus, to the edge of the stage.
+? The fair on the castle green wants to crown you Heatwave Queen, and a little ladder leads from the top deck to the stage.
+* Climb across onto the stage and be crowned in front of the whole green. [crowned]
+    You climb across. Down the ladder from the top deck. Onto the stage. In the sequins and the sash. And kneel. And she puts the gold paper crown on your head, over the red cap. And five hundred people on the green cheer. And you stand up, and wave, the way queens do, and the dog show stops so the dogs can look.
+* Ask for the crown to be thrown up to you, and catch it on the top deck. [caught_crown]
+    You ask for the crown to be thrown up. To the top deck. And she throws it. And it spins up through the air, gold, and you lean out over the rail, in the sequins, and catch it. And put it on. Over your cap. And stand at the front of the open bus with your arms up, and the green roars.
+* Say Honor should be queen, and pull her up to the front of the bus. [crowned_honor]
+    You say Honor should be queen. Honor, who wrote the guidebook. And pull her up to the front of the top deck, in her straw hat, protesting. And the woman on the stage throws the crown up, and you catch it, and put it on Honor's straw hat. And she cries. And the green cheers her, because they all know her.
+-> the_return
+
+:: the_lookout
+At the lookout, there's nobody.
+The bus climbs the last bit of the hill, slowly, past the castle, up a narrow road to the very top, and stops. At a little stone wall with a telescope on a stand and a bench. And the whole coast below. The town. The harbour. The beach. The sea, all the way to the edge of the sky. And the wind.
+It's quiet. After all the cheering. Just the wind and the gulls.
+Reggie turns off the engine.
+And then the crowd arrives. The hundred people who have followed you all the way on foot. Coming up the hill. Out of breath. Sitting down on the grass round the bus. Not cheering. Just looking up. At the guide. On the top deck. Against the sky.
+? You're at the lookout, the highest point in the town, the bus is silent, and a hundred people who walked the whole route are sitting on the grass looking up at you.
+* Tell them, through the microphone, the true story of the town, as Honor told it to you. [true_story]
+    You tell them the true story. Through the microphone. Quietly. Not the guidebook. The true one, that Honor whispered. Of the fishermen and the storms and the lifeboat and the people who built the castle and the people who knocked it down. And a hundred people sit on the grass and listen. And at the end, nobody claps. They just nod.
+* Stand up on the front seat, arms out, in the wind, against the sky. [stood_seat]
+    You stand up on the front seat. Arms out. In the wind. On the top of the bus on top of the hill on top of the town. Against the sky. In sequins. And the wind takes the sash and the cap and flies them out behind you, and a hundred people on the grass below look up, and say nothing at all.
+* Climb down and sit on the grass with them, and share out the last of the ice creams. [sat_with_them]
+    You climb down off the bus. And sit on the grass with them. In the sequins. In the wind. And Saoirse brings round a cool box of ice lollies she's been hiding all day. And everybody has one. A hundred people and a tour guide, sitting on the top of the hill, eating ice lollies, looking at the sea.
+-> the_return
+
+:: the_fountain
+In the gardens, the fountain is on, and the band is playing.
+A big old stone fountain, with dolphins, in the middle of the town gardens, throwing water up into the sun. And beside it, the brass band, in red jackets, on the bandstand. And the gardens full of people. On the grass. In deckchairs. Under the trees. Hot. Very hot. Fanning themselves.
+And the bus pulls up beside the fountain.
+And the spray from the fountain drifts across the top deck. Cool. Wonderful. A mist of water, in the sun, with a rainbow in it.
+And the band leader turns round on the bandstand, and sees the bus, and the guide on top, and lifts his baton, and the band plays a fanfare.
+And the whole garden looks up.
+? The bus has stopped beside the fountain in the gardens, the spray is drifting over the top deck, and the band has played you a fanfare.
+* Climb down and step into the fountain, in the sequins, and stand under the dolphins. [into_fountain]
+    You climb down off the bus and step into the fountain. In the sequins. Over the stone rim. Into the cool water. And walk to the middle. And stand under the dolphins. And the water pours down on you. And the whole garden cheers. And the band plays faster. And half the deckchairs empty as people follow you in.
+* Stay on the top deck and dance to the band in the fountain spray. [danced_spray]
+    You stay on the top deck. And dance. To the band. In the spray from the fountain. In the rainbow. In the sequins. Spinning, with the microphone in your hand and the cool mist on your face. And the garden claps in time, and the band plays a polka, and you dance until the band leader runs out of breath.
+* Ask the band leader to come up on the top deck and conduct from there. [conductor_up]
+    You call down to the band leader to come up on the top deck and conduct from there. And he does. Climbs up the stairs. In his red jacket. With his baton. And stands beside you, at the front rail, and conducts the band below from the top of a bus, and you hold the microphone for him, and the garden loves it.
+-> the_return

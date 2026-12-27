@@ -1,0 +1,36 @@
+== 1 | One O'Clock | bus-depot
+
+:: depot
+The bus depot is a tin shed by the railway, and in it, the bus. Old. Cream and red. A double-decker with the roof taken off, so the top deck is open to the sky, with rows of wooden seats, and a little rail round the front, and a loudspeaker.
+Saoirse is holding up the guide's costume.
+A swimsuit. Cream and red, like the bus. Covered in sequins. With a satin sash across it that says GUIDE in gold letters. And a little red peaked cap. And a microphone on a curly cable.
+saoirse: The heatwave tour. One afternoon a year. The guide stands on the top deck the whole way. Waving. Talking. The town comes out to see it. Everybody puts a coin in the buckets.
+saoirse: And this year, there's a new thing. There's no fixed route. At every junction, you choose. Harbour, old town, beach, castle. Reggie will go wherever you say.
+saoirse: If you want to get off, at any stop, say so. Reggie has a dressing gown in his cab. He says it's clean.
+Reggie, the driver, a big old man in a cap, leans out of his cab and nods.
+? Your friend is holding up a sequined cream and red swimsuit with a GUIDE sash, and the open-top bus is waiting in the depot.
+* Put it on, and climb to the top deck to try the microphone. [tried_mic]
+    You put it on, and the sash and the cap, and climb the little curving stairs to the open top deck. And pick up the microphone. And say: Hello? And it booms out of the loudspeaker, across the depot, across the railway, across half the town, and somewhere a dog starts barking, and Saoirse, below, gives you two thumbs up.
+* Put it on, and ask what the radio has been told. [asked_radio]
+    saoirse: That you'll take requests.
+    saoirse: People will shout things. From the pavement. Go down that street. Wave at my nan. Sing. Stand on the seat.
+    saoirse: You don't have to do any of them. But they'll put more in the buckets if you do.
+* Put it on, and ask Reggie why he's never been on the top deck. [asked_reggie]
+    reggie: Heights.
+    He says it from his cab, without looking round.
+    reggie: Forty years. I drive it. I don't go up it.
+    reggie: You go up it. I'll go where you tell me.
+-> first_stop
+
+:: first_stop
+The bus pulls out of the depot, into the heat.
+And you're standing on the open top deck. In sequins. At the front rail. With the microphone. And the town opens out round you, roofs and chimneys and gulls and the glittering sea, and the hot wind of the bus moving pushes your sash and your cap, and the sequins blaze in the sun.
+And at the first bus stop, at the end of the high street, there's a crowd. Fifty people. On the pavement. With buckets and flags. Looking up. Cheering.
+Honor Ashby, the historian, a small round woman in a straw hat with a notebook, is sitting on the top deck behind you. She says: The first junction is at the clock tower. Left for the harbour. Straight on for the old town. Right for the beach.
+And the clock tower is coming.
+And the crowd on the pavement are shouting at you which way to go.
+Harbour! Old town! Beach!
+? The open-top bus is coming up to the first junction, and the crowd on the pavement are shouting at you to choose the harbour, the old town or the beach.
+* Point left with the microphone and shout: The harbour! [chose_harbour] -> harbour_front
+* Point straight ahead and shout: The old town! [chose_oldtown] -> old_town
+* Point right and shout: The beach! [chose_beach] -> beach_road

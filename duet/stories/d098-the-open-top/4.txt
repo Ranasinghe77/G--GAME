@@ -1,0 +1,60 @@
+== 4 | Six O'Clock | harbour-evening
+
+:: the_return
+At six o'clock, the bus comes back down the hill to the clock tower. The end of the tour.
+The sun is lower. The heat is going out of the day. And the town has come out to meet the bus. All of it. From the harbour and the old town and the beach and the castle. Lining the high street, both sides, all the way to the clock tower. Thousands. With buckets and flags.
+{if to_castle}
+You're wearing a gold paper crown. Or Honor is.
+{elif to_lookout}
+You're quiet, still, with the wind of the hilltop in you.
+{else}
+You're still wet from the fountain, and the sequins are glittering.
+{/if}
+And Saoirse, at the bottom of the stairs, says: Last stretch. The high street. Everybody's here.
+And behind you, Honor closes her notebook, and says: That was the best tour of this town anybody has ever given. Half of it was made up. All of it was true.
+? The bus is coming down the high street at the end of the tour, and the whole town is lining both pavements with buckets and flags.
+* Walk the length of the top deck and back, waving to both pavements at once. [waved_both]
+    You walk the length of the top deck. To the back. And to the front. And back. Waving to both pavements at once. In the sequins. With the sun low and gold. And the whole high street waves back, both sides, and throws coins up onto the top deck, which bounce and roll and glitter, and you're dancing in a rain of coins.
+* Ask Reggie to stop, and invite the whole town onto the top deck, as many as fit. [invited_town]
+    You ask Reggie to stop. In the middle of the high street. And invite the whole town up onto the top deck. As many as fit. And they come. Up the stairs. Squeezing on. Fifty. Sixty. On the seats. On each other's laps. Standing. Cheering. And the bus goes the last stretch of the high street packed to the rail, with you in the middle.
+* Stand at the front rail and say one thing through the microphone to the whole town. [one_thing]
+    You stand at the front rail. And lift the microphone. And the whole high street goes quiet. And you say one thing. To the whole town. Thank you. That's all. And the loudspeaker carries it down the street and round the clock tower and down to the harbour. And the town answers. Thousands of people. All at once.
+-> the_end
+
+:: the_end
+The bus stops at the clock tower. The tour is over. Saoirse is counting buckets. The road to the harbour goes down the hill to the sea. And Reggie, in his cab, has taken down the old route board from the front of the bus.
+? The tour is over, and you can choose how it ends.
+* Ride down to the harbour with the buckets. -> lifeboat_end
+* Get off at the clock tower and walk to the sea. -> the_last_stop
+* Go to Reggie's cab. -> the_route
+
+:: lifeboat_end
+You ride down to the harbour with the buckets.
+On the top deck. With forty buckets of coins round your feet. In the sequins. Down the hill. To the lifeboat station. Where the crew are waiting, in their yellow waterproofs, with the coxswain at the front.
+And Saoirse counts it out on the slipway. In front of everybody. And it's more than she needed. Much more. Enough to keep the bus running for another year. And enough left over for the lifeboat to buy new waterproofs, which the crew say they badly need, since the guide soaked the old ones.
+The coxswain shakes your hand. And then, because it's tradition, the crew give you the lifeboat welcome again. With the hose. On the top deck. And you don't duck.
+The photograph in the paper is the bus. From the pavement. Looking up. A guide in sequins on the open top deck, against a blue sky, with a microphone, laughing, and a whole high street of people waving behind.
+And the headline says: THE BEST WAY ROUND THE TOWN.
+!end the_lifeboat
+
+:: the_last_stop
+You get off at the clock tower.
+Down the stairs. Out of the door. Onto the pavement. In the sequins. Into the crowd. Who part for you. And you walk. Not back to the depot. Down the hill. To the beach. Through the town, which is going home. In the evening. In the low gold sun.
+Past the harbour, where the fishing boats are coming in. Down the steps. Onto the sand, which is still warm. And along the edge of the sea. In the sequins. Carrying your cap in your hand.
+And into the sea.
+Up to your knees. Your waist. Cool. Wonderful. After the heat. And you stand there, in the gold evening sea, in a sequined swimsuit with GUIDE on the sash, looking back at the town you've just shown to itself.
+And up on the sea wall, the old bus comes along the beach road, slowly, with nobody on the top deck, and stops. And Reggie, in the cab, leans out of his window, and waves. And then, very slowly, for the first time in forty years, he climbs the stairs to the top deck, and stands at the front rail, and looks down at you in the sea, and laughs.
+!end the_last_stop
+
+:: the_route
+You go to Reggie's cab.
+And he hands you the route board. The old wooden one from the front of the bus. Painted, by hand. With the stops on it. Harbour. Old Town. Beach. Castle. In gold letters, faded.
+reggie: Forty years I drove the route on that board. The same one. Every day. Never changed.
+reggie: Today, you changed it at every corner. And the town came out.
+reggie: Saoirse can't keep the bus. Not on her own. She's been trying to sell it. To a company that'll paint it blue and put a roof back on.
+reggie: She'll keep it if there's a guide. A real one. Every summer. Every hot day. Who chooses the route.
+He looks at you. In the sequins.
+reggie: And I'll drive. As long as my knees hold.
+Saoirse, behind you, has stopped counting buckets.
+You take the route board. And the next summer, on every hot day, the old open-top bus pulls out of the tin shed by the railway with a guide on the top deck in a sequined swimsuit, and a blank wooden route board on the front of the bus, painted white, so that she can chalk on it wherever she decides to go.
+!end the_route
