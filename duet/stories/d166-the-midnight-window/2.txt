@@ -1,0 +1,80 @@
+== 2 | The Long Way | store-floors
+
+:: the_perfume_hall
+{if stood_dark}
+You stand in the middle of the dark store for a moment in red velvet, and it's so quiet you can hear the snow touching the high windows four floors up.
+{/if}
+The perfume hall. On the ground floor. Huge. Marble floor. Marble pillars. Glass counters. Hundreds of bottles. Glittering in the night lights. And mirrors everywhere. And in the middle, the great clock. Brass. Tall. Ticking.
+And the smell. Every perfume. All at once. Roses. Amber. Sandalwood. Lingering from the day, as if ten thousand shoppers had only just walked out of the doors.
+And in the mirrors, you. In red velvet. A hundred of you. In every direction. Walking through the dark hall.
+And the windows of the perfume hall face a side street. And on the side street, a few people. Going past. In the snow. Late. And one of them stops. And looks in. And sees a figure in red velvet walking through the dark.
+? You're walking through the dark marble perfume hall with its glittering bottles, ticking brass clock and a hundred mirrors showing you in red velvet, and someone passing on the snowy side street has stopped and is looking in at you through the window.
+* Stop in the middle of the hall and stand perfectly still like a mannequin until they walk on. [mannequin_hall]
+    You stop. In the middle of the hall. And stand perfectly still. Like a mannequin. In red velvet. And they look. And look. And rub their eyes. And walk on. Shaking their head.
+* Wave at them through the glass and carry on. [waved_side]
+    You wave at them. Through the glass. And they jump. And then wave back. And laugh. And knock on the window. And you carry on.
+* Pick up a bottle from a counter and spray a cloud of perfume over yourself in the mirrors. [sprayed_perfume]
+    You pick up a bottle. From a counter. And spray a cloud of perfume over yourself. In the mirrors. Roses. And a hundred of you vanish in a mist. And the person outside laughs.
+-> the_shoe_salon
+
+:: the_shoe_salon
+{if mannequin_hall}
+Behind you, through the side window, the person in the snow is still standing there, shaking their head, as you climb the marble stairs.
+{elif waved_side}
+The person on the side street knocks on the glass once more as you go up the marble stairs, and you wave again over the rail.
+{elif sprayed_perfume}
+You climb the marble stairs trailing a cloud of roses, and it follows you all the way up into the shoe salon.
+{/if}
+The shoe salon. On the first floor. Up a flight of marble stairs. Velvet chairs. Gold mirrors. Low. And shoes. Thousands. On glass shelves. Lit from below. Like jewels. And a long carpet down the middle. Red. Like a runway.
+And the salon has windows onto the high street. Not the great window. Smaller. Above it. And through them, the crowd. Below. On the pavement. In the snow. Two thousand. Looking at the red curtain. And a few of them looking up. At the first floor. At the dark windows.
+And the carpet runs right along those windows.
+? You're in the first-floor shoe salon with its glass shelves of shoes lit from below like jewels and a long red carpet that runs right along the windows above the snowy high street, where a few of the two thousand people below are looking up.
+* Walk the red carpet slowly along the windows like a runway. [runway_salon]
+    You walk the red carpet. Slowly. Along the windows. Like a runway. In red velvet. And a few faces below see. And point. And then more. And a murmur goes along the pavement.
+* Stand at one window and look down at the crowd until someone sees you. [looked_down]
+    You stand at one window. And look down at the crowd. In red velvet. Until someone sees you. And points. And the people round them look up. And you step back into the dark.
+* Sit in a velvet chair by the window and cross your boots like a customer. [sat_salon]
+    You sit in a velvet chair. By the window. And cross your boots. Like a customer. In red velvet. And the people below who look up see a lady trying on shoes at eleven at night.
+-> the_grand_staircase
+
+:: the_grand_staircase
+{if runway_salon}
+The murmur on the pavement follows you along the windows and dies away behind you as you turn off the red carpet towards the middle of the store.
+{elif looked_down}
+Below, the people who saw you are still pointing up at the dark window, telling the people beside them, who don't believe a word.
+{elif sat_salon}
+You stand up from the velvet chair and leave it turned towards the window, as if the lady trying on shoes has only stepped away.
+{/if}
+The grand staircase. In the middle of the store. Marble. White. Sweeping. Up through all four floors. Round a great open well. With a brass rail. And at the top, a glass dome. With snow on it. And the city's light coming through the snow.
+And you climb. In red velvet. Round and round. Up. And look down the well. Four floors. To the perfume hall. To the clock.
+And on the landing at the top, a man. Old. Tall. Thin. In a black overcoat and a scarf. With a silver-topped cane. Standing by the rail. Looking down the well. As if he does it every night.
+He looks at you. And smiles.
+? You've climbed the sweeping white marble grand staircase up round the open well under the snowy glass dome, and on the top landing a tall thin old man in a black overcoat with a silver-topped cane is standing by the rail and smiling at you as if he's always there.
+* Stand on the top step under the dome so the light through the snow falls on you. [under_dome]
+    You stand on the top step. Under the dome. So the light through the snow falls on you. Soft. Silver. On red velvet. And the old man takes off his hat.
+* Slide your glove along the brass rail and walk round the well to him. [walked_rail]
+    You slide your glove along the brass rail. And walk round the well. To him. In red velvet. And he holds out his arm. Like a gentleman at a dance.
+* Lean over the rail and look all the way down the well. [leaned_well]
+    You lean over the rail. And look all the way down the well. Four floors. To the clock. Ticking. And the old man says, quietly: I used to do that. Sixty years ago.
+-> the_tea_room
+
+:: the_tea_room
+{if under_dome}
+He puts his hat back on and says nothing for a moment, and then says that the light under the dome has been waiting for someone in red for a very long time.
+{elif walked_rail}
+You take his arm, and he walks you the last few steps along the landing to the tea room doors as if he's escorting you to a ball.
+{/if}
+The tea room. On the top floor. Under the dome. Round tables. White cloths. Silver teapots. Palms in pots. And windows all round. High. Onto the city. Snow falling. Roofs. Lights.
+And the old man follows you in. Slowly. With his cane.
+augustus: Augustus. I own this place. Or it owns me. Eighty-eight. I walk it every night after closing.
+augustus: You're the window. Clementine's idea. Good. Very good.
+augustus: It's a long way down from here. Twenty minutes, at my pace. Ten at yours.
+And the clock below strikes the half hour.
+? In the top-floor tea room with its silver teapots and palms and high windows onto the snowy roofs, the old owner of the store has introduced himself, approved of you as the window, and the clock far below has just struck half past eleven.
+* Pour him a cup of cold tea from a silver pot and sit with him for a minute. [poured_tea]
+    You pour him a cup of cold tea. From a silver pot. And sit with him. For a minute. In red velvet. At a round table. Under the dome. And he drinks it. And says it's the best cup he's had in years.
+* Ask him to walk down to the window with you. [asked_augustus]
+    You ask him to walk down to the window with you. And he laughs. And says he'd only slow you down. But he'll come. Behind. In his own time.
+* Run back down the grand staircase to make the window in time. [ran_down]
+    You run back down the grand staircase. Round and round. In red velvet. Four floors. And the old man's laugh follows you down the well.
+-> the_great_window

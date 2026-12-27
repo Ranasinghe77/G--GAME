@@ -1,0 +1,46 @@
+== 3 | The Staff Door | store-back-passages
+
+:: the_staff_corridor
+The staff door. Plain. Grey. And behind it, the other store. The one nobody sees. Corridors. Narrow. Painted green. With pipes. And notices. And clocking-in machines. And racks of uniforms. And another door. At the end. Small. Wooden. Old. With no handle. And a brass plate on it. Polished. Blank.
+And a sign pointing the other way. Stockroom. Lift.
+And you stand in the green corridor. In red velvet. Like a jewel dropped in a drawer. And the store's night cleaner comes round the corner with his trolley. And stops. And stares.
+And then he tells you the little door is the window dressers' way, and nobody uses it any more, and the lift is slower but you'll see more.
+? You've come through the plain grey staff door into the narrow green back corridors of the store, where a night cleaner with a trolley has stopped and told you the old wooden door with the blank brass plate is the window dressers' way, and the stockroom and lift are slower but you'll see more.
+* Go on to the stockroom and the lift. [to_stockroom] -> the_stockroom
+* Push open the little wooden door with the blank brass plate. [little_door] -> the_dressers_passage
+* Ask the cleaner which way he'd go, and go that way. [asked_cleaner] -> the_stockroom
+
+:: the_stockroom
+{if asked_cleaner}
+The cleaner says he'd go by the stockroom, every time, because that's where all the wonder is before anyone sees it, and he walks you to its door.
+{/if}
+The stockroom. Huge. Dim. Racks. Shelves. Boxes. To the ceiling. And mannequins. Hundreds. Waiting. Bare. Grey. Standing in rows. Lying in piles. Heads on shelves. Arms in boxes. Like a silent crowd.
+And among them, the spares for the winter window. In red velvet. Like you. Five of them. Standing in a row.
+And you walk among them. In red velvet. Very still. And the stockroom is so quiet you can hear your own boots.
+And there's a gap. In the row of five red mannequins. A space. Where a sixth would go.
+? You're walking through the huge dim stockroom among hundreds of silent grey mannequins standing in rows, and there's a row of five spare winter-window mannequins in red velvet just like you with a gap where a sixth would stand.
+* Step into the gap in the row and stand perfectly still among the red mannequins. [in_row]
+    You step into the gap. In the row. And stand perfectly still. Among the red mannequins. Six of you. In red velvet. And the cleaner comes in. And counts. And counts again. And laughs out loud.
+* Walk along the rows of grey mannequins and nod to each as if they're your audience. [nodded_rows]
+    You walk along the rows of grey mannequins. And nod to each. As if they're your audience. In red velvet. And they stand there. Hundreds. Silent. The quietest crowd you'll ever have.
+* Pick up a spare red hat and put it on a grey mannequin so it matches you. [dressed_one]
+    You pick up a spare red hat. And put it on a grey mannequin. So it matches you. A little. And stand beside it. Two of you. One grey. One red.
+-> the_old_lift
+
+:: the_old_lift
+{if nodded_rows}
+At the end of the rows, you turn and bow to the hundreds of grey mannequins, and in the dim light it almost looks as if they bow back.
+{elif dressed_one}
+You leave the grey mannequin in its red hat by the stockroom door, so the next person who comes in at night gets a fright.
+{/if}
+The old lift. At the back of the stockroom. A cage. Brass. Ornate. With a folding gate. And a lever. And a little velvet bench inside. And it goes down. To the ground floor. To a door behind the great window.
+And you pull the gate. And step in. And push the lever. And it goes. Slowly. Down. Creaking. Through the floors. And through the brass cage you see each floor go by. Dark. Empty. Glittering. The tea room. The staircase. The shoe salon. The perfume hall. And the clock. Ticking. Quarter to midnight.
+And then the bottom. And a door. Red. Velvet. Padded. And behind it, you can hear them. Two thousand people. On the pavement. Singing.
+? You've ridden the creaking brass cage lift slowly down past every dark glittering floor to the bottom, where a padded red velvet door leads to the back of the great window, the clock says quarter to midnight, and you can hear two thousand people on the pavement singing.
+* Sit on the little velvet bench in the lift for a moment and listen to them sing. [listened_lift]
+    You sit on the little velvet bench in the lift. For a moment. And listen to them sing. A winter song. Two thousand voices. Through the padded door. And you hum along.
+* Open the velvet door a crack and peek at the crowd through the curtain. [peeked_crowd]
+    You open the velvet door a crack. And peek through the curtain. At the crowd. Two thousand faces. In the snow. Lit gold by the street lamps. And none of them can see you.
+* Ride the lift up and down once more just for the view. [rode_again]
+    You ride the lift up and down once more. Just for the view. Up through the dark floors. And down again. Creaking. Glittering. And step out at the bottom with five minutes to spare.
+-> the_great_window
