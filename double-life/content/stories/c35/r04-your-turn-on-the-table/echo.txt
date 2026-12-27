@@ -1,0 +1,57 @@
+:: hook
+There's a doily lying on your kitchen table that isn't yours. In the middle of it there's a teaspoon, upright.
+*It's your turn on the table*, says a note next to it. It's in blue crayon.
+You look round. The kitchen's empty. The sugar bowl's got its lid at an angle, as if somebody were peeping out. The whisk's turned away, but it's trembling.
+"It's always just US up there," somebody whispers behind the bread bin. "She only ever SITS."
+"Shhh! She's READING it!"
+You look at the table. It's a sturdy table. You look at what you've got on. It's the long shirt, and it isn't very long.
+? The fridge has stopped humming. Eleven cups are hanging on their hooks and have turned their handles towards you. The shirt's got a draught round the hem.
+* Get up there. Do a turn. [exposure+8]
+    There's a tinkling from every shelf. That's applause, if one's a glass.
+* "Who wrote that? The D's got a tail." [leverage+7]
+    The crayon's rolling very, very slowly under the fridge.
+* Refuse. "I'll have a tray." [reputation+6]
+    A deep silence. "She's shy," says the bread bin, touched.
+
+:: echo_leandro {if end=sweetly or end=dark or end=thirteen}
+~ leandro
+< Dear {name}. I hav bought a dictonary
+* > What have you looked up? [leverage+7]
+    < Dictonary
+    < It wasn't in there
+* > What are you wearing? [exposure+8]
+    < A dinner jaket. No. That looks wrong. I'll take it off
+* > I like you with mistakes [reputation+7]
+    < I've red that nine times. Is it with an a?
+
+:: echo_delfina {if end=dark or end=twelve or end=sweetly}
+~ delfina
+< I'm at my table. The express is late. I'm fully dressed and nobody's looking. It's quite dreadful
+* > Take off a glove [thrill+7]
+    < A gentleman's walked into a pillar
+* > I'll come and look at you [reputation+7]
+    < Bring binoculars, dear. No. Don't
+* > Your turn, countess [leverage+7]
+    < With pleasure. Hold my cup
+
+:: echo_primo {if end=last or end=sender or end=thirteen}
+~ primo
+< Good evening. I've got a letter here for you. It's been lying behind my radiator for a while
+* > Is it bad news? [thrill+7]
+    < I held it up to the light. It's a dentist's reminder
+    < From 2009
+* > Bring it round [reputation+7]
+    < I'm at the door. I've been at the door for a bit
+* > Keep it [leverage+6]
+    < I'm trying to stop
+
+:: echo_ottavia {if end=limited or end=twelve or end=last or end=sender}
+~ ottavia
+< I've bought a chocolate. I've read the wrapper. What does one do then?
+* > You eat it [reputation+7]
+    < I see
+    < Oh. Oh, I see
+* > You've got to sign for it first [leverage+7]
+    < I have. In triplicate. It's melting on the second copy
+* > Take off your jacket, you'll drip [thrill+7]
+    < I've dripped. It's rather far down. I'll send you a sketch. No, I won't
