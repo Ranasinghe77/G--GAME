@@ -1,0 +1,56 @@
+:: hook
+There's a silver dome on your bedside table. You're quite sure that you haven't got a silver dome.
+You lift it. Underneath lies your left sock. It's been washed, ironed and folded into a swan. There's a card with it. *With many thanks. I've had it since March.*
+Something's moving on the windowsill. It's a very small moth in tails.
+"Good evening," says the moth. "I'm afraid that I'll have to come back for the nightshirt. I'm so sorry. It's wool."
+It bows. It's got holes in its own sleeves.
+"You may say no now," says the moth.
+? There's a draught on your shoulders. It's started on the collar already, out of nerves.
+* "Take it. But look the other way." [exposure+7]
+    It does. It eats with its eyes shut and apologises between bites.
+* "What have you got on me?" [leverage+7]
+    "The other sock," says the moth, very quietly.
+* Say no. [reputation+8]
+    "Oh, bravo," says the moth and flies against the lamp for joy.
+
+:: echo_mathis {if end=yes or end=gloves or end=loan or end=suitcase}
+~ mathis
+< I've got your umbrella. I'll bring it back at seven
+* > It isn't raining [leverage+7]
+    < I know. I've taken care of that. I need a reason
+* > Bring it now [thrill+8]
+    < I'm in front of the door. I've been in front of the door since four
+* > Keep it [reputation+7]
+    < I don't know how one does that. Do I put it in the corner? Does it need water?
+
+:: echo_victorine {if end=hundred or end=year or end=visitor}
+~ victorine
+< The goat has eaten the piano stool. I am standing up to play
+* > How does it sound? [reputation+7]
+    < Like you on a Monday
+* > Was it hungry? [thrill+7]
+    < It was laughing. Goats do. One has to look at the shoulders
+* > Don't get up [leverage+8]
+    < I had just sat down on the floor. Now I can't. You wicked thing
+
+:: echo_leonie {if end=suitcase or end=visitor or end=hundred or end=gloves}
+~ leonie
+< I've pulled my rope. It's been four minutes
+* > I'm coming! Coffee? [reputation+7]
+    < Yes. And say "you rang?" I like it when you say that
+* > It's three in the morning [leverage+7]
+    < That's when they always used to ring for me. I wanted to know what it's like
+    < It's lovely
+* > Come and get it yourself [thrill+7]
+    < I've counted. It's twenty-two steps. You're nearer by one
+
+:: echo_aloyse {if end=year or end=loan or end=yes}
+~ aloyse
+< For the record: did you laugh today
+* > Twice [thrill+7]
+    < At what? I need it for the column
+* > Did you? [leverage+7]
+    < A pigeon looked at me
+    < I shall put down "nearly"
+* > You've got to stop writing it down [reputation+7]
+    < I'll make a note of that
