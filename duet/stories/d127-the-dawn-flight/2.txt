@@ -1,0 +1,61 @@
+== 2 | The Ascent | dawn-sky
+
+:: the_lift
+And the basket lifts.
+Off the grass. Slowly. Silently, except for the burner. Up. And the field falls away. The grass. The other balloons, still on the ground, looking up at you. The crowd. Thousands of faces, turning up.
+And the sun hits you. Full. Gold on gold. And the crowd sees the lead balloon go up with a woman at the rim, shining, and roars. And the sound comes up to you, faint, a long way down, like the sea.
+And then the other balloons start to lift. Behind you. One by one. Ten. Twenty. Fifty. A hundred. Rising off the field into the gold. Red. Blue. Striped. Following you up.
+And it's so quiet between the bursts of the burner. That's the thing nobody tells you. You don't feel the wind, because you're moving with it. The air is perfectly still in the basket. And all you can hear is the creak of the wicker, and the far-off crowd, and the other burners roaring one after another across the field below, like dragons waking up.
+And the wind takes you. East. Towards the town.
+ferdinand: The wind's taking us over the river or over the square. If I go higher, the square. Lower, the river. Your choice.
+? The lead balloon has lifted off into the sunrise with a hundred balloons rising behind you, and the pilot says he can take you low over the river or higher over the town square.
+* Ask him to go low, over the river. [over_river] -> the_river
+* Ask him to go higher, over the square. [over_square] -> the_square
+* Ask him to go low and follow the river, and lean out as far as the harness lets you. [river_lean] -> the_river
+
+:: the_lift_quiet
+You blow a kiss to Rosie. In the crowd. And she catches it. And holds it to her chest. And the whole crowd round her sees, and laughs, and cheers.
+And the basket lifts.
+Quietly. Gently. And you're looking down at Rosie, getting smaller, still holding the kiss. And the field. And the other balloons. Still on the ground. And then the sun hits you. And you shine.
+And the wind takes you north. Not east. North. Towards the hill. And the castle.
+ferdinand: Hm. The wind's turned. We'll go over the square if I go low. Or the castle if I go high. The castle's not been flown over at the festival for twenty years. The wind never goes that way.
+? Your balloon has lifted quietly off the field and the wind has turned north, and the pilot says he can take you low over the square or high over the castle, which nobody has flown over in twenty years.
+* Ask him to go low, over the square. [low_square] -> the_square
+* Ask him to go high, over the castle. [high_castle] -> the_castle
+* Ask him to go as high as he can, over the castle tower. [highest_castle] -> the_castle
+
+:: the_river
+Ferdinand lets the air cool, and the balloon comes down. Low. Very low. Over the river. So low the basket is only a few feet over the water. And drifts. Along it. Slowly. With the sun on the water and the mist coming up off it in white wisps round the basket.
+{if river_lean}
+And you lean out. As far as the harness lets you. Over the side. Over the water. In gold. And trail your fingers in the mist.
+{/if}
+And on both banks, people. Fishermen. Dog walkers. Rowers on the water in their long boats, who stop rowing. And on the bridges, as you drift under them, close, so close, people leaning over to look down into the basket, and up at the gold balloon, and at you.
+And under the last bridge, a rowing crew of eight, in their long thin boat, holds up their oars in a salute.
+? The balloon is drifting low along the misty river with the basket a few feet above the water, people on every bridge, and a rowing crew holding up their oars in salute.
+* Lean down and touch the river with your hand as you pass the rowing crew. [touched_river] -> high_cloud
+* Wave to the rowers and ask Ferdinand to go up now, high, before the town. [went_high] -> high_cloud
+* Ask him to stay low and follow the river out of town towards the lake. [stayed_low] -> low_lake
+
+:: the_square
+Ferdinand fires the burner. And the balloon goes up. And the wind takes you over the roofs. Red tiles. Chimneys. Church spires. And then the square.
+The town square. Cobbled. With a fountain. And a market setting up. And the town hall with its clock. And people. Hundreds of them. Come out of the houses in their dressing gowns. Standing in the square. Looking up. Because the lead balloon is coming over the square, low enough to see. And there's a woman at the rim in gold.
+And the market traders have stopped setting up. A man with a crate of oranges, holding it over his head. A woman with an armful of flowers. A baker in his white apron, in the doorway of his shop, with flour on his face, looking up with his mouth open. And from an upstairs window of the hotel on the corner, a whole hen party in pyjamas, leaning out and screaming.
+And the town hall clock is striking seven.
+And the people in the square are waving. Shouting. Some of them have climbed onto the fountain.
+? The balloon is drifting over the old town square at seven in the morning, and people in their dressing gowns are pouring out to wave up at the woman in gold at the rim.
+* Climb up on the step and stand at the rim with both arms up over the square. [arms_square] -> high_cloud
+* Lean out and drop the flowers from the basket's bouquet down into the square. [dropped_flowers] -> low_lake
+* Wave to every window and balcony round the square as you drift over. [waved_windows] -> high_cloud
+
+:: the_castle
+Ferdinand fires the burner. Long. Hard. And the balloon climbs. Steeply. Up. Over the roofs. Over the hill. Up towards the castle.
+And there it is. Grey. Old. Huge. On the top of the hill. With walls and towers and flags. And the balloon rises up the side of the hill towards it. And over the outer wall. And the courtyard. And up the side of the great keep. Close. So close you can see the stones. The windows. The arrow slits. The people at the windows. Castle staff. Early tourists. Looking out at a basket rising past them, with a woman in gold at the rim.
+{if highest_castle}
+And higher. Over the top of the keep. Over the flagpole. So close the flag brushes the basket.
+{/if}
+And the castle's ravens, a dozen of them, big and black, come up off the walls all at once and circle the balloon, croaking, and then land on the battlements again in a row to watch you, like a jury.
+And at the top of the keep, on the battlements, a man in a uniform is standing by the flagpole. And salutes.
+? The balloon is rising past the great castle keep on the hill, so close you can see people at the windows, and a man on the battlements has saluted you.
+* Salute him back, standing at the rim, in gold. [saluted] -> high_cloud
+* Reach out and touch the flag as it brushes the basket. [touched_flag] -> high_cloud
+* Ask Ferdinand to let the balloon drop down the far side of the hill towards the lake. [dropped_lake] -> low_lake
