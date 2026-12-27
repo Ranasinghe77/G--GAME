@@ -1,0 +1,30 @@
+== 1 | The Way In | geyser-valley-way-in
+
+:: the_car_park
+The car park. Snow. Packed. White. Frozen. And cars. Hundreds. With frost on their windows. And people. Getting out. In parkas. Hats. Scarves. Boots. Breath. White. Everywhere. Minus twelve.
+And below. The valley. Steaming. A hundred places. At once. Pools. Vents. Streams. Rising. Into the sky. Blue. Hard. Cold. And the snow. On the hills. All round. And the valley. In the middle. Brown. Grey. White. Hot.
+And you're in a swimsuit. White. Long sleeves. High neck. Close. And felt boots. Until the valley. And a coat. Big. Which you'll take off. At the head. And a crown of frost-white feathers.
+And Freya, thirty-four, in a long down coat and a fur hat, sets the crown.
+freya: Two ways in. The boardwalk. Long. Wooden. Easy. Everyone's on it. Or the shepherds' path. Stone. Steep. Old. Nobody. They meet at the head. And then one way down. To Halvard. And the geyser. At noon.
+freya: Six years. Never walked it the queen's way.
+And three thousand people. On the boardwalks. Below. See the steam queen. At the top. And their breath goes up. In a cheer.
+? You're in the snowy frozen car park in a white swimsuit under a big coat with felt boots and a crown of frost-white feathers at minus twelve while hundreds of people in parkas get out of frosted cars, the valley below steams from a hundred places into the hard blue sky, and three thousand people on its boardwalks see the steam queen at the top and cheer.
+* Take the long wooden boardwalk in. [boardwalk] -> the_boardwalk
+* Take the steep old shepherds' path in. [shepherds] -> the_shepherds_path
+* Throw off the coat right here in the car park and take the boardwalk in. [coat_off] -> the_boardwalk
+
+:: the_boardwalk
+{if coat_off}
+You throw off the big coat in the snowy car park, in white, at minus twelve, and the whole car park screams, and the cold hits you like a wall, and you start down the boardwalk at a run.
+{/if}
+The boardwalk. Wooden. Long. Raised. Over the ground. Zigzagging. Down. Into the valley. With a rail. And frost on the rail. And people. On it. Packed. Both sides. In parkas. Stamping. Clapping. With flasks. Steaming. And they make room. For the steam queen.
+And the steam. Starting. Round you. Warm. Then cold. Then warm. As you pass the vents. And the smell. Eggs. Sulphur.
+And the frost on your crown. And on your eyelashes.
+? You're coming down the long raised zigzag wooden boardwalk with frost on its rail between packed rows of people in parkas stamping and clapping with steaming flasks who make room for you, the steam from the vents round you turns warm then cold then warm with a smell of eggs and sulphur, and frost forms on your crown and your eyelashes.
+* Walk the middle of the boardwalk slowly so both sides see the steam queen. [walked_middle]
+    You walk the middle of the boardwalk. Slowly. So both sides see the steam queen. In white. And they lean in. Both sides. And cheer. And their breath. And yours. All of it white.
+* Hold out your hands to the people on both sides as you go. [held_hands]
+    You hold out your hands. To the people. On both sides. As you go. In white. And they take them. Gloved. Warm. Cold. And let go. And the next. And the next. All the way down.
+* Stop at every vent you pass and stand in its warm steam. [stood_vents]
+    You stop. At every vent you pass. And stand in its warm steam. In white. Disappearing. Into it. And coming out. And the boardwalk cheers every time you reappear.
+-> the_valley_head

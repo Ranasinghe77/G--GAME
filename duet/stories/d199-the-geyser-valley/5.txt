@@ -1,0 +1,43 @@
+== 5 | The River and the Lake | geyser-valley-river
+
+:: the_steaming_river
+{if slid_terraces}
+You climb out of the steaming pool at the foot of the terraces, laughing, and walk to the river with warm water running off you into the snow.
+{/if}
+The steaming river. Wide. Warm. From all the springs. All the streams. All the terraces. Running together. Steaming. In the cold. So much steam you can't see the far bank. And the snow. On both banks. White. Deep. And the river. Running through it. Green. Warm. Fast.
+And Sigrun. In her red jacket. On the bank. Watching you. Grinning.
+sigrun: My way. Every festival. After noon. Slip in. Let it take you. Down the valley. Under the snow. Miles.
+And the way on. A footbridge. Wooden. Over the river. To the lake. And the geyser.
+And the time. Quarter to noon.
+? You've reached the wide warm green fast river where all the springs, streams and terraces run together steaming so thickly in the cold that you can't see the far bank between deep white snow on both sides, the ranger on the bank grins and says her own way every festival is to slip in after noon and let it carry her miles down the valley under the snow, and a wooden footbridge leads on over the river to the lake and the geyser at quarter to noon.
+* Cross the footbridge to the lake and the geyser. [crossed_bridge] -> the_blue_lake
+* Slip into the steaming river and let it take you. [slipped_river] -> river_end
+* Jump off the footbridge into the river. [jumped_bridge] -> river_end
+* Stand on the middle of the footbridge in the steam for a moment, then go on to the lake. [stood_bridge] -> the_blue_lake
+
+:: the_blue_lake
+{if stood_bridge}
+You stand on the middle of the footbridge in the thick steam until the boardwalk can't see you, and then step out of it on the far side, in white, and they roar.
+{/if}
+The blue lake. Small. Round. Still. Blue. So blue. Bright. Like a jewel. In the snow. And steaming. Gently. And the edges. White. With silica. Like a frame. And signs. Red. Don't touch. Too hot.
+And the boardwalk. Round it. Packed. Three thousand people. Silent. Looking at the lake. And past it. At a mound. Grey. White. Low. Wet. With a hole. In the top. Gurgling. Hissing. The geyser.
+And beside it, a post. With a bell. Bronze. Old. And an old man. Ninety. Small. In a sheepskin coat. With his hand on the bell rope. Halvard.
+? You've reached the small round still steaming blue lake so bright it looks like a jewel in the snow with a white silica frame and red signs saying it's too hot to touch, three thousand people stand silent on the boardwalk round it looking past it at the low grey-white wet mound of the geyser hissing and gurgling from its hole, and beside it a ninety-year-old keeper in a sheepskin coat stands with his hand on the rope of an old bronze bell on a post.
+* Walk round the edge of the blue lake to the geyser in front of everyone. [walked_lake]
+    You walk. Round the edge. Of the blue lake. To the geyser. In front of everyone. In white. Barefoot. On the silica. Warm. And the lake. Blue. Beside you. And the boardwalk silent. And then whispering. And then quiet again.
+* Stop at the lake's edge and look into the blue until the bell rings. [looked_blue]
+    You stop. At the lake's edge. And look into the blue. Deep. Bright. Endless. And the steam on your face. And you can't look away. And then Halvard clears his throat. And you go to him.
+* Go straight to Halvard at the bell. [went_halvard]
+    You go straight to Halvard. At the bell. In white. Past the lake. And the boardwalk watches. And he looks at you. And nods. And smiles. And his hand stays on the rope.
+-> the_geyser
+
+:: the_geyser
+The geyser. Close. A mound. Grey. White. Wet. Warm. Under your feet. And the hole. In the top. Round. A metre. Full of water. Clear. Boiling. Rising. Falling. Rising. And the hiss. And the gurgle. And the ground. Shaking. A little. Under you.
+And Halvard. At the bell. Ninety. Looking at his watch. Old. On a chain.
+halvard: Sixty years. I ring the bell. And then it goes. Noon. Every festival. It always goes.
+halvard: Most of them stand by it. Some ask to ring the bell. Nobody asks who rings it next.
+And the water. In the hole. Rising. Higher. Higher.
+? You're standing barefoot in white on the warm wet grey-white mound beside the round metre-wide hole of the geyser where clear boiling water rises and falls with a hiss and a gurgle and the ground shakes a little under you, and the ninety-year-old keeper at the bell looks at his old watch and says he has rung it before the geyser goes at noon for sixty years and that most queens stand by it, some ask to ring the bell, and nobody asks who rings it next.
+* Stand beside the geyser as Halvard rings the bell. [stood_geyser] -> geyser_end
+* Ask Halvard if you may ring the bell yourself. [rang_bell] -> geyser_end
+* Ask Halvard who will ring the bell when he can't. [asked_bell] -> bell_end
