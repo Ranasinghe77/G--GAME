@@ -1,0 +1,48 @@
+== 3 | The Afternoon | steam-fair-rides
+
+:: the_big_wheel
+The big wheel. Gold. Huge. Turning slowly. With little seats on it. Open. Swinging. And the attendant puts you in one. Alone. And pulls the bar across. And it goes up. Slowly. Swinging. Over the field. Over the engines. Over the smoke.
+And at the top, it stops. On purpose. And you're hanging. In a little swinging seat. At the very top of the wheel. In red and gold. Over thirty thousand people. With the whole field spread out below. And the hills beyond. And the sun.
+And the crowd below looks up. And starts to clap. Slowly. In time.
+? You're hanging alone in a little open swinging seat stopped at the very top of the golden big wheel over the whole steam fair, and thirty thousand people below have started to clap slowly in time.
+* Stand up in the swinging seat, holding the bar, and wave. [stood_seat]
+    You stand up. In the swinging seat. Holding the bar. And wave. And the seat swings. And the crowd gasps. And then cheers. And the wheel starts to turn again. And takes you down.
+* Rock the seat back and forth so it swings at the top of the wheel. [rocked_seat]
+    You rock the seat. Back and forth. So it swings. At the top of the wheel. In red and gold. And the crowd shrieks. Every swing. And the attendant shakes his head. And grins.
+* Take off your gold top hat and drop it down to the crowd. [dropped_hat]
+    You take off your gold top hat. And drop it. Down. To the crowd. And it falls. Turning. A long way. And somebody catches it. An old man. And puts it on. And the whole field roars.
+-> the_two_shows
+
+:: the_swing_boats
+The swing boats. Wooden. Painted. Each one like a little boat. Hanging from a tall frame on long iron poles. And a rope. Thick. Red and white. Hanging down in the middle. To pull on.
+And you climb in. And the attendant pushes. And you pull. On the rope. And swing. Back. Forward. Higher. Pull. Higher. Until the boat is going up almost level with the top of the frame. And down. And up the other side. In red and gold. Flying.
+And the crowd round the swing boats counts. Every swing. Higher. Higher.
+? You're in a painted wooden swing boat pulling on the red and white rope, swinging higher and higher until you're almost level with the top of the frame, while the crowd round the swing boats counts every swing.
+* Pull until the boat goes as high as it can, and hold on. [pulled_high]
+    You pull. Until the boat goes as high as it can. Almost upside down. At the top. And hold on. And the crowd screams. And counts. Twenty. Thirty. And you're laughing too hard to pull any more.
+* Let go of the rope at the top and wave with both hands. [let_go]
+    You let go of the rope. At the top. And wave. With both hands. In red and gold. Flying. And the crowd screams. And the attendant runs to slow you down.
+* Ask a stranger from the crowd to ride the other end of the boat with you. [stranger_boat]
+    You ask a stranger from the crowd to ride the other end of the boat with you. A man in a flat cap. Eighty. Who rode these in his youth. And he pulls. And you pull. And you swing higher than anyone. And he laughs all the way.
+-> the_two_shows
+
+:: the_two_shows
+{if helter_arms}
+You walk away from the helter skelter with coconut fibre on your bodysuit and grass on your boots, and a line of people behind you all wanting to go down the way the steam queen did.
+{elif stood_seat}
+You come down off the big wheel to a round of applause from the queue, and the attendant takes off his cap to you and says he's run that wheel for forty years and never seen anyone stand up at the top.
+{elif dropped_hat}
+The old man who caught your top hat finds you at the bottom of the wheel and gives it back, and then asks if he can keep the feather, and you let him.
+{elif pulled_high}
+You climb out of the swing boat with your legs shaking and your face hurting from laughing, and the crowd that counted your swings slaps you on the back.
+{elif stranger_boat}
+The old man in the flat cap climbs out of the swing boat, and his wife is waiting at the bottom, and she says she hasn't seen him laugh like that for twenty years.
+{/if}
+In the late afternoon, two shows. At opposite ends of the field.
+The steam organ. Huge. Carved. Painted gold and red. With pipes. Drums. Bells. Little wooden figures that move. And an old man beside it. Very old. In a showman's waistcoat.
+The coconut shy. A long stall with coconuts on posts. And balls to throw. And a showman shouting. And a crowd.
+And Henrietta says: Two. Then the parade.
+? In the late afternoon, there are two shows at opposite ends of the field: the huge carved gold steam organ with an ancient showman beside it, and the coconut shy with its shouting showman and a crowd.
+* Go to the steam organ. [to_organ] -> the_steam_organ_show
+* Go to the coconut shy. [to_shy] -> the_coconut_shy
+* Ask Henrietta which one the old steam queens went to, and go there. [asked_which_show] -> the_steam_organ_show
