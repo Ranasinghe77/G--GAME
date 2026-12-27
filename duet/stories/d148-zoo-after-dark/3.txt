@@ -1,0 +1,60 @@
+== 3 | The Dark | zoo-aviary-night
+
+:: the_aviary
+{if all_five}
+You come down from the giraffe platform with leaves in your hair and giraffe on your stripes, and the guests coming down the stairs behind you are all still laughing.
+{elif face_to_face}
+You come down from the giraffe platform very quietly, and the guests come down very quietly behind you, as if the tallest giraffe were still watching, which he is.
+{elif branch_teeth}
+You come down from the giraffe platform wiping giraffe off your chin, and five hundred guests are still shrieking about it all the way down the hill.
+{elif sprayed_all}
+Three trunks. Three great cold jets of water. All at once. And you scream. Exactly like Keziah said. And five hundred guests scream with you. And you're standing on the beach, soaked, stripes shining, laughing, while the elephants trumpet.
+{/if}
+The aviary. A huge net dome. Higher than the trees. Full of birds. Parrots. Toucans. Tiny bright finches. Flying. Shrieking. And a path winding through it, under the net, past waterfalls and palm trees. And lanterns.
+And you walk in. With the guests behind you. And the birds come. Down out of the trees. Curious. A red parrot lands on your shoulder. A blue one on your arm. A toucan on your head.
+And the keeper in the aviary, a small man with a beard, holds out a cup of seeds. And says: Hold your arms out. They'll all come.
+? You've walked into the huge netted aviary dome in your stripes with the guests behind you, parrots and a toucan have already landed on you, and the keeper is offering you a cup of seeds and saying they'll all come if you hold your arms out.
+* Hold your arms out full of seeds and let every bird in the aviary land on you. [arms_birds]
+    You hold your arms out. Full of seeds. And they come. Every bird in the aviary. Red. Blue. Green. Yellow. On your arms. Your shoulders. Your head. Your hands. Until you're covered. A woman made of birds. And five hundred guests stand under the net with their mouths open.
+* Stand under the waterfall in the aviary with the parrots still on your shoulders. [under_waterfall]
+    You walk to the waterfall. And stand under it. With the parrots still on your shoulders. Shrieking. Indignant. And the water falls on all of you. And the guests laugh until they cry.
+* Sit on a rock in the middle of the path and let the birds come to you one at a time. [sat_rock]
+    You sit on a rock. In the middle of the path. And let the birds come. One at a time. To your hand. And each one sits. And eats. And flies. And the guests wait, very quietly, in a long line, watching.
+-> the_lawn
+
+:: the_night_house
+{if sprayed_back}
+You turned your back, looked over your shoulder at five hundred guests, and three trunks sprayed you from behind, and you shrieked, and the wall shrieked, and you turned round soaked and laughing.
+{elif said_word}
+Ingrid whispered the word in your ear, and you said it, loud, to the elephants, and all three of them lifted their trunks at once and sprayed straight up into the air, and the water came down on you and the whole wall of guests like rain.
+{/if}
+The night house. A long low building. Dark inside. Lit only by moonlight-blue bulbs. With glass all down one side. And behind the glass, the night animals. Owls. Bats. Bushbabies with huge eyes. Things that only come out in the dark.
+And the guests come in behind you. Quietly. Because it's dark. And the keeper says: Hush.
+And at the end of the night house, a glass room. Empty of animals. Lit blue. With a little door into it. And the keeper says: The hostess goes in there. So they can see her. Like one of them.
+And the bats, behind the glass, start to fly.
+? You're in the moonlit blue dark of the night house with the guests hushed behind you, bats have started flying behind the glass, and the keeper says the hostess goes into the empty blue glass room at the end so everyone can see her like one of the night animals.
+* Go into the blue glass room and stand perfectly still like a night animal. [still_glass]
+    You go into the blue glass room. And stand perfectly still. Like a night animal. In black and gold. In the blue light. And the guests press to the glass. Five hundred. In the dark. And look at you. And whisper.
+* Go into the glass room and move slowly, like something waking up in the dark. [moved_slow]
+    You go into the glass room. And move slowly. Like something waking up in the dark. Stretching. Turning. In black and gold. And the guests press to the glass. And watch. And hardly breathe.
+* Go in and press your hands flat to the glass, looking out at them the way they look in. [hands_glass]
+    You go in. And press your hands flat to the glass. Looking out. At them. The way they look in. And five hundred people in evening dress, in the dark, find themselves being looked at. And laugh. Nervously. And then clap.
+-> the_lawn
+
+:: the_lawn
+{if still_glass}
+When you come out of the night house, the guests come out behind you blinking and whispering, and one of them asks the keeper whether you are on the zoo map.
+{elif moved_slow}
+When you come out of the night house, the bats are still flying behind the glass in the same slow circles you were moving in, and the keeper swears they copied you.
+{elif arms_birds}
+And when you finally come out of the aviary, a little green parrot is still riding on your shoulder, and won't get off, and comes to dinner.
+{/if}
+The big lawn. In the middle of the zoo. Lit with a thousand lanterns. With long tables. White cloths. Silver. Candles. Five hundred places. And at the head of the lawn, a little stage. With a microphone. And a man with a gavel. For the auction.
+And beyond the lawn, the moat. And the elephant island. Where the elephants sleep. And a little bridge across. With a gate. Locked.
+And at the edge of the lawn, the little zoo train. Painted. Red and yellow. With open carriages. Waiting. Its engine ticking.
+And at the head table, an old man. Eighty-six. Tiny. In a white dinner jacket. With a cane with a silver elephant's head. Horace Teague. Who founded the zoo sixty years ago.
+And Keziah, beside you, whispers: The auction's for the new elephant house. If we don't raise it tonight, we can't build it.
+? You've reached the big lantern-lit lawn where five hundred places are set for dinner and the auction for the new elephant house, the old founder is at the head table, and beyond the lawn there's the little zoo train waiting and the locked bridge to the elephant island.
+* Go up to the auction stage, where the man with the gavel is waiting. [to_auction] -> auction_run
+* Slip away to the little zoo train at the edge of the lawn. [to_train] -> train_run
+* Go and sit with the old founder at the head table. [to_horace] -> island_run

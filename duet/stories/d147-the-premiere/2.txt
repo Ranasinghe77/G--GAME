@@ -1,0 +1,48 @@
+== 2 | The Picture Palace | cinema-foyer
+
+:: the_photo_wall
+{if turned_star}
+You stopped on the gold star and turned slowly all the way round, and the open back of the gown went past every photographer on both sides, and the noise they made was like a wave breaking.
+{elif walked_past}
+You walked straight past the star without stopping, and the photographers broke their line and ran along behind the ropes after you, shouting, cameras up, all the way to the doors.
+{/if}
+Inside the gold doors, the photo wall. A big white board covered in the film's name, with lights on stands, and a little platform. Where every guest stops for the official photograph. And the photographers have been let in. Thirty of them. Kneeling. Standing. On ladders.
+And in front of the wall, standing, waiting her turn, an old woman. Seventy-nine. Tall. Thin. In black velvet. With white hair in a chignon and a diamond at her throat. Rosamund Kaye. The old star. The guest of honour.
+And she looks at you. In the silver. And smiles. And steps back. And says: After you.
+And thirty photographers turn.
+? Inside the gold doors at the official photo wall, the old film star who is guest of honour has stepped back and told you to go first, and thirty photographers on ladders and on their knees have turned to you.
+* Step onto the platform and give them one pose, perfectly still. [one_pose]
+    You step onto the platform. And give them one pose. Perfectly still. Hand on your hip. Chin up. In silver. And thirty cameras go off at once. And then you step down. And Rosamund says: One. Good. Never give them two.
+* Take Rosamund's hand and pull her onto the platform with you. [pulled_rosamund]
+    You take Rosamund's hand. And pull her onto the platform with you. And she laughs. A low, smoky laugh. And stands beside you. Black velvet and silver. And the photographers go wild.
+* Turn your back to the wall and look at the photographers over your shoulder. [over_shoulder]
+    You turn your back to the wall. So they see the open back of the gown. And look at the photographers over your shoulder. And they scream. And Rosamund, beside the wall, says: Oh, that's what I did.
+-> the_screening
+
+:: the_screening
+The auditorium. Gold. Red velvet. Two thousand seats. Boxes up the walls like the inside of a jewellery box. A huge screen behind a red curtain. And everyone is here. Stars. Directors. Critics. Two thousand people. And they all turn when the mystery guest comes down the aisle. In silver.
+And your seat is in the front row. In the middle. Next to the director. Sixty-six. Big. Grey beard. Black suit, no tie. Magnus Ellery. And he looks at you. Hard. The way directors look.
+And the lights go down. And the curtain opens. And then, before the film starts, a spotlight swings round. And finds you. In the front row. And the projectionist's voice comes over the speakers: Would the mystery guest please stand.
+? You're in the front row of the gold and red picture palace next to the film's director, the lights have gone down, and a spotlight has found you while the projectionist asks the mystery guest to stand in front of two thousand people.
+* Stand up in the spotlight and turn to face all two thousand seats. [stood_spotlight] -> the_party
+* Stand up, walk up the steps onto the stage in front of the curtain, and bow. [on_stage] -> the_party
+* Stand up, smile at the director, and walk out through the side exit by the screen. [side_exit] -> the_stage_door
+
+:: the_party
+{if stood_spotlight}
+You stood up in the spotlight and turned to face two thousand seats, in silver, and nobody breathed, and then somebody in the boxes started clapping, and then all of them did, before the film had even started.
+{elif on_stage}
+You walked up the steps onto the stage in front of the red curtain, and bowed, in silver, in the spotlight, and two thousand people laughed and stood up and applauded the woman nobody knew.
+{/if}
+After the film, the party. In the foyer. Gold and mirrors. A band. Champagne. A thousand guests. And everyone wants to talk to the mystery guest. And everyone wants to be photographed with her. And the photographers have been let in again. And they follow you. Round the foyer. Wherever you go.
+And in the middle of the foyer, a fountain. Marble. With a gold statue of a woman holding a film reel. And champagne in it instead of water.
+And a man near the fountain, holding his glass, says, loudly: She's not anybody. Is she.
+And the room goes quiet. And looks at you.
+? At the after-party in the gold and mirrored foyer, the photographers are following you everywhere, a fountain in the middle is running with champagne, and a man by it has loudly said you're not anybody while the whole room goes quiet.
+* Step up onto the rim of the champagne fountain and raise your glass to the whole foyer. [toasted_fountain]
+    You step up. Onto the rim of the champagne fountain. In silver. And raise your glass. To the whole foyer. And say: Nobody. And the foyer roars. And the man by the fountain raises his glass too. And laughs.
+* Walk up to the man and ask him to dance, in front of everyone. [asked_dance]
+    You walk up to the man. And ask him to dance. In front of everyone. And he goes red. And says yes. And you dance with him. In the middle of the foyer. And the photographers photograph the mystery guest dancing with her critic.
+* Take a slow walk all the way round the foyer and let every photographer get a picture. [walked_foyer]
+    You take a slow walk. All the way round the foyer. In silver. And let every photographer get a picture. Every one. And the room watches you go round. And by the time you get back, nobody remembers what the man said.
+-> the_roof
