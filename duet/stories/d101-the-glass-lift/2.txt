@@ -1,0 +1,41 @@
+== 2 | Twenty Floors Up | outside-the-tower
+
+:: the_cradle
+{if onto_cradle}
+You put on the harness. Margit talks you into it through the hatch, strap by strap, over the red gown. And clips you to the cradle's rail with two steel hooks. And you climb out.
+Through the hatch. Out of the lift. Onto the cradle. Twenty floors up. In red. With the slit open to the wind and the gown blowing out behind you like a flag.
+And the cradle swings. Just a little. And you grab the rail. And Margit laughs, and puts her arm round you, and says: There. Now look.
+{else}
+You wave to Margit through the glass. And she laughs, and waves back, and then she does something you don't expect. She unclips the cradle's brake, and lets it ride up beside the lift. Level with you. All the way. Twenty floors. Twenty-five. Thirty. The window cleaner in her hard hat and the woman in red, going up the outside of the tower side by side, a sheet of glass apart.
+And at thirty-five, she presses her hand flat on the glass. And you press yours against it, on the other side.
+{/if}
+And the city is everywhere. Lights to the edge of the dark. The river, black, with bridges of lights across it. The hills. The old town. The cathedral, lit gold. And the square, far down, with ten thousand tiny faces, all turned up, all looking at the little red figure on the side of the tower.
+And the floodlights, which have found you, so that you're the brightest thing on the whole tower.
+margit: This is my office. Every day. A year. And nobody's ever seen it but me and the pigeons.
+? You're twenty floors up on the outside of the tower with the window cleaner, the floodlights have found you, and the whole city is spread out round you.
+* Let go of the rail with both hands and hold your arms out to the city. [arms_out]
+    You let go of the rail. With both hands. Clipped on by two steel hooks, and Margit's hand on your harness. And hold your arms out. To the whole city. In red. In the floodlights. Twenty floors up on the outside of the tower. And far down, in the square, ten thousand people scream so loud you can hear it up here, over the wind.
+* Ask Margit to show you her name scratched on the steel. [asked_name]
+    You ask her to show you her name. And she grins, and says: It's not here. It's at the top. On the last bolt of the roof. Where nobody will ever look. And then she takes out a little key from her belt, and scratches something on the steel of the cradle rail. Your first letter, next to hers. And says: There. Now we're both on it.
+* Take the squeegee and clean one window, slowly, in the floodlights. [cleaned_window]
+    You take the squeegee from Margit's belt. And clean one window. Slowly. In the floodlights. In red. Twenty floors up. A long stroke, top to bottom, and then another. And behind the glass, in an office nobody's moved into yet, the cleaners' supervisor, working late, looks up from her desk and sees you, and drops her coffee.
+-> floor_forty
+
+:: floor_forty
+{if onto_cradle}
+Margit unclips you, and helps you back through the hatch into the lift, and kisses you on both cheeks, and waves as the lift goes on up without her.
+{else}
+At the fortieth floor, Margit's cradle runs out of cable, and stops, and she waves, and the lift goes on up without her.
+{/if}
+At the fortieth floor, the lift stops again.
+And the doors open. Onto the sky bar.
+It's a long room on the fortieth floor with glass on every side and, in the middle, a floor of glass. A great clear panel, thirty feet across, lit from underneath, so that people standing on it seem to be standing on the night. Forty floors of nothing under their feet. And the square, far below, shining through.
+And it's full. Three hundred people, the guests for the opening night, in evening clothes, with champagne. And they've all seen you come up the outside of the tower. And they're all looking at you. In the lift. In red.
+And a waiter steps forward with a silver tray, and one glass on it.
+augustin: The dare here is the glass floor. Walk across it. Every guest in the bar on one side, and the city under your feet.
+augustin: Or press the button, take the glass, and stay. It's a good bar.
+He's still holding the rail. And still holding the red button.
+? The lift doors have opened onto a sky bar full of guests with a glass floor in the middle, and you can walk across it or stay.
+* Step out and walk straight onto the glass floor, slowly, to the middle. [onto_glass] -> the_glass_floor
+* Take the glass from the tray, drink it in one, and then walk out onto the floor. [drank_first] -> the_glass_floor
+* Press the red button, take the glass, and stay in the sky bar. [stayed_bar] -> skybar_end
