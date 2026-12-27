@@ -1,0 +1,90 @@
+== 4 | The Palace | rain-palace
+
+:: the_far_bank
+{if stood_bow}
+You stand in the bow all the way across with the boat bucking under you, and when it bumps the far bank the people on both sides of the river cheer you onto the stones.
+{elif helped_row}
+Mira shakes your hand at the far bank, wet, strong, and says that next first rain you'll come out with her again, and it isn't a question.
+{elif pushed_off}
+You climb out of the boat at the far bank, river water running off you, and Mira waves her oar and turns back into the storm alone.
+{/if}
+The far bank. A path. Up the hill. To the palace. Old. Steep. Cobbled. Running with water. Like a stream. And people coming down it. Towards the river. Soaked. Singing. And going back up it. With you. Following the rain queen.
+And the path goes past the edge of the city. Past the wall. And through a gap in the wall, the fields. Flat. Green. Already. Flooding. Silver. To the horizon. And nobody in them.
+And above, the palace. And from its terrace, a sound. Deep. Slow. A drum.
+? You're climbing the steep cobbled path from the far bank up the hill towards the palace with water running down it like a stream and people following the rain queen, a gap in the old city wall shows flat green fields already flooding silver to the horizon with nobody in them, and from the palace terrace above comes the slow deep sound of a drum.
+* Climb on up the path to the palace terrace. [up_terrace] -> the_palace_steps
+* Slip through the gap in the wall and walk out into the flooding fields. [into_fields] -> fields_end
+* Stop at the gap in the wall and look out at the fields for a moment, then go up. [looked_fields] -> the_palace_steps
+
+:: the_clock_bazaar
+The clock bazaar. A street. Covered. Arched. Old. With shops. Hundreds. Selling clocks. Big. Small. Brass. Wooden. Cuckoo. All ticking. And the rain hammering on the roof. And pouring off the edges in curtains. And the shopkeepers in their doorways. Watching the rain.
+And at the end of the bazaar, the clock tower. Tall. And the great clock on it. And the rain running down its face.
+And the shopkeepers see you. In white. Running through. And every one of them, as you pass, sets their clocks ringing. Chiming. Cuckooing. Hundreds. All at once. For the rain queen.
+And at the end, under the clock tower, the steps. Up. To the palace.
+? You're running in soaked white down the covered arched clock bazaar with the rain hammering on its roof and pouring off its edges in curtains, and as you pass, every shopkeeper sets their clocks ringing, chiming and cuckooing for the rain queen, all the way to the steps under the clock tower that lead up to the palace.
+* Run through the curtains of rain pouring off the bazaar roof, in and out, all the way. [through_curtains]
+    You run through the curtains of rain. Pouring off the bazaar roof. In and out. All the way. In white. Soaked. Dry. Soaked. And the clocks ring louder every time you come out.
+* Stop under the clock tower and wait for the great clock to strike. [waited_clock]
+    You stop under the clock tower. And wait. For the great clock to strike. And it does. Huge. Deep. Over the rain. And every clock in the bazaar strikes with it.
+* Walk slowly down the middle of the bazaar while every clock rings for you. [walked_bazaar]
+    You walk slowly. Down the middle of the bazaar. While every clock rings for you. In white. And the shopkeepers bow from their doorways. One after another.
+-> the_palace_steps
+
+:: the_palace_steps
+{if looked_fields}
+You stand at the gap in the wall for a long moment, looking out at the silver fields, and then turn, and the people behind you sigh with relief, and you climb on.
+{elif waited_clock}
+The great clock is still striking as you start up the palace steps, and every clock in the bazaar behind you strikes with it.
+{elif walked_bazaar}
+The last shopkeeper in the bazaar bows to you from his doorway and hands you a tiny brass bell, and you carry it up the palace steps ringing it.
+{elif up_terrace}
+You turn your back on the silver fields and climb on, and the people following you up the path start singing as the palace comes into sight.
+{elif through_curtains}
+You come out of the last curtain of rain at the end of the bazaar and start up the palace steps soaked all over again.
+{/if}
+The palace steps. Wide. Marble. Old. Going up. To the terrace. And the rain pouring down them. In a waterfall. And people on both sides. Lining them. All the way up. Soaked. Cheering.
+And at the top, the terrace. Wide. Open. Over the whole city. And at the edge of it, the great drum. Huge. Taller than a man. Leather. Wood. Brass. And an old man beating it. Slowly. Eighty-four. Thin. Bare-chested in the rain. With white hair. Govind.
+And the drum. Boom. Boom. Over the city. Answering the thunder.
+And a million people on the rooftops below. Watching the terrace. Waiting for the rain queen.
+And Govind looks at you. Coming up the steps. In white. And smiles. And keeps drumming.
+? You're climbing the wide marble palace steps with the rain pouring down them in a waterfall and people cheering on both sides, and at the top on the open terrace over the city, the old rain-drummer is beating the huge great drum slowly in the rain, answering the thunder, and smiling at you as you come.
+* Walk out to the middle of the terrace and dance in the rain to his drum. [danced_terrace] -> terrace_end
+* Go to Govind and ask him to let you play the drum. [asked_drum] -> drum_end
+* Stand at the very edge of the terrace over the city with your arms out. [arms_edge] -> terrace_end
+
+:: terrace_end
+You dance in the first rain on the palace terrace while a million people on the rooftops of the city cheer the rain queen.
+{if arms_edge}
+You stand at the very edge of the terrace with your arms out over the city, and the rain hammers on you, and below you a million people on a million roofs put their arms out too.
+{/if}
+You walk out. To the middle of the terrace. In white. Soaked. Barefoot. In the pouring rain. And Govind's drum changes. Faster. And you dance.
+In the rain. On the terrace. Over the whole city. Spinning. Arms up. Face up. With the rain on your face. And the jasmine on your wrist. Crushed. Sweet. And the drum. Boom. Boom. Boom.
+And below you, the city. A million roofs. A million people. All dancing too. In the rain. And they can see you. The rain queen. On the palace terrace. Dancing. And they cheer. A sound that comes up off a million roofs at once. Louder than the rain. Louder than the thunder.
+And the lightning. Over the city. White. And it lights you up. On the terrace. In white. For one second. Like a flash photograph. And the whole city sees.
+And then Leela comes up the steps. Soaked. No umbrella. And runs out into the middle of the terrace. And dances with you. Five years. First time.
+And for the rest of the monsoon, every shop in the city sells a postcard of a white figure dancing on the palace terrace in a flash of lightning.
+!end the_palace_terrace
+
+:: fields_end
+You walk out alone into the rain-flooded fields beyond the city walls while the storm goes on.
+You slip through the gap in the wall. Out of the city. Away from the people. Away from the drum. Into the fields. And the people behind you stop at the gap. And don't follow.
+And the fields. Flat. Green. Already. After one hour of rain. And flooding. Silver. Ankle deep. Then knee deep. Warm. And you walk out. Into the middle of them. In white. Alone. In the rain.
+And the rain falls. On the fields. On the water. On you. And there's nothing. Nobody. Just silver water. And green. And grey sky. And the rain.
+And behind you, the city. Far now. Grey. In the rain. And the drum. Faint. Boom. Boom. Like a heartbeat. And the cheering. Very faint. Like the sea.
+And you stop. In the middle of the fields. And stand. With your arms out. And your face up. And the rain on your face. And nobody to see. And it's the first time you've been alone in four months.
+And the frogs start. All at once. Millions. Everywhere. Singing. For the rain. And you laugh. Out loud. And there's nobody to hear but the frogs.
+!end the_flooded_fields
+
+:: drum_end
+The old rain-drummer puts his sticks in your hands and gives you the great drum for next year's first rain.
+You go to Govind. At the drum. And ask him. And he stops. For the first time. In the rain. And the city below hears the drum stop. And goes quiet. A million people. Wondering.
+And Govind looks at you. For a long time. Then holds out the sticks. Two. Wooden. Heavy. Worn smooth. Sixty years.
+govind: Sixty years. Every first rain. Nobody else. I'm eighty-four. My arms are going. I wanted to play one more first rain. And I have.
+govind: Play.
+And you take the sticks. And stand at the great drum. In white. In the rain. And hit it.
+Boom.
+And the city below roars. A million people. Because the drum has started again. And you hit it again. Boom. And again. And find the rhythm. Slow. Then faster. And the city starts dancing again. To your drum.
+And Govind sits on the wet marble beside it. And closes his eyes. And listens. And smiles.
+govind: Next year it's yours. The first rain. You play it. And I'll sit here and tell you you're too fast.
+And the next year, when the sky goes black over the old city, a million people on the roofs look up at the palace terrace, and see a woman in white at the great drum, and an old man sitting beside her in the rain.
+!end the_great_drum

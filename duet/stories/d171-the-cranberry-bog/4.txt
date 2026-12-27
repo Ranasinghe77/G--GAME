@@ -1,0 +1,99 @@
+== 4 | The Last Places | cranberry-last-places
+
+:: the_great_bog
+{if ran_bog}
+You run down from the bonfire with the heat still on your face, and the cold of the bog air hits you halfway down the hill.
+{/if}
+The great bog. Below the yard. The biggest on the farm. And the crews have done it. Every berry. Herded. Into one corner. Against a floating boom. A raft. Of red. Thick. Deep. Glittering. Waist deep at the edge. And round it, on the dykes, people. Three thousand. Packed. All waiting. For the harvest queen to wade in.
+And Amara, in the water. At the edge of the raft. In her chest waders. With her hat off. Holding out her hand.
+And behind you, on the far dyke, a gap in the crowd. And the marsh path. Dark. Going away.
+? At the great bog the crews have herded every berry into one thick crimson raft against a floating boom, three thousand people packed on the dykes are waiting for the harvest queen to wade in, the head harvester stands waist-deep holding out her hand, and behind you a gap in the crowd leads to the dark marsh path.
+* Take Amara's hand and wade into the red. [took_hand] -> red_sea_end
+    Her hand is cold and wet and strong, and she holds yours tight.
+* Slip through the gap in the crowd and out onto the marsh path. [slipped_marsh] -> marsh_end
+* Ask Amara to wade the great bog with you, the way she does alone. [with_amara] -> red_sea_end
+
+:: the_screening_door
+The screening house. Old. Wooden. Grey. Leaning. With a tin roof. And inside, through the dusty windows, a machine. Huge. Wooden. Old. With belts and wheels and chutes. And a light. One bulb. And an old man. On a stool. By the door. Eighty-nine. In a flat cap. With a big iron key on a string. Ambrose.
+ambrose: Sixty-five years. I grew them. Before the bogs were flooded for harvest. When we picked them dry. By hand. And screened them in this.
+ambrose: Nobody's run it in twenty years. The harvest queen used to turn the first handle. Before she went in the water.
+And through the dusty windows, the old machine sits in the light of its one bulb like something asleep, with cobwebs on its belts and red dust in its chutes.
+And the key on the string. And the machine. Waiting.
+? At the old grey leaning screening house with a huge wooden belt-and-wheel machine visible through its dusty windows, the eighty-nine-year-old grower sits on a stool by the door with a big iron key on a string and says the harvest queen used to turn its first handle before she went into the water.
+* Ask Ambrose to open the screening house and run the old machine. [asked_open] -> screening_end
+    He looks at you for a long time, and then he reaches for the key on its string.
+* Promise to come back and go down to the great bog to wade the red first. [wade_first] -> red_sea_end
+* Sit with Ambrose on the step and ask him about the old dry harvests. [asked_old] -> screening_end
+
+:: the_marsh_edge
+{if to_marsh}
+You turn away from the yard and the noise, and the first step onto the marsh path is so quiet that you can hear the reeds moving.
+{/if}
+The marsh path. Leaving the farm. Through the reeds. Tall. Silver. Rustling. And the salt marsh beyond. Flat. Wide. Silver in the moon. With little channels of water shining. And the sea. Far off. A line of silver. And behind you, the farm. Red. Glowing. And the noise. Fading.
+And at the edge of the marsh, where the path starts, a fence. And a stile. And a choice. Go on into the marsh. Or turn back. To the old screening house at the edge of the farm. Where one light is still burning.
+And the moon is very bright.
+? At the start of the marsh path, through tall rustling silver reeds, the wide salt marsh shines with silver channels under a very bright moon all the way to the sea, the red glow and noise of the farm are fading behind you, and a stile is the last place to choose between going on or turning back to the old screening house with its one light.
+* Climb the stile and walk on into the moonlit marsh. [climbed_stile] -> marsh_end
+    You put a hand on the cold wood of the stile and climb over without looking back.
+* Turn back to the old screening house with its one light. [turned_back] -> screening_end
+    You turn your back on the moon and walk back through the reeds towards the one small light.
+* Sit on the stile for a while in the moonlight, then go on into the marsh. [sat_stile] -> marsh_end
+    You sit on the top of the stile, one boot on each side, and listen to the reeds, and then swing over.
+
+:: the_bonfire
+The bonfire. On top of the sand hill. Huge. Taller than a house. Old wooden crates. Dry. Crackling. Roaring. Sparks going up. Into the night. Thousands. And round it, people. Hundreds. Dancing. In a ring. Holding hands. Their faces orange. And a drum. Beating.
+And the ring opens. For you. And closes. With you in it. In red. In your rubber boots. Holding hands with strangers. Dancing. Round the fire.
+And the heat. On your face. On your sleeves. After all the cold. And the sparks. Going up past you. And the farm below. Red. And the stars above.
+And from the top of the sand hill, you can see everything. The great bog with its red raft. The screening house with its one light. The marsh path. And an old man in a flat cap, coming slowly up from the screening house to look at the fire.
+? You're dancing in red in the ring of hundreds holding hands round the huge roaring bonfire on top of the sand hill with sparks streaming up past you and its heat on you after all the cold, and from here you can see the great bog's red raft, the marsh path, and the old grower coming slowly up from the screening house.
+* Leave the ring and run down to the great bog to wade in. [ran_bog] -> red_sea_end
+* Break away from the ring and walk off along the marsh path alone. [walked_marsh] -> marsh_end
+* Go to the old grower and walk back down to the screening house with him. [with_ambrose] -> screening_end
+
+:: red_sea_end
+You wade into the great bog up to your waist in floating berries while three thousand people cheer the harvest queen.
+{if with_amara}
+Amara laughs out loud when you ask, and throws her hat to someone on the dyke, and wades in beside you. Eighteen years she's waded the great bog alone after everyone has gone. Not tonight.
+{elif wade_first}
+You promise Ambrose you'll come back, and he nods and says they all say that, and smiles, and you run down to the bog.
+{/if}
+You step down off the dyke. Into the water. Into the red. And it's cold. Very cold. And then you're in it. Up to your knees. Your waist. And the berries close round you. Millions. Red. Floating. Bobbing. Knocking against you. Like a sea of little red bells. And the floodlights make them glitter.
+And three thousand people on the dykes cheer. And clap. In time. And the fiddle starts. And you wade. Out. Into the middle of the raft. In red. In red. Until you can't tell where you end and the bog begins.
+And then you lie back. And float. On the berries. They hold you up. Like a raft. Red. All round. And you look up at the stars. And the steam rising off the water. And the faces on the dykes.
+And Meredith climbs in. Waders and all. And then the harvesters. And then the visitors who dare. Fifty people. In the red. Laughing. Throwing berries. Screaming at the cold.
+And the photograph on every wall in the farm shop the next year is the harvest queen floating on her back in the middle of a sea of red, with three thousand people round the edge and steam rising into the floodlights.
+!end the_red_sea
+
+:: marsh_end
+You walk out alone along the marsh path in the moonlight while the harvest night goes on behind you.
+{if slipped_marsh}
+You slip through the gap in the crowd while everyone is looking at the red raft, and nobody sees you go, and the dark of the marsh path closes round you.
+{elif walked_marsh}
+You let go of the hands either side of you and step out of the ring, and the dancers close up behind you, and you walk down off the sand hill towards the marsh.
+{elif sat_stile}
+You sit on the stile until the cold gets into your boots, and then you swing over.
+{/if}
+You climb the stile. And walk on. Into the marsh. Alone. In red. In your rubber boots. On the narrow path. Through the reeds. And the noise behind you fades. The fiddle. The clapping. The fire. Further. And further.
+And the moon is up. Full. Silver. And the marsh is silver. Every reed. Every channel. Every pool. Shining. And the air is cold. And smells of salt. And the sea is a long way off. Whispering.
+And you walk. Out. Into the middle of it. And nobody knows where you are. And there's nothing round you but silver. And the sky. Huge. Full of stars.
+And at a bend in the path, there's an old wooden bench. Facing the sea. And you sit. In red. In the moonlight. And look back. At the farm. Far off now. A red glow on the horizon. Like a sunset that forgot to go down. And the bonfire. A tiny orange spark on the sand hill.
+And you sit there until the floodlights go off on the bogs, one by one, and the red glow goes out, and there's only the marsh and the moon and the sea.
+!end the_marsh_path
+
+:: screening_end
+The old grower gives you the key to the screening house and next year's harvest.
+{if with_ambrose}
+You leave the bonfire and meet Ambrose on the path, and take his arm, and walk him back down to the screening house, slowly, with the firelight behind you both.
+{elif turned_back}
+You come back from the marsh path to the screening house, and the old grower on his stool by the door looks up as if he has been expecting you.
+{elif asked_old}
+He tells you, on the step, about the old dry harvests: the pickers on their knees with wooden scoops, the berries bouncing down the screening machine, the good ones that bounced and the bad ones that didn't, and the year he came here at twenty-four, the age you are now, to learn it all.
+{/if}
+Ambrose stands up. Slowly. And puts the big iron key in the lock. And turns it. With both hands. And the door opens.
+And the old machine. Huge. Wooden. Belts. Wheels. Chutes. And a handle. Big. Iron. On the side.
+ambrose: Turn it. Gently.
+And you turn it. And the belts move. And the wheels turn. And the old machine wakes up. Creaking. Clattering. And he pours a scoop of berries in at the top. And they bounce. Down the chutes. Step by step. The good ones bouncing high. Red. Into a basket at the bottom. And he laughs. Like a man half his age.
+ambrose: Eighty-nine. This was my last harvest. I wanted to hear it run once more. And I wanted somebody to have the key.
+And he takes the key out of the lock. And puts it in your hand.
+And every harvest night after that, before she wades into the great bog, the harvest queen unlocks the old screening house and turns the iron handle, and the old machine clatters, and the first berries of the year bounce down into the basket.
+!end the_screening_house

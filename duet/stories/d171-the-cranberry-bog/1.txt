@@ -1,0 +1,35 @@
+== 1 | The Barn Yard | cranberry-barn-yard
+
+:: the_barn_door
+The barn door opens onto the barn yard, and the barn yard is full. A long table. Wooden. Fifty metres. Down the middle. Covered in bread and soup and pies, red ones, and jugs of hot cider. And lanterns over it. Strung. On wires. And three thousand people. At the table. Round it. On hay bales. On the fences. Harvesters in waders. Visitors in thick coats and scarves. Half the coast.
+And beyond the yard, the bogs. Flat. Wide. Flooded. Forty acres. And on every one of them, floating, berries. Millions. Red. Under the floodlights. A sea of red. Steaming faintly in the cold.
+And you're in a swimsuit. Red. Deep. Like the berries. One piece. Long sleeves. High neck. Close. And red boots, rubber, for the dykes. And a crown of berries.
+And Meredith, thirty-four, in a fleece and waders, with red stains on her hands, settles the crown.
+meredith: Harvest queen. Down the table. Out along the dykes. And then you pick. The great bog. The screening house. The marsh. Or the bonfire. Each one ends its own way.
+meredith: Harvesters everywhere. Blankets. Lanterns. Six years. Never once waded into my own bog.
+And a fiddle starts in the barn yard. And three thousand people start clapping. In time. Breath steaming.
+? You're at the barn door of the old cranberry farm in a deep red long-sleeved swimsuit and red rubber boots with a crown of berries, it's a cold autumn night, three thousand people are packed round a fifty-metre supper table, and beyond the yard forty acres of flooded bogs glow crimson with floating berries.
+* Step out into the yard and walk the length of the long table. [walked_table]
+    You step out into the yard. And walk the length of the long table. In red. In the cold. And three thousand people clap you all the way down. And steam rises off the soup as you pass.
+* Climb onto the end of the table and walk down it between the pies. [on_table]
+    You climb onto the end of the table. And walk down it. Between the pies. Between the cider jugs. In red. And the clapping turns into a roar.
+* Pull Meredith out to dance with you to the fiddle first. [danced_meredith]
+    You pull Meredith out. To dance with you. To the fiddle. And she laughs. And protests. And dances. In her waders. In the barn yard. And the whole coast claps for her.
+-> the_dykes
+
+:: the_dykes
+{if walked_table}
+At the end of the table an old woman hands you a cup of hot cider and tells you to drink it before you go out there, and you do, in one.
+{elif on_table}
+You jump down off the end of the table, and the people at it are still cheering when you reach the first dyke.
+{elif danced_meredith}
+Meredith is out of breath and pink and laughing when the dance ends, and she walks you to the first dyke still holding your hand.
+{/if}
+The dykes. Long. Narrow. Raised paths. Of sand and grass. Running between the flooded bogs. And on both sides, water. Covered. Every inch. In red. Floating berries. So thick they look solid. Like you could walk on them. And harvesters in the bogs. Up to their waists. In waders. Pushing the berries with long wooden booms. Herding them. Towards the corners.
+And Amara, forty-six, tall, in a wide hat and chest waders, at the head of the first dyke.
+amara: Two ways round. The tractor wagon. With everybody. Or the old pump house. Up the ladder. Over the sluice. That's the old way.
+And the harvesters in the bogs stop. And look at you. In red. On the dyke. Under the floodlights. Like the bog has stood up and walked.
+? You're walking the narrow raised sandy dykes between flooded bogs covered so thickly in floating red berries they look solid, harvesters waist-deep in waders have stopped pushing their booms to look at you, and the head harvester says you can go round by the tractor wagon with everyone or the old way over the pump house sluice.
+* Go round by the tractor wagon with everyone. [by_wagon] -> the_tractor_wagon
+* Go the old way, over the pump house and the sluice. [by_pump] -> the_pump_house
+* Step down off the dyke into the shallow edge of the bog first, then take the wagon. [stepped_edge] -> the_tractor_wagon
