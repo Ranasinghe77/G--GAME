@@ -1,0 +1,96 @@
+== 4 | The Lotus Courtyard | water-palace-courtyard
+
+:: the_music_hall
+{if turned_mirrors}
+You come out of the hall of mirrors still dizzy from a million turning reflections, and there's only one of you again.
+{elif arms_roof}
+You come down from the roof with the cheer from every side of the lake still in your ears.
+{elif underwater}
+You climb the steps out of the flooded corridor streaming water, and the attendants waiting at the top gasp.
+{elif blew_lamp}
+The attendant who lit the lamp again walks you out of the hall of mirrors, still laughing.
+{elif sat_pavilion}
+You come down from the quiet of the pavilion with jasmine still in the air round you.
+{elif listened_water}
+You climb up out of the flooded corridor with the sound of the lapping water still in your ears.
+{/if}
+The music hall. Before the courtyard. Round. Domed. Painted. With stars on the ceiling. Gold on blue. And musicians. Under the dome. Sitting on carpets. With drums. Strings. Flutes. Playing. Old music. Slow. And attendants. In silk. Round the walls. With lamps.
+And they see the lotus queen come in. In pink. Wet or dry. And the music changes. Faster. A dance. For you.
+And through an arch at the far side, the courtyard. And the lotus pool. And the great lamp. Waiting.
+And the drummer looks at you. And nods. As if to say: Well?
+? You've come into the round domed music hall before the courtyard where gold stars are painted on a blue ceiling and musicians sitting on carpets beneath it with drums, strings and flutes have changed their slow old music into a dance for the lotus queen, and through an arch you can see the lotus pool and the great lamp waiting.
+* Dance once round the musicians under the painted stars. [danced_hall]
+    You dance once. Round the musicians. Under the painted stars. In pink. Barefoot on the cool marble. And the drums follow your feet. And the attendants clap. In time.
+* Sit down on the carpet among the musicians and listen. [sat_musicians]
+    You sit down. On the carpet. Among the musicians. And listen. In pink. And they play for you. Only you. And the attendants go quiet. And the flute goes on and on.
+* Walk straight through the music hall to the courtyard. [straight_through]
+    You walk straight through the music hall. To the courtyard. In pink. And the music follows you through the arch. And plays you in.
+-> the_lotus_courtyard
+
+:: the_lotus_courtyard
+{if danced_hall}
+The drums are still beating out your steps when you come through the arch into the courtyard, and the musicians follow you to play under its arches.
+{elif sat_musicians}
+The flute player walks you through the arch into the courtyard, still playing, and sits down under the arches to go on.
+{/if}
+The lotus courtyard. In the heart of the palace. Square. Marble. Open to the sky. With arches all round. Lit. And in the middle, a pool. Square. Full of lotuses. Pink. White. Open. In the night. Glowing in the lamplight.
+And at one side of the pool, the great lamp. Huge. Brass. On a raft. Unlit. Waiting. And a channel. From the pool. Out. Through a gate. To the lake. The water gate. Iron. Old.
+And the music. Here. Musicians. Under the arches. Playing.
+And an old man. On a stone seat by the gate. Eighty-nine. Thin. In white. With a big iron key on a cord round his neck. Hari.
+And the whole city. On the shore. Waiting. For the great lamp.
+? You've come into the square open marble lotus courtyard in the heart of the palace with lit arches all round, musicians playing and a pool full of glowing pink and white lotuses, the huge unlit brass great lamp waits on a raft by a channel that leads out through an old iron water gate to the lake, and the eighty-nine-year-old keeper in white sits by the gate with a big iron key round his neck while the whole city waits.
+* Light the great lamp and float it out through the water gate. [lit_lamp] -> lamp_end
+* Slip into the lotus pool and swim out through the water gate yourself. [swam_gate] -> gate_end
+* Go to Hari by the gate and sit with him. [to_hari] -> key_end
+* Wade into the lotus pool and push the great lamp out with your own hands. [pushed_lamp_out] -> lamp_end
+
+:: lamp_end
+You float the great lamp from the lotus courtyard and the whole city on the shore cheers the lotus queen as it drifts out across the lake.
+{if pushed_lamp_out}
+You wade into the lotus pool among the flowers, in pink, waist deep, and put your hands on the raft of the great lamp, and push it slowly down the channel yourself.
+{/if}
+And an attendant gives you a taper. Lit. And you touch it to the great lamp. And it catches. A flame. Then another. Then a hundred. All round its brass rim. Gold. Huge. And the courtyard lights up. And the lotuses. And the arches. And you.
+And Hari stands up. Slowly. And turns the big iron key in the water gate. And it opens. Creaking. And the lake is there. Dark. Beyond it.
+And the great lamp goes. Down the channel. Slowly. Through the gate. Out. Onto the lake.
+And the whole city sees it. The great lamp. Coming out of the palace. Onto the water. Huge. Gold. Among the thousands of little ones.
+And they cheer. A sound that comes across the lake from every side at once. Tens of thousands. And bells. And drums. And the little lamps all round the great lamp seem to gather. And follow it.
+And you stand at the water gate. In pink. Lit. And watch it go. Out across the lake. Towards the shore. Slowly. A sun on the water.
+And Devika is standing in the gateway of the courtyard behind you, in the palace, on lamp night, for the first time, with her hands over her mouth.
+And the next morning, every house in the city has a little clay lamp on its doorstep that has been carried home from the shore.
+!end the_great_lamp
+
+:: gate_end
+You swim out through the palace water gate into the dark lake and away from the festival, alone among the drifting lamps.
+You slip into the lotus pool. Among the flowers. Pink. White. Cool petals against you. And swim. Down the channel. To the gate. And Hari looks at you. And smiles. And turns the key. And the gate opens. Just enough.
+And you swim through. Out of the palace. Into the lake. In the dark. And the palace behind you. Lit. White. And the music. And someone else will light the great lamp.
+And you swim. Away. Not towards the shore. Away from it. Along the lake. To where the lamps are thinning out. And the dark is deep. And quiet.
+And the lamps drift past you. Little. Gold. Going out one by one. As their oil runs low. And the city's noise. Behind. Fading.
+And the great lamp comes out of the palace behind you. Gold. Huge. And the city roars. Far off. And you see it. From the dark water. Over your shoulder. Small. Like a star rising.
+And you float. On your back. In the dark lake. Among the last few lamps. And the stars above. And the palace behind. Like a dream you swam out of.
+And you swim slowly to the far end of the lake, where the reeds are, and climb out onto the warm grass, and sit, and the last little lamp drifts in to the reeds beside you and goes out.
+!end the_water_gate
+
+:: key_end
+The old keeper gives you the key to the water gate and the lighting of the palace next year.
+You go to Hari. By the gate. And sit beside him. On the stone seat. In pink. Dripping. And he looks at you. For a long time.
+hari: Sixty-five years. I've kept this palace. I light it every lamp night. Window by window. Myself. And I open the gate for the great lamp.
+hari: Most lotus queens come by boat. And sit on the throne. And float the lamp. And go home. They never sit with the keeper.
+And he takes the key off his neck. Big. Iron. Old. Warm.
+hari: I'm eighty-nine. The stairs. The windows. Three hundred of them. I can't light them all any more. Next year, somebody has to.
+And he puts the key on its cord over your head. And it's heavy. And warm.
+hari: Open the gate. Now. The lamp's waiting.
+And you stand. And turn the key. And the water gate opens. And the great lamp goes out. Onto the lake. Lit. Gold. And the city roars.
+And the next year, on lamp night, the people on the shore watch the old palace come alight window by window, and they can see a figure in pink going from window to window with a taper, and an old man in white sitting by the water gate, counting.
+!end the_palace_key
+
+:: steps_end
+You sit alone on the palace water steps and watch the lamps drift past without ever going inside.
+You sit down. On the steps. Warm. Marble. In pink. With your feet in the lake. And don't go in.
+And the palace behind you. Lit. The music. The arches. The halls. And you don't go in.
+And the lamps drift past. On the water. Gold. Thousands. Little flames. Bobbing. Slowly. From the shore. Round the palace. And on. And you watch them. One by one. Each one somebody's. Somebody's wish. Somebody's hope.
+And the city on the shore. Far. A line of light. And the cheering. When someone else floats the great lamp. Out of the water gate. Round the side of the palace. And it drifts past you. Huge. Gold. And you watch it go.
+And it's sad. A little. That you didn't go in.
+And it's beautiful. Out here. On the steps. With the lamps. And the dark water. And the quiet. And nobody asking anything of you.
+And the lamps go out. One by one. As the night goes. Until there are only a few. And then one. And then none.
+And Lakshmi comes, in the dark, after everyone has gone, swimming out from the shore the way she does every lamp night, and climbs the steps, and sits down beside you, dripping, and says: I never go in either.
+!end the_palace_steps

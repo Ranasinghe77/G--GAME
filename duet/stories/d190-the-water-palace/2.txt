@@ -1,0 +1,47 @@
+== 2 | The Lake | lake-crossing
+
+:: the_lamp_boat
+The lamp boat. Gliding. Out. Across the dark water. Lakshmi rowing. Slowly. And the lamps. Hundreds. Hanging from poles. Glowing. Swinging. And their light on the water. Gold. All round. And you. On the throne. At the front. In pink. Lit up.
+And the shore. Behind. Tens of thousands. With their lamps. Watching the boat go out. With the lotus queen on the front.
+And the people on the shore start to set their lamps on the water. One by one. Thousands. And they float. Out. Across the lake. Following the boat. A tide of little lights.
+? You're on the throne at the front of the lamp boat gliding slowly out across the dark water with hundreds of lamps swinging on poles round you and their gold light on the lake, the tens of thousands on the shore are watching, and one by one they're setting their lamps on the water so thousands of little lights float out after the boat.
+* Stand up on the throne and turn to face the shore and the floating lamps. [faced_shore]
+    You stand up. On the throne. And turn. To face the shore. And the floating lamps. In pink. And the whole lake is gold. Behind the boat. And the city cheers.
+* Lean over and set your own lamp on the water among the others. [set_lamp]
+    You lean over. And set your own lamp on the water. Among the others. And it floats. Away. Little. Gold. And yours is one of thousands. And the city doesn't know which.
+* Trail your hand in the warm water as the boat glides. [trailed_hand]
+    You trail your hand in the warm water. As the boat glides. In pink. And the floating lamps bob round your fingers. And Lakshmi smiles. And rows slower.
+-> the_palace_water_steps
+
+:: the_open_water
+{if stood_bow}
+You stand on the front of the lamp boat for the first half of the crossing, in pink, lit by hundreds of lamps, and then you dive, and the city on the shore screams.
+{/if}
+The open water. Dark. Warm. Deep. And you swim. In pink. Across the lake. Alone. And the shore behind you. And the city. Tens of thousands. Setting their lamps on the water. And the lamps coming. Floating. Out. Round you. Thousands. Little. Gold. Flickering. On the water at your face.
+And you're swimming through a field of lights.
+And the palace ahead. White. Glowing. Getting closer.
+And the city can see you. A pink shape. Moving through the lights. And they go quiet. And watch.
+? You're swimming alone in pink across the dark warm deep lake towards the glowing white palace while thousands of little gold lamps set on the water by the city float out round you, flickering at your face, so you're swimming through a field of lights while the whole shore goes quiet to watch.
+* Swim slowly, pushing a lamp ahead of you all the way. [pushed_lamp]
+    You swim slowly. Pushing a lamp ahead of you. All the way. Gold. Little. Bobbing. And the shore sees the lotus queen bringing a light across the lake. And cheers.
+* Float on your back among the lamps and look up at the stars. [floated_lamps]
+    You float on your back. Among the lamps. And look up. At the stars. And there are lights above. And lights all round. And you're in the middle of them. And you can't tell which are which.
+* Swim hard straight for the palace without stopping. [swam_hard]
+    You swim hard. Straight for the palace. Without stopping. In pink. And the lamps rock in your wake. And the shore chants. And Lakshmi in the boat beside you laughs.
+-> the_palace_water_steps
+
+:: the_palace_water_steps
+{if faced_shore}
+Lakshmi brings the boat in to the palace steps, and you step off the throne still facing the gold lake behind you.
+{elif swam_hard}
+You reach the palace water steps out of breath, and pull yourself up onto the warm marble, dripping, with the shore still chanting.
+{/if}
+The palace water steps. Marble. White. Wide. Going down. Into the lake. And up. To a great arch. Carved. Lit. With lamps. And beyond it, the palace. Glowing. Halls. Domes. Arches. And music. Faint. Inside.
+And the steps. Warm. From the day. And the lamps floating past. On the water. Gold. Thousands. And the shore. Far now. A line of light.
+And three ways into the palace. Through the great arch to the hall of mirrors. Up a stair to the rooftop pavilion. Or a low door at the water's edge. Into a flooded corridor.
+And a fourth thing. The steps themselves. You could just sit. And watch the lamps go by.
+? You've reached the wide white marble palace water steps, warm from the day, rising to a great carved lamp-lit arch with music inside, thousands of gold lamps floating past on the water and the shore a faraway line of light, and you can go through the arch to the hall of mirrors, up a stair to the rooftop pavilion, through a low door into a flooded corridor, or simply sit on the steps.
+* Go through the great arch into the hall of mirrors. [to_mirrors] -> the_hall_of_mirrors
+* Climb the stair to the rooftop pavilion. [to_roof] -> the_rooftop_pavilion
+* Go through the low door into the flooded corridor. [to_corridor] -> the_flooded_corridor
+* Sit on the warm steps and watch the lamps drift by. [sat_steps] -> steps_end
