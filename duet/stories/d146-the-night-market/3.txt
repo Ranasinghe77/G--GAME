@@ -1,0 +1,47 @@
+== 3 | The Market | harbour-stalls
+
+:: the_market
+{if dropped_lantern}
+The lantern you dropped from the bridge is still going round the market over people's heads, passed hand to hand, and every time it passes, someone shouts for the queen.
+{elif carried_lantern}
+The ferry's lantern goes everywhere with you, held up, and the ferryman follows ten steps behind, pretending to be cross.
+{/if}
+The market. A hundred stalls. In rows. Under strings of lanterns. Smoke. Steam. Flames leaping out of woks. Skewers on charcoal. Noodles being pulled by hand. Sugar spun into floss. Dumplings in towers of bamboo baskets. And fifty thousand people. Squeezed. Shouting. Eating.
+And every stall wants the lantern queen. They call out. Here! Try this! Queen! Queen! And hold out food. On sticks. On plates. In paper cones.
+And you walk. Through the rows. In red silk. And taste. A bite here. A bite there. And they cheer every bite. And every stall has a little red stool by its counter, kept for you, empty.
+And at the end of the market, four big lights.
+? You're walking the packed rows of the night market in red silk with every one of a hundred stalls shouting for the lantern queen to taste something, each with an empty red stool kept for you, and four big attractions lit up at the end.
+* Stand on a cook's counter and eat a dumpling with the whole row watching. [ate_counter]
+    You stand on a cook's counter. And eat a dumpling. With the whole row watching. Hot. Juicy. And the cook stands back. And the row roars. And you lick your fingers. And they roar again.
+* Let three stalls in a row feed you at once, one after another, as fast as they can. [fed_fast]
+    You let three stalls in a row feed you. One after another. As fast as they can. Noodles. Skewer. Sugar floss. In red silk. And the crowd counts. And cheers. And the floss sticks to your crown.
+* Walk the whole market without stopping, waving to every stall. [waved_stalls]
+    You walk the whole market without stopping. Waving to every stall. In red silk. And every stall waves back. With ladles. With tongs. With cleavers. A hundred stalls.
+-> the_four_lights
+
+:: the_four_lights
+At the end of the market, by the water, four big lights.
+A karaoke stage. Huge. With a screen and a microphone and a crowd of two thousand singing.
+A wheel of fortune. Giant. Painted. With a man in a top hat spinning it, and prizes.
+A cooks' contest. Ten stoves in a row. Ten cooks. And a judge's chair. Empty.
+And at the quay, an old sailing junk. Wooden. Dark red sails, ribbed like fans. Lanterns all over her rigging. And a captain in a navy coat standing on her deck, looking at you.
+And Lena's voice comes over the market loudspeakers: The lantern queen chooses her turn!
+And fifty thousand people turn round to see which.
+? At the end of the market by the water, there's a huge karaoke stage, a giant painted wheel of fortune, a cooks' contest with an empty judge's chair, and an old red-sailed junk at the quay whose captain is looking at you.
+* Go up on the karaoke stage. [to_karaoke] -> the_karaoke
+* Go to the wheel of fortune. [to_wheel] -> the_wheel
+* Sit in the judge's chair at the cooks' contest. [to_cooks] -> the_cooks
+* Walk down the quay to the old junk. [to_junk] -> the_junk
+
+:: the_karaoke
+The karaoke stage. And two thousand people. Who've been singing all night. And when the lantern queen comes up the steps, in red silk, in her glowing crown, they scream. And the man running it hands you the microphone. And the screen behind you lights up. With a song everybody knows.
+And the music starts.
+And two thousand people wait.
+? You're on the huge karaoke stage in front of two thousand people with the microphone in your hand and a song everybody knows starting on the screen behind you.
+* Sing the whole song at the top of your voice, badly, with total conviction. [sang_loud]
+    You sing the whole song. At the top of your voice. Badly. With total conviction. In red silk. And two thousand people sing it back. Louder. And at the end, they scream for another.
+* Hold the microphone out to the crowd and make them sing it while you dance. [crowd_sang]
+    You hold the microphone out to the crowd. And make them sing it. While you dance. On the stage. In red silk. And two thousand people sing. And you dance. And the stage shakes.
+* Pull Lena up out of the crowd and make her sing it with you. [pulled_lena]
+    You pull Lena up out of the crowd. With her two walkie-talkies. And make her sing it with you. And she's terrible. And laughing. And two thousand people love her.
+-> the_fireworks_quay

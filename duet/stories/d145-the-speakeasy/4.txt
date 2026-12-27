@@ -1,0 +1,45 @@
+== 4 | Midnight | hotel-ballroom-balcony
+
+:: the_balcony
+{if led_line}
+The conga line comes up the stair at the end of the tunnel and bursts out onto the ballroom balcony from a door nobody knew was there, and the ballroom below looks up and screams.
+{elif walked_alone}
+You come up the stair at the end of the tunnel alone and step out onto the ballroom balcony from a hidden door, and the ballroom below looks up, and sees the hostess appear from nowhere, and screams.
+{elif took_arm}
+You come up the stair with Bartholomew on your arm, and step out onto the ballroom balcony through his mother's hidden door, and the ballroom below sees the hostess and the old owner appear from nowhere, and goes silent.
+{else}
+You come out of the kitchens by the service stair, still smelling of steam and sugar, and push through a door onto the ballroom balcony as the clocks start to strike. And behind you, forty cooks carry the giant cake out, with a hundred candles burning.
+{/if}
+The ballroom balcony. A long gold balcony running across the end of the ballroom. High over the dance floor. With a gold rail. And the ballroom below is full. Six hundred people. Looking up. And the band, back on the bandstand, waiting. And Josephine with her trumpet raised.
+And it's midnight. The clocks are striking. All over the hotel. The gold clock in the lobby too, if you wound it.
+And Clem is beside you on the balcony. Breathless. With her clipboard. And Bartholomew, on his cane. And the tall windows behind the balcony look out over the city, where it's quiet now, and the streets go off into the dark towards the river, and dawn is only a few hours away.
+? It's midnight and you're on the long gold ballroom balcony high over six hundred upturned faces, the band is waiting for you, and the tall windows behind you look out over the quiet city.
+* Lead the whole ballroom in the last dance from the balcony rail. [last_dance] -> midnight_end
+* Slip back through the windows, down the back stairs and out into the city. [slipped_out] -> city_end
+* Turn to Bartholomew and ask him what his mother did at midnight. [asked_mother] -> hotel_end
+
+:: midnight_end
+You lead the whole hotel in the last dance on the ballroom balcony at midnight.
+You climb up. Onto the gold rail of the balcony. Holding the pillar. In gold fringe. High over the ballroom. And raise your arm. And Josephine sees it. And the band starts. The last dance. A Charleston. Fast. Wild.
+And you dance. On the balcony rail. Kicking. Fringe flying. With Clem holding your belt from behind and screaming with laughter. And below, six hundred people dance. All of them. At once. The same steps. Following you. Looking up. Kicking. Feathers flying. Beads swinging. A whole ballroom of a hundred years ago, dancing under the hostess on the rail.
+And it goes on. Until the clocks have finished striking twelve. And then one. And then two. And the band never stops. And at three in the morning, Josephine puts down her trumpet and says into the microphone: My grandmother would have said that was the best night this hotel ever had.
+And the photograph in the lobby, now, next to the one from a hundred years ago, is of a figure in gold fringe on a balcony rail, with one arm up, and six hundred people below her with their arms up too.
+!end the_midnight
+
+:: city_end
+You walk out of the hotel at dawn in your gold fringe and keep walking through the waking city.
+You slip back through the tall windows. And down the back stairs. Past the kitchens. Past the laundry. Out of a little side door. Into an alley. And into the city.
+And it's quiet. The streets are empty. And cool. And the sky is starting to go grey over the rooftops. And you walk. In gold fringe. In the gold shoes. With the white feather in your hair. Down the empty street. Towards the river.
+And the city wakes up round you. A baker opening his shutters, who stops, and stares, and then laughs and hands you a warm roll. A street sweeper who leans on his broom and takes off his cap. A woman on a balcony in her dressing gown, with coffee, who raises her cup. A tram, the first of the day, whose driver rings his bell twice as he goes past.
+And you reach the river. And stand on the bridge. In gold. In the first light. And the sun comes up over the water. And behind you, far back, the hotel is still lit, and the band is still playing, and six hundred people are still wondering where the hostess went.
+!end the_city
+
+:: hotel_end
+The old owner gives you the speakeasy's key and the hotel's hundredth year.
+Bartholomew leans on the balcony rail. And looks down at the ballroom. Full. Dancing. And then at you.
+bartholomew: At midnight, she came up the tunnel. And stood here. And chose who she'd let into the speakeasy that night. Just by pointing. And they'd come up. And she'd take them down.
+bartholomew: I'm eighty-eight. I was born upstairs. I've run this hotel for sixty years. I never once opened her door. You found three ways in.
+And he takes the gold chain from round his neck. With the key on it. Old. Small. Brass. And puts it round yours. Over the gold fringe.
+bartholomew: The speakeasy's yours. And the hundredth year. Open it every night. Choose who goes down.
+And you look down at the ballroom. At six hundred faces. And point. At one. And another. And another. And they come. Up the stairs. To the balcony. And you take them down. Through the hidden door. Into the tunnel. To the speakeasy. And every night for the whole hundredth year, the hostess in gold stands on the balcony at midnight, and points.
+!end the_hotel
