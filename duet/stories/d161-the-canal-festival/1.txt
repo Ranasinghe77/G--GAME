@@ -1,0 +1,30 @@
+== 1 | The Bottom Lock | canal-bottom-lock
+
+:: the_bottom_lock
+The bottom lock is at the foot of the valley, where the canal begins its climb. Old stone walls. Great wooden gates with long black beams. Water dripping. Moss. And a little white cottage beside it with roses round the door.
+And the valley goes up from here. Green. Steep. With the canal climbing it in steps. Lock after lock. And beside it, on an embankment, the railway. Climbing too. And a stone bridge over the canal, where the railway crosses. And on the bridge, a steam train. Green. Shining. Puffing.
+And everywhere, people. Twenty thousand. On the towpath. On the embankment. On the bridges. On the lock gates. With picnics. Flags. Bunting.
+And you're in a swimsuit. Sky blue. Long sleeves. High neck. Close. With a white sash. And white canvas shoes. And a white captain's cap.
+And Philippa, thirty-four, in a striped jersey and boots, with a map and a whistle, clips a little silver anchor brooch to your sash.
+philippa: The canal queen goes up the valley. By water or by rail. The boat or the train. You choose. Halfway up, at the wharf, they meet. You can change. Or stay.
+philippa: Every boat, every train, someone will stop it and let you off. Just say.
+philippa: Ten years I've walked the towpath. Never once ridden. Not the boat. Not the train.
+And on the bridge, the train whistles.
+? You're at the bottom lock of the old canal in a sky-blue swimsuit and white captain's cap, twenty thousand people line the towpath and the railway embankment up the valley, and your friend says the canal queen goes up either by the narrowboat or by the steam train.
+* Wave up to the train on the bridge, and then step onto the narrowboat. [waved_train] -> the_landing
+* Climb onto the top beam of the lock gate so the whole valley sees you first. [lock_beam] -> the_landing
+* Ask Philippa which she'd choose if she ever rode. [asked_philippa] -> the_landing
+
+:: the_landing
+{if lock_beam}
+You climb onto the top beam of the great lock gate, black and wet and wide, and stand on it in sky blue, and the cheer goes all the way up the valley, lock by lock, like a wave going uphill.
+{elif asked_philippa}
+Philippa thinks for a long time and says: The boat. No. The train. No. And laughs, and says she'll never know, that's the trouble with walking.
+{/if}
+At the landing by the bottom lock, the two ways up wait side by side.
+The narrowboat. Long. Thin. Painted. Red and green and gold. With roses and castles on its sides. And brass. And a little chimney puffing smoke. And its roof flat. Wide enough to stand on. And a crowd already walking along the towpath beside it.
+And up the bank, the little station. A wooden platform. And the steam train. And behind the engine, an open wagon. No roof. No sides. Just a flat bed with a rail round it. Where the canal queen rides, if she takes the train.
+? At the landing by the bottom lock, the painted narrowboat with its flat roof waits on the canal and the steam train with its open wagon waits at the little station above, and the crowd is watching to see which way the canal queen goes up.
+* Step onto the narrowboat's roof to go up by water. [by_boat] -> the_locks
+* Climb the bank to the station and ride the open wagon. [by_train] -> the_platform
+* Stand on the narrowboat's roof, then jump onto the bank and run for the train at the last moment. [jumped_train] -> the_platform

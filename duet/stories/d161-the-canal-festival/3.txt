@@ -1,0 +1,35 @@
+== 3 | The Wharf | canal-wharf
+
+:: the_cutting
+The railway goes into a cutting. Deep. Between walls of rock and ferns. Cool. Shadowy. And the crowd can't follow here. Only the people standing on the top of the cutting. Looking down. A long line of faces against the sky. Both sides.
+And the smoke fills the cutting. White. And the noise of the engine is huge. Echoing.
+And Hester says: People throw flowers down from the top. Every festival. They aim for the canal queen.
+And they do. From both sides. Flowers. Falling. Down into the cutting. Through the smoke. Onto the wagon. Onto you.
+? The steam train has gone into a deep cool cutting between walls of rock and ferns, the smoke is filling it, and people standing along the top on both sides are throwing flowers down through the smoke, aiming for the canal queen on the open wagon.
+* Stand in the middle of the wagon with your arms up and catch as many flowers as you can. [caught_flowers]
+    You stand in the middle of the wagon. With your arms up. And catch as many flowers as you can. Through the smoke. Roses. Daisies. Poppies. And the faces at the top cheer every catch.
+* Lie down on the wagon and let the flowers fall on you. [lay_flowers]
+    You lie down on the wagon. On your back. And let the flowers fall on you. Through the smoke. Out of the sky. And by the end of the cutting, you're covered.
+* Throw the flowers back up to the faces at the top of the cutting. [threw_back]
+    You throw the flowers back. Up. To the faces at the top. And they catch them. And throw them down again. And it goes on all the way through the cutting.
+* Ask Hester to keep the train on the main line past the wharf, straight up to the viaduct. [skip_wharf] -> the_viaduct_approach
+    You ask Hester to keep the train on the main line. Past the wharf branch. Straight up the valley. And she looks at you. And then waves her green flag at the signal box. And the signalman waves back. And the train roars past the wharf without stopping, and thousands of people there watch it go by.
+-> the_wharf
+
+:: the_wharf
+{if lay_bridge}
+The boat comes out from under the humped bridge with you still lying flat on the roof, and the people who ran to the other side of the bridge are waiting to see you come out, and they cheer.
+{elif caught_flowers}
+The train comes out of the cutting into the sun with you standing on the wagon holding an armful of flowers, and Hester takes one for her buttonhole.
+{elif lay_flowers}
+The train comes out of the cutting into the sun with you lying covered in flowers on the open wagon, and the crowd at the wharf thinks for a moment that the train is carrying a garden.
+{/if}
+The wharf. Halfway up the valley. Where the canal and the railway meet. An old stone basin of water. Wide. With warehouses round it. Old. Brick. With cranes. And the railway comes down to it on a little branch line. And the canal comes into it under a bridge. And they meet here. Side by side. Boat and train.
+And the wharf smells of coal smoke and canal water and frying onions, and the brass band is playing something old and bouncing that everybody seems to know.
+And the wharf is full. Thousands. On the warehouse steps. On the cranes. On the walls. A brass band. A fair. The middle of the festival.
+And at the edge of the basin, a little old narrowboat. Black and red. Older than the painted one. Moored. With its chimney cold. And an old man sitting on its roof. In a flat cap. With a pipe. Watching.
+And Philippa comes running along the wharf. Out of breath. And says: Halfway! Boat or train for the rest? Or stay here?
+? You've reached the old stone wharf halfway up the valley where the canal and the railway meet, thousands fill the warehouse steps and the cranes, an old man sits on the roof of an older black and red narrowboat watching, and your friend asks if you'll take the boat or the train the rest of the way, or stay.
+* Go on up the valley by the narrowboat, to the aqueduct. [wharf_boat] -> the_aqueduct_approach
+* Go on up the valley by the train, to the viaduct. [wharf_train] -> the_viaduct_approach
+* Stay at the wharf and go and sit with the old man on his narrowboat. [wharf_stay] -> old_boat_run
