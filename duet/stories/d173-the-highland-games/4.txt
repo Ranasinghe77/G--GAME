@@ -1,0 +1,64 @@
+== 4 | The Games Field | glen-games-field
+
+:: the_games_field
+{if swam_all}
+You walk up out of the loch onto the stones at the edge of the games field, shaking with cold, and the stewards throw a blanket over you, and you shrug it off and run.
+{elif held_oar}
+You come up out of the loch onto the stones, and the steward in the rowing boat behind you is standing up and clapping.
+{elif under_falls}
+You come down the burn from the waterfall at a run, still gasping from the cold of it, and the games field opens out in front of you.
+{elif backstroke}
+You roll over in the shallows and stand up, and the hills you were looking at are right above you now, and the games field is a few steps away.
+{elif behind_falls}
+You climb down from behind the falls with the spray still on you and run the burn all the way down to the field.
+{elif ran_stair}
+You come out at the bottom of the castle's far stair and the field is right there, flags snapping in the wind.
+{elif dove_moat}
+You come down off the castle rock still smelling of moat, and the people at the bottom of the far stair laugh and point you at the field.
+{elif asked_hamish}
+Hamish walks down beside you with his staff, slowly, and the hillside sees the old chieftain and the games queen coming together, and stands up.
+{/if}
+The games field. Flat. Green. Wet. With flags all round it. And the caber lying in the middle. And the hammer. And the tug of war rope. And at the far end, a little wooden stage. With a crown on a cushion. Silver. With a thistle. And the hillside above it. Eight thousand people. On their feet. In the wind.
+And the pipes. Ten pipers. Isobel at the front. Marching onto the field. Playing. Huge.
+And Morag at the stage. With the crown. Crying already.
+And behind the field, the hills. Going up. Into the cloud. And the sun coming through. Low. Gold. For the first time all day.
+? You've reached the flag-lined games field with eight thousand people on their feet on the hillside above, ten pipers marching on playing, your friend crying at the little stage with the silver thistle crown, and behind the field the hills going up into cloud as the low gold sun breaks through for the first time all day.
+* Run up onto the stage and be crowned in front of the hillside. [crowned] -> crowning_end
+* Run past the field and on up into the hills towards the sun. [up_hills] -> hills_end
+* Go to Hamish and ask him to crown you with his staff instead. [hamish_staff] -> staff_end
+
+:: crowning_end
+You run onto the games field in dark green and eight thousand people on the hillside cheer as the games queen is crowned.
+You run up onto the stage. In green. Soaked. Steaming. Muddy. And stand. And the pipes stop. All at once. And the glen goes silent. Eight thousand people. Holding their breath.
+And Morag lifts the crown. Silver. With the thistle. And puts it on your head. And her hands are shaking.
+And the hillside explodes. Eight thousand people. Cheering. Clapping. Stamping. Waving scarves. And the pipes start again. Louder. All ten. And Isobel marches round the stage. Playing. With tears on her face.
+And you turn. To the hillside. In green. With the crown. And the low gold sun behind you. Coming through the cloud. And it lights you up. And the whole glen sees the games queen. Gold. In green. With a silver crown.
+And Morag grabs your hand. And raises it. And then she does something she's never done in seven years. She runs. Off the stage. Round the field. Pulling you with her. And the hillside cheers both of you, all the way round.
+And in the glen they still talk about the year the games queen came across the loch, or through the falls, or over the battlements, and was crowned in the first sun of the day.
+!end the_crowning
+
+:: hills_end
+You run past the games field and on up into the hills alone as the sun goes down over the glen.
+You run. Past the stage. Past Morag. Past the crown. And the hillside gasps. And then cheers. Louder. And you run on. Off the field. Through the gate. And up. Into the hills.
+And the pipes follow you. For a while. And then fade. And the cheering. Behind you. Smaller. And then gone. And there's just the wind. And the heather. And your breath. And the hill going up.
+And you climb. In green. Through the heather. Through the bracken. Up. Into the cloud. And through it. And out the top.
+And the sun. Low. Gold. Huge. Over the hills. And the cloud below you. White. Filling the glen. Like a sea. And the tops of the other hills sticking out of it. Islands. Gold.
+And you stand. On the top of the hill. Alone. Above the cloud. In green. In the wind. And the sun going down.
+And somewhere below, under the cloud, eight thousand people and a silver crown on a cushion. And up here, nobody. Just you and the sun and the wind.
+And far off, very faint, up through the cloud, one piper. Isobel. Playing alone. The way she does at dawn. For you.
+!end the_high_hills
+
+:: staff_end
+The old chieftain gives you his staff and the opening of next year's games.
+{if arms_battlements}
+Hamish has followed you down from the battlements, slowly, and he says he has never seen the hillside stand up for anyone like it stood for you up there.
+{/if}
+You go to Hamish. At the edge of the field. With his staff. And ask him. And he looks at you. For a long time. And then at the crown on the cushion. And then at the staff in his hand.
+hamish: Sixty years. I'm eighty-seven. These are my last games. I was going to give this to the committee. To find someone.
+hamish: But they didn't swim the loch. Or come through the falls. Or over the battlements.
+And he holds out the staff. Long. Wood. Dark. Carved all the way down. With names. Sixty years of names. Of the people who opened the games.
+And you take it. And it's heavy. And warm from his hand.
+And he turns. To the hillside. And raises his arms. And the hillside goes quiet. And he shouts. In a voice bigger than his body. That next year's games will be opened by the queen who ran this year's.
+And eight thousand people roar.
+And the next year, on games day, a woman in dark green stands at the old start stone by the loch with a carved staff in her hand, and strikes it three times on the stone, and the pipes start.
+!end the_chieftains_staff

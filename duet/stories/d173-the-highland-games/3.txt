@@ -1,0 +1,51 @@
+== 3 | The Long Way | glen-castle
+
+:: the_drawbridge
+The castle. On its rock. Grey. Old. Huge. With towers. And walls. And a moat. Dark. Still. And a drawbridge. Down. Wooden. Heavy. With chains. And people on it. Visitors. Lots. Who came to see the castle on games day. And at the far end of the drawbridge, the gate. Open.
+And you run onto the drawbridge. In green. And the visitors turn. And part. And stare.
+And the moat. Below. Dark. Still. Deep. And the drawbridge has no rail.
+And the pipes. Faint. From the loch. Still playing.
+? You've run onto the old castle's heavy wooden drawbridge with no rail over the dark still moat, the crowds of visitors on it have turned and parted to stare at you in green, the gate at the far end is open, and the pipes are still playing faintly from the loch.
+* Run across the drawbridge right along its edge over the moat. [edge_bridge]
+    You run across the drawbridge. Right along its edge. Over the moat. In green. With nothing between you and the dark water. And the visitors gasp. And then clap.
+* Stop in the middle of the drawbridge and bow to the visitors before you run on. [bowed_bridge]
+    You stop. In the middle of the drawbridge. And bow. To the visitors. In green. And they laugh. And bow back. And you run on. Through the gate.
+* Dive off the drawbridge into the moat and climb out at the gate. [dove_moat]
+    You dive. Off the drawbridge. Into the moat. And it's cold. And dark. And you come up. And swim to the gate. And climb out. Dripping. And the visitors scream. And cheer.
+-> the_great_hall
+
+:: the_great_hall
+The great hall. Inside the castle. Huge. Stone. With a roof of black beams. And banners. Tartan. Hanging. And a fire. In a fireplace. Big enough to walk into. Roaring. And a long table. And visitors. Hundreds. Eating. Drinking. Looking at the armour. And the portraits.
+And you come in. Through the great door. In green. Dripping. Or not. And the hall goes quiet. And turns.
+And the fire. Warm. After the wind. And the long table. Clear down the middle.
+And at the far end, a stair. Spiral. Stone. Up. To the battlements.
+? You've come through the great door into the huge stone great hall with its tartan banners, black-beamed roof and a fire big enough to walk into, and hundreds of visitors at the long table have gone quiet and turned to look at you in green, with a spiral stair at the far end leading up to the battlements.
+* Stand in front of the great fire to warm yourself while the hall watches. [by_fire]
+    You stand in front of the great fire. To warm yourself. In green. While the hall watches. And the fire lights you up. Orange. And steam comes off you. And nobody says a word.
+* Run down the length of the long table between the plates. [on_long_table]
+    You run down the length of the long table. Between the plates. In green. And the visitors grab their glasses. And laugh. And cheer. And you jump off the end.
+* Walk the length of the hall past every portrait, slowly. [past_portraits]
+    You walk the length of the hall. Past every portrait. Slowly. In green. Old chieftains. Old queens. And they look down at you. And the visitors follow.
+-> the_battlements
+
+:: the_battlements
+{if to_battlements}
+The narrow hilltop path runs along the top of the hill in the wind and comes out at a little postern gate at the back of the castle, and a steward opens it, and you climb a short stair straight up onto the battlements.
+{elif by_fire}
+You leave the fire with your green still steaming and climb the spiral stair, round and round, up into the wind.
+{elif on_long_table}
+The hall is still laughing about the run down the long table when you reach the top of the spiral stair and come out into the wind.
+{/if}
+The battlements. On top of the castle. Stone. Old. With gaps. And the wind. Huge. Up here. And the whole glen below. The loch. The start stone. The heather. The gorge. And the games field. And eight thousand people on the hillside above it. Looking up. At the castle. At the tiny figure in green on the battlements.
+And an old man. Standing by the flagpole. Eighty-seven. Tall. Thin. In a kilt and a tweed jacket. With a long staff. Wood. Carved. And white hair blowing. Hamish.
+hamish: Sixty years I've opened these games. Nobody's ever come over the battlements.
+hamish: There's a stair down the far side. To the field. Or. Stand here a moment. Let them see you.
+And the hillside sees. And the cheer comes up across the glen. On the wind.
+? You've come up onto the windy stone battlements on top of the old castle with the whole glen spread below you and eight thousand people on the far hillside looking up at the tiny figure in green, and the old chieftain with his long carved staff says nobody has ever come over the battlements in sixty years.
+* Stand in a gap in the battlements with your arms out in the wind for the hillside. [arms_battlements]
+    You stand in a gap in the battlements. With your arms out. In the wind. In green. For the hillside. And eight thousand people see. And roar. And the wind carries it up to you.
+* Ask Hamish to walk down to the field with you. [asked_hamish]
+    You ask Hamish to walk down to the field with you. And he laughs. And says he'd slow you down. And then says he'll come anyway.
+* Run straight down the far stair towards the field. [ran_stair]
+    You run straight down the far stair. Towards the field. In green. Round and round. And out at the bottom. And the pipes are louder now.
+-> the_games_field

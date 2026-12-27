@@ -1,0 +1,57 @@
+== 1 | The Start | glen-marquee
+
+:: the_marquee
+The marquee is white canvas by the loch, full of trophies and tartan and the smell of wet grass, and through its open side, the glen. Green. Steep. With hills going up on both sides into cloud. And the loch. Long. Dark. Cold. And on the far side of the loch, the games field. Flat. Green. Flags. And a hillside above it. Covered. In people. Eight thousand. Sitting on the grass. In coats. Under umbrellas. Waiting.
+And the wind. Coming down the glen. Cold. Wet. Smelling of heather.
+And you're in a swimsuit. Dark green. Deep. Like the loch. One piece. Long sleeves. High neck. Close. And running shoes. And a sprig of heather on your shoulder.
+And Morag, thirty-three, in a waxed jacket and a tartan scarf with a clipboard, pins the heather.
+morag: The queen's run. Start stone to the games field. Three ways. The loch. Straight across. Short. Cold. The glen. Through the heather. Past the falls. Or the castle. The long way. Over the drawbridge. Through the hall. Up on the battlements.
+morag: Stewards everywhere. Blankets. Seven years I've run this. Never once run anything.
+And outside, a single piper starts to play. And the glen fills with it.
+? You're in the white marquee by the cold dark loch in a deep green long-sleeved swimsuit and running shoes with heather on your shoulder, eight thousand people are waiting on the hillside above the games field across the loch, a cold wet wind is coming down the glen, and the first piper has started to play.
+* Walk out of the marquee into the wind and down to the start stone. [walked_out]
+    You walk out of the marquee. Into the wind. Cold. Wet. On green. And down to the start stone. And the people by the loch see the games queen. And cheer.
+* Stand in the marquee doorway so the hillside across the loch sees you first. [in_doorway]
+    You stand in the marquee doorway. So the hillside across the loch sees you first. In green. Against the white. And eight thousand people see. And the cheer comes across the water. Late. Like thunder.
+* Take off your shoes and walk barefoot through the wet grass to the stone. [barefoot]
+    You take off your shoes. And walk barefoot. Through the wet grass. To the stone. In green. And it's cold. Freezing. And the stewards wince. And you laugh.
+-> the_lochside_crowd
+
+:: the_lochside_crowd
+{if in_doorway}
+The cheer from across the loch is still rolling round the glen when you step out of the marquee doorway and into the crowd on the shore.
+{elif barefoot}
+The wet grass is so cold it makes your feet ache, and an old woman in a headscarf on the shore tells you that you're either very brave or not right in the head, and claps.
+{/if}
+The lochside. Between the marquee and the start stone. A long strip of grass. And packed. People. Hundreds. The ones who didn't climb the hill. Neighbours. Farmers. Shepherds. Women from the village in their best coats. Men in kilts with flasks. And dogs. Lots of dogs. Barking at the pipes.
+And there's a path through them. Narrow. Cleared by the stewards. With rope on both sides.
+And they lean over the rope. As you come. In green. And they want to touch your sleeve. For luck. That's the old custom. The games queen brings luck to anyone who touches her as she goes to the stone.
+And there's a tea tent. And a whisky tent. And a man with a fiddle on a barrel. Playing against the pipes.
+And the cold wind off the loch. On green. Making you shiver.
+? You're walking the roped path through hundreds of farmers, shepherds and villagers on the lochside between the marquee and the start stone, they're leaning over the rope to touch your sleeve for luck the old way, a fiddler on a barrel is playing against the pipes, and the cold wind off the loch is making you shiver.
+* Walk slowly along the rope so everyone who reaches out can touch your sleeve. [touched_sleeves]
+    You walk slowly. Along the rope. So everyone who reaches out can touch your sleeve. In green. Hundreds of hands. Old. Rough. Gentle. And every one of them says thank you.
+* Dance a few steps to the fiddler on the barrel as you pass. [danced_fiddle]
+    You dance a few steps. To the fiddler on the barrel. As you pass. In green. Barefoot or not. And the lochside claps in time. And the fiddler plays faster. And the pipes play louder to drown him out.
+* Climb up on the fiddler's barrel and wave to the whole lochside. [on_barrel]
+    You climb up on the fiddler's barrel. And wave to the whole lochside. In green. And the fiddler keeps playing. Round your feet. And the lochside roars. And the dogs bark.
+-> the_start_stone
+
+:: the_start_stone
+{if touched_sleeves}
+By the time you reach the stone, your sleeves have been touched by half the glen, and an old shepherd at the end of the rope says it will be a good lambing year now.
+{elif on_barrel}
+You jump down off the barrel and the fiddler plays you the last few steps to the stone.
+{/if}
+The start stone. Old. Grey. Standing on its own. On a little rise by the loch. Taller than you. With carvings on it. Worn. Spirals. And round it, people. Hundreds. Close. And the pipers. Ten of them. In kilts. In a line. Waiting.
+And Isobel, fifty-eight, tall, with grey hair under her bonnet and the big pipes under her arm, at the head of the pipers.
+isobel: We play till you get there. Whichever way. Thirty years. Nobody's ever taken the long way.
+And three ways from the stone.
+Straight ahead, the loch. A little jetty. And the water. Dark. Cold. And the games field on the far side. Half a mile.
+To the left, a path. Up. Into the heather. Into the glen.
+To the right, a road. Round. To the old castle. Grey. On its rock. With its drawbridge down.
+And Morag, beside you, raises the starting flag.
+? At the old carved grey start stone by the loch with hundreds round you and ten pipers waiting to play you home, there are three ways to the games field: straight across the dark cold loch from the little jetty, left up the path into the heather and the glen, or right along the road to the old grey castle with its drawbridge down.
+* Run straight to the jetty and swim the loch, the short way. [short_loch] -> the_loch_swim
+* Take the path left up into the heather, the middle way. [middle_glen] -> the_heather_slope
+* Take the road right to the castle, the long way. [long_castle] -> the_drawbridge
