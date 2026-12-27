@@ -75,6 +75,22 @@ The validator counts words of exposure and pressure in every chapter from round 
 
 **Harder still, and more to choose from (the player's wish, 24 December, second message).** Stories written after that date need 17 pressure words per 1,000 in every chapter, and at least 60 of 100 choice points must offer four replies instead of three. Blackmail has teeth: a named deadline, a price that is public and humiliating, a sample that is really shown or played, and a next step that is worse. The fourth reply is a different *event*, best the most shameless or the most vengeful one, never a rewording. One visible reply always refuses.
 
+## 4a. Ten times harder (the owner, 27 December)
+
+The pressure words are a floor (20 per 1,000 in every chapter). What makes it ten times harder is **stakes, not adjectives**:
+
+- **It gets out.** In every story the secret really comes out once, before the very person who must never know, and she has to go on standing there. No rescue in the same scene.
+- **It costs.** She loses something she wanted: a job, a friend, a name, a man, the last word. The story remembers it.
+- **The blackmailer is good at it.** He knows her habits, he's a step ahead, he's often right about her. Every payment buys the next demand, and the demand is made to measure for *her* shame, not for anybody's.
+- **She is made to do it herself.** Read it out, ask for it, choose which of two humiliations, count the seconds, thank them. What she says with her own mouth burns longest.
+- **Scale.** At least one set piece per route that nobody forgets: a stadium, a stranded train, a city that has read her diary, a wedding, a whole island. And at least one scene with only two people that is worse.
+- **Time.** Shame that lasts: a scene in real time, a week in which everybody knows, a nickname that sticks.
+- **She likes it, and somebody proves it.**
+- **The payback is as big as the crime.** Exact, public, in the same coin.
+- **Every story is built differently.** Two routes or five, long and short ones, a route that crosses into another, a story told backwards, one room, one night, one year. The outline is chosen for the plot.
+
+Chapter 5 stays as it is.
+
 ## 5. Hard limits
 
 - **Never explicit.** Kisses, closeness, undone buttons, then fade to black. No sex scenes, no explicit words, no nudity described.

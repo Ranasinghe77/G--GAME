@@ -107,6 +107,8 @@ export function check(f: Found, opts: { index?: IndexEntry[]; plays?: number } =
   // --- player's second wish of 24 December: harder still, and mostly four replies. Stories finished before it are exempt. ---
   const BEFORE = 'c01 c14 c27 c02 c15 c28 c03 c16 c29 c04 c17 c30 c05 c18 c31 c06 c19 c32 c07 c20 c33 c08 c21 c34 c09 c22 c35 c10 c23 c36'.split(' ').map(x => x + 'r02');
   const hard = Number(story.id.slice(4)) >= 2 && !BEFORE.includes(story.id);
+  // --- the owner's word of 27 December: ten times harder. From round 4 on, and for the last stories of round 3. ---
+  const floor = Number(story.id.slice(4)) >= 4 || ['c39r03', 'c40r03'].includes(story.id) ? 20 : hard ? 17 : 14;
   let four = 0;
   // --- header ---
   for (const k of ['title', 'tagline', 'mood', 'setting'] as const) if (!story[k]) err(`story.txt  missing "${k}:"`);
@@ -311,7 +313,7 @@ export function check(f: Found, opts: { index?: IndexEntry[]; plays?: number } =
   for (const [c, t] of byChap) {
     const n = (t.match(PRESSURE) ?? []).length / Math.max(1, countWords(t)) * 1000;
     heat.push(n.toFixed(0));
-    if (Number(story.id.slice(4)) >= 2 && n < (hard ? 17 : 14)) err(`intensity: chapter "${story.chapters[c].title}" is too mild (${n.toFixed(0)} pressure words per 1000, needs ${hard ? 17 : 14}): put her on display, let it cost her something`);
+    if (Number(story.id.slice(4)) >= 2 && n < floor) err(`intensity: chapter "${story.chapters[c].title}" is too mild (${n.toFixed(0)} pressure words per 1000, needs ${floor}): put her on display, let it cost her something`);
   }
   if (process.argv.includes('--heat')) console.log(`heat ${story.id} ${heat.join(' ')}`);
   for (const [c, t] of byChap) {

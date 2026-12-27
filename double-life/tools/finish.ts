@@ -1,6 +1,6 @@
 // Finishes a story: validate, compare with the library, add to the index, update PROGRESS.md.
 // Call it through tools/finish.sh, which also locks, commits and pushes.
-import { writeFileSync } from 'node:fs';
+import { readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { CATEGORIES, describeDir, findStories, loadStory, ROOT, themeOf } from './lib.ts';
 import { check, INDEX, readIndex, type IndexEntry } from './validate.ts';
@@ -53,17 +53,18 @@ const perCat = CATEGORIES.map((_, c) => index.filter(e => Number(e.id.slice(1, 3
 const md: string[] = [
   '# Progress', '',
   'Written by `tools/finish.sh` after every story. A new session can resume from here.', '',
-  `- Finished stories: **${index.length}** (goal 1,000, then 2,000)`,
+  `- Finished stories: **${index.length}** (goal 1,000)`,
   `- Words in finished stories: **${words.toLocaleString('en-US')}** (counted by \`tools/validate.ts\`, player-visible text only)`,
   `- Shortest story: ${index.length ? Math.min(...index.map(e => e.words)).toLocaleString('en-US') : 0} words. Longest: ${index.length ? Math.max(...index.map(e => e.words)).toLocaleString('en-US') : 0} words.`,
-  '', '## Newest instructions of the player (24 December)', '',
+  '', readFileSync(join(ROOT, 'docs', 'NOTES.md'), 'utf8').trim(),
+  '', '## Instructions of the player from 24 December', '',
   '- The first round was far too mild. From round 2 on every chapter puts her on display and it costs her something: rules in chapters 4 and 5 of the guide, checked by the validator. Hard limits unchanged. Round 1 gets sharpened later.',
   '- All drawn art is deleted, none is ever made again. Only existing 3D, cartoon or anime pictures from the internet may be used, never photographs (`DECISIONS.md`, 12). Stories come first.',
   '', '## How to resume', '',
   '1. Read `docs/WRITING_GUIDE.md`. Premises that are not written yet are in `content/seeds/`.',
   '2. The next story is the lowest round that is missing in the table below.',
   '3. Write it, then run `bash tools/finish.sh content/stories/cNN/rNN-slug`. It validates, compares, indexes, commits and pushes.',
-  '4. After every 20 stories run `npm run apk` and commit `release/`.', '',
+  '4. Releases wait until the owner asks for them (`npm run apk`, then commit `release/`).', '',
   '## Stories per category', '', '| # | Category | Theme | Stories | Words | Rounds done |', '|---|---|---|---|---|---|',
   ...CATEGORIES.map((n, c) => (c ? `| ${c} | ${n} | ${themeOf(c)} | ${perCat[c].length} | ${perCat[c].reduce((a, e) => a + e.words, 0).toLocaleString('en-US')} | ${perCat[c].map(e => e.id.slice(4)).join(' ') || '-'} |` : '')).filter(Boolean),
   '',
