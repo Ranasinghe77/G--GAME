@@ -1,0 +1,195 @@
+== 3 | The final | nine in the evening, two thousand seats, live | ivana cold, carp calm, pike worried
+
+:: g1_final
+!show ivana calm
+!sound crowd
+The pool's lit from below. It lies there like a blue lamp. Round it there are two thousand people, they're steaming, they're waving little flags. There are nine cameras.
+"This is IT, sports fans!" crackles the Carp from the roof. "The grand final! And what have we got there? One costume for two."
+{if way=baths}
+{gotinwater or towerqueue ? There are two hundred bathing caps in the north stand. They've got a banner: IVANA HAS A SURNAME. | Two hundred bathing caps are sitting in the north stand with their arms folded.}
+{/if}
+{if way=town}
+{askedsurname or askedblock ? Petržalka's here, eleven floors of it. They've brought a chair for somebody. | Half of tram number four's sitting in block C. They're rather quiet.}
+{/if}
+{if way=mirror}
+{swamtank or paragraphsix ? Ivana's been looking at you from the side since the bridge. She keeps starting a sentence. | Your sponsors are sitting in the front row, wrapped in tablecloths.}
+{/if}
+It's red, with silver scales. She'd sewn it herself, for tonight. It's got two necks and four leg holes, and it's as tight as a sausage skin. She's in front, you're behind, your bare stomach's against her bare back. There's one single zip. It runs up between the two of you, and only you can reach it.
+"It's a *new* one," says Ivana. "It's a good one. It won't open by itself."
+"The secret's out tonight, {name}," she says. "One way or the other." Then the music starts, and you've got no time to be afraid.
+You swim. You haven't practised. You're breathing when she breathes. She lifts, you turn. You're two bodies in one skin, four legs rise from the water like a red flower and open, and you hear two thousand people go *oh*. It's the best thing that you've ever done. You're crying into your goggles.
+And then she's got you up on her arm, head down, over the water. It's that figure. It's that very second.
+!heart
+"Here's the last dare, and the last threat," says Ivana's voice, right under your ear. She isn't even out of breath. "They've got the proof up there. In a minute they'll open that box. You can hang on to me and wait for that. Or you *pull*."
+? Two thousand people, nine cameras. The zip's between your fingers. It's cold and it's got all of its teeth.
+* Pull it. Slowly. All the way down. "It was ME! I did that to her!" [exposure+16, reputation+14, pulledzip] -> g2_fish
+    It's got a very loud noise, for something so small. *Rrrrrrrip.*
+    It opens like a pod. The costume falls off both of you, it slides down Ivana's arm into the water, and there's nothing up there but you, naked, upside down, in the light of nine cameras.
+    "It was ME!" you scream at a scoreboard. "THREE YEARS AGO! WITH NAIL SCISSORS!"
+    Nobody whistles. You can hear the water dripping off your hair. One, two. Your blood's rushing to your head, you're red right down to your bare soles, they're the highest thing in the whole hall. Three, four. You look for a towel.
+    She could let you drop. Her arm's trembling under you. Five. Six. Seven. "*Hold your legs together*," says Ivana Hronec through her teeth. "They're still giving *marks*."
+* "Not me. BOTH of us. You take one end, I'll take the other. On three." [leverage+13, thrill+15, bothends] -> g2_fish
+    "Why should I?" says Ivana.
+    "Because then it'll be the first time that you've DECIDED it."
+    She doesn't say anything. You feel her breathing. You're still hanging there over two thousand heads. Then there's a hand at the lower end of that zip. It's got a very firm grip.
+    "One," says Ivana.
+    It opens from both ends. It meets in the middle with a *click*. You fall, she falls, you're falling backwards out of a red skin, two bare bodies with their arms spread. The whole of block C's jumped up.
+    *SPLASH.* You come up side by side. She's got her hair in her eyes. She's naked, live, on television, for the second time in her life, and she's *grinning*. "Now tell them," says Ivana. You tell them. You're treading water and blushing and tell them all of it.
+* Hold on to her. "I can't. I'm so scared, Ivana. Open the box. I'll say yes to everything in it." [reputation+12, exposure+12, heldon] -> g2_fish
+    "*Now* you know," says Ivana very quietly.
+    She sets you down on the edge like something breakable. She undoes the zip behind her herself, she climbs out of it and stands beside you. You've got half an empty red skin hanging off you, you're bare down to the hips, and your teeth are chattering.
+    A man in a dinner jacket's got the matchbox. He slides it open under a camera. It's on the big screen, ten metres wide: a small, bent, rusty thing with three gaps.
+    "'*Who did that?*'" he reads from a card.
+    There are two thousand people. You put up your hand. You stand there with one arm up, like somebody asking to be excused. The red thing slides down to your ankles, you're naked and scarlet, and don't take it down again. "Me," you say. "Yes. *Me*."
+* Refuse to choose while she's holding you. Wriggle out, dive, and write it on the bottom with your body. [thrill+17, leverage+13] -> g2_fish
+    You slip out like a fish out of a net. The costume stays on her arm.
+    You're under water, naked, there are nine cameras down there as well. You can hold your breath for three minutes fifty. You turn on your side, straight as a post. *I*, it says on the big screen. You curl up. C.
+    "She's SPELLING!" shouts the Pike.
+    U, on your back, arms and legs up. *T.* They're reading aloud, two thousand of them, you can hear it as a hum. *I-T.* You've got stars in front of your eyes. *I C-U-T I-T.* Your lungs are burning. You feel your own blush like something warm in the water all round you.
+    There's a full stop to come. You curl up, tiny, chin on your knees, at the bottom of the pool, and stay there. It's nice down there. It's so quiet. Then there's an arm round your bare waist. It *heaves*.
+
+:: g2_fish
+!show carp worried, pike worried
+!sound applause
+{pulledzip ? You're standing on the edge, side by side, dripping. Nobody's brought a towel. | {bothends ? You're hanging on the edge by your elbows, two wet heads. | {heldon ? You've still got your arm up. Ivana takes hold of it and puts it down for you. | You're lying on the tiles coughing up water. She's kneeling on you. "*Full stop*," says Ivana. "I saw it."}}}
+It isn't a silence any more. It's a muttering, like before a thunderstorm. "Nail scissors!" "The CHAMPION!" "And we BOUGHT that stuff!"
+"The jury's withdrawing," says a loudspeaker. "Would the commentators please bridge the pause."
+There's a crackle. There's nothing.
+"Say something," hisses the Pike. "Say something about the *weather*."
+"No," says the Carp.
+You look up. There's a glass box under the roof with a desk in it. Two foam fish are sitting there under a neon light. One of them's got up. He puts both his hands on his gills.
+!heart
+"I've been commentating on that woman for three years," says the tinny voice. "On every billboard. I know that she bends her left knee. I know how she breathes. I've been married to her for eleven months." There's a *plop*, like a cork. The tin's gone out of it. It's a voice that you've had in your ear at night. "I saw the scissors," says Rudo. "The next morning. In the second drawer. I never asked you. I just *packed*."
+It's him. His hair's sticking up, he's red from the foam, he's got a line across his forehead. He looks down at you, eighty metres of hall, and you're standing there without a stitch on.
+!clue ring
+"They'd offered me that fish," says Rudo. "I thought, good. Then nobody'll see my *face* when I'm looking at her."
+"Rudo!" squeaks the Pike. "Sit DOWN!"
+"Take yours off, too, Palo."
+Beside you Ivana's stopped breathing. "*Palo?*" says Ivana.
+"There's no Palo here!" cries the Pike. "I'm a PIKE!"
+? Two thousand people are looking from the glass box to the edge of the pool and back. Two naked women, one fish and a half.
+* "You KNEW? Three years? And you talked about my KNEE on television?" Climb up to him. Over the seats. As you are. [thrill+15, exposure+14, climbedup] -> g3_broken
+    You take the direct route. It goes through block C.
+    You're climbing over laps, over popcorn, over a brass band, naked, dripping, furious. "Excuse me. EXCUSE me." They pass you up. You've got hands under your bare soles, on your hips. By row forty you're crimson from head to foot, and it isn't rage any more.
+    You hammer on the glass box with both fists. You're standing there pressed flat against the pane like something in an aquarium. "Why didn't you SAY anything?"
+    He's on the other side. He's got a carp under his arm. He puts his palm on the glass where yours is. "Why didn't *you*?" says Rudo. The microphone's still on. Two thousand people say "ohhh".
+* Take Ivana's hand. "There are two of them. There are two of us. Let them come DOWN here. In front of everybody." [leverage+16, reputation+12, calledthem] -> g3_broken
+    "DOWN! DOWN! DOWN!" It's the north stand that starts it, two hundred bathing caps.
+    They've got to come down all the steps. It takes a while. There's one with a carp under his arm, and one who's still got his head on and bumps into every post. You're standing at the edge, hand in hand, bare, wet, two women with four fists between them, and look up at them coming. You're blushing. You don't let go.
+    "Hello, Ivana," says the Pike.
+    "Take that OFF," says Ivana.
+    "I'd rather not," says the Pike. "I'm crying in here. It's filling *up*."
+* "Don't look at the scoreboard, Rudo. Look at me. What do you see?" Stand still. Knees straight. Both of them. [reputation+16, exposure+13, straightknees] -> g3_broken
+    There's a camera on you, it's as big as a wardrobe. You're up on the screen, ten metres tall, stark naked, with goosebumps like coins.
+    He looks. He's always looked very carefully.
+    "I see somebody who's freezing," says Rudo's voice over two thousand heads. "She's got a scar on her shin. That's from a bike, she always says that it was a dog." Your throat's closing up. You're blushing in sections, ten metres high. "She's standing on both legs. I've never seen that before." There's a pause. "I don't know what comes *next*," says Rudo. "I'm no good without a script."
+    The whole hall's holding its breath, except for a pike. He's hiccuping.
+* Refuse to talk to him now. Turn round to the other one. "Why's the PIKE so nervous?" [leverage+17, thrill+12] -> g3_broken
+    "I'm not NERVOUS!" screams the Pike. Something falls out of his sleeve. It goes *tink, tink, tink* down forty steps. In all that silence you can follow it with your ears.
+    It rolls over the tiles, it bumps into your naked toe. It's a paper clip.
+    !clue clip
+    You bend down for it. You do it in front of two thousand people with nothing on, you've got other things on your mind. You're holding it up against the light. There's that rust mark, at the top of the old costume. You've had it scratching you all day.
+    "Ivana," you say slowly. "What did your husband do on the evening *before*?"
+    "He sewed on a sequin for me," says Ivana. She's turned quite white. "He was so proud of it."
+
+== 4 | The photo finish | ten in the evening, the box, the slow motion | pike worried, ivana worried, carp soft
+
+:: g3_broken
+!show pike worried
+!sound click
+{climbedup ? They've let you into the glass box. You're perching on a commentator's desk, bare and wet, between two microphones. | {calledthem ? The four of you are standing in a circle at the edge of the pool. It looks like the start of a card game. | {straightknees ? Somebody's laid a jacket round Ivana's shoulders. You're standing there without one. You think that's right. | You've got a paper clip on your open palm. All nine cameras are on it.}}}
+The Pike takes off his head.
+There's a long, thin, unhappy face underneath. He's holding the fish in front of his stomach. "I'd *sat* on it," says Palo.
+"On what?" says Ivana.
+"On the zip. The night before. I'd sewn on that sequin, and I put it down on the sofa, and there was football. And I sat down." It's pouring out of him now. "It was bent, at the top. I tried it with pliers. I made it worse. You were already asleep, you'd got the final in the morning! So I... I put a paper clip through it. It looked quite *neat*."
+!clue clip
+You could hear a bubble burst.
+"Play it slowly," says Rudo into his microphone.
+It comes on. It's ten metres wide. She's hanging there upside down, so beautiful, so sure of herself. Frame by frame. At the nape of her neck there's something glinting. It bends. It flies off, a tiny silver midge, and then it opens. It opens at the top. It runs *downwards*. When it gets to the three gaps, it's long been over.
+!clue video
+!clue teeth
+You'd cut at the wrong end.
+You look at that. You've paid for that lie every night for three years. It wouldn't have held a single second longer without you, and not one second less.
+"I left because I couldn't look at you," Palo's saying. "You kept asking *why*. Every night. *Why me?* I didn't dare to tell you that it was a football match."
+Ivana says nothing. She's got an odd look on her face. She's looking at you, naked and dripping as you are, and at a man with a fish. She's blackmailed the wrong woman. No. She's blackmailed the *second* one. Your secret and his secret were lying in the same small box all the time.
+"So it wasn't you," she says.
+!heart
+It'd be so easy. There are two thousand people staring at you, at your bare shoulders, your bare knees, your scarlet face, and they've begun to smile. She's typing something on a borrowed phone, with a wet thumb. It comes up on the big screen.
+~ ivana
+< That's my last message. I've got no proof any more. You could just say nothing
+? You only have to nod. It's one *lovely*, comfortable nod.
+* "Yes, it was. I wanted it to burst. I was looking FORWARD to it. That counts." [reputation+18, exposure+13, saiditcounts] -> g4_podium
+    The smiles go out again, one by one.
+    You're standing there, bare, and take it away from yourself with your own hands. "I had the scissors in my hand for ten minutes," you say. "I didn't do it by accident. He did. I only did it *badly*." You're blushing so hard that your ears are humming. "Second place," you say. "Even in that."
+    There's a noise beside you. It's a snort. Ivana's bitten her lip. She's trying to be furious, you can see how hard she's trying.
+    "At the *bottom*," says Ivana. "Who cuts a zip at the BOTTOM?" Her shoulders have begun to shake. "You IDIOT. That's where it's strongest!"
+* Take Palo by the ear. "Get up there. In front of the slow motion. Turn ROUND. You're going to do the Ivana!" [thrill+16, leverage+15, paloivana] -> g4_podium
+    "I've got long underwear on," says Palo.
+    "All the better!"
+    Two thousand people have got something that they can clap along to again. He's standing in the beam of the projector with his arms up, his wife's naked back on his shirt front, ten metres high, and you're standing behind him, bare, scarlet, enthusiastic, with a pair of tongs from the lost property.
+    "NINE!" bawls block C. *Rrrip.* "EIGHT!"
+    He's got otters on his underwear.
+    By five he's stopped looking for a way out. By three he's crying. "It's so LONG!" he calls over to Ivana. "I didn't know that it's so long!" She's got her fist in front of her mouth. "*One*," she says, a second after all the others. "That's how long it was, Palo. *Every day*."
+* Say nothing. Go over to Ivana. She's the only one who hasn't been asked. "What would you like?" [reputation+17, thrill+10, askedivana] -> g4_podium
+    It's as if she didn't understand the language.
+    "What I'd *like*?" says Ivana.
+    They're all looking at her. Nobody's got their phone up. You're standing before her, naked, hands hanging down, blushing for a whole country. It takes ages. She looks at the pool, at the screen, at that long, unhappy man, at you.
+    "I'd like that thing off," says Ivana and points up. "I'd like it to have been a nice routine. It *was* a nice routine." Her chin's wobbling. "And I'd like a towel. I've wanted a towel since the seventh second."
+    It's very quiet. Then it's raining towels. They come from all sides, two thousand of them, striped ones, flowered ones, one with a parrot on it. You're both up to your bare hips in *terry cloth*.
+* Refuse to be let off, and refuse to let HER off either. "You BLACKMAILED me! All day! For half a zip!" [leverage+16, thrill+14] -> g4_podium
+    "HALF a zip?" says Ivana.
+    "THREE TEETH! I was a SAUSAGE! Or something LIKE it! I've had my bare behind on every screen in town, for THREE TEETH!"
+    "And I had it for NONE!" screams Ivana.
+    You're nose to nose, two wet, naked, bright red women in the middle of a hall. Two thousand heads are going left and right as if at tennis. "You could have ASKED me!" "You could have TOLD me!" "You had my SUIT on!" "It PINCHES!" You're both hoarse. She's got hold of you by the shoulders, you've got hold of her, nobody knows if that's a fight or something else.
+    "Four minutes eleven," says Rudo's voice, awed, over the loudspeakers. "And neither of them's taken a *breath*."
+
+:: g4_podium
+!show ivana soft
+!sound chip
+{saiditcounts ? "At the bottom," Ivana's still saying now and then, and has got to sit down. | {paloivana ? Palo's sitting on the diving board with a towel round him. Someone's brought him a sausage. | {askedivana ? You've both got a parrot towel round your shoulders. It's big enough. | You've run out of things to shout. You're leaning against each other like two boxers.}}}
+"The jury's reached a decision!" says a voice. Nobody's listening.
+They've pushed the podium in. It's got three steps, a one, a two and a three. The medals are lying there on a cushion. There's a microphone. The matchbox is lying beside it, open. There's nothing in it any more that could blackmail anybody. No secret, no threat, no price.
+You've got nothing on. You've got a crowd of two thousand gazing at your bare skin, and they know the truth. They know the worst thing that you've ever done, and that you didn't even do it well. You blush for both. You look for the shame. It's there, it's glowing in your cheeks, it's as warm as a lamp. It's just got nowhere to *go*.
+Nineteen hours ago you had a penthouse.
+!heart
+? "Well?" says Ivana. She's looking at that thing with the one on it. "Which of us gets up there?"
+* "It's got room for two, if we breathe in." Back into the costume. Into the water. "Once more. PROPERLY." [thrill+15, reputation+12] -> z_duet
+    "They've already *seen* it," says Ivana. She's got one leg in it.
+* "Nobody. I'd like to have a look at the JURY." Take the scorecards off them. [leverage+18, thrill+10] -> z_marks
+    There are nine people in blazers. They've turned very pale.
+* Not that. You're looking at a man with a fish, at the step with the two on it, at a switch. [thrill+7] -> g5_edge
+    You put your bare foot on the cold tiles.
+* Refuse to get on that thing ever again. There's a door that says EMERGENCY EXIT. It smells of river. [exposure+6, thrill+4] -> g6_river
+    An alarm goes off. It's nearly *polite*.
+
+:: g5_edge
+!show carp soft, ivana soft
+Rudo's sitting on the edge with his trousers rolled up, he's got his feet in the water. The carp's floating in front of him. He's looking at it so as not to look at you.
+Ivana's standing by the podium. She's got her hand on the step with the one, as you'd put your hand on a horse that's thrown you.
+And there's the scoreboard, up there, black, with its nine zeros, waiting.
+!heart
+You're standing there bare, wet, shivering. You're blushing. Everybody's watching you, and there's no blackmailer left. There's nobody telling you what to do.
+? You've always known where you wanted to be: at the top. It's a funny feeling, having a look *round*.
+* Sit down beside Rudo. Put your feet in, next to his. "Commentate." [thrill+15, exposure+6] -> z_carp
+    "I haven't got a microphone," says Rudo. "No," you say.
+* Take the gold medal off the cushion. Hang it round her neck. Then get up on the step with the TWO. [reputation+18] -> z_second
+    She doesn't say thank you. She's *swaying* a bit.
+* Refuse all three steps. Climb up to the scoreboard. "What happens if one pulls out THAT plug?" [thrill+13, leverage+9] -> z_board
+    "There's never been anybody who..." says the caretaker. "It's just the one plug."
+
+:: g6_river
+!show pike smile
+There's a jetty. The Danube's going by, broad and black and in no hurry. It's midnight. The day's over, you'd nearly forgotten that. You've done it.
+"There you ARE!" says somebody. It's your head of marketing. He's got a contract, a make-up artist and a crane. "It's a SENSATION! We've got four million clicks! *The woman who cut it herself!* New campaign, new slogan, nine thousand billboards! You only have to stay like *that*!" He's looking at your bare hips, he's framing them with his fingers.
+Behind you the hall's roaring. In front of you there's the current. You can feel it pulling at the jetty.
+And the emergency exit's got a small window. You can see the pool through it. It's empty now. There are eight lanes. You count them again. There's somebody swimming in the ninth.
+!heart
+? "Stay like *that*?" you'd nearly asked. The water's slapping against the wood, under your bare feet.
+* "How much?" It's out before you know it. You used to be so good at that word. [leverage+7, reputation+4] -> z_slips
+    He names a figure. It's got such a lovely *waist*.
+* Jump in. It's dark, it's warm, it goes to Budapest. [thrill+14, exposure+7] -> z_river
+    You hear him calling something about exclusivity.
+* Refuse to run off like that. Go back in. Turn off the scoreboard. [thrill+12, reputation+10] -> z_board
+    The caretaker's got his hand over the plug. "I was hoping that somebody'd *come*," he says.
+* Go back to the edge of the pool. Quietly. Look who's swimming there. [thrill+13] -> z_ninth
+    There's no splash. There's only a very fine line, drawn through the water as if with a ruler.

@@ -2,8 +2,8 @@
 
 Written by `tools/finish.sh` after every story. A new session can resume from here.
 
-- Finished stories: **137** (goal 1,000)
-- Words in finished stories: **2,500,814** (counted by `tools/validate.ts`, player-visible text only)
+- Finished stories: **138** (goal 1,000)
+- Words in finished stories: **2,520,739** (counted by `tools/validate.ts`, player-visible text only)
 - Shortest story: 12,098 words. Longest: 27,530 words.
 
 ## Where things stand (kept by hand in docs/NOTES.md)
@@ -49,7 +49,7 @@ Written by `tools/finish.sh` after every story. A new session can resume from he
 | 15 | Secret dare clubs | dares | 4 | 67,553 | 01 02 03 04 |
 | 16 | Truth or dare | dares | 4 | 65,031 | 01 02 03 04 |
 | 17 | A stranger's challenge at a bar | dares | 4 | 65,679 | 01 02 03 04 |
-| 18 | Dares between rivals | dares | 3 | 48,959 | 01 02 03 |
+| 18 | Dares between rivals | dares | 4 | 68,884 | 01 02 03 04 |
 | 19 | Lost bets | dares | 3 | 50,132 | 01 02 03 |
 | 20 | Casino forfeits | dares | 3 | 56,743 | 01 02 03 |
 | 21 | Dares against the clock | dares | 3 | 50,607 | 01 02 03 |

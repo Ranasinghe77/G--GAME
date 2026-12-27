@@ -1,0 +1,59 @@
+:: hook
+You're running a bath. You've got nothing on. You put one foot in.
+"And she's IN!" says somebody.
+There's nobody there. There's the rubber duck. It's looking at you.
+"A cautious entry," says the duck. "Toes first. We've seen that done with more *courage*."
+You look at it. You pull your foot out.
+"Oh dear, oh dear," says the duck. "That's a deduction."
+It's got quiet all round you. You notice it only now. The tiles, the taps, the sponge, they're all sort of leaning forward. There's a faint rustle, as of very small flags.
+? You're standing there on one leg, dripping, with nothing on but the bathroom light.
+* A cannonball. With a run-up from the hall. [thrill+4, exposure+7]
+    There's no water left in the bath. There's a bit on the ceiling. The duck's stuck to the mirror. "*TEN!*" it screams.
+* "What did you give me yesterday?" [reputation+7]
+    "Four point one," says the duck. "You'd been crying. I didn't like to *mention* it."
+* Turn the duck round, beak to the wall. [leverage+7]
+    "I can still hear you," it says to the tiles after a while.
+
+:: echo_ivana {if end=duet or end=second or end=marks or end=board}
+~ ivana
+< I found your bathrobe. I've still got it. It's got a pocket with a cheque in it
+* > Keep it [reputation+8]
+    < I've blown my nose on it. It says five million and a bit of snot
+* > Which side do you sleep on now? [thrill+7]
+    < On my back
+    < I know. I was surprised as well
+* > What's in the matchbox? [leverage+6]
+    < Matches
+    < It took me a week to think of that
+
+:: echo_carp {if end=carp or end=slips or end=river or end=ninth}
+~ carp
+< Good evening. It's the 31st minute, and nothing's happened so far. The commentator's eating soup
+* > What kind? [reputation+7]
+    < Tomato. From a tin. He's burnt his tongue. He isn't letting it show
+* > Which knee am I bending? [thrill+8]
+    < I can't see that from here
+    < Left
+* > Say something without the fish [leverage+6]
+    < I miss your cold feet
+    < I'm putting it back on now
+
+:: echo_pike {if end=marks or end=board or end=duet or end=slips}
+~ pike
+< This is Palo. I sat on something again. It was a hat. I've ALREADY SAID SO
+* > Whose was it? [leverage+6]
+    < The mayor's. I told him at once! He was wearing it!
+* > How does it feel? [reputation+8]
+    < Fantastic! I've been telling everybody everything since Tuesday. They've asked me to slow down
+* > Have you got any paper clips left? [thrill+6]
+    < I've put them in the river. There were 4,000. I'd been buying them
+
+:: echo_zita {if end=river or end=second or end=ninth or end=carp}
+~ zita
+< Treasure, we need a twelfth for the pyramid. You'd be at the bottom. It's the best place, you can hear everything
+* > I'm coming [thrill+8]
+    < Bring nothing. We've got nothing on either. It's THAT sort of a class now
+* > Is it heavy? [reputation+7]
+    < Eleven women over sixty and one with a dolphin. It's like being hugged by a house
+* > What do I get if we fall over? [leverage+6]
+    < Cake. You get cake if we DON'T, too. I don't see your point
