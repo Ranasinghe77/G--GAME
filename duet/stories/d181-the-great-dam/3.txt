@@ -1,0 +1,18 @@
+== 3 | The Gates | dam-spillway
+
+:: the_spillway_gallery
+{if on_turbine}
+You climb down off the turbine with your legs still humming, and the engineers walk you to the gallery door.
+{elif in_fish_falls}
+You come up out of the fish ladder dripping, with a scale stuck to your sleeve, silver, and the dam staff on the walkway laugh and pick it off you.
+{/if}
+The spillway gallery. At the top of the spillway. A walkway. Steel. Running along above the twelve gates. Huge. Steel. Curved. Holding back the river. And below them, the spillway. A long curved slope of concrete. Dry. Going down. Fifty metres. To the plunge pool.
+And it's nearly noon. And the valley is silent. Thirty thousand people. Waiting.
+And an old man. On the walkway. By the wheel of the first gate. Eighty-seven. Small. In overalls. With a hard hat older than you. Osvald.
+osvald: Sixty years. I poured the first concrete. I turn the first wheel. Every year.
+And a horn sounds. Long. Over the valley. Noon.
+And the gates begin to rise.
+? On the steel walkway above the twelve huge curved steel gates at the top of the dry spillway, the old engineer who poured the dam's first concrete stands by the wheel of the first gate, a long horn has just sounded noon over the silent valley, and the gates have begun to rise.
+* Stand at the rail above the gates as the river comes through. [at_rail] -> spillway_end
+* Climb down the spillway steps to the edge of the plunge pool before the water reaches it. [down_steps] -> plunge_end
+* Stay on the walkway with your hand on the gate rail beside Osvald as the water comes. [beside_osvald] -> spillway_end

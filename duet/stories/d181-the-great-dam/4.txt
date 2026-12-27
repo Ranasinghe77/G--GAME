@@ -1,0 +1,108 @@
+== 4 | The West Bank | dam-west-bank
+
+:: the_west_bank
+{if looked_both}
+You look through both round windows for a long time, the river on one side and the lake on the other, and then you push open the west door.
+{/if}
+The west bank. The reservoir side. And the reservoir. Huge. Blue. Calm. Full right to the brim. Stretching away. Up the valley. Between the mountains. And the top of the dam. A long concrete wall. Narrow. With a road on top. And a rail. And on the far side of the wall, the drop. To the valley. And the spillway. And the thirty thousand.
+And two ways across.
+By the jetty. And a little boat. Out across the water. To the old valve tower. Standing in the reservoir.
+Or along the very top of the dam wall. On the outside of the rail. On the parapet.
+And Runa, who has come round by the outside stair, on the jetty.
+? You've come out onto the west bank beside the huge calm blue reservoir full to the brim between the mountains, the long narrow top of the dam wall runs away with the drop to the valley on its far side, and there are two ways across: the little boat from the jetty out to the old valve tower standing in the water, or along the parapet on the outside of the rail on the very top of the dam wall.
+* Take the little boat out to the old valve tower. [boat_way] -> the_valve_tower
+* Walk the parapet along the top of the dam wall. [parapet_way] -> the_parapet
+* Swim out to the valve tower instead of taking the boat. [swam_tower] -> the_valve_tower
+
+:: the_valve_tower
+{if swam_tower}
+You dive off the end of the jetty and swim out to the old valve tower across the deep calm blue water, and Runa rows the little boat beside you all the way, laughing.
+{/if}
+The valve tower. Old. Stone. Round. Standing in the reservoir. Like a lighthouse. With a little iron balcony round the top. And a door. And inside, a stair. And at the top, the old valves. Wheels. Iron. Huge. That used to control the water. Before the new gates.
+And you climb up. In blue. To the balcony. And stand. In the middle of the reservoir. On the old tower. With the water all round. And the dam. And the valley beyond it. And thirty thousand people on the slopes. Who can see you. A blue figure on the tower in the lake.
+And the old valve wheels. Rusty. Still. Behind you.
+? You've climbed the old round stone valve tower standing in the reservoir to its little iron balcony at the top with its huge rusty iron valve wheels behind you, and you're standing in blue in the middle of the lake with the dam and the valley beyond and thirty thousand people on the slopes able to see you.
+* Stand on the rail of the balcony with your arms out over the reservoir. [arms_tower]
+    You stand on the rail of the balcony. With your arms out. Over the reservoir. In blue. And thirty thousand people see. And roar. And Runa, in the boat below, whistles.
+* Try to turn one of the old rusty valve wheels. [turned_valve]
+    You try to turn one of the old rusty valve wheels. And it won't. And then it does. A little. With a groan. And the tower shakes. And a bubble comes up out of the reservoir. And Runa laughs. And the slopes cheer.
+* Sit on the edge of the balcony and look up the long reservoir to the mountains. [looked_mountains]
+    You sit on the edge of the balcony. And look up the long reservoir. To the mountains. Blue. Calm. Going away forever. And for a moment you forget the thirty thousand.
+-> the_dam_top
+
+:: the_parapet
+The parapet. The very top of the dam wall. On the outside of the rail. Concrete. Wide. As wide as your foot. Twice. And on one side, the reservoir. Full. Calm. Right there. A step down. And on the other side, the drop. Down the face of the dam. A hundred metres. To the valley.
+And you walk it. In blue. Arms out. Slowly. And the valley goes silent. Thirty thousand people. Watching a blue figure walk the top of the dam. And the wind. Pulling.
+And halfway, a little steel ladder. Down. On the reservoir side. Into the water.
+? You're walking the parapet in blue on the outside of the rail along the very top of the dam wall, two feet wide, with the calm full reservoir a step down on one side and a hundred-metre drop down the dam face to the valley on the other, thirty thousand people have gone silent, and halfway along a little steel ladder goes down on the reservoir side into the water.
+* Walk the whole parapet to the end without stopping. [whole_parapet]
+    You walk the whole parapet. To the end. Without stopping. In blue. Arms out. And when you step down at the end, the valley breathes out. Thirty thousand people. All at once. And then cheers.
+* Stop in the middle of the parapet and turn to face the valley. [faced_valley]
+    You stop. In the middle of the parapet. And turn. To face the valley. In blue. With the drop at your toes. And thirty thousand people. And you raise one hand. And the valley screams.
+* Climb down the little ladder and swim the rest of the way along the inside of the wall. [swam_wall]
+    You climb down the little ladder. And swim the rest of the way. Along the inside of the wall. In blue. In the calm reservoir. With the great wall beside you. And the slopes cheer.
+-> the_dam_top
+
+:: the_dam_top
+{if arms_tower}
+Runa rows you back from the valve tower, still whistling, and lands you at the foot of the steps up to the middle of the dam.
+{elif turned_valve}
+The bubble from the old valve is still rising when Runa rows you back from the tower to the dam.
+{elif faced_valley}
+You walk the rest of the parapet with your hand still raised, and step down at the end into the middle of the dam to a roar from the valley.
+{/if}
+The middle of the dam. On the top. A wide platform. Over the gates. With a rail. And the reservoir behind you. And the valley in front. And the gates below. Rising. Slowly. Because it's noon. And the horn has sounded. And the river is coming through.
+And beside you, a little platform. Over the reservoir side. A diving board. Old. Concrete. Built for the dam workers. Sixty years ago. Over the deep calm water.
+And an old man. Coming along the top of the dam. Slowly. From the gate wheels. In overalls. Osvald. Looking for the river queen.
+? You're on the wide platform in the middle of the top of the dam with the reservoir behind you, the valley in front and the gates below rising at noon as the river starts to come through, an old concrete diving board built for the dam workers sixty years ago sticks out over the deep calm reservoir beside you, and the old engineer is coming slowly along the dam looking for you.
+* Run out along the old diving board and dive into the reservoir. [dove_reservoir] -> reservoir_end
+* Wait for Osvald and go back with him to the first gate wheel. [waited_osvald] -> gate_end
+* Stand on the end of the diving board and look at the reservoir for a long moment, then dive. [stood_board] -> reservoir_end
+
+:: spillway_end
+You stand on the gate walkway as the spillway roars open and thirty thousand people on the valley sides cheer the river queen.
+{if beside_osvald}
+Osvald puts your hand on the rail beside his, on the gate he poured sixty years ago, and keeps it there.
+{/if}
+And the gates rise. Slowly. Twelve of them. Huge. And the river comes through. Under them. White. And then it's not slow. It's a roar. The whole river. All at once. Pouring through twelve gates. Down the spillway. White. Thundering. Fifty metres. Into the plunge pool. And the spray comes up. Huge. White. A cloud. Over the walkway. Over you. In blue. Soaked. In a second. And the noise. Like nothing. Like the end of the world.
+And thirty thousand people on the valley sides scream. And cheer. And the sound is lost in the roar. And they wave. Flags. Arms. And you stand at the rail. In the spray. In blue. And raise your arms. And the sun comes through the spray. And there's a rainbow. Over the spillway. Over you.
+And the valley sees the river queen in the rainbow over the white river. And roars louder than the water.
+And Agnetha comes out of the control room. For the first time on an open day. Out of the door. Onto the walkway. Into the spray. And stands beside you. Soaked. Crying. Watching it with her own eyes.
+And every postcard sold in the valley the next year shows a tiny blue figure with her arms up under a rainbow, on a walkway above a white wall of water.
+!end the_spillway
+
+:: plunge_end
+You swim alone in the calm edge of the plunge pool below the dam after the gates have closed and the valley has gone home.
+You climb down the spillway steps. Beside the dry concrete. Fast. To the edge of the plunge pool. And the gates open above you. And the river comes. Down the spillway. White. Roaring. Right past you. Into the pool. And the spray. And the noise. And you stand on the steps at the edge. In blue. Soaked. Deafened. And nobody can see you in the spray.
+And it roars. All afternoon. And the valley watches. And cheers. And then, at four, the horn. And the gates close. Slowly. And the roar gets smaller. And smaller. And stops.
+And the spillway drips. And the plunge pool settles. Green. Calm. At the edges. And the valley goes home. Thirty thousand people. Slowly. Up the roads. Away.
+And you slip into the plunge pool. At the calm edge. And swim. In blue. Alone. Under the great wet wall of the dam. Dripping. Shining. In the low sun.
+And it's quiet now. After all that noise. Just the drip. And the birds coming back. And the water.
+And it's a little sad, that you missed it from above. And it's beautiful, down here, where nobody else is.
+And Runa swims up beside you, slowly, from the far side of the pool, and says nothing, and you float together under the dam until the sun goes off the water.
+!end the_plunge_pool
+
+:: reservoir_end
+You dive off the top of the dam wall into the reservoir and swim away across it while the open day goes on behind you.
+{if stood_board}
+You stand on the end of the old diving board for a long moment, looking at the deep calm blue water and the mountains it goes up between, and then you dive.
+{/if}
+And you go. Off the board. In blue. Into the reservoir. And it's cold. Deep. Clear. Blue. And you come up. And swim. Away from the dam. Out. Into the middle.
+And behind you, the dam. And the roar starting. The gates open. The river going down the spillway on the other side of the wall. And the cheering. Thirty thousand people. And none of them looking at the reservoir.
+And you swim. Up the lake. Between the mountains. And the roar gets fainter. And the dam gets smaller. A grey line. With a white cloud of spray rising behind it.
+And then it's just the lake. And the mountains. And the sky. And you.
+And you turn on your back. And float. In the cold blue water. And the reservoir holds you up. Millions of tonnes of it. Calm. Waiting. And you can feel it. Under you. The whole river. Resting.
+And you float there until the gates close and the roar stops and the valley goes quiet, and then you swim slowly to the little beach at the top of the lake, where nobody is, and sit in the sun.
+!end the_reservoir
+
+:: gate_end
+The old engineer puts your hands on the wheel of the first gate and gives you next year's opening.
+You wait for Osvald. And he comes. Slowly. Along the top of the dam. And takes your arm. And walks you back. Down the steps. To the gallery. To the first gate. And its wheel. Big. Iron. Painted red. Worn.
+osvald: I've turned this every year. Sixty years. I'm eighty-seven. My hands don't close properly any more.
+osvald: I waited to give it to someone who'd walk across the top of the dam to get to it. Not a committee. Not a screen.
+And he puts your hands on the wheel. And his over them. And says: Turn.
+And you turn. And the wheel is heavy. And then it moves. And the first gate rises. A little. And then more. And the water comes. Under it. White. And the valley cheers. Because the first gate always opens first, and when it does, the others follow.
+And they do. Eleven more. Rising. And the river roars down the spillway below you. And the spray comes up. And you're soaked. And the old man is laughing.
+osvald: Next year. Yours. Every year. Until your hands don't close either.
+And every open day after that, at noon, a woman in blue turns the red wheel of the first gate of the great dam, and an old man in overalls sits on a folding chair on the walkway beside her, under an umbrella, in the spray.
+!end the_first_gate
