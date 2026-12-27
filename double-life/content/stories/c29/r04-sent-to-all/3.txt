@@ -1,0 +1,193 @@
+== 3 | Midnight | Hall Olympus, the only one that's on a hill, two thousand wedding guests in wet socks | report calm, bujar worried, zef soft
+
+:: g1_floor
+!show report calm
+!sound crowd
+By ten to twelve the Road of the Weddings has gone under. There's one hall left that's dry. Hall Olympus, on its little hill, with plaster gods along the roof.
+They're all in there. All seven weddings. There are seven brides, seven cakes, three bands that have agreed on one song. Two thousand people are dancing with their shoes in their hands, Prendis with Shehus, bankers with sound men. They've got their telephones back. They're sticking out of every pocket.
+{if way=ship}
+{washim or pulledswans ? Nusha Prendi arrived by swan. She's sitting on a throne that's meant for Zeus, and she's got her magnifying glass round her neck. | Two of Nusha Prendi's uncles are still looking for the Captain. They've come in to warm up.}
+{/if}
+{if way=mirrors}
+{waitedcaptain or waitersunite ? The State Secretary's wife is holding your coat. She won't let anybody else have it. | The lady from the Society for the Protection of Marriage is telling everyone who'll listen that he'd been held up in the storm.}
+{/if}
+{if way=mast}
+{calledhimin or heldlever ? You came down in the glass cabin with a hundred and eighty shepherds and one goat. Your fingers are still tingling. | You came down in the glass cabin with a hundred and eighty shepherds and one goat. The brothers Uka have got four bars again.}
+{/if}
+You're standing on the cake table, because there's no room anywhere else. Alma's holding on to your ankle.
+!heart
+~ report
+< We've got to tell you something. The queue empties itself at midnight. It's in the manual, we've only just read that. M to Y, all in one second. You'll have paid for nothing. We're very, very sorry
+~ report
+< It's four minutes to. We've got no price left. We'd only like to ask you for one thing, {name}. Be the way you are when they've all gone home. Just once with people there. Then it won't be a shock for them
+There's a line in that message, right in the middle. You know which one he means. When they've all gone, I dance with nothing on, and it's the only time all week that I'm not lying.
+Three minutes to. Two thousand people. Three bands are playing one song.
+? You're on a table, in a borrowed coat, and somewhere in here there's already a thumb on every screen.
+* Do it. Coat off. Dance as if they'd all gone. Let it find you like that. [exposure+18, reputation+14, dancedopen]
+    You don't do it for them. That's the whole trick. You shut your eyes.
+    It isn't pretty. You've never seen it, after all. You use your elbows. You stamp, you turn, you go down on your knees between seven cakes and up again. You're naked in front of two thousand people and you're humming along, a bit too loud.
+    They've stopped. You can tell by the floor, it's not trembling any more. You feel the heat of all those faces on your bare skin like a stove with its door open, and you blush, and go on dancing. You've blushed on all the other Saturdays as well. There just wasn't anybody there to see it.
+    Twelve.
+    It isn't a pling. It's four hundred plings, it's a chord, it goes through that hall like a pane of glass falling out of its frame.
+    You open your eyes. Two thousand people have got their heads down. You're standing on the table, bare, arms still up in the air. Your hands are shaking. They're reading.
+* Get there first. Snatch the microphone. Tell them yourself, before midnight does. All of it. [reputation+18, thrill+15, toldfirst]
+    "ATTENTION!" There's a whistle from the speakers. "In three minutes you're all going to get a message. It's from me. I'd like to have said it before you read it."
+    You'd thought that your voice would do it by itself. It doesn't. You're standing there with your mouth open. You take off the coat, just to have something to do with your hands, and that's when you remember that there's nothing under it.
+    Two thousand people look up at a naked woman with a microphone. Now you've got no choice.
+    "I haven't got a husband," you say. "There's never been one. I bought the hat in Bari for nineteen euros." It's going from your throat down to your toes, burning, you can't stop it. "I write the postcards myself. I've cheated you all. You got married in my halls because you thought that I knew how it's done."
+    Nobody stirs. "I've got two plates," you say. "I wash them both."
+    Twelve. Four hundred telephones go off at once. Nobody reaches for his. They let them ring. They're all still looking at you, and it's much worse than if they'd been reading.
+* "Phones OUT! All of you! Hold them UP! When it rings, everybody reads it ALOUD! TOGETHER!" [leverage+18, thrill+16, readchorus]
+    They think that it's a surprise for the couples. They're holding up two thousand little lights. You've thrown off the coat, you're conducting with both your bare arms.
+    "TEN!" they roar. "NINE!"
+    You've never been so afraid. You're standing up there without a stitch on, you're wet with sweat, your knees are knocking together, and you're counting down your own execution with two thousand people. "THREE! TWO!"
+    The ring goes through the soles of your feet.
+    "'*Dear Alma,*'" read four hundred voices. It's a deep, slow, many-throated murmur, like in church. "'*I haven't got a husband.*'"
+    They go on for two lines, out of sheer momentum. Then the voices begin to drop out. One here, one there. In the end there are just the Prendis, since Nusha's reading for all of them, and she never stops in the middle. "'*I have lied to every bride,*'" she reads in her carrying voice, "'*and envied every single one.*'"
+    You're still conducting. You've forgotten your arms up there. You're bare and scarlet in the light of two thousand telephones.
+* Refuse. "No more prices. No more letters. Give me that." Press SEND yourself. Three minutes early. [thrill+18, leverage+17]
+    There's a button. It's been there the whole evening. Would you like to continue sending? You'd always looked at the "no".
+    "What are you doing?" shrieks Alma.
+    You drop the coat so as to have both hands free. You hold your phone up over your head, so that he can see it, wherever he's sitting, you're standing there bare as a statue with a thumb in the air. "It's MY message!" you shout at the ceiling. "I'm sending it!"
+    Two thousand people cheer. They'd cheer at anything by now.
+    You press.
+    It's as if you'd pushed someone off a roof, and it was you. For one breath there's nothing. Then it rains. Four hundred phones, right through the hall, in every pocket, every handbag, inside one of the cakes. You feel each of them on your naked skin like a drop.
+    ~ report
+    < You did it
+    ~ report
+    < I'd never have thought that you'd do that
+    You go red very slowly, from your thumb downwards. They're reading. You did that. Nobody made you.
+!heart off
+-> g2_last
+
+:: g2_last
+!show zef worried
+!sound steps
+It's so quiet that you can hear the rain on the plaster gods.
+{dancedopen ? Nobody's asked you to come down from the table. | {toldfirst ? The microphone's still on. One can hear you breathing in all four corners of the hall. | {readchorus ? Nusha Prendi's lowered the telephone. She's polishing her magnifying glass. | You've still got your thumb on the screen. It's gone white.}}}
+Your phone buzzes. *811 of 812 delivered*, it says. One left.
+At the very back the service door opens. Somebody comes in with a trolley for chairs. He's wet to the skin, his shirt's hanging off him, his hands are bandaged with sticking plaster. He's been coming in by that door for six years when everybody's left. He's a quarter of an hour early. He sees two thousand people. He sees you, up there, with nothing on. He'd like to go out again backwards, but the trolley's got a wheel that sticks.
+He's always hummed. He isn't humming.
+You know him. That's to say, you know his back. You've never asked for his surname. You've got him in your telephone at the very bottom, below Zana, veils, and Zamir, sparklers.
+*Zef, chairs.*
+!clue humming
+!heart
+"By day I'm up at the mast," says Zef. He's talking to the trolley. "I look after the cable. It was me who saw it come through. One only sees the beginning of each message. It said: *Dear Alma, I haven't got a husband*. I thought, *that can't be meant for everyone*. So I put my hand on it."
+"At M," you say.
+"I'm slow," says Zef. "I couldn't do it any faster."
+"And then you sent me a bill."
+He's gone dark red. He's still not looking up. "One can see a bit more if one scrolls," he says. "It says there that there's somebody who stacks the chairs. *And he always leaves one standing.* And then it's cut off. The rest only shows up when it's been delivered." He swallows. "I'm Z. I could've had it in four seconds. I'd have had to let everyone else have it first. And I was so... I thought that if I held it, I'd never have to know how it goes on."
+"I DANCED for that," you say. "In money. In front of everyone. I took everything off in half the city!"
+"It says that you're only honest without anything on," says Zef. "I'd only ever seen that from behind a mirror. I wanted them to see it, too. That's what I told myself. That's not true. *I* wanted to see it." He's put both his hands on the trolley. "It wasn't a price. There's no price for that. It was just a dirty trick. I've got no other word for it."
+!clue slow
+The counter's blinking. *Next recipient: ZEF, CHAIRS. Would you like to continue?*
+? You're bare, you're furious, you're blushing down to your heels, and two thousand people are holding their breath.
+* Climb down. Walk right through all of them, up to him. Slap him. And then hold the phone out to him. "Read." [thrill+17, exposure+16]
+    It's fifty metres. They make way for you. You're walking barefoot through seven weddings with nothing on, and with each step you're getting angrier and redder.
+    *Smack.* It echoes. The plaster gods have probably heard it.
+    "That's for the money dance," you say. You're shaking. "I liked it. That's what's so horrible. You had no right to it, and I LIKED it."
+    "Yes," says Zef. He's got five fingers on his cheek. He's looking you in the face, for the first time in six years. He's got grey eyes, you'd never known that, how could you.
+    You hold out the phone. He wipes his hands on his trousers. He reads very slowly, his lips are moving, and you're standing in front of him without anything at all and wait. It's worse than all of Tirana. He gets to the bottom. He scrolls up and begins again from the beginning.
+    "There's a mistake there," says Zef in a very small voice. "I don't leave it standing because I forget. I leave it because you'd be *alone* otherwise."
+* Stay up there. Read out the last lines yourself, to everyone. He's to hear it with witnesses. [reputation+18, exposure+15]
+    "'*I believe that he does it on purpose,*'" you read. It's coming out of the speakers from all sides. "'*I've never thanked him. I don't know what he's called, further on. I only know that he hums, and that it goes up at the end.*'"
+    You've got to pause. You're standing on a cake table, naked, and it's got so hot that the icing's slipping.
+    "'*Sometimes I think that if somebody came in, I'd stop dancing. And if HE came in, I'd...*'"
+    You lower the phone.
+    "You'd WHAT?" calls Nusha Prendi.
+    "It doesn't say," you say. You're turning it round so that they can see. "I pressed the wrong button there."
+    Two thousand people groan as if somebody'd turned off the final. Zef's holding on to his trolley with both hands. You're looking at him over all those heads, he's looking at you, he's got water dripping from his nose. You're as red as one can be. "I don't know, either," you say into the microphone.
+* Hold your thumb over the button. "What's it worth to you? Everyone's paid tonight. Now YOU. The shirt." [leverage+19, thrill+15]
+    Somebody whistles. It's Alma.
+    "That's fair," says Zef.
+    He undoes it. He's got a job of it with his bandaged fingers. He's standing between two thousand people in his undershirt, then without. He's got sawdust sticking to his shoulders, a burn on his forearm, fresh. He's looking for somewhere to put the shirt, and hangs it over a chair, very neatly. "And now?" he asks.
+    "What do you do on Sundays?"
+    "I count them," he says. "There are eight hundred." The boots. "What do you eat?" "Bread. In the car park." He's turning redder with each thing. He isn't good at it at all, he's hopping on one leg. By the end he's standing there with just a trolley in front of him.
+    You've got your thumb in the air. You'd meant to enjoy it. You're both bare, there are forty metres between you, and you see that he's got goose pimples, and it goes right through you, hot, like shame, but it's not your own. "That's *enough*," you say hoarsely. "I know what it's like."
+* Refuse to send it. Press DELETE. "You're not getting it. You can ASK me, like a normal person." [thrill+18, reputation+16]
+    *812: cancelled*, says the phone.
+    There's an outcry. "NO!" shout two thousand people who've got it already, and know what it says. "Don't DO that! It's so BEAUTIFUL at the end!"
+    "What does it SAY?" asks Zef. He's turning round, helplessly. "What does it say there?" They all press their lips together. They look at the ceiling. A whole hall knows what's in your heart, and there's one single person who doesn't.
+    You've climbed down. You're standing in front of him, arms folded over your bare chest, that's all you're going to give him. You're so hot with anger that the rain's drying on his shirt.
+    He's thinking. One can watch him do it. He clears his throat. "Good evening," says Zef. "I'm called Lleshi. Further on." It takes him three attempts. "Would you... on Friday. You've got a plate *over*, I heard."
+    "From WHOM?"
+    "From you," says Zef unhappily. You'd forgotten to answer. Someone in the third row was sobbing.
+!heart off
+-> g3_liked
+
+== 4 | 812 of 812 | half past midnight, the rain's stopping, somebody's hammering on the door | alma soft, bujar smile, nusha smile
+
+:: g3_liked
+!show alma soft
+!sound knock
+It's not over. You've forgotten somebody. You've forgotten half the alphabet.
+There's a hammering at the big door. It swings open, and there they are, from A to M, four hundred of them, soaked, wading up the hill in a long line with lanterns. They got it hours ago. They've had time to go home first. You put both your hands in front of you, bare and blushing, knees trembling, it doesn't help, there's too much of you and too many of them, and they're all looking at you. So this is it. They've come to fetch their deposits back.
+At the front's Agim, bakery. He's got something under his arm.
+!heart
+"I got it at one second past nine," says Agim. He's as white as his flour. "I read it to my wife. We sat there for an hour. Then she got this out of the cupboard." It's a wedding photo. There's a man in it with a cut-out head. "We're not married," says Agim. "We never got round to it. We've been saying it was in Italy. For twenty-six years."
+!clue quiet
+"I write to myself, too," says Albana, veils. "On Valentine's Day." "Mine's not on a business trip," says Altin. "He's in the garage. He's been living there since May." They're coming up one after another, they lay it down in front of the table, on the wet marble: cards, rings that don't fit, a hat, it's a fireman's hat. The Dervishis have brought a whole suitcase. The Archbishop's office has sent a sealed envelope.
+Bujar Toska's pushed to the front. He's holding his gold tooth in his hand, it's only clipped on. "I'd typed a message to ALL, too," he says. "To blackmail you with. And then I couldn't get past the first line. *I haven't either*, it says. That's as far as I *got*."
+"We nearly died of fright," says Agim. "It was as if somebody'd been in our kitchen. And then we thought: *she sent it to everybody. She's got the courage.*"
+You're standing there naked in front of the entire alphabet, scarlet down to your knees, and they're not laughing. They look ashamed. You could tell them that it was your thumb.
+And behind all of them, right at the back, there's a small woman under an umbrella, with a handbag. M. She isn't looking at your bare shoulders. She's looking at your face. She's got a dish with a cloth over it.
+Four hundred people from A to M, four hundred from N to Z, and two thousand who'd only wanted some cake.
+? You're standing in the middle, bare, scarlet, and not one of them's laughing.
+* "It was a mistake! I'm not brave at ALL!" Tell them that, too. And stay with them. [reputation+18, thrill+11] -> g4_table
+    "We know," says Agim. "It said *Dear Alma*."
+* "Then nobody's going home tonight until it's all on the TABLE!" Up again. Get the band. [thrill+17, leverage+14] -> g4_table
+    "Everything?" asks Altin and looks towards the *garage*.
+* Take Zef's trolley. "Show me the lever. I'd like to see what else is stuck in there." Up to the mast. [leverage+18, thrill+12] -> g4_mast
+    "There's quite a lot," says Zef. "I've never... it's not mine, you know."
+* Refuse all of them. Slip out by the service door. There's somebody holding an umbrella. [exposure+9, reputation+13] -> g4_car
+    She doesn't ask a thing. She's lifted the umbrella a bit *higher*.
+
+:: g4_table
+!show nusha smile
+They've pushed all the tables together. It's one in the morning, seven weddings and everybody whom you've ever telephoned are sitting at one table that goes three times round the hall. It's piling up in the middle: forged postcards, borrowed rings, six captains, two pilots and a surgeon. You've got a tablecloth round you, it keeps slipping off your bare shoulder, and everybody's watching what comes next. You blush each time. They blush along.
+!heart
+"So what do we do with HIM?" asks Nusha Prendi. She's got your hat in front of her on a plate. "He was a good man. He never raised his voice. One can't just throw him *out*." Three hundred Prendis nod. They've got black armbands on already, they'd had them with them from the sinking.
+On your other side sits a young man with an excited haircut, he's under K, he does something with telephones. "That's the best thing I've ever READ!" he's saying. "Unfiltered! The WHOLE country wants that! Imagine: you'd just wear a little device, here, behind your ear, and whatever you're thinking goes out to EVERYBODY. No thumb! No list! Never have to be ashamed of a secret again!" He's got the thing with him. It's small, skin-coloured, it's warm. "You've got nothing left to hide," he says. "What could happen?"
+The hat's lying on its plate. The device's lying next to your glass.
+? You've got four hundred people on either side, bare shoulders, a very light head, and such a wish that it'd never been *easier*.
+* The hat. "He's going to get a FUNERAL. With everything. All of Tirana's coming. And I'm the widow." [thrill+19, reputation+17] -> z_husband
+    "Open COFFIN?" asks Nusha Prendi, eyes shining.
+* Refuse ever to have a secret again. The device. Behind your ear. "Then I'll never have to pay for one again." [exposure+14, leverage+6] -> z_reply
+    *Click.* That's nice of him, you think. *That's nice of him*, says every telephone in the *hall*.
+* The hat, but give it to them. "Whoever needs a husband may borrow him. He's experienced." [leverage+16, reputation+12] -> z_husband
+    Three hands went up. Then ninety. "He'd never SURVIVE that," says Nusha Prendi. "Bury him, for heaven's sake."
+
+:: g4_mast
+!show zef calm
+It's got clear. The cabin's gliding up without a sound, the city's lying underneath like something that's been spilled. You're sitting opposite each other. He's put his wet shirt round you, it's clinging to your bare skin, it reaches to your thighs, one button's holding it. He's looking out of the window. You can see yourself in the glass, and him looking at you in the glass, and you both blush.
+!heart
+The hut smells of tea. There's the wall with its lamps. Each of them's a message that's got stuck. "They get caught," says Zef. "Wrong numbers. People who've died. Some of them are sent by somebody who then holds on to the phone and hopes that it doesn't go through. One can see that. They flicker differently." He's never read them. He's only ever kept them warm.
+There's a very large, red switch next to it. ALL, it says.
+You look at all those lamps. You think of Bujar Toska. You think of the minister. You could expose everybody, the way that you've been exposed. You could make this entire city tell the truth, or hold its tongue, with one finger. It'd be so *simple*. You've got five halls, but nobody's ever flickered for you.
+"That's why I never touch it," says Zef.
+He's sat down on the only chair. It's one of yours, gilded, number 212. He gets up again straight away and pushes it over to *you*.
+It's three in the morning. You're in a man's shirt with one button.
+? There's one chair, one plate, a wall full of secrets, and it's humming, the whole mountain's humming.
+* The wall. Put on the headset. "HELD. That's a business. Move over." [leverage+20, thrill+13] -> z_exchange
+    "But they'd have to ASK us," says Zef. "Of course," you say. "In *person*."
+* The chair. Push it back. "There's only one. So we'll have to take turns." [thrill+17, exposure+14] -> z_chairs
+    "Or else," says Zef and gets stuck. He's humming. You wait for the end.
+* Refuse to sit. Undo the button. "I'd like to dance. With somebody who can stand up by HIMSELF." [exposure+17, thrill+16] -> z_chairs
+    "I step on people," says Zef. "Then step on me," you say.
+
+:: g4_car
+!show nusha soft
+It's an old car, it smells of quinces. She's put a rug round your bare shoulders. The windscreen wipers are going, though it isn't raining any more. She drives very slowly, right through the water, past the Titanic, past Versailles with all its lights off.
+!heart
+"There's salt on the hat," she says after a while. "I used to put that on. When you were travelling. I've got a key." She's indicating, though there's no one coming. "I thought that if you didn't notice, then you'd believe in him a bit more. And if you noticed, you'd say something."
+!clue hat
+You can't say a thing. You go hot under your rug, like somebody with a fever, right up from your toes. You blush down to your bare knees, you're trembling. Six years. You'd sat at that piano together, and not once been ashamed. "And how's our Captain?" "He sends his love."
+She's stopped at the junction. To the left it goes to her place, there's a light on in the kitchen. To the right it goes to the north, up into the mountains, there's a blue sign, and behind it there isn't any network. Straight on lies the harbour, forty minutes away, you've never been there. That's odd, for a captain's wife.
+Your phone's lying in your lap. It's got 811 answers. It's vibrating without a break, it's crawling over your naked thigh like a beetle, and you've got gooseflesh wherever it's been. And then it stops, and there's one more. It's from a number that you'd invented yourself. You'd put it in under *The Captain*. C. He'd got the message as well, at eight minutes past nine. You can see the first word.
+? "Well?" says your mother. She's got both hands on the wheel. She hasn't asked about anything. "It's got to be *one* of them."
+* Left. Go home with her. "Have you still got something in that dish?" [reputation+19, leverage+5] -> z_plates
+    "For three," says your mother. She's blushing.
+* Right. Out of here. Throw the phone into the water. "Is it true that there's nothing up there?" [thrill+18, exposure+12] -> z_range
+    "There's cheese," says your mother. She's stopped at the bus station. She's given you her *cardigan*.
+* Refuse to throw it away. Read that one message. Then straight on. To the harbour. [thrill+17, leverage+14] -> z_sea
+    "At this hour?" says your mother. She's already in second gear.

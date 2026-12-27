@@ -1,0 +1,57 @@
+:: hook
+Your toaster's got a new message. It pops up on the slice, in brown letters.
+*Hello*, it says. *I wanted to tell you this for ages.*
+You put in the next one. You've got to wait. There's a smell of secrets.
+*It's about the crumbs*, it says on the second. *I've kept them all.*
+The third one takes a very long time. You're standing barefoot in the kitchen, in a shirt that's got only one button. The kettle's gone quiet. The fridge has opened its door a crack, to be able to read it.
+? *Clack.* It's black all over. He's been so nervous. There's only one word left that one can make *out*.
+* Scrape it off, very carefully. [reputation+6, leverage+3]
+    Butter, it says. He's hidden his plug.
+* "The others can hear you, you know." [leverage+8]
+    The fridge slams its door. One can still see its light through the crack.
+* Refuse to read any more. Eat it. [thrill+8]
+    It's quite a mouthful. It *tickles* all the way down.
+
+:: echo_zef {if end=chairs or end=exchange or end=husband or end=reply}
+~ zef
+< I've counted them twice. There are eight hundred and one
+* > Which one's new? [reputation+7]
+    < I don't know. They're all looking at me
+    < One's warm
+* > What are you humming? [thrill+7]
+    < You can't hear that in writing
+    < Up at the end
+* > Leave it standing [leverage+6]
+    < I'd never have done anything else
+
+:: echo_nusha {if end=husband or end=range or end=reply or end=exchange}
+~ nusha
+< PRENDI, ALL. Who's writing? Speak up. I'm reading this aloud, there are thirty of us here
+* > It's private [thrill+7]
+    < IT'S PRIVATE, she says
+    < They've all put down their spoons
+* > Good evening to all of you [reputation+7]
+    < They say good evening. The one at the end's asking if you're eating
+* > Put on your glasses [leverage+6]
+    < I can see you very well. You've got your feet on the table
+
+:: echo_alma {if end=plates or end=range or end=sea or end=chairs}
+~ alma
+< I've got you down as an expense again. "Friend, 1". What do I put as the reason?
+* > Representation [leverage+7]
+    < They're not going to believe that. They've SEEN you
+* > Necessary for life [reputation+7]
+    < I've got to go and eat something now
+* > Is this message really just for me? [thrill+7]
+    < Look at the top. What does it say there?
+    < Gotcha
+
+:: echo_bujar {if end=sea or end=plates or end=husband}
+~ bujar
+< My tooth's fallen into the soup. In front of a delegation
+* > Did you swallow it? [thrill+7]
+    < The minister did
+* > Smile all the same [reputation+7]
+    < I did. They signed. I ought to have lost it years ago
+* > I know a secret about you [leverage+7]
+    < Which one? I've run out. I'd be grateful for a new one
