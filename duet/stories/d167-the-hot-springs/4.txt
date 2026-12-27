@@ -1,0 +1,90 @@
+== 4 | The High Pools | hot-springs-high
+
+:: the_snow_pools
+Up. A path. Steep. Through deep snow. Up the mountain. Above the springs. And the cold gets worse. Minus twenty. And the wind. And you climb. In a white swimsuit. In boots. In the snow. And the lanterns below get small. And the stars come out. Above. Thousands. So many and so bright that the snow glows blue under them.
+And at the top, the snow pools. Small. Round. Scattered. In the snow. Like cups. Each one steaming. Each one with a lantern. And a few bathers in them. The brave ones.
+And the pools are so hot the snow melts round their edges. And so cold out of them your breath freezes.
+And from the snow pools, you can see everything. All three thousand people. In the pools below. Looking up. At a white figure on the white mountain under the stars.
+And beside the path, a little bridge of planks. Over a gully. Back down towards the terraces.
+? You've climbed the steep path through deep snow at minus twenty to the little round snow pools steaming like cups high above the springs under thousands of stars, three thousand bathers far below are looking up at you, and a bridge of planks over a gully leads back down towards the lantern terraces.
+* Stand on the snow at the top in your white swimsuit for everyone below to see. [stood_top] -> the_ice_cave
+    You turn to face the springs below, in the wind, in the snow, and lift one hand.
+* Get into the highest snow pool and wave down to the springs. [highest_pool] -> the_ice_cave
+    You climb into the highest pool, and the heat is so sudden after the cold that you laugh out loud.
+* Cross the plank bridge back down towards the lantern terraces. [bridge_back] -> the_great_pool
+    You step onto the planks, and they creak under your boots over the dark gully, and you go down towards the lanterns.
+
+:: the_ice_cave
+{if path_ice}
+The narrow path from the gorge climbs steeply up through the snow and comes out at the snow pools, where a few brave bathers wave at you in surprise, and you go on past them to the cave.
+{elif stood_top}
+You stand on the snow at the top for as long as you can, and three thousand people below cheer the white figure on the white mountain, and then you run for the cave.
+{elif highest_pool}
+You climb out of the highest snow pool steaming like a kettle, and the bathers below see the steam come off you, and cheer, and you go on to the cave.
+{/if}
+The ice cave. In the side of the mountain. A crack. In the rock. And inside, ice. Everywhere. Blue. Glowing. Lit by lanterns frozen into the walls. Icicles. Long. Hanging from the roof. And the floor. Ice. Smooth.
+And in the middle of the cave, a little pool. Hot. Steaming. In the ice. Impossible. A hot pool in a cave of ice. With the steam freezing as it rises. Into tiny crystals. Glittering. Falling back.
+And at the back of the cave, a door. Wooden. Old. In the rock. With light under it.
+? Inside the blue glowing ice cave lit by lanterns frozen into its walls, there's a little steaming hot pool in the middle of the ice where the steam freezes into glittering crystals as it rises, and an old wooden door in the rock at the back has light under it.
+* Sit in the hot pool in the ice with the frozen crystals falling round you. [sat_ice_pool]
+    You sit in the hot pool in the ice. With the frozen crystals falling round you. Glittering. In white. And the people who followed you up stand in the cave mouth. And stare.
+* Lie on the smooth ice floor beside the pool and look up at the icicles. [lay_ice]
+    You lie on the smooth ice floor beside the pool. In white. And look up at the icicles. Blue. Glowing. And the cold goes right through you. And you laugh. And roll into the hot pool.
+* Go straight to the wooden door at the back and knock. [knocked_door]
+    You go straight to the wooden door at the back. And knock. Three times. And the knocking echoes round the ice. And the door opens.
+-> the_spring_house
+
+:: the_spring_house
+The spring house. Inside the mountain. A room. Stone. Old. With a stove. And a chair. And pipes. And in the floor, a hole. Round. With water coming up. Bubbling. Steaming. The spring. Where it all starts.
+And an old man. Eighty-one. Small. In a wool jumper. With a white beard. And hands red from the hot water. Magnus.
+magnus: Fifty-five years. I keep the spring. I turn the valves. I send the water down to the pools.
+magnus: Nobody comes up here. Not in the snow. Not in a swimsuit.
+magnus: There's a pool behind that curtain. The first one. Where the water comes out. Nobody's bathed in it but me.
+And he points. At a curtain. Old. Wool. At the back of the room. And steam coming round the edges.
+? Inside the old stone spring house in the mountain where the hot spring bubbles up through a hole in the floor, the white-bearded old keeper says nobody ever comes up here in a swimsuit, and points to a wool curtain with steam coming round it where the first pool is that only he has bathed in.
+* Ask Magnus if you may bathe in the first pool. [asked_pool] -> house_end
+    You ask him, politely, the way you'd ask to sit in someone's favourite chair.
+* Sit by his stove and ask him how to open the springs the old way. [asked_old_way] -> house_end
+    You sit down on the floor by his stove, and hold your hands out to it, and ask.
+* Pull back the curtain and step into the first pool. [into_first] -> house_end
+    You walk to the curtain and take hold of the old wool, and he doesn't stop you.
+
+:: pool_end
+You light the last lantern in the great pool while three thousand bathers in the steam cheer the spring queen.
+{if pulled_ingrid}
+You pull Ingrid into the water, parka and all, and she screams, and then laughs, and takes it off and throws it on the snow, and swims out beside you. Five years. And she's finally in.
+{/if}
+You swim out. Through the dark hot water. With the lit taper held up above your head. In white. And three thousand people watch the little flame cross the pool. Through the steam. Through the snow. And go quiet.
+And you reach the island. And climb up onto it. In the snow. Steaming. And reach up. And touch the taper to the last lantern.
+And it catches. And glows. Gold. And it's the biggest lantern of all. And it lights up the whole pool. The steam. The snow. Three thousand faces. And you, on the island, in white, under it.
+And three thousand people cheer. A sound that comes up off the water and rolls round the mountain and comes back. And they splash. And throw snow. And sing.
+And you stand on the island under the last lantern with the snow falling on you and the steam rising round you. And then dive back into the hot water. And swim back to them.
+And every lantern night after that, the spring queen swims out with the taper, and the mountain goes quiet while the little flame crosses the water.
+!end the_great_pool
+
+:: falls_end
+You stand alone under the hot waterfall in the dark gorge while the snow falls round you.
+{if behind_falls}
+You climb onto the ledge behind the waterfall, and the water falls in front of you like a curtain, white and roaring, and the lanterns turn it gold, and the bathers can only see your shape behind it.
+{elif floated_pool}
+You float on your back in the dark pool, looking up, and the waterfall roars beside you and the snow falls straight down onto your face out of the black, and melts.
+{/if}
+And the few bathers who came down this far climb out. One by one. Into their robes. And go back up the steps. Towards the music. And the lanterns. And the crowd. Until there's nobody.
+And you wade through the pool. And stand under the waterfall. Hot. Heavy. On your head. On your shoulders. Roaring. And the steam all round. And the black ice on the walls. And the snow falling into the gorge from the dark above. Falling. And melting before it reaches you.
+And it's the loudest place in the world. And the loneliest. And the warmest.
+And far above, up the steps, you can hear three thousand people cheering something. The great pool. The last lantern. And it sounds like it's happening in another country.
+And you close your eyes. Under the water. In the gorge. In the snow. And stay there until the lanterns on the rocks burn down, one by one, and there's only the dark, and the roar, and the heat.
+!end the_waterfall
+
+:: house_end
+The old keeper gives you the key to the spring house and the hidden pool.
+{if asked_old_way}
+He tells you, by the stove, how the springs were opened when he was a young keeper of thirty: the keeper walked up through the snow, opened the valve with their own hands, and bathed in the first water before anyone else.
+{/if}
+Magnus looks at you for a long time. Then stands up. And takes a key off a nail by the stove. Iron. Big. Old. And puts it in your hand. And it's warm.
+magnus: Eighty-one. My knees can't do the snow any more. Next winter I go down to the village. And somebody has to come up here. Turn the valves. Send the water down.
+magnus: Somebody who'd walk up in the snow in a swimsuit. Most wouldn't.
+And he pulls back the curtain. And there's the first pool. Small. Stone. Very old. Steaming. With the spring coming up into it from under the mountain. And a little window in the rock. Looking down. At all the springs. All the lanterns. All three thousand people.
+And you step in. And it's the hottest water you've ever been in. And the oldest. And you look down through the little window at the whole lantern night, and nobody down there knows you're watching.
+And the next winter, on the coldest night of the year, a woman in white walks up through the snow alone to the spring house, and turns the old iron valve, and three thousand people below cheer as the water comes.
+!end the_spring_house

@@ -1,0 +1,58 @@
+== 3 | The Front of the Train | sleeper-train-front
+
+:: the_sleeping_cars
+{if lamp_aisle}
+You turn the main lights off in the dining car and walk its length by the pink lamps alone, and the diners watch you go in the half dark, and at the far door you hear them applaud.
+{elif walked_bar}
+You climb down off the end of the bar by the piano, and the pianist plays you out of the car with a little flourish.
+{elif on_piano}
+The pianist finishes the slow tune with you still sitting on the piano, and the bar car applauds both of you as you slide down and go on.
+{/if}
+The sleeping cars. Eight of them. One after another. Corridors. Narrow. Red. With doors. Every one open. And faces. Hundreds. In every doorway. In pyjamas. In robes. Holding candles. Little ones. Lit. So the corridors glow.
+And you walk. In black silk. Barefoot. Down the first corridor. And the faces turn. One after another. As you pass. And the candles flicker in the draught you make.
+And then the next car. And the next. Eight corridors. Two hundred doors. And the train rocking. And the mountains in every window. And at the end of the last car, a door. Iron. Heavy. With a sign. No Passengers Beyond This Point. And through its little window, the luggage van. And beyond it, the engine.
+? You're walking barefoot in black silk down eight narrow candlelit sleeping-car corridors past two hundred open doorways with faces turning as you pass, and at the end of the last car an iron door marked No Passengers Beyond This Point leads to the luggage van and the engine.
+* Walk all eight corridors without reaching for a single robe. [no_robes]
+    You walk all eight corridors. Without reaching for a single robe. In black silk. Barefoot. Two hundred doors. And by the last car, they're cheering you through.
+* Stop in the middle of every car and turn once for the doorways. [turned_cars]
+    You stop in the middle of every car. And turn once. For the doorways. In black silk. Eight times. And eight cars cheer. One after another.
+* Blow out every candle you pass so you walk the last car in the dark. [blew_candles]
+    You blow out every candle you pass. Gently. One by one. So you walk the last car in the dark. Just moonlight. In black silk. And the doorways whisper.
+-> the_luggage_van
+
+:: the_luggage_van
+{if no_robes}
+Two hundred doorways cheered you through the last car without one robe touched, and the cheering is still going behind you when you reach the iron door.
+{elif turned_cars}
+The eighth car's cheer is the loudest, and when you reach the iron door Paloma is laughing and clapping with them.
+{elif blew_candles}
+The last car is dark and whispering behind you, and the iron door at the end is lit only by the moon through its little window.
+{/if}
+The iron door is heavy, and Paloma unlocks it with a key from her ring, and you step through. Into the luggage van. Dark. Cold. Trunks. Cases. Crates. Stacked high. Rattling. And the sound of the train louder here. Much louder. And through the far end, the tender. Coal. Black. And a walkway along its side. Narrow. Open. To the night. With a rail. And beyond it, the engine. Steam. Fire. Light.
+And the wind comes through the gaps. Cold. Mountain cold. On black silk.
+And Paloma says, very quietly: This is where everyone turns back.
+? The night conductor has unlocked the heavy iron door and you're in the dark cold rattling luggage van among stacked trunks with a narrow open walkway along the coal tender to the fire-lit engine beyond, cold mountain wind is coming through the gaps onto your silk, and she says this is where everyone turns back.
+* Walk out along the open walkway beside the coal tender in the night wind. [tender_walk]
+    You walk out. Along the open walkway. Beside the coal tender. In the night wind. In black silk. Holding the rail. With the mountains rushing past. And the stars. And you don't turn back.
+* Climb onto the trunks and look out of the high window at the moon first. [trunk_window]
+    You climb onto the trunks. And look out of the high window. At the moon. Full. Silver. Over the mountains. In black silk. And Paloma waits below.
+* Ask Paloma to walk the tender with you. [paloma_tender]
+    You ask Paloma to walk the tender with you. And she looks at you. And takes off her cap. And says: Twenty-five years. Let's go.
+-> the_engine
+
+:: the_engine
+{if tender_walk}
+You come off the end of the open walkway with your silk cold and full of wind and coal dust in your hair, and step down onto the footplate.
+{elif trunk_window}
+You climb down off the trunks with the moon still in your eyes and walk the tender quickly, holding the rail, and step down into the heat.
+{elif paloma_tender}
+Paloma walks the tender behind you with her cap in her hand, laughing into the wind, and steps down onto the footplate after you.
+{/if}
+The engine. Black. Huge. Hot. Roaring. With the firebox open. Orange. Blazing. And a fireman with a shovel. Feeding it. And at the front, the controls. Brass. Levers. Gauges. Wheels. And a man. Old. Seventy-seven. In blue overalls. With a cap. And a white moustache. And his hand on the regulator. Cornelius.
+And he looks round. At a woman in black silk standing on the footplate of his engine. Barefoot. In the firelight. At midnight.
+cornelius: Fifty years. Nobody's ever come through the tender at night.
+And the fire roars. And the engine thunders. And through the front window, the line. Silver. In the moonlight. Running away into the mountains. Towards a long stone bridge. Far ahead. And dawn not far behind the peaks.
+? You're standing barefoot in black silk on the footplate of the roaring engine in the light of the blazing firebox, the old white-moustached driver has turned from the controls to look at you, and through the front window the silver line runs away towards a long stone viaduct far ahead.
+* Ask Cornelius to stop the train on the viaduct at dawn. [stop_viaduct] -> viaduct_end
+* Ask him to let you off at the next little station. [off_station] -> station_end
+* Ask him to show you how to drive the engine. [asked_drive] -> cap_end

@@ -1,0 +1,106 @@
+== 4 | Back | sleeper-train-back
+
+:: the_lounge_car
+{if stood_doorway}
+The faces in the doorways that went quiet when you stood in yours are still quiet as you turn your back on the engine and walk the other way.
+{elif lamp_off}
+You walk out of the dark of your compartment towards the back of the train, and the passengers nearest you step back into their doorways to let the night go by.
+{/if}
+The lounge car. At the back of the train. Wide. Armchairs. Deep. Leather. Lamps. Bookshelves. Palms. And big windows on both sides. And people. In the armchairs. In robes. With brandy. Reading. Talking. Dozing.
+And you come in. In black silk. Barefoot. And the lounge car stops. And looks.
+And in the middle of the car, a little round table. Empty. With a lamp on it. And around it, every armchair turned towards it.
+As if they've been waiting for someone to stand there.
+? You've come back into the wide leather-armchaired lounge car where passengers in robes with brandy have stopped and looked up at you in black silk, and in the middle of the car every armchair is turned towards a little round empty table with a lamp on it.
+* Stand by the little table in the lamplight while the whole car looks at you. [by_table]
+    You stand by the little table. In the lamplight. In black silk. While the whole car looks at you. And nobody says anything. For a long time. And then an old man in a velvet robe raises his glass.
+* Walk slowly round the car past every armchair. [round_chairs]
+    You walk slowly round the car. Past every armchair. In black silk. Barefoot. And each person you pass looks up. And smiles. Or blushes. Or raises their glass.
+* Curl up in the one empty armchair and stay a moment, as if you belong there. [curled_chair]
+    You curl up in the one empty armchair. And stay a moment. As if you belong there. In black silk. And the people in the other chairs go back to their books. But they don't read.
+-> the_parlour_car
+
+:: the_parlour_car
+{if by_table}
+The old man in the velvet robe tells you, as you pass, that he has ridden this train every season for forty years and this is the first time he has seen the walk done properly.
+{elif round_chairs}
+By the time you've been round every armchair in the lounge car, half of them are empty, because the people in them have got up to follow you.
+{/if}
+The parlour car. Smaller. Darker. Older. With a gramophone. And a sofa. Velvet. Green. And a mirror. Tall. Gold. At the end of the car. And only a few people. Sitting quietly. In the dark. Listening to the gramophone. Something old. Crackling. A waltz.
+And the mirror shows you. In black silk. Walking towards yourself. Down the car.
+And the gramophone plays. And the train rocks. And the waltz turns.
+? You've come into the small dark old parlour car where a few people sit quietly listening to a crackling waltz on a gramophone, and the tall gold mirror at the end shows you in black silk walking towards yourself.
+* Dance the waltz alone in front of the mirror while the train rocks. [waltzed_mirror]
+    You dance the waltz. Alone. In front of the mirror. While the train rocks. In black silk. Barefoot. Turning. And the few people in the dark watch you. And the mirror watches too.
+* Ask one of the people on the sofa to dance with you. [asked_dance]
+    You ask one of the people on the sofa to dance with you. A woman. Seventy. In a silk dressing gown. And she stands up. Slowly. And takes your hand. And you dance. And she laughs.
+* Stand still in front of the mirror until the record ends. [still_mirror]
+    You stand still. In front of the mirror. Until the record ends. In black silk. And the needle crackles. And stops. And nobody moves.
+-> the_long_corridor
+
+:: the_long_corridor
+{if waltzed_mirror}
+The few people in the dark of the parlour car applaud softly when the waltz ends, and you curtsey to them, and to the mirror.
+{elif asked_dance}
+The woman in the silk dressing gown kisses your cheek when the waltz ends and says it's been fifty years since anyone asked her to dance on a train.
+{/if}
+The last sleeping car. Long. The one at the very back. With its corridor of open doors. And faces. Fewer here. Quieter. Older passengers. Who chose the back of the train. For the quiet. And the view.
+And they're all in their doorways. Every one. Waiting. With candles. And blankets. And some of them have been asleep and woken up just for this.
+And you walk it. Slowly. In black silk. And they don't cheer. They just watch. And nod. And smile. As if you're doing something they once did. Long ago.
+And at the end of the corridor, a door. Glass. And beyond it, the observation platform. Open. To the night.
+? You're walking slowly down the corridor of the last, quietest sleeping car past older passengers who have woken up and stand in every doorway with candles and blankets, nodding and smiling as if you're doing something they once did, and a glass door at the end leads to the open observation platform.
+* Stop at every doorway and say good night to each person. [said_goodnight]
+    You stop at every doorway. And say good night. To each person. In black silk. And each one says good night back. And one of them squeezes your hand.
+* Walk the corridor without stopping, straight to the glass door. [straight_door]
+    You walk the corridor without stopping. Straight to the glass door. In black silk. And the candles flicker as you go by. And then you're there.
+* Take a candle from the last doorway and carry it out with you. [took_candle]
+    You take a candle from the last doorway. Offered. By a woman with white hair. And carry it out with you. In black silk. Through the glass door.
+-> the_observation_platform
+
+:: the_observation_platform
+{if said_goodnight}
+The last of the good nights follows you through the glass door, and someone in the corridor starts a soft song, and the whole car hums it.
+{elif took_candle}
+You carry the candle out onto the platform, and the wind takes the flame and almost puts it out, and you cup it in your hand.
+{/if}
+The observation platform. At the very back of the train. Open. A little iron balcony. With a rail. And the night. All of it. Rushing away behind you. The track. Silver. Going back. Into the mountains. And the stars. Thousands. And the cold. Sharp. On black silk.
+And the whole train behind you, through the glass, is watching. Every face that followed you back. Pressed to the glass.
+And the train is slowing. For a little station. Far ahead. A light. And then the viaduct. And dawn coming up behind the peaks.
+And Paloma comes out onto the platform. With her keys.
+paloma: Last stop before the viaduct. The driver can stop on the bridge for dawn, if someone asks. Or you can get off. Or. He's walking back through the train on his break. He does it every last crossing. He'll be here in a minute.
+? You're on the little open iron observation platform at the very back of the train in black silk under thousands of stars with the silver track rushing away and every face that followed you pressed to the glass, the train is slowing for a little station before the viaduct, and the conductor says the old driver is walking back through the train on his break.
+* Ask Paloma to have the driver stop on the viaduct at dawn. [stop_viaduct_back] -> viaduct_end
+* Step off the platform at the little station when the train stops. [off_station_back] -> station_end
+* Wait for the old driver to come back to the platform. [waited_driver] -> cap_end
+
+:: viaduct_end
+The train stops on the great viaduct at dawn and you walk its outside in black silk while every window watches.
+The train slows. And slows. And stops. In the middle of the viaduct. A great stone bridge. Arches. Forty of them. Over a valley. Deep. Full of mist. And the sun coming up. Over the peaks. Gold. Into the mist. And the whole valley glowing.
+And every window of the train fills with faces. Three hundred of them. Pressed to the glass.
+And there's a walkway. Along the outside of the bridge. Beside the train. Narrow. With a rail. Over the drop. And you step down onto it. In black silk. Barefoot. On cold stone. And walk. The whole length of the train. Outside. In the dawn. With the mist below and the sun coming up.
+And three hundred people watch you from the windows. Carriage by carriage. As you pass. And the sun hits you. And the silk turns gold.
+And when you reach the end, they open the windows. All of them. And cheer. Out over the valley. And the cheer echoes off the mountains. Back. And back.
+And you climb back aboard. And the train moves on. Over the last arches. Into the morning.
+!end the_viaduct
+
+:: station_end
+You step off at a tiny mountain station before dawn and the train goes on without you.
+The train slows. And stops. At a little station. Tiny. One platform. Wooden. With a lamp. And a bench. And a sign with a name nobody has heard of. And mountains all round. Black. Silver. Silent.
+And you step off. In black silk. Barefoot. Onto the cold wooden platform. And the train waits. For a moment. And every window looks at you. Three hundred faces. In the lamplight.
+And then a whistle. And the train moves. Slowly. Past you. Carriage by carriage. And the faces go by. Waving. And then the last carriage. And the observation platform. And Odette on it. Waving hardest. With a robe over her arm, which she throws to you, and you catch it.
+And the train goes. Round the bend. Towards the viaduct. And the sound fades. Clack clack. Clack. And then nothing.
+And you sit on the bench. Alone. On a tiny station. In the mountains. In black silk. With a robe over your knees. And the sky behind the peaks going from black to grey to pink.
+And the first birds start. And there's nobody for miles.
+!end the_night_station
+
+:: cap_end
+The old driver puts his cap on your head and lets you take the train over the mountains.
+{if went_back}
+Cornelius comes out onto the observation platform in his blue overalls, wiping his hands, on his break, and stops when he sees you. And laughs. And says nobody's ever been waiting for him back here.
+{/if}
+cornelius: Fifty years. I'm seventy-seven. This is my last crossing. And I've never let anybody take the regulator but the fireman.
+And he takes off his cap. Blue. Old. With a badge. And puts it on your head.
+And then you're in the cab. On the footplate. In black silk. With the fire roaring. And your hand on the brass regulator. And his hand over yours. And he says: Gently. And you push. And the engine answers. A great breath. And the whole train moves. Three hundred people. Sixteen carriages. Behind you. Because you moved it.
+And you drive. Over the viaduct. In the dawn. With the mist below. And the sun coming up. And the whistle. You pull it. And it screams across the valley.
+And when you reach the station at the bottom of the mountains, three hundred people get off. And walk up the platform. To the engine. And look up at the cab. And see a woman in black silk with a driver's cap on her head. And applaud.
+And next season, the old sleeper train has a new name painted on the engine's side, and a new driver learning the line, with an old man in a blue cap riding beside her on every crossing.
+!end the_drivers_cap

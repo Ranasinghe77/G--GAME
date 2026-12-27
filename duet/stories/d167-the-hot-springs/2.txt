@@ -1,0 +1,51 @@
+== 2 | The Lantern Terraces | hot-springs-terraces
+
+:: the_first_terrace
+The door opens. And the cold hits you. Like a wall. Minus fifteen. On a white swimsuit. And the snow lands on you. And you walk out. In your boots. Across the snow. To the first terrace. A pool. Stone. Long. Steaming. Full of people. Up to their shoulders. With lanterns hanging over them. And the snow falling into the steam.
+And they see the spring queen. Walking out. Through the snow. In white. And they cheer. And splash. And the steam glows gold in the lanterns.
+And the cold is so sharp you can't breathe. And the water is right there. Hot. Steaming. A step away, and every face in it turned towards you.
+And at the side of the terrace, a little wooden bridge. Over a stream. To the gorge. Lit by one lantern.
+? You've walked out through minus fifteen and falling snow in your white swimsuit onto the first stone lantern terrace where people up to their shoulders in steaming water are cheering you, the cold has taken your breath, and a little wooden bridge at the side crosses a stream towards the gorge.
+* Stand on the edge of the terrace in the snow with your arms out before you get in. [arms_snow] -> the_middle_terrace
+* Step straight into the hot water and walk through the bathers to the next terrace. [walked_through] -> the_middle_terrace
+* Cross the little wooden bridge over the stream to the gorge. [bridge_gorge] -> the_waterfall_bath
+
+:: the_middle_terrace
+{if arms_snow}
+You stand on the edge of the terrace in the snow with your arms out for as long as you can bear it, and the terrace counts the seconds out loud, and at forty you step into the water and they roar.
+{elif walked_through}
+You step straight into the hot water, and it's like being wrapped in a blanket, and you wade through the bathers with the snow landing on your shoulders and melting.
+{/if}
+The middle terrace. Lower. Wider. A pool shaped like a crescent moon. With a stone path down the middle of it. Just under the water. And lanterns on poles along the path. And people on both sides. In the water. Hundreds.
+And Solveig is there. On the path. Forty-four. Strong. In a black wetsuit and a woolly hat. With a towel round her neck.
+solveig: Spring queen. Down the path. To the great pool. Everyone lines up. In the water. And you walk the path between them. Up to your knees. In the snow.
+solveig: Or. The quick way. Out. Across the snow. Along the top. In nothing but that. They'll all see.
+And the snow falls harder.
+? You're on the crescent-shaped middle terrace where a stone path runs just under the hot water between hundreds of bathers, and the head attendant says you can wade the path to the great pool between them or take the quick way out along the top through the snow where they'll all see.
+* Wade down the stone path between the bathers, up to your knees in the water. [waded_path]
+    You wade down the stone path. Between the bathers. Up to your knees in the hot water. And the rest of you in the snow. In white. And they reach out. And touch your hands as you pass. Hundreds of them.
+* Climb out and walk along the top of the terrace through the snow in front of everyone. [walked_top]
+    You climb out. And walk along the top of the terrace. Through the snow. In front of everyone. In a wet white swimsuit. In minus fifteen. And the steam comes off you like smoke. And the terrace screams.
+* Ask Solveig to walk the path with you, and go down together. [with_solveig]
+    You ask Solveig to walk the path with you. And she laughs. And takes off her hat. And wades in. And you go down together. Arm in arm. Through the steam.
+-> the_great_pool
+
+:: the_great_pool
+{if walked_top}
+You come down off the top of the terrace still steaming, with frost forming on your sleeves, and step into the great pool, and the heat makes you gasp.
+{elif with_solveig}
+Solveig wades into the great pool beside you and shouts across the water that the spring queen has arrived, and three thousand people cheer.
+{elif bridge_back}
+You come back across the little bridge from the ice cave path and down the last steps to the great pool, with snow on your boots and your sleeves stiff with frost.
+{/if}
+The great pool. The biggest. At the bottom of the terraces. Round. Stone. Huge. Steaming. With an island in the middle. And on the island, a lantern. Tall. On a pole. Unlit. The last one.
+And three thousand people in the water. All round the edges. Up to their necks. With the snow falling on their heads. And the steam glowing gold. And they're waiting. For the spring queen to swim out. To the island. And light it.
+And Ingrid, at the edge, in her parka, holds out a long taper. Lit.
+And the water between you and the island is deep. And dark. And hot.
+? You're in the steaming great pool at the bottom of the terraces with three thousand people round its edges up to their necks in the falling snow, the tall last lantern on the island in the middle is unlit, and your friend is holding out a long lit taper.
+* Take the taper and swim out to the island holding it above the water. [swam_taper] -> pool_end
+    You take the taper from Ingrid. Its flame shakes in the cold. And you push off from the edge with one arm, holding it up.
+* Pull Ingrid into the water with you and swim out together. [pulled_ingrid] -> pool_end
+    You take her wrist instead of the taper. She sees what you're going to do a second too late.
+* Wade out to the island with the taper and stand on it in the snow to light it. [stood_island] -> pool_end
+    You take the taper and wade, chest deep, then shoulder deep, the flame held high, until your boots find the stone of the island.

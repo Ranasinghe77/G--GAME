@@ -1,0 +1,36 @@
+== 1 | The Gate | old-town-gate
+
+:: the_city_gate
+The city gate is old, stone, a great arch in the walls at the top of the town, with a portcullis rusted open and swallows' nests in its roof. And through the arch, the town. Going down. The hill. Roofs. Red. Brown. Tiled. Thousands. Crowded together. Towers. Domes. A bell tower. Tall. In the middle. And at the bottom, far off, the river. Silver. And the old stone bridge.
+And in every street, people. Twenty thousand. Midsummer night. With lanterns. Wine. Music. Dancing.
+And you're in a bodysuit. Scarlet. Bright. Long sleeves. High neck. Close. And red running shoes, soft, with grippy soles. And a scarlet sash round your waist.
+And Benedetta, twenty-nine, in a white summer dress with a whistle round her neck, ties the sash.
+benedetta: The scarlet runner. Gate to river. The whole town watches. Two roads. The high road. Over the roofs. To the bell tower. The great bell. Or the low road. Through the streets. To the river.
+benedetta: From the roofs you can always come down. Any roof. Marshals with ladders. But from the streets you never go back up. That's the rule.
+benedetta: Four years I've run this. Nobody's taken the roofs. Not in forty years.
+And over the gate, the first rocket of midsummer goes up. And bursts. Gold. Over the roofs. And twenty thousand faces look up.
+? You're under the old stone city gate at the top of the town in a scarlet bodysuit and sash with grippy red running shoes, the whole town of tiled roofs runs down the hill below you to the river, twenty thousand people fill the streets, and the first midsummer rocket has just burst gold overhead.
+* Stand under the arch with your arms up so the whole town sees the runner. [arms_gate]
+    You stand under the arch. With your arms up. In scarlet. And the whole town sees the runner. From every street. And a roar comes up the hill. Like a wave.
+* Blow Benedetta's whistle yourself to start the run. [blew_whistle]
+    You take Benedetta's whistle. And blow it. Long. Loud. And the whistle echoes down the hill. And twenty thousand people know. The run has started.
+* Run straight out through the arch without waiting. [ran_out]
+    You run straight out. Through the arch. Without waiting. In scarlet. And Benedetta laughs. And runs after you. And the town hasn't even noticed yet.
+-> the_first_corner
+
+:: the_first_corner
+{if arms_gate}
+The roar from the town is still coming up the hill when you lower your arms and run in under the arch.
+{elif blew_whistle}
+You hand the whistle back to Benedetta, and she's laughing so hard she can barely run, and you go in under the arch together.
+{elif ran_out}
+Benedetta catches you up at the first corner, out of breath, and says that nobody has ever started the run before the whistle.
+{/if}
+The first corner. Just inside the gate. A little square. Cobbled. With a lamp post. And a bakery. Old. With a sloping roof. Low. Right down to a wall. A wall you could climb. Onto the roof. And from the roof, the next. And the next. All the way across the town.
+And the other way, a street. Narrow. Steep. Going down. Packed. With people. Lanterns. Music. And a marshal in yellow at the top of it. Holding a blanket.
+And people in the square. Hundreds. Waiting. To see which way the runner goes.
+And Benedetta, beside you, breathless, says: Up or down.
+? In the little cobbled square just inside the gate, the low sloping roof of an old bakery comes right down to a wall you could climb, leading across all the roofs of the town, while the other way a narrow steep street packed with people goes down, and hundreds in the square are waiting to see which way the runner goes.
+* Climb the wall onto the bakery roof and take the high road. [went_high] -> the_bakery_roof
+* Run down the narrow street and take the low road. [went_low] -> the_market_street
+* Climb onto the bakery wall first and look out over the town, then go up. [looked_wall] -> the_bakery_roof

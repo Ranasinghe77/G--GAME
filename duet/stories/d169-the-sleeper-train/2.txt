@@ -1,0 +1,33 @@
+== 2 | Forward | sleeper-train-forward
+
+:: the_dining_car
+{if asked_bold}
+Paloma says the bold way is to walk it without ever reaching for a robe, all sixteen carriages, and to stop in the middle of every car, and she winks.
+{/if}
+The dining car. Long. Tables. White cloths. Silver. Crystal. Lamps with pink shades. And people. Still at the tables. Late. With wine. And coffee. And dessert. And the waiters in white jackets. Standing by the kitchen door.
+And you come in. Through the connecting door. In black silk. Barefoot. And the dining car stops. The forks. The glasses. The conversation. And every face turns.
+And down the middle of the car, between the tables, a clear aisle. Long. To the far door.
+And on one table in the middle, a cake. Tall. White. With one candle. Lit.
+? You've come through the connecting door into the long white-clothed dining car in black silk and bare feet, every fork and glass has stopped and every face has turned, a clear aisle runs down the middle to the far door, and on one table stands a tall white cake with one lit candle.
+* Walk slowly down the aisle between the tables without looking at anyone. [aisle_slow] -> the_bar_car
+* Stop at the table with the cake and blow out the candle for the whole car. [blew_candle] -> the_bar_car
+* Turn off the main lights so the dining car watches you by lamplight. [lamp_aisle] -> the_sleeping_cars
+
+:: the_bar_car
+{if aisle_slow}
+You walk the whole dining car without looking at anyone, and nobody says a word, and when the far door closes behind you, the whole car breathes out and starts talking at once.
+{elif blew_candle}
+You blow out the candle, and the whole dining car cheers, and the couple at the table say it was their anniversary and they'd never had a better wish.
+{/if}
+The bar car. Dark. Velvet. Red. With a long curved bar of polished wood. And bottles. Glittering. And a piano. In the corner. With a man playing. Slowly. And stools. Tall. And people on them. And people standing. Crowded. With drinks.
+And the bar car is the loudest car on the train. Until you come in. In black silk. And then it's quiet. Just the piano. And the train. Clack clack.
+And the pianist looks up. And smiles. And changes the tune. To something slow.
+And the bar. Long. Clear. Polished. Gleaming.
+? You've come into the dark red velvet bar car where the crowd has gone quiet at the sight of you in black silk, the pianist in the corner has looked up, smiled and changed to a slow tune, and the long polished bar is clear and gleaming.
+* Climb onto the bar and walk its whole length to the piano. [walked_bar]
+    You climb onto the bar. And walk its whole length. In black silk. Barefoot. On the polished wood. Between the glasses. To the piano. And the car doesn't breathe.
+* Sit on top of the piano while he plays the slow tune for you. [on_piano]
+    You sit on top of the piano. While he plays the slow tune. For you. In black silk. And the car gathers round. And listens. And watches.
+* Take a drink from the barman and toast the whole car before walking on. [toasted_car]
+    You take a drink from the barman. And raise it. To the whole car. In black silk. And they raise theirs. And drink. And cheer. And you walk on.
+-> the_sleeping_cars

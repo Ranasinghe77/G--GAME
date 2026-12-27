@@ -1,0 +1,30 @@
+== 1 | Midnight | sleeper-train-compartment
+
+:: the_compartment
+The compartment is narrow. Wood panelled. Polished. With a bunk made up with white sheets and a little lamp with a green shade and a window. And through the window, the mountains. Black. Huge. With snow on their tops. Silver. In the moonlight. And the train rocking. Gently. Clack clack. Clack clack.
+And you're in a slip. Black silk. Long. To your ankles. With thin straps. And a black silk band round your wrist. And bare feet on the warm carpet.
+And Odette, thirty-five, in a navy uniform with gold buttons and a little cap, smooths the silk on your shoulder.
+odette: Midnight. The walk. The whole train. Sixteen carriages. Three hundred people. Every one of them standing in their doorway.
+odette: Robes on every door. Paloma's got the keys. Any empty compartment, you're in it.
+odette: Nine years I've run this train. Never once slept on it.
+And the train leans into a long bend. And the moon swings across the window. And out in the corridor, doors start opening. One after another. All down the train.
+? You're in a narrow wood-panelled sleeper compartment in a long black silk slip with bare feet as the train rocks through the moonlit mountains, it's midnight, and out in the corridor the doors are opening one after another for the walk.
+* Open the door and step out into the corridor. [stepped_out]
+    You open the door. And step out. Into the corridor. In black silk. And the doors all along it are open. And faces in them. Looking.
+* Stand in your own doorway for a moment first, like everyone else. [stood_doorway]
+    You stand in your own doorway. For a moment. In black silk. Like everyone else. And the faces in the doorways look at you. And realise. And go quiet.
+* Turn off the green lamp so you step out of the dark. [lamp_off]
+    You turn off the green lamp. And step out of the dark. Into the corridor. In black silk. Like the night itself walking out.
+-> the_corridor_choice
+
+:: the_corridor_choice
+The corridor. Long. Narrow. Carpeted. Red. With brass rails along the windows. And lamps. Little. Gold. And the doors. Every one open. And in every one, someone. In pyjamas. Robes. Dressing gowns. Holding a glass. Or a book. Or a candle. Waiting.
+And they see you. In black silk. Barefoot. In the corridor. And a whisper runs down the train. Both ways.
+And Paloma is there. Fifty-two. Grey hair in a bun. A navy uniform. A ring of keys on her belt.
+paloma: Two ways. Forward. Dining car. Bar car. The sleeping carriages. All the way to the engine. Or back. The lounge. The parlour. The observation platform. Open to the night.
+paloma: The two ends never meet. You pick one. Twenty-five years I've watched this. Nobody's ever done it the bold way.
+And the train rocks. And the moon is in every window.
+? You're standing barefoot in black silk in the long red-carpeted corridor with a passenger in every open doorway watching and a whisper running both ways down the train, and the night conductor says you can walk forward to the engine or back to the open observation platform, and the two ways never meet.
+* Walk forward towards the engine. [went_forward] -> the_dining_car
+* Walk back towards the observation platform. [went_back] -> the_lounge_car
+* Ask Paloma what the bold way is, then go forward. [asked_bold] -> the_dining_car
