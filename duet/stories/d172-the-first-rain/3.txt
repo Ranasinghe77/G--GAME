@@ -1,0 +1,43 @@
+== 3 | The Second Choice | rain-city-square
+
+:: the_great_square
+{if threw_back}
+You come out of the flower market with marigolds stuck all over your wet white sleeves and in your hair, trailing orange petals across the square.
+{elif on_flowers}
+You jump down off the pile of flowers and run out of the market with the stallholders cheering behind you.
+{elif on_platform}
+You climb up out of the stepwell with nine storeys of people climbing behind you, still cheering the rain queen on the island.
+{elif floated_well}
+You climb up out of the stepwell slowly, still dizzy from floating under that square of sky, with the water rising behind you.
+{/if}
+The great square. In the middle of the city. Huge. Paved. With a fountain that hasn't run in four months. And now the rain is filling it. And people. Thousands. Down off the roofs. In the square. Dancing. In the rain. Soaked. Laughing. Spinning. Holding their arms up. Shopkeepers. Rickshaw drivers. Office workers in their good shoes. Everyone.
+And a band. Under an arch. Drums. Horns. Playing. Fast.
+And when the rain queen comes into the square, in white, soaked, the whole square turns. And screams. And makes a circle. Round you. And dances round you.
+And from the square, two ways to the palace. One short. Straight up through the clock bazaar. And one long. Down to the river. Across by boat. And up the other side.
+? You've come into the huge rain-flooded great square where thousands down off the roofs are dancing soaked to a band under an arch, the whole square has turned and made a dancing circle round the rain queen, and there are two ways to the palace: the short way up through the clock bazaar or the long way down to the river and across by boat.
+* Take the short way up through the clock bazaar. [short_bazaar] -> the_clock_bazaar
+* Take the long way down to the river steps. [long_river] -> the_river_steps
+* Dance one dance in the middle of the circle, then take the long way to the river. [danced_square] -> the_river_steps
+
+:: the_river_steps
+{if danced_square}
+You dance one dance in the middle of the circle, spinning in the rain in white, and the whole square dances with you, and then they open the circle and send you down the street to the river.
+{/if}
+{if splashed_steps}
+The water fight from the bottom of the stepwell has followed you all the way to the river, people splashing each other down every street.
+{elif lay_petals}
+You still have marigold petals stuck to your back from lying in the market lane, and the people on the river steps laugh and pick them off you.
+{/if}
+The river steps. Wide. Stone. Going down. Into the river. And the river is rising. Brown. Fast. Swollen. Already. And the rain pouring on it. Making it boil. And boats. Tied up. Rocking. And people on the steps. Soaked. Watching the river come alive.
+And at the bottom of the steps, a boat. Wooden. Long. Thin. Painted blue. With a woman in it. Fifty-five. Strong. In a soaked cotton shirt. With an oar. Mira.
+mira: Thirty years. Every first rain, I go out. Alone. Nobody's ever come with me.
+mira: The river's fast today. Hold on.
+And the far bank. Across the river. Through the rain. Grey. And above it, on the hill, the palace.
+? At the wide stone river steps the swollen brown river is rising fast and boiling under the rain, and at the bottom a strong ferrywoman in a long thin blue wooden boat says she goes out alone in every first rain, the river is fast today, and you should hold on.
+* Step into the boat and stand at the front as she rows across. [stood_bow]
+    You step into the boat. And stand at the front. As she rows across. In white. In the rain. On the boiling river. And the people on the steps scream. And the boat bucks. And you hold on.
+* Sit in the boat and help her row with the second oar. [helped_row]
+    You sit in the boat. And help her row. With the second oar. In white. Soaked. Pulling. Hard. Against the current. And she laughs. And says nobody's ever helped.
+* Wade into the river up to your waist to push the boat off. [pushed_off]
+    You wade into the river. Up to your waist. Warm. Fast. Brown. And push the boat off. And climb in. Over the side. In white. Dripping. And the steps cheer.
+-> the_far_bank
