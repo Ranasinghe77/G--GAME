@@ -1,0 +1,80 @@
+== 4 | The Last Lap | relay-track
+
+:: the_track
+{if touched_athletes}
+You hold the torch out as you pass, and the athletes put their hands near the flame, just near, and feel the heat, and some of them cry, and you run out onto the track with their cheering behind you.
+{/if}
+The track. Red. Round. Huge. And the stadium. All round. Rising. Sixty thousand people. On their feet. Screaming. And the lights. White. Blinding. And the big screens. Showing you. Huge. In gold. With the flame. And the sound. Like being inside a storm.
+And you run. In gold. On the red. One lap. And the stands go up like cliffs on both sides. And every face. And every phone. Lit. And the flame.
+And the sky. Above the stadium. Black. And clouds. Heavy. Coming over. And a drop. On your arm. Cold. Rain.
+And halfway round, the stairs. Up the side of the stands. To the cauldron. At the very top.
+? You're running one lap in gold on the red track with sixty thousand people on their feet in the stands rising like cliffs all round you under blinding lights, your face huge on the screens, but heavy clouds are coming over the black sky and you've just felt a cold drop of rain on your arm, with the stairs up to the cauldron halfway round.
+* Shield the flame with your body and run on to the cauldron stairs. [shielded] -> the_cauldron_stairs
+* Run the whole lap with the torch held high and let the rain come. [let_rain] -> rain_end
+* Slow down and run the lap close to the front row so they can see the flame. [front_row] -> the_cauldron_stairs
+
+:: the_cauldron_stairs
+{if shielded}
+You run hunched over the torch, shielding the flame with your shoulder from the rain, and it holds, and the stadium sees you protecting it and roars for every step.
+{elif front_row}
+You run the lap close to the front row, and they reach out over the rail, and the flame goes past their faces, and they shout your name.
+{/if}
+The cauldron stairs. Up the side of the stands. Steep. White. Hundreds of steps. Lit. And at the top, the cauldron. Huge. Bronze. Dark. Waiting. On its tower. Over the stadium.
+And the rain. Starting. Light. Cold.
+And at the bottom of the stairs, an old man. Eighty-nine. Small. In an old white tracksuit. Faded. With a medal on it. And in his hand, a torch. Old. Silver. Dented. Unlit. Casimir.
+casimir: Sixty years ago. I lit it. The last games here. With this.
+casimir: I asked if I could be here. I didn't ask to do anything.
+And the stairs going up. And the cauldron. And the rain. And sixty thousand people. Waiting.
+? You've reached the foot of the steep white lit stairs up the side of the stands to the huge dark bronze cauldron on its tower over the stadium, the rain is starting, and an eighty-nine-year-old man in a faded white tracksuit with a medal holds the dented silver unlit torch he lit the cauldron with sixty years ago and says he only asked to be here.
+* Run up the stairs and light the cauldron yourself. [lit_it] -> cauldron_end
+* Light his old torch from yours and climb the stairs together. [lit_his] -> torch_end
+* Ask him to come up the stairs with you and hold your arm as you light it. [his_arm] -> cauldron_end
+
+:: cauldron_end
+You light the great cauldron at the top of the stadium and sixty thousand people roar as the games begin.
+{if his_arm}
+Casimir takes your arm, and climbs with you, slowly, one step at a time, and the stadium sees the old champion and the last runner going up together, and goes quiet with respect, and then louder than ever.
+{/if}
+You run up the stairs. Hundreds of them. In gold. With the flame. In the rain. And the stadium goes quiet. Step by step. Sixty thousand people. Holding their breath. Watching the flame go up.
+And you reach the top. And the cauldron. Huge. Bronze. Wet. And you stand beside it. On the tower. Over the stadium. Over the city. In gold. In the rain. With the flame.
+And you raise the torch. And turn. And look down. At sixty thousand faces. Lit by phones. Silent.
+And you touch the flame to the cauldron.
+And it catches. And goes up. Huge. Roaring. A column of fire. Gold. Into the black sky. Into the rain. And the rain turns to steam round it. And the whole stadium is lit. Gold. Every face.
+And sixty thousand people roar. A sound like nothing. Like the city itself shouting. And the fireworks go up. All round the stadium. And the games have begun.
+And Henrike, at the foot of the stairs, has taken her earpiece out, and is just standing, with her face up, in the rain, in the gold light, crying.
+And on every front page the next morning is the same picture: a woman in gold on top of the stadium in the rain, beside a column of fire, with sixty thousand lights below her.
+!end the_cauldron
+
+:: gate_end
+You run out of the stadium's back gate into the dark city with the flame still in your hand and nobody follows.
+You slip through the service door. Into the corridor. Concrete. Empty. And run. With the flame. In gold. And the noise of the stadium behind you. Huge. Confused. Sixty thousand people. Waiting for the flame. That isn't coming.
+And at the end of the corridor, the back gate. Small. Iron. Open. And the city. Dark. Quiet. On this side. Everyone's at the front.
+And you run out. Into the dark. With the torch. And it lights the empty street. Gold. And the rain starting. And you run. Through the back streets. Past the dark houses. Past a cat. Past an old man walking his dog, who stops, and stares at a woman in gold running past him with the flame of the games, and says nothing.
+And behind you, far off, the stadium. And a roar. Someone else has lit it. With a spare flame. They always keep a spare. And the fireworks go up over the stadium. And you see them. From a little bridge over the canal. Alone.
+And you stand on the bridge. In gold. In the rain. With the real flame. Still burning in your hand. And nobody knows.
+And you watch the fireworks with it, and then you walk home through the wet streets, holding the torch, until the flame burns itself out on the last corner before your door.
+!end the_back_gate
+
+:: torch_end
+The old champion lights the cauldron with you from his own torch and gives you the flame for the next games.
+You hold out your torch. And he holds out his. Old. Silver. Dented. And you touch them. And his catches. And the old torch burns again. For the first time in sixty years. And he looks at it. And his hands shake. And he laughs.
+And you climb the stairs together. Slowly. Two torches. Two flames. In the rain. The old champion and the last runner. And sixty thousand people stand up. And go silent. And then start clapping. In time. Slowly. With every step.
+And at the top, the cauldron. And you both raise your torches. And touch them to it. Together.
+And it goes up. Huge. Gold. Into the rain. And the stadium roars.
+casimir: Sixty years I've kept this. On a shelf. Waiting for the games to come back.
+casimir: I'm eighty-nine. I won't see the next ones. You keep it. And when they come again, you carry the last leg. And you light it with this.
+And he gives you the old silver torch. Still burning. And it's warmer than yours.
+And the photograph in the stadium museum, beside his from sixty years ago, shows two people at the top of the stairs in the rain, an old man in a faded tracksuit and a woman in gold, lighting the cauldron with two torches at once.
+!end the_old_torch
+
+:: rain_end
+The rain puts out your flame on the track and you finish the last lap in the dark while the cauldron is lit by someone else.
+You hold the torch high. And run. And let the rain come. And it comes. Hard. All at once. Out of the black sky. Cold. Heavy. And the flame fights it. And flickers. And shrinks. And sixty thousand people see it on the big screens. And go silent.
+And it goes out.
+And you're running. In gold. In the rain. With a dark torch. On the red track. And the stadium doesn't know what to do.
+And you keep running. The whole lap. In the rain. With the dead torch held high. And then the stadium starts clapping. Slowly. In time. Sixty thousand people. Clapping you round. In the dark. In the rain. All the way.
+And at the stairs, someone else is already there. With the spare flame. And they climb. And light the cauldron. And it goes up. Gold. And the stadium cheers. For the cauldron. And then for you. Again.
+And you stand at the foot of the stairs. Soaked. In gold. With the cold torch. And watch someone else's flame go up into the rain.
+And it's sad. That it went out. And it's beautiful. That they clapped you round in the dark.
+And Yara comes to you, in her soaked white tracksuit, and takes the dead torch from your hand, gently, for the first time in twenty years, and holds it, and says: You brought it all the way.
+!end the_rain

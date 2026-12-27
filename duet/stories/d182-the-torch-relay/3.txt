@@ -1,0 +1,28 @@
+== 3 | The Stadium | relay-stadium
+
+:: the_stadium_gates
+{if posed_bridge}
+The flashes from the bridge are still going off behind you when you reach the stadium gates, and the picture is already on the big screens inside.
+{elif sprinted}
+You come off the bridge still at a sprint, and Yara catches up with you at the gates, gasping, laughing.
+{/if}
+The stadium gates. Huge. Open. And through them, a tunnel. Concrete. Under the stands. Dark. And at the end of it, light. White. Blinding. And the noise. Sixty thousand people. Coming down the tunnel at you. Like a wind.
+And Henrike is there. At the gates. Out of breath. She came by car. With her earpiece.
+henrike: The tunnel. Then the track. One lap. Then the stairs. To the cauldron. Each one can end it. Or send you on.
+And she looks at you. In gold. With the flame. And says nothing else.
+? You've reached the huge open stadium gates where a dark concrete tunnel runs under the stands towards a blinding white light and the noise of sixty thousand people comes down it at you like a wind, and your friend, who came by car, tells you it's the tunnel, then one lap of the track, then the stairs to the cauldron, and each can end it or send you on.
+* Run into the tunnel towards the light. [into_tunnel] -> the_tunnel
+* Walk into the tunnel slowly with the torch held in front of you. [walked_tunnel] -> the_tunnel
+* Give Henrike a hug with your free arm, then run into the tunnel. [hugged_gates] -> the_tunnel
+
+:: the_tunnel
+{if walked_tunnel}
+You walk into the tunnel slowly, with the torch held in front of you, and the flame lights up the concrete walls gold, and the noise gets louder with every step.
+{/if}
+The tunnel. Under the stands. Concrete. Long. Dark. And the flame lights it. Gold. And the noise. From the end. Huge. And there are people in the tunnel. Athletes. Hundreds. In their tracksuits. Waiting. To march in. Lining the walls. And they see the flame. And the last runner. In gold. And they cheer. And reach out.
+And halfway down the tunnel, a door. Small. Steel. On the side. Marked Service. Open. And through it, a corridor. And at the end of that, the back gate. And the dark city.
+And the light at the end of the tunnel. And the track. And sixty thousand.
+? You're in the long concrete tunnel under the stands with your flame lighting it gold and hundreds of athletes in tracksuits lining its walls cheering and reaching out, halfway down a small open steel service door leads along a corridor to the stadium's back gate and the dark city, and ahead is the blinding light, the track and sixty thousand people.
+* Run on out of the tunnel onto the track. [onto_track] -> the_track
+* Slip through the service door to the back gate with the flame. [service_door] -> gate_end
+* Stop and touch the torch flame to the hands of the athletes as you pass, then run out onto the track. [touched_athletes] -> the_track

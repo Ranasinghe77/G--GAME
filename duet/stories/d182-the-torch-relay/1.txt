@@ -1,0 +1,54 @@
+== 1 | The Long Road | relay-city-streets
+
+:: the_handover
+The handover point is at the edge of the old city, at the foot of the old walls, a little square full of flags and cameras, and a runner in white, out of breath, holding the flame out to you. And Henrike, thirty-five, in a white tracksuit with an earpiece, lifts the torch from the runner's hand into yours.
+And the torch is heavy. Gold. Long. And the flame on top. Roaring. Hot on your face.
+And you're in a bodysuit. Gold. Shining. Long sleeves. High neck. Close. And gold running shoes. And a gold band round your head.
+And the street ahead. Long. Straight. Lined. Both sides. A million people. Every street. Every window. Every balcony. All the way to the stadium. Lit by the flame.
+henrike: Last leg. Through the city. Into the stadium. Then the tunnel, the track, the stairs. Each one can end it. Or send you on.
+henrike: Marshals the whole way. Tracksuit. They'll take the torch any time. Three years I've planned this. Never carried it a step.
+And the flame catches the wind. And roars. And a million people start to cheer.
+? At the handover point by the old city walls your friend has lifted the heavy roaring gold torch into your hands, you're in a shining gold long-sleeved bodysuit and gold running shoes, and the long straight road to the stadium is lined on both sides by a million cheering people in every street, window and balcony.
+* Raise the torch high over your head before you run. [torch_high]
+    You raise the torch high. Over your head. In gold. And the flame roars. And a million people see it. And the cheer goes down the road ahead of you. Like a wave. All the way to the stadium.
+* Hand Henrike the torch for one moment so she can say she held it. [henrike_held]
+    You hand Henrike the torch. For one moment. So she can say she held it. And she takes it. And her hands shake. And she laughs. And gives it back. And says: Go. Go.
+* Start running at once, before the cheering has even begun. [ran_at_once]
+    You start running. At once. Before the cheering has even begun. In gold. With the flame. And the street catches up with you. And starts cheering. Behind you. And then all round.
+-> the_embankment
+
+:: the_embankment
+{if henrike_held}
+Henrike's hands are still shaking when you reach the corner, and she shouts after you that she held it, she actually held it, and the crowd on the corner cheers her too.
+{/if}
+The river embankment. Long. Wide. With the river beside it. Black. Wide. Reflecting the flame. And lamps. And plane trees. And people. Packed. On the embankment. On the boats on the river. On the bridges ahead.
+And you run. In gold. With the torch. And the boats blow their horns. All of them. And the people on the bridges lean over. And reach down. And the flame goes along the river. And the river goes gold beside you.
+And Yara, forty-four, tall, in white, runs beside you. Easily. Like she's done it a thousand times.
+yara: Twenty years. I've run beside it. Never held it. Keep going. Long way yet.
+? You're running in gold with the roaring torch along the wide river embankment under the plane trees with the black river turning gold beside you, every boat is blowing its horn and people lean down from the bridges, and the head marshal running easily beside you says she has never once held it in twenty years.
+* Hold the torch out over the river so its flame is reflected all the way across. [over_river]
+    You hold the torch out over the river. So its flame is reflected all the way across. Gold. On the black water. And the boats cheer. And the reflection runs with you.
+* Let Yara carry it for ten steps while you run beside her. [yara_carried]
+    You let Yara carry it. For ten steps. While you run beside her. And she does. Ten steps. Counting them out loud. And on ten she gives it back. And her face is wet.
+* Run along the very edge of the embankment wall above the water. [on_wall]
+    You run along the very edge of the embankment wall. Above the water. In gold. With the torch. And the boats below scream. And Yara runs beside you on the pavement. Shaking her head. Grinning.
+-> the_old_market
+
+:: the_old_market
+{if yara_carried}
+Yara hands the torch back to you at the market doors and wipes her face with her sleeve and runs on beside you as if nothing happened.
+{elif over_river}
+The boats on the river follow the reflection of your flame all the way to the end of the embankment and blow their horns as you turn away towards the market.
+{/if}
+The old market. A long covered hall. Iron. Glass. With stalls. Closed. Shuttered. And people. Packed. Between them. On the stalls. On the roof beams. And the flame comes in at one end. And lights up the whole hall. Gold. On the glass roof. On a thousand faces.
+And it echoes. The cheering. Under the iron. Like a station.
+And the market traders. On their stalls. Banging pans. Ringing bells. Throwing flowers.
+And you run. Down the middle. In gold. With the flame. And the flowers land round your feet.
+? You're running in gold down the middle of the long iron and glass covered old market with the flame lighting up the glass roof and a thousand faces gold, the cheering is echoing under the iron like a station, and the traders on their shuttered stalls are banging pans, ringing bells and throwing flowers.
+* Catch a flower thrown from a stall and run on holding it with the torch. [caught_flower]
+    You catch a flower. Thrown from a stall. Red. And run on. Holding it with the torch. In gold. And the trader who threw it bangs his pan louder than anyone.
+* Run the whole hall with the torch held up to the glass roof. [up_to_roof]
+    You run the whole hall. With the torch held up to the glass roof. In gold. And the flame lights up every pane. And the roof glows. Like a lantern. And the market roars.
+* Jump onto an empty stall and hold the torch up for the whole market, then run on. [on_stall]
+    You jump onto an empty stall. And hold the torch up. For the whole market. In gold. And they bang. And ring. And scream. And you jump down. And run on.
+-> the_cathedral_square
