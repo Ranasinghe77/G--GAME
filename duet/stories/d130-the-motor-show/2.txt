@@ -1,0 +1,109 @@
+== 2 | Inside or Out | motor-show-halls
+
+:: the_halls
+The main hall is enormous. A cathedral of cars. White floor, polished. Black ceiling, high, with lights. And cars everywhere. Gleaming. Red. Silver. Black. On revolving platforms. In glass cases. Up on stands. And people. Tens of thousands. Walking round them. Sitting in them. Taking photographs.
+{if led_halls}
+And behind you, the ring of people from the concourse, a thousand of them, following.
+{/if}
+And there are three dares in the halls, Marisa said in your earpiece.
+The biggest revolving platform, in the middle of the hall, with the newest car on it. A low silver sports car. Turning slowly under a spotlight.
+The vintage hall, through an arch. Where an old man stands beside an old green roadster with its bonnet up.
+The glass showroom, at the end. Facing the street. Where the crowd outside on the pavement presses against the window to see in.
+? You're in the enormous main hall of gleaming cars, and you can go to the biggest revolving platform under the spotlight, the vintage hall with the old roadster, or the glass showroom window facing the street.
+* Go to the big revolving platform in the middle of the hall. [to_platform] -> revolving_platform
+* Go through the arch to the vintage hall. [to_vintage] -> vintage_hall
+* Go to the glass showroom facing the street. [to_window] -> showroom_window
+
+:: the_track
+Outside, it's noise and sky and speed. A long oval test track of black tarmac with grandstands of scaffolding along one side, packed. And cars going round it. Fast. Convertibles with their roofs down and people screaming in the back. And in the middle of the oval, an arena of tyres and ramps, where stunt cars jump and spin. And a circle of smoke where drift cars slide round and round.
+And the grandstands see you come out of the glass doors. In chrome. In the sun. And you blaze. And they roar.
+And there are three dares out here, Marisa says in your earpiece.
+A lap in the back of the fastest convertible, standing up, holding the roll bar.
+The stunt arena, where a woman in a racing suit is leaning on a battered black car, waiting for a passenger.
+The drift circle, where the cars slide round and round in smoke, and somebody has to stand in the middle.
+? You've come out to the roaring outdoor test track where the packed grandstands have seen you blazing in chrome, and there's a convertible lap, a stunt car arena, or the smoke of the drift circle.
+* Take the lap standing in the back of the convertible. [to_lap] -> convertible_lap
+* Go to the stunt arena and the woman by the black car. [to_stunt] -> stunt_arena
+* Go and stand in the middle of the drift circle. [to_drift] -> drift_circle
+
+:: revolving_platform
+The revolving platform is the biggest in the show. Round. White. As big as a room. Turning slowly. With the newest car on it. Low. Silver. Long. With doors that open upwards like wings. Under a single white spotlight. And round it, a thousand people.
+And Marisa, in your earpiece: Get on.
+And you step up. Onto the turning platform. In chrome. Beside the silver car. And it turns. And you turn with it. And the spotlight hits you both. Silver and chrome. And you can't tell, from the crowd, where the car ends and you begin.
+? You've stepped up onto the slowly turning platform beside the newest silver car under the spotlight, and a thousand people are watching you go round with it.
+* Lie along the bonnet of the car as it turns, like the old car adverts. [lay_bonnet]
+    You lie along the bonnet. Of the silver car. On your side. Head on your hand. Like the old car adverts. In chrome. As the platform turns. And the crowd goes completely mad. And the car maker's director, at the front, puts his head in his hands and then starts to laugh.
+* Open the car's winged doors and stand between them with your arms out like wings too. [winged_doors]
+    You open the car's doors. Up. Like wings. And stand between them. With your arms out. Like wings too. In chrome. As the platform turns. And a thousand people photograph the silver bird turning under the spotlight.
+* Sit on the edge of the turning platform with your legs over, and let the crowd go by you. [sat_edge]
+    You sit on the edge of the turning platform. With your legs over. In chrome. And let it carry you. Slowly. Past the crowd. Face after face. Going by. And you wave to each one as you pass. And they wave back. And the queue to see the car goes round the hall three times.
+-> awards_stage
+
+:: vintage_hall
+Through the arch, the vintage hall is quiet and warm and smells of leather and oil. Old cars. Black and cream and green. With running boards and big round headlights and wooden steering wheels. And older people looking at them, slowly, with their hands behind their backs.
+And in the middle, a roadster. Green. Long. Low. Open. With a long bonnet and big round lamps and red leather seats. And an old man beside it, with his hand on the wing. Seventy-eight. In a tweed jacket and a flat cap and an oily rag in his pocket. Basil.
+basil: Twenty years I rebuilt her. By hand. In my garage. Every bolt. She runs. Perfectly. I've never driven her in front of anyone.
+basil: People look at her. They don't see her.
+And he looks at you. In chrome.
+basil: They'd see her with you in her.
+? In the quiet vintage hall, the old restorer is standing beside the green roadster he rebuilt by hand over twenty years, saying people would see it with you in it.
+* Climb into the driver's seat of the roadster and sit there in chrome. [driver_seat]
+    You climb into the driver's seat. Red leather. Warm. And sit there. In chrome. With your hands on the old wooden wheel. And the vintage hall turns round. Slowly. All of it. And looks. And somebody says: Oh. That's how it should look.
+* Sit up on the back of the roadster, on the folded roof, and wave like a film star. [sat_back]
+    You sit up on the back of the roadster. On the folded roof. With your heels on the red seat. And wave. Like a film star in a parade. In chrome. And the old people in the vintage hall start to clap. Slowly. And Basil takes off his cap.
+* Ask Basil to start her up, right here in the hall. [started_car]
+    You ask Basil to start her up. Right here. In the hall. And he looks round. And nobody stops him. And he leans in. And turns the key. And the old engine coughs. And catches. And roars. And the whole vintage hall jumps. And then cheers.
+-> awards_stage
+
+:: showroom_window
+The glass showroom is at the very end of the hall. A long room with one wall of glass, floor to ceiling, facing the street. With three cars in it, gleaming. And on the other side of the glass, the pavement. And the street. Packed. People who couldn't get tickets. Pressing against the window to see in.
+And when you walk in, in chrome, the people on the pavement see you. And press closer. Hundreds of faces. Noses against the glass. Hands against it. And behind them, buses stopping. And people on the buses, upstairs, looking down.
+? You've walked into the glass showroom where hundreds of people who couldn't get tickets are pressed against the window from the street, and the buses outside have stopped.
+* Stand right against the glass, facing them, with your hands on theirs through it. [hands_glass]
+    You stand right against the glass. Facing them. And put your hands on the glass. Over theirs. Through it. And they press back. And you're nose to nose with a hundred strangers through a sheet of glass. In chrome. And the people on the buses cheer.
+* Climb onto the roof of the car nearest the window and stand there for the street. [car_roof]
+    You climb onto the roof of the car nearest the window. In chrome. And stand there. For the street. Over the bonnet. In the window. And the street goes mad. And the buses honk. And a policeman on the pavement, trying to keep the crowd back, gives up and takes a photograph.
+* Ask for the showroom doors to be opened and let the street in. [opened_doors]
+    You ask for the showroom doors to be opened. And Marisa, in your earpiece, says: Do it. And they open. And the street comes in. Hundreds of people. Who couldn't get tickets. Into the show. Round you. And they cheer you like you've let them into a palace.
+-> awards_stage
+
+:: convertible_lap
+The convertible is red, low, fast, with the roof down and a silver roll bar over the back seats. And a driver in sunglasses. And you climb into the back. And stand up. Holding the roll bar. In chrome.
+And it goes. Out onto the track. Fast. Faster. Round the first bend. Leaning. And the wind hits you. And presses the chrome against you. And pulls your hair straight back. And the grandstands blur past. Packed. Screaming. A chrome figure standing up in the back of a red car at a hundred miles an hour.
+? You're standing up in the back of the red convertible holding the roll bar as it tears round the test track past the screaming grandstands.
+* Let go with one hand and wave to the grandstands as you pass. [waved_stands]
+    You let go with one hand. And wave. To the grandstands. As you pass. In chrome. At a hundred miles an hour. And they wave back. A long blur of arms. And the driver, in sunglasses, says: Don't let go with the other one. And you laugh.
+* Hold on with both hands, lean into the bends, and scream with the wind. [screamed_wind]
+    You hold on. Both hands. And lean into the bends. And scream. With the wind. All the way round. And the grandstands scream with you. And at the end of the lap, your voice is gone and you're laughing silently.
+* Shout at the driver to do one more lap, faster. [one_more]
+    You shout at the driver. One more! Faster! And she grins. And puts her foot down. And you go round again. Faster. With the chrome blazing and the grandstands on their feet. And at the end, the driver says: Nobody's ever asked for another.
+-> awards_stage
+
+:: stunt_arena
+In the stunt arena, the woman in the racing suit straightens up off the battered black car. Thirty-three. Short. Strong. With a scar on her chin and a helmet under her arm. Kit.
+kit: Nobody's ever been my passenger without screaming. I jump the ramp. Spin on the landing. Two wheels past the stand. Want to try?
+And she holds out a helmet. And a harness.
+And you climb in. Into the passenger seat. Strapped in tight. In chrome. With a helmet on. And the arena fills. And the stands round it go quiet.
+And she starts the engine. And it roars.
+? You're strapped into the passenger seat of the stunt driver's battered black car in the arena, with the stands gone quiet, as she revs up to jump the ramp.
+* Keep your eyes open the whole time and don't scream once. [no_scream]
+    You keep your eyes open. The whole time. And don't scream. Once. Up the ramp. Into the air. The arena spinning. Down. The landing. The spin. Two wheels past the stand. And you don't make a sound. And Kit, at the end, takes off her helmet and stares at you. And then laughs. And says: First one.
+* Scream your head off the whole way and wave out of the window. [screamed_waved]
+    You scream your head off. The whole way. And wave out of the window. Up the ramp. Into the air. Down. Spin. Two wheels. And the stands scream with you. And at the end, you climb out of the window, not the door, and stand on the roof, and the arena roars.
+* Ask her if you can stand on the roof for the two-wheel pass. [roof_pass]
+    You ask her if you can stand on the roof for the two-wheel pass. And she looks at you. A long time. And says: Harness. And clips you to the roof bar. And you stand up out of the sunroof, in chrome, as she tips the car up onto two wheels past the stand. And the stand comes off its seats.
+-> awards_stage
+
+:: drift_circle
+The drift circle is a round patch of tarmac with a painted ring, and three cars going round it sideways. Slowly. Smoking. Tyres screaming. In a cloud of white smoke that smells of burning rubber. Round and round. Never stopping.
+And in the middle of the circle, a little white painted spot. Where somebody stands, the drivers say. And the cars go round them. Inches away. Sideways. In the smoke.
+And the stands round the drift circle are packed.
+And you walk in. Through the smoke. In chrome. To the spot in the middle. And stand there. And the three cars come round you. Sideways. Inches away. Screaming.
+? You're standing on the white spot in the middle of the drift circle in chrome while three cars slide round you sideways in a cloud of tyre smoke, inches away.
+* Turn slowly round on the spot with them, so you're always facing a car. [turned_cars]
+    You turn. Slowly. On the spot. With them. So you're always facing a car. In chrome. In the smoke. Round and round. And the drivers see you turning, and slow down to match, and for a minute you're the hub of a wheel of sliding cars, and the stands go silent.
+* Stand perfectly still with your arms out in the smoke. [arms_smoke]
+    You stand perfectly still. With your arms out. In the smoke. In chrome. And the cars go round you. And the smoke wraps round you. And from the stands, all they can see is a silver figure appearing and vanishing in the white, with cars screaming round her.
+* Hold out your hand as each car passes so the driver can slap it. [slapped_hands]
+    You hold out your hand. As each car passes. Sideways. And the drivers lean out of their windows. And slap it. One. Two. Three. Round and round. A high five at every pass. In the smoke. And the stands count them out loud.
+-> awards_stage
