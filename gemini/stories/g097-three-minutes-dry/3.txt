@@ -1,0 +1,157 @@
+== 3 | 5:28 AM: The Bell | the-bell
+
+:: s3_timer
+Five-twenty-eight floods the corner bakery with fierce electric urgency as brass timer ticks ring louder across silent warm flour dust. Four bundled morning commuters crowd outside steamed street glass tapping mittens light on frost watching your bare flour-dusted shoulders framed bright over twelve plump proofed sourdough boules gleaming under fluorescent light! Up along the ceiling conduit, the yellow delivery lamp buzzes soft as snow piles silent deeper along the outer window ledge trapping golden warmth inside the corner shop like a glowing glass box.
+
+Beside the roaring iron lever stands Andrei Popescu clutching his black tee collar tense, boastful smirk dissolved thin knowing your eyes already caught smoky brown waxed paper concealing his **burnt bottom cinnamon tray** right behind deck one! Even his damp cotton sleeves hold telltale dark caramelized smudges where he yanked the tray away before five o'clock! Across stacked crates leans Sorin Matei holding two crisp twenty-leu notes waiting to see which baker pays up before dawn!
+
+andrei: Clock starts *now*, {name}! Three minutes flat — score twelve, bake clean, pull whole — or toss my Saturday stall keys right here across oak!
+
+{if grabbed_blade or table_to_proof or proof_to_timer or window_to_timer or mill_to_timer or street_to_timer}
+Your wrists move calm as clockwork — twelve effortless razor slashes, smooth beechwood peel glide, roaring brick deck shutting firm before the first sixty seconds even fade! And right underneath brown parchment glows Andrei's smoking burnt sugar tray ready to lift straight into window glare!
+{/if}
+
+? Glowing brass ticks rush down toward zero before four street spectators while Andrei stalls stiff over deck one, Sorin waves crisp notes, and Ioana beams fierce behind copper steam. How do you finish Three Minutes Dry?
+* Pull twelve golden spotless loaves before the bell rings, raise double-or-nothing, and lift Andrei's burnt cinnamon tray right into bright window glare live. [pick_double_bet] {if grabbed_blade or table_to_proof or proof_to_timer or window_to_timer or mill_to_timer or street_to_timer} -> end_double_bet
+* Leave Andrei squinting open-mouthed beside cooling rye loaves, gliding behind warm copper proofing racks to steal one breathless kiss from Ioana Dumitru while snow piles thick outside. [pick_oven_kiss] -> end_oven_kiss
+* Untie your mustard apron calm over the oak counter, step alone through frosted glass into fresh Bucharest snow, and buy a steaming plum pastry completely unowned. [pick_coffee_walk] -> end_coffee_walk
+* Rush the wooden peel awkward as brass chimes loud, tearing two golden loaves open across hot stone while Andrei collects your Saturday stall and Sorin pockets twenty lei grinning. [pick_flour_ruin] -> end_flour_ruin
+
+:: s3_sink
+Warm fragrant steam wraps cozy around cropped white knit and loose mustard apron cords tucked behind tall copper proofing trays six quiet paces clear of roaring deck noise. Outside past frosted street glass drift thick blue flakes down Bucharest's sleeping boulevards, muffling early milk truck brakes far down the avenue.
+
+Standing barely two breathless feet from your flour-dusted waist smelling rich of sweet yeast, toasted butter, and warm cardamom sugar, Ioana Dumitru rests gentle palms flat on her hip leaving every exit door back toward bright oak light or snowy streets wholly open. A stray wisp of steam curls warm past her forearm as cooling steel sheets tick softly inside the rack beside her boot.
+
+ioana: Five-twenty-nine just hit outside those racks, {name}. Pull all twelve loaves spotless flipping Andrei's burnt tray into bright glass — or stay tucked warm right behind these copper shelves once Sorin pulls his van out, because I'd rather kiss you over hot coffee than watch loud timers ring.
+
+{if checked_ioana or rack_to_window or window_to_sink or window_to_sink_two}
+The warm magnetic pull from touching her flour-dusted wrist behind steaming proofing trays still hums electric down your collarbone — richer than market stalls or twenty-leu bets.
+{/if}
+
+Out beside roaring brick ovens, Andrei slaps one wooden scraper impatient against iron warning closing seconds burn fast!
+
+? Sweet yeast steam wraps bare shoulders inches from Ioana's breathless dark smile while four snowy commuters peek through glass outside. Which ending claims Bucharest?
+* Step warm inside Ioana's open reach lacing bare flour-dusted fingers tight beside copper racks before pulling her fearless into a scorching kiss as snow piles outside. [sink_pick_love] -> end_oven_kiss
+* Flash Ioana one dazzling wicked wink swearing Andrei's burnt tray hits oak inside thirty seconds before striding back to roaring brick live. [sink_pick_power] {if grabbed_blade or table_to_proof or proof_to_timer or window_to_timer or mill_to_timer or street_to_timer} -> end_double_bet
+* Brush two fingertips warm across her wrist smiling serene before untying your apron alone for steaming plum pastry through quiet Bucharest snow. [sink_pick_free] -> end_coffee_walk
+* Shrink stiff backward out of copper steam letting nervous rush tear two loaves raw on hot iron stone tonight. [sink_pick_ruin] -> end_flour_ruin
+
+:: s3_exit
+Cold silent snowfall gathers fluffy across Bucharest's dark brick loading alley right behind the propped steel van door. Yellow exhaust curls slowly up from Sorin's tailpipe, turning blue twilight fog opaque around rusted trash bins and stacked pine crates damp with melted slush. Ten warm paces inward glow roaring cast-iron ovens, bright flour haze, Sorin's stacked crates, and Andrei Popescu's smug voice calling out loud while warm rye steam melts neat circles into wet alley snow:
+
+andrei: Looks like Saturday's favorite prefers snowy alleys to roaring iron decks. Easy spotting who runs once real clocks hit three minutes.
+
+Sharp angry impatience tightens down your jaw. You already know the truth cold — Andrei hid a **charred bottom cinnamon tray** underneath deck one — yet slipping quiet past Sorin's idling van right now hands him your Saturday stall and the whole loud dawn story unopposed.
+
+? Snowy alley bricks stretch quiet behind idling diesel clouds while roaring golden ovens and Ioana's warm copper alcove pull bright just inside the door. What holds?
+* Slip quiet past Sorin's idling blue van into fresh silent Bucharest snow leaving the noisy bakery and Saturday stall behind unchallenged. [exit_early_leave] -> early_snow_ruin
+* Spin buoyant defiant right back past pine crates straight to oak determined to pull twelve golden loaves and expose deck one live. [exit_to_power] -> end_double_bet
+* Slide brisk behind steaming copper shelves into Ioana Dumitru's warm alcove choosing dizzy heat over loud baker boasts. [exit_to_love] -> end_oven_kiss
+* Untie your loose mustard apron neat atop stacked crates walking serene alone into snowy dawn for steaming plum pastry. [exit_to_free] -> end_coffee_walk
+
+:: early_snow_ruin
+You answer no taunt and touch no peel. Leaving your loose mustard apron folded stiff atop stacked pine crates without glancing back across warm ovens, you step quiet past Sorin's idling dark blue van into Bucharest's hushed snow-covered alley while amber kitchen glare shrinks pale behind frosted glass.
+
+No head baker hurries out through cold wind shouting your name. No quick-witted stoker drops empty steel sheets running down icy cobbles to pull you back inside.
+
+Behind steamed corner windows inside, two commuters clap polite dispersing down the snowy tram stop while Andrei Popescu laughs smooth snapping his brass timer shut — pocketing your Saturday market stall keys easily while Sorin grins wide scooping up his crumpled twenty-leu bet untouched. Beside copper proofing doors, Ioana Dumitru folds her spare bakery lease silent back inside her locker alone without glancing once toward the alley door.
+
+You dodged roaring oven heat. Bare knit shoulders stayed cool clear of flour blasts. Yet walking silent along empty snow tracks knowing one quick pull beneath waxed paper would have exposed his burnt sugar tray leaves a heavy hollow ache all the way to the tram line.
+
+? Quiet blue snow falls steady over dark Bucharest tram wires while warm bakery glow shrinks tiny down the frosted block. How do you finish the retreat?
+* Keep walking brisk down snowy streets telling yourself leaving loud dawn bets protected quiet Thursday peace. [walked_snow_ruin]
+    Cold morning flakes bite keen past bare wrists below shuttered eaves.
+* Glance once backward at glowing amber bakery panes admitting silence handed Andrei both your Saturday stall and the final laugh. [watched_pane_ruin]
+    Four blurred silhouettes drift quiet away past frosted sidewalk lamps.
+* Swear fierce warming cold palms over hot tea never again to walk past a roaring deck without peeking under deck one first. [swore_tea_ruin]
+    Bucharest settles white, peaceful, and softly unclaimed before sunrise.
+
+!end early_snow_ruin
+
+:: end_double_bet
+You refuse to let one cocky night baker hiding burnt cinnamon beneath waxed parchment steal your Saturday market stall while waving brass timers like a crown.
+
+Standing poised, flour-dusted, and laser calm in cropped white knit and loose mustard apron right before four grinning commuters pressed against frosted panes, you whirl the wooden peel smooth past roaring iron jaws — sliding **all twelve spotless blistered golden loaves** neatly onto oak cooling racks right as the brass bell chimes sharp *zero*! Crackling golden crusts hiss fragrant music across silent kitchen air while white wheat dust drifts slow like tiny indoor snow.
+
+"Twelve flawless crusts, dry and golden," you call radiant and steady over breathless whistling cheers from Sorin and the front glass! "Now let's settle *double-or-nothing* — check deck one!"
+
+Before Andrei can kick his brown paper shield clear of the bottom rack, you drop cool to one knee grasping dry cloth mitts — **sliding his own pitch-black charred cinnamon tray straight out into bright fluorescent glare!** Acrid burnt sugar puffs upward past his pale jaw right across Sorin's gaping grin!
+
+"Whoa — charcoal!" Sorin erupts roaring into helpless laughter slapping pine crates twice while slamming his crumpled twenty-leu note straight onto your wooden bench! "Double paid to {name}! Best bake since autumn!"
+
+Andrei stands speechless fumbling dry excuses behind smudged black sleeves while outside through steamed glass, four delighted tram commuters clap mittens hard against frost! Without blinking once, you untie your flour-dusted mustard apron smooth tossing it playful straight across Andrei's stunned chest: *"Saturday stall stays mine — wear my apron Sunday morning when you sweep deck one."*
+
+Across beside copper steam vents, Ioana Dumitru punches one flour-dusted fist triumphant skyward beaming proud straight toward your bare shoulders shining victorious before dawn!
+
+? Wild roaring dawn cheers bounce off steamed bakery panes while Sorin laughs loud counting twenty-leu notes and Andrei glares helpless over charred cinnamon. How do you crown the morning?
+* Scoop your Saturday stall keys neat off oak smiling calm beneath bright flour haze while twelve golden loaves cool fragrant beside your elbow. [claimed_stall_power]
+    The whole corner Bucharest bakery gleams victorious, warm, and unmistakably yours at sunrise.
+* Clink steaming dark coffee cups hard with Ioana Dumitru honoring keen noses and bold double bets. [toasted_ioana_power]
+    Sweet cardamom steam curls joyful past snowy glass long after dawn breaks.
+* Tuck Sorin's crisp twenty-leu bill playful into your apron pocket grinning dry at the sleepy driver who learned never to bet blind. [pocketed_bill_power]
+    Three Minutes Dry rings bright along every frosted block down the avenue.
+
+!end double_bet
+
+:: end_oven_kiss
+You decide you owe Andrei Popescu zero bell duels, zero charred tray reveals, and not one anxious second pretending Saturday market keys outshine real warmth steaming behind copper proofing racks.
+
+Luminous and unbothered inside cropped white knit and loose mustard apron beneath roaring oven bulbs, you slide past twelve fragrant loaves cooling quiet on oak, flash one airy smiling glance across four charmed street commuters peering through frosted panes, and slip effortless behind warm copper shelves straight into Ioana Dumitru's steamy alcove! Warm copper radiates steady light behind your shoulders shutting out snow and clattering wooden trays until the whole dawn rush melts soft into cinnamon air.
+
+"Keep Saturday morning dusted neat till I return, Andrei," you call buoyant, clear, and fearless back across bright flour air. "Maybe check deck one before betting timers — I found much sweeter heat behind copper."
+
+Instant stunned gasps flip wild into delighted roaring laughter off Sorin's bread crates! Sorin bursts out chuckling loud tossing his twenty-leu note back inside denim while Andrei freezes baffled beside an empty brass bell wholly robbed of his big showdown!
+
+Inside fragrant yeast mist smelling rich of sweet dough, warm brown butter, and crushed cardamom sugar, Ioana breaks into a fierce triumphant grin setting her empty steel tray neat against cooling brick. Catching your bare apron-tied waist steady with warm flour-dusted palms, she pulls your mouth slow, dizzy, and fearless onto hers while thick white snow piles silent down Bucharest's morning glass.
+
+ioana: Queue opens at six sharp, {name}. Once Sorin drives trays downtown, I slide that spare bakery lease across oak and pour two scorching espressos just for us.
+
+? Warm yeast steam and cheerful laughter wrap bare white knit while Ioana holds steady heat around your waist behind copper racks. How do you seal the kiss?
+* Laugh breathless against her rolled dark collar promising to split every early sunrise behind these roaring ovens. [kept_ioana_kiss]
+    Copper proofing shelves glow rich, fearless, and bright beside one overdue yes.
+* Brush one warm thumb playful along her flour-dusted jawline pulling her fierce into a slower second kiss beside warm brick. [second_kiss_oven]
+    Three Minutes Dry belongs whole to sweet cardamom, soft snow, and zero loud boasts.
+* Lift one steaming porcelain espresso cup playful toward Sorin Matei honoring warm breakfast bread and honest nerve. [saluted_sorin_kiss]
+    The sleepy driver nods proud grinning wide beside pine delivery crates.
+
+!end oven_kiss
+
+:: end_coffee_walk
+Pale silver five-thirty dawn light glows serene through falling Bucharest snow while roaring oven heat hums comfortable behind steamed glass — and at once you understand neither brass timers nor twenty-leu bets nor Saturday market stalls own one single breath of your Thursday morning.
+
+Unknotting your flour-dusted mustard apron slow right above twelve cooling loaves on oak, you fold it neat across the clean bench edge. Lifting one serene unhurried wave across Sorin's surprised grin, Andrei's stiffened jaw, and Ioana's warm amused smile without beckoning anyone to follow, you push open the heavy street door stepping outside into silent knee-deep snow completely alone!
+
+"Keep the crusts golden, Bucharest," you laugh light into crisp icy air catching bare wrists inside your wool coat snatched off the peg. "Hot plum pastry down by the tram stop hits far sweeter than burnt cinnamon ever did."
+
+Walking serene along untouched sparkling snow curving past pale yellow shutters and quiet glowing tram wires, you pause cheerful beside a bright steaming corner kiosk buying one flaky powdered plum pastry and hot black coffee solely for yourself. The kiosk attendant hands both through a narrow sliding pane dusted with sugar crystals, nodding warm once against frosted glass while amber street lamps blink slowly off along the park edge. Claiming a dry iron stop bench alone watching early orange trams glide quiet over muffled rails, you breathe fresh frosty air — zero timers ticking, zero bets waiting, zero bakers shouting, just vast quiet winter sunrise wholly yours!
+
+? Pale orange tram headlights shimmer gentle down untouched white snow while hot plum pastry steam curls warm inside gloved palms. How do you ride the solo freedom?
+* Eat hot flaky plum pastry slow kicking snowy boots easy beside iron rails completely free of dawn timers. [ate_pastry_free]
+    Zero market stall keys weigh one ounce beneath wide sparkling winter sky.
+* Watch quiet yellow streetcars glide serene down frosted boulevards listening to soft morning snow crunch hushed underfoot. [watched_tram_free]
+    Thursday dawn belongs wholly to fresh white air and your own unhurried pace.
+* Pull your warm coat collar snug grinning quiet knowing you stood tall beside roaring ovens without blinking one inch. [pulled_collar_free]
+    Bucharest glows snowy, peaceful, and yours from tram glass to rising sun.
+
+!end coffee_walk
+
+:: end_flour_ruin
+Sudden dizzy rush clouds your focus right as brass timer ticks hammer deafening loud toward zero behind roaring cast-iron doors. Over sizzling butter vapor and impatient glances beyond steamed street glass, even warm familiar oak counters feel scorching tight and exhausting right now. Flour dust sticks dry inside your throat while heavy brick warmth weighs dull across both forearms slowing every simple lift.
+
+Holding steady poise against twelve waiting dough rounds feels far too steep this morning — even knowing Andrei's **charred bottom cinnamon tray** sits steaming right under waxed brown parchment waiting to flip his whole loud boast!
+
+Shoving the wooden peel awkwardly fast into roaring heat without peeking beneath deck one or slipping calm beside Ioana's copper steam, two heavy golden boules snag hard against iron teeth — **tearing wide across hot stone spilling pale dough flat across brick** right as the brass bell clangs shrill *zero*! Pale steam hisses sour off spilled crumb while two waiting commuters drop their grins stepping back silently from frosted glass.
+
+"Torn ears, two cracked heels!" Andrei crows booming triumphant loud across Sorin's laughing bark while waving two crisp fingers toward your bare flour-dusted wrist! "Saturday stall keys hit my pocket, {name} — maybe stick to cold pastry racks!"
+
+Flushing fierce and tired sliding your damp apron stiff off bare shoulders while Sorin pockets his twenty-leu note grinning wide, you step back silent from glowing ovens letting Andrei strut loud toward four commuters peering through glass. Behind copper proofing doors, Ioana Dumitru holds your slumped retreating shoulders two long aching heartbeats — warm fierce spark dimming muted before closing her locker quiet over the spare bakery lease alone today.
+
+? Loud victorious laughter crowns Andrei's dark apron beneath fluorescent strips while chill white snow bites cold ankles stepping numb out through frosted steel doors. How do you absorb the loss?
+* Walk numb down icy tram streets admitting bitterly rushing let a loud baker pocket both your stall and your calm. [walked_ruin_snow]
+    Cold morning snow bites keen past belted wool beneath silent eaves.
+* Glance once backward at glowing amber bakery glass knowing Ioana's warm copper spark vanished muted inside silence today. [watched_rack_ruin]
+    Some bold chances crack wide open the second fear rushes a hot wooden peel.
+* Swear fierce warming bruised fingers over hot tea never again to step beside a roaring deck without peeking beneath deck one first. [swore_peel_ruin]
+    Bucharest settles white, crisp, and unforgiving beneath rising winter sky.
+
+!end flour_ruin
