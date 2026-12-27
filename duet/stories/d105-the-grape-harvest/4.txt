@@ -1,0 +1,79 @@
+== 4 | Night | feast-under-vines
+
+:: the_river
+{if ran_river}
+You run. Down the hill. Ahead of everyone. Through the last of the vines. Down to the bridge. And you're in the water before the first of them get there.
+{else}
+You walk down to the river. And the whole village follows. Down the hill. Hundreds of them. To the bridge. And crowd onto it. And onto both banks.
+{/if}
+And the river is cool and green and slow. And deep, under the bridge. And you go in. In the slip. Purple. And the river takes the purple. In a long red cloud, going away downstream, slowly, in the sunset.
+And the whole village on the bridge cheers.
+And you swim. Under the bridge. In the cool. With the slip floating round you and going white again, slowly, and the swimsuit white under it, and the sunset on the water.
+And on the bridge, the old women say: That's how it used to be done.
+? You're in the deep river pool under the bridge at sunset, the purple is going downstream in a long red cloud, and the whole village is on the bridge.
+* Climb onto the bridge parapet in the dripping slip, and jump back in. [jumped_bridge]
+    You climb out. And up onto the stone parapet of the bridge. In the dripping slip. In front of the whole village. And stand there. And jump. Back in. Feet first. And the splash goes up over the front row on the bank. And the village screams. And the priest, who is still purple, jumps in after you.
+* Float on your back under the arch until you're white again. [floated_arch]
+    You float on your back. Under the arch of the bridge. In the cool green shadow. Until the last of the purple has gone downstream. And you're white again. Slip and swimsuit and all. And then you float out from under the bridge into the sunset, white, and the whole village sees, and cheers like it's a miracle.
+* Call the whole village in. [called_village]
+    You call the whole village in. And they come. Off the bridge. Off the banks. In their clothes. Hundreds of people. Into the river. Laughing. And the whole village is in the river at sunset with the treader in the middle, and the river goes purple from all of them, and Ottavio, on the bank, says: I've never seen that. Not once.
+-> the_feast_table
+
+:: the_fountain
+You climb straight into the fountain. Over the stone rim. Into the big round basin. In the middle of the square. In the middle of everybody.
+And the water is cold. Very cold. Mountain water. And you gasp. And the square laughs.
+And you walk to the middle. To the three stone women. And stand under their jugs. And the water pours down on you. Three streams. On your head. Your shoulders. Your back. And the purple runs off you. Into the basin. And the basin goes pink. And then red. And then purple.
+And the café tables round the fountain stand up. And the people laying the feast stop. And the whole square comes in close round the rim of the fountain to watch the purple wash off the treader in white.
+? You're standing under the three stone women's jugs in the middle of the square's fountain, the purple is running off you, and the whole village has crowded round the rim.
+* Climb up onto the stone women's pedestal and stand among them, pouring water on yourself from a jug. [on_pedestal]
+    You climb up onto the pedestal. Among the three stone women. And stand with them. A fourth woman. In white, nearly. Dripping. And take a jug from the café table someone holds up, and fill it, and pour it over your own head. Like the statues. And the square roars, and the café owner says the fountain has a new statue.
+* Splash the front row round the rim until everyone is wet. [splashed_rim]
+    You splash the front row. Round the rim. Both hands. Until everyone is wet. And they splash back. And the café owner throws a bucket. And the baker throws a bucket. And soon the whole square is in a water fight round the fountain, and you're in the middle of it, under the jugs, laughing.
+* Sit down in the basin under the jugs and let the water pour on you until the basin is clear. [sat_basin]
+    You sit down in the basin. Under the jugs. And let the water pour on you. And wait. In the middle of the square. While the whole village watches. Until the last of the purple has gone, and the basin runs clear, and you're sitting in clean cold water in a white slip, and the square, very slowly, starts to applaud.
+-> the_feast_table
+
+:: the_feast_table
+At night, the feast.
+One long table, down the middle of the square, under strings of lights and vines hung between the houses. The whole village sitting at it. Five hundred people. Bread and cheese and meat and the new wine, purple, in jugs. Candles. A band. And at the head of the table, two chairs. One for the old winemaker. One for the treader.
+And you sit in it. In a dry white dress Giulia has found for you, over the damp swimsuit. Sunburnt. Laughing. With grape in your hair still.
+And Ottavio, beside you, pours you a glass of the new wine. And watches you drink it. And says nothing.
+And the band starts to play. And at the far end of the table, somebody starts banging a spoon. And then everybody. The table. The table. The treader dances on the table. It's the custom.
+And Ottavio leans over. And says, very quietly:
+ottavio: Fifty years ago, she trod in the square. Danced in the vat. I've been waiting fifty years to see somebody do it like that again.
+? At the head of the harvest feast, five hundred people are banging spoons for you to dance on the long table, and the old winemaker has leaned over to say something.
+* Climb up onto the table and dance down the whole length of it. [table_dance] -> feast_end
+* Take your glass and slip away up the hill into the dark vineyard. [slipped_away] -> hill_end
+* Stand on your chair and toast the treader of fifty years ago, then let them lift you onto the table. [toasted_treader] -> feast_end
+* {if knelt_vat} Ask him, quietly, what he's going to name his last wine. [asked_name] -> vintage_end
+
+:: feast_end
+You dance on the long table under the vines, in purple, for the whole village.
+Well, you start in white. You climb up onto the table, at the head, in Giulia's dry dress, and dance down it. Between the candles. Between the jugs. Over the bread. And the band plays faster. And by the middle of the table, somebody has knocked over a jug of the new wine, and you've danced through it, and the dress is purple from the hem up, just like this morning, and the village is on its feet.
+And you dance the whole length of it. Five hundred people. All the way down. And at the far end, you jump off, into the arms of Rosa and the priest and the baker, and they carry you back up the whole table on their shoulders.
+And the dancing goes on until two. In the square. Round the fountain. Everybody. And you dance with everybody. With Rosa, who leads. With the priest, who doesn't. With Giulia, who cries. With Ottavio, very slowly, once, with his stick hooked over his arm.
+The next year, the village paints a new picture on the wall of the café. Over the fountain. A woman, in white going purple, dancing down a long table between candles, with five hundred people banging spoons.
+!end the_feast
+
+:: hill_end
+You walk up into the dark vineyard with a glass and watch the village from above.
+Up the old track. Between the vines. In the dark. With the cicadas singing and the earth still warm under your bare feet and the smell of crushed grapes everywhere. Until you're high above the village. At the little shrine at the top. And you sit down on the warm step in front of it.
+And below you, the village. The square, lit. The long table, a line of candles. The band, faint. Five hundred people, tiny, dancing. And the river at the bottom of the valley, silver, under the moon.
+And behind you, the painted saint in the shrine. And the stars. More stars than you've ever seen.
+And you drink the new wine. Slowly. Purple. On the step of the shrine. On your own. And watch them dance.
+And after a while, somebody comes up the track. Rosa. With a bottle and a blanket. And sits down beside you on the step, without a word. And fills your glass. And the two of you sit there until the village lights go out, one by one, and the sky starts to go grey over the hills.
+And in the morning, the village wakes up and asks where the treader went. And Rosa, in her straw hat, at the reins of the cart, says: Up the hill. Like the last one.
+!end the_hill
+
+:: vintage_end
+The old winemaker names his last wine after you.
+He doesn't answer straight away. He looks at you for a long time. In the candlelight. At the head of the table. And then he stands up. Slowly. On his stick. And bangs his glass with a knife. And five hundred people go quiet.
+ottavio: Fifty years ago, I made my first wine. I named it after the woman who trod the grapes. Nobody knew who she was.
+ottavio: Tonight, I've seen somebody tread the grapes the same way. All the way. Down to her knees. Purple to the shoulders. In front of all of you.
+ottavio: This is my last wine. I'm seventy-six. I'm done.
+ottavio: I'm naming it after her.
+And he takes a label from his pocket. A plain white label. Hand-drawn. A woman's bare feet in a vat of grapes. And underneath, in old ink, your first name.
+And he puts it in your hand.
+ottavio: And the vineyard goes to Giulia. And every harvest, Giulia's treader is chosen by you.
+And the next year, there's a wine on every table in the valley with your name on it. And every harvest after that, you're the one who stands on the stage in the square with a thin white slip over your arm, and chooses who goes into the vat.
+!end the_vintage
