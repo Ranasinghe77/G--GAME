@@ -1,0 +1,40 @@
+title: Yes, I Did It
+tagline: You've confessed to a robbery that you didn't commit. The alibi would be much worse.
+themes: blackmail exhibitionism
+mood: feverish, comic, orange blossom and police paperwork
+setting: Seville in the week of the spring fair, thirty-four degrees at midnight, a grand hotel, a police station with a glass wall, a parrot in evidence
+premise: You're twenty-four, you own a third of the olive oil in Andalusia, and you're president of the Society for Good Manners. On Monday night at ten past eleven the Duchess's emeralds disappeared from room 410. At ten past eleven you were next door, in a stranger's wardrobe, without anything on, listening to him dictating an indecent novel to his parrot. You'd rather go to prison than say that. So you've confessed. Now they'd like to know exactly how you did it, and you've got to show them.
+opening: "Yes," you say. "I did it." It's the only sentence today that you haven't got to think about.
+meters: thrill 45, exposure 30, reputation 75, leverage 5
+
+[cast]
+loro | The Parrot | 60 | - | - | a blackmailer who writes as if he were sitting on a perch and repeating something | wants you to have done it | knows what was in the safe, down to the last stone
+casimiro | Casimiro Belmonte | 36 | - | - | the man in room 411, writes the most forbidden novel in Spain, talks only to his parrot | wants to find an ending | puts a glass of water in the wardrobe every night
+amparo | Amparo Quiroga | 45 | - | - | chief inspector, white shirt, a fan, twenty-two years of service and a pension for one | wants a confession, and is surprisingly quick to believe yours | has never asked you where the emeralds are
+nicasio | Nicasio Pardo | 27 | - | - | junior officer, types with two fingers, reads under the table | wants to know how chapter forty goes on | writes everything down word for word, unfortunately
+leocadia | Leocadia Valdes | 69 | - | - | examining magistrate, pearls, a hearing aid that she can switch off | wants it to be shown, not told | has got something in her handbag wrapped in brown paper
+
+[routes]
+roof | Over the Roofs | First statement: you came like a cat. They'd like to see that.
+fair | Through the Fair | Second statement: you did it dancing, in front of everybody. They'd like to see that, too.
+river | By the River | Third statement: you came out of the water. They've brought folding chairs.
+
+[clues]
+glass | The glass of water | There was one in the wardrobe. It was fresh. Every night.
+asked | What she doesn't ask | The inspector wants to know everything. How, when, wearing what. Never: where are they?
+parrot | He says it too well | The parrot's got one sentence that's cleaner than the others. As if somebody'd practised it with him.
+fan | The fan | It clicks when she shuts it. It never used to click before Monday.
+chapter | Chapter thirty-nine | A lady in a wardrobe. It appeared before you'd ever sat in it.
+
+[twists]
+g2_fan | The chief inspector's the thief. That's why she believed you so quickly | planted: a1_confession, a2_reconstruction
+g3_coached | The parrot was coached. Casimiro's known the whole time who was in his wardrobe | planted: a1_confession, a2_reconstruction
+
+[endings]
+innocent | Not Guilty, Unfortunately | triumph | You've got to prove it. It'll take a wardrobe.
+confess | The Lady Who Did It | power | There's nothing in this town that you haven't confessed to.
+wardrobe | Room 411 | romance | It's got room for two, if neither of them's wearing a coat.
+last | The Last Chapter | bittersweet | He's found an ending. You'd hoped that he wouldn't.
+flock | Four Thousand Parakeets | ruin | He's told the others.
+wanted | Wanted | freedom | It's a good likeness. Only nobody recognises you with that much on.
+*egg | Chapter Nought | mystery | Who's dictating, and who's writing it down?

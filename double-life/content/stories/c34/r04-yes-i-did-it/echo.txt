@@ -1,0 +1,57 @@
+:: hook
+There's a statement lying on your doormat. It's typed.
+*I, the undersigned, moth, admit to the hole in the blue jumper*, it says. *It was me. I was alone. I had nothing on.*
+There's a rustling behind the radiator. "That isn't true!" squeaks somebody. "He's only saying that because he was in the PIANO!"
+"Shhh!" goes somebody else.
+You look at the jumper. It's over the chair. The hole's as big as a plum, just by the shoulder. You look at yourself in the mirror, in what you're wearing instead.
+"How did you do it?" you ask the doormat.
+A very small voice clears its throat. "I could SHOW you," it says.
+? It's shaking with nerves. Behind the radiator somebody's holding his breath. The T-shirt's trembling on your bare shoulder, it's got a bad feeling about this.
+* "Go on, then. Show me." [exposure+7]
+    It takes seven minutes. It's very thorough. It says thank you.
+* "Who was in the piano with you?" [leverage+7]
+    There's a silence. *Plink*, goes a very high A.
+* Refuse. "Case closed. It was me. I like holes." [reputation+7]
+    There's a sob of relief from two directions.
+
+:: echo_casimiro {if end=wardrobe or end=last or end=flock or end=egg}
+~ casimiro
+< I've been sitting here for an hour, {name}. I've got "Good evening". I don't know what comes after that
+* > A full stop [leverage+7]
+    < Good evening.
+    < Oh, that's much better
+* > Turn the light off first [thrill+8]
+    < Now I can't see the keys. Good evemimg. You're verz lovelz
+* > Good evening [reputation+7]
+    < I heard you breathe in
+
+:: echo_amparo {if end=wanted or end=innocent or end=confess}
+~ amparo
+< Your front door has a lock from 1988. I didn't touch it. I only want you to know that I thought about it
+* > What's in my fridge? [leverage+7]
+    < A lemon. It's embarrassing. I've put some soup in there. I mean, one could
+* > Come in by the window, like a normal person [thrill+7]
+    < I'm on your balcony. You need to water that
+* > Did you ever give them back? [reputation+7]
+    < Thirty. I like the sound of "nearly"
+
+:: echo_nicasio {if end=confess or end=innocent or end=wanted}
+~ nicasio
+< For the record: what are you wearing? I need one adjective
+* > Grey [reputation+6]
+    < I've put "moonlit"
+* > Nothing [exposure+8]
+    < That's not an adjective
+    < I've had to sit down
+* > You choose [thrill+7]
+    < "Unrepentant". Is that all right? It's got such a nice hem
+
+:: echo_leocadia {if end=innocent or end=egg or end=flock}
+~ leocadia
+< I'm reading in the bath. If anybody asks, I'm studying a file
+* > Which page? [thrill+7]
+    < The one where the water's gone cold and she hasn't noticed
+* > I'm supposed to say where you were [leverage+7]
+    < Say you did it, dear. You're so good at that
+* > Don't drop it [reputation+7]
+    < That's the third copy
