@@ -1,0 +1,46 @@
+== 3 | The River | town-river
+
+:: the_towpath
+The towpath. Along the bank. Grass. Willows. Leaning. And the river. Slow. Clear. Green. And boats. Little ones. Punts. Rowing boats. With people in them. From the fair. Floating. And they see the fair queen on the towpath. In white. And row alongside. And cheer.
+And the people from the east road. Following. Along the bank. Hundreds.
+And the weir ahead. White. Roaring. Louder.
+And a punt. Empty. Tied to a willow. With a pole.
+? You're walking the grassy willow-lined towpath in white along the slow clear green river with little boats full of fairgoers rowing alongside cheering and hundreds following along the bank, the white weir roaring louder ahead, and an empty punt with its pole tied to a willow.
+* Take the empty punt and pole it down to the weir standing up. [punted]
+    You take the empty punt. And pole it. Down to the weir. Standing up. In white. Badly. Then better. And the boats laugh. And cheer. And the bank cheers.
+* Walk the towpath barefoot to the weir with the boats alongside. [barefoot_path]
+    You walk the towpath. Barefoot. To the weir. In white. With the boats alongside. And the grass is cool. And the boats sing. An old river song.
+* Climb a leaning willow over the water and wave to the boats from it. [willow]
+    You climb a leaning willow. Over the water. And wave to the boats from it. In white. Up in the green. And the boats cheer. And row round under you.
+-> the_weir_top
+
+:: the_river_swim
+{if cider_river}
+You drink the cup of cider in one, and hand back the cup, and the man who gave it cheers, and you wade into the river with the cider warm in you.
+{/if}
+The river. Cool. Clear. Green. Slow. And you swim. Downstream. In white. With the current. And the willows over you. And the boats round you. Little ones. With people from the fair. Rowing alongside. Cheering. And the bank. With hundreds walking. Following.
+And the fish. Below. Silver. And the weeds. Long. Green. Waving.
+And the weir. Ahead. The sound of it. Roaring. Getting louder. And the current getting faster.
+? You're swimming downstream in white in the cool clear green slow river under the willows with little boats from the fair rowing alongside and hundreds walking the bank, silver fish and long green weeds below you, and the roar of the weir ahead getting louder as the current quickens.
+* Float on your back and let the current carry you towards the weir. [floated_current]
+    You float on your back. And let the current carry you. Towards the weir. In white. Looking up. At the willows. At the sky. And the boats drift with you.
+* Race one of the rowing boats to the weir. [raced_boat]
+    You race one of the rowing boats. To the weir. In white. Swimming hard. And the rower laughs. And rows hard. And the bank screams. And you win. Just.
+* Swim slowly, waving to every boat as it passes. [waved_boats]
+    You swim slowly. Waving to every boat. As it passes. In white. And they wave back. And throw flowers. Onto the water. Round you.
+-> the_weir_top
+
+:: the_weir_top
+{if punted}
+You bring the punt in to the bank above the weir, and step off it, and the punters on the river applaud.
+{elif raced_boat}
+You touch the weir wall a stroke ahead of the rowing boat, and the rower collapses over her oars laughing and calls it a fair race.
+{/if}
+The weir. A wall. Stone. Old. Across the river. With the water pouring over. White. Roaring. Down. Into a pool. Deep. Churning. And then calm. And the river going on. Below. Through the meadows. Empty. Away from the town. Into the country.
+And on top of the weir, a walkway. Narrow. Stone. Wet. Across the river. With the water pouring past your feet.
+And the crowd. On the bank. Behind you. Hundreds. Watching.
+And the river below the weir. Calm. Green. Empty. Going away.
+? At the old stone weir where the river pours white and roaring over the wall into a deep churning pool before going on calm and green through the empty meadows away from the town, a narrow wet stone walkway crosses the top of the weir with water pouring past your feet, and hundreds on the bank behind you are watching.
+* Walk out to the middle of the weir walkway and jump into the pool below. [jumped_weir] -> weir_end
+* Slide down the face of the weir with the water into the pool. [slid_weir] -> weir_end
+* Stand in the middle of the weir with the water round your feet and wave goodbye to the town. [waved_goodbye] -> weir_end

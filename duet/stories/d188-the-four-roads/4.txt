@@ -1,0 +1,45 @@
+== 4 | South and West | town-south-west
+
+:: the_south_road
+The south road. Level. Wide. Through the fair. Horses. Lines of them. Tethered. Big. Shiny. Plaited manes. And the horse dealers. In hats. Shouting. And ponies. Dogs. Carts. And people. Leaning on the fences. And they see the fair queen. In white. And stop shouting. And take off their hats.
+And at the end of the road, the inn. Old. Black and white. Timbered. With a great arch. Into a yard. Cobbled. With a gallery round it. Wooden. Upstairs. And people on the gallery. Leaning over. Waiting.
+And a horse. White. Old. Saddled. By the arch. With a dealer holding it. Grinning.
+? You're walking down the wide level south road in white past lines of big shiny tethered horses with plaited manes and dealers in hats who stop shouting and take their hats off for the fair queen, and at the end the old black and white timbered coaching inn has a great arch into a cobbled yard with a wooden gallery full of people waiting, and by the arch an old dealer holds a saddled white horse, grinning.
+* Ride the white horse in through the arch into the inn yard. [rode_horse]
+    You ride the white horse. In through the arch. Into the inn yard. In white. On white. Slowly. And the gallery screams. And cheers. And the horse knows the way. It's done this before.
+* Walk in through the arch leading the white horse by its bridle. [led_horse]
+    You walk in through the arch. Leading the white horse. By its bridle. In white. And the gallery cheers. And the horse puts its nose on your shoulder.
+* Wave the horse away and dance in through the arch to the fiddler. [danced_arch]
+    You wave the horse away. And dance in through the arch. To the fiddler in the yard. In white. And the gallery claps in time. And the dealers laugh.
+-> the_inn_yard
+
+:: the_inn_yard
+The inn yard. Cobbled. Old. With the gallery all round. Upstairs. Wooden. Carved. And people on it. Hundreds. Leaning over. And a fiddler. In the corner. Playing. And a well. In the middle. Stone. With a bucket.
+And a woman. At the door of the inn. Sixty-one. Big. Strong. In an apron. With her arms folded. Bridget.
+bridget: Thirty years. I've kept this inn. And the book. Behind the bar. Every fair queen who came into this yard. Back two hundred years. There's a gap. The last one was before my time.
+bridget: Two ways in. The gallery stairs. Up. Where the old queens danced. Or the bar. Straight in. To the book.
+? In the old cobbled inn yard with hundreds leaning over the carved wooden gallery upstairs, a fiddler in the corner and a stone well in the middle, the strong landlady in an apron at the inn door says she keeps the book of every fair queen who came into this yard for two hundred years, and you can go up the gallery stairs where the old queens danced or straight into the bar to the book.
+* Go up the gallery stairs and dance along the gallery. [to_gallery] -> the_gallery
+* Go straight into the bar to the book. [to_bar] -> the_bar
+* Draw a bucket from the well and drink before you go up to the gallery. [drew_well] -> the_gallery
+
+:: the_gallery
+{if drew_well}
+You draw a bucket from the old well and drink from it, cold, iron-tasting, and the gallery cheers, because that's what the old fair queens did, and then you climb.
+{/if}
+The gallery. Upstairs. Wooden. Old. Running round the yard. Narrow. With a carved rail. And the people on it. Making room. Squeezing back. And you dance. Along it. In white. To the fiddler below. All the way round. And the people clap. In time. And the old boards creak.
+And from the gallery, you can see over the roofs. The whole fair. The four roads. The cross. And the hill. And the beacon.
+And Bridget, below, in the yard, watching. With her arms unfolded now.
+? You're dancing in white all the way round the narrow old carved wooden gallery above the inn yard to the fiddler below while the people squeezed against the walls clap in time and the boards creak, you can see over the roofs to the whole fair, the four roads, the cross and the beacon hill, and the landlady below has unfolded her arms to watch.
+* Stand on the gallery rail above the yard for the whole inn to see. [on_rail] -> book_end
+* Dance down the gallery stairs into the yard and straight into the bar. [danced_down] -> book_end
+* Throw your white roses down to the landlady from the gallery. [threw_roses] -> book_end
+
+:: the_bar
+The bar. Dark. Low. Old. Beams. Black. Brass. Polished. And the smell. Ale. Wood smoke. Two hundred years. And people. Packed. Standing. Holding their glasses. Going quiet.
+And behind the bar, on a shelf, a book. Big. Leather. Old. Cracked.
+And Bridget comes in behind you. And goes behind the bar. And takes it down. And opens it. On the bar. And turns the pages. Names. Dates. Two hundred years. In different hands. And then blank pages.
+? You've come straight into the dark low old bar with its black beams, polished brass and two hundred years of ale and wood smoke, the packed drinkers have gone quiet, and the landlady has taken down the big cracked leather book from the shelf behind the bar and opened it, turning two hundred years of fair queens' names to the blank pages.
+* Climb onto the bar and stand on it while she finds the page. [on_bar] -> book_end
+* Read the old names out loud to the whole bar. [read_names] -> book_end
+* Ask Bridget to write the last name she remembers before yours. [asked_last] -> book_end
