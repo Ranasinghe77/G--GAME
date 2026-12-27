@@ -1,0 +1,94 @@
+== 4 | The Old Bridge | old-bridge-night
+
+:: river_final
+{if took_hamish}
+You climb down the float with Hamish, and run with him through the trees to the river, and the lead boat comes in to the bank under the fairy lights, and you push him onto it. And he stumbles onto the deck in his top hat. And Delphine stands up. And neither of them says anything. And the rowers row on, very quietly, grinning.
+{elif shouted_hamish}
+You stand up on the prow and shout across the park. Hamish! Come to the river! And on the road, through the trees, a top hat turns. And Hamish runs. Down through the park, in the dark, past the couples on the grass. And at the bank, the boat swings in. And he jumps aboard. And Delphine goes very red.
+{else}
+Delphine takes a long breath, by the prow, and says: Tonight. At the bridge. If you're there. And you say: I'll be on the prow.
+{/if}
+And the boat comes out of the park, and round the last bend of the river, and there's the old bridge.
+It's huge. Seven stone arches, ancient, lit gold from below. And it's packed. Thousands of people, all along it, leaning over both parapets. And the embankment on both sides packed too. Because this is where the two parades meet. The boats under the bridge. The floats over it. Every year.
+And in the very middle of the bridge, over the middle arch, a tiny old woman in a lace shawl, with a crown of silver paper and shells on her white hair. Agnes. The first figurehead. Waiting.
+And the lead boat is heading for the middle arch. And on the bridge above it, the tallest float is rolling out to the middle too.
+? The lead boat is gliding towards the middle arch of the packed old bridge, where both parades meet, and the first figurehead is waiting at the top in her crown.
+* Stand on the prow and float straight under the middle arch and out the other side. [under_arch] -> river_end
+* Climb up the old ladder on the arch to the bridge, and come out onto the top in front of everybody. [up_arch] -> bridge_end
+* At the arch, jump to the bridge steps and run up to the tallest float on the bridge. [to_float_last] -> square_end
+
+:: street_final
+{if ran_to_hamish}
+You jump ashore at the park bridge, and run up through the trees in silver, and catch the float, and climb, and tell Hamish. Everything Delphine told you. And he goes very quiet. And then he takes off his top hat, and holds it in both hands, and says: Ten years. Both of us. And laughs, and wipes his eyes.
+{elif megaphone}
+You take his megaphone. And shout across the river. Through the trees. Delphine! Look up! And on the lead boat, Delphine looks up. And sees Hamish, on top of the float, in his top hat, beside you. And he waves. And she waves. And the whole park, which heard, starts clapping.
+{else}
+Hamish takes a long breath, at the top of the float, and says: Tonight. At the bridge. If you're up here with me. And you say: I'll be up here.
+{/if}
+And the float rolls out of the park, round the last bend of the road, and up onto the old bridge.
+It's huge. Seven stone arches, ancient, lit gold. And it's packed. Thousands of people on it, crushing back to make room for the floats. Because this is where the two parades meet. The floats on the bridge. The boats under it. Every year.
+And the tallest float rolls out to the very middle. Over the middle arch. Three storeys up, on top of a tower of flowers, in silver, over the river and the whole city, with the lantern boats coming in under you.
+And at the foot of the float, in the middle of the bridge, a tiny old woman in a lace shawl and a crown of silver paper and shells is looking up at you. Agnes. The first figurehead.
+And the float stops. And the crowd goes quiet.
+? You're on top of the tallest float in the middle of the old bridge where both parades meet, with the lantern boats coming in below and the first figurehead looking up at you.
+* Throw off the cape so it flies over the bridge, and ride the float on into the great square. [rode_on_square] -> square_end
+* Climb down through the flowers to Agnes in the middle of the bridge. [down_to_agnes] -> bridge_end
+* Climb over the bridge parapet and down the old ladder to the lead boat under the arch. [down_to_boat] -> river_end
+
+:: river_end
+You float under the old bridge and out into the dark river, past everybody.
+{if down_to_boat}
+You climb over the parapet, in silver, with thousands of people gasping, and down the old iron ladder on the arch, and drop onto the deck of the lead boat as it slides under, and climb up onto the prow.
+{/if}
+Under the middle arch. Into the dark under the stone. With the lanterns lighting the old wet bricks of the arch gold and silver, and the sound of thousands of people on the bridge overhead, stamping and cheering, echoing down into the arch like thunder. And you stand on the prow, in silver, and shout, and your voice comes back to you from the stone.
+And then out. The other side. Into the night.
+And beyond the old bridge, the river is empty. No crowds. No lanterns but yours. Just the dark water, and the city behind, and ahead, the river widening, going out under the stars towards the sea.
+{if promised_delphine}
+And behind you, on the bridge, Delphine and Hamish are standing together by the parapet, very close, watching you go. Because she said it. You saw her say it, as you went under.
+{elif shouted_hamish}
+And behind you, on the deck, Delphine and Hamish are sitting very close together, saying nothing, holding hands.
+{elif took_hamish}
+And behind you, on the deck, Delphine and Hamish are sitting very close together, saying nothing, holding hands.
+{/if}
+And the rowers ship their oars. And let the boat drift. And you stand on the prow, a silver figurehead, with your arms out, floating out into the dark, past the last houses, past the last lights, and nobody follows, and nobody needs to.
+And the next year, there's a new carving on the prow of the lead boat. A woman, in scales, with her arms out.
+!end the_river
+
+:: square_end
+The street parade carries you into the great square on the top of its tallest float.
+{if to_float_last}
+You jump to the bridge steps as the boat comes into the arch, and run up them, in silver, dripping river, into the crowd, and they lift you, hand to hand, up the side of the float, through the flowers, all the way to the top.
+{/if}
+Off the old bridge. Up the hill. Into the great square of the city. Which is the biggest square you've ever seen, and tonight every inch of it is people. Twenty thousand. Packed shoulder to shoulder. With fireworks going up from the cathedral roof, and bells ringing, and the floats rolling in one by one to the middle.
+And the tallest float last. With you on top. In silver. Three storeys up. Under the fireworks. With every scale on you catching every burst of colour and throwing it back over twenty thousand faces.
+And the square roars.
+{if rode_on_square}
+And the cape you threw off on the bridge has been passed hand to hand all the way up the hill behind the float, and someone at the front holds it up to you, and you lean down and take it, and swing it round your head, and let it go again over the crowd.
+{/if}
+{if promised_hamish}
+And at the foot of the float, Hamish, in his top hat, is standing with Delphine. Because he said it. On the bridge. You saw him say it. And she said it back.
+{elif megaphone}
+And at the foot of the float, Hamish and Delphine are standing together, very close, looking up at you.
+{elif ran_to_hamish}
+And at the foot of the float, Hamish and Delphine are standing together, very close, looking up at you.
+{/if}
+And you dance on the top of the tallest float in the middle of the great square until the last firework, and the newspaper the next morning calls you the Silver Star of the Street Parade, and Delphine never forgives the paper.
+!end the_square
+
+:: bridge_end
+Agnes gives you her crown on the old bridge, between both parades.
+{if up_arch}
+You climb up the old iron ladder on the side of the middle arch, from the lead boat, in silver, with thousands of people leaning over to watch, and come up over the parapet onto the bridge in front of everybody.
+{elif down_to_agnes}
+You climb down through the paper flowers of the float, in silver, all three storeys, to the bridge, in front of everybody.
+{/if}
+And Agnes is standing in the very middle of the old bridge. Seventy-three. Tiny. In her lace shawl. With the river parade under the arch on one side of her and the street parade on the bridge on the other side of her, and thousands of people all round.
+agnes: Fifty years ago, I was the first figurehead on the river. Fifty years I've watched them, every festival. Nobody has ever been on both parades in one night.
+agnes: You crossed every bridge.
+And she takes off her crown. Silver paper. Shells. Old, and fragile, and mended a hundred times.
+agnes: The two parades used to be one. When I was a figurehead. We came together at this bridge, and we stayed together, to the square. Then they argued, and split. Fifty years.
+And she puts the crown on your head.
+agnes: Bring them back together.
+And you stand in the middle of the old bridge, in silver, in a crown of shells, and hold out your hands. One to the river. One to the street. And Delphine climbs up from the boat. And Hamish climbs down from the float. And they each take one of your hands. And then, over your head, each other's.
+And the next year there's one parade. Boats and floats together. All the way to the square. Led by a woman in silver scales, in a crown of shells, walking down the middle of the old bridge.
+!end the_old_bridge

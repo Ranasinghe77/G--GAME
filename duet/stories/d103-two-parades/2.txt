@@ -1,0 +1,61 @@
+== 2 | The First Bridge | river-and-street
+
+:: river_one
+{if last_second}
+You stand on the river wall and wave both of them on. And the crowd shouts: Pick! Pick! And at the very last second, as the lead boat slides past under the wall, you jump. Down. Onto its deck. And the crowd screams.
+{else}
+You jump down onto the lead boat as it pushes off. And Delphine catches you.
+{/if}
+And she helps you up onto the prow. The little railed platform at the very front of the boat, out over the water, where a figurehead would be. And you stand on it. In silver. With your hands on the rail. And the cape floating out behind you. And the boat moves off, slowly, with the lanterns all round you, onto the dark river.
+And it's like flying. Low over the water. With the river sliding under the prow, black and full of light, and the reflections of the lanterns breaking and joining, and the scales of the bodysuit throwing the light back so that you're shimmering every colour at once. A silver fish on the front of a black boat.
+And both banks are crowded. Thousands of people. On the walls. On the steps. At the windows. Waving. Lanterns. Phones. Shouting.
+And ahead, the first bridge. Low. Stone. Crowded with people leaning over the parapet. And a marshal in yellow on the steps under it.
+And on the road beside the river, keeping level with you, the tallest float, its top still empty, and Hamish waving his top hat at you.
+? You're standing on the prow of the lead boat like a figurehead, gliding towards the first bridge, and the tallest float is keeping level with you on the road.
+* Take your hands off the rail and stand on the prow with your arms out as you go under the bridge. [arms_out_bridge] -> river_two
+* Lean right out over the water from the prow and trail the cape in the river. [trailed_cape] -> river_two
+* At the bridge steps, jump off and run up to the road to cross to the float. [crossed_to_street] -> street_two
+
+:: street_one
+You run for the tallest float.
+It's huge. A tower of paper flowers, red and white and gold, three storeys high, on the back of a slow lorry. And at the back, a ladder. Metal. Going straight up through the flowers. And at the very top, a little round platform with a rail.
+And you climb. In the silver bodysuit. With the cape floating. Up the ladder. Through the paper flowers. With the float moving under you and the crowd on the pavement pointing up and screaming. Higher. Higher. Until you come out at the top.
+And there's the whole city. From three storeys up. On top of a tower of flowers. The river beside you, full of lantern boats. The embankment road ahead, full of floats. The crowds on both sides. And the bridges. And far down the river, lit up gold, the old bridge.
+And Hamish, on the road below, in his top hat, shouts through his megaphone: Ladies and gentlemen, the street parade has her!
+And the crowd roars.
+And ahead, the first bridge. And on the river below, the lead boat, its prow still empty, and Delphine standing in it with her arms folded, looking up at you.
+? You're on the platform at the top of the tallest float, three storeys up over the street parade, and the river parade's empty boat is just beside you below.
+* Dance on the little platform at the top so the scales flash over the whole street. [danced_top] -> street_two
+* Climb up and stand on the platform's rail, holding the flagpole, over the crowd. [on_rail] -> street_two
+* At the first bridge, climb down and run down the steps to cross to the boat. [crossed_to_river] -> river_two
+
+:: river_two
+{if crossed_to_river}
+You climb down the back of the float. Through the paper flowers. And run. Down the bridge steps. To the water. And the lead boat slows. And Delphine, grinning, holds out her hand, and you jump down onto the deck, and the crowd on the bridge screams, and the street parade groans, and Hamish takes off his top hat and bows to the river.
+And Delphine helps you up onto the prow.
+{else}
+You come out from under the first bridge into the light. And the people leaning over the parapet behind you are still screaming.
+{/if}
+And the river widens. The second stretch. Past the old warehouses, with their great doors open and people sitting in them with their legs dangling over the water. Past the fish market, where the fishmongers are standing on their stalls in white coats. Past the boatyard, where somebody is ringing the ship's bell.
+And the other boats have come up round the lead boat. Close. On both sides. Rowing boats and barges and the old paddle steamer, all hung with lanterns. And all their passengers are looking at you. On the prow. In silver.
+And from the paddle steamer, a man shouts: Dive! Dive! And everyone on the steamer takes it up. Dive!
+The river is cold and dark and deep here. And the bodysuit would cling. And there's a little landing stage at the second bridge, with a marshal in yellow, and a ladder.
+? You're on the prow of the lead boat in the wider river, the whole paddle steamer is chanting at you to dive, and there's a landing stage with a ladder at the second bridge.
+* Dive off the prow into the lantern-lit river, and climb back aboard by the ladder at the bridge. [dived] -> river_three
+* Stand up on the prow's rail, in silver, and bow to the paddle steamer instead. [bowed_steamer] -> river_three
+* Climb off at the landing stage and run up to the road to cross to the float. [crossed_street_two] -> street_three
+
+:: street_two
+{if crossed_to_street}
+You jump off at the bridge steps. And run up. In silver, with the cape flying. Up the stone steps. To the road. And the tallest float slows. And the dancers on it reach down. And pull you up. And you climb the ladder, through the flowers, to the top. And Hamish, on the road, shouts through his megaphone: The street parade has her! And the crowd roars. And on the river, Delphine throws her lantern pole into the boat in disgust.
+{else}
+The float rolls on past the first bridge. And the crowd on the bridge leans over to look up at you, so close you could touch their hands.
+{/if}
+And the road narrows. The second stretch. Into the old town. Between tall old houses with balconies hung with flags. And every balcony is full. People. Leaning out. Level with you. Close enough to talk to. Three storeys up, on a tower of flowers, rolling slowly past their windows.
+And on one balcony, a party. Twenty people with drinks. And they hold out a glass. To you. Across the gap. And shout: Come over! Come over!
+The gap is a stride. Over the street. Three storeys up.
+And there's a marshal in yellow, on the float's lower deck, holding a rope, shaking her head very hard.
+? You're on top of the tallest float rolling past balconies three storeys up, and a balcony party is holding out a glass to you across the gap.
+* Lean across the gap, holding the flagpole, and take the glass, and drink it on top of the float. [took_glass] -> street_three
+* Dance for the balcony party from the top of the float, so the scales flash in their windows. [danced_balcony] -> street_three
+* Climb down at the second bridge and run down to the river to cross to the boat. [crossed_river_two] -> river_three

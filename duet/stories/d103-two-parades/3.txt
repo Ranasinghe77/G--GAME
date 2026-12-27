@@ -1,0 +1,36 @@
+== 3 | The Third Bridge | river-and-street
+
+:: river_three
+{if crossed_river_two}
+You climb down from the float. Through the flowers. And run down to the river. And the lead boat is waiting at the landing stage. And Delphine holds out her hand, and laughs, and says: You can't make up your mind, can you? And you say: No. And she helps you up onto the prow.
+{elif dived}
+You surface by the landing stage, laughing, cold, with the bodysuit clinging silver and the cape gone dark and heavy, and climb the ladder, and run along the stage, and leap back onto the lead boat as it passes, dripping. And the paddle steamer goes completely wild.
+{else}
+The lead boat slides on, under the second bridge.
+{/if}
+And the third stretch of the river is the dark one. Through the park. With trees on both banks, hanging over the water, hung with fairy lights. And quiet. The crowds thinner here. Couples on the grass. People on blankets, with candles. Swans asleep on the bank.
+And the boat is quieter. The rowers rowing slowly. The lanterns swinging. The river very still, and black, and full of reflected fairy lights, like stars.
+And Delphine sits down beside the prow. And looks up at you. And says, very quietly:
+delphine: Can I tell you something? I've been in love with Hamish for ten years. And I've never said. Every year, the two parades meet at the old bridge, and every year, I don't say.
+And on the road beside the park, through the trees, the tallest float is keeping level. Slowly. With Hamish walking beside it.
+? On the quiet dark stretch of river through the park, your friend on the lead boat has just told you she's been in love with the street parade's marshal for ten years.
+* Tell her to say it tonight, at the old bridge, and promise to stand with her when she does. [promised_delphine] -> river_final
+* Stand up on the prow in the dark, in silver, and shout across the park to Hamish to come to the river. [shouted_hamish] -> river_final
+* Jump ashore at the park bridge and run through the trees to the float to tell Hamish yourself. [ran_to_hamish] -> street_final
+
+:: street_three
+{if crossed_street_two}
+You jump off the lead boat at the second bridge. And run up the steps. And the float is waiting. And the dancers pull you up. And you climb the ladder, again, through the flowers, to the top. And Hamish, on the road, shouts through the megaphone: Make up your mind, Silver! And the whole old town laughs.
+{elif took_glass}
+You drink the glass, on top of the float, with the balcony party cheering, and hand it back across the gap, and the float rolls on.
+{else}
+The float rolls on, out of the old town.
+{/if}
+And the road comes out into the park. The third stretch. Along the edge of the river, under trees hung with fairy lights. And it's quieter. The crowds thinner. Couples on the grass. The float rolling slowly. The lights in the trees almost close enough to touch, from the top.
+And Hamish climbs up the float's ladder. All the way. Slowly. At fifty-eight. In his top hat. And comes out onto the platform at the top beside you. Out of breath. And looks at the river. At the lead boat, through the trees. At Delphine, sitting on its prow.
+hamish: Ten years I've marshalled this parade. Ten years she's run the other one. Every year they meet at the old bridge. Every year, I don't say it.
+hamish: I'm too old to climb up here for a view, Silver. I climbed up here to see her.
+? Up on top of the float in the quiet park, the street marshal has climbed up beside you and admitted he's loved the river parade's organiser for ten years.
+* Tell him to say it tonight at the old bridge, and promise to stand with him. [promised_hamish] -> street_final
+* Take his megaphone, and shout across the river to Delphine to look up. [megaphone] -> street_final
+* Climb down and run to the river with him, and get him onto the lead boat. [took_hamish] -> river_final
