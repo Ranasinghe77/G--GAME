@@ -1,0 +1,59 @@
+== 3 | The Tower | ski-jump-tower
+
+:: the_bottom_gate
+The bottom gate is on the ramp itself, a third of the way up. A wooden platform beside the slide. With a bar. And the slide going down from it, white, wet, steep, to the lip, and the lake.
+And from here, the lake is already a long way down. And the shore. And the boats.
+{if asked_bruno}
+And Bruno has come up. Slowly. On his stiff leg. Up the stairs. To here. And stops. And holds the rail. And looks down. Fifty years.
+{/if}
+And Sunniva, the lifeguard, twenty-seven, on her paddleboard in the lake below, waves her arms. Ready.
+And the shore can see you. On the bottom gate. In red. And they're chanting. Higher! Higher!
+And beside the gate, the stairs go on up the tower.
+? You're on the bottom gate a third of the way up the shining ski jump slide, the lifeguard is ready in the lake below, and the shore is chanting at you to go higher.
+* Keep climbing the stairs to the middle gate. [climbed_on] -> the_stairs
+* Wave to the shore and keep climbing, slowly, so they see every step. [climbed_slow] -> the_stairs
+* Don't slide, go back down, and swim out to the raft in the middle of the lake. [to_raft] -> raft_end
+
+:: the_stairs
+The stairs go up the side of the tower. Wooden. Steep. Wet. Open at the side, with a rail. And with every step, the valley opens out. The lake gets smaller. The boats. The shore. The mountains get bigger. And the wind gets stronger.
+And from the shore, three thousand people watch a red figure climbing the side of the old ski jump.
+{if climbed_slow}
+And you climb slowly. Every step. And they count them. Out loud. Three thousand voices.
+{/if}
+And halfway up, the stairs pass a little window. In the side of the tower. And inside, in the dark, an old room. The jumpers' room. Benches. Pegs. Old wooden skis on the wall. Photographs. Fifty years old.
+And one of them is a young man in a woolly hat, in the air, flying, with his arms back.
+? Climbing the steep open stairs up the side of the tower, you pass a window into the old jumpers' room, with a photograph of a young man flying off this jump fifty years ago.
+* Stop at the window and wave down to the shore from the stairs. [waved_stairs]
+    You stop at the window. And turn. And wave down to the shore. From halfway up the tower. In red. And the shore waves back. Tiny. Three thousand dots. And the wind takes your hair. And you hold on to the rail. And keep going.
+* Go into the jumpers' room and take down the photograph to show the shore. [took_photo]
+    You go into the jumpers' room. And take down the photograph. Of the young man flying. And come out onto the stairs. And hold it up. To the shore. And they can't see it, from down there. But Bruno, at the bottom gate, can. And he puts his hand over his mouth.
+* Run the rest of the way up to the middle gate without stopping. [ran_up]
+    You run the rest of the way. Up the wet stairs. Without stopping. In red. Barefoot. With your heart going and the wind getting stronger. And the shore screams, because from down there it looks like you're running up the side of the sky.
+-> the_middle
+
+:: the_middle
+The middle gate is two thirds of the way up. Another wooden platform. Another bar. And the slide going down from it, longer now, steeper, to the lip, a long way below. And the lake below that. Small. Blue.
+And the wind is strong here. Cold, on your wet skin. And the platform shakes a little in it.
+And you're very high. Higher than you thought.
+And Mirela's voice comes over a loudspeaker on the shore, small and far away: From the middle gate, you'll reach the water. From the top, you'll fly.
+And on the shore, three thousand people go quiet.
+And above you, the last stairs. Narrow. Going up into the top of the tower. To the top gate. Where the old jumpers started.
+? You're on the middle gate two thirds of the way up, the wind is cold and strong, and your friend's voice over the loudspeaker says from the top you'll fly.
+* Keep climbing to the top gate. [to_top] -> top_stairs
+* Sit on the bar, look down for a long time, then climb to the top. [looked_long] -> top_stairs
+* Sit down on the slide here and go from the middle gate. [slid_middle] -> middle_end
+
+:: top_stairs
+The last stairs are narrow and steep and open on both sides. Wooden. Old. Wet from the spray of the slide. Going up the very top of the tower, into the wind. And you climb them. Holding on. In red. And the platform of the middle gate falls away below you.
+And now there's nothing round you but sky. The tower is so high here that the lake is a blue coin below. And the shore a green thread. And the three thousand people a scatter of colour, like confetti thrown on grass. And the mountains, all round, are at your level now. Their snow. Their rocks. Their eagles.
+And the wind is strong. Very strong. Pushing at you. Pulling at your hair. Cold on your wet skin. And the whole tower creaks in it. A long, slow, wooden creak, like an old ship.
+And somewhere far below, faint, from the shore, the crowd has started to clap. Slowly. Together. In time with your steps.
+And at the top of the stairs, the little hut. With its door open. And the water pouring out of it.
+? You're on the last narrow stairs at the very top of the creaking tower in the wind, with the mountains at your level and the whole shore clapping slowly in time with your steps.
+* Climb the last stairs in time with their clapping, step by step. [clapped_steps]
+    You climb the last stairs in time with their clapping. Step. Clap. Step. Clap. And they hear it, somehow, from far below, that you're keeping time with them, and the clapping gets louder. And faster. And you climb faster. And at the top, they roar.
+* Stop on the last step, turn round, and look at the whole valley before you go in. [looked_valley]
+    You stop on the last step. And turn round. And look at the whole valley. Lake. Shore. Mountains. Snow. Sky. From the top of the old ski jump. In red. In the wind. And the clapping stops. Because they can see you've stopped. And for a moment the whole valley is silent, looking at each other.
+* Hold on to the rail with both hands and shout down to the shore that you're going. [shouted_down]
+    You hold on to the rail. Both hands. And lean out. And shout. Down to the shore. As loud as you can. I'm going! And it goes out over the valley. Small. Thin. In the wind. And a second later, three thousand people shout back. And it comes up the hill like thunder.
+-> top_gate
