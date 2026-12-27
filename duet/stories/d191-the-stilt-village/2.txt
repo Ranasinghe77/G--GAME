@@ -1,0 +1,33 @@
+== 2 | The Market Platform | stilt-village-market
+
+:: the_market_platform
+{if took_flowers}
+You come onto the market platform with your arms full of flowers, and the stallholders take them from you one by one and tuck them into your hair and your shell anklet, and laugh.
+{elif into_canoe}
+Nurul brings the canoe in to the market platform steps, and you climb up out of it dripping, and the whole market turns to see.
+{/if}
+The market platform. Big. Square. Wooden. Over the water. On a forest of stilts. With stalls. Fish. Fruit. Cloth. Lanterns. Lit now. And people. Hundreds. And music. A band. On a little stage. And the whole platform swaying. Gently. With all the people.
+And three ways off the market platform.
+A rope bridge. Long. Swaying. High. Over the water. To the long house. The oldest house in the village.
+A walkway. Straight. Past the net racks. To the far platform. Where the drum is.
+And the water. The open lagoon. Off the edge of the platform. Out. Past the last houses. To the reef.
+? You've come onto the big square wooden market platform on its forest of stilts where lanterns are lit over the stalls, a band plays on a little stage and hundreds of people make the whole platform sway, and there are three ways off it: a long high swaying rope bridge to the old long house, a straight walkway past the net racks to the far platform with the drum, or off the edge into the open lagoon towards the reef.
+* Cross the rope bridge to the long house. [to_bridge] -> the_rope_bridge
+* Take the walkway past the net racks towards the far platform. [to_racks] -> the_net_racks
+* Dive off the edge of the market platform and swim for the reef. [to_lagoon] -> the_open_lagoon
+
+:: the_rope_bridge
+{if drank_tea}
+The sweet tea is still warm in you when you step off the market platform onto the rope bridge.
+{/if}
+The rope bridge. Long. High. Swaying. Planks on ropes. With rope rails. Over the water. Between the market platform and the long house. And you step onto it. In turquoise. And it swings. And you hold on. And go. Step by step.
+And the canoes below. Stop. And look up. And the market behind you. Watching. And the long house ahead. On its own. Old. Big. Dark. With carved posts.
+And halfway, the bridge swings. Hard. In the wind off the sea. And two thousand people gasp.
+? You're crossing the long high swaying rope bridge over the water from the market platform towards the old dark carved long house standing on its own, the canoes below have stopped and the market behind is watching, and halfway across the wind off the sea swings the bridge hard and two thousand people gasp.
+* Let go of the rope rails and walk the swinging middle with your arms out. [arms_bridge]
+    You let go of the rope rails. And walk the swinging middle. With your arms out. In turquoise. And the bridge swings. And you swing with it. And the village screams. And then cheers.
+* Sit down on the planks in the middle of the bridge and swing with it. [sat_bridge]
+    You sit down. On the planks. In the middle of the bridge. And swing with it. In turquoise. With your feet hanging over the water. And the canoes below laugh. And cheer.
+* Run the rest of the bridge to the long house as fast as you can. [ran_bridge]
+    You run the rest of the bridge. To the long house. As fast as you can. In turquoise. And the bridge bucks under you. And you make it. And the village roars.
+-> the_long_house_steps

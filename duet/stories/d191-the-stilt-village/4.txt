@@ -1,0 +1,62 @@
+== 4 | The Net Racks and the Lagoon | stilt-village-racks
+
+:: the_net_racks
+The net racks. Long. Wooden. Poles. On stilts. Over the water. With nets. Hung. Drying. Brown. Green. Huge. Like curtains. And the walkway goes through them. Between the hanging nets. And the fishermen. Mending. Sitting. On the planks. With needles. And they look up. At the water queen. Walking between their nets. And grin.
+And the nets move. In the wind. Like walls of a maze. And you walk through them. In turquoise. And people on the walkways see you appear and disappear between the nets.
+And at the end of the racks, the far platform. Close. With the drum.
+? You're walking along the walkway through the long wooden net racks on stilts between huge hanging brown and green fishing nets drying like curtains, fishermen mending them with needles grin up at you, the nets move in the wind like the walls of a maze so the walkways see you appear and disappear between them, and the far platform with the drum is close at the end.
+* Wrap yourself in a hanging net and walk out of it like a catch. [net_catch]
+    You wrap yourself in a hanging net. And walk out of it. Like a catch. In turquoise. Tangled. Laughing. And the fishermen roar. And one of them shouts: Biggest fish of the season.
+* Help a fisherman mend a net before you go on. [mended_net]
+    You help a fisherman. Mend a net. Before you go on. Sitting on the planks. In turquoise. With a needle. And he shows you the knot. And you get it wrong. And then right.
+* Run through the hanging nets so they swing behind you. [ran_nets]
+    You run through the hanging nets. So they swing behind you. In turquoise. And the walkways see a turquoise blur going through the nets. And cheer.
+-> the_fish_trap
+
+:: the_fish_trap
+{if mended_net}
+The fisherman you helped walks you to the end of the racks, and points at your knot in his net, and tells everyone on the walkway that the water queen tied it.
+{/if}
+The old fish trap. At the end of the net racks. In the water. Big. Round. A ring of poles. Bamboo. Tall. Sticking up out of the lagoon. With nets between them. And inside the ring, the water. Clear. And fish. Hundreds. Silver. Circling. Caught. Waiting to be let go. Because on festival night, the trap is opened. And the fish go free.
+And a plank. Across the top of the poles. Narrow. To the gate of the trap. A rope. Tied.
+And the walkways watching. Because the water queen opens the trap. Every festival. The old way.
+? At the end of the net racks the old round fish trap stands in the lagoon as a ring of tall bamboo poles with nets between them and hundreds of silver fish circling in the clear water inside, a narrow plank across the top of the poles leads to the gate rope, and the walkways are watching because by the old custom the water queen lets the fish go free on festival night.
+* Walk the narrow plank across the poles and pull the gate rope. [pulled_gate]
+    You walk the narrow plank. Across the poles. In turquoise. Balancing. And pull the gate rope. And the gate swings open. And the fish go. Out. All at once. A silver river. Into the lagoon. And the walkways cheer.
+* Climb down into the trap and swim with the fish before you open it. [swam_fish]
+    You climb down into the trap. And swim with the fish. Before you open it. In turquoise. In the middle of them. Silver. Circling. Round you. And then you pull the gate. And they go. Past you. Out. Free.
+* Sit on the plank and open the gate slowly so the fish go out one by one. [slow_gate]
+    You sit on the plank. And open the gate slowly. So the fish go out. One by one. Silver. Flicking. Into the lagoon. And the walkways count them. Out loud. And lose count. And laugh.
+-> the_far_platform
+
+:: the_open_lagoon
+The open lagoon. Beyond the last houses. Clear. Shallow. Then deeper. Green. Then blue. Warm. And you swim. In turquoise. Away from the village. And the canoes follow. Some. And then stop. And the village behind you. Lit. Lanterns. Music. Two thousand people. Looking at the water queen swimming away from them.
+And ahead, the reef. White. The surf on it. Breaking. And the sea beyond. And the sun. Going. Red. Into it.
+And Nurul. In her canoe. Beside you. The only one still following.
+nurul: I swim to the reef. Every festival night. Alone. After. You're going the way I go.
+? You've dived off the market platform and are swimming in turquoise away from the lit village across the open lagoon from clear shallows into warm green and blue water, the other canoes have stopped while two thousand people watch the water queen swim away, the white surf of the reef breaks ahead under the setting red sun, and only the fisherwoman's canoe still follows, because she says you're going the way she goes.
+* Swim on all the way to the reef. [to_reef] -> reef_end
+* Climb into Nurul's canoe and let her paddle you to the reef. [into_nurul] -> reef_end
+* Turn back halfway and swim round to the far platform from the water side. [turned_back] -> the_far_platform
+
+:: the_far_platform
+{if turned_back}
+You turn back halfway across the lagoon and swim round the outside of the village to the far platform's water steps, and the crowd on the platform sees you come in out of the sunset and roars.
+{elif pulled_gate}
+The silver river of fish is still pouring out of the trap behind you when you step off the plank onto the far platform.
+{elif net_catch}
+The fishermen are still laughing about their biggest catch of the season as you come off the net racks onto the far platform.
+{elif dropped_gap}
+You climb the far platform's water steps dripping from the swim under the old walkway, and the crowd parts for you.
+{elif asked_plank}
+The old man who laid the plank for you has followed you along the back walkway, slowly, and stands at the edge of the far platform to watch.
+{/if}
+The far platform. At the far end of the village. Big. Round. Wooden. Over the deep water. With a roof. Thatched. On carved posts. And in the middle, the drum. Huge. Wood. Skin. Taller than you. Old. And beside it, an old man. Eighty-eight. Thin. In a white shirt and a sarong. With two sticks. Wooden. Worn. Abu.
+And the whole village. Here now. On the platform. On the walkways round it. In the canoes below. Two thousand people. Waiting. For the drum. At sunset.
+And the sun. Almost gone. A red line. On the reef.
+abu: Sixty years. At sunset. I beat it. Nobody else. The water queen comes. And then I beat it.
+And he holds the sticks. And looks at you.
+? You've reached the big round thatched far platform over the deep water at the end of the village where the huge old wooden drum stands taller than you beside the eighty-eight-year-old headman holding two worn sticks, the whole village of two thousand waits on the platform, the walkways and in the canoes for the sunset drum, and the sun is almost gone.
+* Ask Abu to let you beat the drum for the sunset. [asked_drum] -> drum_end
+* Stand beside the drum while Abu beats it and dance on the platform. [danced_drum] -> drum_end
+* Sit with Abu by the drum and ask him who will beat it after him. [asked_after] -> sticks_end
