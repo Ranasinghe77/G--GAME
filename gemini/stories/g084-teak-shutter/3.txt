@@ -1,0 +1,156 @@
+== 3 | 7:00 PM: Sea Wall | sea-wall
+
+:: flood_table
+Seven o'clock tolls deep off Colombo's distant harbor bell as woven brass veranda lanterns burn vivid gold over twelve watchful regional exporters gathered tight around steaming white porcelain bowls. Warm monsoon breeze whips billowing cardamom vapor across your sleek burnt-coral sleeveless linen sheath — zero woven shawl shielding bare poised shoulders, zero tremor shaking warm knuckles resting calm right beside the brass courtyard speaker jack.
+
+Rival tea broker Nuwan Perera stands taut beside stacked copper kettles gripping his glowing phone rigid — smug ivory linen damp at the collar knowing one clear plug-in exposes his flooded Tuesday cellar truck and freshly forged farm stencils behind Kusal's clay oven before every buyer in the room!
+
+nuwan: Final call before buyers lock export orders, {name}. Pour twelve hot cups taking back your Singapore warning aloud — or hear your own voice echo bitter over every saucer lined along this veranda tonight.
+
+{if nethmi_crate_truth or kusal_stencil_tip or held_speaker_pour}
+Warm brass lantern glare catches every confident angle of your calm smile — primed to turn slick broker threats right back onto Nuwan's own wet-inked ivory cuff live before twelve wide eyes.
+{/if}
+
+Back through carved teak lattice waits Nethmi Jayawardena dark glowing eyes locked electric onto yours holding slender amber cinnamon oil steady — trusting whichever bold turn finishes Colombo tonight.
+
+? Twelve riveted exporters hold breath beneath glowing brass lanterns while Nuwan stalls pale by the speaker jack, Kusal waits dry near terracotta pots, and Nethmi glows electric behind carved teak shutters. How do you finish Teak Shutter?
+* Plug your fearless voice into the brass speaker jack exposing both your honest Singapore warning and Nuwan's wet re-stenciled crates live before twelve stunned buyers. [pick_crate_open] {if nethmi_crate_truth or kusal_stencil_tip or held_speaker_pour} -> end_crate_open
+* Leave Nuwan's glowing screen untouched gliding radiant past brass trays right behind Nethmi's warm teak shutters claiming one scorching fearless kiss while surf booms below. [pick_oil_kiss] -> end_oil_kiss
+* Set the heavy hammered kettle gentle onto teak offering twelve charmed buyers one dazzling serene nod gliding unashamed out toward Colombo's salt monsoon wind completely unowned. [pick_ocean_breeze] -> end_ocean_breeze
+* Lower silent tired eyes beneath bright veranda floods retracting your warning aloud while Nuwan owns the buyer table and Nethmi seals spice vials alone. [pick_damp_tray] -> end_damp_tray
+
+:: shutter_side
+Warm amber wood glow and intoxicating cinnamon-leaf steam bathe the sheltered teak-shuttered alcove five calm paces behind bustling porcelain trays. Beyond carved wooden lattice, twelve discerning tea exporters keep trading low murmurs over amber cups while booming Indian Ocean dusk surf crashes pale white mist across dark coastal rocks below.
+
+Standing barely two breathless feet inside cozy spice warmth, Nethmi Jayawardena sets slender amber glass droppers smooth atop dark cedar letting warm steady fingertips hover close beside your bare wrist without pushing one single heartbeat.
+
+nethmi: Seven o'clock hit right outside those lamps, {name}. Plug Nuwan's wet crate forgery loud over brass speakers — or stay right inside these carved teak shutters tonight because Colombo's monsoon surf waits far hotter once buyers scatter down the sea road.
+
+{if kissed_nethmi_nook or nethmi_crate_truth or glass_smile_nook}
+Dizzy electric fire from that scorching breathless moment behind fragrant cinnamon vials still pulses radiant high behind your ribs — hotter than woven porch lamps or Singapore orders.
+{/if}
+
+Out beside gleaming copper kettles, Nuwan snaps one silver teaspoon bright on porcelain warning closing tasting remarks start any heartbeat now.
+
+? Carved teak shutters illuminate bare burnt-coral linen and slender amber oil vials while Nethmi holds breathless heat inches away and twelve exporters hush outside. Which ending claims Colombo?
+* Step warm inside Nethmi's open reach lacing bare fingers tight beside glowing cedar bottles before pulling her fearless into a scorching kiss behind warm teak shutters. [shutter_pick_love] -> end_oil_kiss
+* Flash Nethmi one dazzling wicked wink swearing Nuwan's wet forgery bursts inside sixty seconds before striding radiant beside brass speakers to expose wet crates live. [shutter_pick_power] {if nethmi_crate_truth or kusal_stencil_tip or held_speaker_pour} -> end_crate_open
+* Squeeze Nethmi's warm knuckles radiant once smiling serene before drifting unashamed past wide garden gates into Colombo's roaring sea wind completely unowned. [shutter_pick_free] -> end_ocean_breeze
+* Pull stiff backward away from warm spice shadow letting sudden weary silence smother both glowing teak warmth and bright veranda light tonight. [shutter_pick_ruin] -> end_damp_tray
+
+:: surf_pause
+Cool salt spray and damp palm-frond breeze swirl fresh along whitewashed garden stone ten quiet paces clear of glowing brass lanterns and bustling porcelain tea bowls. Out past dark boulders, booming Indian Ocean swells glimmer pale silver beneath deep slate storm clouds while yellow sea-wall streetlamps twinkle soft down curving coastal asphalt.
+
+Pausing one clear breathless beat beside cool coral stone settles racing pulse enough to savor every honest angle lying bright behind you: your Singapore warning stemmed from real damp burlap at the wharf; Nuwan panicked over Tuesday's flooded cellar and hastily re-stenciled wet crates under your plantation mark; and Nethmi stands fierce and unguarded behind carved teak shutters waiting to watch whether brave fire beats silent retreat tonight. Far down the curving harbor road, fishing lanterns bob gently against black ocean horizon echoing calm beside relentless surf.
+
+? Misty coastal swells shimmer pale below coral stone while glowing brass lanterns, twelve attentive buyers, and Nethmi's warm cinnamon alcove pull hard behind bare burnt-coral linen. Where do you step back inside?
+* Stride tall right onto bright veranda tiles beside the brass speaker jack ready to expose Nuwan's wet crate forgery live. [returned_flood_surf] -> flood_table
+* Slip brisk past carved teak shutters right inside Nethmi's warm spice alcove choosing electric honesty over broker games tonight. [returned_shutter_surf] -> shutter_side
+* Push wide carved garden gates open stepping silent down wet sea-wall pavement leaving twelve traders whispering over soaked crates overhead. [exited_surf_ruin] -> early_surf_ruin
+
+:: early_surf_ruin
+Cool dark sea-wall pavement gleams damp beneath misty yellow streetlamps shutting out woven brass lanterns, fragrant cinnamon leaf steam, and twelve discerning buyers gathered warm behind carved teak shutters. Salty night ocean wind chills bare burnt-coral linen straps as roaring swells smash white foam ceaseless across dark coastal rocks ahead.
+
+No slick broker hurries past garden palms calling your name. No fiery spice blender pushes carved shutters wide following your sandals down wet road.
+
+High back behind slatted teak wood, Nuwan Perera owns the glowing tea table smooth — spinning polished calm assurance celebrating loyal export standards while fresh black stencil ink finishes drying safely behind Kusal's clay oven under *your* farm name. Inside dim amber glow, Nethmi Jayawardena presses corks tight quiet alone packing fragile glass vials neatly away without glancing once down the dark sea avenue.
+
+? Pale sea-wall lamps shimmer misty across wet coastal stone while deep Indian Ocean breakers thunder ceaseless beside iron railings. How do you walk out the silence?
+* Smooth cool linen straps telling yourself slipping clear past carved gates avoided ugly public speaker noise tonight. [walked_surf_ruin]
+    Cool salt wind drifts silent beside your sandals toward dark harbor lights.
+* Glance once backward toward pale glowing teak shutters admitting silent pride handed Nuwan both the export table and your farm mark untouched. [watched_surf_ruin]
+    Twelve silhouettes blur pale behind woven brass veranda lamps overhead.
+* Swear fiercely beside booming black surf never to yield bright porch boards silent when slick brokers forge marks next time. [swore_surf_ruin]
+    Colombo settles humid, salty, and unforgiving beneath wide rolling waves.
+
+!end ocean_mist
+
+:: end_oil_kiss
+You skip sparring another tired minute over broker screens or chasing approval across Singapore hotel lists.
+
+Luminous and unashamed in sleek burnt-coral sleeveless linen beneath glowing brass porch lamps, you leave Nuwan hovering rigid beside his quiet speaker jack, glide five unhurried smiling strides past twelve startled exporters, and step directly inside Nethmi Jayawardena's warm fragrant teak alcove.
+
+"Play the Singapore clip till sunrise if you want, Nuwan," you call vibrant, clear, and fearless back across steaming porcelain trays. "Just ask Kusal before buyers leave whose wet crates dry behind his clay oven tonight — I found far better company behind warm shutters."
+
+Instant electric gasps ripple lively through twelve leaning traders! Blunt kiln-maker Kusal Fernando lets out one dry roaring laugh lifting his dark tea cup proud toward the shutters while Nuwan freezes pale chalk behind ivory linen wholly stripped of leverage!
+
+Behind carved teak wood fragrant with crushed cardamom and warm cinnamon leaf, Nethmi breaks out into one breathtaking unstoppable grin setting both slender glass droppers neat onto dark cedar. Catching your wooden belt buckle steady with warm palms, she pulls your mouth blazing, bold, and fearless onto hers right beneath glowing amber lanterns!
+
+Joyful surprised applause ripples warm across painted courtyard tiles while roaring monsoon surf booms celebratory below the sea wall! Above dark swaying palm crowns, warm porch lanterns sway easy against deep violet clouds as cardamom steam curls sweet between smiling guests and cool spray sparkles on stone.
+
+nethmi: Traders drift out inside twenty minutes, {name}. Once gates latch quiet against ocean mist, I blend fresh night cardamom oil right beside warm teak shutters just for us.
+
+? Glowing amber wood light and joyful porch applause wrap bare burnt-coral linen while Nethmi holds steady heat around your waist and salt surf booms below coral stone. How do you seal the blend?
+* Laugh breathless against her warm cream silk shoulder promising never to leave another Friday monsoon evening unshared past dusk. [kept_nethmi_oil]
+    Warm cinnamon light glows rich, fearless, and endlessly electric beside one overdue yes.
+* Uncork one fragrant glass vial together stealing a fierce second kiss beneath glowing teak shutters while buyers smile warm. [second_kiss_oil]
+    Colombo gleams amber, unguarded, and wholly yours beneath night surf sky.
+* Lift one steaming porcelain cup bright toward Kusal Fernando thanking him dry for solid kiln stone and honest coastal eyes. [saluted_kusal_oil]
+    The blunt landlord nods proud smiling easy beside terracotta jars.
+
+!end oil_kiss
+
+:: end_crate_open
+You refuse to let one slick broker in ivory linen twist cautious honesty into a public porch spectacle while sneaking water-damaged crates under your plantation mark behind garden walls.
+
+Standing tall and unblinking beneath glowing brass veranda lanterns in sleek burnt-coral sleeveless linen, you meet Nuwan's stunned dark gaze calm — then plug one steady bare palm hard onto the brass courtyard microphone toggle sending clear vibrant resonance ringing across twelve frozen porcelain bowls!
+
+"Before anybody locks export contracts tonight, quick Colombo honesty," you speak serene, vivid, and unmistakable above distant ocean surf. "Yes, I privately warned Singapore last week that Nuwan's wharf samples smelled damp — honest call, wholly mine. Now step two yards behind Kusal's terracotta kiln oven and inspect *two water-ruined crates from Tuesday's cellar flood* freshly re-stenciled under my farm mark!"
+
+Explosive shocked hush slams tight across painted courtyard tiles! Every single exporter and boutique hotelier swings wide alarmed eyes onto Nuwan paling chalk stiff behind ivory cuffs as blunt landlord Kusal Fernando steps heavy beside dark garden foliage confirming dry: *"Wet stencil ink still smears right onto your thumb if you brush box one. Better pack your samples before rain returns, Nuwan."*
+
+"I — warehouse roof drains backed up unexpectedly!" Nuwan stammers breathless backing clumsy clear of hammered kettles while chilly disappointed murmurs ripple around twelve seasoned traders turning cool shoulders off his ivory linen. A junior buyer quietly slides Nuwan's printed price sheet underneath his napkin without speaking one polite farewell word.
+
+Beside half-open carved teak shutters, Nethmi Jayawardena bursts out laughing wild and triumphant striding radiant right beside your bare burnt-coral shoulder — pouring two fresh cups of fragrant cinnamon-spiced amber Ceylon bright under glowing lamps as twelve delighted buyers erupt into booming respectful applause bouncing high off dark coastal palms!
+
+? Glowing brass lanterns turn fierce triumph across painted courtyard tiles while Nuwan retreats defeated out garden gates and Nethmi grins wicked beside your bare linen strap. How do you crown the reversal?
+* Take center veranda table smiling poised beside Nethmi as twelve thrilled exporters toast honest coastal harvest loud. [claimed_veranda_power]
+    Honest tea trade burns proud, fair, and fiercely yours above Indian Ocean surf.
+* Clink warm porcelain tea bowls brisk with Kusal Fernando honoring blunt kiln honesty and zero soggy stencil bluffs. [toasted_kusal_power]
+    The breezy courtyard hums bright, transparent, and electric beneath brass glare.
+* Flash Nethmi one sizzling wicked grin whispering Singapore's hotel buyer just found two cleaner farms to book together all winter. [booked_singapore_power]
+    Ocean breeze sweeps rich cardamom scent cheerful across glowing tiles until midnight.
+
+!end crate_open
+
+:: end_ocean_breeze
+Deep rolling monsoon twilight paints Colombo's coral-stone sea wall shimmering indigo and bronze as you realize neither slick broker threats nor Singapore hotel orders own one radiant breath of your Friday evening.
+
+Standing luminous and poised beneath woven brass lanterns in sleek burnt-coral sleeveless linen, you lay the heavy hammered teapot gentle across dark teak wood, offer Nethmi one radiant glowing smile and Kusal one dry wave — then glide tall right past Nuwan's stiff ivory cuff through wide carved garden gates wholly unashamed without reaching once for any borrowed wrap or shawl.
+
+"Keep the veranda warm, Colombo," you laugh bright, buoyant, and untamed above twelve quiet buyers. "Ocean salt wind down by the sea wall smells far cleaner past these gates than damp burlap ever did."
+
+Without rushing one shy sandal or glancing nervous backward across porcelain cups, you step calm along damp coastal pavement tasting roaring monsoon surf cooling bare burnt-coral shoulders electric and freer than you felt all season. Overhead behind glowing slatted teak, twelve charmed traders send soft surprised applause floating bright through warm salt air. Down along the rocky shore ledge, pale spray drifts sweet over warm concrete catching golden flashes from passing evening buses.
+
+? Misty yellow sea-wall streetlamps gild damp coastal stone while booming Indian Ocean breakers tumble white across dark shore below. How do you ride the freedom?
+* Breeze unhurried along wide stone sea-wall rails smiling easy wholly unbothered by wet broker stunts fading behind shutters. [walked_sea_free]
+    Zero re-stenciled crates hold one ounce of weight beneath vast stormy sky.
+* Pause calm watching white monsoon surf shatter pale silver against ancient harbor stones far beyond palm silhouettes. [watched_waves_free]
+    Evening hums vibrant, fearless, and led solely by your own calm sandals.
+* Turn smiling breezy beneath warm glowing corner lamps spotting Nethmi jogging bright downhill carrying two warm spiced cups and one amber vial. [spotted_nethmi_free]
+    Some bold exits pull the very best spice right down damp coastal roads.
+
+!end ocean_breeze
+
+:: end_damp_tray
+Harsh bright veranda bulbs turn pale and exhausting right across bare burnt-coral sleeveless linen as sudden bitter weariness smothers every fierce spark pulsing behind your ribs. Over booming dark ocean surf beyond the garden wall, even fragrant cardamom and sweet roasted cinnamon feel heavy and distant tonight.
+
+Sparring loud over brass speakers before twelve calculating exporters feels far too steep right now — even knowing silence hands Nuwan Perera effortless control over both the buyer table and wet forged stencils hiding behind Kusal's kiln.
+
+Lowering stiff eyes downward toward steaming white saucers without exposing Tuesday's cellar flood or stepping warm behind Nethmi's carved teak shutters, you pour twelve mechanical trembling cups while Nuwan slides smooth forward gripping the brass speaker toggle.
+
+"Forget last week's warning, everyone," you murmur dull and hollow past his tailored ivory cuff. "Nuwan's highland shipment stayed fine — I spoke too fast before tasting."
+
+A swift triumphant smirk blooms smug across Nuwan's tanned mouth as he pats the tray twice loud, spinning polished patronizing praise celebrating bar forgiveness across twelve startled exporters while letting every buyer present assume timid guilty jealousy drove you quiet beside porcelain. Several traders quietly tuck tasting notes away without glancing twice at your burnt-coral sheath once his smooth words take the porch.
+
+Beside terracotta planter pots, Kusal Fernando shakes his blunt head slow turning calmly back toward clay jars without forcing one fight you refused to wage yourself. Behind slatted teak wood, Nethmi Jayawardena holds your shrinking silhouette silent two long aching heartbeats — heavy disappointed shadow dimming fierce dark eyes before pressing glass corks tight quiet alone, latching warm carved shutters shut behind her.
+
+? Polite hushed murmurs honor Nuwan's ivory linen under bright brass bulbs while cool monsoon draft chills bare linen retreating silent past carved garden gates. How do you absorb the quiet loss?
+* Walk numb along damp sea-wall pavement admitting bitterly silence only handed a slick broker another stolen harvest week unchallenged. [walked_damp_ruin]
+    Cool salt wind bites keen past bare shoulders beneath dark swaying palms.
+* Glance once backward at latched glowing teak shutters knowing Nethmi's fiery spice spark dimmed muted inside silence tonight. [watched_shutter_ruin]
+    Some warm blends snap cold once fear refuses to plug into the speaker.
+* Promise fiercely beside dark ocean spray never to yield bright teak verandas silent to wet forged stencils again. [swore_veranda_ruin]
+    Colombo settles humid, salty, and unforgiving over dark rolling surf.
+
+!end damp_tray
