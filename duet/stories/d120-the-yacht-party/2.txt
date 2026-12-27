@@ -1,0 +1,64 @@
+== 2 | Upstairs | yacht-upper-decks
+
+:: upper_decks
+You climb the spiral staircase. Up. Past the sun deck. And come out on the top of the yacht, in the evening air, with the whole harbour spread out below, and the quay, and the town, and the hills, and the sea going pink.
+And the quay can see you. Five thousand people. You're higher than the harbour wall. Higher than the lighthouse. The highest person in the harbour.
+And there are two dares up here.
+Forward, the helipad. A great flat circle, painted with a white H, at the very front of the top deck, with nothing round it at all. No rail. Just a low lip. And a wind sock.
+Aft, down a few steps, the sun deck. With a jacuzzi. Round. Steaming. Lit blue. Looking straight out over the stern at the whole quay.
+? You're on the top deck of the yacht, the highest point in the harbour, with the railless helipad forward and the steaming jacuzzi aft, both in full view of the quay.
+* Go forward to the helipad. [to_helipad] -> the_helipad
+* Go forward, and drop the kaftan on the steps before you go. [helipad_kaftan] -> the_helipad
+* Go aft, down the steps, to the jacuzzi. [to_jacuzzi] -> the_jacuzzi
+
+:: the_helipad
+{if helipad_kaftan}
+You drop the kaftan on the steps. And walk out onto the helipad in the white swimsuit.
+{else}
+You walk out onto the helipad. In the gold kaftan.
+{/if}
+And it's like standing on a stage built in the sky. A great flat circle. White H. No rail. The wind coming off the sea. And the whole harbour below. And the quay, five thousand people, looking straight up at you.
+And in the middle of the H, you stop.
+And the yacht's floodlights come on. All of them. Pointing up. At the helipad. At you. White. Blazing. So the whole harbour, the whole town, can see a woman standing in the middle of a white H on top of the biggest yacht they've ever seen.
+And the quay roars.
+? You're standing in the middle of the helipad on top of the yacht in the blaze of its floodlights, with the whole harbour roaring below.
+* Lie down in the middle of the H with your arms and legs out, like a landing sign. [landing_sign]
+    You lie down. In the middle of the H. Arms and legs out. Like a landing sign. In white. In the floodlights. And from the quay, and the hills, and the lighthouse, people can see a woman making a star on top of a yacht. And somebody on the harbour wall flashes a torch at you. Land here. And then everybody does.
+* Dance on the helipad to the band below, in the floodlights, right to the edge. [danced_edge]
+    You dance. On the helipad. To the band below. In the floodlights. Right to the edge. Where the low lip is. And the drop to the deck. And back. And the quay screams every time you go near the edge. And Teddy, on the bridge below, shouts something that you don't hear.
+* Walk to the very front edge, and stand there with your toes over the lip. [toes_over]
+    You walk to the very front edge. And stand there. With your toes over the lip. Over the drop. Looking out. Over the bow. Over the harbour mouth. To the sea. And behind you, the floodlights throw your shadow out over the water, a hundred feet long. And the quay goes very quiet.
+-> upper_meet
+
+:: the_jacuzzi
+You go down the steps to the sun deck. To the jacuzzi. Round. Steaming. Lit blue from inside. Bubbling. With a little bar beside it, and a barman in white. And beyond it, over the stern, nothing but the quay. Five thousand people. Close enough, from up here, to see faces.
+{if went_up_trail}
+And the kaftan, trailing behind you on every step of the spiral, has collected a fan club of guests who followed it up.
+{/if}
+And you step out of the gold sandals. And slip off the kaftan. And step into the jacuzzi. In the white swimsuit. Into the hot bubbling water. Facing the quay.
+And the quay sees. And whistles. And cheers. And somebody starts a chant.
+And the barman, very seriously, hands you a glass of champagne. And a strawberry.
+? You're in the steaming blue jacuzzi on the sun deck in a white swimsuit, facing the whole quay, and the barman has handed you champagne and a strawberry.
+* Raise your glass to the whole quay and drink it in one. [toasted_quay]
+    You raise your glass. To the whole quay. And drink it. In one. And the quay cheers. Five thousand people. Raising their own drinks, cans, ice creams, back at you. And the barman refills it. And you raise it again. And the quay raises again. And this goes on for some time.
+* Sit up on the edge of the jacuzzi, steaming, and wave to the faces on the quay. [sat_edge_wave]
+    You sit up on the edge of the jacuzzi. In the evening air. Steaming. In white. And wave to the faces on the quay. And they wave back. And you can see them. A woman on her friend's shoulders. A woman with a dog. A fisherman with his cap off. And you wave to each one.
+* Invite the five guests nearest the steps into the jacuzzi with you. [invited_guests]
+    You invite the five guests nearest the steps into the jacuzzi. And they look at each other. In their linen. And then they come. Clothes and all. Into the hot bubbling water. Laughing. And now there are six of you in the jacuzzi, and the quay is screaming, and the barman is opening more champagne.
+-> upper_meet
+
+:: upper_meet
+And then the owner comes up.
+Slowly. Up the spiral staircase. On a stick. An old man. Seventy-two. In a white dinner jacket. With white hair. And a face that hasn't smiled in a while. Augustus. Who has not left his cabin at one of his own parties for ten years.
+And he stands at the top of the stairs. And looks at you. And at the quay, roaring. And at the floodlights. And at his yacht, full of people laughing.
+augustus: Ten years, I've sat in my cabin while they partied. I'm selling her in the autumn. I thought she was done.
+augustus: I heard the quay. I haven't heard it like that since my wife was alive. She used to stand on the bow at midnight.
+And he holds out his arm. For you to take.
+? The old owner has come up from his cabin for the first time in ten years because he heard the quay roaring, and he's holding out his arm to you.
+* Take his arm and walk him round the top deck so the whole quay sees him. [walked_augustus]
+    You take his arm. And walk him round the top deck. Slowly. In the floodlights. So the whole quay sees him. And they do. And they know who he is. And they cheer him. Five thousand people. For the old man in the white jacket. And he stops. And lifts his stick to them. And smiles.
+* Get him a glass of champagne and sit with him on the steps above the quay. [sat_augustus]
+    You get him a glass of champagne. And sit with him. On the steps. Above the quay. Him in his white jacket. You in white. And he tells you about the yacht. And his wife. And the bow. And the quay watches the two of you talking, and goes quiet, as if it can hear.
+* Ask him to dance, there on the top deck, in front of the quay. [danced_augustus]
+    You ask him to dance. On the top deck. In front of the quay. And he laughs. And puts down his stick. And dances. Slowly. In the floodlights. With the band coming up from below. And the quay, very slowly, starts to sway with you.
+-> the_bow_scene
