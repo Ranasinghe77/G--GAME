@@ -1,0 +1,30 @@
+== 1 | The Boathouse | river-boathouse
+
+:: the_boathouse
+The boathouse is old. Brick. Long. Right on the river, with big doors opening straight onto a ramp that goes down into the water. And inside, boats. Racks and racks of them. Long. Thin. Shining. Eights. Fours. Singles. Hanging from the ceiling. Stacked on the walls. And oars. Hundreds of them. Painted emerald and gold. The club colours.
+And through the big doors, the river. Wide. Brown. Glittering. And on both banks, people. More than you've ever seen. A hundred thousand. On the towpaths. On the walls. On the bridges. On balconies. Hanging out of windows. Waving flags.
+And Hattie, thirty-three, the captain, in her own rowing suit and a club blazer, with forearms like a docker's, holds up yours.
+A rowing suit. Emerald green. With a gold band round the middle and gold stripes down the sides. Close. Long sleeves. High neck. All in one piece. And emerald socks. And a little gold cap.
+hattie: The guest of honour goes where the race goes. The landing stage. The start. The bridge. The finish. The prizes. In the colours. A hundred thousand people. Every one of them knows what emerald and gold means.
+hattie: Every boat you get in, the crew puts you ashore the second you ask. That's the rule.
+And at the back of the boathouse, under a canvas cover, something old and wooden and brass, with a funnel. And an old man in a flat cap is polishing it.
+? You're in the old rowing club boathouse with the river glittering outside and a hundred thousand people on the banks, your friend the captain is holding up an emerald and gold rowing suit, and an old man is polishing something with a funnel under a canvas cover.
+* Put the suit on and walk down the boathouse ramp to the landing stage, where the crowds are. [to_landing] -> the_landing
+* Put the suit on and ask the old man what's under the canvas. [asked_canvas] -> the_steam_launch
+* Put the suit on and stand in the big doors for a minute so the far bank sees the club colours. [stood_doors] -> the_landing
+
+:: the_landing
+{if stood_doors}
+You stand in the big doors of the boathouse. In emerald and gold. And the far bank sees you. And a roar comes across the water. And flags go up. Emerald and gold. All along the bank.
+{/if}
+The landing stage is a long floating pontoon in front of the boathouse, rocking on the water, crowded with crews in their colours carrying their boats down upside down on their shoulders. And people. Spectators. Squeezed onto the end of it. And the towpath behind, packed.
+And a river bus is moored at the far end. Big. White. With two decks. Full of people. And a sign on it: Direct to the Finish.
+And along the pontoon, the crews stop to look at the guest of honour. And put their boats down. And clap.
+And somebody from the towpath shouts: Give us a twirl!
+? You're on the long floating landing stage in front of the boathouse in your emerald and gold rowing suit, the crews have put down their boats to clap, the towpath wants a twirl, and the river bus to the finish is waiting at the end.
+* Give the towpath a slow twirl on the end of the pontoon. [twirled]
+    You give the towpath a slow twirl. On the end of the pontoon. In emerald and gold. And the pontoon rocks. And you nearly fall in. And don't. And the towpath roars.
+* Walk the whole length of the pontoon past every crew, shaking hands. [shook_hands]
+    You walk the whole length of the pontoon. Past every crew. Shaking hands. Forty rowers. Big hands. Wet hands. And at the end, a crew from another club in red picks you up and puts you down again, laughing.
+* Step onto the river bus to the finish. [took_bus] -> the_river_bus
+-> the_start
