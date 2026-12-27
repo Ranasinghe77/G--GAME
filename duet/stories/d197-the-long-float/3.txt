@@ -1,0 +1,45 @@
+== 3 | The West Arm | long-float-west
+
+:: the_cave_arch
+The cave arch. The river. Going into the cliff. Through a cave. A tunnel. Limestone. White. Then grey. Then dark. And cool. And the floaters. Ahead of you. Gone into it. Their voices. Echoing. And lights. Strings of them. Hung inside. Little. Gold. On the rock.
+And you float in. In orange. And it's dark. And cool. And the light goes. And the gold lights. Overhead. Like stars. And the water. Black. Smooth. And your voice. When you laugh. Comes back. A hundred times.
+And the floaters. All round you. In the dark. Singing. Something. The cave makes it huge.
+? You're floating in orange into a limestone cave where the river runs through a tunnel in the cliff from white to grey to dark and cool, strings of little gold lights hang on the rock overhead like stars above the smooth black water, your laugh echoes back a hundred times, and the floaters all round you in the dark are singing something the cave makes huge.
+* Sing with them as loud as you can. [sang_cave]
+    You sing with them. As loud as you can. In orange. In the dark. You don't know the words. Nobody does. And the cave makes it huge. And four thousand voices. Echoing. And you come out the other end. Still singing.
+* Lie back on your ring and look up at the lights in silence. [lay_cave]
+    You lie back. On your ring. And look up. At the lights. In silence. In orange. And the floaters see. And go quiet. One by one. And the whole cave goes quiet. Just the water. Dripping. And the gold lights. And you float out into the sun.
+* Slip off your ring and swim through the dark cave. [swam_cave]
+    You slip off your ring. And swim. Through the dark cave. In orange. Under the gold lights. In the cool black water. Pushing your ring ahead of you. And the floaters cheer. In the dark. And it echoes.
+-> the_sand_beach
+
+:: the_sand_beach
+{if sang_cave}
+You come out of the cave into the sun still singing, and the people on the beach ahead hear it and start singing too.
+{elif swam_cave}
+You climb back onto your ring as you come out of the cave, blinking in the sun, and the floaters round you are still cheering.
+{/if}
+The sand beach. After the cave. In the sun. Again. Bright. A curve of sand. White. On the inside of a bend. And trees. And a little bar. Wooden. With a roof of reeds. Music. Drinks. Ice cream. And people. Lying. In the sun. On towels.
+And the floaters. Pulling in. Some of them. To rest. To drink. To eat. And some floating on.
+And the bar. Calls. River queen. Stop. Stay. Dance.
+And down the river, the rapids. Small. White. Splashing. And beyond, the town. Its bridges. Its quay. Its walls. And the crowd. Waiting.
+? You've come out of the cave into the sun at a curve of white sand on the inside of a bend where a little reed-roofed bar plays music and sells drinks and ice cream, people lie on towels and some floaters pull in to rest while others float on, the bar calls for the river queen to stop and stay and dance, and down the river small white rapids lead on to the town's bridges and quay where the crowd is waiting.
+* Float on down the river towards the rapids and the town. [floated_on] -> the_rapids
+* Pull in to the beach and stay. [stayed_beach] -> beach_end
+* Pull in for one ice cream, then float on towards the rapids. [ate_ice] -> the_rapids
+* Dance once at the bar in your orange swimsuit, then stay on the beach. [danced_bar] -> beach_end
+
+:: the_rapids
+{if ate_ice}
+You float on licking an orange ice cream on your orange ring, and the floaters round you laugh, and you finish it just before the first white water.
+{/if}
+The rapids. Small. But fast. White water. Rocks. Under the surface. And the river. Narrowing. And speeding. And the floaters ahead. Bouncing. Spinning. Screaming. Laughing. And people on the rocks. Watching. Cheering. Throwing ropes. To the ones who get stuck.
+And you go in. In orange. On your ring. Fast. Spinning. Bouncing. Hitting a rock. And spinning the other way.
+? You're going into the small fast rapids in orange on your ring where the river narrows over hidden rocks and floaters ahead bounce and spin screaming and laughing while people on the rocks cheer and throw ropes to anyone who gets stuck, and you hit a rock and spin the other way.
+* Hold on and let the rapids spin you all the way down. [spun_down]
+    You hold on. And let the rapids spin you. All the way down. In orange. Round. And round. Bouncing. Splashing. Screaming. And the rocks cheer. And you come out the bottom. Dizzy. Soaked. Laughing.
+* Let go of your ring and swim the rapids. [swam_rapids]
+    You let go of your ring. And swim the rapids. In orange. Through the white water. Fast. And the rocks scream. And throw a rope. And you don't take it. And come out the bottom. And your ring comes after you.
+* Grab a thrown rope and get pulled to the rocks, then jump back in. [took_rope]
+    You grab a thrown rope. And get pulled. To the rocks. In orange. And climb out. And stand. On the rock. And wave. And the crowd cheers. And you jump back in. Into the white water.
+-> quay_end
