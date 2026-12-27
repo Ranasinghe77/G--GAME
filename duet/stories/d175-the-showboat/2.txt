@@ -1,0 +1,44 @@
+== 2 | Up on Deck | showboat-promenade
+
+:: the_promenade_deck
+{if leaned_landing}
+You lean over the rail of the landing, and both flights see you, and both flights cheer, and then you turn and climb up into the night air.
+{/if}
+The promenade deck. Open. Wide. Wooden. Running all round the boat. With a white rail. And deckchairs. And lanterns. Hanging. Swinging. And the river. All round. Wide. Dark now. Warm. With the moon coming up. And the bank. Black. Trees. And sometimes a light. A farmhouse. A little town. People on a jetty waving.
+And guests on the deck. Hundreds. Leaning on the rail. Drinking. In the warm wind.
+And you walk the deck. In silver. And the moon catches the sequins. And the lanterns. And people on the bank see a silver figure on the steamer. And wave.
+And at the front, a stair. Up. To the wheelhouse. White. With big windows. And a light. And at the back, a ladder. Up. To the top of the paddlewheel box. Huge. Red. Turning below it.
+? You're walking the wide open promenade deck of the paddle steamer in silver under swinging lanterns and a rising moon while hundreds of guests lean on the rail and people on the dark bank wave, and there's a stair up to the lit white wheelhouse at the front and a ladder up to the top of the huge red paddlewheel box at the back.
+* Climb the stair at the front to the wheelhouse. [to_wheelhouse] -> the_wheelhouse
+* Climb the ladder at the back onto the paddlewheel box. [to_paddlebox] -> the_paddlewheel_box
+* Walk the whole deck round once first, then climb to the wheelhouse. [round_deck] -> the_wheelhouse
+
+:: the_wheelhouse
+{if round_deck}
+You walk the whole deck round once, slowly, past every deckchair and every lantern, and the guests on the rail follow you all the way round and up to the foot of the wheelhouse stair.
+{/if}
+The wheelhouse. High. At the front of the boat. White. Wood. With windows all round. And brass. Everywhere. Polished. And the wheel. Huge. Wooden. Taller than you. With spokes. And an old man at it. Eighty. In a white cap. With a white beard. And a pipe. Not lit. Eustace.
+And the river ahead. Through the windows. Wide. Silver now. Under the moon. Curving away. Between the dark banks. And the guests on the deck below. Looking up. At the wheelhouse windows. At the silver figure inside.
+eustace: Fifty years. Last night of the season. Nobody but me at this wheel on the last night. Ever.
+eustace: The bend's coming. Big one. Hold on.
+? You're in the high white brass-filled wheelhouse at the front of the boat beside the white-bearded old captain at the huge wooden wheel, the moonlit river curves away ahead between dark banks, guests below are looking up at you through the windows, and he says the big bend is coming.
+* Ask Eustace if you may take the wheel for the bend. [asked_wheel]
+    You ask Eustace if you may take the wheel. For the bend. And he looks at you. For a long time. And takes his pipe out of his mouth. And steps aside.
+* Stand in the front window of the wheelhouse for the guests below. [front_window]
+    You stand in the front window of the wheelhouse. For the guests below. In silver. In the moonlight. And they cheer. And Eustace laughs. And then says: Now. Hold on to this.
+* Pull the steam whistle cord for the bend. [pulled_whistle]
+    You pull the steam whistle cord. For the bend. And it screams. Out. Over the river. Over the banks. And every light on the bank comes on. And Eustace roars with laughter. And then says: Here. Steer.
+-> wheel_end
+
+:: the_paddlewheel_box
+The paddlewheel box. At the back of the boat. Huge. Red. Curved. Like a half moon. Over the great paddlewheel. And the ladder goes up the side of it. And you climb. In silver. And come out on the top. Narrow. Curved. With a rail. And below you, the paddlewheel. Turning. Huge. Wet. Thumping. Throwing spray. White. In the moonlight.
+And the whole river behind. The wake. Long. Silver. Going back. Into the dark. And the guests on the deck below. Looking up. And the bank. Dark.
+And it's the highest place on the boat. And the quietest. Except for the wheel.
+? You've climbed the ladder up the side of the huge curved red paddlewheel box and come out on its narrow railed top with the great wet wheel thumping and throwing white spray below you, the long silver wake stretching back into the dark, and the guests on the deck looking up at the highest and quietest place on the boat.
+* Sit on top of the paddlewheel box with your legs over the edge and watch the wake. [sat_box]
+    You sit on top of the paddlewheel box. With your legs over the edge. And watch the wake. Silver. Going back. And the spray comes up. And catches your sequins. And you sparkle in the moonlight.
+* Stand on the top of the box with your arms out in the spray. [arms_spray]
+    You stand on the top of the box. With your arms out. In the spray. In silver. And the guests below gasp. And the spray soaks you. Warm. River warm. And you laugh.
+* Wave to the guests below to come up, then sit and watch the river as they climb. [waved_up]
+    You wave to the guests below to come up. And a few do. Brave ones. One by one. Up the ladder. And sit beside you. And together you watch the river.
+-> paddle_end

@@ -1,0 +1,53 @@
+== 1 | Places | studio-dressing-room
+
+:: the_dressing_room
+The dressing room is small and bright, with a mirror ringed with bulbs and a rail of costumes and a star on the door, and through the door, the studio. Lit up. Like daytime. At ten at night. Searchlights. Sweeping the sky. And music. Old. Big band. From loudspeakers on every corner. And the sound of five thousand people. Out there. On the lot.
+And you're in a swimsuit. White. One piece. Old-fashioned. The kind the old stars wore. Long sleeves. High neck. Close. With a white sash across your shoulder that says nothing. And white heeled sandals. And a white flower behind your ear.
+And Valentina, thirty-two, in a black suit with a headset and a clipboard and a pencil behind her ear, straightens the sash.
+valentina: Bathing beauty. Three sets. The western town. The ocean tank. The castle. You pick one. You walk it like it's a picture. Five thousand people. Cameras everywhere.
+valentina: And at the end of every set, a door. To the big stage. Stage One. If you want it.
+valentina: Runners everywhere. Robes. Eight years I've worked here. Never once in front of a camera.
+And outside, a loudspeaker crackles. And a voice says: Places, please. And five thousand people cheer.
+? You're in a small bright dressing room with a bulb-ringed mirror and a star on the door, dressed in an old-fashioned white long-sleeved swimsuit with a white sash and heeled sandals, searchlights are sweeping the sky over the studio, five thousand guests are out on the lot, and a loudspeaker has just called places.
+* Walk out of the dressing room door into the light. [walked_out]
+    You walk out of the dressing room door. Into the light. In white. And the searchlights find you. And five thousand people turn. And gasp.
+* Pose in the doorway for a moment, like an old publicity photograph. [posed_door]
+    You pose in the doorway. For a moment. One hand on the frame. Chin up. Like an old publicity photograph. In white. And a hundred cameras flash. And the lot cheers.
+* Take Valentina's headset and call action yourself. [called_action]
+    You take Valentina's headset. And call: Action. And your voice comes out of every loudspeaker on the lot. And five thousand people laugh. And cheer. And Valentina snatches it back. Grinning.
+-> the_photographers
+
+:: the_photographers
+{if posed_door}
+The photographers who caught you posing in the doorway are already shouting for you to do it again as you come down the dressing room steps.
+{elif called_action}
+Half the lot is still laughing about the bathing beauty calling action on the loudspeakers when you reach the photographers' line.
+{/if}
+The photographers' line. Outside the dressing rooms. A long rope. Velvet. Red. And behind it, photographers. Fifty. In a row. With cameras. Old ones. Flashbulbs. Big. Silver. The kind that pop. Hired for the night. Dressed in old hats and raincoats. Like the press at an old premiere. Shouting.
+Over here. Over here, sweetheart. Look this way. Give us a smile. Turn round.
+And at the end of the line, a little round podium. Painted white. Where the old stars stood for their pictures.
+And Valentina, behind you, whispers: They're all actors. But the pictures are real.
+? Outside the dressing rooms, fifty photographers in old hats and raincoats behind a red velvet rope are popping big silver flashbulbs and shouting at you like the press at an old premiere, and at the end of their line stands a little white podium where the old stars posed.
+* Step up onto the white podium and pose for all fifty of them. [on_podium]
+    You step up onto the white podium. And pose. For all fifty of them. In white. Hand on hip. Chin up. Turning. And the flashbulbs pop. All at once. White. Blinding. And they shout for more.
+* Walk slowly along the whole rope so every photographer gets a picture. [along_rope]
+    You walk slowly. Along the whole rope. So every photographer gets a picture. In white. Stopping. Turning. Smiling. Fifty times. And fifty flashbulbs pop. One after another.
+* Grab one photographer's camera and take a picture of all of them instead. [took_camera]
+    You grab one photographer's camera. And turn it round. And take a picture of all of them instead. Pop. And they scream with laughter. And pose. Like a row of old film stars.
+-> the_studio_street
+
+:: the_studio_street
+{if on_podium}
+Your eyes are still full of white spots from the flashbulbs when you step down off the podium onto the studio street.
+{elif took_camera}
+The photographer gets his camera back, and says it's the best picture he's ever been in, and you walk on down the studio street.
+{/if}
+The studio street. Wide. Long. Running through the middle of the lot. Between the huge grey soundstages. With old cars parked along it. And lamp posts. And flags. And people. Five thousand. Lining it. Both sides. In evening clothes. Some in costumes. With cameras. Phones. Programmes.
+And a red carpet. Down the middle. Old. Faded. The original one. From the first premiere. Brought out of storage.
+And you walk it. In white. In your heels. And the cameras flash. Hundreds. Thousands. And the guests call out. Old film names. Star names. As if you're one of them.
+And at the end of the street, three signs. Pointing. Western Town. Ocean Tank. Castle.
+And a runner at each one. In a white jacket. With a robe over their arm.
+? You're walking the faded original red carpet down the wide studio street between the grey soundstages with five thousand guests in evening clothes lining both sides, cameras flashing and people calling out old star names at you, and at the end three signs point to the western town, the ocean tank and the castle.
+* Go to the western town. [to_western] -> the_western_street
+* Go to the ocean tank. [to_tank] -> the_ocean_tank
+* Go to the castle. [to_castle] -> the_castle_set
