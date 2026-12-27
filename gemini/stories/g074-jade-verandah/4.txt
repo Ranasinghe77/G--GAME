@@ -1,0 +1,39 @@
+== 4 | 8:45 PM: Heritage Arch | heritage-arch
+
+:: shutter_stand
+Eight-forty-five tropical night turns Georgetown's lantern-lit street pure glittering ruby while thirty smiling hawker diners lean wide beneath wet awning drips watching sleek jade-green silk shine blazing gold across Penang's colonial balcony rail.
+
+Right beside wide swung timber shutters gleams Yusof Ismail's gleaming copper counter gong flanking Tuesday's thick cream heritage folio — crisp gold wax stamp sparkling calm beneath warm yellow light.
+
+Darren Ong hovers rigid four paces sideways pressing dark tailored cuffs tight against his ribs — sudden pale terror cracking clean through smooth city arrogance as your calm fingertip taps quiet against the waiting brass gong striker.
+
+{if yusof_pact or yusof_ready or challenged_seal or asked_street}
+Behind steamed jasmine saucers, shophouse owner Yusof Ismail lifts his golden-sealed heritage parchment wide smiling razor serene — primed to silence thirty sizzling wok stalls and shatter Darren's empty permit bluff before closing bell.
+{/if}
+
+Behind painted lotus arches stands Farah Rahman wiping vibrant turquoise pigment calm off damp knuckles holding rolled canvases poised bright beside warm glowing lanterns.
+
+? Blazing porch bulbs pin bare jade shoulders bright against red lantern sky while thirty diners watch Darren's sweating collar and Farah waits fierce nearby. How do you finish Jade Verandah?
+* Strike Yusof's gleaming copper gong twice exposing Darren's empty permit bluff beside the golden-sealed historic heritage decree, watching the smug developer back stiff out of warm verandah light. [pick_heritage_seal] -> end_heritage_seal
+* Step radiant past frozen charcoal linen right into Farah Rahman's glowing lotus light beside the rail, kissing the fiery muralist fearless as thirty hawker tables below erupt cheering. [pick_lotus_kiss] {if farah_spark or farah_truth or brush_smile or held_farah_gaze or stepped_lotus_duo or shared_lotus} -> end_lotus_kiss
+* Toss one dazzling serene smile sweeping thirty upturned street stalls beaming radiant in jade silk alone, gliding tall down dark painted teak stairs into warm Penang twilight unowned. [pick_hawker_steps] -> end_hawker_steps
+* Pull silent behind heavy timber louvres yielding the glowing verandah silent to Darren's smug boasting voice while Farah rolls her mural brushes alone toward morning buses. [pick_shutter_drop] -> end_shutter_drop
+
+:: farah_balcony
+Ruby paper lantern reflection paints luminous warm bronze across bare jade shoulders standing two breathless feet inside Penang's carved front window frame alongside Farah Rahman. Down on glistening street asphalt, thirty hushed hungry diners watch captivated as two fearless women stand side by side smiling steady above sizzling wok glow.
+
+Farah rests one indigo-warmed palm steady over the white painted balcony rail locking intense unguarded eyes right onto your glowing mouth.
+
+farah: Never painted one mural wall brighter than watching you claim this rail tonight, {name}. Say one word and we tell Kuala Lumpur's morning coach to roll empty before kissing right beneath every red lantern on this block.
+
+{if farah_spark or farah_truth or brush_smile or held_farah_gaze or stepped_lotus_duo or shared_lotus}
+Dizzy electric fire surges blistering bright across your ribs. Last spring's humid monsoon nights never cooled one spark — only waited burning vivid inside painted lotus walls to shatter smug developers forever.
+{/if}
+
+Six paces back beside spinning teak fans, Darren Ong wipes nervous sheen off pale temples desperately hoping silence closes these wooden shutters before Yusof holds Tuesday's heritage seal aloft.
+
+? Red lantern glow wraps luminous around bare jade silk and paint-dusted sleeves while Farah waits breathless inches away and thirty hawker tables hush below. Which ending claims Penang?
+* Lace warm bare fingers tight over Farah's knuckles pulling her bold into glowing porch glare before kissing the fiery muralist fearless above roaring red-lantern street cheers. [balcony_pick_love] {if farah_spark or farah_truth or brush_smile or held_farah_gaze or stepped_lotus_duo or shared_lotus} -> end_lotus_kiss
+* Flash Farah one dizzy wicked grin promising freedom inside sixty seconds before stepping confident beside Yusof's copper gong to expose Darren's empty permit bluff live. [balcony_pick_power] -> end_heritage_seal
+* Press one radiant thankful kiss gentle against Farah's indigo-warmed knuckles before strolling tall unashamed in jade silk down painted teak stairs into warm street stalls unowned. [balcony_pick_free] -> end_hawker_steps
+* Drop quiet stepping calm clear behind heavy wooden louvres tonight while Darren reclaims smug boasting applause and Farah straps rolled canvases silent toward morning buses alone. [balcony_pick_bitter] -> end_shutter_drop
