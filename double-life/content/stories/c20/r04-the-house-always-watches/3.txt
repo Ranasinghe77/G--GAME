@@ -1,0 +1,196 @@
+== 3 | The big one | five o'clock, table zero, all three rows full | vasco cold, leonor calm, baltasar calm
+
+:: g1_appraise
+!show vasco cold
+!sound chip
+Five. You're back under the lamp.
+There isn't a seat free in any of the three rows. The mirrors are turned, the cloth's been brushed. You're standing at the table in your bare skin with your hands flat on the green, and opposite you there's Vasco with his loupe.
+{if way=cards}
+{sangwaiter or candletables ? Baltasar's sitting next to you. He's put his album on the table, and his hand's lying on it, as if on a dog that might bite. | Baltasar's sitting next to you with a sharp pencil. He's opened the album at W.}
+{/if}
+{if way=wheel}
+{gavering or vascomouth ? He's changed his gloves. The new ones are damp already. | There's a green mark on your ring finger. It won't come off.}
+{/if}
+{if way=vault}
+{gaveoutcoats or wascloak ? Ilda's standing by the door, she's got four hundred tags on a string. She isn't humming. | Ilda's standing by the door with something grey over her arm.}
+{/if}
+"The lady to play," says Dona Leonor.
+!heart
+~ house
+< Now, please. We've got his file here on our lap. If you don't play it, {name}, we'll read it out. If you do, it goes into the safe with the others, and you'll come every Saturday. That's all we've ever demanded. *Every* Saturday
+Nobody's breathing. You look for the word in your mouth, it's as big as an emerald.
+"I had a ring," you say. You've got to begin again. "I swapped it. I needed the money for somebody I shouldn't have needed it for. They found the glass one. Somebody asked me who'd had the tray." Your bare knees are trembling against the table. "I said, *I think it was him*. I'd have only had to say one more sentence. I'd have had eighteen months' time for it."
+!clue ring
+It's lying there. It's not even very big.
+Vasco takes it up with his tweezers. He holds it to the light. It's his job, he's got to say what it says inside.
+? "I'll read it aloud," says Vasco. His voice's got no colour at all. "The lady will correct me if there's a mistake." Four hundred people bend forward.
+* "Read it. Loudly. And look at me while you're doing it. You've never once looked at me." [reputation+18, exposure+13, maderead] -> g2_waiter
+    The loupe comes up. There's an eye behind it, it's enormous, it's brown.
+    "'*I knew that it wasn't him,*'" reads Vasco. "'*I saw how they took him by the arms. I thought: he'll get by. They're used to it.*'"
+    You hadn't said that. It's true. It's in there. You're standing in front of him with nothing on, and he's reading it off your naked skin as though it were printed there, and the blush is running after his eye from line to line.
+    "'*I never learned his name,*'" reads Vasco. "'*I noticed that tonight.*'"
+    He takes the loupe away. He's looking at you with both his eyes now. It's very quiet. Somebody in the boxes has begun to cry, it isn't you.
+    "No mistakes," you say.
+* "I'll read it myself." Take the tweezers out of his hand. Get up on the table with it. [exposure+15, thrill+13, readherself] -> g2_waiter
+    You're standing under the lamp, bare, one foot on red and one on black. You turn round while you're doing it, so that all three rows get it.
+    "I did it," you say. "It wasn't a mistake. I didn't mix him up with anybody. I looked for somebody whom nobody'd miss."
+    It's going to be repeated in every drawing room between here and Lisbon. You can see them learning it by heart. You go on. "I sent a hamper. To the prison, at Christmas. There wasn't any card in it. My secretary asked if I was sure of the *address*."
+    You've got tears running down to your chin and dripping on your naked chest. They're all staring at you. You've never been so red. You hold up the tweezers. There's nothing in them.
+    "What's it worth?" you ask the croupier. He's opened his mouth. He can't name a *price*.
+* "Before you read it: what did you all PAY to see that? How much? Hands up!" Ask the boxes. [leverage+17, thrill+12, askedpaid] -> g2_waiter
+    There's a rustling. That's an unpleasant question, at five in the morning.
+    "Four guineas," says somebody. "With supper."
+    "Four guineas," you repeat. You're walking along the edge of the table in your bare skin, and look up, row after row. "I sat up there as well. There was a man on this table, he'd let his brother drown. I'd got opera glasses. I ate a *meringue*."
+    You stop. You're blushing for it, right now, two years late.
+    "Read it out, Vasco," you say. "They've paid for it. And then turn round, all of you, and tell the person next to you what you were thinking while you were *listening*."
+    He reads. He does it quite low. And when he's finished, nobody turns round. They're all sitting there like people who've been handed somebody else's coat.
+* Refuse to let it go in the safe. Snatch it back. "It isn't yours! It's HIS! I'll only give it to HIM!" [thrill+16, leverage+14] -> g2_waiter
+    You've got a chip in your fist, an empty one, it's got your shame on it. You've jumped up on your chair. "Where IS he? You've got his file! What's he CALLED?"
+    "That's not how it works," says Dona Leonor.
+    "I don't CARE how it works!" You're naked, you're spitting with rage, your voice's tipping over. "I've played it, he's PAID for it! Eighteen months! He's got a right to it! I'll walk to him, I'll walk there like THIS!"
+    Four hundred people have leaned back. That's too real. They hadn't paid for that.
+    You're shaking all over. You're holding up a small round thing in the lamplight, and don't know where to go with it.
+    The croupier's put down his loupe. He lays it beside the cards, very exactly. "It isn't far," says *Vasco*.
+
+:: g2_waiter
+!show vasco worried
+!sound glass
+{maderead ? He's still looking at you. He's got to finish it now, there's no way back into the loupe. | {readherself ? You're still standing up there with an empty pair of tweezers. | {askedpaid ? It's so quiet that you hear the lamp humming. | You're standing on a chair with your arm in the air. It's getting heavy.}}}
+He takes hold of the tip of his left glove. He pulls. It comes off finger by finger.
+!clue gloves
+There's a number on the back of his hand. It's blue, it's not very well done, the sort of thing people do with a needle and a lot of time. *Eighteen*, it says, and next to it there are strokes. You don't need to count them.
+"Table twelve, by the window," says Vasco. "You'd had a dress on with a train. I said, *mind the step*." He's speaking quite evenly, as he always does. "You said, *thank you*. That's why I remembered you. Nobody had said that all evening."
+!clue loupe
+It isn't a big thing. It's a man with bare hands. You've been standing there naked in front of four hundred people since ten o'clock, and it's only *now* that you'd give both islands for a curtain.
+!heart
+"They don't give you work afterwards," says Vasco. "The House did. The House collects people like that." He's looking at his fingers. "I've had your chair at this table kept free for a year. I wanted to hear it. I'd thought that I'd know then what it's *worth*."
+You can't speak. He's got quite an ordinary face. It's a bit tired. There's a small scar in one eyebrow. You look at it as if you had to draw it from memory tomorrow.
+"What are you called?" you say. "All of it?"
+"Vasco Moreira," he says. He's thought about it for a second. "*Now* you know."
+? He's got no gloves on, and you've got nothing on at all. There's a table between you. Four hundred people have forgotten to applaud.
+* "Vasco Moreira." Say it again. Louder. Say it to all three rows. "It was ME, and it was never HIM." [reputation+18, exposure+13, saidname] -> g3_empty
+    "Vasco MOREIRA!" It's flying round the hall. You're standing on the table with your arms wide, bare, and turn, and call it out to the first row, to the second, up to the last box under the roof. "He set down the TRAY! He didn't spill a DROP! It was ME!"
+    You don't sound like a lady. You sound like somebody who's selling newspapers.
+    Someone up there repeats it. "Moreira." There's another. They're trying it out. It's going round the rows like a glass being passed on.
+    You're hoarse. You're on fire from the soles of your feet up, and let the last one die away. He's standing there under the lamp with his two bare hands. His lower lip's trembling. "You've got the stress on the wrong *syllable*," says Vasco. He's got to turn round for a moment.
+* Hold out your hands to him, palms up. "There. Eighteen strokes. You've got the needle." [thrill+13, exposure+14, offeredhands] -> g3_empty
+    They're soft hands. They've never been in anything but gloves and cream.
+    He looks at them. He takes one. His are warm and rough and quite calm. He turns it over, he runs his thumb over the bare back of it, up to the wrist, there's gooseflesh running after it, right up to your naked shoulder.
+    "It hurts," says Vasco.
+    "I should hope so."
+    Ilda's got one in her lapel. She doesn't want to give it to him. It's so still that you can hear it, when he puts it to your skin, a tiny *pop*. One stroke. There's a red bead. You don't flinch. You're blushing round it.
+    He lays down the needle. "One," says Vasco. "I'll do the others when I feel like it." He's still got hold of your hand. He's looking at it as if someone had returned it to the *cloakroom*.
+* "How much is it? You said that you'd know. What's it WORTH, Vasco? Tell me what I owe you!" [leverage+15, reputation+14, askedworth] -> g3_empty
+    He picks up the loupe out of habit. He puts it in his eye. He bends over that small, round, empty chip.
+    It takes for ever. You're standing there with your bare stomach against the edge of the table, and wait for a figure. You could pay any. You've never wished for anything so much.
+    "Nothing," says Vasco.
+    There's a groan from the boxes.
+    "I'd thought it'd be a fortune," he says slowly. "I've lain there and worked it out. And now I've got it in my hand, and it's just somebody who was *frightened*." He takes out the loupe. There's a red ring round his eye. "It's not worth anything. That's the worst of it. I can't even change it."
+    You're burning from top to toe. There's nothing you can put on the table. You've never been so *broke*.
+* Refuse to stay on your side of it. Climb over. "Hit me, or let me stand here. But don't DEAL." [thrill+15, leverage+13] -> g3_empty
+    It's only a metre and a half of green cloth. Nobody's ever crossed it. You leave wet footprints on the thirteen.
+    You're standing in front of him, so close that he can't look past you. You're naked. He smells of chalk and starch. You can see his pulse. You've got your chin up and your eyes shut, and you're trembling like a lamp in a draught.
+    You wait. You hear him breathing.
+    Something's laid round your shoulders. It's his jacket. It's got a card up its sleeve. "It's *cold*," says Vasco. It sounds as if it annoyed him. "You've been cold since a quarter past ten. I've had to watch that the whole time."
+    You're howling. You're standing there scarlet in a croupier's jacket, a queen's falling out of the cuff.
+
+== 4 | The auction | half past five, a borrowed dress, a black safe | leonor worried, ilda calm, vasco soft
+
+:: g3_empty
+!show leonor cold
+!sound knock
+"That's all very touching," says Dona Leonor. She's knocking on the floor. "But it's been *played*. It belongs to the House. It goes in there with the rest. And Senhor Moreira's going to put his gloves on again."
+~ house
+< We've still got everything. We've got all of you. Sit down
+Four hundred phones light up at the same time. It's the same message for everybody. You see it going through the rows: backs bend, eyes go down. They're all paying off something. They've been doing it for years.
+You look at that safe. You look at the dust. You think of a dull sound, like a *barrel*.
+!clue wire
+"Ilda," you say. "Give me the dress."
+{saidname ? There are still people murmuring that name. | {offeredhands ? There's a small red stroke on the back of your hand. It's throbbing. | {askedworth ? *I can't even change it.* You've got nothing to lose. It's a completely new feeling. | You've still got his jacket on.}}}
+It's grey silk, mended in a hundred places. It's too tight. It bursts open at the back as you breathe in, right down to your bare behind, and you leave it like that. You climb on the table. You've got the cane, it was leaning there. You bang it on the wood.
+"Ladies and gentlemen! The House is holding an AUCTION! One safe, black, as seen, with four hundred secrets in it. Who's bidding for their OWN?"
+!heart
+There's a silence like before a storm. "A thousand," whispers somebody. "Two!" "TEN!" They're on their feet, they're climbing over the balustrades. "Everything I've GOT!" Dona Leonor's got both arms spread in front of the door. She's gone grey. She's shaking her head at you. She isn't threatening. She's *begging*.
+"Sold," you say. "To all of you." And you take hold of the handle.
+It's not even locked. It's never been locked.
+There's a broom in there. There's a rug, a thermos flask and a pair of slippers.
+!clue coats
+"There was only ever *that*," says Dona Leonor into the silence. "I'd bought it second-hand, eleven years ago. I'd said it as a joke, *it's all in there*. And they'd looked at it like that. And they came back on Saturday, and *paid*." She sits down. She's very small without that door. "I've never known a single one of your secrets. I never listened. I'd have had to give them back."
+? Four hundred people are staring into a broom cupboard. You're up there in a burst dress with a cane in your hand.
+* Laugh. You can't help it. "Four hundred of us! For a BROOM!" [thrill+17, exposure+12, laughedbroom] -> g4_dawn
+    It bursts out of you like the seam.
+    You've got to hold on to the lamp. You're bent double, your bare back's shaking, the dress goes *rrrip* and gives up altogether, you're standing up there in your skin and scream with laughter. "All that BLUSHING! For a pair of SLIPPERS!"
+    There's a cough up there. It's the gentleman with the corset. He's wheezing. "I've sold the YACHT," he wheezes. "For a THERMOS!" It goes through the boxes like fire. They're hanging over the plush, they're howling, their mascara's running, they're beating each other on the back.
+    Dona Leonor's looking from one to the other. She doesn't understand it. "Eleven YEARS!" sobs a judge. He's slid down the wall. "I never even PARKED here again!"
+* Get in. Sit down in there on the rug. "Now there's something in it. LOOK at me. That's what one looks like." [exposure+16, reputation+14, satinsafe] -> g4_dawn
+    It's narrow. It smells of coffee and old wool.
+    You've taken off that dress. You're sitting in a black iron cupboard, bare, with your knees up, right there where they've all been looking for eleven years. They come closer. They're climbing down from the boxes. They stand round it in a half-circle, and look in, one after another.
+    "That's *you*," says someone, disappointed and relieved.
+    "Yes," you say. You're blushing in the dark, one can see it from outside like the embers in a stove. "I'm afraid of being found out. I've got cold feet. That's all there is in here." You shift a bit. "There's room for one more."
+    Nobody moves. Then number seventeen comes, with her coat on. She gets down with a groan. "Is *this* what it's like?" she asks. "It's quite cosy."
+* "And where IS it, then? The four hundred? If nobody's got it?" Turn round. Ask the hall. [leverage+16, reputation+14, askedwhere] -> g4_dawn
+    It's such a simple question. They look at one another.
+    You're standing there with half a dress and a cane, naked at the back, red at the front, and point it at the first one. "Who's got yours?"
+    He thinks. "I have," he says.
+    "And yours?" "Me." "*Me*." It's going along the rows. "I've got mine." "I've had it all the time." They're feeling in their pockets, quite dazed, as if it could be there. They'd carried it here every Saturday and had taken it home again at five, and paid admission.
+    "Then I don't owe anything," says Ilda. She's standing by the door with four hundred tags. She's said it very quietly. "I took a *coat*." The string's come undone. They're rolling all over the floor.
+* Refuse to let them fall on the old woman. They've got that look. Stand in front of her with your arms out. [reputation+16, thrill+15] -> g4_dawn
+    They've begun to come down. They're not laughing. There's one who's got a chair leg in his hand. "ELEVEN YEARS!"
+    You've jumped off the table. You're standing in front of a small, grey, shivering woman, bare, the dress has stayed behind on a nail. You've got your arms spread as she'd had hers.
+    "She never TOOK anything!" you shout. "We BROUGHT it to her! She said that there's a monster in the cupboard, and we FED it!"
+    "Out of the WAY!"
+    You don't move. You're scarlet, your knees are knocking, there are four hundred of them and you haven't even got a shoe. "I'd have been the first to buy a season ticket," you say. It's quieter. "I've HAD one. Row two. Ask my *meringue*."
+    Somebody's lowered the chair leg. There's a tug at your hair from behind. It's Leonor. She's putting something round your shoulders with both her hands. It's the rug. "*Thank you*," says the House. She's had to look for the word.
+
+:: g4_dawn
+!show vasco soft
+!sound rain
+{laughedbroom ? There's still somebody giggling up in the third row. It comes in waves. | {satinsafe ? There are four of you in the safe by now. Somebody's passing round the thermos flask. | {askedwhere ? They're all standing there with their hands in their pockets. | The rug's got a burn hole in it. You've put a finger through.}}}
+It's a quarter to six. You can only tell by Vasco's watch. There isn't any clock here, there's never been one, and all the shutters are closed.
+You've got nothing on. You've got four hundred people round you, and there isn't one who doesn't know the worst thing about you. It's a strange lightness, as if you'd set down a tray. There's nobody left who could name you a price.
+Everybody's looking at you, bare shoulders, bare feet, a red face. They're waiting. They've had somebody telling them what's next for eleven years.
+!heart
+Dona Leonor's cane's lying on the green cloth. The ivory ball's rolled a bit to one side. It's within your *reach*.
+? "Someone's got to say something," murmurs Baltasar. He's got his album open. He's lost his place.
+* "Cash desk's OPEN! Whoever's ever paid here, come and get it back! How much has the House got, Leonor?" [thrill+15, reputation+12] -> z_bank
+    She does the sum. She turns even paler. "Not *that* much," says Leonor.
+* Pick up the cane. It's heavier than you'd thought. "Gentlemen. The first row will stay behind." [leverage+18, thrill+10] -> z_zero
+    They sit down. You hadn't even finished.
+* Not to the table. There's a man collecting up his cards. There's a police station across the road. There's a shutter. [thrill+7] -> g5_doors
+    You look from one to the next.
+* Refuse to say what happens next. You can't breathe in here. There's a side door, it says DELIVERIES. [exposure+6, thrill+4] -> g6_kerb
+    It's got a push bar. It gives way at *once*.
+
+:: g5_doors
+!show vasco calm, ilda soft
+Vasco's squaring the pack. He does it with bare hands, he's a bit clumsy, he's used to the cotton. He puts it in its box. He doesn't seem to know where he lives.
+Through the crack in the main door you can see the square, and across the square there's a blue lamp. POLICE. There's a light on. There's somebody sitting there with nothing to do.
+And there are the shutters, thirty of them, four metres high. There are cobwebs on the bolts.
+!heart
+You're standing there bare on a red carpet and count: one, two, three. Nobody's forcing you. You blush all the same. It's to do with *wanting*.
+? There's a very small, clear voice in you, it's been drowned out since ten o'clock. What does it say?
+* "Vasco Moreira. One card. If I win, you take off the other glove." [thrill+15, exposure+6] -> z_glove
+    He'd put it back on without noticing. He looks down at it. "You've got no *stake*," he says.
+* Go across the square. As you are. Say to that man what you ought to have said three years ago. [reputation+18] -> z_eighteen
+    "Do you know what time it is?" says the policeman. "Yes," you say. "It's *late*."
+* Stay a minute. Look at that cane out of the corner of your eye. Nobody else has dared. [leverage+14, thrill+6] -> z_zero
+    It fits your bare palm. You feel the blush, and you feel four hundred people sit up *straight*.
+* Refuse to go or to stay in the dark. Go to the first shutter. Get both your hands on the bolt. [thrill+13, leverage+9] -> z_shutters
+    "You can't," says Leonor, quite shocked. "They'd see what time it is."
+
+:: g6_kerb
+!show baltasar cold
+Dustbins, fog, a street lamp. You're standing barefoot on a kerb and breathe.
+"There you are." It's a long car. There's a woman in it, she's got glasses with no rims, and a folder. "We're the new owners. We bought it an hour ago, sight unseen, there are investors from Zurich. We heard that there's a *safe*." She smiles. "It's got to have something in it, of course. People need that. We thought of you. You've got such a famous secret by now. You wouldn't have to do anything."
+Behind the lamp the coast road begins. There's a sign: CABO DA ROCA 18. Somebody's left a bicycle there.
+And on the steps to the beach sits a man in a very old dinner jacket. He's tossing a chip. It comes down. He looks at it. He sighs. He tosses it *again*.
+!heart
+? The folder's lying open on the bonnet. It's got a dotted line. The fog's cold between your bare shoulder blades.
+* "I wouldn't have to do anything?" You're so tired. It sounds like a bed. [leverage+6, reputation+3] -> z_case
+    "You'd only be *kept*," says the woman.
+* The bicycle. Eighteen kilometres, and then there's no more Europe. [thrill+14, exposure+6] -> z_west
+    The saddle's wet. It's got a bell. It works.
+* Refuse to be kept, and to run. Turn round. Go back in. "Who's going to help me with the SHUTTERS?" [thrill+12, reputation+10] -> z_shutters
+    Four hundred people look up. They'd just been about to sit *down* again.
+* Go to the man on the steps. "What are you playing?" [thrill+13] -> z_loser
+    "Heads," he says. "Always heads. That's just the trouble."

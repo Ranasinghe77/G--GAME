@@ -1,0 +1,61 @@
+:: hook
+You're in the bath. The tap's dripping. You've got foam up to your chin.
+"Fourpence," says the mirror.
+You look up. It's steamed over. There's a round patch in it that's clear, at about the height of an eye.
+"What is?" you ask.
+"What you've just been thinking," says the mirror. "It was fourpence yesterday, too. You could treat yourself to something *better*."
+You slide down till the water's up to your nose. The foam's crackling. It's getting less. It's getting less rather quickly, in fact.
+"I'm only saying," says the mirror. "There are nine of us now. They've come over from the *hall*."
+? There's a towel. It's hanging on the other side of the room, next to the eye.
+* Stand up. Get it. Take your time about it. [exposure+8, thrill+3]
+    "A guinea," says the hall mirror hoarsely, through the wall.
+* Think of something for a pound. Look it in the eye while you're doing it. [reputation+4, thrill+6]
+    It mists over. It doesn't clear for quite a while. "*Goodness*," it says from in there.
+* "And what are YOU worth?" [leverage+8]
+    There's a pause. "I was a wedding present," says the mirror very quietly. "They've never once looked into me together."
+
+:: echo_vasco {if end=glove or end=eighteen or end=bank or end=zero}
+~ vasco
+< I looked. This morning. Under the bed, behind the stove
+* > Is it there? [reputation+7]
+    < No. But I found your earring
+    < I was pleased. I thought I ought to tell you that
+* > What do you play at lunchtime? [thrill+7]
+    < The same one. I've got four bars further. There's a mechanic who cries at that point. He says it's the rubber
+* > What's this message worth? [leverage+7]
+    < I haven't got the loupe on
+    < Twopence. Come home
+
+:: echo_leonor {if end=shutters or end=zero or end=bank or end=case}
+~ leonor
+< This is Leonor. I was in the sun and somebody asked me the time. I KNEW it
+* > And what was it? [reputation+8]
+    < Ten past four! I told three other people as well
+* > Do you miss it? [leverage+7]
+    < The chair. It was a good chair
+    < I dreamt that somebody'd knocked. From inside. I opened it. It was only the broom, it wanted to go out
+* > Have you got freckles? [thrill+6]
+    < I've got ONE. It's on my nose. I'm told it's genuine
+
+:: echo_ilda {if end=bank or end=shutters or end=west or end=eighteen}
+~ ilda
+< There's one left. A white jacket, a waiter's. It's got a number in the collar. What shall I do with it?
+* > Cut out the number [reputation+8]
+    < I've done that. It's got a hole there now. I've embroidered something round it. A tray
+* > Try it on [thrill+6]
+    < It fits. Funny. I've been handing them over for nine years and never once put one on
+* > What's in the pocket? [leverage+6]
+    < A cork
+    < From your champagne. He'd kept it
+
+:: echo_baltasar {if end=west or end=loser or end=case or end=glove}
+~ baltasar
+< I've sent them back. Eleven hundred letters, by registered post. It cost a fortune. There's one page left: B
+* > What does it say? [leverage+7]
+    < "I was lonely, and I thought it was a hobby"
+    < I appraised it myself. I couldn't stop looking at it
+* > What are you doing with your evenings? [reputation+8]
+    < I play dominoes with a tenor. He was on page 340. He cheats
+* > Keep a page free for me [thrill+6]
+    < There ISN'T an album any more
+    < Tell me when you're passing. I've got port
