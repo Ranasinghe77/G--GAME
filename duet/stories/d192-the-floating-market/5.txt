@@ -1,0 +1,66 @@
+== 5 | The Gong | floating-market-gong
+
+:: the_junction
+{if ran_last}
+You run the last boats in saffron, bow to bow, faster and faster, and the sellers scream and hold their boats steady, and you land on the market master's boat with a thump that rocks it.
+{elif stopped_last}
+You stop on the last boat before the junction, and stand, and the old man on the painted boat sees you, and lowers his hammer, and smiles.
+{/if}
+The great junction. Where four canals meet. Wide. Open water. And all round it, boats. Hundreds. Packed. Waiting. And the banks. Five thousand. And balconies. And bridges. All looking at the painted boat in the middle.
+And the boat. Old. Long. Red. Gold. Carved. With fish. And waves. And the gong. Bronze. Huge. Hanging from a frame. And the old man. Eighty-seven. Small. In a white shirt and a wide hat. With a hammer. Padded. Somchai.
+somchai: Sixty years. I strike it. When the dawn queen comes. And the market opens.
+And he looks at you. In saffron. On his boat.
+somchai: Most of them sit and watch me. Some ask to strike it. One, long ago, asked who'd strike it when I couldn't.
+? You've reached the old long red and gold carved market master's boat in the middle of the wide open water of the great junction with hundreds of packed boats and five thousand people on the banks, balconies and bridges all watching, and the eighty-seven-year-old market master with his padded hammer by the huge bronze gong says most queens watch, some ask to strike it, and one long ago asked who'd strike it when he couldn't.
+* Stand at the bow of his boat as he strikes the gong. [watched_gong] -> gong_end
+* Ask Somchai if you may strike the gong. [struck_gong] -> gong_end
+* Ask Somchai who will strike it when he can't. [asked_who] -> boat_end
+
+:: gong_end
+You stand on the market master's boat at the great junction as the gong opens the floating market and five thousand people on the banks cheer the dawn queen.
+{if watched_gong}
+You stand at the bow of the painted boat in saffron with your feet bare on the old red wood, and Somchai lifts the hammer slowly, high, and looks round the whole junction once, at every boat, as if counting them, before he swings.
+{/if}
+{if struck_gong}
+Somchai looks at you for a long moment, and then puts the padded hammer in your hands, and steps back, and the whole junction holds its breath.
+{/if}
+And the hammer comes down. On the gong. Bronze.
+And the sound. Huge. Deep. Long. Rolling. Out. Over the junction. Over the canals. Over the boats. Over the banks. Over the whole town. And on. And on. And the water trembles.
+And the market opens.
+And five thousand people roar. And the boats move. All at once. Hundreds. Thousands. Pushing off. Paddling. Selling. Shouting. Fruit. Flowers. Noodles. And the colours. Moving. All over the water. Like a river of paint coming alive.
+And you stand at the bow of the painted boat. In saffron. With your garlands. Or not. In the gold sun. And the banks cheer you. And the boats cheer you as they pass. And throw you fruit. And flowers.
+And Mali, on the nearest bridge, takes off her straw hat and climbs over the rail, and drops down into a fruit boat, and steps boat to boat towards you, laughing, falling, getting up again, her feet not touching the land.
+And all day, in the market, the sellers tell the buyers that this year's dawn queen crossed the whole market without touching the land.
+!end the_gong
+
+:: canal_end
+You slip into the quiet back canal and swim away from the market into the waking town while the boats crowd the river behind you.
+You slip off the last fruit boat. Into the water. The back canal. Narrow. Quiet. Green. Under trees. And nobody. And you swim. In saffron. Away.
+And Pornthip calls after you. Laughing. That's my way. And you wave.
+And the back canal. Winding. Between the old houses. Wooden. On stilts. With their back doors on the water. And people. Waking up. Washing. On their steps. Brushing their teeth. And they see the dawn queen swim past. In saffron. And stop. And stare. And wave.
+And a cat. On a step. Watching you go by.
+And the noise of the market. Behind. Fading. And then the gong. Far off. Deep. Somebody else has reached it. And the roar.
+And you float. On your back. In the back canal. Under the trees. With the sun coming through the leaves. Gold. On the water. And the town waking up round you.
+And an old woman on a back step holds out a cup of hot sweet coffee to you as you drift past, without a word, and you take it, and drink it floating, and give her back the cup.
+!end the_back_canal
+
+:: steps_end
+You sit alone on the old customs house steps and watch the market open without you as the mist burns off the water.
+You step off the last boat. Onto the steps. And your feet touch the land. And the people on the steps go quiet. And then make room. And you sit. In saffron. On the old stone. Warm already. And watch.
+And the market goes on. Without you. Somebody else crosses. And reaches the painted boat. And the gong. Far off. Deep. Rolling. And the market opens. And the boats move. All at once. Colours. Everywhere. And the cheering.
+And you watch it. From the steps. And it's a little sad. That you stopped.
+And it's beautiful. From here. The whole market. Moving. On the gold water. And the mist burning off. Rising. Into the sun. And the old yellow customs house behind you. And its stopped clock.
+And an old man sitting next to you on the step offers you a piece of mango from his bag, and you take it, and you eat it together, and he says the clock stopped the year the last dawn queen sat on these steps, and he never thought he'd see another one.
+!end the_customs_steps
+
+:: boat_end
+The old market master gives you his gong and the painted boat it rides in for next year's dawn.
+You ask him. And Somchai lowers the hammer. And looks at you. For a long time. And the junction waits. Five thousand people. Wondering why the gong hasn't sounded.
+somchai: Sixty years. I'm eighty-seven. My arm. My eyes. I've been waiting for somebody to ask that. Not to strike it. To ask who would.
+somchai: You. If you'll learn the river. Every boat. Every paint. Every seller's name.
+And he puts the hammer in your hands. And his hands over yours. And together you strike the gong.
+And it sounds. Huge. Deep. Rolling. Over the whole town. And the market opens. And the boats move. All at once. And five thousand people roar.
+And Somchai sits down on the bench of his painted boat. And takes off his hat. And fans himself. And laughs.
+somchai: Next year. This boat. This gong. And I'll sit on the customs steps and watch you.
+And the next opening day, before dawn, five thousand people on the banks watch the old red and gold boat come out of the mist into the great junction with a woman in saffron at the gong, and an old man in a wide hat sitting on the customs steps, pointing her out to everyone.
+!end the_market_masters_boat
