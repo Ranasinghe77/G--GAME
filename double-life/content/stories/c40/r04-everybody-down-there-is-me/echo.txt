@@ -1,0 +1,56 @@
+:: hook
+Somebody's trying you on.
+You can feel it in your sleep. There's a tugging at your chin. "It's a bit tight," says your pillow. "How does she get in here?"
+"From below," says the alarm clock. "With a yawn."
+You open one eye. The pillow's got your nose on. It's sitting quite badly. The blanket's walked off with your shoulders, it's standing in front of the wardrobe mirror and is turning to and fro, and you're lying there without either of them.
+? The chair's holding something flesh-coloured behind its back. It's blushing in four places. "We were going to put it all back again," it says.
+* "Keep the nose. I've got another one." [thrill+7]
+    There's a cheer. The pillow's sneezed with delight.
+* Hold out your hand. "One after the other. In the right order." [leverage+7]
+    There's a queue. You've got one ear too many afterwards. It's a nice one.
+* Refuse to get up without them. Lie there as you are. [exposure+7]
+    "She's quite pretty underneath," whispers the lamp, and dims itself out of tact.
+
+:: echo_hennes {if end=cheek or end=ash or end=nobody or end=spare}
+~ hennes
+< I've been sitting here for an hour with a word. It b-begins with an H
+* > Take your time [reputation+7]
+    < Hello, {name}
+    < There it is
+* > You can stammer in writing? [thrill+7]
+    < I p-put them in by hand
+    < It'd be a lie otherwise
+* > I'm in the bath. What does my face look like? [exposure+8]
+    < I don't n-need to see it for that. The left eyebrow's up
+
+:: echo_trude {if end=spare or end=follow or end=cheek or end=laugh}
+~ trude
+< My neighbour's typing this for me. Are you warm?
+* > Yes [exposure+7]
+    < I thought so. It's got to my window
+* > Not very [reputation+7]
+    < Then come round. I've got two hands and nothing to do
+* > How do you know that it's me? [leverage+7]
+    < The others make a noise when they don't say anything
+
+:: echo_jupp {if end=faces or end=laugh or end=ash}
+~ jupp
+< Off the record. No microphone. I'm sitting in the van and I don't know what to say
+* > That's new [thrill+7]
+    < It's awful. It's so quiet in here. There's a bird
+* > Tell me about the bird [reputation+7]
+    < It's brown. It isn't doing anything
+    < I've been watching it for ten minutes, {name}. It's the best thing I've ever covered
+* > Do ME [leverage+6]
+    < No. I don't do that any more
+    < All right. The eyebrow. Just the once
+
+:: echo_adelheid {if end=faces or end=follow or end=nobody}
+~ adelheid
+< I have undone a second button. I am informing the board
+* > And? [thrill+7]
+    < There's a draught. It's not unpleasant
+* > I'm going without any today [exposure+8]
+    < I assumed as much. The seagulls have been in touch
+* > What does your face look like, in the tin? [reputation+7]
+    < Like somebody who'd like some chocolate
