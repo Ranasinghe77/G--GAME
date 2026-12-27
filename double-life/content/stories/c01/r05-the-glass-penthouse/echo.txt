@@ -1,0 +1,59 @@
+:: hook
+Your bedroom's got a window tonight that you don't know.
+It's quite small, it's in the ceiling, right over your pillow. *Dreams: eighty per cent*, it says on the frame. There's somebody up there who's leaning over. He's got a bag of peanuts.
+"Is it on?" he's whispering. "It's been grey for ages."
+"She's only just gone under," says somebody else. "Shh. There's a bit with a giraffe coming."
+You pull up the blanket. It's glass. It's lovely and warm, it goes from your toes to your chin, and one can see absolutely everything through it. There's an *aah* from above.
+The giraffe's standing next to the bed. It's blushing, in patches, that's a great deal of work with that neck.
+? "Do they always watch?" it's asking you. There's peanut shell trickling down on your forehead.
+* Lie there as you are and wave. "It gets better after three!" [exposure+7]
+    There's applause. Somebody's fetching another bag.
+* "Fancy swapping? You lie down HERE." [leverage+7]
+    There's a scuffle. Then you're sitting up there with the giraffe, legs dangling, and are looking at a gentleman who can't find his pillow.
+* Refuse to dream anything at all. Pure, cold white. [thrill+7]
+    "That's very well done, that snow," says somebody after a while with respect.
+
+:: echo_hafiz {if end=chair or end=clear or end=floor or end=milk}
+~ hafiz
+< I've got a question. You can say no
+* > No [thrill+7]
+    < Great. It works
+    < I'll ask again tomorrow
+* > Now [exposure+7]
+    < I hadn't asked it yet
+    < What do you see out of your window, {name}?
+* > Which ear's the pencil behind? [reputation+7]
+    < Both. It's one of those days
+
+:: echo_priscilla {if end=milk or end=shutters or end=clear}
+~ priscilla
+< This is the telephone of flat 14. I am writing with one finger. Have you eaten?
+* > Yes [reputation+7]
+    < What
+* > Rice. It's burnt [thrill+7]
+    < One finger of water
+    < Not that finger
+* > I'm sitting here with nothing on and am looking at the sea [exposure+8]
+    < Take an umbrella
+
+:: echo_dexter {if end=tickets or end=clear or end=master}
+~ dexter
+< Champ. I'm just holding up a sign. There's nobody on it. I wanted to see who'd come
+* > And? [thrill+7]
+    < Eleven people. They all said it was them
+* > Does anybody look at you? [leverage+7]
+    < One. She said I'd got something between my teeth
+    < I've been happy about that all day. What's wrong with me
+* > Good night, Dexter [reputation+7]
+    < Good night {name}. No charge
+
+:: echo_marguerite {if end=master or end=chair or end=tickets or end=floor}
+~ marguerite
+< It has come to my attention that I blinked. This is confidential
+* > When? [thrill+7]
+    < Tuesday. It was hay fever
+    < That's what we'll tell people
+* > I didn't see anything [leverage+7]
+    < I know. I'd rather hoped you had
+* > I'll put on the kettle. Hot water? [reputation+7]
+    < With a slice of lemon. I'm getting reckless
