@@ -1,0 +1,55 @@
+== 1 | Lights Out | bowling-alley-night
+
+:: lights_out
+The bowling alley is a long low building with a giant neon pin on the roof, red and white, buzzing, and inside it's twenty lanes of polished wood, and the clatter of pins, and the smell of popcorn and floor wax, and two hundred people in hired shoes.
+And then Nell flicks a switch.
+And the lights go out.
+And the black lights come on.
+And everything white starts to glow. The pins at the end of every lane, glowing blue. The lines on the lanes. The teeth of two hundred people, laughing. The laces of their shoes. And you.
+You're in a bodysuit. White. Long sleeves. High neck. Close. And under the black lights, it glows. Bright. Electric blue. All of you. From your throat to your ankles. Like a ghost. Like a neon sign. Like the only real thing in the room.
+And two hundred people stop bowling. And turn round. And look at the glowing woman by the door.
+And Nell, beside you, says: Shoe counter. Bar. Or straight to the lanes. Your choice.
+? The lights have gone out in the old bowling alley, your white bodysuit is glowing electric blue under the black lights, and two hundred bowlers have turned round to look at you.
+* Go to the shoe counter first, the long way round, past every lane. [to_shoes] -> shoe_counter
+* Go to the long bar and order a drink. [to_bar] -> the_bar
+* Go straight to the lanes and pick up a ball. [to_lanes] -> the_lanes
+
+:: shoe_counter
+You walk the long way round. Past every lane. Glowing. Past twenty lanes of bowlers, who stop with their balls in their hands and stare. And the glowing pins at the end of every lane seem to stare too.
+And at the shoe counter, a high wooden counter with racks of shoes behind it and a little spray can, there's a young man with a moustache who says, without looking up: Size? And then looks up. And drops the spray.
+And there's a stool. High. In front of the counter. Where you sit to change your shoes. In front of the whole alley.
+? You've walked the long way round past every lane to the shoe counter, glowing blue, and there's a high stool in front of everyone where you sit to change your shoes.
+* Sit on the high stool and change into the bowling shoes very slowly. [slow_shoes]
+    You sit on the high stool. In front of the whole alley. And change into the bowling shoes. Very slowly. One foot at a time. Glowing. And the alley watches you tie every lace. Twenty lanes. In silence. And when you finish the second bow, somebody claps, and then everybody does.
+* Ask for the shoes to be thrown to you, and catch them standing on the stool. [caught_shoes]
+    You stand up on the high stool. Glowing. Over the counter. And ask for the shoes to be thrown. And the man with the moustache throws them. One. Two. And you catch them both. And the alley cheers. And you nearly fall off the stool, and they cheer louder.
+* Put on the shoes, and walk back past every lane, so they can see your glowing laces too. [walked_back]
+    You put on the shoes. And walk back. Past every lane. So they can see your glowing laces too. And the bowlers start to hold up their own feet, as you pass, laces glowing. And by the last lane, the whole alley is standing on one leg.
+-> the_strike
+
+:: the_bar
+The bar runs down one side of the alley. Long. Red vinyl stools. Neon signs. And a barman in a bow tie that glows.
+And when you sit on a stool, glowing, every bowler on the nearest five lanes stops and leans on their ball and looks at you.
+And the barman, very seriously, puts a drink in front of you. Blue. With a slice of lemon. And under the black lights, the drink glows too.
+And at the end of the bar, a woman in a league shirt with Champion embroidered on it, fifty, with short black hair, raises her glass to you. Rita.
+? You're sitting at the long bar glowing blue with a glowing drink in front of you, and the league champion at the end of the bar has raised her glass to you.
+* Raise your glowing glass back to her and drink it in one. [drank_one]
+    You raise your glowing glass. Back to her. And drink it. In one. And under the black lights, it looks like you're drinking light. And the five nearest lanes cheer. And Rita laughs. And comes and sits on the next stool.
+* Climb up and walk along the top of the bar, glowing, to where she's sitting. [walked_bar]
+    You climb up. Onto the bar. And walk along it. Glowing. Between the drinks. Past the barman, who moves the glasses out of your way one by one without a word. To the end. And sit down on the bar in front of Rita. And she says: Well. That's new.
+* Challenge her to bowl against you, loudly, so the whole alley hears. [challenged_rita]
+    You challenge her. Loudly. So the whole alley hears. Rita Kwan. One game. Now. And the alley goes quiet. And then roars. And Rita puts down her glass. And stands up. And says: I haven't been nervous in twenty years. And grins.
+-> the_strike
+
+:: the_lanes
+You go straight to the lanes. And pick up a ball. Heavy. Blue. Glowing. From the rack. And walk out onto lane ten. In the middle of the alley. With nine lanes on one side and ten on the other. And two hundred people looking at you.
+And the lane goes away from you. Long. Polished. Glowing at the edges. To the ten pins at the end. Glowing blue. Waiting.
+And the bowlers on lanes nine and eleven step back. And sit down. To watch.
+? You've walked straight out onto lane ten in the middle of the alley with a glowing ball, and the bowlers either side have sat down to watch.
+* Bowl straight away, without thinking, and see what happens. [bowled_straight]
+    You bowl. Straight away. Without thinking. And the ball rolls. Glowing. Down the lane. And hits. And seven pins go over. And the alley cheers anyway. Because you bowled like you meant it. And the two lanes either side applaud.
+* Hold the ball up over your head first, so the whole alley sees, then bowl. [ball_overhead]
+    You hold the ball up over your head first. Glowing. Both arms. So the whole alley sees. And they cheer. And then you bowl. And it's a gutter ball. Completely. And the alley laughs. And cheers louder. And you take a bow.
+* Ask the bowlers either side to show you how, and let them stand close. [asked_help]
+    You ask the bowlers either side to show you how. And they do. Both of them. A big man from lane nine and a woman from lane eleven. Standing close. Arms round you. Showing you the swing. And you bowl. And it's a spare. And they high-five you.
+-> the_strike
