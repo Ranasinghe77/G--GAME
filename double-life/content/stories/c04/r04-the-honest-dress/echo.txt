@@ -1,0 +1,58 @@
+:: hook
+You've bought a T-shirt. It was cheap, it was lying right at the bottom of the box, it was black and had no price tag on it.
+You're wearing it on the tram. People are looking at you.
+You look down at yourself. It's just black. You look up. They're looking away. A man's got his newspaper in front of his face, and it's shaking.
+In the window opposite there's your reflection. There's something written across your chest, back to front, in small white letters.
+*SHE'S WONDERING WHY EVERYBODY'S LOOKING,* it says.
+You put your hand over it. You can feel your own heart. In the window you see the next line rolling out from under your fingers.
+? *NOW SHE'S GOING RED,* says the T-shirt. The whole tram's reading along.
+* Take your hand away. Sit up straight. Let them read. [exposure+8]
+    *OH,* it says. *SHE'S GOT NERVE.* An old man takes off his hat.
+* "What does it say about HIM?" Point at the man with the paper. [leverage+7]
+    There's a pause. *HE'S READING THE SAME LINE FOR THE FOURTH TIME,* says the T-shirt. *IT'S YOURS.*
+* Get off at the next stop. Quickly. [thrill+7]
+    You run. It's dark. You're lighting up the pavement. *WAIT,* it says. *I DON'T KNOW THE WAY.*
+
+:: echo_jurre {if end=skin or end=bespoke or end=label or end=street}
+~ jurre
+< I've got to tell you something. I've put a small sensor in your pillow. It was meant to be a surprise
+* > What does it measure? [thrill+7]
+    < If you're sleeping well
+    < You don't. You talk. You said "seventy" and then you laughed
+* > Take that out AT ONCE [leverage+7]
+    < Yes. Sorry. I've also got one in the toaster but that's for the toast
+* > And what's YOUR pulse? [reputation+7]
+    < I'd rather not say. There's smoke
+
+:: echo_fenna {if end=hem or end=label or end=ticket or end=bespoke or end=blank}
+~ fenna
+< There's a button hanging in my hallway that won't stay on
+* > Which one? [reputation+7]
+    < Yours. I've sewn it on four times. It wants to be crooked
+* > Shall I come round? [thrill+7]
+    < It's half past two in the morning
+    < I've put the kettle on
+* > What are you drawing? [leverage+6]
+    < Pockets
+
+:: echo_bastiaan {if end=silk or end=street or end=ticket or end=blank}
+~ bastiaan
+< Treasure! Where are you? I've got something in red
+* > It doesn't fit me any more, Bastiaan [reputation+8]
+    < One can always take a bit off you
+* > Who's drawing it? [leverage+8]
+    < Final artwork
+    < Why are you laughing
+* > What are you wearing under that bow tie? [thrill+7]
+    < I beg your pardon?
+    < A magnet
+
+:: echo_lieve {if end=label or end=street or end=silk or end=hem or end=skin}
+~ lieve
+< I've retired. I'm bored. I've clapped at a dog today
+* > What had it done? [reputation+7]
+    < Nothing. It just stood there and FELT it. It reminded me of you
+* > Have you sewn on a button yet? [thrill+6]
+    < It's on. It's on my sofa. I was sitting too close
+* > One true sentence, please [leverage+8]
+    < I do the voice too. In the bath. Yours

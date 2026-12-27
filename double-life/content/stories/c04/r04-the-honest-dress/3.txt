@@ -1,0 +1,179 @@
+== 3 | Ten o'clock: the toast | the great hall, golden chairs, one microphone | bastiaan smile, fenna cold
+
+:: g1_toast
+!show bastiaan smile
+!sound glass
+{if way=cloak}
+{pinnedreceipt ? You've got a receipt pinned over your heart, and a small red spot underneath. | {askedfenna ? You've come up the stairs with 112. She's stayed by the door, in the dark, next to the coats. | {askedtram ? You've got a tram stop in your head. It's raining there. | You've left a brown envelope lying on a counter downstairs. It's all you can think about.}}}
+{/if}
+{if way=press}
+{gaveheadline ? You've said it once already, behind a wall. It's going round and round on a wheel in Lieve's handbag. | {askedreview ? *She can stand in a room in which everybody's staring at her, and feel it.* You're feeling it. | {threatenedlieve ? Lieve Coppens has put on lipstick. She means it, then. | Lieve Coppens is standing on the *side* where one's looked at. She's holding her pencil like a cross.}}}
+{/if}
+{if way=workshop}
+{askedjurre ? Jurre's standing next to the stage, green in the face, with a soldering iron. | {kissedjurre ? You've got a sooty handprint on your bare back. One can make out each finger. | {scoldedjurre ? Jurre's standing at the fuse box, bare-chested, in a dinner jacket. There are three ladies helping him look for the fuse. | Jurre's standing at the fuse box. He's holding up two fingers: ninety. That's quite good.}}}
+{/if}
+Seven hundred people get up. Bastiaan's holding out his glass to them. "To {name}," he says. "To *genius*!"
+"To genius!" says the hall.
+You're standing next to him in the spotlight, with four panels left: one in front, one behind, two over your hips. The rest of you is bare skin and candlelight. Everybody's staring. They're trying to look at your face. You can see how hard it is for them.
+"And now she'll tell us," says Bastiaan into the microphone, "whom she'd like to thank." He gives it to you. He's still got his hand on your bare back. He gives you a little pinch.
+!heart
+~ unknown
+< This is it. The name. Two words. You've got one minute, {name}, and I've got my finger on the button
+You can see the little red light on your hip in the mirror behind the bar. It's blinking.
+And you see something else in the mirror. It's right at the back, by the door, next to the coats. There's somebody standing there in black. She's got one hand in her apron pocket, and through the cloth something's blinking, too. Red. In exactly the same time.
+!clue switch
+It goes through you like a needle. She's got a thimble on.
+She's not looking at your dress. She's looking at your *mouth*. And you understand it: it's never been able to read any lies. It can count your pulse, that's all. There was somebody sitting down there among seven hundred coats who knew it, each time. Because it was her life that you were lying about.
+F. A.
+"{name}?" says Bastiaan next to your ear. "*Flowers.*"
+? Seven hundred glasses are in the air. She's got her thumb on it. Her lips are moving. She's saying it along with you.
+* "I'd like to thank number 112, in the cloakroom. I ought to know her name. Would you TELL it to me?" [reputation+15, thrill+9] -> g2_name
+    All of their heads turn round. There's a rustling like in a wood.
+    She's standing there as if somebody'd nailed her to the door. She's never been looked at by seven hundred people. You see it hitting her, you know the place where it hits you first; it's the throat. The thing in her pocket's gone out.
+    "Fenna," she says. One can't hear it.
+    "LOUDER," says Lieve Coppens from the front row.
+    "FENNA ADRIAENS!" shouts number 112, bright red, over seven hundred glasses; and it breaks at the end, like something that hasn't been used for three years.
+* "My team." It's the lie that costs the least. You'll see what she does. [exposure+15, thrill+12, thankedteam] -> g2_name
+    She obeys the rules. She presses it. Of course she does.
+    *Click.* That's the back. *Click, click.* Those are the hips. You're standing in the light with one single panel, right in front, as big as a serving tray, and seven hundred people have still got their glasses up in the air. They've stopped breathing.
+    You look at her, over all of those heads. You're burning. You've got nothing but your bare behind and a microphone, and Bastiaan's hand's gone from your back as if you'd got the plague.
+    "And one more," you say into the microphone. It's trembling. "There was somebody else." Your voice gives out. "Say it *yourself*," calls somebody from the back, quite clearly. "Say it, for once."
+* Give the microphone to Bastiaan. "HE'LL tell you. Who's F. A., Bastiaan? You bought her for four hundred euros." [leverage+15, reputation+6, askedbastiaan] -> g2_name
+    He laughs. He's got a lovely laugh, for television.
+    "*Final artwork*," says Bastiaan de Wilde to seven hundred people.
+    *Click,* goes the microphone stand. It isn't the stand. It's his bow tie. Jurre's standing at the fuse box with a screwdriver in his hand and looks at the ceiling. It's a clip-on. It had a magnet in it.
+    "That's..." says Bastiaan. His collar's popped open. There's a hem in front of your eyes: *I'd have liked to do that myself.* You look over to the door. She's got both hands in front of her mouth. You could swear that number 112 is *laughing*.
+* Refuse to give a toast. Put the glass down, and go down to her. Right through the middle. With those four panels. [thrill+13, exposure+10, wenttoher] -> g2_name
+    It's a hundred and four metres long, that hall. You know that. You've had it measured for the catwalk.
+    You've got four panels, and none of them's made for walking. They swing. Seven hundred golden chairs creak to the left, then to the right. You're holding on to nothing. You walk, barefoot, glowing, chin up, straight at a woman in black who'd like to run away and can't, for there are coats behind her.
+    You stop in front of her. She's got her thumb on it.
+    "Go on," you say. "I've earned it." *YOU'VE GOT SUCH SAD EYES,* says the dress, quite without being asked, and she reads it, and lets go of the button.
+
+:: g2_name
+!show fenna worried, bastiaan cold
+!sound crowd
+{askedbastiaan ? Bastiaan's holding his collar shut with two fingers. | {wenttoher ? You're standing next to her, among the furs. Bastiaan's coming down the hall with the microphone. | {thankedteam ? "Say it," somebody had called. You've said it, in the end. It was more of a croak. | It's hanging in the air like smoke.}}}
+"Fenna Adriaens," says Lieve Coppens slowly into the silence and writes it down.
+There's a murmur running through the rows. Who? The one with the *coats*? Everybody's staring at her, then at your bare knees, then at her again. She's blushing. You're blushing. The gentlemen from Milan have put down their glasses. They've got a contract in front of them. It says genius in it eleven times.
+"An employee," says Bastiaan quickly. "She's a bit... there was a *history*, she used to follow us about, poor thing. Treasure, tell them that you've never seen her before." He's come quite close. He's smiling at the hall, and his lips are hardly moving. "Nine hundred million. If you say one more word, you'll be a fraud, and I'll be the one who discovered it. I've still got the letter in which you ask me who F. A. is. You'd known."
+!heart
+He's got it. You'd written that. It was three years ago, at night, with a heart at the end. *Who's F. A.? She's so good! xx.*
+So that's two of them now who are blackmailing you, one in front and one behind, and you're standing in the middle with bare shoulders and shaking knees, and everybody's watching.
+Your hem flickers.
+~ unknown
+< I didn't know that. That you'd asked
+~ unknown
+< I'd thought that you'd known it and laughed
+"Say it," says Bastiaan and gives you back the microphone. "*I've never seen that woman.*"
+? Fenna's standing between the coats. Everybody's staring at her now the way one stares at a stain. She's trembling. You know which sentence would let you keep everything.
+* "I've never seen that woman before." It's even true. You'd never LOOKED. Say all of it. [reputation+13, exposure+9, neverlooked] -> g3_stage
+    "...before tonight," you say. "She was on every invoice. *Drawings, various.* I'd signed it." You've got tears in your voice, and seven hundred people hear them. "I wrote him a letter: who's that, she's so good. And he said, that's nobody. And I was so *glad*. I could go on being me, then."
+    Bastiaan's stopped smiling. Without it his face is just skin.
+    "She's called Fenna Adriaens," you say. "I've been wearing her for three years." Your knees are shaking. There's a panel sliding down your front as slowly as syrup. You let it.
+* Say his sentence. Word for word. Look at Fenna while you say it. You're so frightened. [thrill+8, leverage+4, deniedher] -> g3_stage
+    "I've never seen that woman," you say.
+    It's very clear. It goes right to the back.
+    She doesn't press anything. She's taken the thing out of her pocket, she's looking at it, and lays it on the counter among the tickets. And turns round to her coats.
+    And then it clicks after all. It clicks *by itself*. Your right hip, your left hip. You're looking at her: she's got both hands on a hanger. The last one lets go, over your chest, and it's got something written on it while it's falling, everybody can read it, and it's lying there face up on the parquet, blinking: *I HAVE. I HAVE. I HAVE.*
+    You're standing before seven hundred people as naked as a lie.
+* Take his letter out of his breast pocket. He always has it on him. Read it out, heart and all. [leverage+15, thrill+10, readletter] -> g3_stage
+    He grabs for it. You're quicker. You've got less on.
+    "*Dear Bastiaan,*" you read. You're so ashamed that you can hardly see the lines. "*I've got to ask you something silly. Who's F. A.? She's so good! I could kiss her feet. If that's a person, I'd like to meet her. Two kisses.*" There's a heart. You read out the heart as well.
+    It's quiet. "And what did you answer?" asks Lieve Coppens. She means Bastiaan.
+    He opens his mouth. Seven hundred people are leaning forward. "*Final artwork*," the front row says for him, in chorus.
+* Refuse the microphone. Put your first dress in front of Fenna, dress form and all. "SHOW them." [reputation+11, leverage+9] -> g3_stage
+    It's the one with the forty pleats. It's been behind glass for three years. You break the glass with a champagne bucket.
+    "What am I supposed to do with that?" whispers Fenna.
+    "I don't know," you say loudly into the hall. "That's just *it*."
+    She looks at it. She's put out one hand. She turns the collar inside out, she gives a tug at one single thread; and forty pleats are opening, all at once, all the way down to the floor, like a flight of birds. There's something embroidered on the inside. You'd worn that. You'd never looked. It's as small as a grain of rice, forty times, one in each pleat: *f. a.*
+    Seven hundred people say "*oh*".
+
+== 4 | Half past ten: the last panel | the stage, overturned chairs, one dead battery | jurre worried, bastiaan cold
+
+:: g3_stage
+!show jurre worried, bastiaan cold
+!sound thunder
+{deniedher ? *I HAVE,* it's blinking on the parquet. Fenna's turned round. She's reading it. | {readletter ? There's a heart on the parquet, on a bit of paper. Somebody's trodden on it. | {neverlooked ? *I've been wearing her for three years.* It takes a moment until they've understood that. | The forty pleats are still trembling.}}}
+"FRAUD!" It's one of the gentlemen from Milan. He's torn the contract down the middle. And then it breaks loose.
+Everybody's on their feet. They've all got something from you hanging at home. "I paid forty thousand for that!" "I got *married* in it!" "Who are you, then? WHO ARE you?" They're pushing forward, there are golden chairs tipping over, a lady in feathers is tearing off your sleeve from her own shoulder and throws it at you. "Take it off! That isn't yours! TAKE IT OFF!"
+"With pleasure," says Bastiaan and steps aside.
+!heart
+You're trembling from your bare shoulders down to your bare feet. You look down at yourself. You've got one or two panels left, or none, you've lost count. Somewhere there's still something clicking.
+"Fenna!" you call out. "I've *said* it! You can stop now!"
+Fenna holds up both her hands. They're empty.
+"It isn't her," says Jurre. He's come up on to the stage, bare-chested or in a scorched shirt, with a gadget in his hand, and he's staring at it. "The battery's been dead since ten. We put it in at six. Four *hours*." He's looking at you. He's quite pale. "There's been nobody pressing anything since the toast. It's your pulse. If it's above a hundred and fifty, the magnets let go. It's..." He's searching for the word. "It's been you, {name}."
+!clue battery
+You need a moment.
+*You.* Each of them, since ten. There'd been no blackmailer. There'd been nobody making you do it. It was your own heart that had undressed you, in front of all of them; because it couldn't hold on to it any longer.
+There's one panel left. It's lying over your chest. It's dark. It isn't saying anything any more. You can feel it trembling.
+? "TAKE IT OFF!" they're roaring. Seven hundred. It's holding on by one last magnet, and that one's holding on by you.
+* Breathe out. Let go. Without a hand, just with your heart. "It was never mine." [exposure+18, thrill+15, letgo] -> g4_after
+    You don't do anything at all. You only stop holding on.
+    A hundred and fifty-one. *Click.*
+    It's a small, clean sound. It's falling, it's turning over once, it lands on its edge and breaks. And then you're standing in the great hall of the fashion museum, in the light, naked, without one single word on you.
+    They've been able to read you all evening. Now there isn't anything there. There's skin, with red lines on it where the magnets sat. There's a chest that's going up and down. You're burning, you're trembling, your arms are hanging at your sides. "That's me," you say. "I don't know what that says, either."
+    Nobody's shouting any more. It's difficult to shout at somebody who hasn't got anything on that one could tear off.
+* Take it off with both hands, and carry it to Fenna. "This one's got a stain. It's from me. I'm sorry." [reputation+16, exposure+12, carriedback] -> g4_after
+    They let you through. One lets somebody through who's got nothing on but a bit of black glass, and is carrying it in front of her like a tray.
+    You hold it out to her. So then you haven't got anything any more. You're standing there with your bare back to seven hundred people, scarlet, with your hands stretched out.
+    Fenna Adriaens looks at the panel. She's breathing on it, she rubs it with her sleeve. "It isn't a *stain*," she says. "It's sweat."
+    "Yes."
+    "I'd always wondered," says Fenna, "if there's anybody in there."
+* "You want it off? Come and get it. But whoever touches it has got to say ONE true thing first." [leverage+15, thrill+13, dareyou] -> g4_after
+    They stop. It's an unpleasant condition.
+    You're standing on the edge of the stage with your arms out, with one panel that's going up and down with your breath. "Well?" you say. You're crying and grinning. "I've been doing it since *seven*."
+    The lady in feathers has got her hand out already. She takes it back. "I..." she says. "They're not real. The feathers." She's gone red to the roots of her hair. Then there's a banker. He's afraid of his wife. Then there are four at the same time.
+    It takes twenty minutes until anyone gets as far as you. It's the bald photographer. He's been in love with Lieve Coppens for eleven years. He unhooks it quite gently, with two fingers, and holds it in front of you because he doesn't know where to *put* it.
+* Refuse. Hold it on with both arms. "No. Not because you SHOUT. The last one's MINE." [reputation+12, leverage+10] -> g4_after
+    They shout louder. You hold on tighter.
+    It's cutting into you, it's cold, it's got no light any more. You've got bare shoulders, a bare back, bare everything else, you're standing there bent over like somebody in a hailstorm. There's a shoe flying, there's a programme flying. You don't let go.
+    And then there's somebody standing in front of you. It's a narrow, black back with a number on it. "She's said NO," says Fenna Adriaens to seven hundred people. It's not even loud. "I've had it taken off me once. It isn't nice."
+    You put your forehead between her shoulder blades. It smells of camphor.
+
+:: g4_after
+!show fenna calm, jurre soft
+Bastiaan's gone. Somebody's seen him at the buffet, with a suitcase. The gentlemen from Milan are arguing about whose fault it is. Everybody's standing about among overturned chairs, whispering. They stare at you, they're ashamed of it, they stare again.
+{letgo or carriedback ? Somebody's put a tablecloth round your shoulders. It's got a wine stain on it, shaped like Italy. | {dareyou ? You're wearing the bald man's photographer's waistcoat. It's got eleven pockets and no buttons. | You've still got it, your last panel. You're holding it on with both arms, like a hot-water bottle.}}
+You don't own anything any more, probably. By tomorrow it'll all be in the papers. Your heart's quite calm. Jurre's looking at his gadget. "*Seventy*," he says, surprised.
+!heart
+{confessedjurre ? "Not one line," he'd said, and switched off his lamp. | {saidbath ? Lieve Coppens is miming a bow, with an imaginary sponge. | {stoodstill or kneltfenna ? There's still a pin sticking in you, somewhere at the back. | It's strange what one notices. The candles smell of honey.}}}
+There's a lot of time until midnight, if one hasn't got a dress on.
+? They're all waiting. The microphone's lying on the floor. It's still switched on.
+* Pick it up. "The show goes on. In half an hour. With HER name on it. Who can sew?" [reputation+13, thrill+8] -> z_label
+    Seven hundred people look at their hands.
+* "Jurre? How many of those dresses could you build? By spring? I'm thinking of the FRONT ROW." [leverage+15, thrill+9] -> z_bespoke
+    He's counting under his breath. "How many *liars* have we got?" asks Jurre.
+* Don't pick it up. Go to somebody. There's still something that you'd like to say without a microphone. [thrill+8] -> g5_who
+    You're walking over shards of glass silk. They're as smooth as sweets.
+* Refuse to end it here. Out of this hall. There are three doors. [exposure+6] -> g6_doors
+    One's got STREET on it, one's got OFFICE on it, and one hasn't got anything on it.
+
+:: g5_who
+!show fenna worried, jurre worried
+They're standing next to one another at the edge of the stage. He's sweeping up magnets. She's picking up panels. They don't know each other. They're both holding things that you've had on.
+!heart
+Fenna's looking up. Jurre's looking up. You're blushing down to your knees, although there's hardly anything left of you that they haven't seen.
+? You can't read it off your chest any more. You've got to *say* it.
+* "Jurre. It wasn't the magnets. A hundred and seventy. That was YOU." [thrill+13, exposure+7] -> z_skin
+    He's dropped the dustpan.
+* "Fenna. Teach me one thing. Just one. How does one do it?" [reputation+13] -> z_hem
+    "What?" asks Fenna. "*Anything*," you say.
+* Refuse to say it out loud. Kneel down, and pick up shards with them. One of them'll say something. [reputation+8, leverage+4] -> z_hem
+    It's Fenna. "You're holding that the wrong way round," she says.
+
+:: g6_doors
+!show bastiaan smile
+!sound door
+Bastiaan's standing in the corridor, with his suitcase, under the emergency light. He's got a new bow tie on.
+"There she is," he says. "Treasure. It's half as bad. I've talked to New York. They *love* it. *The Fraud*! They want to have you on every cover. There's a new one, she draws for next to nothing, she'd never say a word..." He's holding a dress over his arm. It's red. It's two sizes too small. "You only need to put it on."
+!heart
+You're standing there barefoot, in somebody's rag, with bare shoulders and red stripes on your skin. Your heart's gone quite still.
+? You can feel the draught from under the three doors.
+* The red dress. You've never been anything else. What are you, if nobody's looking? [thrill+5, exposure+8] -> z_silk
+    "*Breathe out*," says Bastiaan.
+* STREET. Without the rag. It's a warm night, and you'd like to know what that's like. [thrill+14, exposure+13] -> z_street
+    The bar of the door's cold against your bare stomach.
+* Refuse both. Back down to the cloakroom. There's one coat left hanging there, and there's a ticket for it. [leverage+8] -> z_ticket
+    It's number 112.
+* The one with nothing on it. [thrill+11] -> z_blank
+    It isn't locked. It's quite dark in there. Something's glowing.
