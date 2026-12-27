@@ -61,7 +61,7 @@ This is what she comes for: being exposed, watched, judged, talked about as if s
 **Every chapter needs at least one scene in which she is truly on display and it costs her something.** Not "somebody might look". They look, they comment, they compare, they laugh, they wait for her to break.
 
 Tools, use several per story:
-- **The exposed body, never explicit**: a hem pinned too high, a dress that is wet, borrowed, too small, held by one hook, slipping by centimetres while both her hands are taken. Bright light. No coat. No way to turn her back on everybody. The reader feels skin and air, the text never describes nudity.
+- **The exposed body, never explicit**: a hem pinned too high, a dress that is wet, borrowed, too small, held by one hook, slipping by centimetres while both her hands are taken. Bright light. No coat. No way to turn her back on everybody. She may end up with nothing on in front of everybody (decision 19). The reader feels skin, air and eyes; the text never describes her body graphically.
 - **The verdict**: strangers discuss her in front of her. Price, points out of ten, bets on how long she lasts. Somebody speaks about her to somebody else as if she could not hear.
 - **The order in public**: kneel and tie my shoe, read it aloud, ask him properly, say thank you, stay on the table. Small, exact, seen by everyone.
 - **The known secret**: he knows, she knows that he knows, and he makes her smile through dinner. Her own words, diary, recording or photograph used in front of people who matter.
@@ -93,10 +93,10 @@ Chapter 5 stays as it is.
 
 ## 5. Hard limits
 
-- **Never explicit.** Kisses, closeness, undone buttons, then fade to black. No sex scenes, no explicit words, no nudity described.
+- **Never explicit.** Kisses, closeness, undone buttons, then fade to black. No sex scenes, no explicit words. She may be naked; it's told through air, faces, hands, and what she's got left to hide behind, never graphically.
 - **Everybody is 25 or older** except her (24). Adult places only. No children or teenagers, not even mentioned.
 - Intimacy happens only if the player chooses that reply, and there is always another reply. Nobody is too drunk to choose. Nobody is pressured into sex or into being touched, ever.
-- Blackmail demands are about humiliation in public, clothes, obedience, confession, service, money, silence, betrayal. **Never sexual acts, never nudity, never sexual violence.**
+- Blackmail demands are about humiliation in public, clothes, obedience, confession, service, money, silence, betrayal. They may demand that she strips, in public too (decision 19): she does it herself, or refuses. **Never sexual acts, never stripping by force, never sexual violence.**
 - Refusing, fighting back and turning the tables always lead to good story, never to a dull stop.
 - No real people, real companies or real crimes. No slurs. No drugs as fun. No suicide.
 - Every chapter is about being seen, a dare or a secret held over somebody.
