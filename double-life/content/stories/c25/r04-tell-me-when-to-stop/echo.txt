@@ -1,0 +1,59 @@
+:: hook
+You're in a queue at the post office, and the queue's playing a game. You find that out when it's your turn.
+"Truth or dare?" asks the lady behind the glass.
+"One stamp," you say.
+"That's a dare," says the lady. Behind you eleven people take a step back. She's pushing something across the counter to you. It's a small stamp. On it there's a picture of you, on a chapel roof, with nothing on.
+"It's got to be licked," says the lady. "In front of everybody."
+? It's a very good likeness. It's even got the sunburn. The queue's leaning forward.
+* Lick it. Slowly. Look at the queue. [exposure+7, thrill+5]
+    It tastes of salt. "First class," says the lady hoarsely.
+* "Who's collecting these?" [leverage+7]
+    All eleven put their hands behind their backs. One of them's got an *album*.
+* Refuse. "Sorry," you say. [reputation+8]
+    They all stop. The lady pulls down the blind. It turns out that that was the word.
+
+:: echo_emil {if end=ariadne or end=nine or end=one or end=rope}
+~ emil
+< I'm standing in a shop. The assistant's asked me what I'd like. I've been here for twenty minutes
+* > What WOULD you like? [reputation+7]
+    < The green one
+    < I said it. She just gave it to me. Is it always like that?
+* > I dare you not to say thank you [thrill+7]
+    < I've got hiccups again. People are looking
+* > Did you put something in my coat pocket? [leverage+7]
+    < No
+    < It's folded very small, isn't it?
+
+:: echo_evanthia {if end=whistle or end=eleven or end=nine or end=day}
+~ evanthia
+< I have a question about procedure. Someone has invited me to the cinema. There is no brochure
+* > Sit down next to him. That's all [reputation+7]
+    < I have been standing for nineteen years. I shall need an aisle seat
+* > Do you dare to? [thrill+7]
+    < That is a cheap trick. I invented it
+    < Yes
+* > What do your statistics say? [leverage+7]
+    < Sample size: one. I'm trembling. Is that normal?
+
+:: echo_hedda {if end=eleven or end=whistle or end=rope or end=one}
+~ hedda
+< Torvil's hidden my teeth. I've hidden his trousers. It's Wednesday. How are you
+* > Who's winning? [thrill+7]
+    < Me. I've had the trousers on since breakfast
+* > Do you know the word now? [reputation+7]
+    < Of course. I wrote it down. I've hidden the note as well
+* > You're cheating [leverage+7]
+    < For fifty-three years, dear. Somebody's got to keep the thing going
+
+:: echo_pager {if end=eight or end=day or end=ariadne}
+~ pager
+< 1 MESSAGE, UNREAD
+* > Who's there? [leverage+7]
+    < 1 MESSAGE, UNREAD
+    < YOU KNOW WHO. YOU TIED IT WRONG AGAIN
+* > Sorry [reputation+7]
+    < RECEIVED. 08.52
+    < THAT WAS QUICK THIS TIME
+* > Dare me [thrill+7]
+    < GO TO THE WINDOW
+    < SEE? THE LIGHT'S STILL ON IN THE HALL
