@@ -1,0 +1,49 @@
+== 4 | The Last Clue | cathedral-square-dawn
+
+:: the_cathedral_square
+{if sang_bar}
+You sang one verse on the bar at the top of your voice, in gold, in the candlelight, and the cellar cheered so loud the candles went out. And you ran out of the front door and down into the square.
+{elif cellar_sang}
+You got the whole cellar to sing with you. Two hundred people. One verse. And then another. And another. And you had to climb down off the bar and run, or you'd have been there all night.
+{/if}
+The cathedral square. Huge. Cobbled. With the cathedral at one end, enormous, grey, its spires going up into a sky that's starting to go pale. And the clock tower at the other end. And the square is full. Every team. Every runner. Every crowd from every trail. Thousands.
+And on the cathedral steps, a little old woman in a tweed coat. Seventy. With a clipboard and a thermos. Hortense Gale. The quizmaster. Who has set every clue for forty years.
+And Delphine, from somewhere in the crowd, waving her gold jacket, screaming: Seven! Seven!
+And Hortense holds up the last card. And reads it out, in a voice that carries across the whole square.
+hortense: Last clue. Same as every year. Ring the cathedral's little bell. It's at the top of the outside stair. Do it however you like. First to ring it wins.
+And the outside stair goes up the side of the cathedral. Open. Stone. Two hundred steps. In full view of the square.
+And beside the cathedral, the clock tower stair. Empty. Where nobody is going.
+And Hortense, on the steps, looks at you. In gold. And raises an eyebrow. And taps her clipboard.
+? It's nearly dawn in the packed cathedral square, the old quizmaster has read the last clue for everyone, to ring the little bell at the top of the open outside stair, and she's looking straight at you and tapping her clipboard.
+* Run for the cathedral's outside stair and race up all two hundred steps to the bell. [ran_bell] -> trophy_end
+* Walk the other way, to the empty clock tower stair, and climb it alone. [clock_stair] -> dawn_end
+* Go to Hortense on the steps and ask her what's on her clipboard. [asked_clipboard] -> book_end
+
+:: trophy_end
+You win the scavenger hunt for team seven in front of the whole cathedral square.
+You run. For the outside stair. In gold. With the seven on your back. And so does everyone. Every runner. Red and blue and silver and black. But you're closest. And you go up. Two hundred steps. Open. Stone. Round and round the side of the cathedral. And the square watches you climb. In gold. Against the grey stone. Getting smaller. Getting higher. With Bastian in black ten steps behind you, gaining.
+And at the top, a little platform. And a little bell. Bronze. Old. On a rope.
+And you grab the rope. And pull. And it rings. Over the square. Over the city. Clear and high. And the whole square screams.
+And Bastian arrives one second later. And sits down on the top step. And laughs. And says: Nine years. That's enough.
+And at the bottom, Delphine is crying into her gold jacket. And Hortense is writing the number seven on her clipboard. And when you come down the two hundred steps, slowly, waving, the crowd lifts you onto its shoulders and carries you round the cathedral square three times while the sun comes up.
+!end the_trophy
+
+:: dawn_end
+You stop hunting and watch the sun come up over the city from the top of the clock tower stairs.
+You turn away. From the cathedral. From the crowd. From the race. And walk the other way. Across the square. In gold. And people stare. Because you're going the wrong way. And you go into the clock tower. And climb. Alone. Round and round. Up the old wooden stair. Past the clock. To a little window at the top.
+And you sit on the sill. In gold. With your legs out over the square. And look.
+And below, the race. Everyone running for the cathedral stair. And above them, the city. Roofs. Spires. Canals. Bridges. The river. All of it going pink and gold. And the sun coming up over the hills.
+And somebody below sees you. A gold figure in the clock tower window. And points. And the crowd turns. And forgets the race. And watches you instead.
+And the bell on the cathedral rings. Somebody has won. Nobody in the square notices. They're all looking up at the clock tower, where a runner in gold is sitting in the window, watching the sun come up, with the whole night's dares behind her.
+!end the_dawn
+
+:: book_end
+The old quizmaster gives you her clue book and next year's hunt.
+You go to Hortense. On the cathedral steps. While everyone else runs for the stair. And she watches you come. And doesn't look surprised.
+hortense: Forty years. Every year, they all run for the bell. Nobody's ever come to ask me what's on the clipboard.
+And she shows you. It's not a list of teams. It's a clue. Old. Handwritten. Forty years ago. The first one she ever wrote. And it says: The quizmaster will give the hunt to whoever walks away from the bell.
+And she laughs. A dry little laugh. And opens her bag. And takes out a book. A thick old notebook. Battered. Full. Every clue for forty years. Every dare. In her tiny handwriting.
+hortense: I'm seventy. I'd like to run it next year. Just once. In a bodysuit. Somebody has to write it.
+And she puts the clue book in your gold hands.
+And the next year, on the night of the hunt, the runners line up in the town hall square in their colours. And the clues are in new handwriting. And they're harder. And the last one, on the cathedral steps, is read out by a woman in gold with a clipboard. And the first runner over the start line, in silver, with a number one on her back, is seventy-one.
+!end the_clue_book

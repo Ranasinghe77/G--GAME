@@ -1,0 +1,66 @@
+== 3 | The Torches | mountain-forest-night
+
+:: the_meadow
+The sledging run comes out at the bottom of the trees. A wide white meadow. Flat. With the village lights below it, close now. And in the meadow, the torches.
+Hundreds of them. Stuck in the snow in a long line. Waiting. Wooden. With oiled rags at the top. Not lit yet. And people arriving. From all over the mountain. Skiing down. Walking down. Sledging down. Gathering in the meadow, stamping their feet, waiting for midnight.
+And a little wooden hut at the edge of the trees. With a chimney. And a stove. And a woman in it selling hot chocolate.
+And the people in the meadow see you come out of the trees on your silver sledge, and they cheer. Because the snow queen has come down early. And they crowd round you.
+? You've come out of the trees at the bottom of the sledging run into the wide meadow above the village, where hundreds of unlit torches are waiting in the snow and the crowd is gathering round the snow queen.
+* Stand on top of the silver sledge in the middle of the meadow and wave everyone in. [on_sledge]
+    You stand on top of the silver sledge. In the middle of the meadow. In white and silver. And wave everyone in. And they come. Hundreds. From every side of the meadow. And make a ring round you in the snow.
+* Go into the little hut, buy hot chocolate for everyone in the queue, and hand it out in your cape. [hot_chocolate]
+    You go into the little hut. And buy hot chocolate. For everyone in the queue. Forty cups. And hand them out yourself. In your cape. In the snow. One by one. And the meadow sings you a song about it that someone makes up on the spot.
+* Walk along the line of unlit torches and touch every one. [touched_torches]
+    You walk along the line of unlit torches. And touch every one. With your white glove. Hundreds. All the way down the meadow. And the crowd follows you. And counts. And when you reach the end, they cheer.
+-> the_torch_line
+
+:: throne_night
+You sit on the ice throne. On the furs. And stay.
+And it's cold. Very cold. The ice comes up through the furs. Into your back. Your legs. Your arms on the frozen armrests. And you stay.
+And the bar watches. Two hundred people. Who come to the throne one by one. And bow. And bring you hot wine in an ice glass. And go. And more come. The bar fills up. Overflows. People queuing outside in the snow to look in through the ice walls at the snow queen on her throne.
+And Margit, behind the bar, chips at a block of ice with her chisel. And watches you. And doesn't say anything. For an hour. Two.
+And at midnight, outside, the torches start to go down the mountain without you.
+? You've been sitting on the ice throne for two hours in your white bodysuit while people queue in the snow to look in through the ice walls, and outside the torches are starting down the mountain without you.
+* Stay perfectly still on the throne, like an ice statue, while the torches go. [stayed_still]
+    You stay perfectly still. On the throne. Like an ice statue. With your hands on the armrests and your hood up. And the bar goes quiet. And people whisper. Is she real? And the torches go down the mountain without you, and you don't move.
+* Stand up on the throne's seat so the people outside can see you through the walls. [stood_throne]
+    You stand up. On the seat of the throne. In white and silver. So the people outside can see you. Through the ice walls. And they see a figure in silver behind a wall of blue ice, standing on a throne. And they press their gloves to the ice. And cheer.
+* Ask Margit to bring you her chisel and carve your name in the throne's arm. [carved_name]
+    You ask Margit to bring her chisel. And she does. And you carve your name. Badly. In the throne's arm. In the ice. While the whole bar watches. And Margit looks at it. And nods.
+-> throne_end
+
+:: summit_night
+The snowcat is a big orange machine with tracks instead of wheels and a little cabin on top, grinding up the mountain in the dark. And the driver, a woman in a fur hat with frost on her eyebrows, doesn't say anything. Just points to the open platform on the back. And you climb on. And hold the rail. And it goes. Up.
+Away from the floodlights. Away from the jump. Away from the carnival. Up. Into the dark. Into the cold. With the stars coming out. Thousands. Then millions. And the snow blue under them.
+And below, getting smaller, the carnival. The jump in its floodlights. The ice bar glowing blue. The line of torches in the meadow. And the village. All of it tiny.
+And people at the bottom of the jump look up and see the snow queen going up the mountain, in silver, on the back of the snowcat, into the stars. And cheer. Faintly. And then you can't hear them any more.
+? You're riding on the open back of the orange snowcat up the dark mountain away from the carnival, with millions of stars coming out and the floodlit jump and the torches getting tiny below you.
+* Stand up on the platform, holding the rail, with your cape flying in the wind. [stood_cat]
+    You stand up. On the platform. Holding the rail. With your cape flying in the wind. In silver. Under the stars. And from far below, someone with binoculars sees you. And the faint cheer comes up the mountain one last time.
+* Sit on the back edge of the platform with your legs hanging over and watch the carnival get smaller. [sat_edge]
+    You sit on the back edge of the platform. With your legs hanging over. And watch the carnival get smaller. And smaller. Until it's just a little smudge of light on a dark mountain. And then the snowcat goes over a ridge and it's gone.
+* Pull the fur hood down and let the cold take your breath away. [hood_down]
+    You pull the fur hood down. And let the cold take your breath away. Sharp. Bright. Endless. And look up. At the stars. More than you've ever seen. And laugh. Out loud. Alone. Into the dark.
+-> summit_end
+
+:: the_torch_line
+{if sat_throne}
+You sit on the throne for a toast and the whole ice bar drinks with you, and then the ice comes up through the furs and you laugh and stand up, and Margit says: Five minutes. They all do five minutes.
+{elif danced_ice}
+You dance the length of the ice bar, in your white boots, sliding, nearly falling, and two hundred people catch you every time, and you jump down at the end into Margit's arms.
+{elif stood_hut}
+You stand in the start hut at the top of the jump, in the floodlights, in white and silver, before every jump. And every jumper who goes past you down the ramp raises a glove. And every time, five hundred people cheer.
+{elif rode_tray}
+You ride down the landing slope on a plastic tray, in your cape, in front of five hundred people, spinning, shrieking, and end up in a heap at the bottom at Torvald's feet. And he helps you up and says: Fifty years. Best landing I've seen.
+{/if}
+At midnight, the torches. In the meadow above the village. Hundreds of people. Each with a torch. And Annika, in her red ski suit, comes through the crowd with the first one. Lit. Burning. And holds it out to you.
+annika: The snow queen goes first. And lights them all. And leads them down.
+And you take it. Heavy. Hot. Bright. And walk along the line. And light them. One by one. Hundreds. Until the whole meadow is a river of fire in the snow. And everyone is looking at you.
+? It's midnight in the meadow above the village, you've lit hundreds of torches from your own, and the whole torchlit crowd is waiting for the snow queen to lead them down into the valley.
+* Lead them down holding your torch high, walking slowly at the front. [led_high]
+    You lead them down. Holding your torch high. Walking slowly. At the front. In white and silver. And behind you, hundreds of torches. A river of fire. Winding down the mountain through the snow. And the village below sees it coming.
+* Lead them down with Annika beside you holding a torch too. [led_annika]
+    You take Annika's hand. And make her walk beside you. At the front. With her own torch. And she says: I never got to do this. I was in a hut. And you walk down together, two figures at the front of a river of fire.
+* Lead them down singing, and get everyone behind you singing too. [led_singing]
+    You lead them down singing. Something old. That the village sings at carnival. And the people behind you pick it up. Hundreds of voices. Going down the mountain with the torches. And the village below hears it coming.
+-> the_village_square

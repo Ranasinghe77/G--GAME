@@ -1,0 +1,74 @@
+== 4 | Night | convention-night
+
+:: lobby_run
+The fountain. Warm. Lit from below. Blue and gold. With the jets going up and coming down like rain. And you're in it. In midnight blue. In silver. With the water running off the cape and the stars glittering. And the lobby goes mad.
+And they come in. All of them. A knight in foam armour. A robot whose lights short out and he doesn't care. A woman in butterfly wings that go limp. A wizard holding his hat on. Dozens. Into the fountain. With the Night Comet. And the music gets louder. And the hotel staff stand in the doorway and look at each other and decide not to stop it.
+And across the plaza, the contest is starting. And you can hear the roar of forty thousand people. And you don't go.
+Because here, in the fountain, in the warm falling water, with the lobby lights turning everything gold, nobody is judging anybody. A woman in a soaked ball gown is spinning under a jet with her eyes shut. Two men dressed as the same knight are having a splashing fight. And everyone who comes through the glass doors from the plaza takes one look and kicks off their shoes.
+? You're in the hotel lobby fountain in the Night Comet suit with dozens of people in costume wading in after you, while across the plaza the contest is starting without you.
+* Climb up onto the central jet's stone base and stand in the falling water like a statue. [on_jet]
+    You climb up. Onto the stone base of the central jet. And stand in it. In the falling water. Like a statue of a hero. Arms out. And the lobby gathers round the fountain and takes a thousand pictures of the Night Comet in the rain.
+* Start a slow dance round the fountain with everybody in it. [slow_dance]
+    You start a slow dance. Round the fountain. Through the water. And everyone in it joins. A ring of soaked heroes and monsters. Going round. And round. And the lobby claps in time.
+* Phone Tamsin and tell her to come to the fountain instead of the contest. [phoned_tamsin]
+    You phone Tamsin. And tell her to come to the fountain. And ten minutes later she's there. In her wrist brace. Laughing. And she wades in. In her jeans. And says: She's not a contest hero. She's a night hero. This is right.
+-> lobby_end
+
+:: poster_run
+{if crossed_plaza}
+You cross the plaza in the evening light. In midnight blue and silver. With the cape lifting in the wind. And the crowd going into the contest turns. And makes a path. And you walk through it. And a man in a waistcoat at the stage door is waiting for you.
+{elif showed_tamsin}
+Tamsin comes out. Into the spotlight. With her wrist brace. And her sketchbook. And holds it up. And the big screens over the stage show it. Pencil. Twenty years old. The Night Comet. And forty thousand people go silent. And then they cheer for the woman who drew her.
+{/if}
+And Desmond Achterberg finds you. Fifty-eight. In a red waistcoat with a gold watch chain. Who started the convention in a church hall with eleven people. And he takes you by the arm. To a little room behind the stage. With a photographer. And a white wall. And a poster on an easel. Last year's. A dragon.
+desmond: Every year, the poster. Every year, a hero everybody already knows. I've been looking for a new one for thirty years.
+desmond: Stand there. Against the white. As her. Let me see.
+And on the wall of the little room, pinned in a row, are the posters of the last thirty years. Thirty heroes. All famous. All borrowed. And at the very end of the row, the first one, from the church hall, drawn by hand in felt pen, of a woman in a cape nobody had ever heard of. Desmond sees you looking at it. And says: My wife drew that. Thirty years ago. She'd have liked you.
+? The convention's founder has taken you to a little room behind the stage with a photographer and a white wall, and he wants to see the Night Comet as the face of next year's poster.
+* Stand against the white wall in the hero's pose with the cape caught in a fan. [fan_cape]
+    You stand against the white wall. In the hero's pose. And the photographer turns on a fan. And the cape lifts. Silver. Flying. And the stars catch the light. And he shoots. And Desmond looks at the back of the camera, and doesn't say anything at all.
+* Look straight into the camera, very still, with one silver glove raised. [glove_raised]
+    You look straight into the camera. Very still. With one silver glove raised. Like a hero who has just arrived from somewhere far away. And the photographer stops. And breathes. And shoots once.
+* Pull Tamsin into the picture with you, holding her sketchbook. [pulled_sketchbook]
+    You pull Tamsin into the picture with you. Holding her sketchbook. Open. At the first drawing. And the two of you stand against the white wall. The hero and the woman who drew her. And Desmond says: Yes. That one.
+-> poster_end
+
+:: winner_run
+{if lights_down}
+The lights go down. All of them. And forty thousand people are in the dark. And all they can see is the Night Comet. Four hundred and twelve silver stars, glittering, in the shape of a woman, in the middle of the stage. And nobody breathes. And then the lights come up, and the hall explodes.
+{elif leaped_spotlight}
+You run. Along the front of the stage. With the cape flying. And leap. Into the spotlight. And land. In the hero's pose. And forty thousand people roar so loud the balcony shakes.
+{/if}
+And the judges confer. For a long time. And then Lucille stands up. With an envelope. And opens it. And reads it. And then puts it down. And picks up the microphone. And says, in the voice everyone knows: The Night Comet.
+And the hall stands up.
+? The head judge has read out the Night Comet as the winner of the costume contest and forty thousand people have stood up in the hall.
+* Walk to the centre of the stage and take a slow bow with the cape swept back. [slow_bow]
+    You walk to the centre of the stage. And take a slow bow. With the cape swept back. And the stars glittering. And forty thousand people cheer. And keep cheering.
+* Bring Tamsin on stage and give her the trophy. [gave_trophy]
+    You bring Tamsin on stage. In her wrist brace. And take the trophy from Lucille. And give it to her. And she holds it in her good hand. And cries. And forty thousand people cheer for her.
+* Go down to the judges' table and make Lucille put on the silver cape. [cape_lucille]
+    You go down to the judges' table. And unclip the silver cape. And put it on Lucille. Who has voiced forty heroes and never worn a cape. And she stands up in it. And laughs out loud. And the hall goes mad.
+-> winner_end
+
+:: lobby_end
+You dance in the hotel lobby fountain with half the convention until dawn.
+And nobody remembers who won the contest. Not really. Somebody did. A dragon, maybe. But what everyone remembers, what everyone has on their phone, is the Night Comet in the hotel fountain at midnight, soaked, silver, laughing, with a hundred heroes and monsters dancing round her in the water.
+And the hotel staff, at two in the morning, bring out towels. And at four, coffee. And at six, as the sun comes up through the glass walls, you're still there. Sitting on the rim of the fountain. In midnight blue. With your silver boots in the water. And Tamsin asleep against your shoulder.
+And the next year, at the convention, there's a new tradition. Nobody organises it. On the last night, people in costume go to the hotel lobby, and wade into the fountain, and dance. And somebody always comes as the Night Comet.
+!end the_lobby
+
+:: poster_end
+The founder makes the Night Comet the face of next year's convention.
+And the poster goes up. Everywhere. In train stations. On buses. On the side of the exhibition centre, four storeys high. A hero nobody had ever heard of. In midnight blue and silver. Against white.
+And under it, the dates of next year's convention. And under that, in small letters, a line Desmond insisted on: Created by Tamsin Rook.
+And Tamsin, who never showed anyone her sketchbook, gets three hundred letters. And four offers to turn the Night Comet into a comic. And she takes one. And the first page of the first issue is the drawing from the sketchbook, the one she made at twenty, with a new line written under it in her own hand.
+And on the first day of next year's convention, at the doors, there's a woman in midnight blue and silver standing under her own poster, four storeys high, while forty thousand people come in and look from one to the other.
+!end the_poster
+
+:: winner_end
+You win the costume contest in front of forty thousand people.
+And they lift you. Off the stage. Onto their shoulders. And carry you. Through the hall. In midnight blue and silver. With the trophy held up over your head. Through forty thousand people. Down the corridors. Out across the plaza. Into the hotel lobby. And put you down. Gently. In the fountain.
+And the photograph of the Night Comet, standing in the fountain with the trophy over her head and the water pouring down round her, is on the front page of every paper the next morning.
+And underneath it, the same question everywhere: Who is she from? Who made her? Where can I see more of her?
+And the answer, which Tamsin gives to every reporter who calls: Nobody. She's new.
+!end the_winner

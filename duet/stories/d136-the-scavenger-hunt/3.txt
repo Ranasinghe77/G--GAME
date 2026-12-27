@@ -1,0 +1,49 @@
+== 3 | Joining Up | city-centre-night
+
+:: the_cellar_bar
+At the top of the hill, the old town trail goes down. Into a cellar. A bar. Old. Stone. Vaulted. Candles. Full of people. Music. And a little stage at the end. With a microphone.
+And the clue card, stuck to the microphone: Sing one verse of any song, standing on the bar.
+And the bar is long. Wooden. Covered in glasses. And the barman, without a word, starts moving the glasses to one end.
+And the whole cellar turns round to look at the runner in gold.
+And behind the bar, a back door. With a sign. Shortcut to the bridge.
+? You've come down into a crowded vaulted cellar bar where the clue tells you to stand on the long wooden bar and sing one verse of any song, and the barman is already clearing the glasses for you.
+* Climb up and sing one verse standing on the bar, as loud as you can. [sang_bar] -> the_cathedral_square
+* Climb up and get the whole cellar to sing the verse with you. [cellar_sang] -> the_cathedral_square
+* Hand in a pass card and take the back door shortcut to the bridge. [passed_cellar] -> the_bridge
+
+:: the_museum_steps
+The canal trail comes out at the museum. A huge building with columns and wide stone steps going up to the doors, fifty of them, and the steps are covered in people. Sitting. Waiting. A whole crowd on the steps. Because this is where the canal trail joins the main trail. And the next clue is here.
+And it's chalked on the top step, in the quizmaster's tiny letters: Walk down the steps through the crowd backwards, slowly, while they sing your number.
+And the crowd on the steps sees you. In gold. And starts. Seven. Seven. Seven.
+? You've reached the museum where the canal trail joins the main trail, and the next clue says to walk backwards slowly down fifty crowded steps while everyone on them chants your number.
+* Walk backwards down all fifty steps slowly, with your arms out. [walked_backwards]
+    You walk backwards down the fifty steps. Slowly. With your arms out. In gold. Through the crowd. And they chant. Seven. Seven. Seven. And move their knees out of the way. And at the bottom, they cheer so loud the pigeons on the museum roof go up into the dark.
+* Walk backwards, stopping on every tenth step to bow. [bowed_steps]
+    You walk backwards. And on every tenth step, you stop. And bow. To the crowd. Five bows. And every bow, they chant louder. And at the bottom, a man hands you a museum postcard as a prize.
+* Hand in a pass card and slide down the stone handrail instead. [slid_handrail]
+    You hand in a pass card. And slide down the stone handrail instead. All fifty steps. In gold. Fast. And the crowd screams. And you land at the bottom. On your feet. And the woman at the checkpoint says: I'll allow it.
+-> the_bridge
+
+:: the_bridge
+{if stood_clock}
+You stood in front of the glowing harbour clock until the minute hand moved, in gold, against the white face, and the whole harbour counted the seconds. And when it clunked forward, every boat sounded its horn.
+{elif waved_boats}
+You waved at the boats every second for a whole minute in front of the glowing clock, and every boat in the harbour waved back, and when the minute hand moved they all sounded their horns at once.
+{elif passed_clock}
+You handed in a pass card at the clock tower door, and the checkpoint woman stamped it, and you took the back stair down to the water, and the harbour booed you very kindly, and somebody shouted: Next year!
+{elif passed_cellar}
+You came out of the cellar's back door into an alley that runs downhill, and at the bottom of it, there's the river and the bridge, and the main trail.
+{/if}
+The bridge. Old. Stone. Wide. Across the river. With statues along both sides. And lamps. And the market trail joins the main trail here. And it's packed. Runners from every team. Red. Blue. Silver. And team three's black, Bastian, two statues ahead of you, looking back over his shoulder.
+And the clue card, taped to the middle lamp post: Climb onto the parapet and walk the length of the bridge on top of it.
+And the parapet is wide. Wide enough to walk on. And on one side, the bridge. And on the other, the river. Black. Moving. A long way down. And there's a net. Somebody has strung a net under the parapet on the river side. The quizmaster thinks of everything.
+And the crowd on the bridge parts.
+And somebody has started a chant for team three, low and steady, and somebody else has started one for seven, and the two chants are fighting each other across the bridge. And Delphine's voice comes out of your phone, from her café table on the other side of the city, where she is watching it all on a dozen screens: You're on the big screen in the town hall square. Everyone's watching you. Go.
+? You're on the old stone bridge where your trail joins the main trail, team three's runner is two statues ahead, and the clue says to climb onto the wide parapet and walk the length of the bridge on top of it over the river.
+* Climb onto the parapet and walk the whole bridge with your arms out like a tightrope walker. [arms_parapet]
+    You climb onto the parapet. And walk. The whole bridge. With your arms out. Like a tightrope walker. In gold. Past every statue. With the river below and the crowd beside you. And you pass Bastian, on the bridge, and he looks up at you, and stops.
+* Climb onto the parapet and stop by every statue to copy its pose. [copied_statues]
+    You climb onto the parapet. And walk. And at every statue, you stop. And copy its pose. A saint with a book. A king with a crown. A woman with a lamp. And the crowd laughs. And cheers every one. And you get to the end ahead of Bastian, who has stopped to watch.
+* Hand in a pass card and walk the bridge on the pavement, giving the crowd high fives. [high_fives]
+    You hand in a pass card. And walk the bridge on the pavement. Giving the crowd high fives. Hundreds. All the way across. And Bastian, ahead of you, is doing the parapet. And slips. Into the net. And the crowd roars. And you walk past.
+-> the_cathedral_square
