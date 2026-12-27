@@ -1,0 +1,153 @@
+== 3 | The fifth day | six in the evening, nine hundred guests, a pile of sandalwood that nobody's lit yet | kabir calm, colette calm, grandmother calm
+
+:: g1_fire
+!show kabir calm
+!sound crowd
+You weigh forty-one kilos more than usual. That's the dress for the fifth day: gold thread, mirrors, eleven necklaces, a nose ring with a chain. Four aunts pushed you into it. "Cry a bit," they'd said. "One cries."
+You've been crying since noon. You've played her for five days, you've won every round, and you've never felt so much like the loser.
+The terrace is lit by torches. In the middle there's a small square of sandalwood under a canopy of marigolds. In a moment they're going to light it. Then you'll walk seven rounds behind a man, and after that it's *true*, for somebody.
+{if way=henna}
+{searchedbyone or askedgranny ? The grandmother's sitting in the first row. She's got the silver frame on her lap, face down. | The henna's at its darkest. It's shining at the edge of your sleeve like something that wants to get out.}
+{/if}
+{if way=lake}
+{saidsold or brokebangles ? The bangle maker's come. He's got a small box with him, new ones, red. He hasn't given them to you. | Out on the lake lies the boat. It's come closer. They've put down the umbrella.}
+{/if}
+{if way=groom}
+{gaveshoes or litgroom ? The groom's wearing shoes that fit him. They're brown. They don't go with anything. | The groom's standing under the canopy, in one princely shoe and one of somebody else's.}
+{/if}
+!heart
+~ colette
+< Final chapter! At the fourth circle the veil comes off. I've got the live stream ready, half a million people, headline: WHO IS SHE? You'll say "I'm the double, the bride's run away with another man." I made up the man
+~ colette
+< It ruins the family, it ruins her, and it makes you FAMOUS, sweetie. If you say anything else, I'll put the contract on the screen. Either way I've got my cover. You sold her for a price. Now deliver
+Someone's bringing the torch.
+? You look at your hands. They're covered in patterns, they're beautiful, and nothing that's on them belongs to you. Nine hundred people get up.
+* "Wait. Don't light it. First I've got to give a few things back." Take off everything that's hers. Piece by piece. [exposure+17, reputation+16, gaveitall] -> g2_groom
+    The nose ring comes first. You lay it on the sandalwood. It makes a tiny sound.
+    "These are Ishani's," you say. Eleven necklaces. The belt. You undo hooks that four aunts had fastened. "These too. She lent them to me." It's got very quiet, one can hear the torches. Forty-one kilos are coming off you, layer by layer, gold, mirrors, red. The dress remains standing for a while after you've stepped out of it.
+    The last thing's the veil.
+    You're standing beside it in front of nine hundred people, and there's nothing on you except for the henna, and your own face. You're trembling. You're blushing from your bare feet to your parting. You've been naked in front of them for three days, and they'd never *seen* you.
+    "I'm not her," you say. "I'm the one who sits there when it takes too long. And I sold that. I sold her for money."
+* Turn to the camera. "Good evening. I'm the double. And this lady's going to tell you what she DEMANDED." [leverage+18, thrill+14, turnedcamera] -> g2_groom
+    You tear the veil off. The aunts scream. It's only a small camera, it's got a green light, and behind it a very young man with a passport problem's holding his breath and keeps it perfectly *steady*.
+    "I'm {name}," you tell him. "I sold a secret. That's on me. But the bath, the turmeric, the photos, that was all in return for her silence." You undo the hooks. It takes longer than you'd thought, with forty-one kilos. "'*Expose or be exposed*,' she wrote. All right. Then I'll do it myself, and it won't cost anybody anything."
+    It falls. It crashes, there's so much metal on it. You're standing there with nothing on, half a million on one side, nine hundred on the other, red as the torches, and hold up your phone. "Message one," you read. "'*Morning, sweetie.*'"
+    "Turn that OFF!" screams Colette. The young man shakes his head. He's crying. He zooms *in* on her.
+* Under the veil, quite softly, only to the groom: "Run. I'm not who you think I am. You mustn't marry me." [reputation+17, thrill+15, warnedgroom] -> g2_groom
+    He bends his head. It looks like a compliment.
+    "I beg your pardon?" he murmurs.
+    "I'm not Ishani. She's gone. I've been sitting there since Tuesday. I sold her to a magazine. If you walk round that thing with me, you'll be the laughing stock of the whole country." You've got snot in the nose ring. You pull off your gloves, then the sleeve, so that he can see it. Your bare arm's covered in elephants. "Look. That isn't her freckle. She hasn't got a *scar* there."
+    You go on. You don't know what else to use as proof except yourself. Forty-one kilos slide over your naked shoulders, he's trying to hold them up, he's got both arms full of gold, nine hundred people gasp. You're standing in front of him bare, blushing, hiccuping.
+    "RUN," you say, aloud, and it echoes over the entire *lake*.
+* Refuse to let them light it. Sit down on the wood. "No wedding here until Ishani COMES." [thrill+17, leverage+14] -> g2_groom
+    Sandalwood's rather hard. It smells wonderful.
+    "But you ARE Ishani," says an aunt.
+    "No." You're tearing it off. You're sitting on top of somebody's firewood, legs crossed, and throw forty-one kilos of dress at a magazine editor, in instalments. A necklace. A sleeve. A shoe, that pinches, it's *yours*. "She's got better manners! She sneezes like a kitten! She lends people her SHOES!"
+    You're bare. You've got splinters where nobody wants any. Nine hundred guests have taken a step forward, somebody with a torch's standing there like a man who's come to the wrong address. You're scarlet, you've folded your arms across your chest, you've got your chin up.
+    "Then who are YOU?" asks the general.
+    You open your mouth. It's remarkable how long it takes. "I'm," you say, "the one who sold her."
+
+:: g2_groom
+!show kabir worried
+!sound thunder
+{gaveitall ? The dress is still standing there. It looks more respectable than you do. | {turnedcamera ? The green light's still on. | {warnedgroom ? He hasn't run. He's got your dress in his arms and stands there. | Nobody's helped you down from the wood. You've stuck to it a bit.}}}
+Nine hundred people breathe in. In a second they're going to be shouting. You've got your bare shoulders hunched, as one does under a gutter.
+"Well, thank heavens," says the groom.
+He takes hold of the end of his moustache. He pulls. *Rrrritsch.* It comes off in one piece. Under it he's got a red rash and a very nice mouth.
+!clue glue
+"I'm not either," he says.
+!heart
+You could have heard a marigold fall.
+"Kabir," says the man, to you, to the first row, to the general. He's got a quite different voice, it's a bit higher and comes from somewhere with trams. "I'm an actor. Mostly toothpaste. I was hired for the ceremonies that take too long. He said, *three days, you only need to stand and wave.* He's never told me where he was going." He tries to put down the sword. He gets caught up in his belt. "It doesn't come out. It's only the *handle*. I've been deeply honoured since Tuesday, and haven't slept."
+!clue sword
+"You too?" you say.
+"I'd thought that YOU were the real one! I was so ashamed the whole time!"
+He's looking at you. You've got henna on, and nothing else, and you're scarlet. He's got a rash, and he's just as red. You'd both been so good. You'd spent five days lying into each other's faces out of sheer *decency*.
+Colette's the first to get her breath back. "TWO of them?" she says hoarsely.
+? You can see it running behind her sunglasses, like figures on a till. "Two fakes?" She's fumbling for her phone.
+* Take his hand and turn to the guests. Bow, together. "Thank you. You've been a wonderful audience." [thrill+14, exposure+14, bowedboth] -> g3_boat
+    His hand's damp. So's yours. You bend down.
+    You're bowing in your bare skin before nine hundred people who had travelled here from four continents and brought toasters. Somebody ought to do something, *please*. Somebody does. It's a slow clap, dry as two bits of wood. It's Grandmother.
+    "It's the best thing I've seen in this palace," says the grandmother, "since me."
+    An uncle joins in, out of obedience. Then it's a cousin. It's spreading, they don't know what they're clapping for, they've got tears in their eyes, some from fury and some from the other thing. You come up again. You've got a blush on you that reaches down to your knees, the torches are hot on your naked back, he's still holding on to you. "What do we do now?" he whispers out of the corner of his beautiful, sore mouth. "I've only learned it as far as the *bow*."
+* Get to Colette's phone before she does. Up over the chairs, bare as you are. "HERE! Read out page THREE!" [leverage+18, thrill+15, gotcolette] -> g3_boat
+    You take the shortest way. It leads across a field marshal.
+    You've got her wrist. She's strong, she does pilates. You're wrestling between two rows of gilt chairs, one of you in white linen, one of you in nothing at all, sunglasses fly, a nail breaks. "That's my PROPERTY!" "It's got ME on it!" Then you've got it. You're kneeling on her handbag, naked, panting, glowing, and hold the contract up into the torchlight.
+    The very small uncle's put on his glasses. "Page three," he says. He's the attorney general. "'*In case of breach the seller shall make herself available for further recordings.*' My dear madam." He's turned over the page. "That's not a contract. That's *extortion* with a letterhead."
+    "It's standard," says Colette.
+    "I'm sure of that," says the uncle. He folds it up. He's got a very small smile.
+* Ask it out loud. Everybody. "Is there anyone here who's REAL? Hands up!" [leverage+14, reputation+14, askedreal] -> g3_boat
+    It's a rhetorical question. You're surprised yourself how long nothing happens.
+    Nine hundred people are looking at their hands. You're standing on the sandalwood, bare, arms spread, henna and blush from top to bottom, and see how they're beginning to squint at each other.
+    "I'm from the agency," says a lady in the fourth row. "They were short of aunts."
+    "I'm a real uncle," says somebody. "I'm at the wrong wedding, though. I've been here since *Wednesday*. The food's so good."
+    "The general," says the general, "is a stage name."
+    It's getting livelier. They're standing up, one here, one there. The orchestra's a tax office from Jaipur. You've got your hands over your mouth, your bare shoulders are shaking. In the first row the grandmother's raised her stick. She's thinking about it. She lowers it *again*.
+    !clue tooth
+* Refuse to laugh. "Then where ARE they? If both of them are missing? What if something's HAPPENED?" [reputation+17, thrill+13] -> g3_boat
+    It's gone cold. You'd never thought of that. You'd had so much to do with being ashamed.
+    "They're twenty-six," you say. Your voice's gone. "She's got asthma. She was *here*, on Tuesday, she said, *are you still me?*, and I thought that it was a joke." You're running up and down in front of the canopy, naked, wringing your hands, nobody's thinking of looking at you any more. "Has anybody SEEN her? Any of you? In three DAYS?"
+    Nine hundred guests are silent. Nobody's missed her. She'd been sitting there the whole time.
+    You feel it creep over your bare skin, icy, and then a blush over that, you hadn't known that one could do both. "Nobody noticed," you say. "I was so good that NOBODY *noticed*."
+    And then, from out on the lake, somebody laughs.
+
+== 4 | A small boat | half past six, water like dark silk | ishani smile, kabir calm, colette calm
+
+:: g3_boat
+!show ishani smile
+!sound splash
+{bowedboth ? You're still holding hands. You've both forgotten about it. | {gotcolette ? You're still kneeling on her handbag. | {askedreal ? The orchestra's admitted that it can only do three pieces. | You've run to the edge of the terrace. You've got your bare toes over the last step.}}}
+It's lying ten metres from the steps, under the torches. It had crept up, oars in, quite quietly. Two people in it. They've got straw hats on, binoculars, a thermos flask, half a melon.
+!clue boat
+"You were so GOOD!" calls the bride.
+It's your face. It's sunburnt. You've never seen it with its mouth full.
+"The bit with the wood!" calls the man next to her. He's got spectacles and a real moustache, a rather thin one. "I'd never have thought that I could look so *decent*!"
+!heart
+"We'd each of us hired somebody," says Ishani. She's standing up, the boat's rocking. "So that we wouldn't have to be there. I climbed out of the window, and there he sat in the only boat. He'd wanted to run away as well. We'd been engaged for a year and had never been alone together for one minute. There's always somebody watching, judging, pointing. *Everybody*. So we rowed a bit." She's looking at him from the side. "It's been three days. I know what he's afraid of. I'd never have asked him that *in there*."
+Then she looks at you. She doesn't smile any more.
+"I know about the magazine, by the way," says Ishani. "She'd rung me up as well, on Monday. She wanted to sell me *you*." She's counted it on her fingers. "I could've sent you home. I thought: let her. If it's my name that's running about there with nothing on, at least I'll be watching. That wasn't nice. You weren't, either." Her chin's trembling. "I'd given you my shoes."
+You're standing on the lowest step, naked, up to your ankles in the lake. Everybody's looking at you, nine hundred of them behind you and one in front, and it's her who makes you tremble. The blush burns from your knees to your bare shoulders and doesn't stop.
+? Nine hundred guests are holding their breath up there. Nobody's laughing. The sandalwood's still waiting. Kabir's standing beside you, a moustache in his hand.
+* "The fire isn't lit yet. Would you like to? With everybody watching, but it's YOU?" Hold out your hand. [reputation+16, thrill+13] -> z_double
+    They look at each other. "What does one *wear* for that?" asks the bridegroom.
+* Pull Kabir away by the sleeve. "I've got to ask you something, before you're somebody else again." [thrill+16, exposure+8] -> z_seven
+    "I'm not anybody at the moment," says Kabir. "It's terribly draughty."
+* Go to her, into the water, up to the boat. "Ishani. I'd like to say it to you. Not to them." [reputation+15, exposure+9] -> g4_jetty
+    She doesn't hold out her hand. She holds out an *oar*.
+* Refuse to stand here any longer. She's got her wedding. You've got nothing left to do here. Go, by the main gate. [thrill+9, leverage+6] -> g4_gate
+    Nobody stops you. They think that you're the entertainment.
+
+:: g4_jetty
+!show ishani calm
+Everybody up there's watching. Nine hundred people, elbow to elbow on the balustrade. The water comes up to your bare shoulders, it clings to your skin like a wet sheet. It's warm on top and cold below. You're holding on to the side of the boat with both hands, and the henna on them looks black. The bridegroom's turned his back. He's very interested in the melon.
+Up there they've started on the pudding. One's got to do something.
+"I wrote down what I wanted to say," you say. "It's gone. It was on my *arm*."
+!heart
+Ishani's looking down at you. It's like looking into a mirror that's got an opinion.
+"How much was it?" she asks.
+You tell her. You see how she does the sum. You're naked and shaking, and you blush up to your wet hair. "I'd have given you that," says Ishani. "If you'd *asked*. I'd have thought it was for your mother or for a tooth."
+"I know," you say. "I'm ashamed. I'm so sorry." That's the worst sentence you've ever said, bare or dressed.
+On the terrace above you a stick's knocking on stone. *Tock, tock.* Somebody very old is coming down the steps, backwards, all by herself, with a silver frame under her arm.
+? A wave lifts you a bit and puts you down again. You could reach her hand, if you stretched. You could let *go*.
+* Let go of the boat. "You don't have to forgive me. But may I write to you? You needn't answer." [reputation+18, thrill+7] -> z_letters
+    "I'm bad at answering," says Ishani.
+* Wait for the old lady. She's looking at you, not at the bride. She's holding out the picture. [leverage+13, thrill+12] -> z_sixtyone
+    "Come out of there," says the grandmother. "And bring your *dimples*."
+* Refuse to go back up those steps, either as her or as yourself. "Do you still need the boat?" [thrill+15, exposure+7] -> z_oars
+    They look at the terrace. They look at the oars. "No," says Ishani slowly. "I think we're going *in*."
+
+:: g4_gate
+!show colette calm
+A gravel drive, a gate as high as a church, two stone elephants. Behind you they're cheering about something. You're walking down the middle, barefoot, naked, in nothing but your henna. The gatekeepers are staring, two elephants of stone are staring, a whole crowd of drivers has stopped playing cards. You blush in time to your steps. the stones are still hot from the day. Nobody's called you by any name for a whole five minutes.
+A white car's rolling along beside you, windows down. Colette's sitting in it. Her lipstick's perfect again. Something's rattling on her arm whenever she changes gear.
+!heart
+"I've had the lawyers on," says Colette. "It's going to be expensive. But you were *sensational*, sweetie. I'm not angry. I never am." She's put something on the passenger seat, it's red and gold. It's a veil. "A family in Dubai. The bride's got stage fright. For the whole thing, this time. Not five days. They wouldn't mind if it were for good. You wouldn't ever have to be *you* again."
+You stop. You're so tired. Your bare shoulders are burning, your knees are trembling, your feet hurt. You feel yourself blushing, and there's nobody you're doing it for.
+On the back seat a very young man with a camera's shaking his head, almost imperceptibly.
+? The engine's purring. In front of you the road divides: right to the airport, left to the station, and straight ahead there's only a *field*.
+* Get in the front. Take the wheel. "Move over. I'm keeping the car, and him, and the ADDRESS BOOK." [leverage+19, thrill+11] -> z_agency
+    "And what do I get?" says Colette. "You get to be quiet," you say.
+* The veil. It's so light. Nobody'd ever be disappointed in you again. [exposure+6, leverage+3] -> z_veil
+    It smells of somebody *else*.
+* Refuse the road, the veil and the money. Walk straight ahead. Until it's worn off. [reputation+14, thrill+9] -> z_faded
+    It's mustard. It's in flower.

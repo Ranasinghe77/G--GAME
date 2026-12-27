@@ -1,0 +1,58 @@
+:: hook
+You wake up, and somebody's sitting on the edge of your bath in your dressing gown. She's got your nose.
+"Good, you're up," she says. "I've done the bills, I've rung your mother, and I've told that man on the second floor what you think of his drumming. You've got the rest of the day off."
+You're standing there with nothing on and one eye open.
+"Who are you?" you ask.
+"The one who sits there when it takes too long," says the woman. She's looking you up and down. "You're *blushing*. I've got to practise that. Do it again, but slower."
+? She's got a small notebook. She's licking her pencil.
+* Do it again. Slowly. In front of the mirror, both of you. [exposure+8, thrill+4]
+    "Ah," she says. "It starts at the *knees*. I'd have done that quite wrong."
+* "Can you go to the dentist's for me on Thursday?" [leverage+6, thrill+3]
+    She pales. "There are limits," she says.
+* Refuse. "That's my dressing gown. Out of there." [reputation+7]
+    She takes it off. She's got nothing on underneath, either. "Well, *one* of us has got to go shopping," she says.
+
+:: echo_ishani {if end=double or end=letters or end=oars or end=agency}
+~ ishani
+< It's an opening. A tunnel. They're speaking one after another. It's been three hours. I'm sitting there MYSELF
+* > How long is it still? [thrill+5]
+    < Four mayors
+    < I'd forgotten what one does with one's face. What do you do with it?
+* > Think of a melon [reputation+7]
+    < I'm thinking of it
+    < Now they want to know why I'm smiling at the drainage
+* > Shall I come? [leverage+5, reputation+4]
+    < No. Yes. Bring your own shoes
+
+:: echo_kabir {if end=seven or end=double or end=oars or end=faded}
+~ kabir
+< They've cast me. A real part! I'm a corpse. In a wardrobe. They open it in the third act
+* > Can you hold still? [thrill+6]
+    < I've had practice. I'm deeply honoured
+    < I sneezed. It was a disaster. They're keeping it in
+* > With a moustache? [reputation+6]
+    < My own. Somebody pulled at it. It hurt. I was so proud
+* > I'd have noticed, by the way [leverage+7]
+    < What?
+    < If they'd swapped you, I mean. You put the spoon in the wrong way round
+
+:: echo_grandmother {if end=sixtyone or end=agency or end=faded or end=letters}
+~ grandmother
+< This is the grandmother. A great-grandson is typing. He says he'll write down EVERYTHING I say. Stop that. No, not that
+* > What are you called today? [reputation+7]
+    < Mina until lunch. After that I've got to sign something
+* > Have you got your dimple in? [thrill+6]
+    < Left side only. The right one's still sulking
+* > Did you ever get some air? [leverage+7]
+    < We've got a tandem. She steers. I scream
+    < He's written that I scream. That's correct
+
+:: echo_colette {if end=veil or end=seven or end=double}
+~ colette
+< Morning, swee. Good morning. I'm not supposed to say that any more. I've had a letter from a very small uncle
+* > How are the bangles? [leverage+7]
+    < Still on. I make a noise when I lie. It's ruining my lunches
+* > What do you want? [reputation+5]
+    < Nothing. That's what's so odd. I had your number, and there wasn't any threat to go with it
+* > Read page three [thrill+7]
+    < I know it by heart. I wrote it. I was twenty-four and had just signed one myself
