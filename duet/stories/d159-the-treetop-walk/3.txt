@@ -1,0 +1,49 @@
+== 3 | The Canopy | forest-canopy-platform
+
+:: the_main_platform
+{if arms_rise}
+The winch lifts you the last few metres onto the main platform with your arms still out, and the rangers there unclip you, and one of them says she's watched a hundred people winched up and none of them flew.
+{elif sat_bridge}
+You stayed so long sitting in the middle of the rope bridge that the rangers began to wonder, and when you finally stood up and walked on, the forest floor gave you a cheer that shook the leaves.
+{/if}
+The main platform. Round. Wide. Wooden. Built round the trunk of the biggest tree in the forest. In the middle of the canopy. Leaves all round. Above. Below. Green. Gold. And light. And a ribbon. Green. Across the entrance to the walkway. And a woman with a pair of big scissors. Forty-seven. In a hard hat. Pale. Holding the rail very tight. Bianca. The engineer.
+bianca: I build them. I'm terrified of them. Every one. Cut it. Please. Before I fall off.
+And she holds out the scissors.
+And ten thousand people on the forest floor, far below, are waiting.
+? You've reached the main platform round the trunk of the biggest tree in the middle of the canopy, the engineer who built the walkway is clutching the rail in terror and holding out big scissors, and ten thousand people below are waiting for you to cut the green ribbon.
+* Cut the ribbon and hold both ends up over your head for the forest floor. [cut_ribbon] -> three_ways
+* Make Bianca cut it with you, both hands on the scissors. [cut_bianca] -> three_ways
+* Cut the ribbon and tie one end round your wrist, then lead everyone onto the walkway. [tied_ribbon] -> three_ways
+
+:: three_ways
+{if cut_ribbon}
+You cut the ribbon and hold both green ends up over your head, and the cheer from the forest floor comes up through a thousand years of branches, and Bianca lets go of the rail long enough to clap.
+{elif cut_bianca}
+Bianca's hands are shaking on the scissors with yours, and the ribbon parts, and she bursts into tears and laughter at once, and the rangers on the platform lift her up between them like a trophy.
+{elif tied_ribbon}
+You tie one end of the green ribbon round your wrist and walk out onto the walkway with it trailing behind you, and the first people up the stairs follow the ribbon like a path.
+{/if}
+And the walkway is open. And people start coming up. From the forest floor. By the stairs. By the ladders. Hundreds. Then thousands. Onto the platforms. Onto the bridges. Into the canopy. Following the forest spirit.
+And from the main platform, three ways.
+A walkway going down. To a waterfall. Falling through the trees into a pool in the rocks, halfway up the canopy.
+A ladder going up. Up the trunk of the tallest tree. To a little crow's nest at the very top. Above everything.
+And a walkway going across. To the cliff at the edge of the forest. Where there's a cave. Dark. Full of glow-worms.
+And the walkway sways a little under all the new feet, and Bianca, still clinging to her rail, calls out that it's meant to do that, in a voice that doesn't sound completely sure.
+And Sorrel, beside you now, out of breath, says: Three. Whichever you like. Then dusk.
+? The walkway is open, thousands are following you up into the canopy, and from the main platform you can take the walkway down to a waterfall pool in the rocks, the ladder up the tallest tree to the crow's nest at the very top, or the walkway across to a glow-worm cave in the cliff.
+* Take the walkway down to the waterfall pool. [to_waterfall] -> the_waterfall_pool
+* Climb the ladder to the crow's nest. [to_crows_nest] -> the_crows_nest
+* Take the walkway to the glow-worm cave. [to_cave] -> the_glow_cave
+
+:: the_waterfall_pool
+The waterfall. Coming down out of the canopy. White. Falling through the branches. Into a pool. In a hollow of the rocks. Halfway between the forest floor and the treetops. Deep. Green. Clear. With ferns round it. And a little wooden platform at the edge.
+And the walkway goes all round the pool. And the people come. Hundreds. Leaning on the rails. Looking down. And below, on the forest floor, thousands more. Looking up at the pool in the rocks.
+And you step down. Onto the little platform. In moss green. And step off. Into the pool. Cold. Clear. And swim. To the waterfall. And stand under it. And it falls on you. White. Heavy. And the crown comes off. And floats.
+? You've stepped from the little platform into the cold green pool in the rocks halfway up the canopy and swum to stand under the white waterfall, with hundreds leaning on the walkway rails above and thousands looking up from the forest floor.
+* Stand under the waterfall with your arms up and let it pour over you. [arms_waterfall]
+    You stand under the waterfall. With your arms up. And let it pour over you. White. Cold. Endless. And hundreds above, and thousands below, watch the forest spirit in the falling water. And go quiet.
+* Swim behind the waterfall and wave out through it at the walkway. [behind_falls]
+    You swim behind the waterfall. Into a little space between the water and the rock. And wave out through it. At the walkway. And they see a green hand coming through the white water. And scream.
+* Float on your back in the pool with your crown floating beside you. [floated_crown]
+    You float on your back in the pool. With your crown floating beside you. Looking up. At the canopy. At the people on the walkway. At the light coming down. And they look down at you. And nobody speaks.
+-> the_dusk_walk

@@ -1,0 +1,81 @@
+== 4 | Dusk | forest-canopy-dusk
+
+:: the_crows_nest
+The ladder goes up the tallest tree. A great red pine. Straight. Bare. With the ladder bolted to the trunk. And you climb. In moss green. Up. Above the walkway. Above the canopy. Into the wind. Into the sky. Until the whole forest is below you. A green sea. Rolling. To the hills. And the people on the walkway are tiny. And the forest floor is gone. Hidden under the leaves.
+And at the top, a crow's nest. A little round platform. With a rail. Swaying. Above everything.
+And you stand in it. And the wind takes the leaves on your crown. And ten thousand people, wherever they can see a gap in the leaves, see a tiny green figure at the top of the tallest tree. Against the sky.
+And on the far side of the trunk, just below the crow's nest, hidden by the branches, something. Wooden. A little roof. A little window.
+? You've climbed the ladder up the tallest red pine above the whole canopy into the swaying little crow's nest against the sky, and just below it on the far side of the trunk, hidden by branches, you can see a little wooden roof and a window.
+* Stand in the crow's nest with your arms out over the whole forest. [arms_nest]
+    You stand in the crow's nest. With your arms out. Over the whole forest. Green. Endless. And wherever there's a gap in the leaves, people see you. And cheer. And the cheering comes up through the trees from everywhere.
+* Lean over the rail to look at the hidden roof and window below. [looked_roof]
+    You lean over the rail. And look at the hidden roof. And the window. Small. Round. With a curtain. And somebody has been looking after it. Because the curtain is clean.
+* Sit in the crow's nest and watch the sun start to go down over the forest. [watched_sun]
+    You sit in the crow's nest. And watch the sun start to go down. Over the forest. Gold. Then red. And the green sea goes gold too. And the people on the walkway below go quiet. And watch with you.
+-> the_dusk_walk
+
+:: the_glow_cave
+The walkway goes across the canopy. Bridge after bridge. To the edge of the forest. Where there's a cliff. Grey rock. And a cave in it. Right at the level of the walkway. Dark. Damp. And you go in. In moss green. And the people follow you. Hundreds. Quietly. Because it's dark.
+And then you look up. And the roof of the cave is covered in lights. Blue. Tiny. Thousands. Millions. Glow-worms. Like stars. A whole sky of them. In the rock.
+And in the dark, the gold embroidery on your bodysuit catches their light. Faintly. Blue. And the people in the cave see the forest spirit glowing among the glow-worms.
+? You've walked into a dark cave in the cliff at the edge of the forest where millions of tiny blue glow-worms cover the roof like stars, and the gold embroidery on your bodysuit is faintly catching their light in front of hundreds of quiet people.
+* Lie down on the cave floor and look up at the glow-worm sky. [lay_cave]
+    You lie down on the cave floor. And look up. At the glow-worm sky. Blue. Endless. And the people in the cave lie down too. One by one. Hundreds. On the cold rock. Looking up. And nobody speaks.
+* Stand in the middle of the cave with your arms up into the blue. [arms_cave]
+    You stand in the middle of the cave. With your arms up. Into the blue. Glowing faintly. And the people round you see a figure holding up a sky of stars. And sigh.
+* Whisper something into the dark and listen to the cave whisper it back. [whispered_cave]
+    You whisper something into the dark. And the cave whispers it back. Softly. Again and again. And the people in the cave hold their breath. And then they whisper too. Hundreds. Very softly.
+-> the_dusk_walk
+
+:: the_dusk_walk
+{if arms_waterfall}
+You climb out of the waterfall pool soaked and shining, and the people on the walkway lower a blanket on a rope for you, and you wear it like a green cloak all the way to the top.
+{elif behind_falls}
+The walkway crowd is still laughing about the green hand in the waterfall when you come up the steps from the pool, and a ranger hands back your floating crown.
+{elif arms_nest}
+You climb down from the crow's nest slowly, rung by rung, with the cheering following you down through the leaves.
+{elif looked_roof}
+You climb down from the crow's nest thinking about the little round window with its clean curtain, and you don't tell anyone, and you keep looking back up at the tallest tree.
+{elif lay_cave}
+You come out of the glow-worm cave blinking, and the people who lay down beside you on the rock come out behind you one by one, holding hands, in silence.
+{elif whispered_cave}
+The cave is still whispering when you leave it, hundreds of soft voices behind you, and nobody wants to be the first to stop.
+{/if}
+At dusk, the walkway lights come on. Little lanterns. Hung all along the bridges and the platforms. Thousands. Glowing in the canopy. Like fireflies. And the forest floor goes dark. And the treetops glow.
+And the people on the walkway, thousands of them, move to the highest platform. Where the forest spirit will be crowned. And down on the forest floor, the rest stand among the roots with candles. Looking up. And start to sing. An old song. About the forest.
+And on the highest platform, Sorrel. With a crown. Bigger than your oak leaves. Made of every kind of leaf in the forest. And gold.
+And beside her, an old man. Eighty-two. Tall. Thin. With a white beard. In an old green coat. Elias. Who planned the walkway forty years ago.
+And he looks at you. And at the tallest tree. And back at you.
+? At dusk, the walkway lanterns have come on like fireflies, the forest floor below is singing an old song with candles, your friend is holding a great crown of every leaf in the forest on the highest platform, and the old forester who planned the walkway is looking from you to the tallest tree.
+* Kneel on the highest platform to be crowned forest spirit. [knelt_crown] -> crown_end
+* Ask Elias why he keeps looking at the tallest tree. [asked_elias] -> treehouse_end
+* Stand on the platform rail to be crowned where the forest floor can see you best. [rail_crown] -> crown_end
+
+:: hollow_end
+You climb into the old hollow tree and stay hidden in its heart till the forest is quiet.
+And you stay. All afternoon. In the heart of the old oak. In the warm dark. On the moss. With the pinpricks of green light moving slowly across the walls as the sun goes round. And the sounds of the day outside. Far off. Ten thousand people. The walkway opening without you. Cheering. Laughing. Footsteps on the bridges overhead.
+And then dusk. And the lanterns. And the singing. Far off. Through the wood. And then quiet. And dark. And the forest.
+And you climb out. At night. Down the rope ladder. In moss green. With leaves in your hair. And the forest floor is empty. Just the roots. And the moss. And an owl. And the walkway lanterns, still glowing, far up, like stars caught in the trees.
+And Sorrel is sitting at the foot of the ladder. With a flask. In the dark. Waiting.
+sorrel: They say it keeps people. I said you'd come out. Everyone else went home. I knew you'd come out.
+And you sit down beside her on the roots. And drink from the flask. And listen to the forest at night.
+!end the_hollow_tree
+
+:: crown_end
+You are crowned forest spirit on the highest walkway at dusk while ten thousand people sing below.
+And Sorrel puts the crown on your head. Every leaf in the forest. Oak. Beech. Pine. Holly. Ivy. Ash. And gold. And it's heavy. And smells of the whole forest. And you stand up. On the highest platform. In moss green. Among the lanterns.
+And the song comes up. From the forest floor. Ten thousand voices. Through the trees. Up into the canopy. And the people on the walkway take it up. Thousands more. And the whole forest is singing. And you stand in the middle of it. In the crown. In the lantern light. High above everything.
+And Bianca, the engineer, who is terrified of heights, comes out onto the highest platform. Holding the rail. Shaking. And stands beside you. And looks down. For the first time. At her walkway. Full. And laughs.
+And the next morning, the forest's visitor centre puts up a photograph by the door. A figure in moss green. In a crown of every leaf. On a platform among the lanterns. And ten thousand candles below her on the forest floor.
+!end the_canopy_crown
+
+:: treehouse_end
+The old forester gives you the hidden treehouse in the crown of the tallest tree.
+elias: Forty years ago, I planned the walkway. Nobody listened. So I built something else. At twenty-five. In the crown of the tallest tree. Where nobody would ever find it.
+elias: A treehouse. Just below the top. I've climbed up to it every month for fifty-seven years. Nobody knows it's there.
+And he takes a key out of his old green coat. Small. Brass. On a leather cord.
+elias: I'm eighty-two. My hands can't do the ladder any more. It needs somebody who isn't afraid of the top of the world.
+And you climb. That night. With Elias's key. And a lantern. Up the tallest tree. Past the crow's nest. To the little roof. And the window. And the door. And open it.
+And inside, one room. Wooden. Round. Built round the trunk. With a bed. A shelf of books. A little stove. A window looking out over the whole forest in the moonlight. And on the wall, carved into the wood, a date fifty-seven years ago, and a single word: Mine.
+And underneath it, freshly carved, in Elias's shaking hand: Yours.
+!end the_treehouse
