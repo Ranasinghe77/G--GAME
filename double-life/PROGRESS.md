@@ -2,34 +2,31 @@
 
 Written by `tools/finish.sh` after every story. A new session can resume from here.
 
-- Finished stories: **117** (goal 1,000, then 2,000)
-- Words in finished stories: **2,090,139** (counted by `tools/validate.ts`, player-visible text only)
-- Shortest story: 12,098 words. Longest: 27,028 words.
+- Finished stories: **118** (goal 1,000)
+- Words in finished stories: **2,117,663** (counted by `tools/validate.ts`, player-visible text only)
+- Shortest story: 12,098 words. Longest: 27,524 words.
 
-## Newest instructions of the player (24 December)
+## Where things stand (kept by hand in docs/NOTES.md)
+
+- **Writing goes on since 27 December, at the owner's word: main stories, without a pause, target 1,000 for now.** The app is put together later, when the owner says so. No release before that.
+- **Ten times harder** (the owner, 27 December): more humiliation, exposure, blackmail and scale. Chapter 4a of the guide. New stories need 20 pressure words per 1,000 in every chapter.
+- **No house outline any more.** 39 of the first 117 stories share one outline (three shared chapters, three routes, three to four exits each). The validator now allows no outline more than ten times.
+- Side collections, counted apart and never mixed with the main stories: `duet/` (Claude Duet, on `main`, working name "Side Stories") and `gemini/` (branch `gemini-stories`, never merge it, use `bash tools/take-gemini.sh`, working name "Wild Cards").
+- Duet on 27 December: 104 stories, all pass.
+- Gemini on 27 December: g001 to g035 refused. g036 to g038 good. g039 to g110 pass the checker, but late samples (g088) are overwritten and stop just above the minimum: read before use. Gemini is out of quota until about 2 January.
+- The owner wants a short update after every finished story.
+
+## Instructions of the player from 24 December
 
 - The first round was far too mild. From round 2 on every chapter puts her on display and it costs her something: rules in chapters 4 and 5 of the guide, checked by the validator. Hard limits unchanged. Round 1 gets sharpened later.
 - All drawn art is deleted, none is ever made again. Only existing 3D, cartoon or anime pictures from the internet may be used, never photographs (`DECISIONS.md`, 12). Stories come first.
-
-## Stopped here on 25 December 2026, at the owner's request
-
-- **Paused. Do not write a new story until the owner says so.** The target is 1,000 stories for now.
-- Meanwhile Claude Duet writes about 100 simpler stories in `duet/` at the top of the repository, by the rules in `duet/README.md`. They are counted apart and never moved into `content/stories`, the index or the campaign.
-- When the owner gives the word: go on with the main stories below, and put the Duet stories that print PASS (`node duet/check.ts --all`) into the app as a section of their own, named "Side Stories" unless the owner picks another name. Check their pictures by eye first (no photographs).
-- Gemini writes as many as it can in `gemini/`, on the branch `gemini-stories` only. Never merge that branch: use `bash tools/take-gemini.sh` (`DECISIONS.md`, 17). On 26 December its first 35 stories (g001 to g035) were refused: one skeleton and one plot. g036 to g038 were read and are good. See `gemini/FEEDBACK.md`.
-- **For our own stories too:** 39 of the 117 share one outline (three shared chapters, three routes, three to four exits each). From the next story on, build them differently.
-- A fresh run of `node tools/validate.ts --all`: 117 stories pass, 2,090,121 words.
-- `content/drafts/c26/r03-double-room-double-rate` is an unfinished draft and is not counted. It fails two checks: too little blackmail (0.9 theme words per 100, needs 1.0) and the chapter "Folio four: fixed assets" is too mild (16 per 1,000, needs 17). Fix those, move the folder to `content/stories/c26/`, then run `tools/finish.sh`.
-- After that: c39 and c40 in round 3 (premises in `content/seeds/r03.md`), then release 0.8.0, code 54, at 120 stories.
-- `release/Folio.apk` is version 0.7.0 with the first 100 stories. Stories 101 to 117 are not in it.
-- Everything is on GitHub since 25 December 2026, on `main` and on `claude/youthful-tesla-cse53y`. Earlier pushes were refused (HTTP 403) until the Claude GitHub App was installed on the account that owns the repository.
 
 ## How to resume
 
 1. Read `docs/WRITING_GUIDE.md`. Premises that are not written yet are in `content/seeds/`.
 2. The next story is the lowest round that is missing in the table below.
 3. Write it, then run `bash tools/finish.sh content/stories/cNN/rNN-slug`. It validates, compares, indexes, commits and pushes.
-4. After every 20 stories run `npm run apk` and commit `release/`.
+4. Releases wait until the owner asks for them (`npm run apk`, then commit `release/`).
 
 ## Stories per category
 
@@ -60,7 +57,7 @@ Written by `tools/finish.sh` after every story. A new session can resume from he
 | 23 | Swapped identities | dares | 3 | 59,755 | 01 02 03 |
 | 24 | Sneaking in where she shouldn't be | dares | 3 | 58,951 | 01 02 03 |
 | 25 | Couples' dares | dares | 3 | 58,715 | 01 02 03 |
-| 26 | Double or nothing | dares | 2 | 36,385 | 01 02 |
+| 26 | Double or nothing | dares | 3 | 63,909 | 01 02 03 |
 | 27 | "I know what you did" | blackmail | 3 | 49,484 | 01 02 03 |
 | 28 | Someone saw her | blackmail | 3 | 46,403 | 01 02 03 |
 | 29 | The lost phone | blackmail | 3 | 47,538 | 01 02 03 |

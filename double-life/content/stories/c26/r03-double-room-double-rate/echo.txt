@@ -1,0 +1,57 @@
+:: hook
+You're walking up a hill in Monaco in borrowed shoes, and you've got no change.
+
+There's a revolving door. There's a warm light behind it, and marble, and somebody laughing. *HOTEL HASARD*, it says up there in red. The *O*'s flickering.
+
+You only want to use the telephone.
+
+"What name shall I put down?" asks the night porter. He's got his sleeves rolled up. He's looking at you as if he'd like to say something else.
+
+There's a gold frame hanging next to the lift. It's empty. There's a lamp burning over it all the same. A lady with a cigarette holder's looking at your dress, from the hem up, quite slowly, like somebody who's reading a price. It's got such a *warm* tickle.
+? "It's so simple, my dear," says she. "Heads or tails?"
+* "Heads!" [thrill+8]
+    *Cling.* It takes such a long time to come down. It's still up there.
+* "Who was in that frame before?" [leverage+7]
+    She's laughed like a till. "Nobody who's ever complained."
+* "No, thank you. Only the telephone." [reputation+7]
+    There's a gentleman in front of you in the queue. He's wet through. "*Do go* ahead," says he at once. "*I've been waiting since* thirty-four."
+
+:: echo_zeno {if end=disturb or end=checkout or end=last or end=stay}
+~ zeno
+< Zeno here. There's a guest in the hall. He says he doesn't want a room, he'd only like to stand under the awning
+* > Then let him. [thrill+7]
+    < I did. He asked what it costs. I said nothing. He asked if he could pay double
+* > Who is he? [leverage+7]
+    < He's put down "0" as his name. Under "purpose of visit" he wrote "to see whether {name} got home"
+* > Tell him that I did. [reputation+6]
+    < I've told him. He's gone out in the rain without his umbrella. He was so pleased that he forgot it
+
+:: echo_leocadie {if end=last or end=tariff or end=twelve or end=eraser}
+~ leocadie
+< My dear, it's Leo. I'm playing cards with my sister. There's always a third hand dealt. Nobody's sitting there
+* > And what does he play? [thrill+7]
+    < Nothing. He passes. But when I'm losing I find a trump under my cup. It's wet
+* > That's cheating. [leverage+7]
+    < I said so to the chair. The chair said "I beg your pardon, I thought that you'd dropped it"
+* > Deal him in properly. [reputation+6]
+    < We have. He's won, {name}. He was mortified. He's washed up all the glasses
+
+:: echo_yvette {if end=tariff or end=checkout or end=swan or end=eraser}
+~ yvette
+< Pons, Nice. I'm auditing a stationer's. They sell one eraser a night. To the same gentleman. Since 1934
+* > What does he do with them? [thrill+7]
+    < I've asked for receipts. They're blank. He'd rubbed those out as well, "so as not to be a bother"
+* > Is that taxable? [leverage+7]
+    < I've looked it up. There's no paragraph for it. Under "beneficiary" it says {name}, very faintly
+* > Close the file. [reputation+6]
+    < I tried to. Someone had already done it. With a ribbon
+
+:: echo_florian {if end=twelve or end=disturb or end=swan or end=stay}
+~ florian
+< Desrosiers. I'm drying plates. There's one too many every night. It's clean, it's only got rain on it
+* > Whose is it? [thrill+7]
+    < There's a note under it: "Thank you, I wasn't hungry. Please give mine to the lady in suite forty"
+* > I'm not there any more. [leverage+7]
+    < I told the plate. The next evening there were two notes. The second one said "oh, good", {name}
+* > Set a place for him. [reputation+6]
+    < I did. In the corner, with the light off. When I came back the salt had been moved. By an inch
