@@ -1,0 +1,65 @@
+== 4 | Dawn | city-dawn
+
+:: the_alley_choice
+{if asked_magnus}
+And you think about Rosamund on a bus fifty years ago, in whatever she was wearing, with nobody knowing.
+{elif under_lamp}
+And you don't move. And he looks at you under the lamp for a long time, the way he looked at you in the front row, as if he is measuring the light.
+{/if}
+And Magnus throws away his cigarette. And steps forward. Into the lamplight.
+magnus: Every film I've made. The lead was a stranger. Somebody I saw somewhere. A bus stop. A café. Never told anyone where.
+magnus: I'm making one next spring. About a woman who walks out of her own premiere.
+And at the end of the alley, the night bus doors hiss open. And the driver looks out. And waits.
+? In the lamplit alley the director has told you every lead in his films was a stranger he saw somewhere and that his next film is about a woman who walks out of her own premiere, and the night bus at the end of the alley has opened its doors and is waiting.
+* Ask Magnus what he's asking you. [asked_asking] -> film_end
+* Walk past him to the end of the alley and get on the night bus. [got_bus] -> bus_end
+* Tell him you'll think about it on the bus, and get on. [think_bus] -> bus_end
+
+:: the_dawn
+{if shadow_shapes}
+The cleaners are still laughing about the shadow rabbit when you come down the stairs, and one of them salutes you with her broom.
+{elif still_shadow}
+The cleaners have not started sweeping again when you come down the stairs. They are still looking at the empty screen where your shadow was.
+{elif walked_beam}
+The projectionist comes down the stairs behind you, humming, and holds the foyer door open, and says: Come back any night. I'll run it for you.
+{/if}
+At dawn, the party is over. And the foyer is empty. Glasses everywhere. Streamers. A shoe. And the gold doors are open. And outside, the square. Grey. Cool. With the sky going pink over the rooftops. And the photographers. Still there. Some of them. Asleep on the kerb. With their cameras in their laps.
+And you walk out. Through the gold doors. Onto the red carpet. Which is crumpled now. Covered in petals and paper. In the silver gown. In the dawn. Alone.
+And one of the photographers wakes up. And sees you. And nudges the one next to him. And they all wake up. And stand. And raise their cameras. But slowly. Not shouting now.
+And you stand at the top of the red carpet. In the pink light.
+? It's dawn, the party is over, and you've walked out alone onto the crumpled red carpet in your silver gown as the sleeping photographers on the kerb wake up and slowly raise their cameras in the pink light.
+* Walk slowly down the whole red carpet in the dawn, to the kerb where you started. [walked_dawn]
+    You walk slowly down the whole red carpet. In the dawn. In silver. Over the petals. To the kerb where you started. And the photographers follow you. Quietly. And take one picture each. And then lower their cameras.
+* Sit down on the steps of the picture palace with your shoes off and let them take their pictures. [sat_steps]
+    You sit down on the steps of the picture palace. With your silver shoes off beside you. And the gown spread out. And let them take their pictures. Quietly. In the pink light. And one of them says: Thank you.
+* Stand on the gold star in the middle of the carpet and turn once, slowly, for the last time. [last_turn]
+    You walk to the gold star. In the middle of the crumpled carpet. And turn. Once. Slowly. For the last time. In the dawn. And the photographers take the picture. The one that will be on every front page.
+-> front_page_end
+
+:: front_page_end
+You stay till dawn and every front page in the city asks who you are.
+And by eight o'clock, it's everywhere. Every front page. Every screen. Every phone. The same picture. A woman in a silver gown on a crumpled red carpet in the pink dawn outside the old picture palace. Or the same woman by the red neon sign on the roof, arms out, turned red. Or her shadow on the screen. And under every one, the same two words.
+Who is she?
+And Delia's phones don't stop. Not for a week. Magazines. Designers. Studios. Talk shows. All asking the same thing. And Delia says the same thing to all of them, very sweetly, over and over: I couldn't possibly say.
+And Rosamund Kaye sends a card. To the publicist's office. Handwritten. Black ink. Addressed to The Mystery Guest. And inside, one line: Never give them two. And a little drawing of a gold star.
+And the gown goes in a glass case in the designer's window. And people stop in front of it every day. And look at it. And wonder who wore it.
+!end the_front_page
+
+:: bus_end
+You ride the night bus home across the city in the silver gown.
+You get on. And the doors hiss shut. And the driver looks at you. In the mirror. A woman in a silver sequinned gown, open at the back, slit to the hip, with a red carpet's worth of petals still caught in the hem. And he says: Where to? And you tell him. And he nods. And the bus pulls away.
+And you sit on the top deck. At the front. Alone. In silver. And the city goes by. Lit. Asleep. Empty streets. Shuttered shops. A man walking a dog who looks up and sees the silver figure in the bus window and stops. A woman closing a bar who waves. The river. The bridges. The first light coming up grey at the edges of the sky.
+And nobody on the carpet knows where you went. And a thousand photographers are still waiting at the gold doors for the mystery guest to come out.
+And the next morning, the front pages say: Mystery guest vanishes. And one of the papers, at the bottom of the page, has a small blurry picture sent in by a reader. A red night bus at dawn. And at the front of the top deck, a woman in silver, looking out.
+!end the_night_bus
+
+:: film_end
+The director offers you the lead in his next film in the alley behind the cinema.
+magnus: I'm asking you to be in it. The lead. The woman who walks out.
+And he takes a card out of his jacket. Plain. White. With his name. And a phone number written on the back in pencil.
+magnus: Rosamund walked out of the side door fifty years ago and I was the only one who saw. I've wanted to make that film ever since. I never found the woman to walk out.
+magnus: You just did. Twice, if you count tonight.
+And he puts the card in your silver hand.
+And behind him, the stage door opens again. And Rosamund Kaye comes out. In her black velvet. Slowly. And looks at the two of you. In the lamplight. And laughs her low smoky laugh. And says: Magnus. You found her in an alley. Of course you did.
+And the next spring, the cameras roll. And the first scene they shoot is a woman in a long silver gown walking out of a side door into a wet cobbled alley, under one lamp, and stopping, and looking back. And on the set, in a folding chair, an old woman in black velvet watches every take.
+!end the_next_film
