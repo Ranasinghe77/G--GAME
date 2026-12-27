@@ -1,0 +1,80 @@
+== 4 | The Last Rooms | city-cathedral-night
+
+:: the_two_rooms
+Off the square, two doors. Two last rooms. And then the cathedral.
+A mirror maze. In an old market hall. Mirrors everywhere. And light. And you, a thousand times.
+A light fountain. In a courtyard. Water. Lit from below. Rising and falling.
+And Freya's voice: Two. Pick one. Then it's the cathedral.
+And the crowd waits.
+? Off the square, the last two rooms before the cathedral are a mirror maze in an old market hall and a light fountain of water lit from below in a courtyard, and your friend says pick one.
+* Go into the mirror maze. [to_mirrors] -> the_mirror_maze
+* Go to the light fountain. [to_fountain] -> the_light_fountain
+* Ask Freya which one she'd stand in if she could, and go there. [asked_which] -> the_light_fountain
+
+:: the_mirror_maze
+The mirror maze. Mirrors. Everywhere. Floor to ceiling. Angled. And little lights between them. And you walk in. And there are a thousand of you. Glowing. In every direction. Going away forever. And the crowd comes in behind you. And sees a thousand living canvases. And can't tell which one is real.
+And the lights change. And all thousand of you go blue. Then red. Then gold.
+And a man in the crowd reaches out to touch you. And touches a mirror. And laughs.
+? You're in the middle of the mirror maze where there are a thousand of you glowing in every direction, the crowd behind you can't tell which one is real, and a man has just reached out and touched a mirror instead of you.
+* Stand still and let the crowd try to find the real one. [find_real]
+    You stand still. And let the crowd try to find the real one. And they search. Laughing. Touching mirrors. And then someone finds you. And taps your shoulder. And the maze cheers.
+* Move slowly so all thousand of you dance together. [thousand_dance]
+    You move slowly. And all thousand of you dance together. In every mirror. Glowing. And the crowd stands in the middle of a thousand dancers. And doesn't move.
+* Walk to the centre of the maze and turn, so the reflections spiral out from you. [spiral_centre]
+    You walk to the centre of the maze. And turn. And the reflections spiral out from you. Forever. In every direction. And the crowd sees it. And goes quiet.
+-> the_cathedral_square
+
+:: the_light_fountain
+{if asked_which}
+Freya says: The fountain. Always the fountain. Light and water. And her voice catches in your ear.
+{/if}
+The light fountain. In a little stone courtyard. A round pool. And jets of water. Rising. Falling. Lit from below. Every jet a different colour. And the water catches the light and carries it up into the air and lets it fall.
+And you step in. Into the pool. In white. And walk into the jets. And the water falls on you. Lit. Red. Gold. Blue. And the suit takes every colour. And glows through the falling water.
+And the crowd in the courtyard sees a woman made of coloured rain.
+? You've stepped into the round pool of the light fountain in the little stone courtyard and walked into the jets, and the falling water lit from below is turning your white suit red and gold and blue while the crowd watches.
+* Stand under the tallest jet and let the light rain down on you. [tallest_jet]
+    You stand under the tallest jet. And let the light rain down on you. Gold. Then blue. Then red. And the crowd watches the colours run down you. And nobody says anything.
+* Walk slowly through every jet in turn, changing colour each time. [every_jet]
+    You walk slowly through every jet in turn. And change colour each time. Red. Gold. Green. Blue. White. And the crowd counts the colours with you.
+* Lie back in the pool with the jets falling all round you. [lay_pool]
+    You lie back in the pool. With the jets falling all round you. Like a cage of coloured water. And the crowd leans over the edge to look down at you. Glowing. In the water.
+-> the_cathedral_square
+
+:: the_cathedral_square
+The cathedral square. Huge. Packed. A hundred thousand people. Every person who's been out in the dark all night has come here. For the last show.
+And the cathedral front. Huge. Grey. Carved. Two towers. A thousand statues. And on it, light. The projection. Noemi's. Colours. Patterns. The cathedral dissolving and rebuilding itself in light.
+And in front of the cathedral, a little stage. And a projector. And a woman beside it. Forty-four. Dark hair. A long black coat. Noemi. And she sees you. And says: Stand in front of my projector. Your shadow on the cathedral. I've waited ten years.
+And beside the stage, an old man. Seventy-one. White hair. In a long grey coat. With a box on a strap. A box with a big brass lever. Matthias. Who switches the city's lights off and on.
+And at the edge of the square, a dark street. With no lights at all.
+? You've reached the packed cathedral square where a hundred thousand people are watching light projected across the cathedral front, the projection artist wants your shadow on it, the old founder is holding the box with the master switch, and a dark street leads away at the edge of the square.
+* Step up in front of Noemi's projector. [stood_projector] -> cathedral_end
+* Go to Matthias and ask him about the brass lever. [asked_lever] -> switch_end
+* Walk away into the dark street, glowing. [walked_dark] -> dark_end
+
+:: cathedral_end
+Your living shadow is projected on the cathedral front while a hundred thousand people watch in the square.
+You step up in front of the projector. And Noemi switches the cathedral show off. All of it. And the cathedral goes dark. And a hundred thousand people go quiet.
+And then the projector comes on. And throws light. At you. And past you. At the cathedral. And there on the front of it, from the doors to the towers, is your shadow. A hundred metres high. Over the statues. Over the rose window. A woman.
+And then Noemi fills the shadow with light. Stars. Then fire. Then water. Then flowers. And the shadow moves when you move. And a hundred thousand people look up at a woman made of light standing on the front of the cathedral.
+And you raise your arms. And the shadow raises its arms. Over the towers. And the square roars.
+And Freya, beside the stage, is crying into her headset. And says, in your ear: That's what it looks like from the front.
+!end the_cathedral
+
+:: dark_end
+You walk away into the dark streets after the lights go off and keep glowing on your own.
+You turn away. From the cathedral. From the crowd. From the light. And walk into the dark street. Where there are no lights at all. And it's black. Completely. Except for you.
+Because the little battery pack is still on. And the strips at your collar and down your arms are glowing. Faintly. Blue. On their own. And you walk. Through the dark city. Glowing. Alone.
+And people in the dark see you. A faint blue figure going past at the end of an alley. In a doorway. On a bridge. And stop. And watch. And don't follow.
+And behind you, at midnight, Matthias pulls his lever. And the festival lights go off. All of them. And the city is completely dark. Except for one faint blue figure walking through it.
+And then the streetlights come back on. Orange. All at once. And you're just a woman in white walking home. And nobody knows it was you.
+!end the_dark
+
+:: switch_end
+The festival's founder gives you the master switch and next year's lights.
+Matthias looks at you. Glowing. In front of him. And then at the box. And opens it. Inside, a lever. Brass. Old. Worn smooth. And a dial. And a little red light.
+matthias: Forty years. I started this with one lantern in a window. I switch the whole city off at seven and on at midnight. Every year. From a room in the town hall. I've never once seen the festival from the street.
+matthias: I'm seventy-one. Someone should hold this who's been in the light.
+And he puts the box's strap over your shoulder. And your hand on the lever.
+And at midnight, a hundred thousand people in the cathedral square count down. Ten. Nine. Eight. And on zero, the living canvas pulls the lever. And every festival light in the city goes out. And then the streetlights come on. Orange. And a hundred thousand people cheer the woman with the switch.
+And next winter, at seven, from the cathedral steps, in a glowing white bodysuit, she pulls the lever down, and the whole city goes dark.
+!end the_master_switch
