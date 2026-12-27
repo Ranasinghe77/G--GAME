@@ -1,0 +1,61 @@
+:: hook
+There's a silver cover on your pillow.
+You're lying next to it. It's three in the morning. There's something tapping under there, from inside, very politely.
+"Come in," you say.
+"It opens from your side," it says.
+You lift it up. There's a very small terrace underneath. There's a very small sea. There's somebody standing there, as big as a teaspoon, with nothing on and a cup of coffee, and she's looking up at you in horror.
+"It went *click*," says the teaspoon. She's turning red, it looks like a single grain of paprika.
+? All round the bed there are people sitting on the carpet with binoculars.
+* Lend her the corner of your blanket. [reputation+7]
+    It covers her, and the terrace, and the sea as well. There's a "thank you" from under there, and a "it smells of toast."
+* Put the cover back on. Turn over. "Kindly." [leverage+7]
+    You're lying on your side. It gets dark all of a sudden. There's a silvery *clonk*, very big, from above.
+* Refuse to look. Get out your own binoculars and look at the carpet people. [thrill+7]
+    They've got nothing on, either. They'd rather hoped that it wouldn't come up.
+
+:: echo_crispin {if end=key or end=bell or end=open}
+~ crispin
+< I've been advised to use the first person. I am. I have. This is very difficult
+* > Good morning, Crispin [reputation+7]
+    < Good morning, {name}
+    < I've written that on a piece of paper and put it in my waistcoat
+* > What did you have for breakfast? [thrill+7]
+    < Nobody's ever. Marmalade
+    < I had marmalade!
+* > I'm standing on the terrace without anything on [exposure+8]
+    < I'm turning round
+    < Because I've noticed you, not because I haven't
+
+:: echo_fotis {if end=lime or end=tenth or end=late or end=post}
+~ fotis
+< Second coat's on. Got an hour. What would you have been, without the money?
+* > A bell-ringer [thrill+7]
+    < You'd have woken everybody
+    < I'd have liked that
+* > Seen [exposure+7]
+    < That worked out
+* > What about you? [reputation+7]
+    < Taller
+    < I got a ladder
+
+:: echo_kalliope {if end=open or end=late or end=lime or end=tenth or end=post}
+~ kalliope
+< THIS IS KALLIOPE. HOW DOES ONE MAKE IT SMALL
+* > There's a key on the left [reputation+7]
+    < I FOUND IT. I LIKE IT BETTER BIG
+* > What's for supper? [thrill+7]
+    < FISH. WHO GETS THE CHEEK
+    < YOU DO. DON'T TELL FOTIS
+* > I can hear you up here without the phone [leverage+7]
+    < I KNOW. WE BOTH CAN
+
+:: echo_pell {if end=open or end=key or end=bell}
+~ pell
+< Darling! It's gone click again. I'm on somebody's roof. It's rather a nice roof
+* > Where are your trousers? [thrill+7]
+    < They've got their own life now, darling
+* > Go to the left. There's a ladder [reputation+7]
+    < The fourth rung's missing! How delightful
+* > Kindly look under the silver cover [leverage+7]
+    < It's a paint brush
+    < Oh. Oh, I SEE
