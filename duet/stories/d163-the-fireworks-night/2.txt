@@ -1,0 +1,54 @@
+== 2 | The Long Way | river-promenade
+
+:: the_promenade
+{if in_flap}
+You stand in the tent's open flap in silver, and the nearest crowd on the embankment sees you, and the word goes down the river like a spark along a fuse: the spark queen.
+{/if}
+The promenade. Along the river. Wide. Lined with lamps. And packed. A hundred thousand people. On this stretch alone. With sparklers. Hot drinks. Blankets. Faces lit by the fireworks going up over the water. Red. Then green. Then gold.
+And they part. For the spark queen. In silver. Walking. And she shines. Every time a firework goes up, the sequins catch it. And throw it back. And the crowd sees a woman made of light walking down the river.
+And people hold out their sparklers. Lit. Fizzing. For you to touch. To light yours. But you don't have one.
+And a man in the crowd gives you his. A big man in a woolly hat, who says it's his lucky sparkler, and that he's had it every year for ten years and never lit it till now.
+? You're walking along the packed riverside promenade in your shining silver bodysuit with a hundred thousand people parting for you, the sequins catch every firework going up over the river, and a man in the crowd has just given you his lit sparkler.
+* Hold the sparkler up high and walk the whole promenade with it. [sparkler_high]
+    You hold the sparkler up high. And walk the whole promenade with it. Fizzing. Gold. Over your head. And everyone you pass holds theirs up too. Until the whole promenade is a river of sparklers. Following you.
+* Write your name in the air with the sparkler for the crowd. [wrote_name]
+    You write your name in the air. With the sparkler. Big. Slow. And the crowd reads it. Out loud. Letter by letter. And cheers. And everyone starts writing their names too.
+* Light a hundred other people's sparklers from yours as you go. [lit_hundred]
+    You light a hundred other people's sparklers from yours. As you go. One by one. Touching. Fizzing. Until the light has spread all down the promenade. From you.
+-> the_bridge
+
+:: the_bridge
+{if sparkler_high}
+By the time you reach the bridge, your sparkler has burned out, and someone hands you another, and someone else another, and you arrive at the bridge holding a fizzing bouquet.
+{elif wrote_name}
+All along the promenade behind you, people are still writing their names in the air with their sparklers, a hundred thousand gold scribbles, and the river is full of their reflections.
+{elif lit_hundred}
+You look back from the foot of the bridge and the whole promenade is lit, a hundred thousand sparklers, and every one of them was lit from yours, or from one that was.
+{/if}
+The bridge. Old. Stone. Huge. Across the river. With lamps. And statues. And people. Packed. Shoulder to shoulder. From one end to the other. Looking down the river at the fireworks.
+And in the middle, a gap. Kept clear. For the spark queen. And you walk into it. In silver. In the middle of the bridge. Over the middle of the river. And a firework goes up. Right in front of you. Huge. Silver. Like you. And bursts. And the light falls on you. And the bridge screams.
+And from the middle of the bridge, you can see four lights. Four stops. Waiting.
+On the near bank, a maze. Made of sparklers stuck in the ground. Thousands. Burning.
+On the water, below the bridge, a boat. Covered in paper lanterns.
+On the far bank, a rooftop. With a terrace. And music.
+And at the end of the bridge, a tower. Old. Clock. With a balcony at the top.
+? You're standing in the cleared middle of the huge packed stone bridge over the river as a silver firework bursts right in front of you, and from here you can see four stops: a maze of burning sparklers, a lantern boat below the bridge, a rooftop terrace on the far bank, and a clock tower with a balcony.
+* Go down to the sparkler maze. [to_maze] -> the_sparkler_maze
+* Climb down to the lantern boat below the bridge. [to_lantern_boat] -> the_lantern_boat
+* Go across to the rooftop terrace. [to_rooftop] -> the_rooftop
+* Climb the clock tower. [to_clock] -> the_clock_tower
+
+:: the_fireboat
+The fireboat. Red. Squat. Powerful. With water cannons on its deck. Big brass nozzles. And a captain on the bridge. Fifty. Short grey hair. A red jacket. Marisa.
+marisa: Twenty years I've fought fires on this river. I've never turned the cannons on for fun.
+marisa: Hold on.
+And you stand on the foredeck. In silver. Holding the rail. And she opens the throttle. And the fireboat roars. Out. Into the middle of the river. Fast. With a white wake. And the fireworks going up all round. And half a million people on both banks see a red boat with a silver figure on the front racing down the middle of the river, and they cheer it all the way.
+And then she turns the cannons on. All of them. Straight up. Into the air. White fountains. Huge. Lit by the fireworks. Red. Green. Gold. And the water comes down all round you like coloured rain.
+? You're standing on the foredeck of the red fireboat racing down the middle of the river in your silver bodysuit, and the captain has turned on all the water cannons straight up so huge fountains lit by the fireworks come down round you like coloured rain.
+* Stand in the falling water with your arms out as the fountains light up. [arms_cannons]
+    You stand in the falling water. With your arms out. As the fountains light up. Red. Then green. Then gold. And you're soaked. And shining. And half a million people see the spark queen in a storm of coloured water.
+* Ask Marisa to let you aim one of the cannons yourself. [aimed_cannon]
+    You ask Marisa to let you aim one of the cannons yourself. And she does. And you swing it. Round. Up. And the water arcs over the river. Towards the bank. And stops. Short. And the crowd on the bank screams and laughs.
+* Climb up on the very front of the bow and ride it like a figurehead through the spray. [bow_figurehead]
+    You climb up. On the very front of the bow. And ride it. Like a figurehead. Through the spray. In silver. Racing down the river. And the banks roar.
+-> the_finale_barge
