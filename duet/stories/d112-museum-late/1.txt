@@ -1,0 +1,28 @@
+== 1 | Seven O'Clock | museum-entrance
+
+:: the_entrance
+The museum's great hall is all stone and glass and echo, with a whale skeleton hanging from the ceiling and a pendulum swinging slowly on a long wire over a circle of brass. And tonight it's full. Three thousand people. Adults only. With drinks. With maps. Laughing too loudly, the way people do in museums when they're allowed to.
+And every one of them has a map. And on every map, in every gallery, a little silver figure, printed. And a line of text: Follow Exhibit Number One.
+You're at the top of the grand staircase. In a bodysuit. Silver. Metallic. Smooth. Long sleeves. High neck. From your throat to your silver boots. Like an astronaut without a suit. Like a mirror.
+Fern, in a lab coat with a museum lanyard, clips a badge to your shoulder. Exhibit Number One.
+fern: You're the exhibit. Go through the galleries. Try the experiments. They'll follow. Space hall first. Then the static dome. Then the top floor.
+fern: Hattie's the night guard. She knows the staff corridors. Any time you want out, find her. You vanish. Nobody minds.
+And down in the great hall, three thousand people look up at the silver figure at the top of the stairs.
+? You're at the top of the museum's grand staircase in a silver bodysuit labelled Exhibit Number One, and three thousand guests in the great hall have looked up at you.
+* Walk down the staircase slowly, like an exhibit being unveiled. [walked_down]
+    You walk down the staircase. Slowly. In silver. Like an exhibit being unveiled. And the great hall goes quiet. Three thousand people. Under the whale. And the only sound is your boots on the stone. And at the bottom, somebody claps. And then everybody.
+* Stand perfectly still at the top, like a statue in a case, until they come up. [stood_case]
+    You stand perfectly still. At the top. In silver. Like a statue in a glass case. And wait. And slowly, they come up the stairs. Dozens. Hundreds. To look. Up close. At Exhibit Number One. And when the first of them reaches out to touch, you wink. And they scream.
+* Slide down the long stone banister, in silver, into the crowd. [slid_banister]
+    You climb onto the long stone banister. In silver. And slide. All the way down. Fast. Into the great hall. Into the crowd. And they catch you. Laughing. And somebody says: That's not on the map. And Fern, at the top, puts her hand over her eyes.
+-> space_hall
+
+:: space_hall
+The space hall is dark and enormous, three storeys high, with real rockets standing upright in it, lit from below, white and silver and scorched. And a moon lander. And a capsule you can climb into. And a bar under the biggest rocket, with blue cocktails. And a thousand people, following the silver figure on their maps.
+And at one end, a harness. Hanging from a gantry. A moon-gravity ride. You put it on, and it takes away five-sixths of your weight, and you bounce across a grey floor painted like the moon. Twenty feet high. Slow. Like an astronaut.
+And at the other end, a wind tunnel. A glass tube, upright, as tall as a house, with a great fan underneath that blows so hard you float in the air in the middle of it.
+And a thousand people round the edge of the hall, with drinks, waiting.
+? You're in the dark space hall among real rockets, with a moon-gravity harness at one end and an upright glass wind tunnel at the other, and a thousand guests waiting.
+* Put on the moon harness. [to_moon] -> moon_harness
+* Walk across to the moon harness, slowly, past every rocket. [to_moon_slow] -> moon_harness
+* Step into the wind tunnel. [to_wind] -> wind_tunnel

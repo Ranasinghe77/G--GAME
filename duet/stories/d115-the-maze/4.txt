@@ -1,0 +1,69 @@
+== 4 | The Folly | maze-folly
+
+:: the_folly
+{if south}
+The Dark Walk ends, suddenly, in moonlight.
+{else}
+The Water Walk ends, and the channel runs into the ground, and you step out into moonlight.
+{/if}
+And there's a folly. A little round temple of white stone, with pillars, and a dome, standing in a clearing in the middle of the maze, where nobody can see it from the house. And inside it, a stone bench, and candles, and an old man.
+Seventy-nine. In a tweed waistcoat. With his sleeves rolled up and clippers in his belt. Edwin. The head gardener.
+edwin: Sixty years I've clipped this maze. I know a path through it that isn't on the map. I've never shown anybody.
+edwin: The old ladies of the house used to play this game. In white, like you. And the best of them always came here. To the folly. Because nobody looks here.
+And from the paths, behind you, the sound of the guests. Coming. Closer.
+edwin: Up on the dome, they'd stand. For one minute. In the moonlight. So the whole maze could see them, over the hedges. And then they'd vanish.
+? You've come out into a hidden clearing where a white stone folly stands, and the old head gardener is telling you how the ladies of the house used to stand on its dome for one minute in the moonlight.
+* Climb up onto the folly's dome and stand there for one minute, ringing the bell. [on_dome]
+    You climb up. The pillars. The edge. Onto the little white dome. And stand on it. In white. In the moonlight. Over the hedges. And ring the bell. And every lantern in the maze stops. And turns. And sees you. Standing on the folly, over everything. For one minute. And then you climb down and Edwin says: Just like them.
+* Sit on the folly's steps in the candlelight and wait for them to find you. [waited_steps]
+    You sit on the folly's steps. In the candlelight. In white. With the bell on your knee. And wait. And Edwin sits beside you. And the guests come. Into the clearing. One by one. Lanterns up. And find you. Sitting very calmly on the steps of a temple. And don't know what to do.
+* Stand between the pillars, perfectly still, like a statue, and let them walk past. [statue_pillars]
+    You stand between the pillars. Perfectly still. Like a statue. White. In the candlelight. And the guests come into the clearing. And look round. And walk right past the folly. Past you. A woman in white between white pillars. And don't see you. And one of them looks back. And frowns. And keeps walking.
+-> hidden_lawn
+
+:: hidden_lawn
+Behind the folly, Edwin shows you. A gap in the yew that isn't a gap, until he pushes the branches aside. And a path. Narrow. Secret. Going away through the maze.
+And at the end of it, a hidden lawn. Small. Round. Walled with yew. Where nobody comes. With an old stone sundial in the middle. And a door in the far hedge, low, arched, with a rusty iron gate. And through it, the moon on the lake.
+edwin: The secret path. It goes everywhere. The centre. The gate. The house. Every corner. Sixty years, I've kept it.
+edwin: I'm old. My knees. Somebody should know it.
+And behind you, through the hedge, the guests are in the folly clearing, calling for you.
+? The old gardener has shown you his secret path to a hidden lawn with a sundial, and a low iron gate in the far hedge leads out to the moonlit lake.
+* Go out through the iron gate to the lake. [iron_gate] -> lake_end
+* Ask Edwin to show you the whole secret path. [whole_path] -> garden_end
+* Ring the bell as loud as you can, so they all come to the hidden lawn, and then ask Edwin for the path. [rang_loud] -> garden_end
+
+:: centre_end
+You stand on the statue's plinth at the centre as all three hundred lanterns find you.
+{if walked_centre}
+You walk slowly down the avenue. Letting them catch up. And they do. Running. Lanterns swinging. And you reach the centre a step ahead of them, and climb.
+{else}
+You run. Down the avenue. With the bell ringing and the slip flying. And three hundred people behind you. Running. Shouting. And you reach the centre, and climb.
+{/if}
+Up onto the plinth. Beside the stone woman. With her arm up. And you put your arm up too. In white. Barefoot. With the bell ringing. In the ring of lanterns.
+And they come. Into the centre. All of them. Three hundred people. With lanterns. And stop. And look up. At the two women on the plinth. One stone. One not.
+And then Cosima, at the front, laughing, out of breath, shouts: Found her! The first time in my life! And the whole centre of the maze erupts.
+And the band, who have come down from the terrace with their instruments, start to play, in the centre of the maze. And the dancing goes on there till dawn. In a ring of lanterns. Round the statue. And you stay on the plinth, in white, with your arm up, until the sun comes over the yew.
+The next morning, the gardeners find a white rose in the statue's raised hand.
+!end the_centre
+
+:: lake_end
+You slip out over the far wall and swim the lake by moonlight.
+Through the hedge. Out of the maze. Onto the grass at the edge of the lake. Long. Silver. Still. With the moon in the middle of it. And the house far away on the other side, lit, with the music faint. And nobody here. Nobody at all.
+And behind you, in the maze, three hundred lanterns. Looking for you. You can see them over the hedges. Moving. Swinging. Calling. Getting further away.
+And you take off the bell. And hang it on a branch by the water. And slip off the silk, and leave it on the grass, folded, white. And walk into the lake. In the white swimsuit. Into the cool dark water. And swim. Out. Into the middle. Into the moon.
+And float there. On your back. Under the stars. With the maze behind you full of lanterns, and nobody finding you, and nobody needing to.
+And in the morning, a guest walking by the lake finds the bell on the branch, ringing gently in the breeze, and a white silk slip folded on the grass. And nobody else.
+And the next midsummer, the house adds a new rule to the game. Whoever finds the bell by the lake wins.
+!end the_lake
+
+:: garden_end
+The old gardener gives you the secret path, and the game is yours every midsummer.
+{if rang_loud}
+You ring the bell. As loud as you can. And they come. Through the hedge. Into the hidden lawn. Three hundred lanterns. And find you, by the sundial, with the old gardener. And Edwin, very slowly, starts to laugh.
+{/if}
+And Edwin walks you through the whole secret path. Every turn. Every hidden gap. Every branch that moves aside. Under the yew. Through the folly. Behind the fountain court. Into the centre, from a way nobody knew. Out to the lake. Back to the house. Sixty years of it. With his hand on your shoulder in the dark, telling you the names of every hedge.
+edwin: My knees are done. Next midsummer, you go in first. You know the way out of every corner. And you decide how long they look.
+And he gives you his clippers. Old. Brass. Sharp.
+And every midsummer after that, a woman in white with a silver bell walks into the maze ahead of three hundred lanterns, and vanishes, and appears on the folly's dome, and in the fountain, and through the gaps, and nobody ever catches her until she lets them.
+And Cosima, every year, says: This year.
+!end the_garden

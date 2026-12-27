@@ -1,0 +1,54 @@
+== 3 | The Plunge and the Warm Room | bathhouse-rooms
+
+:: cold_plunge
+You go through the arch marked Plunge.
+And the cold hits you. A tall room. Blue tiles. A high window. And in the middle, sunk into the floor, a round pool. Deep. Clear. Blue-green. And from a stone lion's mouth in the wall, a stream of water falling into it, cold, straight from the hill.
+The cold plunge. Ice cold. A hundred years ago, the brave went in first, before anything else.
+And the town comes in after you. In their coats. And for once, glad of them. Standing round the edge. Breath steaming.
+And Selim is there. With a warm towel. Holding it open.
+selim: Nobody's been in for forty years. It's colder than it was.
+? You're at the edge of the ice-cold plunge pool, with the town in their coats standing round it and the old attendant holding a warm towel.
+* Drop the wrap and jump straight in, feet first, in the red swimsuit. [jumped_plunge]
+    You drop the wrap. And jump. Straight in. Feet first. In the red swimsuit. And the cold. Oh. The cold. Like being hit by the whole sky. And you come up screaming. And the town round the edge screams too. And you stay in for a count of ten, which the town counts out loud, and then come out, and Selim wraps you in the warm towel, and you can't feel anything.
+* Walk down the steps slowly, one at a time, in front of everyone, until you're under. [steps_slow]
+    You walk down the steps. Slowly. One at a time. In front of everyone. In the red swimsuit. Ankles. Knees. Waist. Gasping at every step. And the town counts every step with you. And at the bottom, you take a breath. And go under. And come up. And the room cheers so loud the stone lion seems to grin.
+* Stand under the lion's mouth and let the freezing stream fall on your head. [under_lion]
+    You stand at the edge, under the lion's mouth, and step into the stream. And let it fall on your head. Ice water. Straight from the hill. Pouring over you. In red. And then you step into the pool, and under, and up, and the town, which has never seen anyone do that, applauds as if you'd swum the sea.
+-> hot_room
+
+:: warm_room
+You go through the arch marked Warm Room.
+And it's like walking into a summer afternoon. A long room with a vaulted ceiling, painted with sunsets. Amber lamps. Marble benches with brass headrests. And the air warm, dry, soft. Like a hand on your back.
+And on the benches, a hundred years ago, the town sat and talked and read newspapers and dozed, in their bath sheets, before the hot room.
+And the town comes in after you. In their coats. And immediately, gratefully, sits down. On the warm benches. And unbuttons. And sighs.
+And at the end of the room, a mosaic on the wall. A woman. Lying on a bench. In a bath sheet. Reading. Bea restored it tile by tile. And under it, an empty bench.
+? You're in the warm amber room with the painted sunset ceiling, the town has sat down gratefully on the benches, and there's an empty bench under a mosaic of a woman reading in a bath sheet.
+* Lie on the empty bench under the mosaic, in the same pose, in your wrap. [mosaic_pose]
+    You lie down on the empty bench. Under the mosaic. In the same pose. On your side. Head on your hand. In the cotton wrap. And somebody hands you a newspaper. And you read it. And the town looks at the mosaic, and at you, and at the mosaic, and starts to laugh, and then to clap.
+* Unwrap the sheet, spread it on the bench, and lie on it in the red swimsuit. [lay_on_sheet]
+    You unwrap the sheet. And spread it on the bench. And lie on it. In the red swimsuit. In the warm. Like a woman on a beach in the sun. And the town, in their unbuttoned coats, looks at you, and at each other, and then a few of them, the brave ones, take off their jumpers too.
+* Walk down the room and ask the oldest person on each bench what it used to be like. [asked_oldest]
+    You walk down the room. In your wrap. And ask the oldest person on each bench what it used to be like. And they tell you. Every one. Saturdays. The noise. The steam. The attendants. The cold plunge. The smell of soap. And by the end of the room, the whole town is telling stories, and you're sitting on the end of a bench in your wrap, listening.
+-> hot_room
+
+:: hot_room
+And then the hot room.
+{if jumped_plunge}
+You come in still shaking from the plunge, and the heat hits you like a hug.
+{elif steps_slow}
+You come in still shaking from the plunge, and the heat hits you like a hug.
+{elif under_lion}
+You come in still shaking from the plunge, and the heat hits you like a hug.
+{/if}
+It's a great round room under the copper dome. Marble. Hot. Dry. Very hot. With a ring of marble benches. And in the dome, high above, a hundred little holes in the shape of stars, letting in thin beams of evening light, so that the whole room is criss-crossed with gold rays, like being inside a lantern.
+And Selim unlocks it. With his old brass key. And it opens. And the town follows you in.
+And the heat is so strong that the coats come off at once. All of them. And the scarves. And people stand in their shirts and blouses and vests, in the star beams, blinking.
+And in the middle of the room, under the very top of the dome, there's a single beam of light coming straight down. Onto one round marble stone, set in the floor.
+? You're in the domed hot room, criss-crossed with gold beams of light from star-shaped holes, and one beam falls straight down onto a single round stone in the middle of the floor.
+* Step onto the round stone, into the one beam, and stand in it. [in_beam]
+    You step onto the round stone. Into the beam. And stand in it. And the gold light falls straight down on you. On your head. Your shoulders. The red swimsuit. And you're the only bright thing in the room. And the whole town, in their shirtsleeves, round the walls, goes quiet. And Selim, by the door, takes off his cap.
+* Lie down on the round stone, under the beam, looking straight up at the stars in the dome. [lay_stone]
+    You lie down. On the round stone. On your back. Under the beam. Looking straight up. At the star holes in the dome. And the light falls on your face. And the town gathers round the stone, standing, looking down at you, and up at the stars, and Mrs Ellery says: I used to do that. Every Tuesday.
+* Hold out your hands into the beams round the room, and walk from one to the next. [walked_beams]
+    You hold out your hands. Into the beams. And walk. From one to the next. Through the gold rays. In red. Stepping in and out of the light. Round the whole room. And the town steps back to let you, and watches the bather walk through the stars.
+-> great_pool

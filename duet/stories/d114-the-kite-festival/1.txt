@@ -1,0 +1,50 @@
+== 1 | The Clifftop | windy-clifftop
+
+:: the_clifftop
+The wind on the clifftop is so strong you have to lean into it to stand.
+It comes straight off the sea. Cold and clean and enormous. Flattening the grass. Snapping the flags. And the sky above the cliff is full of kites. Hundreds. Thousands. Every shape. Fish. Birds. Octopuses with long tails. Boxes. Stars. All straining on their strings. And on the grass below them, and down on the long beach under the cliff, twenty thousand people, with their heads tipped back.
+You're in a bodysuit. Sky blue. Long sleeves. High neck. Close. And from your wrists and your ankles, long ribbons. Blue and white and silver. Ten feet long. Already streaming out behind you in the wind like you're flying.
+Saffron, thirty, in a windproof jacket with a radio, ties the last ribbon.
+saffron: When the wind takes the dragon, everyone looks up. Then they look at who's holding it.
+saffron: There's a ground crew on every line. They'll let go before you do. And there's the picnic tent, with tea. Any time.
+And at the top of the hill, on the grass, a long shape lies under a tarpaulin. A hundred feet long. Red and gold. With a head as big as a car.
+? You're on the windy clifftop in a sky blue bodysuit with long ribbons streaming from your wrists and ankles, and the giant dragon kite is lying under a tarpaulin at the top of the hill.
+* Walk up the hill to the dragon with your arms out, letting the ribbons fly. [arms_out_hill]
+    You walk up the hill. Arms out. Into the wind. And the ribbons fly. Out behind you. Ten feet. Twenty. Snapping and streaming. And the crowd on the clifftop sees the blue figure with ribbons walking up into the wind, and points, and the kites overhead seem to bend towards you.
+* Run up the hill into the wind, as fast as you can, ribbons flying. [ran_hill]
+    You run. Up the hill. Into the wind. As fast as you can. And the wind pushes back. And you lean into it. And the ribbons go straight out behind you, flat, like you're a kite yourself. And people on the clifftop start running beside you, laughing, all the way to the top.
+* Stand still on the cliff edge first, and let the wind hold you up. [cliff_lean]
+    You stand still. On the edge. Well back from the drop, behind the rope. And lean. Into the wind. Further. And further. Until the wind is holding you up. Leaning forward at an angle that shouldn't be possible. With the ribbons streaming behind you. And the crowd gasps. And then Saffron grabs your hand.
+-> the_dragon
+
+:: the_dragon
+At the top of the hill, an old man is sitting on a folding chair beside the tarpaulin, holding his hat on with one hand. Eighty-one. Small. In a long coat. With very blue eyes.
+Horace. Who built the dragon. Fifty years ago. In his garage.
+horace: She hasn't flown in twenty years. Too big. Nobody would hold her.
+horace: She needs one person at the head. On the main line. In a harness. When she goes up, she pulls. Hard. You lean back, you dig your heels in, and the crew behind you takes the weight. You don't go anywhere. But it feels like you will.
+And the crew pull the tarpaulin off. And there she is. The dragon. A hundred feet of red and gold silk, with a painted head, and great eyes, and a mouth full of white teeth. Rippling on the grass. Trying to lift already.
+And the twenty thousand on the clifftop and the beach have gone quiet. Watching.
+And Saffron, beside the picnic tent at the edge of the field, holds up a flask of tea. Just in case.
+? The old kite maker has shown you the hundred-foot dragon kite rippling on the grass, and you'd be on its main line in a harness when the wind takes it, in front of twenty thousand people.
+* Put on the harness and take the main line at the dragon's head. [took_line] -> the_launch
+* Put on the harness, and ask Horace to hold the line with you. [with_horace] -> the_launch
+* Shake your head, and go and have tea in the picnic tent. [had_tea] -> picnic_end
+
+:: the_launch
+The crew clip you in. A harness round your waist and thighs, over the blue bodysuit. And a thick line from the harness to the dragon's head. And behind you, six of them, big men and women in gloves, holding the line, ready to take the weight.
+{if with_horace}
+And Horace, eighty-one, in his long coat, stands up out of his folding chair, and takes the line in front of you, in both hands, and says: Fifty years. Never held her. And you hold it with him.
+{/if}
+And the wind gusts.
+And the dragon's head lifts. Off the grass. And then the body. Ripple by ripple. Red and gold. Rising. A hundred feet of it. Up into the wind. Unrolling. Into the sky.
+And the line goes tight. And pulls.
+And you're pulled. Forward. Hard. Onto your toes. And you lean back. And dig in your heels. And the crew behind you dig in theirs. And the dragon roars up into the sky above the cliff, over twenty thousand people, red and gold, enormous, with its mouth open.
+And it flies.
+? The giant dragon kite has gone up into the sky over the whole festival, and its line is pulling you onto your toes as you lean back in the harness.
+* Lean right back on the line, arms straight, ribbons flying, and let it hold you up. [leaned_back]
+    You lean right back. On the line. Arms straight. Heels in the grass. With the ribbons flying out in front of you towards the dragon. And it holds you up. At an angle. Like a water skier. And twenty thousand people look up at the dragon, and then down at the blue figure holding it, and cheer.
+* Let it lift you onto your toes, and then up off the grass, just for a second, before the crew pull you down. [lifted_off]
+    You let it lift you. Onto your toes. And then, on a gust, up. Off the grass. Just for a second. Your feet a foot off the ground. Hanging from the dragon in a sky blue bodysuit with ribbons. And twenty thousand people scream. And the crew pull you down, laughing, and you land on your knees.
+* Hold the line with one hand and wave to the beach below with the other. [waved_beach]
+    You hold the line with one hand. Leaning back. And wave to the beach below with the other. Ribbons streaming. And the beach waves back. Ten thousand people. And the dragon swings over the cliff, over the beach, over all of them, as if it's waving too.
+-> beach_fork

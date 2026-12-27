@@ -1,0 +1,32 @@
+== 3 | Dusk | beach-dusk
+
+:: the_dusk
+At dusk, the wind drops a little, and the sky goes pink and gold, and the kites start to come down.
+And the night kites go up instead. Kites with lights in them. Hundreds. Lit from inside. Glowing. Blue and green and red and white. Going up into the darkening sky over the beach like lanterns. And the crowd on the dunes lights torches and phones and sits down to watch.
+And Saffron comes along the sand with a bag.
+saffron: The night parade. Everyone walks the length of the beach with a lit kite. The person at the front leads it. In something that lights up.
+And she holds up the bag. In it, a wrap. Long. Sheer. Covered in tiny white lights on threads. To go round the blue bodysuit. Like a cloud with stars in.
+saffron: Or we skip the parade. And go straight to the bonfire. Horace has something for you there.
+And down at the far end of the beach, a great pile of driftwood is waiting, with people gathering round it.
+And Ines rolls past in her buggy, slowly now, with her kite packed away, and shouts: Lead it! Nobody ever leads it properly! And the stunt team, packing up their swallows on the dunes, start chanting your colour. Blue. Blue. Blue.
+? It's dusk, the night kites are going up, and your friend is offering you a wrap of tiny lights to lead the night parade, or a walk straight to the bonfire.
+* Put on the wrap of lights and lead the night parade. [led_parade] -> night_parade
+* Put on the wrap, and lead the parade walking backwards, facing everyone. [led_backwards] -> night_parade
+* Skip the parade and go straight to the bonfire. [skipped_parade] -> the_bonfire
+
+:: night_parade
+You put on the wrap. And switch on the lights. And you glow. A blue figure in a cloud of tiny stars, with ribbons. And you walk to the front.
+And behind you, five thousand people with lit kites. And they follow you. Along the beach. In the dark. A river of floating light, all along the sand, a mile of it, with the lit kites bobbing and swaying overhead, and at the front, a woman in blue and stars.
+{if led_backwards}
+And you walk backwards the whole way. Facing them. Looking at five thousand faces lit by kites. And they look at you. And nobody looks where they're going.
+{/if}
+And the sea beside you, black, with the kites reflected in it. And the cliff above, with the dragon still flying, lit now, from below, red and gold against the stars.
+And halfway, the wind gusts. And the wrap of lights lifts off your shoulders. And flies. Out. Like a kite of its own.
+? You're leading a mile-long parade of lit kites along the night beach, and a gust has lifted your wrap of lights off your shoulders like a kite.
+* Let it go, and watch it fly away over the sea, and walk on in blue. [let_wrap_go]
+    You let it go. And it flies. Away over the sea. A little cloud of white stars, tumbling up into the dark. And five thousand people watch it go. And sigh. And then you walk on. In blue. Unlit. Just a shape in the light of their kites. And they follow you anyway.
+* Catch one corner and hold it up over your head like a lit kite. [held_wrap]
+    You catch one corner. And hold it up. Over your head. And the wind fills it. And it flies. From your hand. Like a lit kite. A cloud of stars over your head. And you lead the parade like that, with your own kite of lights, and five thousand people cheer.
+* Let the people behind you catch it and pass it back along the whole parade. [passed_back]
+    You let it go. And the people behind you catch it. And pass it back. Hand to hand. Along the whole parade. A cloud of lights going back down the beach over their heads. A mile. And it comes back up again, the same way, hand to hand, and somebody puts it back round your shoulders at the end.
+-> the_bonfire
