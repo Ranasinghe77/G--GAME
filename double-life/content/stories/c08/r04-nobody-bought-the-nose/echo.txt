@@ -1,0 +1,59 @@
+:: hook
+You find a slot in your front door. It hasn't got one. You've got a letterbox downstairs.
+It's quite small, it's at the height of your mouth. You look through. There's the landing, there's the light, there's a pair of shoes that belong to nobody.
+Then it goes dark. There's an ear.
+It's lying right against it, on the outside, pink and attentive. It doesn't do anything. It's waiting.
+You stand there in your socks. You've had a day on which nobody asked you anything.
+There's a coin lying on your doormat. It's still warm. It's come from the *inside*, though.
+? The ear moves a little closer.
+* Whisper something into it. [reputation+8]
+    You take a while to find something. When you've said it, you hear a very soft clink on the other side.
+* Open the door with a jerk. [thrill+9]
+    The landing's empty. The shoes have gone. There's a slip of paper lying there. *Received,* it says. *We're working on it.*
+* Blow into it. [leverage+6]
+    There's a yelp. Then there's a giggle, it's running down the stairs, floor by floor.
+
+:: echo_nune {if end=levon or end=gallery or end=fountain or end=vardavar or end=nose}
+~ nune
+< You left your thimble here. This isn't a reason to come, it's only a fact
+* > I'll be there in ten minutes [reputation+8]
+    < Bring bread
+    < It isn't a reason. It's only that there isn't any
+* > What are you coughing about? [thrill+7]
+    < You said "I'm fine" on the phone yesterday. I had to
+* > Do you still have a tape of me? [leverage+7]
+    < Hour thirty-three. You're singing
+    < It's for my own use
+
+:: echo_aram {if end=hours or end=gallery or end=vardavar or end=fountain}
+~ aram
+< I've been looking at a pear since this morning. It's looking back
+* > What does it want? [thrill+7]
+    < Not to be hurried, I think
+* > Have you eaten today? [reputation+7]
+    < I was going to eat the pear
+    < I can't now. We know each other
+* > Look at me instead [exposure+9]
+    < I am. I've got forty-one hours. May I do the shoulder again?
+
+:: echo_hayk {if end=bus or end=fountain or end=gilded or end=vardavar or end=nose}
+~ hayk
+< Good evening, miss. It's Hayk. I found one from June behind the cupboard. It says: I wish somebody'd write to me
+* > Who's it from? [reputation+8]
+    < It isn't signed. But I know the handwriting
+    < It's mine
+* > Is the coat warm enough? [thrill+6]
+    < There's a hole in the left pocket. I keep my hand in it, so that it's not empty
+* > I didn't say thank you either [leverage+7]
+    < You did it up to the top, miss. That's the same thing
+
+:: echo_vanity {if end=gilded or end=levon or end=hours or end=bus}
+~ unknown
+< Good morning. This is the fountain. There's a pigeon sitting on my head. I only wanted to tell somebody
+* > What kind of a pigeon? [reputation+7]
+    < A grey one. It's looking into the mirror. It thinks that I'm holding it up for IT
+* > Nune? Is that you? [leverage+8]
+    < Certainly not. Fountains can't be called Nune
+* > Have you got a wish, too? [thrill+8]
+    < Nobody's ever asked
+    < Could you come by with a sponge?

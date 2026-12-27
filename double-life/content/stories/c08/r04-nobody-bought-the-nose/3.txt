@@ -1,0 +1,180 @@
+== 3 | Inside: nightfall | the hollow of a bronze woman, nine o'clock | hayk worried, nune cold
+
+:: g1_ear
+!show hayk worried
+!sound lock
+It's dark, and it's as warm as a mouth.
+{if way=coins}
+Hayk has shut the hatch. You hear him sit down on the rim. {beggedhayk ? "I'm *here*," he says through the bronze, every five minutes. | {invitedhayk ? Now and then he says something funny into the keyhole, so that you don't get frightened. | He's humming, so that you know where he is.}}
+{/if}
+{if way!=coins}
+There was only one place on this square where nobody could get at you. The old man with the bucket had the hatch open. He said, "In you go, miss, before they're back with the fire engine," and you climbed in, bare and wet and past caring, and he shut it.
+{/if}
+{if way=yard}
+{brokemirror ? There's a dent in the foot. You did that. | You've still got clay on your forehead, and somebody's silence to pay for.}
+{/if}
+{if way=thread}
+{saidlevon ? *Le-von.* The whole square's still humming with it. | There's a white thread stuck to your hip.}
+{/if}
+You're standing inside yourself. Your arms fit into her arms, up to the elbow. Your knees are in the hollows of her knees. He's modelled you so exactly that there's barely a finger's breadth of air between your bare shoulders and the metal, and your knees shake against her knees; and where the eyes are, there are two holes as small as lentils. In front of your lips there's the slot.
+You see the square, narrow and gold, with lanterns. You see the queue. It's nine o'clock.
+"Good evening," whispers somebody, straight into your ear.
+!heart
+You jump so hard that you hit your forehead. *Dong*, says the fountain softly.
+"It's me again," whispers the woman. A coin slides through the slot, it's cold, it falls past your chin, down your bare front, and rattles on to your foot. "I wish that my husband'd laugh again. That's all."
+Then there's a man. "I wish that you'd break your *neck*." Clink. There's a couple, they giggle, they wish for a flat. There's somebody who only breathes. There's somebody who says: "You've got such a stupid face, and I'd so like to be you." Clink. It goes on like that. You stand there in the dark, naked, with coins sticking to your sweat, and it all goes into you, and there's nowhere that you could go with it.
+And then you smell steam, and chalk.
+"So," says a voice like good scissors. "Are you comfortable in there?"
+It's quite close. She's put her lips to the bronze. You feel the breath through the slot, on your own mouth.
+"I sat behind that screen for sixty hours," says Nune. "I handed you the cloth. I picked up the pins that you'd dropped. You said: *Whoever you are, it's draughty.* That was the only thing you ever said to me. I'd brought the recorder along on the second day. I thought: if I can play it to her one day, she'll have to *ask* who was sitting there." There's a clink. A five hundred dram coin slides over your lip. "Third wish. No, fourth. I've lost count. *I wish that she'd notice me.*"
+So it's her. She's your blackmailer: the phone, the secret, the threats, the price. The gown. The hem. *The only one in that house who ever asked my name.*
+? You've got three centimetres of air in front of your mouth. She doesn't know if you've heard it. She's waiting. She's waited for two years.
+* Speak. Through the slot, very softly. "Who's there?" [reputation+16, exposure+8, askedwho] -> g2_open
+    It booms a bit. On the square a few heads turn, they've heard the fountain say something.
+    It's quiet, for three breaths. "Nune," says Nune. Her voice has got no edge on it any more. "I'm Nune."
+    "Good evening, Nune," you say with your lips at the slot.
+    There's a sound on the other side. You see a bit of cheek through the left eye, it's wet, it's pressed against the bronze. "You're squashing my nose," you whisper. "You haven't got one," says Nune.
+* Knock. From inside, with your forehead, three times. Get out, NOW, and look her in the face. [thrill+14, exposure+12, knockedout] -> g2_open
+    *Dong. Dong. Dong.* It carries right across the square. A thousand people stop with their buckets in the air.
+    You hear the key. You hear Hayk say "slowly, slowly", and then you're coming out backwards, as out of an oven, steaming, stark naked, with forty coins stuck to you: on your back, on your thighs, one on your forehead. They drop off you and ring on the bronze, one after another, as you turn round to her.
+    She's stepped back. She's got the recorder in her hand.
+    "You could have said something," you gasp. "You could have COUGHED!"
+    "I did cough," says Nune. "You said, *close the window*."
+* Give the coin back. Push it out through the slot with your tongue. "I don't grant that one for money." [leverage+9, reputation+11, returnedcoin] -> g2_open
+    It takes some doing. It tastes of everybody. It falls out and rolls over the plinth, and she catches it from pure reflex.
+    "It isn't for sale," you say through the slot. Your voice is very big in there and very small outside. "I noticed you when you were lying on the coffin. I noticed you so much that I had to go. I've had your house taken off you because I couldn't bear it that there was a light *on* in it."
+    You're bathed in sweat. You've got no space to put your hands over your face; you've got to stand there upright, in the pose, with your arm up and your eyes open, and be ashamed in bronze.
+    Out there she's turning the coin over and over. "Say that again," says Nune. "But without the *echo*."
+* Refuse to answer. Hold your breath. She thinks that she's alone. Let her talk to the end. [thrill+9, exposure+8] -> g2_open
+    "You don't hear me," says Nune after a time. "It doesn't matter."
+    She leans her forehead against yours. There are three millimetres of bronze in between.
+    She tells the fountain things. She tells it that she goes on laying two places. She tells it that she'd sewn the paper gown at night, for eleven weeks, and that she'd imagined with every pleat how it'd dissolve, and that she'd cried when it did, for it was the most beautiful thing she'd ever made. "She walked quite *upright*," says Nune. "I'd have liked to tell him that."
+    You're biting your lip till it bleeds. There's a tear running down, it gets to your chin, it falls. *Pling.* It's landed on a coin.
+    There's a silence. "You *cow*," says Nune very quietly. "You're in there."
+
+:: g2_open
+!show nune worried
+!sound click
+{askedwho ? You're still standing there, nose to no nose, when it happens. | {knockedout ? You're standing on the plinth, the two of you, face to face, when it happens. You've got a coin on your forehead. | {returnedcoin ? She's just opened her mouth to say something when it happens. | You're just drawing breath to say that you're sorry when it happens.}}}
+Somebody's sat down on the recorder. Or it's got wet. It's Vardavar, everything's wet. It's lying on the rim of the basin, plugged into the big loudspeakers of the fire brigade, for she'd threatened you with that all day; and there's a click, and it starts to play.
+It isn't hour forty-one. It isn't fifty-two.
+"*...is there anybody at the door?*" says your voice over the square, very large, very clear. There are fifty hours of standing on one leg in it. "*No? I thought I'd heard something. I always think so.*"
+!heart
+You know what's coming. Nune does, too. She's gone white. "Not *that* one," she says. "I'd never have played that one, I'd put it aside..." She's hammering on the buttons. She's hitting it with her shoe.
+"*Do you know why I wanted the mirror?*" says your voice, chatty and tired. "*It isn't vanity, Aram, don't laugh. If I look into a mirror there's at least* somebody *looking at me. I came to you because it's sixty hours. I'd have paid for a hundred. Nobody's looked at me for sixty hours since my mother died. They look at my shoes, and at my signature. You may make me as ugly as you like. Only please don't be quick.*"
+There's the clink of a coffee cup. Nobody'd answered. He'd been next door.
+So that's what your secret was worth. That's the truth, and nobody had to pay for it. Now it's really quiet on that square. Everybody's staring at your bare feet. Ten thousand people have been naked with you the entire day, in a manner of speaking. They've seen you in every condition. They've laughed at your knees. And now they're looking at the ground, one by one, as if they'd opened the wrong door.
+You're trembling. You're burning with shame down to your knees. You'd have preferred the bank, the clinic, the dam. You'd have read all of it out yourself, with your arms up. Not that.
+? You're standing there without gown, without bronze, without anything. That was the last thing you'd had on.
+* Stay standing. Lift your chin. "Yes. That was me as well." [reputation+16, exposure+13, claimedtape] -> g3_sheet
+    You say it quite normally. It's so quiet that it reaches the balconies.
+    Somebody clears his throat. It's the man with the buttons. "I *thought* that was how it was," he says to his neighbour. "She's got such a listening sort of ear."
+    You're trembling so much that the coins are dropping off you. You keep your arms down. You think: now they'll laugh. It'd be all right, you'd nearly like them to.
+    A woman gets up. It's the one from nine o'clock. She walks through the basin with all her clothes on, she stops in front of you, and she looks at you. She does nothing else. She takes her time over it. When she's finished, she steps aside, and there's the next one.
+* Into the water. Right under. Till it's over. [thrill+12, exposure+9, wentunder] -> g3_sheet
+    You let yourself drop, backwards, from the plinth into your own basin. It's forty centimetres deep. You lie on the bottom among the coins with your eyes squeezed shut and hold your breath.
+    It's no good. One hears it down there, too. "*...only please don't be quick*," says the water.
+    You hold on for as long as you can. You think, if I don't come up again, then they'll have to go home some time. And then there's a face over you, upside down, wobbling, there are three, there are twenty; they're all leaning over the rim and looking down at you, naked at the bottom of a fountain, with your cheeks blown out. You see somebody's lips moving. You come up, spitting.
+    "She's asking if you've got enough *air*," says Hayk.
+* Grab the megaphone. "And who of YOU has been looked at for one hour this week? HANDS UP!" [leverage+14, thrill+11, handsup] -> g3_sheet
+    You're screaming it. You're standing on a plinth, bare as a radish, with your face on fire. "One HOUR! Not the telephone! YOU! By SOMEBODY!"
+    It echoes off the opera house. Nobody moves.
+    There's one hand. It's an old man, his wife's holding his arm up for him. Then there's another one, over there, two old friends. You count. You really count, with your finger, naked, furious, you go along the rows. You get to thirty-one.
+    "Out of ten *thousand*," you say into the megaphone. It drops to your side. You hear the crackle. Somebody's sobbing at the back near the flower stall, quite loudly, like someone who's been asked for the first time where it hurts.
+* Refuse to let it end there. Take the shoe from Nune, and press play again. "ALL of it." [reputation+12, leverage+10] -> g3_sheet
+    "All sixty *hours*?" asks Nune.
+    "You wanted me to hear who was sitting there."
+    It's a long night. They fetch cushions. You sit on the plinth between your own feet, bare, with your chin on your knees, and listen to yourself: the bank, the bus, the thing about the hands. It's dreadful. They boo, they whistle, and then there's something that's funny, and then there's half an hour in which you only sing.
+    And every now and then, behind it, one hears something else. You'd never noticed it. It's a small, dry cough. There. And there again. Each time after you've said something that was a lie. "I'd got the *pins* in my mouth," says Nune next to you. She's pulled up her knees as well.
+
+== 4 | Outside again: midnight | a handcart, a wet sheet, ten thousand people | aram worried, nune soft
+
+:: g3_sheet
+!show aram worried
+!sound steps
+{claimedtape ? They've been filing past you for an hour. Each of them looks at you, for as long as it takes to say a name. | {wentunder ? You're sitting on the rim with a bath mat round your shoulders. Your ears are full of water. | {handsup ? They've sat down in pairs. Nobody told them to. They look at each other. It's terribly embarrassing for everybody. | You've got as far as hour nineteen. They've begun to answer the tape.}}}
+There's a squeaking. It's a handcart. Aram Sarkisyan is pulling it across the wet stones, with plaster in his hair, and he looks like a man who's come to give himself up.
+There's something on it as tall as your hip, under a sheet.
+!clue sheet
+"That was my fault," says Aram. "I was making *coffee*. She asked me something, and I was making coffee." He hasn't got a megaphone. It's so quiet that he doesn't need one. "I made VANITY because I was angry. I'd sold her to the city before I'd calmed down. And ENVY I made out of a face behind a screen." He looks at Nune. "I'm sorry. You've got a very expressive cough."
+Nune folds her arms.
+"And that one," says Aram, "I've never shown to anyone, for she didn't sit for it."
+He pulls off the sheet.
+!heart
+It's you.
+You're kneeling in the snow. One can see that it's snow by the way you've drawn your shoulders up. You're wearing an evening dress and nothing over it. Your arms are bare. You're holding a coat round a man who's sitting on the ground with his back against a wall, and you're doing up the top button for him, with your tongue between your teeth; and you've got such an ordinary, busy, unwatched face. You've never seen that woman in your life. On the base there's only one word, scratched in by hand. MERCY.
+"I don't remember that," you say.
+"No," says Hayk. He's standing in the basin with his bucket. He's wearing your coat. "It was New Year's Eve, two years ago. You'd come out of the opera, you'd been *crying*. You didn't say a word. You did it up right to my chin and then you walked off, in that frost, with bare arms." He wipes his nose. "I wrote it down for you. *Didn't say thank you.* It's been in there eleven times."
+!clue coat
+"I'd been standing behind you," says Aram. "I'd wanted to ask for an autograph."
+You had it written up on you in four languages all summer, and it was true. And now there's *that* one kneeling there, with your shoulders. You don't know which of them is more naked. You know which one makes you blush.
+? They're all looking: at the bronze one, at the clay one, at you. There are three of you, and only one of you's cold.
+* Kneel down next to her. The same way. Find out what it feels like. [exposure+13, reputation+13, knelttoo] -> g4_dawn
+    You kneel on the wet stones, naked, beside a clay woman in an evening dress. You lift your arms as she does. You look to see where she's looking.
+    She's looking at a button.
+    So that's what it feels like. One isn't there at all. There's just the button, and that it's got to go in. You feel your shoulders come down and your stomach come out; ten thousand people are looking at your bare back, and for a second or two you honestly forget it.
+    "*That's* it," breathes Aram. He's got nothing to draw with. He's drawing in the air. "Don't move. No. Do move."
+* "She's lying, too! I'd been DRUNK! I'd left him, my God, I'd thought it was LEVON sitting there!" [leverage+8, exposure+12, confesseddrunk] -> g4_dawn
+    It bursts out of you. You hadn't known it till this moment.
+    "You'd got his *hat*," you say to Hayk. You can hardly speak. "That kind of a hat. You were sitting there, and I thought, he's cold down there. I thought, they've buried him without a coat." You're standing there with your bare arms hanging down and your nose is running, and it's not beautiful, it isn't mercy, it's just the truth.
+    Nobody says anything. Then there's a sound like cloth being torn. It's Nune. She's got her fist in front of her mouth.
+    "I'd thought that, too," says Nune. "The whole first winter. That he hasn't got a *coat*."
+* "Hayk. Do it to me. The button. I'd like to know what it's like from underneath." [thrill+10, reputation+11, buttonedhayk] -> g4_dawn
+    He looks at his hands. They're wet, they're green with copper.
+    He takes off the coat. He comes out of the basin with his trousers dripping, he puts it round your bare shoulders. You sit down on the ground, against the plinth, as he'd sat. He kneels down, it takes a while with his knees. He does up the top one. He's got his tongue between his teeth.
+    It's quite unbearable. It's so *small*. You've been drenched and measured and locked in all day; and what finally makes you howl, in front of the entire city, with your bare feet sticking out of a camel-hair coat, is an old man's thumb under your chin.
+    "There," says Hayk. "Now it's *shut*."
+* Refuse to be that one either. "I'm not going to be a statue again. Not even a nice one. Cover her up." [leverage+11, thrill+9] -> g4_dawn
+    Aram's holding the sheet. He doesn't know what to do.
+    "I believed that one straight away," you say. You point up at the bronze. "I'd believe this one, too. I'd stand in front of her every morning and think: *there* you are, you're all right." You're standing between the two of them, naked, dripping, with your teeth chattering. "I'm neither of them. I'm the one who's freezing here."
+    It's quiet. "That's what I meant by *it isn't finished*," says Aram slowly. He looks at you as if somebody'd finally switched the light on. He takes the sheet, that wet, clayey rag, and he doesn't hang it over the figure. He hangs it round you.
+
+:: g4_dawn
+!show nune soft, aram calm
+It's past midnight, Vardavar's over. By law everybody's got to stop now. There are ten thousand people sitting on the ground, in puddles, wrapped in curtains and flags, and nobody's got anywhere to go.
+{knelttoo ? You've got two round red marks on your knees. | {confesseddrunk ? Your voice's gone. It's a relief. | {buttonedhayk ? You're buttoned up to the chin, and bare from the shins down. | You're wearing a sheet that's got your own shape on the inside.}}}
+Nobody's got anything on you any more, {name}: no proof, no secret, no threat. There's nothing left to blackmail. The tape's drowned. Nune's got the dead recorder in her lap and keeps drying it with her sleeve.
+"I'd thought I'd feel *better*," says Nune.
+"And?"
+"I've got wet feet," says Nune.
+!heart
+Up above you there's VANITY, on one leg. The water's running from her fingertips. She's looking into her mirror, noseless and patient. Somebody's going to have to decide what's to become of her. It dawns on you that it's your square, your water, your copper, and your face.
+? Hayk's holding the key out to you. Aram's got a hammer. Nune's got scissors.
+* The hammer. "The slot comes OUT. It's a fountain. People ought to be able to DRINK from it." [reputation+14, thrill+8] -> z_fountain
+    "With what sort of mouth, then?" asks Aram. "An open one," you say.
+* The key. "Aram, how much bronze have you got left? I'm thinking of the BOARD." [leverage+16, thrill+9] -> z_gallery
+    "Seven," says Nune at once. "I've got their *measurements*."
+* None of those. There's somebody whom you'd like to ask something first. [thrill+8] -> g5_ask
+    You've got a dry mouth. On Vardavar, of all days.
+* Refuse to decide anything tonight. Get up, and go for a walk, as you are. [exposure+7] -> g6_walk
+    They pull in their feet, so that you can get through.
+
+:: g5_ask
+!show aram soft, nune soft
+He's sitting on the left of the plinth, and she's on the right. He's trying to get the plaster out of his hair. She's sewing up a tear in a stranger's shirt, without looking.
+!heart
+You're standing in front of them with bare feet, and you're blushing already. You've never asked for anything that you couldn't have bought.
+? The first sentence is the worst one. It's got a question mark at the end.
+* "Aram? Would you hold still for sixty hours? For ME? I'd like to look at you." [thrill+14, exposure+7] -> z_hours
+    A lump of plaster drops into his lap.
+* "Nune? May I come tomorrow? I could hold the pins." [reputation+14] -> z_levon
+    She bites off the thread. "I open at *seven*," says Nune.
+* Refuse to ask nicely. You can't do it. Sit down next to her, take a needle, and stab yourself. [thrill+8, reputation+8] -> z_levon
+    "You're holding it like a shovel," says Nune.
+
+:: g6_walk
+!show nune worried
+It's a warm night. You go across the square through the puddles. There's paper lying about, white pulp, that used to be your gown.
+On the corner by the opera there's a man in a good suit, dry as a bone. He's from the Ministry. "Madame," he says. "What a *triumph*. The videos! We'd like to gild her. We'd like a second one at the airport. And you'd get a new nose, naturally, bigger. You'd only have to stand beside it now and then."
+Behind him there's the night bus with its engine running, there's DILIJAN on it. And over by the fountain they've started again. It's past midnight, it's forbidden, somebody's thrown a cup of water, and there's a shriek.
+In your hand there's something heavy. You've been carrying it round with you, or it's found its way back to you. It's the nose. It's warm. It moves.
+!heart
+? You stand there under the street lamp. It's four ways.
+* "Bigger?" [exposure+7, leverage+7] -> z_gilded
+    "*Much* bigger," says the gentleman from the Ministry.
+* The bus. You've got no ticket, no shoes and no plan. [thrill+10, leverage+8] -> z_bus
+    The driver looks at you in her mirror for some time.
+* Refuse to go anywhere. Back into the water, to all the others, with a run-up. [thrill+13, exposure+12] -> z_vardavar
+    You've got forty metres for it. That's plenty.
+* Look at what you've got in your hand. [thrill+12] -> z_nose
+    It sniffs.
