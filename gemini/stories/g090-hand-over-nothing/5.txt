@@ -1,0 +1,134 @@
+== 5 | 7:35 PM: Ferry Bell | ferry-bell
+
+:: s5_floor
+Seven-thirty-five chimes bright from the far harbour clock tower while amber string bulbs cast honey circles down across the crowded boatyard floor. Twelve marine insurers, wooden-boat captains, and two harbour reporters ring the brass easel waiting for closure as warm sea wind whips light along the wide terracotta hems and bare shoulders of your linen jumpsuit.
+
+Graziella Borg stands taut beside the velvet cloth, ivory silk purse pressed tight against her side, projecting smooth composure while her fingers tremble beside the clasp. Across beside the wine barrel, assessor Marlene Vella holds the blue-cloth Berth 4 ledger cracked half open beneath the lamp waiting for hard proof — not tears, not polite silence.
+
+graziella: Last chance to stay dignified, {name}. Step aside smiling for the launch toast and sign the transfer inside the alcove — or force everyone here to spend their Sunday picking apart an embarrassing studio scrap!
+
+{if table_to_vault or ledge_to_vault or vault_to_press}
+Both exact timestamps sit glowing inside your mind like carved brass numerals: **March seventeenth, Berth 4 verified**, mocking the blurred **Berth 9** oval hiding right behind Graziella's manicured thumb!
+{/if}
+
+? Twelve guests stand hushed beneath brass harbour lamps while Graziella stalls rigid beside her velvet easel, Marlene holds the Berth 4 ledger ready, and Tonio watches warm from the bottom timber stair. How do you end Hand Over Nothing?
+* Demand Graziella turn the draft over right under the brass lamp exposing her forged Berth 9 stamp beside Marlene's Berth 4 ledger while twelve stunned guests crown your bell share live. [pick_easel_turn] {if table_to_vault or ledge_to_vault or vault_to_press or dock_to_floor} -> end_easel_turn
+* Hand over nothing, leave Graziella staring stiff at her empty velvet easel, and walk straight down the timber stair to kiss Tonio Grech beside fresh pine shavings. [pick_lantern_kiss] -> end_lantern_kiss
+* Place your brass loft key ring calm atop the limestone table, wave one serene goodbye across the room, and stroll alone to board the 7:45 Sliema ferry unowned. [pick_harbor_walk] -> end_harbor_walk
+* Duck silent behind the stone alcove signing her transfer waiver shaking so the yellow March sheet stays tucked inside her ivory purse tonight. [pick_blank_signature] -> end_blank_signature
+
+:: s5_corner
+Warm cedar scent drifts thick down near the bottom timber stair where Tonio Grech's painted ochre luzzu catches golden reflections off hanging brass work lamps. Just twelve calm paces across the flagstones, twelve launch guests cluster around the bright upper easel where Graziella checks her gold wristwatch twice, knowing the crowd is humming restless without your signature.
+
+Tonio sets a rolled linen rag over his varnish tin and turns toward you — sawdust pale across his dark rolled cuffs, warm brown eyes locked onto your mouth and shoulders without crowding one single inch of exit space toward the stone harbour gate.
+
+tonio: Ferry sounds its first warning horn inside ten minutes, {name}. You can still walk back under those bulbs and turn her purse inside out in front of Marlene — or keep walking right here toward the shavings and let her stare at an empty waiver all night.
+
+{if pier_to_loft or loft_to_vault or dock_to_corner}
+The dizzy heat from touching his warm knuckles down by the wet mooring rope still burns vivid high behind your ribs — richer than syndicate money or polished harbour gossip.
+{/if}
+
+? Warm cedar shavings and quiet navy water frame you inches from Tonio's steady grin while the bright brass easel waits behind you and the 7:45 ferry horn hums low across Grand Harbour. Which ending takes the night?
+* Step warm inside Tonio's open reach lacing bare fingers tight behind the ochre hull before pulling him fearless into one slow dizzy kiss above Valletta stone. [corner_pick_love] -> end_lantern_kiss
+* Flash Tonio one blazing wink promising five loud minutes upstairs before marching back beneath the hanging lantern to expose Graziella's Berth 9 stamp live. [corner_pick_power] {if table_to_vault or ledge_to_vault or vault_to_press or dock_to_floor} -> end_easel_turn
+* Brush two fingertips warm across his forearm smiling calm before stepping through the stone gate alone to catch the 7:45 ferry across the glittering bay. [corner_pick_free] -> end_harbor_walk
+* Pull stiff back toward the shuttered alcove behind the barrel deciding to sign Graziella's waiver just to silence the noise tonight. [corner_pick_ruin] -> end_blank_signature
+
+:: s5_gate
+Evening indigo pools cool along the wide limestone harbour gate where glowing brass gate lanterns overlook the timber ferry landing and drifting yellow wakes across Grand Harbour. Behind your bare terracotta shoulders, warm laughter and glass chimes tumble bright out of the arched yard — close enough that two guests strolling toward the sea wall pause smiling at your poised silhouette framed beside dark ironwork, far enough that the air smells pure of cool salt spray and grilled lemon.
+
+From this quiet threshold beside the stone timetable board, every outcome tonight sits wide open in plain view: Marlene Vella's authentic **Berth 4** ledger waiting beneath the brass easel lamp inside, Tonio Grech's sawdust-warm grin glowing near the ochre luzzu hull, Graziella Borg's anxious fingers guarding an exposed **Berth 9** stamp inside ivory silk, and the empty upper deck of the 7:45 Sliema ferry pulling slow toward the stone quay.
+
+? Iron harbour lanterns glow over calm navy water behind your bare shoulders while the brass easel, Tonio's warm bow, and the arriving ferry gangway wait for your final step. How do you finish Hand Over Nothing?
+* Walk calm back beneath the brightest brass lamp to turn Graziella's forged Berth 9 draft upside down before twelve captains live. [gate_pick_power] -> end_easel_turn
+* Drift back inside toward the ochre luzzu hull choosing Tonio Grech's warm cedar corner over syndicate money tonight. [gate_pick_love] -> end_lantern_kiss
+* Leave your brass loft keys atop the gate bollard, smile easy toward the glittering bay, and step aboard the 7:45 ferry alone. [gate_pick_free] -> end_harbor_walk
+* Slip back inside the shadowed alcove signing Graziella's transfer waiver quiet just to hush the whole Sunday crowd tonight. [gate_pick_ruin] -> end_blank_signature
+
+:: end_easel_turn
+You skip polite whispers and step unblinking beneath the hottest brass oil lantern in the room, terracotta linen glowing warm gold against the stone arch as every captain, marine insurer, and reporter leans forward expecting surrender.
+
+Before Graziella can snap her velvet cloth over the easel, you reach brisk forward — not snatching rough, just pointing one calm sunlit finger squarely at her ivory silk purse.
+
+"Put it under the lamp, Graziella," you say bright so every corner of the limestone yard rings clear. "Both sides up. Let Marlene check your Berth 9 oval right next to the Berth 4 crane seal!"
+
+Two reporters swing small lenses upward while three curious insurers step beside the wine barrel calling for her to oblige. Trapped inside twelve expectant pairs of eyes with nowhere smooth to dodge, Graziella hesitates one fatal second, then sets the yellowed tracing sheet upside down on oak before trying to cover the corner with her palm.
+
+Too late! Assessor Marlene Vella drops her pen, leans once over half-moon brass spectacles, and taps the blurred purple oval for the whole boatyard to hear: *"This receipt carries a Berth 9 syndicate stamp dated March twentieth. The harbour crane logged the real bell under Berth 4 three days earlier. Whatever draft this woman dug out of scrap is void."*
+
+Astonished laughter bursts into warm fierce clapping across twelve glasses of chilled Cisk! One delighted captain raises his glass grinning loud while Graziella snatches her empty ivory purse tight against her hip, her jaw tight behind brittle excuses as she retreats fast toward the shadowy rear gate, disqualified before the bell toast even pours!
+
+Down by the painted luzzu hull, Tonio Grech slaps one sawdust-dusted hand joyous against the ochre gunwale beaming up toward your bare shoulders shining unbowed beneath amber harbour light.
+
+? Warm applause rolls loud across Valletta's honey-stone yard while reporters photograph the authentic Berth 4 ledger beside your grinning poise. How do you crown the night?
+* Claim center stone floor beside Marlene's blue ledger accepting the official bronze bell share live beneath swaying brass lanterns. [claimed_bell_power]
+    The whole Grand Harbour yard gleams yours under Sunday indigo.
+* Raise a cold bottle of Cisk high toward Tonio down by the ochre bow honoring crooked smiles and honest timber. [toasted_tonio_power]
+    Warm amber bulbs flicker proud over pine shavings and salt water until midnight.
+* Fold the voided yellow sketch crisp into quarters placing it beside the empty easel with zero apology left on the table. [folded_scrap_power]
+    Hand Over Nothing rings proud across every stone arch overlooking Malta's bay.
+
+!end easel_turn
+
+:: end_lantern_kiss
+You decide you owe Graziella Borg zero grand speeches, zero loud scenes beside wine barrels, and not one trembling signature inside her silk purse.
+
+Glowing poised and bare-shouldered inside your belted terracotta linen jumpsuit under swaying amber harbour bulbs, you glide unhurried right past her stiff white knuckles holding the ivory purse, leave the velvet easel hanging empty before twelve fascinated captains, and descend the creaking timber loft stair straight into the rich cedar air beside Tonio Grech's half-built luzzu.
+
+"Keep the easel warm till Tuesday, Graziella," you toss bright over one bare shoulder without looking back at her stunned mouth. "If anyone asks about Berth 9, Marlene brought her reading glasses tonight."
+
+Instant stunned gasps ripple into amused roaring cheers across the lower wine barrels while Marlene chuckles once tapping her blue Berth 4 ledger shut with calm finality! Graziella freezes pale beneath the brass lamp clutching a useless yellow scrap while every reporter turns sideways following your bold unhurried descent toward the sawdust circle!
+
+Right beside the ochre curved hull smelling rich of fresh Aleppo pine, warm linseed oil, and cool salt spray drifting off Grand Harbour, Tonio breaks into a slow fierce delighted grin tossing his linen rag onto the sawhorse. Wrapping one sawdust-dusted arm steady around your belted brass waist, he pulls your mouth slow, dizzy, and warm onto his beneath flickering yellow bulbs while the 7:45 ferry horn booms jubilant across navy water.
+
+tonio: Loft clears inside half an hour, {name}. I kept two cold bottles inside the bilge bucket just past the mooring post if you feel like staying barefoot past midnight.
+
+? Warm cedar shavings and distant harbour cheers wrap bare terracotta shoulders while Tonio holds steady heat along your waist beside the painted boat hull. How do you seal the kiss?
+* Laugh breathless against his rolled cotton collar promising to leave sawdust all across Valletta before dawn breaks. [kept_tonio_kiss]
+    Amber harbour bulbs sway gentle, fearless, and bright beside one overdue yes.
+* Brush one warm thumb along his jawline pulling him fierce into a slower second kiss behind the curved bow. [second_kiss_hull]
+    Hand Over Nothing belongs to pine oil, salt wind, and zero velvet threats.
+* Lift one chilled glass toward Marlene Vella nodding silent gratitude for dry ink and blunt rules. [nodded_marlene_kiss]
+    The harbour assessor raises her brass spectacles once in rare approving calm.
+
+!end lantern_kiss
+
+:: end_harbor_walk
+Deep velvety indigo blankets Grand Harbour while the 7:45 ferry horn rolls mellow across glowing stone bastions, and at once you understand neither syndicate purses nor boatwright whispers nor grandfather's bronze bell own one single ounce of your Sunday night.
+
+Standing luminous and calm atop the planked limestone terrace in terracotta linen and flat tan sandals, you unclip your brass workshop key ring and lay it quiet atop the scrubbed cedar table beside the oilcloth stub book. Lifting one serene unhurried wave across twelve watching guests, Graziella's stiffened ivory clasp, and Tonio's surprised warm smile without beckoning anyone to follow, you stroll past the brass rope stanchions out through the cool honey-stone gate alone.
+
+"Keep the lamps burning bright, Valletta," you laugh light into the cool sea breeze catching your bare shoulders. "I hear the ferry deck smells far better than old tracing paper."
+
+Walking unhurried down the pale cobbled sea wall under twinkling sodium bulbs, you buy one paper ticket at the glowing wooden booth and step alone onto the open upper deck of the 7:45 harbour ferry cutting smooth toward Sliema. Salt spray cools your forearms and open back as yellow fort walls shrink gilded behind dark choppy water — zero brokers trailing, zero carpenters waiting, zero ledger numbers crowding your pulse, just wide sparkling Mediterranean night all yours!
+
+? Warm sea spray mist brushes terracotta linen across the open wooden ferry bench while amber Valletta domes slide soft behind dark harbour wakes. How do you ride the solo freedom?
+* Rest flat tan sandals across the bottom iron rail breathing cool salt air watching yellow wakes fold bright behind the stern. [sailed_wake_free]
+    No signature or bronze bell weighs one ounce beneath wide indigo sky.
+* Buy one chilled lime soda from the little tin ferry counter smiling easy at the sheer lightness of walking out free. [sipped_soda_free]
+    Sunday night belongs to your own unhurried pace across open water.
+* Let your brass belt buckle gleam under swaying deck bulbs grateful you never once hid behind a borrowed shawl or excuse. [stood_deck_free]
+    Valletta glows gilded, distant, and yours from stone wall to horizon.
+
+!end harbor_walk
+
+:: end_blank_signature
+Fatigue settles cold and sudden behind your ribs while amber bulbs press too bright against bare terracotta shoulders. Around the wine barrel, twelve captains laugh easy over white wine — blind to how close one crumpled yellow sheet sits to wrecking six months of quiet work behind your name.
+
+Standing stiff beside the narrow shadowed alcove behind stacked oak casks instead of marching into the brass lantern light or calling out the blurred **Berth 9** stamp sitting exposed inside her purse, you reach slow for Graziella's uncapped gold fountain pen with cold damp fingers.
+
+"Keep the draft inside your purse," you murmur hollow and tired against stone while she angles the waiver smooth against her ivory clutch. "Take the share. Just let the bell launch finish quiet."
+
+One triumphant velvet smile cuts smooth across Graziella's painted mouth as wet blue ink seals your grandfather's bronze bell over to the Borg syndicate forever. Tucking both papers inside silk, she pats your bare shoulder once cold like a patron dismissing a tired apprentice before sweeping out into the crowd to claim twelve delighted toasts for her *historic acquisition*.
+
+Down beside the painted ochre hull, Tonio Grech watches your slumped figure glide past the stone pillar — warm crooked amusement dimming silent behind dark brown eyes before he folds his linen rag over his tools and turns back toward empty timber alone tonight.
+
+? Loud harbour applause celebrates Graziella's sleek velvet speech beneath bright lantern bulbs while cool drafts sweep bare linen stepping numb down Valletta's quiet stone steps. How do you absorb the loss?
+* Walk numb beside the stone harbour bollards admitting silence traded a real bronze bell for one hollow night of quiet. [walked_ink_ruin]
+    Cool dark sea air bites keen past bare shoulders below shuttered balconies.
+* Glance once backward at the bright ochre boat hull knowing Tonio's warm lantern glow vanished silent behind empty wood. [watched_hull_ruin]
+    Some bold chances fade cold the second fear grabs an uncapped pen.
+* Swear fierce beneath the flickering ferry post never again to sign a single dotted line without flipping the receipt over first. [swore_post_ruin]
+    Grand Harbour settles dark, glittering, and unforgiving beneath wide night sky.
+
+!end blank_signature
