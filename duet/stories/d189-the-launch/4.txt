@@ -1,0 +1,44 @@
+== 4 | The Platform | shipyard-launch-platform
+
+:: the_launch_platform
+{if glass_floor}
+Fiona swings the crane back and lowers the cab, and you climb down the ladder with your legs still shaking from the glass floor, and walk to the launch platform.
+{elif at_point}
+You climb back up the ladder from the bow and down the crane, and the banks are still cheering the figure on the bow when you reach the launch platform.
+{elif worked_lever}
+You climb down out of the crane cab with Fiona's laugh still in your ears, and she shouts down after you that you can drive her crane any day.
+{elif ran_flag}
+The yard's old red flag is still flying from the bow when you come down to the launch platform, and the workers below keep pointing at it.
+{elif bridge_roof}
+You come down off the bridge roof and down the gangway to the launch platform with the cranes still sounding their horns for you.
+{elif pulled_whistle}
+The ship's first whistle is still echoing off the sheds when you come down the gangway from the deck to the launch platform.
+{elif sat_blocks}
+The old man comes up out of the dry dock with you, slowly, with his mallet, and stands at the foot of the launch platform steps.
+{elif asked_mallet}
+You hand the old mallet back to the old man at the foot of the platform steps, and he weighs it in his hand, and looks at you, and keeps it, for now.
+{/if}
+The launch platform. At the bow. On the yard. Wooden. Raised. Hung with flags. With a microphone. And a rail. And a rope. Hanging. With the bottle on it. To swing against the bow. And the bow. Above. Huge. Grey. Close.
+And dignitaries. In suits. Hats. And the band. Below. Playing. And the whole yard. Hundreds of workers. In hard hats. Below the platform. Looking up.
+And Moira. On the platform. With her clipboard. Shaking.
+moira: Now. You name her. And then the triggers go. And she goes.
+And the band stops. And the river goes quiet. Thirty thousand people.
+? You're on the raised flag-hung wooden launch platform at the ship's huge grey bow with a microphone, the champagne bottle hung on its rope ready to swing, dignitaries in suits and hats behind you, hundreds of workers in hard hats below, the band has just stopped, the river has gone quiet, and your shaking friend says now you name her.
+* Step up to the microphone and get ready to name her. [to_mic] -> the_naming_moment
+* Give Moira the microphone and let her say the first words before you name the ship. [moira_first] -> the_naming_moment
+* Look down at the workers in hard hats and raise the bottle to them first. [raised_workers] -> the_naming_moment
+
+:: the_naming_moment
+{if moira_first}
+Moira takes the microphone, shaking, and says one sentence about the yard and the people who built every ship in it, and her voice breaks, and the yard cheers her, and she hands it back to you.
+{elif raised_workers}
+You raise the bottle to the workers in hard hats below, and they raise their hard hats back, all of them, hundreds, and cheer louder than the dignitaries.
+{/if}
+The microphone. And the bottle. And the bow. And thirty thousand people. And the river. And the old shipwright at the foot of the steps, with his mallet. And the slipway. Greased. Steep. Going down. Into the grey water. And the triggers. Waiting. To let her go.
+And Moira says, quietly: Whenever you're ready.
+And you look at the bow. And the river. And the old man. And the yard. And the ship.
+? At the microphone on the launch platform with the bottle on its rope, the huge bow above you, the greased slipway going steeply down into the grey river, thirty thousand silent people and the old shipwright with his mallet at the foot of the steps, your friend says quietly whenever you're ready.
+* Name the ship and swing the bottle against the bow. [named_ship] -> naming_end
+* Name the ship, then jump onto the bow as she starts to move and ride her down. [rode_bow] -> bow_end
+* Ask the old shipwright to strike the last blow with his mallet before you name her. [last_blow] -> mallet_end
+* Name the ship, then stay on the slipway after everyone has gone. [stayed_slip] -> slip_end

@@ -1,0 +1,43 @@
+== 3 | Down | shipyard-hull
+
+:: the_hull_inside
+The inside of the hull. Dark. Huge. Echoing. Steel. Ribs. Going up. Like the inside of a whale. And lights. Bare bulbs. On cables. And the smell. Paint. Metal. Oil. And workers. Finishing. Welding. Sparks. Blue. Shooting.
+And it's quiet. Compared to outside. And the banks can't see you. Not in here.
+And two ways.
+Up. The scaffolding. Inside the hull. Steel. Planks. Climbing. To the deck.
+Or down. Out the bottom. Through a hatch. To the dry dock floor. Under the ship. Where nobody goes on launch day.
+And a welder. Lifting her mask. Looking at you.
+? You're inside the dark huge echoing steel hull among ribs going up like the inside of a whale under bare bulbs on cables with the smell of paint and oil and welders throwing blue sparks, the banks can't see you in here, and you can climb the scaffolding up inside the hull to the deck or go down through a hatch to the dry dock floor under the ship where nobody goes on launch day.
+* Climb the scaffolding up inside the hull. [up_scaffold] -> the_scaffolding
+* Go down through the hatch to the dry dock floor. [down_dock] -> the_dock_floor
+* Ask the welder to show you her work, then climb the scaffolding. [asked_welder] -> the_scaffolding
+
+:: the_scaffolding
+{if asked_welder}
+The welder shows you the last seam she welded, and lets you hold the torch for a moment with her hand on yours, and the blue sparks fly, and then you climb.
+{/if}
+The scaffolding. Inside the hull. Steel poles. Planks. Ladders. Climbing. Up. Through the dark. Through the ribs. And you climb. In navy and gold. And the welders below look up. And the light comes. From above. From the deck. Open. And the sky.
+And you come out. Through a hatch. Onto the deck. In the light. And the banks see you appear. Out of the ship. Like coming up from underground. And roar.
+And the deck. Wide. Steel. With the funnel. And the bridge. And at the stern, the launch platform. Below. On the yard. Waiting.
+? You've climbed the steel scaffolding up through the dark ribs inside the hull and come out through a hatch onto the wide open steel deck into the light, the banks roaring as the sponsor appears out of the ship like coming up from underground, with the funnel and the bridge above you and the launch platform waiting on the yard below.
+* Walk the whole deck from stern to bow for both banks. [walked_deck]
+    You walk the whole deck. From stern to bow. For both banks. In navy and gold. And they follow you along. Thirty thousand. And cheer every step.
+* Climb onto the bridge roof and wave from the highest point of the ship. [bridge_roof]
+    You climb onto the bridge roof. And wave. From the highest point of the ship. In navy and gold. And the banks scream. And the cranes sound their horns.
+* Stand by the funnel and pull the ship's whistle cord once. [pulled_whistle]
+    You stand by the funnel. And pull the ship's whistle cord. Once. And the ship blows its whistle. For the first time. Deep. Long. Over the river. And everything stops. And then the banks go mad.
+-> the_launch_platform
+
+:: the_dock_floor
+The dry dock floor. Under the ship. Concrete. Wet. Dark. And the ship above you. The whole of it. Its belly. Red. Huge. Like a roof. Like a sky made of steel. Resting on wooden blocks. Hundreds. And the light coming in. At the edges. And the river. At the far end. Grey. Waiting.
+And nobody. It's launch day. Nobody comes down here.
+Except an old man. On a stool. Between the blocks. With a mallet. Wooden. Old. In his lap. Looking up. At the ship.
+And he sees you. And says: You're not supposed to be down here. And smiles. Neither am I.
+? You've come down to the wet dark concrete dry dock floor under the ship where its huge red belly rests like a steel sky on hundreds of wooden blocks with the grey river waiting at the far end, and an old man on a stool between the blocks with an old wooden mallet in his lap smiles and says you're not supposed to be down here and neither is he.
+* Sit on a block beside him and look up at the ship's belly with him. [sat_blocks]
+    You sit on a block beside him. And look up. At the ship's belly. With him. Red. Huge. And he tells you every plate. Who riveted it. Who caulked it. Their names.
+* Ask him what the mallet is for. [asked_mallet]
+    You ask him what the mallet is for. And he laughs. And holds it up. And says: Sixty-five years. Every ship. The last blow before she goes. And he hands it to you. To feel the weight.
+* Put your hands flat on the ship's red belly above you. [hands_belly]
+    You put your hands flat on the ship's red belly. Above you. Cold. Steel. And it hums. Faintly. As if it knows. And the old man watches you. And nods.
+-> the_launch_platform

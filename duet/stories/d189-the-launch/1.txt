@@ -1,0 +1,34 @@
+== 1 | The Yard | shipyard-gates
+
+:: the_yard_gates
+The yard gates are iron, huge, open, with the yard's name in an arch over them, and beyond them, the yard. Cranes. Tall. Yellow. Red. Twenty of them. Like a forest of iron. And sheds. Huge. And in the middle, on the slip, the ship. Huge. Grey. Red underneath. Taller than the sheds. Longer than a street. Sitting on the slipway. Pointing at the river. Waiting.
+And beyond it, the river. Wide. Grey. And on the far bank, people. Thousands. And on this bank. Thousands. Thirty thousand. On the quays. On the roofs. On the boats.
+And you're in a bodysuit. Navy blue. With gold piping. Like a ship's officer. Long sleeves. High neck. Close. And white shoes. And a gold rosette.
+And Moira, thirty-seven, in a hard hat and a high-visibility coat with a clipboard, hands you a bottle. Champagne. Wrapped in gold ribbon.
+moira: Sponsor. You walk the yard. Up the cranes. Or down in the hull. Then the platform. And you name her. Last ship. The yard closes after.
+moira: Workers with you. Jackets. Twelve launches. Never once on the platform.
+And above you, sixty metres up, the cranes all swing round at once. To face the river. And thirty thousand people cheer.
+? You're at the huge open iron gates of the old river shipyard in a navy and gold-piped bodysuit holding a champagne bottle wrapped in gold ribbon, the grey and red ship taller than the sheds sits on the slipway pointing at the wide river, thirty thousand people line both banks, and above you every crane has just swung round at once to face the river.
+* Walk in through the gates holding the bottle up for the banks. [bottle_up]
+    You walk in through the gates. Holding the bottle up. For the banks. In navy and gold. And thirty thousand people see the sponsor. And roar. And the cranes' horns sound.
+* Ask Moira to walk the yard with you for once. [asked_moira]
+    You ask Moira to walk the yard with you. For once. And she looks at her clipboard. And at you. And puts the clipboard under her arm. And says: To the cranes. Then I'll go.
+* Stop under the arch and look up at the ship before you go in. [looked_ship]
+    You stop. Under the arch. And look up. At the ship. Huge. Grey. And red. Filling the sky. And you can't believe something that big is going to move.
+-> the_yard_floor
+
+:: the_yard_floor
+{if asked_moira}
+Moira walks beside you across the yard with her clipboard under her arm, and the workers see her out from behind it for once, and cheer her too.
+{elif looked_ship}
+You walk in under the arch still looking up, and a worker by the gate laughs and says everybody does that, every launch, and nobody ever believes it will move.
+{/if}
+The yard floor. Concrete. Wide. With rails. And chains. And the ship above you. Close now. Its side like a cliff. And workers. Hundreds. In hard hats. Lining the way. Cheering. Banging spanners on the rails.
+And two ways.
+Up. The crane gantry. A ladder. Steel. Up the legs of the biggest crane. To a walkway. Sixty metres up.
+Or down. The hull. A door. In the ship's side. Low. Open. With a gangway. Into the dark inside.
+And a worker at the foot of the ladder. And another at the gangway. Both grinning.
+? On the wide concrete yard floor among rails and chains under the cliff of the ship's side, hundreds of workers in hard hats line the way cheering and banging spanners, and there are two ways: up the steel ladder in the legs of the biggest crane to a walkway sixty metres up, or down a gangway through a low open door into the dark inside of the hull.
+* Climb the crane ladder up to the gantry. [up_crane] -> the_crane_gantry
+* Go down the gangway into the hull. [down_hull] -> the_hull_inside
+* Walk the length of the ship's side past all the workers, then climb the crane. [walked_side] -> the_crane_gantry

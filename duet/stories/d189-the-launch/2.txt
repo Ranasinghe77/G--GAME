@@ -1,0 +1,45 @@
+== 2 | Up | shipyard-cranes
+
+:: the_crane_gantry
+{if walked_side}
+You walk the whole length of the ship's side past every worker, and they bang their spanners on the rails as you pass, a mile of clanging, and then you climb.
+{/if}
+The gantry. Sixty metres up. A walkway. Steel. Narrow. With a rail. Along the arm of the crane. And the wind. Strong. Cold. And the whole river. Below. Wide. Grey. Going to the sea. And both banks. Packed. Thirty thousand. Tiny. Looking up.
+And the ship. Below you now. You can see its deck. Its funnel. Its bow. Pointing at the river.
+And two ways from the gantry.
+Along the arm. To the cab. Where Fiona sits. At the controls.
+Or out. Down a ladder. Onto the very top of the ship's bow. Right at the front. Over the river.
+? You're on the narrow railed steel walkway sixty metres up along the crane's arm in a cold strong wind with the whole wide grey river and both packed banks far below and the ship's deck, funnel and bow beneath you, and you can go along the arm to the crane cab where the driver sits, or down a ladder onto the very top of the ship's bow over the river.
+* Go along the arm to the crane cab. [to_cab] -> the_crane_cab
+* Climb down the ladder onto the top of the bow. [to_bow] -> the_bow_top
+* Stand at the rail of the gantry and wave to both banks before you go along to the cab. [waved_banks] -> the_crane_cab
+
+:: the_crane_cab
+{if waved_banks}
+You stand at the rail of the gantry sixty metres up and wave to both banks, and both banks wave back, and the wind takes the sound of thirty thousand people away down the river.
+{/if}
+The crane cab. A little box. Glass. On the end of the arm. Over the yard. Over the ship. Over the river. And inside, a seat. And levers. And a woman. Forty-nine. Strong. In overalls. With a headset. Fiona.
+fiona: Twenty-five years. Nobody rides in here. Sit there. Hold on.
+And she pulls a lever. And the whole crane swings. Round. Slowly. Out. Over the river. And the cab is over the water. Sixty metres up. With nothing below but grey river. And the banks see the cab swing out. And the sponsor in it.
+And the glass floor. You can see straight down.
+? You're in the little glass crane cab on the end of the arm with the strong driver in overalls who says nobody rides in here, and she has swung the whole crane slowly round until the cab is out over the river sixty metres up with nothing below the glass floor but grey water, and both banks can see the sponsor in it.
+* Stand on the glass floor and look straight down at the river. [glass_floor]
+    You stand on the glass floor. And look straight down. At the river. Sixty metres. Grey. Moving. And your legs shake. And Fiona laughs. And the banks see the sponsor standing on nothing.
+* Ask Fiona to let you work the lever and swing the crane back yourself. [worked_lever]
+    You ask Fiona to let you work the lever. And swing the crane back yourself. And she does. With her hand on yours. And you swing it. Slowly. Back over the yard. And the banks cheer.
+* Open the cab window and lean out to wave to the river. [leaned_cab]
+    You open the cab window. And lean out. To wave to the river. In navy and gold. Sixty metres up. And the wind. And the banks scream. And Fiona grabs your belt. And laughs.
+-> the_launch_platform
+
+:: the_bow_top
+The top of the bow. The very front of the ship. A point. Steel. Grey. With a rail. And a flagpole. And you climb down onto it. From the crane. In navy and gold. And stand. On the very front of the ship. Over the slipway. Over the river.
+And the river below the bow. Grey. Wide. Waiting. And the banks. Both. Thirty thousand. And they see the sponsor. On the bow. Like a figurehead.
+And the bow is huge. And high. And the slipway below it goes down. Steep. Greased. Into the water.
+? You've climbed down from the crane onto the very top of the ship's bow, a grey steel point with a rail and a flagpole high over the greased slipway going steeply down into the grey river, and thirty thousand people on both banks see the sponsor standing there like a figurehead.
+* Stand at the very point holding the flagpole with your arm out over the river. [at_point]
+    You stand at the very point. Holding the flagpole. With your arm out. Over the river. In navy and gold. And the banks roar. And the wind takes your arm. And you hold on.
+* Sit on the rail of the bow with your legs over the slipway. [sat_rail]
+    You sit on the rail of the bow. With your legs over the slipway. In navy and gold. And the banks gasp. And a worker below shouts something. And laughs.
+* Run the flag up the bow's flagpole. [ran_flag]
+    You run the flag up. The bow's flagpole. The yard's flag. Old. Red. And it unfurls. In the wind. Over your head. And both banks cheer the flag.
+-> the_launch_platform
