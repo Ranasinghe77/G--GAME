@@ -1,0 +1,49 @@
+== 2 | The Hotel | hotel-staircase
+
+:: the_staircase
+{if desk_charleston}
+You did a Charleston along the whole length of the reception desk, kicking, the fringe flying, and six hundred guests clapped in time until the receptionists were dancing too.
+{elif greeted_lobby}
+You walked slowly through the whole lobby, fringe swinging, and greeted every guest, and every one of them bowed or curtseyed or kissed the air beside your cheek, a hundred years late.
+{/if}
+The grand staircase. White marble. Sweeping. Curving up from the lobby to the ballroom floor, in a great double spiral. With a brass banister. Polished. Gleaming. Long. Smooth. Going down in one great curve from the ballroom landing to the bottom of the lobby.
+And the guests go up the stairs. To the ballroom. And at the top, they stop. And look down. Because the hostess is still at the bottom.
+And Clem, on the landing, leans over and calls down: A hundred years ago, the hostess went up the stairs. And came down the banister.
+And six hundred people on the stairs and the landings start to chant: Banister! Banister!
+And at the bottom of the banister, the big brass knob at the end is shaped like a lion's head.
+? You're at the foot of the hotel's sweeping marble staircase while six hundred guests on the stairs and landings chant for the hostess to go up and come down the long brass banister, which ends in a lion's head knob.
+* Go up and slide all the way down the brass banister in your gold fringe. [slid_banister] -> the_ballroom
+* Walk up the stairs slowly, one step at a time, with every guest on the stairs watching you pass. [walked_up] -> the_ballroom
+* Climb onto the banister and twist the brass lion's head at the bottom. [twisted_lion] -> the_speakeasy
+
+:: the_ballroom
+{if slid_banister}
+You went up and slid all the way down the brass banister, fringe flying, faster and faster round the great curve, and the whole staircase screamed, and you shot off the bottom and landed on your feet on the marble, and they screamed again.
+{elif walked_up}
+You walked up the stairs slowly, one step at a time, with every guest pressed to the walls to let you pass, the fringe swinging at every step, and at the top they all turned and followed you in.
+{/if}
+The ballroom. Gold. Mirrored. With a sprung floor and a ceiling painted with clouds. And at the end, the bandstand. Raised. Curved. Like a seashell. With the band on it. Twenty players. In white tuxedos. And the bandleader at the front. Fifty-seven. Tall. In a silver dress. With a trumpet. Josephine.
+josephine: My grandmother led the band here. A hundred years ago. She said the hostess always danced on the bandstand. In front of the band. And the whole room.
+And the floor is full. Six hundred people. Dancing. Charleston. Foxtrot. Spinning.
+And the bandstand has a little door at the back of it. In the shell. Painted gold. Almost invisible.
+? You're in the gold mirrored ballroom with six hundred people dancing, the bandleader says her grandmother's band always had the hostess dance on the seashell bandstand, and there's a tiny gold door almost invisible at the back of the shell.
+* Climb onto the bandstand and dance at the front of the band for the whole room. [bandstand_dance] -> the_lift
+* Dance in the very middle of the crowded floor with everyone around you. [floor_dance] -> the_lift
+* Dance onto the bandstand and slip through the little gold door at the back of the shell. [gold_door] -> the_speakeasy
+
+:: the_lift
+{if bandstand_dance}
+You danced on the bandstand at the front of the band, and the trumpets pointed their bells at you, and Josephine played her trumpet straight at your shoulder blades, and the whole room stopped dancing to watch.
+{elif floor_dance}
+You danced in the very middle of the floor with six hundred people round you, and they made a ring, and clapped, and pushed people into the ring with you one at a time to dance, until the whole floor had danced with the hostess.
+{/if}
+After the ballroom, the lift. The old one. A cage. Brass. Open. You can see through it. With a little folding gate and a brass handle. And an attendant in a red uniform with a pillbox hat. And it goes up through the middle of the hotel. In a shaft that's open on every floor. With balconies round it. Where guests lean over to look.
+And the attendant opens the gate. And bows. And you step in. In gold fringe. And the gate closes. And the lift goes up. Slowly. Clanking. Through the floors. And on every floor, guests lean over the balconies. And look down into the open cage. At the hostess going up through the hotel.
+? You're in the old open brass cage lift going slowly up through the middle of the hotel in your gold fringe, and on every floor guests are leaning over the balconies round the shaft to look into the cage at you.
+* Do a slow shimmy all the way up so every floor sees the fringe move. [shimmy_lift]
+    You do a slow shimmy. All the way up. So every floor sees the fringe move. Gold. Shimmering. In the brass cage. And every floor cheers as you pass. Floor after floor. All the way to the top.
+* Climb up and stand on the attendant's stool, holding the cage bars, waving. [stood_stool]
+    You climb up. And stand on the attendant's stool. Holding the brass bars. And wave. Through the cage. At every floor. And they wave back. And the attendant laughs and says: A hundred years, nobody's stood on my stool.
+* Ask the attendant to stop the lift between every floor so each one gets a proper look. [stopped_floors]
+    You ask the attendant to stop the lift between every floor. And he does. And at every floor, it stops. And you turn. Slowly. In the cage. So each floor gets a proper look. And then it goes up to the next.
+-> the_roof
