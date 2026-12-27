@@ -1,0 +1,51 @@
+== 2 | The Battle | hill-town-square
+
+:: the_trucks
+The trucks. Four of them. Huge. In a row across the square. With their backs tipped up and tomatoes still pouring off them. And on top of each one, a crew. In goggles. Throwing. From above. At anyone. At everyone. At the queen.
+And the crowd sees you. In your red swimsuit and your vine crown. And turns. All of them. And throws.
+And you're hit. From every side. Tomatoes. Bursting. On your back. On your arms. On your crown. And the noise. Twenty thousand people. Screaming. Laughing.
+And the driver of the nearest truck, a big woman in overalls with tomato in her hair, leans down from the cab and holds out a hand.
+? You're in the middle of the square by the four tomato trucks being hit from every side by twenty thousand people while the crews on top pelt you from above, and the driver of the nearest truck is leaning down from her cab holding out a hand.
+* Take her hand, climb onto the top of the truck and throw down at the whole square. [on_truck]
+    You take her hand. And climb. Onto the top of the truck. Into the tomatoes. Up to your knees. And throw. Down. At the whole square. And twenty thousand people throw back up at you. And the truck crew cheers.
+* Stand in the middle of the square with your arms out and let everyone throw at you at once. [arms_out]
+    You stand in the middle of the square. With your arms out. And let everyone throw. At once. And they do. Twenty thousand. And you disappear. In red. And come out. Redder. Laughing. And the square roars.
+* Lie down in the red wave of tomatoes and make an angel in it. [tomato_angel]
+    You lie down. In the red wave. Up to your ears. And make an angel in it. Arms. Legs. And the crowd round you stops throwing. And laughs. And then everyone lies down and does it too.
+* Wade out of the square into the side street, where the slide is. [to_slide_side] -> the_slide
+-> the_greasy_pole_foot
+
+:: the_greasy_pole_foot
+{if on_truck}
+You come down off the truck at last, sliding down its side on a river of tomatoes, and land on your feet at the bottom, and the crew throws one last bucket over you as a farewell.
+{elif arms_out}
+When the crowd finally runs out of tomatoes within reach, you are standing alone in a little clearing in the square, red to the eyebrows, with your arms still out, and they cheer you like a statue in a fountain.
+{elif tomato_angel}
+When you get up out of the red, there are a hundred tomato angels round you in the square, and people standing up out of them, laughing, dripping, looking for you.
+{/if}
+In the middle of the square, the greasy pole. Tall. Wooden. Thick as a tree. Ten metres. Smeared all over with grease. And tomato. And at the top, a prize. A ham. Huge. Hanging from a hook. And whoever pulls it down is the hero of the town for a year.
+And people are trying. Climbing. On each other's shoulders. A human pyramid. Slipping. Falling. Into the tomatoes. Trying again.
+And the truck driver comes down from her cab. Forty-five. Strong arms. Tomato everywhere. Leonor.
+leonor: Twenty years I've tried. Never got the ham. The queen never tries. Too busy being thrown at.
+leonor: You could try. I'd be your bottom of the pyramid.
+And the crowd sees the queen at the foot of the pole. And starts chanting.
+? At the foot of the ten-metre greasy pole in the middle of the square, with people forming human pyramids and sliding off into the tomatoes, the truck driver who has tried for twenty years is offering to be the bottom of your pyramid while the crowd chants.
+* Climb Leonor's shoulders and go for the top of the pole. [climbed_pole] -> pole_end
+* Build a pyramid of strangers and climb up it with Leonor. [pyramid_strangers] -> pole_end
+* Push Leonor up first, on your shoulders, and let her try. [pushed_leonor] -> pole_end
+
+:: the_slide
+{if to_slide_side}
+You wade out of the square into the side street, dripping red, and the crowd that follows you out says: The slide! The queen's going down the slide!
+{/if}
+The steep street. The steepest in the town. Going straight down the hill between the white houses. Cobbled. And today, covered in plastic sheeting. And covered in tomatoes. Crushed. Slippery. Red. Like a river. And people are sliding down it. On their backs. On their fronts. In chains. Screaming. All the way to the bottom.
+And on the balconies on both sides, people. Throwing more tomatoes down at the sliders as they go past.
+And at the top, a steward in red, with a whistle, waves you forward.
+? You're at the top of the steepest street in town, which has been covered in plastic and crushed tomatoes and turned into a slide, people are screaming down it on their backs while others throw from the balconies, and the steward is waving you forward.
+* Go down on your back, feet first, arms up, the whole way. [slid_back]
+    You go down. On your back. Feet first. Arms up. The whole way. Fast. Faster. Red. Through red. With tomatoes coming down from the balconies. And you scream. And the street screams with you.
+* Go down on your front, headfirst, like a penguin. [slid_front]
+    You go down on your front. Headfirst. Like a penguin. Into the red. And it's fast. Very fast. And the balconies go mad. And throw everything they have.
+* Grab the two people next to you and go down in a chain of three. [slid_chain]
+    You grab the two people next to you. Strangers. And go down in a chain of three. Holding hands. Spinning. Screaming. All the way. And at the bottom, you're all tangled and red and laughing.
+-> the_slide_bottom
