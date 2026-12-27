@@ -1,0 +1,24 @@
+== 5 | The Little Island | atoll-island
+
+:: the_little_island
+{if reef_swim}
+You cross back over the atoll from the reef and swim the whole lagoon from the reef side, in yellow, alone, and the canoes find you halfway and come round you, and you swim the last of it with an escort.
+{elif stood_blowhole}
+You stand right over the blowhole as it goes, and the column of water goes up round you and comes down on you like a storm, and the beach screams, and then you swim the whole lagoon to the island.
+{elif paddled_canoe}
+You paddle the small old canoe out of the sheds onto the lagoon, alone, and the beaches see a yellow figure in a little canoe coming from the village side, and cheer.
+{elif swam_canoe}
+You swim the lagoon from the village side pushing the little canoe ahead of you, and the paddlers on the water laugh and come to tow you the last stretch.
+{elif swam_turtles}
+You swim the last stretch to the little island from the turtle channel, in yellow, and climb out onto its beach dripping, and the canoes come in behind you.
+{elif stood_sandbank}
+You climb back into the canoe from the sandbank, and the paddlers bring you in to the island's beach, and the whole lagoon lets out its whispered cheer at last.
+{/if}
+The little island. In the middle of the lagoon. Small. A beach. White. And palms. A dozen. And in a circle, on the sand, torches. Tall. Bamboo. Unlit. Twelve. And in the middle, a fire. Small. Embers. Glowing. And beside it, an old man. Eighty-eight. In a pareo. With white hair. And a paddle. Carved. Old. Leaning on it. Mata.
+mata: Sixty years. I light them. When the lagoon queen comes. Twelve. One for each month.
+mata: Most of them light the first one. Some light them all. Nobody asks about the paddle.
+And the ring. All round. Two thousand people. On the beaches. Watching the little island.
+? You've reached the little island in the middle of the lagoon with its white beach, its dozen palms and a circle of twelve tall unlit bamboo torches round a small glowing fire, and the eighty-eight-year-old canoe master in a pareo leaning on a carved old paddle says he has lit them for sixty years when the lagoon queen comes, that most light the first, some light them all, and nobody asks about the paddle, while the whole ring of beaches watches.
+* Light the first torch from the fire and let Mata light the rest. [lit_first] -> torches_end
+* Light all twelve torches yourself. [lit_all] -> torches_end
+* Ask Mata about his paddle. [asked_paddle] -> paddle_end

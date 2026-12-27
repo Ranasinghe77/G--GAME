@@ -1,0 +1,28 @@
+== 3 | The Village Side | atoll-village
+
+:: the_village_road
+The village road. Sand. White. Between the houses. Low. Wood. With tin roofs. And gardens. Flowers. Hibiscus. Frangipani. And every house. Lit. Lamps. And people. On their steps. On their verandas. Older people. Grandmothers. Grandfathers. Aunties. Uncles. Waving. And holding out things. Flowers. Shells. Bananas. A coconut. With a straw.
+And you walk. In yellow. Barefoot. On the sand. And the road. Lined. And they sing. As you pass. Each house. A verse.
+And at the end of the road, the canoe sheds. Old. Long. Dark.
+? You're walking barefoot in yellow down the white sandy village road between low wooden tin-roofed houses with gardens of hibiscus and frangipani where every veranda is lit and full of older people waving and holding out flowers, shells, bananas and a coconut with a straw, each house singing a verse as you pass, with the long dark old canoe sheds at the end.
+* Stop at every house and take what they hold out. [took_gifts]
+    You stop. At every house. And take what they hold out. Flowers. Shells. Bananas. A coconut. In yellow. Until your arms are full. And the next house laughs. And holds out more.
+* Sing back a verse to each house as you pass. [sang_back]
+    You sing back. A verse. To each house. As you pass. In yellow. You don't know the words. You make them up. And they laugh. And clap. And sing back louder.
+* Drink the coconut and carry the flowers to the end of the road. [drank_coconut]
+    You drink the coconut. Cool. Sweet. And carry the flowers. To the end of the road. In yellow. And the last house shouts after you. Bring the coconut back. And you do. And they laugh.
+-> the_canoe_sheds
+
+:: the_canoe_sheds
+{if took_gifts}
+You leave the flowers, the shells and the bananas on a canoe at the door of the sheds, a pile of them, and go in with empty arms.
+{/if}
+The canoe sheds. Long. Open. Palm thatch. On posts. And inside, canoes. Old. Carved. Long. Dozens. On racks. On the sand. Dark. And the smell. Wood. Oil. Salt. And lamps. A few. And quiet. After the road.
+And the lagoon. At the end of the sheds. Open. Silver. And the little island. Across it. Dark. Still.
+And one canoe. Small. On the sand. At the water. Old. With a paddle in it. Ready.
+And nobody here. Everyone's on the beaches. Watching.
+? You've come into the long open palm-thatched canoe sheds where dozens of old carved canoes lie dark on racks and on the sand with a smell of wood, oil and salt and a few lamps, it's quiet after the road with everyone out on the beaches, the silver lagoon opens at the end of the sheds with the dark little island across it, and one small old canoe sits ready at the water with a paddle in it.
+* Paddle the small canoe across the lagoon to the little island. [paddled_canoe] -> the_little_island
+* Stay in the canoe sheds and watch the lagoon. [stayed_sheds] -> sheds_end
+* Sit in the small canoe on the sand and stay. [sat_canoe] -> sheds_end
+* Push the small canoe out and swim beside it to the island. [swam_canoe] -> the_little_island
