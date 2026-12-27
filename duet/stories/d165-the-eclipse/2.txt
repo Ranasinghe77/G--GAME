@@ -1,0 +1,49 @@
+== 2 | The Morning | mountain-slopes
+
+:: the_camp
+The festival camp. Along the bottom of the path. Stalls. Fires. Coffee. Music. A stage with a band. And twenty thousand people. Waking up. And as the eclipse queen walks through, in gold, they turn. And see. And the word goes round the camp: she's here.
+And they follow. Some of them. Up the first bend of the path. With their coffee. In their blankets.
+And at the stage, the band stops. And the singer says: Eclipse queen. Give us something. Before you go up.
+And the whole camp looks at you. In gold. In the morning sun.
+? You're walking through the eclipse festival camp at the bottom of the mountain path in your shining gold bodysuit with people turning and following, and the singer on the band's stage has stopped and asked the eclipse queen to give them something before she goes up.
+* Climb onto the stage and stand in the sun with your arms out like its rays. [stage_rays]
+    You climb onto the stage. And stand. In the sun. With your arms out. Like its rays. In gold. And the camp roars. And the band plays a fanfare. And the sun hits your collar. And throws light across the whole meadow, gold spots dancing on every tent and every upturned face.
+* Dance one song with the band in the morning sun. [danced_band]
+    You dance one song. With the band. In the morning sun. In gold. And the camp dances with you. Twenty thousand people. In blankets. Spilling coffee. Laughing.
+* Take the singer's microphone and tell the camp to follow you up. [led_camp]
+    You take the singer's microphone. And tell the camp: Follow me up. And they do. Thousands. Behind you. Up the path. In a long winding line.
+-> the_ridge
+
+:: the_ridge
+{if stage_rays}
+The light off your collar is still dancing on the tents behind you when you reach the first bend, and the band is still playing the fanfare, over and over, as you climb.
+{elif danced_band}
+You leave the stage out of breath and laughing, and half the camp is still dancing when you look back down at it from the first bend of the path.
+{elif led_camp}
+By the time you reach the ridge, the line behind you stretches all the way down the zigzags to the meadow, thousands of people in blankets climbing in single file behind a gold figure.
+{/if}
+The ridge. Halfway up. A narrow path along the top of the mountain's shoulder. With a drop on one side. Long. To the valley. And the whole world below. Valleys. Lakes. Other mountains. All in the sun.
+And a warden in a red jacket. At a fork. One way, the path goes on. Up. Round. Safe. To the summit.
+The other way, a ledge. Narrow. Going out along the cliff face. To a point. A rock sticking out over the valley. Where you can stand. And be seen. By the whole valley. And the whole slope.
+The warden says nothing for a moment, then says the ledge has a rope, it is safe if you hold it, and most people don't.
+? On the narrow ridge halfway up the mountain with the whole sunlit world below, a warden at a fork says the path goes safely round to the summit, or a narrow ledge with a rope goes out along the cliff face to a rock over the valley where the whole slope can see you.
+* Take the ledge out along the cliff to the rock over the valley. [took_ledge] -> the_ledge
+* Stay on the path and go on up to the summit. [stayed_path] -> the_summit
+* Ask the warden to walk the ledge with you, then go out along it together. [ledge_warden] -> the_ledge
+
+:: the_ledge
+{if ledge_warden}
+The warden looks at you, and grins, and clips onto the rope behind you, and says she has always wanted an excuse.
+{/if}
+The ledge. Narrow. A foot wide. Along the cliff. With a rope bolted to the rock. And you hold it. And go. Step by step. In gold. With the drop on your other side. Long. To the valley. And the wind. Cold. Pulling at you.
+And at the end, the rock. Sticking out. Flat. Over nothing. And you step out onto it. And let go of the rope.
+And stand. On the point. Over the valley. In gold. In the sun. And the slope behind you sees. And the camp below sees. And the next valley sees. A gold figure on a point of rock over the world.
+And they cheer. From everywhere. Faint. Rising. From the slopes.
+? You've edged along the narrow roped ledge on the cliff and stepped out onto the flat rock pointing over the valley, let go of the rope, and you're standing on the point in gold in the sun while cheers rise faintly from every slope.
+* Raise both arms over your head on the point of rock. [arms_point]
+    You raise both arms. Over your head. On the point of rock. In gold. And the sun catches your collar. And the cheers rise. From every slope. Louder.
+* Sit on the very end of the rock with your boots over the drop. [sat_point]
+    You sit on the very end of the rock. With your boots over the drop. In gold. And look down at the world. And the world looks up at you.
+* Turn slowly on the point so every slope sees the sun on you. [turned_point]
+    You turn slowly. On the point. So every slope sees the sun on you. In gold. And each slope cheers as you face it. One after another. Round the mountain.
+-> the_summit

@@ -1,0 +1,58 @@
+== 2 | Going Down | salt-mine-shafts
+
+:: the_cage_lift
+{if looked_shaft}
+You switch on your lamp and lean over the rail and look down the shaft, and the light goes down and down and never finds the bottom, and five hundred guests behind you lean over too and gasp.
+{/if}
+The cage lift. Old. Iron. A cage. Open. You can see through the bars. And a woman at the lever. Fifty-eight. Strong. In overalls and a headscarf. Halina.
+halina: Thirty years I've run this lift. Nobody's ever ridden on the roof. There's a hatch. And a rail. If you want to. The guests'll be in the cage below you. Looking up.
+And the guests crowd into the cage. Forty at a time. In their gowns. Looking up at the hatch.
+And you climb up. Through the hatch. Onto the roof of the cage. Iron. With a little rail. And the cable going up above you to the great wheel. And the dark shaft going down below.
+And Halina pulls the lever. And the cage drops. Down. Into the dark. With your lamp the only light. And forty faces looking up at you through the bars.
+? You've climbed through the hatch onto the iron roof of the old cage lift and it's dropping down into the dark shaft with your lamp the only light, while forty guests in evening dress crowded in the cage below look up at you through the bars.
+* Stand on the roof holding the rail with your other arm out into the dark. [arm_dark]
+    You stand on the roof. Holding the rail. With your other arm out. Into the dark. In white. Glittering in your own lamplight. And the guests below see a glittering figure riding down into the earth. And the walls go by. Salt. Grey. Then white. Then shining.
+* Switch off your lamp so the cage drops in total dark, then switch it back on halfway. [lamp_off]
+    You switch off your lamp. And the cage drops. In total dark. And the guests scream. And laugh. And scream. And halfway down, you switch it back on. And the walls are white salt. Glittering. And so are you. And they gasp.
+* Sit on the edge of the cage roof with your legs hanging into the shaft. [sat_roof]
+    You sit on the edge of the cage roof. With your legs hanging into the shaft. In white. And the cage drops. And the guests below look up at your boots dangling over their heads. And laugh. All the way down.
+-> the_lift_bottom
+
+:: the_lift_bottom
+{if arm_dark}
+The cage bumps to a stop at the bottom, and Halina's voice comes down the shaft on the speaker: Thirty years, and that's the first time anyone's ridden the roof. You climb down through the hatch to cheering.
+{elif lamp_off}
+The guests come out of the cage still laughing about the dark, and one of them says she'll never forget the moment the white walls lit up round her.
+{elif sat_roof}
+You swing your legs back up and climb down through the hatch, and the guests in the cage applaud your boots as they come down past the bars.
+{/if}
+At the bottom of the lift shaft, a cavern. Low. Long. Carved out of grey salt. With two ways on. And the guests come out of the cage behind you. Forty. Then forty more as the cage goes back up.
+One way, a tunnel going down. With a sign. Lake. And the sound of water. Lapping.
+The other way, a wide passage. Lit. With a sign. Grotto. And a glitter coming from the end of it.
+And a guide with a lamp at the junction. Waiting.
+? At the bottom of the lift shaft, a long low cavern of grey salt splits two ways: a tunnel down to the brine lake where you can hear water lapping, and a lit passage to a grotto glittering at the far end.
+* Go down the tunnel to the brine lake. [to_lake] -> the_brine_lake
+* Go along the lit passage to the grotto. [to_grotto_lift] -> the_grotto_one
+* Ask the guide which way the old miners went, and go that way. [asked_guide] -> the_brine_lake
+
+:: the_slide_top
+The slide house. A little wooden building. And in it, the top of the slides. Wooden chutes. Polished. Smooth as glass. By three hundred years of miners sliding down them on leather aprons. Going down. Into the dark. Steep. And next to them, a rope ladder. Down a narrow shaft. And next to that, a tiny railway track. With a little mine train. Three wagons. Painted. Waiting.
+And a guide hands you a leather apron. Old. Brown. And says: The miners went down three ways. The slide. The ladder. Or the train, when they were tired. Your choice.
+And the guests crowd round. Five hundred. Waiting to see.
+? In the little wooden slide house, the guide has handed you an old leather miners' apron, and you can go down the polished wooden slide into the dark, climb down the rope ladder in the narrow shaft, or ride the little painted mine train, with five hundred guests crowded round to see.
+* Sit on the leather apron and go down the wooden slide. [took_slide] -> the_long_slide
+* Climb down the rope ladder in the narrow shaft. [took_ladder] -> the_rope_ladder
+* Ride the little painted mine train. [took_train] -> the_mine_train
+
+:: the_long_slide
+The slide. You sit on the leather apron. At the top. In white. And push off. And go. Down. In the dark. Fast. Faster. Your lamp swinging. Lighting the walls. Salt. Grey. White. Going past. And the slide curves. And drops. And curves. And you scream. And it echoes. Off the salt. Down the tunnels.
+And behind you, the guests. One by one. On their aprons. In their gowns. Screaming too.
+And at the bottom, you shoot out. Onto a pile of soft salt. White. And sit up. Laughing.
+? You've shot down the long dark polished wooden miners' slide on a leather apron, screaming, lamp swinging, and landed laughing on a pile of soft white salt at the bottom while the guests come screaming down behind you.
+* Stand up on the salt pile and catch each guest as they come off the slide. [caught_guests]
+    You stand up on the salt pile. And catch each guest as they come off the slide. One by one. In their gowns. Screaming. Laughing. And set them on their feet. Fifty of them. A hundred.
+* Lie back in the soft salt and make a salt angel while the guests land round you. [salt_angel]
+    You lie back. In the soft salt. And make a salt angel. In white. Glittering. And the guests land round you. One by one. And see. And make salt angels too.
+* Run back up the stairs beside the slide and go down again. [went_again]
+    You run back up the stairs beside the slide. And go down again. And again. Three times. Screaming every time. And the guests start doing it too.
+-> the_grotto_two

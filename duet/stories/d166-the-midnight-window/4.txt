@@ -1,0 +1,74 @@
+== 4 | Midnight | store-great-window
+
+:: the_dressers_passage
+The little wooden door opens onto a passage. Very narrow. Very old. Wood-panelled. With gas brackets on the walls. Not lit. And at the end, a light. Gold. Coming through a slit.
+And you walk down it. In red velvet. Sideways. It's that narrow. And the panels are covered in pencil. Writing. Names. Dates. Sketches of windows. Hundreds. Going back a hundred years. Every window dresser who ever walked this way. Signing the wall.
+And at the end, the slit. And through it, the back of the great window. The mannequins. The snow scene. The red curtain. And beyond it, two thousand people. Singing.
+And on the wall by the slit, a pencil. On a string. Old. Waiting.
+? You've walked sideways down the narrow old wood-panelled window dressers' passage covered with a hundred years of pencil names, dates and window sketches, and at its end by the slit looking into the back of the great window hangs an old pencil on a string.
+* Write your name on the wall with the pencil under all the others. [signed_wall]
+    You write your name on the wall. With the pencil. Under all the others. Small. In pencil. And the date. And beside it, a little drawing. A figure in a window.
+* Write Clementine's name instead, since she's never stood in the window. [signed_clementine]
+    You write Clementine's name instead. Since she's never stood in the window. In pencil. Under all the others. And the date. And underneath: She dressed this one.
+* Leave the wall as it is and step straight through into the window. [left_wall]
+    You leave the wall as it is. And step straight through. Into the window. Quietly. Among the mannequins. With the pencil swinging on its string behind you.
+-> the_great_window
+
+:: the_great_window
+{if ran_down}
+You arrive at the back of the window out of breath from four floors of stairs, and Clementine grabs your hand and pulls you into place with a minute to spare.
+{elif asked_augustus}
+Augustus arrives at the back of the window a few minutes after you, slowly, with his cane, and sits on a box in the wings to watch.
+{elif poured_tea}
+You leave Augustus finishing his cold tea under the dome and make the window with a few minutes to spare, and Clementine sighs with relief.
+{elif listened_lift}
+You come through the padded velvet door still humming the winter song, and the crowd outside is still singing it.
+{elif peeked_crowd}
+You close the velvet door and step through into the back of the window, with two thousand faces fresh in your mind.
+{elif in_row}
+The cleaner is still laughing about the sixth red mannequin when he holds the velvet door open for you at the back of the window.
+{elif signed_wall}
+You step through the slit with pencil on your glove and your name drying on the wall behind you, a hundred years of window dressers at your back.
+{elif signed_clementine}
+Clementine sees the pencil on your glove when you step in, and doesn't know why you're smiling, and you don't tell her yet.
+{/if}
+The great window. Wide. Deep. Lit gold. A snow scene. White hills. Pine trees. A sleigh. Lanterns. And mannequins. Twelve of them. In winter clothes. Skating. Walking. Waving. Frozen. And in the middle, on a little white hill, an empty space. For you.
+And you step onto the hill. In red velvet. And stand. And stop. Perfectly still. One hand raised. Like waving. Frozen.
+And Clementine, in the wings, gives the signal. And the red curtain drops.
+And two thousand people on the snowy pavement see the winter window. And gasp. And cheer. And press against the glass. And look at the mannequins. And at the one in red. In the middle. On the hill.
+And the clock in the perfume hall begins to strike midnight. And at the back of the window, a door into the store, half open. And Bartholomew at the revolving door at the side, in his long coat, watching. And Augustus in the wings.
+? You're standing perfectly still in red velvet on the little white hill in the middle of the lit winter window with one hand raised, the curtain has dropped, two thousand people are pressed against the glass thinking you're a mannequin, the midnight clock is striking, and the old owner is watching from the wings.
+* Stay perfectly still through all twelve strokes, then move on the last one. [moved_midnight] -> window_end
+* Slip out the back of the window while they're looking at the others and leave by the revolving door. [slipped_out] -> street_end
+* Step off the hill on the last stroke and go to Augustus in the wings. [to_augustus] -> key_end
+
+:: window_end
+You stand perfectly still in red velvet in the great window until midnight strikes, then move, and the whole snowy street screams with delight.
+One. Two. Three. You don't move. Not a finger. Not an eyelash. In red velvet. On the hill. With your hand raised. And two thousand people look at you. And don't know.
+Seven. Eight. Nine. A woman at the glass in front of you squints. Leans closer. Her breath fogs the window.
+Eleven. Twelve.
+And on the last stroke, you move. You lower your hand. Slowly. And turn your head. And look straight at her. And smile.
+And she screams. And the people round her scream. And then laugh. And the scream goes down the pavement. Two thousand people. Screaming. Laughing. Cheering. Banging on the glass. Pointing. She's real. She's real.
+And you wave. Properly now. In red velvet. On the hill in the snow. And step down. And walk along the front of the window. Past the skating mannequins. Touching the glass. And two thousand gloved hands touch it back from the other side.
+And Clementine, in the wings, has both hands over her mouth.
+And the next morning there's a queue round the block, all day, all winter, every night at midnight, to see the window where one of the mannequins is alive.
+!end the_living_window
+
+:: street_end
+You walk out through the revolving door into the empty snowy street in red velvet and nobody sees you go.
+While two thousand people are looking at the skaters and the sleigh and the lanterns, you step off the hill. Quietly. Backwards. Through the half-open door at the back of the window. Into the dark store. Through the perfume hall. With the clock still striking. Past the side of the window. To the revolving door.
+And Bartholomew is there. In his long coat. With his hand on the brass. And he looks at you. For thirty years of winter nights. And pushes the door round. For you.
+And you step out. Into the snow. Not the high street. The side street. Where nobody is. And it's quiet. And white. And the snow is falling. Big. Slow. In the lamplight. And you walk. In red velvet. Down the empty side street. Leaving red boot prints. And behind you, round the corner, two thousand people cheering at a window you're not in any more.
+And you walk on. Through the snowy city. At midnight. Alone. A red figure in a white street. And somewhere a church bell joins in. And a window above you opens, and someone looks down, and sees a woman in red velvet walking in the snow, and watches you all the way to the corner.
+!end the_snow_street
+
+:: key_end
+The old owner gives you the key to the hidden passage and next winter's window.
+On the last stroke, you step off the hill. And the crowd gasps. And screams. And you walk into the wings. To Augustus. On his box. With his cane.
+And he stands up. Slowly. And takes a key out of his overcoat. Small. Brass. Old. And holds it out.
+augustus: The window dressers' passage. I walked it sixty years ago. I worked sixteen hours a day in the windows then, at twenty-eight. I dressed the first winter window this store ever had.
+augustus: Eighty-eight. This is my last winter. I wanted to see one more that made them scream.
+augustus: Next winter's window is yours. Yours and Clementine's. She dresses it. You stand in it. Or you both do. And the key is for the passage. So you always come in the old way.
+And you take the key. And Clementine, behind you, starts to cry.
+And the next winter, at midnight, the red curtain drops on a window with two living figures in it. One in red velvet. One in a black apron full of pins. Standing perfectly still. Until the twelfth stroke.
+!end the_dressers_key

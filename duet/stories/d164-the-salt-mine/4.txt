@@ -1,0 +1,97 @@
+== 4 | The Ballroom | salt-mine-ballroom
+
+:: the_grotto_one
+{if lamp_off_lake}
+You switch your lamp back on in the middle of the lake and float back to the jetty in its light, and the guests on the shore breathe out all at once.
+{elif waved_in}
+Fifty guests in wet evening dress follow you up out of the lake, laughing, dripping, with salt drying white on their gowns.
+{/if}
+The first grotto. A small cavern. With walls of white salt crystal. Clear. Like ice. Lit from behind. So the whole room glows. And in the middle, a little pool. And a guide with a lamp.
+And from the grotto, a long passage. Down. To the ballroom. And the music, much louder now. And the guests behind you.
+And the guide says: The salt queen walks into the ballroom from here. Or. There's an old miners' cavern. Off the passage. Nobody goes. The old man's in there.
+? In the first glowing grotto with walls of clear white salt crystal lit from behind, a guide says the salt queen walks down the long passage into the ballroom from here, or can turn off to an old miners' cavern where an old man sits alone.
+* Walk down the passage into the ballroom. [grotto_ballroom] -> the_ballroom
+* Turn off into the old miners' cavern. [grotto_old] -> the_old_cavern
+* Stand in the glowing grotto for a moment so the guests see you against the light, then go to the ballroom. [grotto_light] -> the_ballroom
+
+:: the_grotto_two
+{if caught_guests}
+The guests you caught off the slide follow you to the grotto in a long line, still brushing salt off their gowns and thanking you.
+{elif salt_angel}
+You stand up from the salt and leave a perfect angel behind you, and a field of smaller ones round it, and the guests keep looking back at them all the way to the grotto.
+{elif hung_ladder}
+The cavern under the ladder is still talking about the woman hanging in the air when you lead them on to the grotto.
+{elif arms_train}
+The little train stops at the end of the line, and you climb down from the front wagon and walk the last tunnel on foot, with the guests from the wagons behind you.
+{elif stood_statues}
+When you finally move among the salt statues, half the guests scream, and the other half applaud, and they all follow you to the grotto.
+{/if}
+The crystal grotto. A cavern. Glittering. Every wall. Every ceiling. Covered in crystals. Clear. Sharp. Big as your hand. Growing out of the salt. And lit. So the whole cavern sparkles. Like the inside of a diamond. And in the middle of it, you. In white. With your own crystals. Glittering back.
+And the guests come in behind you. And stop. And gasp. Because they can't tell where the cavern ends and the salt queen begins.
+And from the grotto, the passage to the ballroom.
+And the music.
+? You've walked into the crystal grotto where every wall and ceiling glitters with hand-sized crystals like the inside of a diamond, your own crystals are glittering back, and the guests have stopped behind you unable to tell where the cavern ends and you begin.
+* Stand perfectly still in the middle so you disappear into the glitter. [disappeared]
+    You stand perfectly still. In the middle. And disappear. Into the glitter. And the guests look. And look. And can't find you. And then you laugh. And they find you. And cheer.
+* Turn slowly in the middle so your crystals catch every light in the grotto. [turned_grotto]
+    You turn slowly. In the middle. And your crystals catch every light in the grotto. And throw it. Round the walls. And the whole cavern spins with light.
+* Walk on to the ballroom with the guests following through the glitter. [walked_ballroom]
+    You walk on. To the ballroom. With the guests following. Through the glitter. In a long line. In their gowns. Quiet. Dazzled.
+-> the_ballroom
+
+:: the_ballroom
+The ballroom. A cavern. Vast. Higher than a church. Carved out of salt. Grey and white. Over three hundred years. With pillars. Staircases. Carved walls. And from the roof, chandeliers. Huge. Five of them. Carved from salt crystal. Glittering. Lit. Like frozen fountains. And under the biggest one, in the middle, a dance floor. Of polished salt. Shining.
+And an orchestra. And five hundred guests. In evening dress. In hard hats. Filling the cavern. Applauding as the salt queen comes in.
+And the orchestra plays a waltz.
+And at the edge of the ballroom, a small figure. Old. Bent. In a miner's jacket. Watching. With an old lamp on his belt.
+And a passage at the back, going down. To the lake. Dark.
+? You've walked into the vast salt ballroom cavern under five huge glittering salt-crystal chandeliers with five hundred guests applauding, the orchestra has started a waltz, an old miner with a lamp on his belt watches from the edge, and a dark passage at the back leads down to the lake.
+* Walk out under the great chandelier and dance the waltz alone on the salt floor. [danced_waltz] -> ballroom_end
+* Slip down the dark passage at the back to the lake. [slipped_lake] -> lake_end
+* Go to the old miner at the edge of the ballroom. [to_old_miner] -> the_old_cavern
+
+:: the_old_cavern
+{if grotto_old}
+You turn off the passage into a low dark opening, and the guests behind you hesitate, and then let you go alone.
+{/if}
+The old miners' cavern. Small. Low. Rough. Not carved for anyone. Just dug. Three hundred years ago. By hand. With pick marks still on the walls. And a little table made of salt. And a bench. And on the table, a lamp. Old. Brass. Lit. A flame. Not electric.
+And an old man. Eighty-five. Small. Bent. In a miner's jacket. With white hair and huge hands. Tadeusz.
+tadeusz: Seventy years. Every day. Down here. I carved four of the chandeliers. I come in here when it's too loud. My father's cavern. And his father's.
+tadeusz: This is the last of the old lamps. The flame ones. My father's.
+And he looks at it. And at you. In white. Glittering. In its light.
+? In the small rough old miners' cavern with pick marks on its walls, the oldest miner sits by a salt table with the last of the old brass flame lamps, his father's, and looks from it to you glittering in its light.
+* Sit on the bench beside him and ask him about his father. [asked_father]
+    You sit on the bench beside him. And ask him about his father. And he tells you. About the pick. And the lamp. And the first chandelier. And the day the ballroom was finished.
+* Hold your hands out to the flame of the old lamp to warm them. [warmed_hands]
+    You hold your hands out to the flame of the old lamp. To warm them. And he watches you. And nods. As if you'd answered a question.
+* Ask him if he'll come out and see his chandeliers lit with the ballroom full. [asked_come]
+    You ask him if he'll come out. And see his chandeliers lit. With the ballroom full. And he looks at you. And stands up. Slowly. And picks up the lamp.
+-> lamp_end
+
+:: ballroom_end
+You dance under the great salt chandelier while five hundred guests in evening dress applaud in the ballroom cavern.
+You walk out. Under the great chandelier. Onto the floor of polished salt. In white. Glittering. And dance. The waltz. Alone. Slowly. And the chandelier glitters above you. And the light falls. And your crystals catch it. And throw it back. And the whole cavern is full of moving light.
+And five hundred guests stand round the edge of the floor. In their gowns. In their hard hats. And watch. And applaud. And the applause echoes. Off the salt. Off the roof. Off three hundred years of carving.
+And then they come onto the floor. And dance. All of them. Five hundred. Under the chandeliers. Two hundred metres under the hills. And the old miner at the edge of the ballroom, with his lamp, takes off his cap.
+And Kasia, who has taken ten thousand people down the mine, dances too. In her grey overalls. And says, breathless: Music. Finally. Music.
+And the photograph in the mine's entrance hall the next year shows a glittering figure alone on a floor of salt under a chandelier of salt, with five hundred people in evening dress round her in the shadows.
+!end the_salt_ballroom
+
+:: lake_end
+You float alone in the dark salt lake deep underground after the gala has gone back up.
+You slip down the dark passage. Away from the music. Down. To the lake. And it's empty now. Dark. Still. Just one lamp on the wall. And you walk out onto the jetty. And step off. Into the water. And float. Held up. In the dark.
+And the gala goes on. Above. Far off. Through the salt. The waltzes. The applause. Faint. Like a party in a dream. And then, at three in the morning, it stops. And the lift starts. Up. And down. Up. And down. Taking the guests back to daylight. And then it stops too.
+And it's silent. Completely. Two hundred metres under the hills. The only sound the water. And your breathing.
+And you switch off your lamp.
+And float in the total dark. In the salt. In the earth. And it's the stillest place you've ever been.
+And when you switch your lamp back on, Kasia is sitting on the jetty. With her torch off. Waiting. And she says, very softly: Ten thousand people. And not one of them ever stayed. And she takes off her boots. And slides in beside you.
+!end the_brine_lake
+
+:: lamp_end
+The old miner gives you the last miner's lamp and the mine's oldest cavern.
+Tadeusz picks up the old brass lamp. With its little flame. And holds it out to you.
+tadeusz: I'm eighty-five. My knees can't do the stairs. My eyes can't do the carving. Tonight is my last night down here. I wanted to see them full.
+tadeusz: And I wanted somebody to have this. And the cavern. My father's. Somebody who'd sit in it when it gets too loud.
+And you take the lamp. And he takes your arm. And you walk out together. Into the ballroom. With the flame. And five hundred guests see the salt queen walk in with the oldest miner on her arm and the last flame lamp in her hand. And go quiet. And part. And he walks under his chandeliers. Slowly. Looking up. At every one. And the orchestra stops. And the whole cavern applauds him.
+And every gala after that, before the guests come down, a woman in white carries the old flame lamp down the mine to the little rough cavern with the pick marks on the walls. And lights it. And sits there. For a minute. When it gets too loud.
+!end the_miners_lamp
