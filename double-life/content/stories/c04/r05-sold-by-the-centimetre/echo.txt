@@ -1,0 +1,58 @@
+:: hook
+*Tock.*
+You've opened your eyes. It's your bedroom. There's a small round man standing on your bedside table, he's as big as a candle, and he's got a hammer.
+"Lot one," he says. "One big toe, left. Sticking out. Who'd like to start?"
+You lift your head. They're sitting on your chest of drawers, on the curtain rail, in your slippers. They've all got little paddles. They're looking at your foot.
+? "It's *cold*," says a voice in the front row expertly. "It's still attached," says another. They've both put up their paddles.
+* Bid. "Five minutes. In a warm bed." [leverage+7]
+    "Going once," he says. He's yawned. "Going." There are little paddles falling on the carpet like leaves.
+* Kick off the blanket. "As a complete SET or not at all!" [exposure+7]
+    There's an uproar on the curtain rail. Somebody's fainted in your slipper. "No *reserve*!" pants the small man and mops his head.
+* Refuse. Pull in the toe. "Withdrawn." [thrill+7]
+    "What a pity," says the slipper. "I'd have so liked to have it upstairs, by the lamp."
+
+:: echo_perrine {if end=signed or end=buttonhole or end=collection or end=gavel}
+~ perrine
+< I'm unpicking something of yours. Just so that you know
+* > Again? [thrill+7]
+    < There was only one thing wrong
+    < I'm doing it because I like the sound
+* > What have I done wrong this time? [reputation+7]
+    < Too tight
+    < One can tell that you were holding your breath
+* > Which hand are you using? [leverage+7]
+    < The one that you never looked at
+    < Now you do, {name}. I know
+
+:: echo_remi {if end=porter or end=cocoon or end=stall}
+~ remi
+< Is this a good time? I've got a question about the reverse side
+* > It's lying on its stomach. Go ahead [exposure+8]
+    < I've forgotten the question
+* > It's always a good time [reputation+7]
+    < I'll write that down. "Always." In ink
+* > You'll have to bid for that [thrill+7]
+    < Everything
+    < I can't go any higher. I'm standing on the crate
+
+:: echo_zelie {if end=signed or end=gavel or end=stall or end=porter}
+~ zelie
+< I've cut together the film of that night. It's four hours. You're red in all of it. I haven't touched the colour
+* > Show it to them [exposure+8]
+    < Already did. They clapped at the staircase
+* > And who's seen it? [reputation+7]
+    < Two hundred women and an ironing board
+* > Cut out the lettuce [thrill+7]
+    < Never
+
+:: echo_thibault {if end=collection or end=cocoon or end=buttonhole}
+~ thibault
+< My dear, I've come across something that might interest you. One euro above whatever you're thinking of
+* > Turn it over, Thibault [leverage+7]
+    < There's nothing on the
+    < Oh
+* > We're shut [reputation+7]
+    < I'm only standing here because it's raining
+* > Tock [thrill+7]
+    < Please don't do that
+    < I share a cell with a clockmaker
