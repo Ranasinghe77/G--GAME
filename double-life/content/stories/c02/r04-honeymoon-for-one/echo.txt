@@ -1,0 +1,56 @@
+:: hook
+There's a knock at your door.
+There's nobody there. There's a tray on the mat. There's a silver lid on it, and a card with gold edges: *For your husband. Get well soon! From all of us.*
+You haven't got a husband.
+You lift the lid. It's soup, and it's hot. It's got carrots in it. You look up the stairs, you look down the stairs. On the floor below a door's just closing, very softly, and somebody's whispering: "*She's opened it.*"
+And then you hear it behind you, from your bathroom. It's quite faint. It's a toothbrush being put back into a glass.
+? You're standing in your doorway in socks with a tray in your hands. The whole house is holding its breath.
+* "It's for YOU, darling!" Loudly, over your shoulder. [thrill+9]
+    Three floors sigh with relief. "He's *better*," says somebody.
+* Eat it. There, on the mat. [reputation+7]
+    It's excellent. A door opens by a hand's breadth. "Would he like some more?" it asks.
+* Go and look in the bathroom. [exposure+6]
+    There's nobody there. There's one toothbrush too many. It's *dripping*.
+
+:: echo_florian {if end=soup or end=widow or end=chair}
+~ florian
+< Hello, it's Florian. From number nine. I've got a question about your fridge
+* > How do you know what's in my fridge? [thrill+7]
+    < I don't. That's the question
+* > Have you caught the sun again? [reputation+7]
+    < Only on the right. I'm nearly symmetrical
+* > Have you eaten, Florian? [exposure+6]
+    < You asked. You ASKED
+    < No
+
+:: echo_salim {if end=fence or end=chair or end=widow}
+~ salim
+< Salim here. The very old woman wants to know if you've still got the net
+* > Yes. Why? [thrill+8]
+    < She says you were slow. But that the tuna misses you
+* > How's the roof? [reputation+7]
+    < On. I told you that already. I told a plank. It was meant for you
+* > Tell her I'm charging twelve mackerel now. [leverage+7]
+    < She says eleven and no goat
+
+:: echo_magnus {if end=merger or end=chair}
+~ magnus
+< Do be a darling and smile when you read this
+* > How did you know that I'm not smiling? [thrill+6]
+    < You never do it with the bottom teeth. I've been meaning to have that seen to
+* > What time is it, Magnus? [leverage+9]
+    < Late
+* > No. [reputation+8]
+    < I beg your pardon?
+    < There's no button on my phone for that
+
+:: echo_sebastian {if end=author or end=merger or end=maid or end=husband or end=widow}
+~ sebastian
+< Good evening, my love. You've got your shoes on the wrong feet
+* > I'm lying in bed! [thrill+8]
+    < Then they've been standing in front of it like that for three hours, and nobody's told you
+* > Odile? Is that you? [reputation+7]
+    < Odile's asleep. She sleeps for eight hours now. I've no idea what she'd say if she knew that I'm still up
+* > What do you want this time? [leverage+7]
+    < Nothing. I only wanted to know how you are
+    < And then I wanted to wait for the answer
