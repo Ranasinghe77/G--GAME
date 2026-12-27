@@ -1,0 +1,170 @@
+== 3 | The twelfth Tuesday | seven in the morning, your own front door, a queue as far as the river | amelia calm, leonor calm
+
+:: g1_queue
+!show gil calm
+!sound knock
+On the last Tuesday in November you wake up because the street's whispering.
+You look out through the curtains. They're standing in a line from your doorstep down to the corner, past the bakery, along the tram rails, as far as the river. They've got umbrellas, flowers, cake tins. There must be four hundred of them. There were only eleven names on the list.
+"The other three hundred and eighty-nine," says Gil from across the street, "didn't want to wait to be asked."
+{if way=tiles}
+{foundtiles or painteddog ? He's got clay on his cheek, and a tile under his arm that's still got no face. | On the big wall the blue woman's sitting in the rain. Somebody's put a blanket over her. It's stuck there with tape.}
+{/if}
+{if way=stage}
+{broughtbenedita or readownpage ? Benedita's right at the front, without a fur collar. She's got a neck. | Benedita's right at the front. She's learned your page by heart, the terrible one, and is murmuring it.}
+{/if}
+{if way=baths}
+{askedamelia or swappedsecrets ? Conceicao's brought towels, and the cleaner from the post office. She keeps smelling her fingers. | Forty women have brought soap. One never knows.}
+{/if}
+You open the door in your nightdress. "We've come to forgive you," says the first one. She's holding out a sponge cake. "For what?" you ask.
+She tells you.
+You'd hoped that nobody knew that. You'd paid people for their silence. You'd lied about it under oath.
+!heart
+~ letter
+< To all of you. I have written eleven letters, and there are four hundred people. So I had better hold still.
+~ letter
+< Please come up to me one at a time, say what it was, and take something from me until there's nothing left that I could keep up
+~ letter
+< I shall not contradict you. I shall not say that it was a joke. And when I'm standing there as I am, let somebody ask me for number twelve. I know who it is. I've known since the first Tuesday. Yours, {name}
+It's nailed to your own door. There's something in pencil at the bottom, tiny. *Your last one. If you shut it now, I'll put the first page of the manuscript in the window. In her handwriting.*
+The rain's stopping. Four hundred people take off their hats.
+? The second one's stepping up already, he's got a list, he's folded it neatly. Your feet are bare on the wet stone.
+* Hold still. Let them all come. Every single one, till there's nothing left. "What was it? Tell me." [exposure+18, reputation+16, heldstill]
+    "You called me Maria. I'm called Fatima. For six years." She takes your shawl.
+    "You told my son that he'd got no talent. He's got a lorry now." Your ring. "You let me carry your cases up, and then you gave me a signed book. I'd got two bags of coal with me." Your nightdress is a complicated thing. It takes three people to forgive that.
+    Then you're standing there, naked on your own doorstep, on a Tuesday, in broad daylight. It goes on. They've got nothing left to take, so each of them lays a hand on your bare shoulder instead, quite briefly, and says it, and says "It's all right now", and that's so much worse than being hit.
+    You're burning from your hair to your heels. You don't make a face. You say "Yes". You say "Yes, I did that."
+    There are things among them that you'd told yourself you'd dreamed. By noon your shoulder's quite red, there's a print on it, a big one, made out of four *hundred*.
+* Hold still, but give something back to each of them. "What do you need? Take it. The clock, the lamp, the porcelain." [leverage+14, thrill+13, gaveback]
+    The hall's empty in half an hour. The drawing room takes a bit longer. "I couldn't possibly," they say and carry out the piano.
+    You're standing on the doorstep like an auctioneer without a hammer. You've already given away your nightdress, a very cold woman took that. You're bare, waving your arms, "The curtains! Who likes the curtains?", and you feel lighter with every chair.
+    The man with the list hasn't taken anything. He's still standing there.
+    "And you?" you ask.
+    "You read my poems aloud at a dinner," he says. "In a funny voice. I was the waiter." He looks at the cuckoo clock that you're holding out to him. "I don't need a clock."
+    You're standing there with your arms stretched out, naked, a cuckoo in your hands. It comes out and says what it always says. You can't put that away with porcelain. It rises in you, slow and scalding, up your bare stomach, up your throat, and the whole street watches it *arrive*.
+* "Wait. Before you forgive me: I haven't written a single one of these letters. NOT ONE." Say it at last. Loudly. [reputation+18, thrill+16, saidnotme]
+    It's as if you'd thrown a plate.
+    The woman with the cake has turned white. "But mine was so *beautiful*," she says.
+    "Yes," you say. You're standing there, you've torn the nightdress off over your head, you don't quite know why, perhaps so that they can see that you've got nothing in your sleeves. "It was. I cried, too. I could never write something like that. I put the comma in the wrong place." Your voice's echoing down to the river. Bare, wet stone, four hundred faces. "But it's all true! What it says there! I did that! I'm only not the one who's sorry so nicely!"
+    It's terribly quiet. The blush is so hot that you're steaming in the cold.
+    "Then who..." begins Rui. He takes out his socks and looks at them, as though it said so in there.
+    Behind him, somewhere near the bakery, an umbrella's *turned round*.
+* Refuse to be forgiven. "NO! I don't WANT that! Shout at me! Somebody! PLEASE!" Out into the street, in among them. [thrill+18, exposure+15]
+    "There, there," says the captain.
+    "I made fun of your WAR!" "It was a long time ago." You're running from one to the next, barefoot, the nightdress's caught on somebody's umbrella, you've left it there. You're grabbing people by their lapels. "I had your DOG painted over!" "He'd have laughed." "I told everybody about your HUSBAND'S HAT!"
+    They're so kind. It's unbearable. They're patting your naked back, they're putting coats over you, you shake them off, you're scarlet, you're yelling at four hundred people to hate you, in the middle of the tram rails, at half past seven in the morning.
+    The tram's stopped. The driver's taken off his cap. "I forgive you, too," he calls out of the window. "For whatever it *was*."
+    You sit down on the rails. You've got nothing on, you've got nothing left. You're howling with rage. Then there's a pair of wet shoes in front of you. There's ink on them.
+    "I don't," says somebody.
+!heart off
+-> g2_writer
+
+:: g2_writer
+!show leonor calm
+!sound rain
+{heldstill ? The print on your shoulder's throbbing. | {gaveback ? The piano's got as far as the bridge. Somebody's playing on it. | {saidnotme ? Nobody's gone home. They're looking for the person who can write like that. | The stone's cold under your bare behind. You don't get up.}}}
+The queue's opening in the middle like a curtain. There's a woman in a raincoat, thirty, thin, wet hair, brown ink on three fingers. She's standing at the place where number twelve would be, if anybody'd counted.
+Leonor.
+"You put a comma before *and*," you say. It's the first sentence that you've said to her for six years. You could've said something else.
+!clue comma
+"You always took it out again," says Leonor. "In the letters that I wrote for you. To your landlords. To that man with the boat. You couldn't write a *postcard*. I've been your handwriting ever since we had one comb."
+!heart
+Four hundred people. She isn't speaking loudly. They've stopped chewing. There it is, the secret that you've been paying for since September.
+"It was a letter," says Leonor. "To you. I'd put it on your pillow. *You always leave before the rain.* I wanted you to stay. And a month later I was standing in front of a bookshop, and it was lying there in stacks, with your photo on it. You'd read it. You'd thought that it was a *book*."
+You're standing in front of her with nothing on. It doesn't help. She's seen you like this a hundred times, it was a very small room.
+"I waited for six years for you to write to me," she says. "Then I thought, *she can't do it. She's got nobody who writes her letters for her.* So I did it once more. Eleven practice ones. So that you'd know how it goes." She's taken out a sheet. Cream. It's got nothing on it but the number. "And that's where I stop," says Leonor. "I'm not writing the twelfth *for* you."
+!clue twelve
+? She's holding out the pen. It's dripping on your bare foot. The whole street's breathing in. You've got four million readers, and you don't know how one begins.
+* "Dear Leonor." Write it, there, on your knees, however bad it is, and read it out while you're doing it. [reputation+20, exposure+15, wrotetwelve]
+    "D," you write. You've got the sheet on your naked thigh, there's nothing else to lean on. The ink's coming through.
+    "'*Dear Leonor. I found it on my pillow. I knew it was for me.*'" You've got to stop. Someone's holding an umbrella over you. "'*I knew it all the time. I said I didn't. I thought if I say it is a book then I dont have to answer.*'"
+    "Apostrophe," whispers a retired notary. He gets a nudge.
+    You're kneeling on wet stone, bare, bright red down to the backs of your knees, tongue between your teeth, and it's so badly written. There's a blot. There's a comma, it's got nothing to do there. "'*It was the best thing that anybody ever gave me and I sold it. I dont know how one ends this.*'"
+    You look up. Her face isn't doing anything. It's just that it's wet, and it's hardly raining any *more*.
+    "Like that," says Leonor. "It stops like that."
+* Say it instead. To them, not to her. "SHE wrote it! All of it! Four MILLION!" Shout it down to the river. [leverage+16, thrill+16, namedher]
+    You've climbed on the bollard, bare, one hand on the lamp post.
+    "PAGE ONE!" you shout. "PAGE TWO! All of it! It's HER! I can't even do *shopping lists*!" It rolls down the street. Windows are going up. "I've had PRIZES for it! I wore GREEN VELVET!" Four hundred people are turning their heads, from you to her and back. Someone's getting out his copy, looks at the photo on the back, holds it up next to Leonor. "The hands," he says. "Look at her hands!"
+    You're bellowing yourself hoarse. It's so good. You're naked up there on your lamp post, crimson, everybody's looking at you, you're giving it all away with both hands, and it's going to be in every newspaper how you...
+    "You're doing it *again*," says Leonor.
+    She didn't raise her voice. You stop with your arm in the air.
+    "You're standing on something," says Leonor, "and it's about me."
+    You climb down. It's a very low bollard. It takes you ages.
+* Ask her. "The sentences are yours. But did you write that I'd kneel? That I'd take everything OFF?" [leverage+18, reputation+13, askedpromise]
+    She frowns. "What?"
+    "The end. '*I shall stand on my doorstep as I left you.*' '*Pass me round.*' '*As I was born.*'"
+    "I never wrote that," says Leonor.
+    She takes Rui's letter out of his hand. She reads. You see her get to the bottom, and stop, and hold it up to the light. "It ends at the umbrella," she says slowly. "I ended it at the *umbrella*. '*Bring an umbrella. For yourself.*' No. That isn't me, either." She's looking at you, really looking, for the first time: on your bare feet, the goose pimples, the hand print, all that red. "You did that? For eleven weeks? In NOVEMBER? Because it was written *there*?"
+    "I thought that you wanted it."
+    "I'd wanted you to read properly!" shouts Leonor. She's quite beside herself. "Just ONCE!"
+    !clue edge
+    You've got to laugh. It hurts. You're standing there naked and shivering and laugh, and hold it out to her, the line, with your thumbnail under it. It's *darker*.
+* Refuse to take the pen. "If I write you something now, it's only going to be good because everybody's watching. Come IN." [reputation+17, thrill+13]
+    There's a disappointed "Aaah". You've never sent an audience away in your life.
+    "There's nothing in there," you say. "I think that there's a stove left."
+    She doesn't move. She's looking past you into the hall. It's bare as you are, there are pale patches on the wall where you'd been hanging.
+    "Have you still got cold feet?" asks Leonor.
+    You look down at yourself. You're standing there with nothing on, four hundred people behind her, blue toes, red everything else. "Yes," you say.
+    She's thinking about it. It's the longest pause that you've ever been given, Benedita's nodding somewhere back there like a connoisseur. "I'm not coming in," says Leonor. "Not yet. I'd only start *tidying up* for you." But she's taken her scarf off. She throws it at you. It's wet, it's grey. It's *yours*. You'd been looking for it for six years.
+!heart off
+-> g3_postage
+
+== 4 | Postage due | eight o'clock, the post office is opening | amelia calm, leonor calm, gil soft
+
+:: g3_postage
+!show amelia calm
+!sound click
+{wrotetwelve ? The twelfth letter needs an envelope. Leonor hasn't taken it. "Not like that," she said. "By *post*." | {namedher ? You're hoarse. You point. | {askedpromise ? You've gone down the street with the letter in your hand, and four hundred people have gone with you. | You've got her scarf on, and that's all.}}}
+So now you're all standing at counter two: you, barefoot, in a coat that doesn't belong to you and won't stay shut, Leonor with ink on her hands, the entire street behind you up to the door. Dona Amelia Sarmento has laid her hands on the counter side by side. Behind her the kettle's whistling. She lets it whistle.
+!clue steam
+"Two grams," you say.
+!clue grams
+Dona Amelia takes off her glasses. She's got very tired eyes without them.
+!heart
+"I've been sitting here for thirty-six years," she says. "I've opened all of them. Not out of curiosity. One smells what's in them. And everything that was important was always missing at the bottom. *I'd like to see you again*, it says, and no day. *I'm sorry*, and no address." She's pulling out the drawer: a pen, and an ink that's a shade too dark. "Yours were the most beautiful ones that I've ever had on my scales, senhora. I was crying so much that I had to dry them. And then I thought: *that didn't cost her a thing.*"
+"So you blackmailed me," you say. "The pencil. The threats. You knew the secret, and you named the price."
+"I put on the *postage*," says Dona Amelia. "An apology that costs nothing is just a nice letter. I had to take something out in return, for the weight. Two grams. It was always the line in which she asks you to spare yourself." She's holding out a little heap of paper strips. They're in brown ink. Leonor's gone quite still. "You'd have stayed at home, both of you. You with your shame, and she with her commas."
+There's a bundle next to the inkpad, tied up. The top one's dated thirty-six years ago. It's got no stamp on it. *To Amelia*, it says. She's never opened it.
+Four hundred people are looking from the kettle to you. It's hot in here.
+? Your coat's slipped off your shoulders, you've let it, you're standing at the counter just as on that first Tuesday, bare, and blush, and this time it's *mutual*.
+* Turn round. To the street, to Leonor. "Then let's begin again. From the front. With whoever wants to." Out, into the air. [reputation+12, thrill+8] -> g4_street
+    "And your coat?" calls Dona Amelia. She's holding it.
+* Refuse to leave it at that. Go round to HER side of the counter. "Show me that drawer. All of it." [leverage+16, thrill+9] -> g4_office
+    "That's not *permitted*," says Dona Amelia. She's *moved over*.
+* "There's one lying there that you've never opened. Thirty-six years. What does it cost, YOU being afraid?" [reputation+13, leverage+10] -> g4_office
+    She's put her hand on it. She's lifted the flap in the counter without a word. "*Come round*," says Dona Amelia.
+
+:: g4_street
+!show leonor calm
+It's stopped raining. The Rua das Flores is shining like something that's just been licked. They've sat down where they were standing, on kerbs, on suitcases, on your sofa, it had only got as far as the corner. Somebody's cutting up cake. Everybody keeps looking over to you two, and looks away when you look.
+You're sitting on the tram rails next to Leonor. There's a hand's breadth between you. You're wearing her scarf round your hips, that's all it covers, the wind's going over your bare back, and you're red all over from being cold, from being forgiven, from being found out.
+!heart
+Your publisher's running up and down with two telephones. "It's FANTASTIC!" he's calling. "They're all ringing up! They don't want the *book* any more, they want an APOLOGY! From you! Personally! There's a man in Lisbon who'd pay ANY price! We could do four hundred a day!" He's holding a contract out to you, under your nose, it's already got a pen in it.
+On the other side of the street Gil's standing in his doorway. He's got the last tile in his hand, the empty one. He's not calling you. He's only left the door *open*.
+"You're cold," says Leonor. She says it like somebody who's stating a fact. She's got the twelfth letter in her coat pocket, or a blank page. She's turning it over and over.
+? The tram's ringing its bell. You're sitting on its rails, half naked, and four hundred people with cake on their forks want to know how it *ends*.
+* "Print it again. With HER name on it. I'll go from door to door myself and cross mine out." [thrill+17, reputation+18] -> z_page
+    "Four MILLION?" squeaks the publisher. "By hand?"
+* The door that's open. Go across the street. Bare feet on wet rails. "Have you still got room in that corner?" [thrill+16, exposure+12] -> z_blue
+    "It's not a corner," says Gil. "It's the middle. I'd hung it the wrong way round."
+* Stay sitting there. "You don't have to do it. Forgive me. But read what I write. And say what's wrong with it." [reputation+19, leverage+6] -> z_thursday
+    "Everything," says Leonor. After a while: "*Thursdays*."
+* Refuse to hear one more word about guilt. Sign the contract. It's paid, it's warm, and you've got the voice. [leverage+10, exposure+6] -> z_sorry
+    The pen's *running out*. It just about does it.
+
+:: g4_office
+!show amelia calm
+On the other side of the counter it's quite different. One sits higher. One sees everybody's hands. You're standing there, bare, in the warmth of the kettle, the brass cold against your stomach, and the whole street's looking in at you through the bars, as if you were the one who'd been locked up. You're blushing. It doesn't matter. From here one can see that they're doing it as well.
+The drawer's deep. It goes back thirty-six years.
+!heart
+"Those have never been delivered," says Dona Amelia. "Wrong number. Moved away. *Not known at this address.* Nine thousand. One's not allowed to throw them away, and one's not allowed to open them. I only did the first." She strokes the sack like a cat. It's standing in the corner, as tall as you are, there's a walking stick on it.
+In the drawer below there are the strips, brown ink, dark ink. A pile of blank paper. It's very good paper. Your fingers are itching. You could write under other people's letters whatever they don't dare to. You know them all now. You know exactly what each of them would find it hardest to *do*.
+And right at the back there's one more cream envelope. It's got your handwriting on it, or Leonor's. It's thick, it weighs two grams too much. The postmark's quite clear. Dona Amelia puts on her glasses. She takes them off again.
+"That's *tomorrow's*," she says.
+The kettle's whistling. It's half past eight. The first customer in the queue's clearing his throat.
+? He's holding a letter to his wife, and he's sweating. He'd like to have it weighed.
+* Sit down on the chair. Pull the kettle over. "Counter two is open. NEXT, please." [leverage+20, thrill+12] -> z_counter
+    Dona Amelia's hung her cardigan round your bare shoulders. "It scratches," she says. "One gets used to it."
+* The sack. The stick. "Nine thousand? Then I'd better get going." On foot. To every door. [reputation+16, thrill+15] -> z_dead
+    "Those are thirty-six years *old*," says Dona Amelia. "They won't mind another day."
+* Refuse to wait till tomorrow. Hold it over the steam. What have you written THERE? [thrill+17, leverage+13] -> z_wednesday
+    It comes open by itself. As if it'd been waiting.

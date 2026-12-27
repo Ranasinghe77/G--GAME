@@ -1,0 +1,57 @@
+:: hook
+There's a letter box in your bathroom door. It wasn't there yesterday. You're in the tub, up to your chin in foam, when the flap goes up.
+"Post," says a voice.
+An envelope sails across the tiles and lands on the bath mat. It's addressed to your left knee. It's sticking out.
+*Dear knee*, it says. *I've been banging you into the coffee table for nine years. I'd like you to have the evening off. Yours, the shin.*
+The flap goes up again. "There's something to pay on that," says the voice. "Somebody'd have to come and *sign* for it."
+? The towel's hanging on the door. There's an eye behind the flap. It's got a uniform cap on.
+* Get out, dripping, and sign. On his pad. With foam. [exposure+8, thrill+4]
+    "It's run," says the postman, scarlet. "I'll have to come *again* tomorrow."
+* "What does the other knee say?" [leverage+7]
+    There's some rustling. "The other one's got a lawyer," says the voice.
+* Refuse to accept it. Lower the knee. [reputation+6]
+    *Not known at this address*, writes somebody outside the door. He sounds *hurt*.
+
+:: echo_leonor {if end=page or end=thursday or end=counter or end=wednesday}
+~ leonor
+< I've got your last message in front of me. "See you soon". When?
+* > Four o'clock [reputation+7]
+    < Good
+    < That's the best thing you've written this month
+* > What are you wearing? [thrill+6]
+    < Ink
+    < That's not an invitation. That's a description
+* > May I put a comma there? [leverage+6]
+    < Only if something's coming,
+
+:: echo_gil {if end=blue or end=page or end=dead or end=sorry}
+~ gil
+< The captain's got a crack. Right across the forehead. He says that it suits him
+* > Can you glue him? [reputation+7]
+    < I could
+    < He's asked me not to. He'd like to know how it goes on
+* > What are you looking at? [thrill+7]
+    < Your side of the street. You've left the light on
+* > Paint me something [leverage+6]
+    < I'm typing with blue fingers. That IS something. Turn your telephone over
+
+:: echo_amelia {if end=counter or end=dead or end=wednesday or end=sorry}
+~ amelia
+< This telephone doesn't weigh anything. How am I supposed to know if it's important?
+* > Everything I send you is important [reputation+7]
+    < Then you owe me postage. Go out on the balcony and wave
+* > Are you still steaming them open? [leverage+7]
+    < Only the gas bill. I add "with love"
+* > I've got one here without an address [thrill+7]
+    < Smell it
+    < No? Then it's for you
+
+:: echo_benedita {if end=blue or end=sorry or end=dead or end=page}
+~ benedita
+< I'm on again on Saturday. I play a tree. In the second act I drop a leaf
+* > I'll be in row two [reputation+8]
+    < I know. I'll wait with the leaf until you're quiet
+* > Do they laugh? [thrill+6]
+    < They cry. It's an extremely good leaf
+* > How long is the pause? [leverage+6]
+    < The stage manager's got a sandwich with him
