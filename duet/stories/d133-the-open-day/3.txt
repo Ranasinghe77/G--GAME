@@ -1,0 +1,40 @@
+== 3 | The Ladder | fire-station-high-street
+
+:: the_turntable
+Out on the high street, in front of the station, the big engine is parked across the road. And on the back of it, the turntable ladder. Folded. Huge. Silver. And at the top of it, a little cage. A platform. Big enough for two.
+And the crowd fills the high street. Both ways. As far as you can see. On the pavements. In the shop doorways. Hanging out of upstairs windows.
+And Marisol is at the controls. At the bottom of the ladder. And she says: You get in the cage. I take you up. Thirty metres. Over the high street. Higher than the church. You'll see the sea. And then I bring you down, and you ride the engine through town in the parade.
+And then she says, very quietly: Or you stay up there as long as you like. I won't bring you down till you wave.
+? The turntable ladder on the big engine is ready to take you thirty metres up in a little cage over the packed high street, and your friend at the controls says she'll bring you down for the parade or leave you up there as long as you like.
+* Get in the cage, go up, and tell Marisol to leave you up there. [stayed_up] -> ladder_top
+* Get in the cage, go up, wave to the whole town, and come down for the parade. [came_down] -> the_parade
+* Get in the cage and pull Marisol in with you, and let the chief drive the ladder. [pulled_marisol] -> the_parade
+
+:: ladder_top
+The cage goes up. Slowly. Humming. The ladder unfolding under you. Up. Past the first floors of the shops. Past the upstairs windows, where people are leaning out, reaching, almost close enough to touch. Past the roofs. Past the chimneys. Up. Over the church tower. Thirty metres.
+And it stops.
+And you're in the sky. In red. In a yellow helmet. In a little cage. Over the whole town. And you can see the sea. And the hills. And the high street below, packed, thousands of faces, all looking up.
+And you lean on the rail of the cage. And don't wave.
+And down below, Marisol takes her hands off the controls. And folds her arms. And waits.
+? You're thirty metres up in the little cage at the top of the turntable ladder, over the church tower, with the sea in the distance and thousands of people in the high street looking up, and you haven't waved.
+* Stand on the rail of the cage, holding the ladder, so the whole town can see you against the sky. [stood_rail]
+    You climb up. Onto the rail of the cage. Holding the ladder. And stand there. Against the sky. In red. Thirty metres over the high street. And below, the whole town gasps. And then cheers. And keeps cheering.
+* Sit on the floor of the cage with your legs through the bars and look at the sea. [sat_sea]
+    You sit on the floor of the cage. With your legs through the bars. Hanging over the high street. In red boots. And look at the sea. Far off. Blue. Glittering. And forget, for a while, the thousands of people below.
+* Take off your helmet and wave it at the windows of the highest houses. [waved_helmet]
+    You take off your helmet. And wave it. Not at the crowd. At the windows of the highest houses. Where old people are sitting, who couldn't come down to the street. And they wave back. Every window on the hill. And you don't come down.
+-> ladder_end
+
+:: the_parade
+{if pulled_marisol}
+You pull Marisol into the cage with you. And she says: I can't, I'm at the controls. And the chief, behind her, puts his hand on her shoulder. And takes the controls. And says: Go on. And she gets in. And he takes you both up. And at the top, she cries, and shouts at the whole town, and you hold the rail together.
+{else}
+You go up. Thirty metres. Over the church. And wave. To the whole town. And the sea. And they wave back. And Marisol brings you down.
+{/if}
+And then the parade.
+The big engine. With the ladder folded down. And you on top. Sitting on the ladder. In red. In a yellow helmet. With the lights flashing. And the siren going. And the engine pulls out. Down the high street. Slowly. Through the crowd. Which parts. And cheers. And throws money into the buckets the firefighters carry beside the engine. Coins. Notes. Handfuls.
+And behind you, the old engine. Winifred driving. Ringing her brass bell.
+? You're riding on top of the big engine through the packed high street in the parade with its lights flashing and siren going, while firefighters beside it collect money in buckets and the old engine follows behind.
+* Stand up on top of the engine and wave the whole length of the high street. [stood_engine] -> the_station_return
+* Sit on the folded ladder and throw sweets to the crowd from a bucket. [threw_sweets] -> the_station_return
+* Ask the driver to stop at the town fountain in the square. [to_fountain] -> the_fountain

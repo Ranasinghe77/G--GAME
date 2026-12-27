@@ -1,0 +1,63 @@
+== 2 | The Yard | fire-station-yard
+
+:: the_yard
+The yard is behind the station. A big square of concrete with brick walls on three sides, a drill tower at one end, five storeys of bare brick with empty windows, and the crowd round the edge. Thousands. On the walls. On each other's shoulders. On the roofs of the sheds.
+And in the middle of the yard, two firefighters with a hose. A big hose. Fat. Canvas. With a brass nozzle. And a tank on wheels marked FOAM.
+And Barnaby, on the microphone: Every year, we show the town how foam puts out a fire. Every year, we need something to put out. This year, we've got her.
+And the crowd laughs. And cheers.
+And in the corner of the yard, under a canvas cover, something big and old and red, with brass headlamps, and an old woman sitting on the step of it in a firefighter's jacket from another century.
+And Marisol says: The foam's soft. Warm. Like a bubble bath. You'll be up to your neck in it.
+? You're in the middle of the fire station yard in your red swimsuit and helmet, two firefighters are pointing a foam hose at you, thousands of people are cheering round the walls, and in the corner an old woman sits on the step of an antique engine.
+* Stand in the middle of the yard with your arms out and let them foam you. [arms_foam] -> the_drill_tower
+* Stand in the middle and shout to the crowd to come and join you in the foam. [called_crowd] -> foam_party
+* Walk over to the old woman and the antique engine before the foam starts. [old_engine] -> the_old_engine
+* Turn your back to the hose and let them foam you from behind. [back_turned] -> the_drill_tower
+
+:: foam_party
+You shout to the crowd. Come on! Come and join me! And for a moment, nobody moves. And then the firefighters with the hose look at each other. And grin. And point the hose up. Into the air. Over the whole yard. And the foam comes down. Like snow. On everybody.
+And the crowd comes. Over the walls. Off the sheds. Into the yard. Hundreds of them. In their clothes. In their summer dresses and shorts. Shrieking. Into the foam. Up to their knees. Their waists. And the foam keeps coming.
+And you're in the middle of it. In red. In a yellow helmet. With foam to your shoulders. And hundreds of people round you. Throwing it. Diving in it. And the brass band, out on the high street, starts playing in the gateway.
+And Barnaby, on the microphone, says: Well. That's never happened.
+? You've called the crowd into the yard and the firefighters have turned the foam hose up into the air, and now hundreds of people are in the foam with you up to their shoulders while the brass band plays in the gateway.
+* Climb onto the foam tank and conduct the whole foam party from the top. [on_tank]
+    You climb onto the foam tank. In red. Dripping foam. And stand on top. Over the whole yard. And conduct. With your arms. The brass band. The hose. The crowd. And they follow you. And the foam goes up higher every time you raise your arms.
+* Dive into the deepest part of the foam and come up somewhere else. [dived_foam]
+    You dive. Into the deepest part of the foam. And disappear. In red. Completely. And the crowd shrieks. And looks for you. And you come up. Somewhere else. On the other side of the yard. With foam on your helmet like a cake. And they roar.
+* Pull the chief into the foam in his white helmet. [pulled_chief]
+    You wade over to the chief. And take his arm. And pull. And he says: No. And you pull again. And he says: Absolutely not. And then he takes off his white helmet. And hands it to Marisol. And walks into the foam. And the crowd goes wild.
+-> foam_end
+
+:: the_old_engine
+You walk over to the old woman. And the old engine. Which is beautiful. A hundred years old. Red. With brass headlamps and a brass bell and wooden ladders on top and big spoked wheels. Polished till it glows.
+And the old woman. Winifred. Seventy-eight. Small. White hair cut short. In a heavy black firefighter's jacket from another century. Sitting on the step of the engine.
+winifred: First woman at this station. Nineteen seventy-one. Drove this engine for six years. Nobody remembers.
+winifred: They're going to foam you. I'll tell you a secret. In seventy-one, I put out the first foam demonstration. On the chief. He was a volunteer. In a swimsuit. Your Barnaby. There's a photo in his office.
+winifred: Get up on the running board. I'll take you round the yard first. They should see you on her.
+And she starts the engine. And it coughs. And roars. Old and huge.
+? You've walked over to the antique fire engine, and the old woman, the station's first woman firefighter, has started it up and wants you on the running board for a lap of the yard before the foam.
+* Stand on the running board and hold the brass rail as she drives you round the yard. [running_board]
+    You stand on the running board. And hold the brass rail. And she drives. Slowly. Round the yard. On the old engine. With you on the side. In red. In a yellow helmet. And the crowd cheers the engine and the woman on it. And then she stops in the middle, and the hose crew foams you right there on the running board.
+* Ring the old brass bell all the way round the yard. [rang_bell]
+    You climb up beside her and ring the old brass bell. All the way round the yard. Clang, clang, clang. And the crowd claps in time. And she drives. Grinning. And at the end of the lap, she stops in the middle, and you climb down into the foam.
+* Ask Winifred to tell the crowd who she is before the foam. [told_crowd]
+    You take the microphone from the chief as you pass. And give it to Winifred. And she says, into it: Winifred Clay. First woman at this station. Nineteen seventy-one. And the crowd is silent. And then it stands up, all of it, on the walls and the sheds, and claps. And then the hose crew foams you both.
+-> the_drill_tower
+
+:: the_drill_tower
+{if arms_foam}
+They foam you. Standing in the middle of the yard with your arms out. And it comes. White. Warm. Soft. In a great rush. And covers you. Up to your knees. Your waist. Your shoulders. Until all that's showing of you is a yellow helmet sticking out of a white mountain. And the crowd laughs and cheers.
+{elif back_turned}
+They foam you from behind. And it hits your back. Warm. Soft. In a rush. And piles up round you. And you turn round in it. A red figure in a white mountain. And the crowd laughs and cheers.
+{/if}
+And then the hose crew washes it off. With a gentle spray. And you're red again. Shining. Wet. In the sun.
+And Barnaby points his microphone at the drill tower. Five storeys of bare brick. With empty windows on every floor. And a rope hanging from the top.
+barnaby: The drill tower. Where we train. Up the inside stair. And down the outside. On the rope. The crowd will see you at every window on the way up.
+And the crowd turns to the tower. Thousands. Looking up.
+? You've been foamed and rinsed off in the yard, and the chief is sending you up the five-storey drill tower, where the crowd will see you at every empty window on the way up and then on the rope coming down the outside.
+* Climb the stair and stop at every window to wave down at the crowd. [waved_windows]
+    You climb the stair. Inside the tower. And at every window, you stop. And lean out. And wave. In red. In a yellow helmet. Five windows. Five floors. And at every one, the crowd cheers louder. And at the top, you sit on the window ledge with your legs out over the yard. And they roar.
+* Climb to the top and come down the rope on the outside, slowly, with the crowd counting the floors. [came_down_rope]
+    You climb to the top. And clip on. And come down. On the rope. On the outside of the tower. Slowly. Past every window. And the crowd counts the floors. Five! Four! Three! Two! One! And you land in the yard. And they roar.
+* Climb to the top and stand on the roof of the tower, against the sky. [stood_roof]
+    You climb to the top. And out. Onto the roof of the tower. Flat. With a little rail. And stand there. Against the sky. In red. Over the yard. Over the station. Over the whole town. And the crowd goes quiet. And then cheers so loud the pigeons go up off every roof in the high street.
+-> the_turntable
