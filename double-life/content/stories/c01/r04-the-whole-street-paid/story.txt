@@ -1,0 +1,43 @@
+title: The Whole Street Paid
+tagline: Eighty-eight people bought tickets for your window. The country is outraged. You knew.
+themes: exhibitionism blackmail
+mood: dry, theatrical, blushing
+setting: Needle Lane in the old town of Tallinn, four metres wide, one week in June when it doesn't get dark
+premise: Every evening at ten you change by the open window, down to your slip, and water the geranium. The lane has been selling seats since April. Now it's come out, the caretaker is facing prison, a whole country pities you, and strangers have collected nineteen thousand euros for you. Nobody knows that you found a ticket on the third of May, and that you bought a stronger light bulb the next morning. Somebody has the receipt.
+opening: The review is rather good.
+meters: thrill 35, exposure 50, reputation 80, leverage 5
+
+[cast]
+uku | Uku Saarepuu | 58 | - | - | caretaker, sold the tickets, wears his cap like an apology | wants you not to be angry with him | has been paying your rent with the takings
+kaarel | Kaarel Vainola | 34 | - | - | lighting man at the puppet theatre, talks about you in watts | wants to see your face without a lamp for once | has been lighting you from the opposite roof since Easter
+linda | Linda Raudmets | 71 | - | - | head of the city archive, your new employer, never been seen to smile | wants somebody to inherit a certain window | stood in it herself in the summer of 1973
+evert | Evert Pihlak | 44 | - | - | theatre critic, a scarf in June, says "one" when he means himself | wants to have discovered somebody | reported the whole thing to the police himself, since the piece needed a third act
+unknown | The Box Office | 40 | - | - | writes on the backs of tickets, always polite about the price | wants a long run | sits in row one
+
+[routes]
+roof | The Lamp | Somebody's been lighting you all the time. You'd thought that it was June.
+lane | Row Two | Sit down on one of those chairs, with a hat on, and find out what it is that they've been looking at.
+bench | The Witness | Nineteen thousand euros, a minister, and a statement that only needs your signature.
+
+[clues]
+bulb | A hundred watts | A receipt from the electrical shop, dated the fourth of May. There'd been a sixty-watt bulb in there before.
+ticket | Ticket number nineteen | You found it in the lane on the third of May. You've still got it, inside the sugar tin.
+rent | Paid in full | Your rent's been paid on the first of each month since April. You thought that somebody had made a mistake.
+act | The third act | The review complains that nothing happens at the end. The next morning the police came.
+initials | L. R., 1973 | Scratched into the window frame, low down, where one only sees it if one's kneeling.
+seat | Seat twelve | Paid for every evening. Nobody's ever sat on it. It's always wet.
+
+[twists]
+f1_scene | The blackmailer is the critic. He reported the scandal himself, because the piece needed a third act | planted: a1_review, b1_statement
+l2_chairs | The takings have been paying your rent since April. The lane was keeping you there | planted: a1_review, l1_row
+b2_archive | Your strict new employer stood in the same window in 1973. The chairs are from then | planted: a2_kneel, b1_statement
+
+[endings]
+curtain | Curtain Call | triumph | The court would like to see it once more. So would you.
+house | Full House | power | Whoever looks has got a window, too.
+lamp | Sixty Watts | romance | Tell him to turn it down.
+evening | An Ordinary Evening | freedom | The window stays open. That's all.
+tour | Standing Room | escape | There are other lanes.
+season | Season Ticket | bittersweet | Two chairs, one window, fifty years.
+run | The Long Run | ruin | He's found a bigger house for you.
+*twelve | Seat Twelve | mystery | Somebody's paid every evening for not coming.

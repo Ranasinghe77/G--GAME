@@ -1,0 +1,65 @@
+:: hook
+Your phone's buzzing. It's a picture of a window.
+It's dark in it, there's a reflection of the street, and behind that, quite faintly, there's somebody sitting on a sofa with a phone in her hand. You look up. Your phone's lighting up your face.
+You look at the picture. You look at the window. She's got her feet up. She's got your *jumper* on.
+There's something written under it, in green:
+*Dear neighbour. You've left the light on. It's a warm white, 60 watts, not bad. A little further to the left, and one would see your face. Tickets from April. One hopes that you don't mind.*
+You sit quite still. Out there there are eleven windows. There's something moving behind one of them. It sounds as if someone were putting a chair straight.
+? You could draw the curtain. It'd take you two steps.
+* A little further to the left. [exposure+8]
+    Over there something falls off a window sill. It was a pair of glasses.
+* "How MUCH are the tickets?" [leverage+7]
+    It takes a while. *Twelve,* it says then. *You're sold out till Thursday.*
+* Turn the light off. Then stand at the window yourself and look. [reputation+7]
+    There are eleven windows, all dark. In each there's a shape, with its hand half raised. You wait. And then one of them, right at the top, waves.
+
+:: echo_uku {if end=curtain or end=evening or end=tour or end=twelve}
+~ uku
+< Good evening Miss. Uku here. I only wanted to ask if you've eaten
+* > An omelette. From the pan. [reputation+7]
+    < Good. Mrs Kask says you looked thin. She means that kindly
+* > Is anybody sitting down there? [exposure+7]
+    < Only four. They say they're only sitting. One's got her blue one on
+* > What's the geranium doing? [thrill+6]
+    < It's got lice. I haven't told anyone
+
+:: echo_linda {if end=season or end=curtain or end=tour or end=evening}
+~ linda
+< The left strap, {name}. Again.
+* > You're not even here! [thrill+8]
+    < I've got a telescope. It was a retirement present.
+* > Have you still got the red lampshade? [reputation+7]
+    < It's on. I'd be obliged if you didn't tell the archive.
+* > What are you wearing, L. R.? [leverage+7]
+    < A cardigan.
+    < Unbuttoned.
+
+:: echo_evert {if end=house or end=run or end=curtain}
+~ evert
+< Dear neighbour. One stood there for nine minutes yesterday. Without the scarf. There was a lady with a pushcart who stopped
+* > And how was it? [thrill+7]
+    < Unbearable. One's doing it again tonight
+* > Are you still writing letters? [leverage+8]
+    < Only the electricity board. They're such *grateful* readers
+* > What does one do for a third act, Evert? [reputation+6]
+    < One waters it, I'm told
+
+:: echo_kaarel {if end=lamp or end=evening or end=season or end=house}
+~ kaarel
+< I'm on the roof. It's nothing. I'm only trying something out. Is there a spot on your wall? About as big as a coin?
+* > Yes. It's trembling. [thrill+8]
+    < That's not the lamp. That's my hand
+* > Come down here, you idiot. [exposure+6]
+    < In a minute. I'm writing down what you look like when you type that
+* > What does the notebook say today? [reputation+7]
+    < "Laughs. No light. Can't improve it"
+
+:: echo_box {if end=run or end=twelve or end=house or end=season}
+~ unknown
+< One seat, row two, number twelve, please. For tonight. I won't be *coming*
+* > Then why are you buying it? [reputation+7]
+    < I thought that you might like it if it was full
+* > It's raining in, by the way. Only there. [leverage+7]
+    < I'm so very sorry. I'll bring a towel. I'll leave it on the chair
+* > Come in and sit down, for once. [thrill+7]
+    < That's very kind of you. I'm quite happy round the *corner*
