@@ -1,0 +1,30 @@
+== 3 | The Night | last-tram-night
+
+:: the_club_stop
+The nightclub stop is at the bottom of a street of clubs, all neon, all open, all spilling music onto the pavement, and the queue for the biggest one goes round the corner. Hundreds of people. In their best. Dancing in the queue. And the tram stops. And the doors open. And the music comes in.
+And the queue sees the tram. And sees you. In scarlet. In the window.
+And it cheers. The whole queue. Hundreds of people. And starts chanting. Get off. Get off. Come dancing.
+And the bouncers on the door, huge, in black, turn round to see what the queue is cheering at.
+And Valentina, beside you, says: You could. You know you could.
+? The tram has stopped at the bottom of a street of neon clubs all open and spilling music onto the pavement, the queue for the biggest goes round the corner with hundreds of people in their best dancing in it, the doors open and the music comes in, the whole queue sees you in scarlet in the window, cheers and chants for you to get off and come dancing while the huge bouncers in black turn round to look, and your friend says you know you could.
+* Stay on the tram and wave to the queue as it pulls away. [stayed_on] -> the_harbour_bridge
+* Get off and dance with the queue. [got_off] -> club_end
+* Stand in the open tram doorway and dance for the queue until the doors close. [doorway_dance] -> the_harbour_bridge
+
+:: the_harbour_bridge
+{if doorway_dance}
+You stand in the open tram doorway and dance for the whole queue in scarlet until the doors start to close, and the queue screams, and you step back just in time and the tram pulls away with the queue still chanting.
+{/if}
+The harbour bridge. High. Long. The tram climbs onto it and crosses, slowly, high over the harbour. And below, the harbour. Black. With lights. Ships. Cranes. And the bay going round to the far beach. And the moon over the sea.
+And the tram is full now. Every seat. Every handle. The whole night city. And everyone is looking out of the windows at the harbour. And at you.
+And Wendell, in his cab, slows the tram. Right down. In the middle of the bridge. And stops. Which he's not supposed to do.
+wendell: Best view in the city, he says. Twenty-two years. I stop here every Saturday for one minute. Nobody ever notices.
+And everybody notices.
+? The tram has climbed onto the long high harbour bridge and crosses slowly above the black harbour of ships, cranes and lights with the bay curving to the far beach under the moon, the tram is full now with the whole night city at every seat and handle looking out and at you, and the driver slows right down and stops in the middle of the bridge, which he shouldn't, saying he stops here one minute every Saturday for the best view in the city and nobody ever notices, and this time everybody does.
+* Stand on a seat at the window and look out at the harbour in front of everyone. [on_seat]
+    You stand on a seat. At the window. And look out. At the harbour. In scarlet. In front of everyone. And the whole tram goes quiet. And looks with you. And the moon on the water. For one minute.
+* Lead the whole tram in a round of applause for Wendell. [applauded_wendell]
+    You lead the whole tram. In a round of applause. For Wendell. In scarlet. Standing. Clapping. And everybody joins in. And Wendell, in his cab, doesn't turn round. But rings his bell. Three times.
+* Open the top window and lean out into the night air over the harbour. [leaned_out]
+    You open the top window. And lean out. Into the night air. Over the harbour. In scarlet. High up. In the wind. And the ships below. Sound their horns. One. Two. Three.
+-> the_beach_bend
