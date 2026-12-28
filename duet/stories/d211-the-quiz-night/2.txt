@@ -1,0 +1,26 @@
+== 2 | The Results | quiz-night-results
+
+:: the_round_one_result
+Gordon reads out the scores for round one. Sixteen teams. From the top. The Usual Suspects, eighteen. And down. And down. And at the bottom: the Last Resort. Two.
+And the whole pub turns to look at you.
+gordon: Forfeit number one, he says. For the lifeboat.
+And he unfolds a card.
+gordon: Go out of the front door, walk to the fish and chip shop at the end of the harbour, stand in the queue, and buy chips for the quizmaster. In what you're wearing.
+And the pub cheers. And the collecting tin goes round.
+And then he looks at you, and adds: Or. If you think your team can do better, you can play the next round double or nothing. Win it, and no forfeit. Lose it, and there's two.
+? The quizmaster has read out the round one scores with the ten-year champions on eighteen at the top and your team on two at the bottom, the whole pub turns to look at you, and he reads forfeit number one for the lifeboat, to walk out to the fish and chip shop at the end of the harbour in what you're wearing and buy him chips, while the collecting tin goes round, or to play the next round double or nothing.
+* Do the forfeit and go out to the fish and chip shop. [did_forfeit] -> the_chip_queue
+* Play double or nothing in the next round. [double] -> the_music_round
+* Do the forfeit, and tell Gordon you'll play double or nothing next round too. [both] -> the_chip_queue
+
+:: the_music_round
+Double or nothing. The music round. Ten songs, ten seconds each, name the band.
+And your team gets one. Because Priyesh knows a song about trains.
+And the scores come in. And the Last Resort is last again. One point.
+And the pub roars. Because they knew. Everybody knew.
+gordon: Two forfeits, he says. Double. You can do them both now. Or there's a table by the door for teams who've had enough.
+And there it is. By the door. The losers' table. Small. Round. With a candle in a bottle and a sign that says: Retired Hurt.
+? You've played the music round double or nothing, ten songs with ten seconds each, and your team got only the train song and came last again with one point, the pub roars because everyone knew, and the quizmaster says you owe two forfeits now or there's the small round losers' table by the door with a candle in a bottle and a sign saying Retired Hurt for teams who've had enough.
+* Do both forfeits. [both_forfeits] -> the_chip_queue
+* Sit down at the losers' table by the door. [retired] -> table_end
+* Take the double forfeit on a dare card from the champions' table instead. [champions_card] -> the_harbour_forfeit

@@ -1,0 +1,43 @@
+== 4 | The Ocean Swim | lifeguard-ocean-swim
+
+:: the_ocean_swim
+{if collapsed}
+You get up off the sand where you collapsed, with Siobhan pulling you by the arm, and walk to the start of the ocean swim with sand all down your back.
+{elif gave_flag}
+The rookie lifeguard you gave your flag to is standing next to you at the start of the ocean swim, and says, quietly: I'll beat you, and grins.
+{/if}
+Everyone does the ocean swim. All twenty-one. Out through the surf, round a big yellow buoy four hundred metres out, and back.
+And you line up. At the water's edge. In red. With twenty others. And the crowd. Five thousand. Watching.
+And Dougal on the loudspeaker: Three ways out, folks. Straight through the surf, the hard way. Round by the rocks, where it's calmer but further. Or behind the jet ski, which breaks the waves for you, but it's cheating, a bit.
+And the whistle.
+? All twenty-one competitors including you in red line up at the water's edge for the ocean swim out through the surf round a big yellow buoy four hundred metres out and back in front of five thousand people, the chief lifeguard announces three ways out, straight through the hard surf, round by the calmer but further rocks, or behind the wave-breaking jet ski which is a bit like cheating, and the whistle goes.
+* Swim straight out through the surf. [through_surf] -> the_surf
+* Swim round by the rocks. [by_rocks] -> the_rocks
+* Swim behind the jet ski. [behind_ski] -> the_jet_ski
+
+:: the_surf
+The surf is big. Grey-green walls of water, one after another, breaking white. And you go straight into them. In red. Diving under each one. Coming up. Breathing. Diving again. And the crowd on the beach can see your red swimsuit going under, coming up, going under.
+And past the surf, the swell. Big. Slow. Lifting you. And the buoy. Far. Yellow. And the others. Round you. Swimming.
+And you swim. And swim. And round the buoy. And back. And the waves pick you up from behind and throw you at the beach. And you let them.
+? You've swum in red straight into the big grey-green breaking surf, diving under wave after wave while the crowd watches your red swimsuit go under and come up, and past the surf through the big slow swell round the far yellow buoy with the others, and back with the waves picking you up from behind and throwing you at the beach.
+* Bodysurf the last wave all the way up the sand. [bodysurfed]
+    You bodysurf the last wave. All the way up the sand. In red. Arms out in front. Flying. And the wave drops you on the beach. In front of the crowd. And they scream.
+* Swim the last stretch alongside a struggling competitor. [helped_swimmer]
+    You swim the last stretch. Alongside a struggling competitor. One of the surfers. Who's tired. And you stay with him. In red. All the way in. And Dougal sees. And says nothing on the loudspeaker. But writes something down.
+* Sprint the last stretch flat out to the shore. [sprinted_in]
+    You sprint the last stretch. Flat out. To the shore. In red. And come out of the sea running. And the crowd counts you in. Ninth. Out of twenty-one. And cheers like it's first.
+-> the_rescue_drill
+
+:: the_rocks
+The rocks are at the end of the bay, black and slippery with weed, and the water behind them is calm and clear and green, and the crowd up on the cliff path above can see straight down into it.
+And you swim round. In red. Close to the rocks. Through the calm water. And the cliff path is full. People leaning over the railing. Looking straight down at you. And cheering.
+And it's longer. Much longer. And you're behind. And you swim harder.
+And then round the buoy. And back. Last but two.
+? You've swum in red round by the black weedy rocks at the end of the bay through calm clear green water where people on the cliff path lean over the railing to look straight down at you and cheer, and it's much longer so you've fallen behind and swum harder round the buoy and back to come in last but two.
+* Climb out onto the rocks for a moment and wave up at the cliff path. [waved_cliff]
+    You climb out onto the rocks. For a moment. In red. And wave up at the cliff path. And they wave back. Hundreds. And then you slide back in. And swim on. Last now. And you don't care.
+* Swim close under the cliff so the path can see every stroke. [under_cliff]
+    You swim close. Under the cliff. So the path can see every stroke. In red. In the clear green water. And the path follows you along. Like a crowd following a parade. Cheering every stroke.
+* Swim hard and pass two others before the finish. [passed_two]
+    You swim hard. And pass two others. Before the finish. In red. And come out of the sea. Last but four. And the crowd cheers like you won.
+-> the_rescue_drill

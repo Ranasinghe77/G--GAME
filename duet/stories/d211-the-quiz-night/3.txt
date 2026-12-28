@@ -1,0 +1,49 @@
+== 3 | The Forfeits | quiz-night-forfeits
+
+:: the_chip_queue
+{if both_forfeits}
+You stand up and tell Gordon you'll do both forfeits, and the whole pub stands up with you to see you go out of the door.
+{elif both}
+You tell Gordon you'll do the forfeit and play double or nothing next round too, and he grins, and writes it down, and the pub groans with joy.
+{/if}
+The harbour front at ten o'clock on a Saturday night is full. People coming out of the pubs. People sitting on the harbour wall. Couples. Groups. Fishermen. And the fish and chip shop at the end of the harbour has a queue out of the door and along the wall.
+And you walk out of the Anchor. In yellow. Down the harbour front. In front of everyone. With half the pub following you out to watch, holding their drinks.
+And you join the queue.
+And the queue turns round. Every person in it. And the people on the harbour wall turn round. And a fisherman mending a lobster pot stops mending.
+And the woman frying in the shop window looks up from the fryer.
+? You've walked out of the pub in your yellow swimsuit down the crowded Saturday-night harbour front past people on the harbour wall and coming out of pubs with half the quiz pub following you holding their drinks, and you've joined the fish and chip shop queue that runs out of the door and along the wall while every person in it turns round, a fisherman stops mending a lobster pot, and the woman frying in the window looks up.
+* Wait your turn in the queue in silence, then order chips for Gordon. [waited_queue]
+    You wait your turn. In the queue. In silence. In yellow. For six minutes. And nobody says anything. And everybody looks. And when you get to the counter, the woman says: Salt and vinegar? As if this happens every night. And then gives you the chips for free.
+* Ask the whole queue to let you go first because it's for the lifeboat. [jumped_queue]
+    You ask the whole queue. To let you go first. Because it's for the lifeboat. In yellow. And they look at each other. And then step aside. All of them. And applaud you to the counter. And put money in the tin.
+* Buy chips for the whole queue with the lifeboat tin money and give them out. [bought_queue]
+    You buy chips. For the whole queue. And give them out. In yellow. Up and down the line. Along the harbour wall. And the queue cheers. And puts twice as much back into the tin.
+-> the_lifeboat_slip
+
+:: the_lifeboat_slip
+On the way back from the chip shop, with the chips hot under your arm, you pass the lifeboat station. Its big doors are open, and the lifeboat is inside on its slipway, orange and blue, and the crew are sitting outside on a bench in their yellow jackets, on call, with mugs of tea.
+And they have seen the whole thing. The walk. The queue. The chips. And they stand up.
+And the coxswain, a broad woman with grey hair, holds out her hand for the collecting tin, and shakes it, and listens to it, and grins.
+And the crew want a photograph. For the station wall. With the lifeboat.
+? On the way back with the chips you pass the lifeboat station with its big doors open on the orange and blue lifeboat on its slipway, and the crew on call sitting outside in yellow jackets with mugs of tea, who have watched the whole walk, the queue and the chips, stand up, the grey-haired coxswain shakes the collecting tin and grins, and the crew ask for a photograph with you and the lifeboat for the station wall.
+* Climb up and stand on the bow of the lifeboat for the photograph. [lifeboat_bow]
+    You climb up. The ladder at the side. And stand on the bow of the lifeboat. In yellow. Under the station lights. And the crew stand round the boat below you. And the coxswain takes the photo. And says it's going on the wall next to the old pictures. The ones from a hundred years ago.
+* Sit on the crew's bench between them with a mug of tea for the photograph. [crew_bench]
+    You sit on the crew's bench. Between them. With a mug of tea. In yellow. And they put a yellow helmet on your head. And the coxswain takes the photo. And says: Honorary crew. And they all clap.
+* Give the crew the chips and take the photograph yourself. [gave_chips]
+    You give the crew the chips. Gordon's chips. And take the photograph yourself. Of them. Eating Gordon's chips. In their yellow jackets. And they laugh. And put a fiver each in the tin.
+-> the_harbour_forfeit
+
+:: the_harbour_forfeit
+{if champions_card}
+You walk across the pub to the champions' table by the fire and ask Rosalind for a forfeit card of her own, and she writes one without hesitating, folds it, and hands it to you, and her whole team leans in to read it over your shoulder.
+{/if}
+The second forfeit is on a card that has been folded twice. You unfold it on the harbour front with the chips under your arm and half the pub round you.
+Stand on the end of the harbour wall, under the lamp, and sing one verse of anything, loudly, to the boats.
+And the harbour wall is long, and narrow, and goes out into the dark, with a lamp at the very end, and the boats moored along it, with people on them.
+And beyond the lamp, the sea. Black. With the moon on it.
+And the lifeboat station, lit up, across the harbour, where they can see you.
+? You've unfolded the twice-folded second forfeit card on the harbour front with the chips under your arm and half the pub round you, and it says to stand under the lamp at the very end of the long narrow harbour wall that goes out into the dark between moored boats with people on them and sing one verse of anything loudly to the boats, with the black moonlit sea beyond and the lit lifeboat station across the harbour able to see you.
+* Walk out to the lamp, sing, and come back to the pub for the next round. [sang_lamp] -> the_pub_return
+* Walk out to the lamp, sing, and then dive off the end of the wall into the sea. [dove_wall] -> swim_end
+* Sing the whole way out along the harbour wall, then come back for the next round. [sang_walking] -> the_pub_return
