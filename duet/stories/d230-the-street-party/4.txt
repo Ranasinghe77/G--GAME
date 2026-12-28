@@ -1,0 +1,52 @@
+== 4 | The Top of the Street | street-party-top
+
+:: the_old_garden
+{if roof_dance}
+You dance on the garage roof with the band in sky blue for two songs, with the whole street below dancing in the road, and then you climb down the ladder to a round of applause from both sides of the street.
+{elif one_song}
+You play the tambourine for one song on the garage roof, badly, loudly and happily, and then climb down and walk on up the odd side.
+{/if}
+Number twenty-three. Near the top of the odd side. The oldest house on the street. With the biggest front garden. Overgrown. Roses everywhere. And a deckchair. And in the deckchair, the oldest man on the street. Eighty-two. In a panama and a cardigan. Cuthbert. With his feet in a paddling pool. A plastic one. Blue. Full of water.
+And he looks at you. In sky blue. At his gate.
+cuthbert: Sixty years, he says. I've lived on this street. Sixty street parties. And I remember every one. And I'll remember this one.
+cuthbert: Come and put your feet in. Tell me about yourself. Nobody does any more.
+And there's another deckchair. And the paddling pool. And the roses. And the sound of the party, further up, getting louder.
+? At number twenty-three near the top of the odd side, the street's oldest house with its biggest overgrown rose-filled garden, the eighty-two-year-old oldest neighbour in a panama and cardigan sits in a deckchair with his feet in a blue plastic paddling pool, looks at you in sky blue at his gate, says that in sixty years and sixty street parties he remembers every one and will remember this one, and invites you to put your feet in and tell him about yourself because nobody does any more, beside a second deckchair as the party grows louder further up.
+* Sit in the other deckchair with your feet in the pool and stay with Cuthbert. [stayed_cuthbert] -> garden_end
+* Put your feet in for a minute, then take Cuthbert up to the long table with you. [brought_cuthbert] -> the_cake_table
+* Promise to come back, and go on up to the long table. [promised_back] -> the_cake_table
+
+:: the_cake_table
+{if brought_cuthbert}
+Cuthbert takes your arm, in his panama and cardigan, and walks up the middle of the road with you in your sky-blue swimsuit, slowly, and the whole street stands up from the tables to see him come, because he hasn't come up to the tables in years.
+{elif lolly_crates}
+You eat the blue lolly sitting on the fruit crates outside the corner shop, in sky blue, and the woman from the shop sits down next to you on a crate and eats one too, and the whole street watches the two of you eat ice lollies on the pavement.
+{/if}
+The cake table is at the top of the street, near the sound system. Three tables pushed together. Covered in a white cloth. And covered in cakes. Every cake the street has made. Sponges. Tarts. Brownies. A trifle the size of a bucket. And behind it, judging, with a clipboard, Morwenna.
+And beyond the cake table, the long table. All the way down the middle of the street. End to end. Every neighbour. Sitting. Eating. Two hundred people.
+And Morwenna looks up from her clipboard. At you. In sky blue. At her cake table.
+morwenna: I have a list, she says. Of everyone on the street. And what they brought. And I've been watching you all day. Every house. Both sides. You've talked to more people on this street today than I have in five years.
+morwenna: Sit down. Have some trifle. And then we'll see.
+? At the top of the street near the sound system three tables under a white cloth hold every cake the street has made, sponges, tarts, brownies and a bucket-sized trifle, judged by the organiser with her clipboard, beyond which the long table runs the whole length of the road with two hundred neighbours eating, and she looks up at you in sky blue, says she has a list of everyone on the street and has watched you all day talk to more people at every house on both sides than she has in five years, and tells you to sit down and have trifle before she decides.
+* Have a bowl of trifle standing at the cake table. [had_trifle]
+    You have a bowl of trifle. Standing. At the cake table. In sky blue. And the whole long table watches you eat it. Two hundred neighbours. And Morwenna writes something on her clipboard. And underlines it.
+* Walk the whole length of the long table, saying hello to every seat. [walked_table]
+    You walk the whole length of the long table. In sky blue. Barefoot. Down the middle of the road. Saying hello to every seat. Two hundred. And every seat says hello back. By name. And by the bottom of the street, your face hurts from smiling.
+* Sit down in the middle of the long table between two neighbours you've never met. [sat_middle]
+    You sit down. In the middle of the long table. Between two neighbours you've never met. In sky blue. A man from number forty and a woman from number fifty-one. And they pass you the bread. And the salad. And ask your name. And by the end of lunch, they've invited you for dinner.
+-> the_street_photo
+
+:: the_street_photo
+At five o'clock, the street photograph. Every year. Everyone. On the steps of the church hall at the very top of the street, in rows, the tall ones at the back, the old ones in chairs at the front, with a man from number thirty-three on a stepladder in the road with a camera on a tripod. And every year it goes up in the corner shop window. Next to all the other years. Sixty of them.
+And Morwenna is arranging people. With her whistle. And her clipboard. Rows. Heights. Front. Back.
+And she gets to you. In sky blue. And stops. And looks at her rows. And at you. And at the corner shop woman, who will have to put it in her window.
+And the whole street, on the steps, in its rows, waits to see where she puts you.
+And the man on the stepladder says: Whenever you're ready.
+? At five o'clock the whole street gathers in rows on the church hall steps at the very top for the yearly street photograph, tall at the back and old in chairs at the front, a man from number thirty-three on a stepladder in the road with a camera on a tripod, the picture destined for the corner shop window beside sixty years of others, and the organiser arranging everyone by whistle and clipboard reaches you in sky blue, stops, looks from her rows to you to the shop woman who'll display it, while the whole street waits to see where she puts you.
+* Stand right in the middle of the front row. [front_row_photo]
+    You stand. Right in the middle of the front row. In sky blue. Barefoot. Between Cuthbert's chair and the corner shop. And the man on the stepladder takes the picture. And the street cheers. And the corner shop woman says: That's going in the middle of the window.
+* Go to the very back row and stand on a chair so you're still seen. [back_chair_photo]
+    You go to the very back row. And stand on a chair. So you're still seen. In sky blue. Over everybody's heads. And the whole street turns round to look up at you. And the man on the stepladder takes the picture of the back of two hundred heads. And has to take it again.
+* Lie across the front of the steps in front of everyone like a mermaid on a rock. [mermaid_photo]
+    You lie across the front of the steps. In front of everyone. In sky blue. Like a mermaid on a rock. Propped on one elbow. And the street behind you laughs so hard the first three photographs are blurred. And the fourth is perfect.
+-> the_top_of_the_street

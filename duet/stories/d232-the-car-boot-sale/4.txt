@@ -1,0 +1,19 @@
+== 4 | Noon | car-boot-noon
+
+:: the_closing_bell
+{if bid_canoe}
+You bid for the canoe from the front of the tent in peach, and win it for two pounds, and carry it back to the stall on your head, through the whole field, to cheers.
+{elif splash_pond}
+You splash your face from the jetty and walk back through the hedge into the field, cooler, dripping, to the stall.
+{elif sold_one}
+You sell the stuffed fox from the trailer in peach with the gavel in your hand for eleven pounds, to a roar, and then hand the gavel back to Agnetha and run for the stall.
+{/if}
+At ten to twelve, you're back at pitch forty. And the stall is nearly empty. Juniper sold almost everything while you were gone. The records. The teapots. The books. The rocking chair, to Big Lem, for twenty, in the end.
+And there's one thing left. One. On the pasting table. The last lampshade. Pink. With a fringe. Hideous.
+And the field is emptying. Cars packing up. Boots closing. And the people walking past, going home, stop at pitch forty. Because they've heard. All morning. Pitch forty. The swimsuit. Not for sale.
+And a crowd gathers. Round the last lampshade.
+And Agnetha, on her tractor, drives slowly down the middle row. With her bell. A big brass hand bell. Ready to ring noon.
+? At ten to twelve you're back at pitch forty to find your friend has sold almost everything while you were away, records, teapots, books and the rocking chair to Big Lem for twenty in the end, leaving only the hideous pink fringed last lampshade on the pasting table, and as the field empties with boots closing, the people going home who have heard all morning about pitch forty and the swimsuit not for sale stop and gather round the last lampshade, while the farmer drives slowly down the middle row on her tractor with a big brass hand bell ready to ring noon.
+* Auction the last lampshade to the crowd before the bell. [sold_last] -> soldout_end
+* Hold up the lampshade and sell it to Agnetha on her tractor. [sold_agnetha] -> soldout_end
+* Give the lampshade away free to whoever laughs loudest. [gave_away] -> soldout_end
