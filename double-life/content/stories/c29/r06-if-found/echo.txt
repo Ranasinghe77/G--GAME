@@ -1,0 +1,59 @@
+:: hook
+~ finder
+< Good afternoon. We've found your phone. I'VE found it. It was in an octopus pot. We've read page 1 of the drafts and we had to sit down
+~ finder
+< You get one photo a day, {name}. In the café. Everyone'll be there. Take off the sunglasses first
+* > What did you READ?? Please, not the drafts! [exposure+7]
+    < All of them begin with "Dear You"
+    < Who's that? Table 6 is crying
+* > Who's "we"? [leverage+7]
+    < I. I meant I
+    < There's only one of us
+* > KEEP IT! BUT PUT A COFFEE ON FOR ME! [thrill+7]
+    < With one sugar?
+    < We'd have thought so
+
+:: echo_thanks {if end=thanks or end=forty}
+~ mongi
+< TABLE FOUR HERE. YOUR CHAIR'S EMPTY. IS SOMETHING WRONG. WE'VE VOTED THAT WE'RE WORRIED
+* > I'm on my way! I've got wet hair. Thank you for asking. [reputation+7]
+    < SHE SAID IT AGAIN. JUST LIKE THAT. IN WRITING
+* > What was the result? [leverage+7]
+    < 60 TO 1. TABLE SIX SAID "SHE'LL BE HAVING A SWIM". HE'S INSUFFERABLE NOW
+* > I'LL BE THERE IN TWO MINUTES! WITHOUT THE JUMPER! [thrill+7]
+    < THE HANGER'S OUT
+
+:: echo_table {if end=table or end=bronze}
+~ zohra
+< There's a man in white asking for a coffee. He says that he can't get the word out. What's he supposed to do?
+* > Let him do the washing-up. The hatch stays open. [leverage+7]
+    < Two hundred cups. He's holding them up to the light
+* > Did he ask what time it is? [exposure+7]
+    < He hasn't got a watch any more. He looks at the sun, like people
+* > PUT IT TO THE VOTE! [thrill+7]
+    < 31 to 30
+    < It's always me in the end
+
+:: echo_him {if end=him}
+~ hedi
+< i've read this morning's one. "dear you." there's a full stop at the end. i looked at it for a long time
+* > Did you like it? What did you think? [exposure+7]
+    < i nearly fell out of the boat
+    < the second paragraph
+* > You've got my jumper on, haven't you? [leverage+7]
+    < it's MY jumper
+    < come and get it
+* > OH, hell! I'M COMING! [thrill+7]
+    < nine metres
+    < i've got my arms out
+
+:: echo_tide {if end=tide}
+~ zohra
+< It's been in again. It's put 61 shells on the tables. One in front of each chair. And on yours there's a starfish, it's still walking
+* > It's shy. It only wanted to say hello. [reputation+7]
+    < It could wipe its feet
+* > What time was that? [leverage+7]
+    < 3:12. It drinks its coffee with salt. I'm not saying anything
+* > TELL IT THAT I'VE WRITTEN SOMETHING NEW! [thrill+7]
+    < It knows
+    < The buoys have been ringing since five
