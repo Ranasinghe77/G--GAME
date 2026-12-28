@@ -1,0 +1,66 @@
+:: hook
+~ witness
+< Good morning, {name}. You sell a contract. "Whoever wants to leave leaves as they came." I've read it aloud 11,000 times
+~ witness
+< Today you're getting divorced. Clause one: he made the dress. Give it back. In public. Otherwise I'll say what you REALLY said at your wedding
+* > Nobody heard that. [leverage+7]
+    < The bells were ringing
+    < I was standing between two of them
+* > All sixty buttons? [exposure+7]
+    < He'll have to do it himself. It says so
+    < He's asked whether it can take a bit longer
+* > EVERYBODY GIVE EVERYTHING BACK! [thrill+7]
+    < There's a dachshund here
+    < He's started already
+
+:: echo_valentin {if end=again or end=half}
+~ valentin
+< I've got the notebook here and a new page, {name}. I've got a question, but it isn't urgent. What are you looking at just now
+* > The rain. Come over. [reputation+7]
+    < I've got a needle in my mouth. I'll be there in one seam
+    < It's a short one
+* > Myself. I've got nothing on. [exposure+7]
+    < I see
+    < I've just sewn my sleeve to the table
+* > ASK ME SOMETHING! ANYTHING! [thrill+7]
+    < Pear or plum
+    < Take your time
+
+:: echo_adelheid {if end=registrar or end=minute}
+~ adelheid
+< It's Friday, I've brought the oilcan. There's a couple on bench two who've been thinking since a quarter to nine. They're holding hands. I've bought them rolls
+* > Let them think. [reputation+7]
+    < I'm letting them
+    < It's the nicest noise I know
+* > I'm still in the bath. Start without me. [exposure+7]
+    < One can't start waiting without somebody
+    < Well, yes, one can
+* > RING THE BELLS! [thrill+7]
+    < Certainly not
+    < Oh, go on then. ONE
+
+:: echo_fanny {if end=eleven}
+~ fanny
+< GOING, GOING! I've got a gravy boat here in the shape of a swan. It's come back. Nobody wants to keep it, everybody wants to HOLD it for a bit
+* > I'll take it. For now. [reputation+7]
+    < For now! SOLD!
+    < That's the only thing I sell any more
+* > Do I present it like last time? [exposure+7]
+    < I've put the table up already
+    < I've swept away the radishes
+* > THREE HUNDRED SWANS! FOR EVERYONE! [thrill+7]
+    < I've only got the one
+    < I'll pass it ROUND
+
+:: echo_egon {if end=dummy}
+~ egon
+< There's a gentleman standing in front of the window again. He never pulls. It's bad for the figures. Do you know him
+* > No. [leverage+7]
+    < There, you see. That's a different word
+    < We'll have to work on that
+* > Leave the lamp on tonight. [exposure+7]
+    < It's on every night
+    < You're Forever
+* > I DON'T KNOW! [thrill+7]
+    < The loudspeaker's said yes
+    < He heard it, too. He's still standing there
