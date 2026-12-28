@@ -1,0 +1,57 @@
+:: hook
+~ fang
+< Good morning. I clean ears. I'm also judge number two. I'm holding a red envelope with 800,000 yuan in it and a card with an exclamation mark. I believe it's yours, {name}
+~ fang
+< There are 64 shops standing under your window with flags. Would you like me to say it loudly or QUIETLY?
+* > Quietly!! What do you want? [exposure+7]
+    < Your sleeves
+    < Both of them
+* > Why's it say "3 x 800" twice on yours? [leverage+7]
+    < Does it? That's a
+    < That's a stain
+* > LOUDLY! I'M COMING DOWN! [thrill+7]
+    < Oh dear. I haven't really GOT a loud
+
+:: echo_street {if end=street or end=kettle}
+~ peng
+< Your lid's been on its side since this morning. So who has got something to say to you?
+* > I don't know. I didn't dare look under it. [exposure+7]
+    < It's from the barber. "You've left your jacket here again." He's ironed it
+* > Is it Miss Qiao? [leverage+7]
+    < No, she's in the kitchen washing cups. She's only dropped two. She laughed at the second one
+* > LID UP! FOR EVERYBODY! [thrill+7]
+    < That's 128 shops. Eight kilos a kettle. Do some knee bends first
+
+:: echo_bank {if end=bank or end=tower}
+~ fang
+< I've got something to tell you and I'd like to try doing it LOUDLY. I SLEPT LAST NIGHT
+* > That's wonderful!! How long? [reputation+7]
+    < Nine hours! I live over the drum shop now. If it's loud all the time, one stops listening
+* > Did you hear anything before that? [leverage+7]
+    < Somebody in a lobby, tapping on a table. Three floors down somebody was tapping back. I didn't write it down
+* > TELL IT TO THE WHOLE PARK! [thrill+7]
+    < I'M STANDING ON THE DUCK
+    < THEY'RE APPLAUDING
+
+:: echo_yu {if end=yu}
+~ tang
+< It's raining. I've counted the buckets. There's one missing, the B flat. And your slippers are gone, and so are you
+* > I'm sitting in it. On the roof. It's lovely up here. [exposure+7]
+    < In the bucket?
+    < I'm bringing an umbrella. I'm not bringing anything else
+* > What do I get if I fix the leak? [leverage+7]
+    < Nothing. You own that roof. I'm only the tenant, I've got rights
+* > PUNG! [thrill+7]
+    < That's not a pung, that's thunder
+    < All right. It counts
+
+:: echo_tenth {if end=tenth}
+~ peng
+< There's fog coming. It'll be here at about eleven. I've put the kettle on for five
+* > Shall I bring anything? [reputation+7]
+    < Nothing. Especially not up your sleeve. She says that you're to EAT something first
+* > Who's the fifth one? [leverage+7]
+    < He's coming in one shoe. She wants to have a look at him
+* > TELL GRANDMA I KNOW ABOUT THE SLIPPER! [thrill+7]
+    < She says: "What slipper?"
+    < She's laughing so much that the lamp's swinging
