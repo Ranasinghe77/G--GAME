@@ -1,0 +1,62 @@
+:: hook
+*Seen on the Terrace, 7.10 a.m.: one snow angel. Still in use.*
+There's a tongue on your ear. It's a poodle.
+You're lying in the snow. You must have dropped off after the last run. There's a group of eleven tourists standing round you in a circle, they've all got the same hat. The guide's got a flag.
+"And that," says the guide, "is an *original*."
+? Eleven cameras. You've got a snowflake on your nose. One of them's asking what you're made of.
+* Get up. Turn round once. "One hundred per cent. *There's no label.*" [exposure+7]
+    They look. They look very thoroughly.
+* "BRRR! WHO WANTS TO *HAVE A GO*? THERE'S ROOM FOR ELEVEN!" [thrill+7]
+    There are twelve angels by breakfast. One of them's got a *flag*.
+* "Who told you that?" Look at the guide. [leverage+7]
+    He's got violet on his cuffs. It gurgles. "One has to live," he says.
+
+:: echo_ludivine {if end=ditto or end=ludivine or end=original or end=column}
+~ ludivine
+< What are you wearing
+* > Nothing. And you're not allowed to ask that [exposure+7]
+    < Then I'll go and put something on. So that it's different
+    < Drat. It's cold
+* > Why? [leverage+7]
+    < I've got a new pair of socks. I like them
+    < I only wanted to tell somebody who won't buy them
+* > Tell me something that you've thought of yourself [reputation+7]
+    < Soup with a pear in it
+    < It was awful. It was MINE
+
+:: echo_zephirin {if end=zephirin or end=blue or end=ditto}
+~ zephirin
+< Good morning
+* > You're standing next to me [leverage+7]
+    < Yes. I'm practising
+* > I'm coming round the second lamp-post. In my skin [exposure+7]
+    < I can hear it. Tap, tap
+    < Now. There. TAP-tap. Kettle's on
+* > Good morning, Zéphirin [reputation+7]
+    < That WAS quicker
+
+:: echo_guimauve {if end=column or end=original or end=blue}
+~ guimauve
+< Seen, darling: seven down. "It's red and it can't be printed." 5 letters
+* > BLUSH [exposure+7]
+    < It fits!
+    < I'd had "BRICK"
+* > Are you wearing the coat again? [leverage+7]
+    < Only indoors
+    < All right. And on the balcony
+* > Come over. There's soup [reputation+7]
+    < One has got a deadline
+    < What sort of soup
+
+:: echo_berthe {if end=ditto or end=ludivine or end=zephirin}
+~ berthe
+< I'm downstairs with the ironing, Madame. But there isn't any
+* > I haven't got anything that one could iron [exposure+7]
+    < As usual
+    < I've ironed the tea towel
+* > Then sit down, Berthe [reputation+7]
+    < On WHAT, Madame
+    < Oh. On a CHAIR
+* > Whose keys have you got today? [leverage+7]
+    < Mine. It's only the one
+    < It jingles so little. I've put a bell on it
