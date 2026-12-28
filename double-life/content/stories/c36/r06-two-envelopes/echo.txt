@@ -1,0 +1,61 @@
+:: hook
+~ upper
+< Good morning, {name}. I'm in possession of your FACE. It's laughing. I'd like two thousand for it and to know what was so funny
+~ lower
+< i've got what's under it. two thousand. there's a scar on the knee
+* > There are TWO of you? [leverage+7]
+    < Who's that other person, please?
+    < i was going to ask that
+* > Which half do you like better? [exposure+7]
+    < One doesn't ask a gentleman that
+    < mine
+* > I'D DO IT AGAIN! [thrill+7]
+    < Full moon's on Saturday
+    < 9.40 goes from platform one
+
+:: echo_rope {if end=rope or end=river}
+~ farai
+< I've put my ear to her. There's one that's ringing differently today, {name}. It sounds like someone coming home
+* > Which one? [reputation+7]
+    < Third arch, on the left. It's yours. I've never told you that it's got your name
+* > I'm standing on it. With nothing on. [exposure+7]
+    < I can hear that
+    < I'm up in four seconds
+* > CATCH ME! [thrill+7]
+    < Are you clipped in?
+    < Are you
+    < OH
+
+:: echo_post {if end=wedding or end=toll}
+~ winifred
+< It's Mrs Lascelles. We're in Cape Town. It's got a sprung floor. I've got a blister and I've never been so proud of anything
+* > Does he tread on you? [reputation+7]
+    < Only in the turn. I've started to look forward to it
+* > It's full moon here. [exposure+7]
+    < We know. We're on the balcony
+    < It's a very SHORT balcony. They can see us from the tram
+* > TRRRRRRT! [thrill+7]
+    < I heard that
+    < The whole ballroom's standing to attention
+
+:: echo_figure {if end=figure}
+~ winifred
+< It'll be nine minutes late today. I've dropped my whistle. It's an old trick, but it works. Look to the left at the sawmill
+* > What's there? [leverage+7]
+    < A lady from the newspaper. She's asking about a BOX
+* > I've only got a veil on. [exposure+7]
+    < That's all right. She's only writing down what you SAY
+* > FASTER! [thrill+7]
+    < Mr Lascelles is shovelling
+    < He's taken off his tailcoat
+
+:: echo_bow {if end=bow}
+~ upper
+< It's rather damp tonight, and very clear. We've got a gap between a ship's cook and an otter. It's got your width
+* > Do otters laugh? [reputation+7]
+    < Constantly
+* > I haven't got anything with me. [exposure+7]
+    < That's the only way that it HOLDS
+* > MOVE UP! [thrill+7]
+    < We're moving
+    < It tickles when you do that
