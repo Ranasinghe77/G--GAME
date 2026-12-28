@@ -1,0 +1,54 @@
+== 3 | The Glass and the Wire | skywalk-glass
+
+:: the_skywalk
+{if second_swing}
+You swing a second time with your arms out, in copper, and the viewing deck screams louder than the first time, and you climb out shaking and laughing and walk straight to the skywalk.
+{/if}
+The skywalk. A horseshoe of glass. Floor. Walls. Everything. Sticking out from the rim. Over the canyon. Twenty metres out. With nothing under it but a kilometre of air. And on it, hundreds of people. In white overshoes. Shuffling. Holding the glass walls. Looking down. Squealing. Not looking down.
+And you walk out onto it. In copper. In your white overshoes.
+And the skywalk sees you.
+And it's different here. Because on the glass, you can't hide anything. People can see you from everywhere. From above. From the sides. From the rim. And from below, if anyone were down there. Through the glass.
+And halfway out, the glass is clearest. No scratches. Just air. And people are lying down on it. Taking photographs. Of themselves. Over the drop.
+And the tip is ahead. And the crowd at the tip, waiting for the sunset.
+And the sun is getting low.
+? The skywalk is a glass horseshoe of floor and walls jutting twenty metres from the rim over a kilometre of air, crowded with hundreds in white overshoes shuffling, clutching the glass walls, squealing and looking or not looking down, and when you walk out in copper and overshoes the skywalk sees you from everywhere at once with nothing to hide behind, halfway out the clearest unscratched glass where people lie down for photographs over the drop, and ahead the crowd at the tip waiting for the sunset as the sun gets low.
+* Lie down on the clearest glass halfway out and look down. [lay_glass] -> glass_end
+* Walk on to the tip for the sunset. [on_to_tip] -> the_skywalk_tip
+* Lie down on the glass for one photograph, then walk on to the tip. [one_photo] -> the_skywalk_tip
+
+:: the_zipline_tower
+{if swing_zipline}
+You climb out of the swing seat with your legs shaking and walk down to the zipline tower, and the swing operator calls after you that you're the first person to go from the swing to the wire in one afternoon.
+{/if}
+The zipline tower is a steel platform on the cliff below the rim, with a wire going out from it, down, across the canyon, a kilometre long, to a landing on the far side, near the river at the bottom. And a man with a harness and a clipboard. Thirty-six. Calm. Dmitri. Who has sent a hundred thousand people down the wire.
+And he looks at you. In copper. On his platform. And at his harnesses. And at you.
+dmitri: A hundred thousand riders, he says. Every one in a harness over their clothes. You'll be the first in a harness over a swimsuit.
+And he straps you in. Checks it. Twice. And clips you to the wire.
+And you look out. Down the wire. Across the canyon. To the river. Tiny. Green. At the bottom.
+And up. To the rim. Where hundreds of people are at the railings. Looking down. At the platform. At you.
+And to the side. Along the cliff. The skywalk. Glass. Sticking out. With its crowd at the tip. Waiting for the sunset.
+And Dmitri says: Down to the river? Or I can unclip you and you can take the service stairs up to the skywalk. Your choice. Either way, they're watching.
+? The zipline tower is a steel platform on the cliff below the rim whose wire runs a kilometre down across the canyon to a landing near the river, run by a calm thirty-six-year-old with harnesses and a clipboard who has sent a hundred thousand riders down it, every one in a harness over clothes, and says you'll be the first over a swimsuit as he straps you in, checks twice and clips you to the wire, and you look down the wire to the tiny green river, up at hundreds watching from the rim railings, and along the cliff to the skywalk's crowd waiting for sunset, as he offers the river or unclipping you for the service stairs up to the skywalk.
+* Ride the zipline all the way down to the river. [rode_wire] -> wire_end
+* Unclip and take the service stairs up to the skywalk tip. [service_stairs] -> the_skywalk_tip
+* Stand on the edge of the platform clipped in and wave to the rim first, then go to the skywalk. [waved_platform] -> the_skywalk_tip
+
+:: the_skywalk_tip
+{if service_stairs}
+You climb the narrow steel service stairs from the zipline platform up the cliff and come out through a little gate right at the tip of the skywalk, in copper, and the crowd at the tip turns round astonished, because nobody comes from that side.
+{elif one_photo}
+You lie down on the clearest glass halfway out for one photograph, in copper, with the canyon under your back, and the people round you stop taking their own photographs to watch, and then you get up and walk on to the tip.
+{elif waved_platform}
+You stand on the edge of the zipline platform in copper, clipped in, and wave up to the rim, and hundreds wave back, and then Dmitri unclips you and you climb the service stairs to the tip.
+{/if}
+The tip of the skywalk is the furthest point. A curve of glass. Twenty metres out from the rim. With the canyon on three sides. And under your feet. And in front of you, the sun. Going down. Over the far rim. Red. Huge.
+And the tip is full. Two hundred people. Pressed against the glass walls. With cameras. Waiting for the sunset. And they make room. For you. At the very front. At the very tip. In copper.
+And beside you, at the tip, a woman in a ranger's uniform. Forty-seven. Calm. Sunburnt. With a microphone. Hollis. Who gives the sunset talk every evening.
+And she looks at you. And at the crowd. And at the sun. And at her microphone.
+hollis: Twenty years, she says. Every sunset. I tell them the names of the rocks. And they look at the sun. And they forget me.
+hollis: Tonight, I think, they'll look at you.
+And the sun touches the far rim.
+? The tip of the skywalk is a curve of glass twenty metres out from the rim with the canyon on three sides and underfoot and the huge red sun setting over the far rim ahead, two hundred people pressed against the glass walls with cameras make room for you at the very front in copper, and beside you the calm sunburnt forty-seven-year-old ranger with a microphone who gives the sunset talk every evening says that in twenty years they look at the sun and forget her, but tonight she thinks they'll look at you, as the sun touches the far rim.
+* Stand at the very tip, hands on the glass, and watch the sun go down. [watched_sun] -> tip_end
+* Take Hollis's microphone and give the sunset talk. [took_mic] -> talk_end
+* Turn your back to the sunset and face the two hundred people at the tip. [faced_crowd] -> tip_end
