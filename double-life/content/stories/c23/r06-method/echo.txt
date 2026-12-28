@@ -1,0 +1,63 @@
+:: hook
+*Scene 1. Interior, morning. SHE wakes up. It's a real bed.*
+You wake up. You're lying in a jeepney, bare, across two benches, under a tiger skin made of plush.
+It's standing on a stage. There are lights. A sign says *TOTAL SILENCE*.
+"She's *awake*," whispers somebody. There are eleven very wide men sitting on boxes with their hands on their knees. They're holding up numbers. It's a *9.5*. It's a 10.
+? "The yawn," says one of them reverently. "Did you see the *yawn*?"
+* Get up, bare, and yawn once more. With the whole body. [exposure+7]
+    They've got to put up an eleven.
+* "*THAT WAS NOTHING! WATCH HOW I FALL OUT OF* BED*!*" [thrill+7]
+    *Rumms.* "*Knees first!*" they all cry. They're *weeping*.
+* "Who took away the half point?" Bare, along the row. "You, Tiny?" [leverage+7]
+    "You breathed in first," says Tiny. He can't look at you.
+
+:: echo_inday {if end=credits or end=finalcut or end=extra or end=zero}
+~ inday
+< INTERIOR. BED. THE DOUBLE can't sleep
+* > What's she thinking of? [leverage+7]
+    < Fish
+    < And you. In that order
+* > EXTERIOR. BALCONY. The other one's standing there with nothing on, looking at the moon [exposure+7]
+    < CLOSE-UP
+    < That was a joke. I'm coming over. I'll bring the socks
+* > You were good today [reputation+7]
+    < I didn't do anything
+    < I know. THANK you
+
+:: echo_baste {if end=baste or end=loop or end=credits}
+~ baste
+< I've checked the hammock
+* > And? [leverage+7]
+    < Holds
+    < I'd better check it again. With you in it
+* > I'm lying in it already. As I am [exposure+7]
+    < Then I'll check the TREE
+* > Did you sleep? [reputation+7]
+    < Seven hours
+    < I looked at the clock and thought it was broken
+
+:: echo_pacing {if end=extra or end=finalcut or end=baste}
+~ pacing
+< Good evening ma'am. This is Pacing. I've found a button
+* > What colour? [reputation+7]
+    < Gold
+    < It's from the second film. Page 40. She'd been crying. I'll tell you on Sunday
+* > I haven't got anything where I could sew it on [exposure+7]
+    < No ma'am. I'd noticed
+    < I've made you a string
+* > What else did you see? [leverage+7]
+    < Put the kettle on, ma'am
+    < This will take until Tuesday
+
+:: echo_rex {if end=loop or end=zero or end=finalcut}
+~ rex
+< Family! There are 214 bars on my window. I've counted them from both sides
+* > Count them again [leverage+7]
+    < 214
+    < It's a very RELIABLE window
+* > I'm sitting on the bridge with my legs dangling, as I am. On the inside [exposure+7]
+    < One woman. Two legs
+    < Nothing falling. How dull. I must say, I find it quite restful
+* > How's the food? [reputation+7]
+    < Rice. They've got a cooker here
+    < It's from me. It says so on the bottom
