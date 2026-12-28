@@ -1,0 +1,62 @@
+:: hook
+*NEW IN: YOUR BED.*
+There's something lying across the foot of it. It's a black box with a satin bow. It wasn't there last night.
+You sit up, bare. There's a label on the bow. *CARE INSTRUCTIONS,* it says. *Open in company.* The curtains are drawing themselves back. It's a very large window, and there's a tram stop.
+? Fourteen people are waiting for the number nine. One of them lifts a hand.
+* Open it. Bare, at the window, slowly, tissue by tissue. [exposure+7]
+    The number nine comes. Nobody gets *on*.
+* Put it on your head! [thrill+7]
+    "It SUITS you!" shouts the driver.
+* "Contents?" Turn the label over first. [leverage+7]
+    *You're the first one who's asked,* it says on the back, in tiny knots. *Have a biscuit.*
+
+:: echo_yanti {if end=nothing or end=board or end=season}
+~ yanti
+< How are you standing?
+* > On one leg [reputation+7]
+    < I KNEW it
+    < Put the other one down
+* > Bare. In front of the mirror. Why? [exposure+7]
+    < I need the left shoulder
+    < It's dropped. You've been *carrying* something
+* > Is that a threat? [leverage+7]
+    < It's a fitting
+    < Bring biscuits
+
+:: echo_bayu {if end=spot or end=nothing or end=hem}
+~ bayu
+< Are you by the window? There's a very good light just now
+* > I'm standing in it. I've got nothing else on [exposure+7]
+    < Three steps to the left
+    < Oh. Now I've dropped the *lamp*
+* > Did you ask it first? [thrill+7]
+    < The sun?
+    < It said yes
+* > What do you see? [reputation+7]
+    < Somebody who hasn't had breakfast
+    < I'll come down
+
+:: echo_melati {if end=grams or end=hem or end=board}
+~ melati
+< Mmm mm mmm
+* > You're humming in writing [reputation+7]
+    < My hands are full
+    < I'm typing with my *elbow*
+* > My arm's out. I'm holding still. Is it on me? [exposure+7]
+    < Is it warm
+    < Then that's a yes
+* > And if I sneeze? [thrill+7]
+    < Then I'll see you in October
+
+:: echo_ratna {if end=season or end=grams or end=board or end=spot}
+~ ratna
+< I've weighed your message. It's a bit light
+* > What's it missing? [reputation+7]
+    < A verb
+    < And a *greeting*
+* > Then weigh ME [exposure+7]
+    < You left a footprint on the plate last time
+    < I've had it framed
+* > Page one of two? [leverage+7]
+    < You're learning
+    < Page two says: come to supper
