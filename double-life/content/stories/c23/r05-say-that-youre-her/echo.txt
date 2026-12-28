@@ -1,0 +1,62 @@
+:: hook
+*Clack.* That was right above your nose.
+Interior. Bedroom. Morning. There's a lamp on the wardrobe, there's a man with a microphone on a pole under your bed. There are eleven people standing round, they've got headsets on. They're all whispering. You're lying on the sheet with nothing on, and there's a cross of yellow tape on your *stomach*.
+? "*She wakes up*," somebody's reading from a sheet of paper. "*She remembers something. She turns red.*" They're looking at you. They've got such hopeful faces.
+* Stretch. Bare, right into the light. "Is this all right for you?" [exposure+7]
+    They'd looked at one another. Nobody'd ever *asked* them. "A bit to the left," said the pole.
+* "ACTION!" PILLOWS! FEATHERS! "WHERE'S the HORSE?" [thrill+7]
+    He'd been in the wardrobe. He'd learnt his lines.
+* Refuse. Pull up the blanket. "I'm from the neck up today." [leverage+7]
+    There'd been two feet sticking out at the bottom. They'd given *those* a close-up.
+
+:: echo_second {if end=print or end=credits or end=walkon or end=loop}
+~ second
+< INTERIOR. BEDROOM. She's reading this. (She thinks that nobody can see her smile.)
+* > I'm bare. You'll have to cut that [exposure+7]
+    < (She says that every time.)
+    < We'll leave it *in*
+* > What happens next? [thrill+7]
+    < I haven't written that
+    < (I never have. Don't tell anybody.)
+* > Good morning, Mirela [reputation+7]
+    < Good morning
+    < (Pause. It's a nice one.)
+
+:: echo_luka {if end=clapper or end=body or end=rhubarb}
+~ luka
+< Good morning. That's number one
+* > I've still got chalk on me [exposure+7]
+    < Where
+    < I'm asking for *continuity*
+* > What's number two? [thrill+7]
+    < I've never got that far
+    < You always answer
+* > Is this all right for you? [reputation+7]
+    < Sharp
+    < Perfectly sharp
+
+:: echo_desanka {if end=loop or end=print or end=credits or end=rhubarb}
+~ desanka
+< Four hundred rolls. You took *one*. I count as well
+* > It was so warm. I ate it in bed [exposure+7]
+    < Crumbs, I suppose. On everything
+    < Shake yourself out of the window. The pigeons are waiting
+* > I owe you for that [reputation+7]
+    < You do. I've put it on the sheet
+    < Under "*eaten with pleasure*"
+* > Bet you can't hit my window [thrill+7]
+    < Is it shut
+    < It was *shut*
+
+:: echo_vivica {if end=body or end=clapper or end=walkon}
+~ vivica
+< Darling. I've found my legs. They'd been down there the whole time
+* > What are they like? [reputation+7]
+    < Rather good. A bit offended
+    < I'm taking them to lunch
+* > I've lost my head [thrill+7]
+    < I'll lend you mine. It's in the fridge
+    < Next to the *cold cream*
+* > I'm only a body this morning. On top of the duvet [exposure+7]
+    < Then don't get up for anybody
+    < Until he's asked what your *name* is

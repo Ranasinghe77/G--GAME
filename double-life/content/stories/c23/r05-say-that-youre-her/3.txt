@@ -1,0 +1,164 @@
+== 4 | Take Eight | 10.05 a.m., the city gate | desanka calm, ambrose calm, luka worried
+
+:: g1_gate
+!show desanka calm, luka worried
+!sound crowd
+Scene eighty-eight, take eight. *Clack.*
+Exterior. The city gate. It's the end of the street, there's a drawbridge, there's a stone saint. There's the last cross of yellow tape. It says 19 on it.
+They've all come. That isn't in the script. They've come down from the windows, they've come over from the harbour, there are six hundred beggars and nuns, and there are the real ones from the town with their shopping. They're standing right up to the edge of the tape. They've put down their baskets.
+{if way=main}
+{readnoughts or readsheets ? "That's the one who said our names," somebody's telling somebody. | There's a queen with two shadows and a cat. They're making room for you.}
+{/if}
+{if way=walls}
+{toldsecret or sixminutes ? "We're looking!" calls somebody with parrots on. He's come up all the steps. | There's a white horse in the second row. He's got something brown on his *lip*.}
+{/if}
+{if way=back}
+{describedher or askedleftovers ? They've still got their headsets round their necks. They're looking at your mouth. | The wardrobe mistress has got a crown on. She's refusing to give it back.}
+{/if}
+You're standing on number 19. You're bare, you're dusty, you've got nothing left of the powder and nothing left of the queen. Everybody's watching you, it's so quiet that one can hear the red lights.
+!clue light
+!heart
+~ second
+< CLOSE-UP. The Queen's reached the gate. In the script she says: "I was your queen. Forgive me." (That was always a bit thin.)
+~ second
+< NEW PAGES. All day long the Producer's said, "I'm the body." Now she'll turn round, to all of them. And they'll ask her who wrote it. The forty messages. The noughts
+~ second
+< And you'll say that you're her, {name}. Bare. No glasses, no hat. (Or don't. It's the last page. I'll never print a word of it. They'll think for ever that you were only the *double*.)
+"So who is she, then?" says Desanka Bilić, not to you. She's talking to the crane. She's tired. "The Hat. She was supposed to be here today. Has anybody seen her?"
+Six hundred heads are turning to and fro. They're looking for a white trouser suit.
+That's what's so devilish about it. You'd get away with it. It's the first time today that the blackmailer's held the door open for you. They like you. There's somebody who's saved you a bit of roll. You're standing on a cross of yellow tape, naked, in front of everybody that you owe something to, and you've only got to go on being nobody.
+It's the last dare. For once the blackmailer isn't threatening you, she's giving you a way *out*. It's a risk either way: get caught, or win and never be found. You're ashamed, from your bare shoulders to your trembling knees.
+? It's burning you from the soles of your feet to your scalp. Your bare knees are knocking. "Has anybody?" asks Desanka.
+* Turn round. Bare, hands at your sides, look at them. "Yes. I'm her. I'm the Hat. It was me who wrote that." [reputation+20, exposure+20, saidher] -> g2_monitor
+    There's a laugh. It's only a short one, it's nice, they think that's a joke.
+    "I'm her," you say again. "'*Tell the body she isn't needed.*' I'd had two glasses. I was cold. I'd just got a new pair of curtains." It's getting quieter from the front to the back. You're standing there bare and there's not a thing about you that they haven't seen already, not a hair, and now they're looking at you, and you can feel how it's all changing. You were allowed to be naked, as long as you were somebody else.
+    It's your own skin, now. It's on fire.
+    Third Beggar's taken his bit of roll back out of your hand. He's done it quite gently.
+    You're trembling so much that you can hardly stay on your cross. You're not going. There's Desanka Bilić, she's come up to you, she's so close that you can smell the flour. She's looking for something in your face, it's taking her a long time.
+    "You've been out here since five," she said. She'd got tears in her eyes, she was furious. "And you let us be nice to you."
+* "WHO'S the HAT? I'M the HAT! HERE! ME! OPEN FIRE! WHAT'S in those BASKETS? DON'T YOU DARE be NICE now!" Bare! [thrill+20, leverage+18] -> g2_monitor
+    There's one second. It's got a pigeon in it.
+    "*HER?*" "The HAT?" "IN the ALTOGETHER?" "GET HERRRRRRR!"
+    *FLATSCH PLATSCH SPLOTSCH KLATSCH PLOPP FLUPP!* It's going dark! It's six hundred tomatoes at once, it's cabbage, it's eggs, it's a shoe! "THAT'S for MARCH!" *PATSCH!* "THAT'S for the FEET!" *SPLOTSCH!* "THAT'S for the SMILEY!" You're standing there, bare, arms wide open, you're roaring, "YES! THAT'S RIGHT! MORE! THE NOUGHTS! WHO'S got the NOUGHTS?" There's a whole pumpkin!
+    They've run out. They're panting. They're standing there with their hands hanging down.
+    There's a heap. It's red, it's as high as a person. It's steaming slightly in the sun. There are two eyes in there.
+    "Is that everybody?" asked the heap. It'd spat out a pip. There was a very small old woman, she'd come from right at the back, she'd got one tomato left. She'd reached up and put it on your head, quite carefully. "*Plague, second from the left*," she'd said. "Three films."
+* Turn round, bare. "I'm her." And then, before they can get their breath: past them, up the crane, to the deckchair. [leverage+20, reputation+18, calledmirela] -> g2_monitor
+    It's as if somebody'd let go of a rope.
+    They don't know which way to look. There's a naked woman at the gate who's just turned into the Hat, that's enough for one morning. "You're who?" But you're pointing. You've got your bare arm stretched out over all their heads, it's shaking, you're scarlet right up to the fingertips. And they're turning, one after the other, and are looking up the steps.
+    There's a deckchair. There's an old man, he's got a blanket. There's somebody standing next to him.
+    "She doesn't say that," says Ambrose Thorne over the tannoy, a bit confused. "She only tells me when I ought to."
+    "I know," you say. You haven't got a microphone. You don't need one. "You've got a mole on your left shoulder. You drew a line under twelve hundred euros. You lent me a comb."
+    There's a sea breeze. There are nineteen little red lights.
+    The assistant'd stood there with her hands in her pockets. And then she'd reached up and had turned the cap round. "Cut," said Mirela Vukas.
+    !clue cap
+* Refuse. Don't say it. Look at Desanka and shake your head, along with all the others. "I've never seen her, either." [leverage+13, thrill+13] -> z_body
+    ~ second
+    < (She doesn't say it.)
+    ~ second
+    < Oh, {name}. I'd so hoped. Slippers are behind the tower
+
+== 5 | Behind the Monitor | 10.20 a.m., nobody's called lunch | ambrose soft, second calm, luka worried
+
+:: g2_monitor
+!show second calm, ambrose soft
+!sound steps
+No slate. Nobody's holding one.
+You've gone up the steps. They've let you through. It's a different sort of lane from the one this morning, it's got a silence in it that one could cut oneself on. You're going up it bare, there's tomato behind your ears, and at the top there's a small black tent with a monitor in, and a deckchair.
+She's taken off the cap. She's got short hair and tired eyes and a back like a plumb line. "Hello, body," says Mirela Vukas.
+!clue mole
+!heart
+"There she is," says Ambrose Thorne. He's smiling at the tent pole. "She's had a long day. What does she look like, Mirela?"
+"She's standing on the left, two metres off," says Mirela. She isn't taking her eyes off you. She's saying it quite low, the way one reads to somebody. "She's got red on her, and dust. She's got her arms round herself, now she's noticed, now she's letting them drop. She's shaking. There's light from behind, she's got a sort of an edge. She's looking at you, Ambrose. She's just understood it."
+His eyes are pale blue. They're like a window that somebody's breathed on.
+!clue cap
+"It was at Easter," he says. "It was like when the reel runs out. I didn't dare tell anybody. There's a clause. '*Unfit for work*.' You wrote it yourself, I think." He's feeling for the blanket. "And there was somebody sitting next to me who couldn't laugh, because of her ribs. I said to her: 'What do you see?' She's been telling me since. It's the best film that I've ever made. I haven't done a stroke."
+"I was reading him his post," says Mirela. "In the evening, at eleven. 'Tell the body she isn't needed. Her back isn't royal.' I read it out to him. He asked me what 'the body' looks like, when she's reading that." Her voice has gone a bit rough. "I went and stood in front of the mirror. I wanted to give him a proper answer."
+There's one last sheet lying on the monitor. It's a contract, it's got a line at the bottom. *Second Unit*, it says, *hands over: 40 screenshots, 400 hours, all copies.* There's nothing next to "*in return for*". She's left that open.
+You could take it. It's lying there. It's the whole of the blackmail, tied up with a ribbon, you'd only have to put something in the gap, a sum, you're so good at sums. You're standing there bare in front of an old man who can't see you and a woman who's seen everything, and you couldn't say which is worse.
+So the blackmailer's a woman with tape on her shoes. She doesn't want your money. She'd dared you to be her for a *day*, that's all, and you'd played along and never noticed what you were winning.
+Everybody's staring up the steps. You're ashamed, your bare shoulders are trembling, and you'd beg her pardon if you knew where one starts. You'd kneel, if that didn't look like take *eight*.
+? You're burning. "What's she doing?" asks Ambrose Thorne. "She's thinking," says Mirela. "It's got as far as her knees."
+* Kneel. Bare, in front of her, and hold out your hand to him. "Tell him." [reputation+20, exposure+20, knelttohim] -> g3_rushes
+    Mirela's silent for quite a while.
+    "She's on her knees," she says. "She's got gravel in them, there's a bit of blood. She's red from her hair down to her stomach, it isn't even, it's got edges like a map. She's crying with her mouth open. It isn't pretty, Ambrose. She isn't doing anything about it."
+    His hand's come. It's dry, it's feeling its way. It's got your forehead, your wet cheeks, the corner of your mouth. He's reading you like a letter.
+    "Oh," says Ambrose Thorne. "But that's a face."
+    "It said 'body' in your messages," you say to Mirela. You can hardly be understood. "I knew that you'd got a name. I'd seen it on the slate. I'd thought, if I don't say it, then it won't."
+    "Won't what?" asks Mirela.
+    "Then I won't know who was sitting there in that corridor." You'd put your bare forehead on her shoe. It was a trainer, it was held together with gaffer tape. "You'd said, '*Break a leg*,'" you'd whispered. She'd said nothing for a long time. "And I've broken two ribs," said Mirela. There was something in her voice that'd nearly been a laugh.
+* "ONE LAST TAKE! SWAP! YOU'RE the HAT! I'M the, WHERE'S the MEGAPHONE? SHOUT at ME! AS I DID! COME ON!" [thrill+20, leverage+18] -> g3_rushes
+    She's got it in her hand. She's turning it round. "I don't shout," says Mirela.
+    "LEARN! DEEP BREATH! '*WHO TOLD the BODY to*,'"
+    "'Who told the body to stand about,'" says Mirela. It's squeaked.
+    "LOUDER! I CAN'T HEAR YOU! *THE BODY'S YAWNING!*"
+    "'WHO TOLD THE BODY TO STAND ABOUT?'" It's gone right across the harbour! There are boats turning round! "'*DO I PAY YOU for BREATHING? CHIN UP! STOMACH IN! IS THAT A KNEE OR A POTATO?*'" "YES!" you're bellowing! You're standing to attention, bare, crimson, saluting! "'*A CAMEL'S GOT MORE POSTURE! I'VE SEEN BETTER BACKS on a SOFAAAAAA!*'"
+    "THAT'S IT!" "'*YOU'RE FIRED! YOU'RE HIRED! YOU'RE FIRED AGAIN!*'" Six hundred extras are yelling along! There's Ambrose Thorne, he's got both feet in the air!
+    She'd let it drop. She was breathing hard. She'd got two red spots on her cheeks, and she'd laughed, once, out loud, and had clapped a hand over her mouth.
+    "It's horrible," said Mirela. "It's so easy." She'd looked at the thing as if it'd bitten her.
+* Take the contract. Don't put a sum in. Bare, cross out "*hands over*", and write three words. "Directed by *Mirela Vukas*." [leverage+20, reputation+20] -> z_credits
+    There was no hat on that signature. It was the first time that one could read it.
+* Refuse to sign. Look at the monitor. It's not bad. It's only, that bit at the gate. Your chin. [leverage+7, thrill+9] -> z_loop
+    "Of course," said Mirela, very slowly. "Take nine." She'd put her cap back on. *Clack.*
+
+== 6 | The Rushes | 9.30 p.m., a wall by the harbour | second soft, luka soft, desanka calm
+
+:: g3_rushes
+!show second soft, desanka calm
+!sound click
+Exterior. Night. It's an open-air cinema. It's a whitewashed wall and six hundred folding chairs.
+In the evening they always show what they've shot that day. It's called the rushes. You've never been. You'd have them send it to you, on your telephone, you'd look at it on fast.
+Tonight you're sitting in the third row. You've got nothing on. They've not given you anything, nobody's thought of it, or everybody has. There's an empty chair to your right and one to your left. It's a warm night. You can hear them behind you, their whispering's like surf.
+*Rrrrrrrrrrr.* There's a beam of light with moths in it.
+You're waiting for the cathedral.
+It's a corridor.
+It's grey, it's grainy, it's from above. It's got eleven chairs. There's somebody sitting on the ninth, she's twenty, she's in her best dress. She's holding a sheet of paper, she's moving her lips. She's so frightened that one can see it from the ceiling.
+!clue light
+!heart
+You've stopped breathing.
+"That's her," somebody whispers.
+There's a woman on the next chair. She's got a very straight back. She's giving her a comb. There's a door that opens, there's a man with a biscuit. It's two minutes. The young one's coming out again. She's sitting down on that chair, and folds up the sheet, quite small, and smaller, until it can't be folded any more.
+And then it says, white on black, *SAY THAT YOU'RE HER*. *Produced by nobody. Cast in order of being shouted at.*
+There isn't any queen. There isn't one cathedral in it that isn't plywood. There's the Hat, who's walking about for forty days and is making herself loud. There's a sponge, there's a gardener, there's an envelope. And there's a morning at ten past five, there's a zip. It's you, twenty metres high, bare as a wall. It's all of it in there: the red coming up in you, the knees. It isn't kind. It isn't unkind, either. It's only looking.
+"It's not finished," says Mirela. She's sat down on your left. She's got a roll of film in her lap. "I haven't got an ending. And it belongs to you. It says that in every one of our contracts, everything that's shot here belongs to the Hat." She's put something on your bare knee. It's a box of matches. "I can't blackmail you with it any more. I've shown it."
+Rrrrrrr, goes the reel. It's gone dark on the wall, and they've all turned round to you, six hundred of them. There's only that white light from the projector, it's got you from behind, it's throwing you on to the screen, small and black and quite naked. You're ashamed, right down to the ground. You've got a film in your one hand and matches in the other.
+That's a dare without a forfeit. Nobody'd catch you. It'd burn in ten seconds, it'd be the safest thing you ever *did*.
+? "Well?" says Desanka. "What does the Hat say?" Your bare hands are shaking.
+* Put the matches in Mirela's hand. Bare, stand up in the beam. "It's true. Every metre. I'd like you to show it." [reputation+20, exposure+20] -> g4_nine
+    You've done sums all your life. It's never taken so long.
+    You're sitting on an upturned crate in the light of the projector, naked, with the pay sheet on your thighs, and they come up one after another. "What do we owe you?" you ask. They've got to say it themselves. They aren't used to that. "Marija. Washerwoman. Three films." You're writing, you're sweating, you've got ink on your stomach. "Is that right? With the nights?"
+    Everybody's looking on. You're still red, it doesn't go away, it's got a good fire under it. There's always one more. "Plague, second from the left." You look up. "I know you," you say.
+    It's the hills that've gone. And the house with the forty rooms.
+    It was half past twelve by the time that Old Pero came. He'd got his hand out in front of him. He'd found your bare shoulder, he'd patted it. "And who's going to pay you, love?" he asked. "For today?" You hadn't thought about that. There'd been somebody who'd pushed a bit of roll into your hand from the side. It was the same bit as this morning.
+* "WHAT does the HAT SAY? THE HAT SAYS: BIGGER! LOUDER! WE NEED an ENDING! ALL of YOU! UP! CLOTHES OFF!" [thrill+20, leverage+20] -> z_print
+    "ALL of us?" "ALL OF US!" There'd been a rustle, as if somebody'd pulled a curtain off the whole town.
+* "I'd like to hold the slate. I'd like to be the one who stands there for a second and then goes." [leverage+18, reputation+20] -> z_clapper
+    "I've been keeping it since ten past five," said Luka.
+* Refuse the matches, refuse the film. Leave both on the chair. [thrill+20, leverage+18] -> z_walkon
+    There was a shadow that'd gone over the wall. "Hold that," whispered Mirela. But it'd already gone through.
+
+:: g4_nine
+!show luka soft, second soft
+!sound steps
+Scene eighty-eight. Take nine. There's nobody who's ordered it.
+Exterior. Main street. It's half past four in the morning. It's almost light, it's that blue that one only gets for eleven minutes. They're all still up. Mirela's holding the camera herself, on her shoulder, on the side that doesn't hurt. Ambrose Thorne's got hold of her belt.
+"I'd need the way back," says Mirela. "From the gate to the cathedral. She's done it in one direction only."
+You're standing on number 19. You're bare, you're hoarse, you've got ink on your stomach. It's three hundred metres of white stone. There's nothing on it.
+{knelttohim or saidher ? "What's the light like?" asks Ambrose. "Like the inside of a shell," says Mirela. He's nodding. He's seen that. | {calledmirela ? You've called her by her name so often tonight that you've got it as a tune. *Da-da-dii.* | You're still wearing a tomato. Nobody's got the heart to mention it.}}
+"No blackmail?" you ask.
+"No," says Mirela.
+"What do I have to do?"
+"I haven't the faintest," she says. "It's your walk."
+!clue light
+There's Luka with the slate. He's got it under his arm. He's holding it out to you, he's gone red up to his chalky ears. "Would you," he says. "I'd always wanted to. Could I say it, this once?"
+They're standing along the street again on both sides, but they've sat down, they've got blankets round them, some of them have got their feet in the gutter. They aren't jeering. They're just looking at you. You're naked, it's cool, you've got gooseflesh from your neck to your heels, and you can feel that blush starting, quite small, like a pilot light. There's nobody making you.
+It isn't a dare any longer, there's no forfeit, there's nothing to win. Everybody's watching your bare shoulders all the *same*.
+? That's what makes your bare knees tremble so. "Action," says Luka, very softly. It's the first time in ninety-one films.
+* Walk. Bare, without hurrying. And stop at each of them who you still know the name of. "Desanka." "Pero." "Marija." [reputation+20, exposure+20] -> z_credits
+    "There's no room for that in the credits," said Mirela behind the camera. "Then we'll have to start with them," you'd said.
+* Walk. And after eleven steps stop, bare, in front of the man who said "action". "Is this all right for you?" [reputation+20, thrill+16] -> z_clapper
+    He'd forgotten to say "cut". It's still running, strictly speaking.
+* "NOT ALONE! COME ON! OFF with the BLANKETS! EVERYBODY WHO'S EVER BEEN a BODY! THE SPONGE! THE FEET! THE PLAGUE!" Bare! [thrill+20, exposure+18] -> z_print
+    The sun had come up just at the right moment. One can't order that.
+* Refuse to walk yet. There's something that you've been hearing since this morning. Under the shouting. [thrill+18, leverage+18] -> z_rhubarb
+    They'd looked at one another. "Oh, that," said Third Beggar. "That's nothing. That's only rhubarb."
