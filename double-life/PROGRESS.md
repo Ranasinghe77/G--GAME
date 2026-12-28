@@ -2,8 +2,8 @@
 
 Written by `tools/finish.sh` after every story. A new session can resume from here.
 
-- Finished stories: **187** (goal 1,000)
-- Words in finished stories: **3,713,165** (counted by `tools/validate.ts`, player-visible text only)
+- Finished stories: **188** (goal 1,000)
+- Words in finished stories: **3,739,473** (counted by `tools/validate.ts`, player-visible text only)
 - Shortest story: 12,098 words. Longest: 28,356 words.
 
 ## Where things stand (kept by hand in docs/NOTES.md)
@@ -59,7 +59,7 @@ Written by `tools/finish.sh` after every story. A new session can resume from he
 | 25 | Couples' dares | dares | 5 | 105,283 | 01 02 03 04 05 |
 | 26 | Double or nothing | dares | 5 | 110,142 | 01 02 03 04 05 |
 | 27 | "I know what you did" | blackmail | 5 | 98,086 | 01 02 03 04 05 |
-| 28 | Someone saw her | blackmail | 4 | 69,305 | 01 02 03 04 |
+| 28 | Someone saw her | blackmail | 5 | 95,613 | 01 02 03 04 05 |
 | 29 | The lost phone | blackmail | 4 | 70,491 | 01 02 03 04 |
 | 30 | Her secret persona discovered | blackmail | 4 | 73,109 | 01 02 03 04 |
 | 31 | A blackmailer she trusts | blackmail | 4 | 73,230 | 01 02 03 04 |

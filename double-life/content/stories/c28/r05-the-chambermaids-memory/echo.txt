@@ -1,0 +1,64 @@
+:: hook
+Rrrring. It's your navel.
+You're lying in bed. You've got nothing on. There's a small brass button in the middle of you, it's shiny, somebody's polished it. There's a number round it. There's a chambermaid standing by the bed with a feather duster, she's got a swan for a head.
+"You *rang*?" says the swan.
+You're blushing all the way round the button. She's bent down. She's reading it.
+? It's blackmail, that's your number. "It says '*Press here for the truth*'," she says and has put out a *finger*.
+* Hold still. "Go on, then. But gently." [exposure+7]
+    *Rrrring.* "I left the light on," you'd said. "In 1998 rooms." She'd gone and turned them off.
+* Press HERS! She's got one, too! RRRRING! [thrill+7]
+    "*QUAAAAK!*" It'd been the swan's best-kept secret.
+* Refuse. Hang a sign over it. "*Please make up my room.*" [leverage+7]
+    She'd tucked you in. At forty-five degrees. You couldn't move till *Thursday*.
+
+:: echo_marie {if end=bells or end=bed or end=sign or end=chair}
+~ marie
+< 23.40. You've left the light on in the linen room
+* > You can see that from there? [reputation+7]
+    < I'm four hundred kilometres away
+    < I just *know* you
+* > I'm in the bath. Tap's off [exposure+7]
+    < Good
+    < Then I'm not hearing anything
+* > What's my crease? [thrill+7]
+    < Left hip. When you laugh
+    < It isn't on the list
+
+:: echo_aurele {if end=floors or end=zero or end=bells}
+~ aurele
+< I've stopped at the fourth. Out of habit
+* > Coming. I've got nothing on but your cap [exposure+7]
+    < I've dropped the lever
+    < It's going up by *itself*
+* > Which page? [reputation+7]
+    < The last one
+    < I've stuck three more in
+* > Pull the pin [thrill+7]
+    < With my teeth
+    < Mmpf
+
+:: echo_zephyrin {if end=coast or end=bells or end=sign or end=zero}
+~ zephyrin
+< Has Mademoiselle lost anything?
+* > Yes. My left shoe [reputation+7]
+    < I've got it here
+    < There's a *sweet* in it
+* > Yes. Everything I'd got on [exposure+7]
+    < That's quite all right
+    < It was scuffed
+* > No. For once [leverage+7]
+    < Then I'll hum
+    < *Hm hm hmmm*
+
+:: echo_augusta {if end=chair or end=floors or end=coast or end=bed}
+~ augusta
+< Darling. I'm holding a peach. I can't bite into it
+* > Then plant the stone [reputation+7]
+    < In a hotel?
+    < I'll use the *bishop's* slipper
+* > Play me the one with the apron [exposure+7]
+    < I've been wearing it since Tuesday
+    < The post's been late. He keeps staring
+* > Throw it out of the window [thrill+7]
+    < SPLAT
+    < That was a *critic*
