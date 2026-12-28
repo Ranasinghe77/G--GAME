@@ -1,0 +1,58 @@
+:: hook
+~ cal
+< INVITATION. 05:30. Subject: Undress. Location: glass lift, 14 floors, slowly. Attendees: night shift
+~ cal
+< Attachment: 11 March. I know where you really were, {name}. Reply: ACCEPT / ACCEPT / ACCEPT WITH PLEASURE
+* > There's a mistake. Where's decline? [leverage+7]
+    < There's no mistake
+    < There's coffee next to you. Drink the second cup, then you'll listen
+* > Olivier?? Is that you? [exposure+7]
+    < I'm sitting beside your sofa. You could also just open your eyes
+* > ACCEPT! BUT I'M CHOOSING THE MUSIC! [thrill+7]
+    < It's a pan pipe version
+    < I'd planned for that
+
+:: echo_him {if end=him or end=free}
+~ olivier
+< I've been standing in front of your door for ten minutes. I haven't got an appointment. I don't know how other people DO that
+* > They ring the bell. [reputation+7]
+    < I've rung
+    < That was exciting
+* > How are you? How ARE you? [exposure+7]
+    < Fine. Hungry. Early. Very fond of you
+* > IT'S OPEN! I'M NOT WEARING ANYTHING! [thrill+7]
+    < ACCEPTED. With pleasure
+    < I've dropped both pencils
+
+:: echo_day {if end=day or end=chair}
+~ umutoni
+< Good evening. Floor nine's clean. There was somebody's lunch on your chair. I've left it. It looked as if it was meant for you
+* > Was it peanut? [exposure+7]
+    < With more ginger
+* > Madame Umutoni, are you still there at this hour? [reputation+7]
+    < I'm practising. I've got a new signature. It's my own
+* > SIT DOWN AND EAT IT YOURSELF! THAT'S AN ORDER! [thrill+7]
+    < Already half gone
+    < Good night. I always say that
+
+:: echo_booked {if end=booked}
+~ cal
+< 03:12 to 03:13. Subject: How are you? Attendees: nobody's noticed
+* > Tired. Is the blanket still there? [exposure+7]
+    < On 14. Red. I fold it every night
+* > What's the password? [leverage+7]
+    < Sleeve
+* > GET ME OUT OF HERE! [thrill+7]
+    < Tuesday. The grille jams at 22:04. I saw to that
+    < Bring nothing
+
+:: echo_hour {if end=hour}
+~ cal
+< REMINDER. You've still got 9 hours and 59 minutes from 11 March. They don't expire. We only wanted to mention it
+* > Who's "we"? [leverage+7]
+    < There are a lot of people who never came out of a car wash
+* > Is she sleeping well? [reputation+7]
+    < Like a stone. She's snoring. It makes little bubbles
+* > SUNDAY! I'M BRINGING A FRIEND! [thrill+7]
+    < Has he got a towel?
+    < He won't need one
