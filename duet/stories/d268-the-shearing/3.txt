@@ -1,0 +1,55 @@
+== 3 | The Board | shearing-board
+
+:: the_shearing_stand
+{if walked_ram}
+You walk the ram back down the hill by his one horn, in mauve, and he comes, grumbling, and the whole valley cheers you in through the gate, and the old champion takes the ram from you, and says: Now. Stand five. And you go to the board.
+{elif asked_delyth}
+You ask Delyth which needs you more, and she looks at the old man waiting on stand five, and says, quietly for her: He's waited ten years for a learner. And you go to the board.
+{/if}
+Stand five is at the end of the board. Raised. Wooden. Worn smooth by a hundred years of shearers' boots. Under a light. In front of the bales. In front of everyone.
+And Caradog is there. Small. Bent. White-haired. In his vest. With a machine hanging from a cord. And a sheep. Sitting. Between his knees. Calm. Waiting.
+And he looks at you. In mauve. Greasy. Woolly. And says: Sit her up. Lean her back on your legs. And never, ever let her feet touch the board.
+And you take the sheep. And sit her up. Against your legs. In mauve. On the board. Under the light. And she leans on you. Heavy. Warm.
+And he puts the handpiece in your hand. Heavy. Buzzing. Hot. And puts his hand over yours. Old. Hard. Steady.
+caradog: Long strokes, he says. Follow the skin. Not the wool. The skin.
+And the barn goes quiet. All of it. The machines on the other stands stop. The catchers stop. The rollers stop. The valley on the bales stops eating. And watches.
+? Stand five is raised at the end of the board, its wood worn smooth by a hundred years of shearers' boots under a light before the bales and everyone, where the small bent white-haired old champion in his vest waits with a machine hanging on a cord and a calm sheep sitting between his knees, telling you to sit her up, lean her back on your legs and never let her feet touch the board, so you sit her up in mauve against your legs under the light as she leans heavy and warm, and he puts the hot buzzing handpiece in your hand with his old hard steady hand over yours saying long strokes, follow the skin not the wool, while the whole barn goes quiet, other stands stopping, catchers and rollers stopping and the valley stopping eating to watch.
+* Make the first long stroke with his hand still on yours. [stroke_with]
+    You make the first long stroke. With his hand still on yours. In mauve. Down the belly. Slowly. And the wool comes away. Clean. Like a page turning. And the skin underneath is white. And pink. And clean. And he lets go. And says: Again. On your own.
+* Ask him to let go of your hand before the first stroke. [let_go]
+    You ask him to let go. Of your hand. Before the first stroke. And he looks at you. And lets go. And steps back. And you make it. Alone. In mauve. Long. Slow. And the wool comes away. And the barn breathes out. All at once. And the old man says: Well. Well.
+* Talk to the sheep quietly before you start. [talked_sheep]
+    You talk to the sheep. Quietly. Before you start. In mauve. Leaning down. Into her ear. Telling her it's all right. And she goes still. Completely. And Caradog watches. And says: That's the first thing I was taught. Sixty years ago. Nobody does it any more.
+-> the_first_fleece
+
+:: the_first_fleece
+And you shear. All afternoon. In mauve. On stand five. Under the light. In front of the valley. One sheep. Then another. Slowly. Badly. Then less badly. With Caradog beside you. Watching. Saying nothing. Then saying: Good. Then saying nothing again.
+And the heat. In the barn. Is unbearable. Thick. Wet. And the other shearers are dripping. In their vests. Soaked. And you're in mauve. Greasy. Shining. Sweating. And cooler than any of them. And they know it. And grin at you across the board.
+And the fleeces come off. One. Two. Five. Ten. Each one better. Each one more like a coat. Less like a rag.
+And the valley on the bales counts. Out loud. Every sheep you finish. Ten. Eleven. Twelve.
+And then, at the end of the afternoon, Delyth rings her bell. Loud. Once. And the barn stops.
+delyth: The final! she shouts. Five stands. Five shearers. One sheep each. Fastest fleece in one piece wins. And she looks at you. And at Caradog. And at stand five. And says: Stand five's still got a shearer. If she wants it.
+And Tegwen, on stand two, looks across the board at you. And grins.
+? You shear all afternoon on stand five under the light before the valley in mauve, one sheep then another, slowly and badly then less so with the old champion silent beside you saying good now and then, in an unbearable thick wet heat where the other shearers drip soaked in their vests and you, greasy, shining and sweating in mauve, are cooler than any of them and they grin at you across the board, each fleece more like a coat and less like a rag as the bales count your sheep aloud, ten, eleven, twelve, until at the end of the afternoon the woman running it rings her bell once and announces the final, five stands, five shearers, one sheep each, fastest fleece in one piece wins, and looking at you, the old man and stand five, says stand five's still got a shearer if she wants it, while your friend on stand two grins across at you.
+* Shear in the final on stand five. [in_final] -> the_final_board
+* Step down and let Caradog shear the final for stand five. [let_caradog] -> the_final_board
+* Ask Delyth if you can call the final with her instead. [call_with] -> the_final_board
+
+:: the_final_board
+The final. Five stands. Five shearers. Five sheep. Under the lights. And the whole valley on the bales. Standing now. Packed. Hundreds. And the barn doors open. And people outside in the yard. Looking in. And the sun going down outside. Gold. Through the doors.
+And Delyth, at the end of the board, with her bell. Raised.
+And on stand two, Tegwen. Three times second. With a sheep between her knees. And on stand one, the big shearer in the black vest. Champion. Two years running. And on stand five, under the light, the old champion's stand.
+{if let_caradog}
+And on stand five, Caradog. Seventy-one. With a sheep. And you beside him. In mauve. Holding the next fleece bag. Because he asked.
+{elif call_with}
+And you, beside Delyth, at the end of the board, in mauve, with the board book. Because she said yes.
+{else}
+And on stand five, you. In mauve. With a sheep between your knees. And Caradog beside you. With his arms folded.
+{/if}
+And the bell rings.
+And the machines go. All five. And the wool flies. And the valley screams. And it's two minutes. Less. And the fleeces come off. One after another. Thrown. Flying. Landing on the wool table. And the rollers spread them. And Delyth looks at them. One by one. Whole? Torn? Whole?
+And then she looks at stand five. And at you. And at her bell. And her board book.
+? The final puts five shearers with five sheep on five stands under the lights as hundreds stand packed on the bales, more look in from the yard through the open doors and the setting sun pours gold through them, with the woman running it raising her bell at the end of the board, your friend three times second on stand two, the big black-vested two-year champion on stand one and stand five under the light, until the bell rings, all five machines go, wool flies, the valley screams and within two minutes the fleeces come off one after another, thrown and flying onto the wool table for the rollers to spread while she checks each one whole or torn, and then she looks at stand five, at you, at her bell and her board book.
+* Throw your fleece onto the wool table, whole. [threw_whole] -> shears_end
+* Take the bell and the board book when Delyth holds them out. [took_bell] -> board_end
+* Go to the wool table and roll every fleece of the final yourself. [rolled_final] -> fleece_end
