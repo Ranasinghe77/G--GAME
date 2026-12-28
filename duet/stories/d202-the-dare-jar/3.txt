@@ -1,0 +1,32 @@
+== 3 | Theo | dare-jar-kiosk
+
+:: the_ice_cream_kiosk
+Halfway along the promenade there is an ice cream kiosk painted like a striped tent, and a queue, and you join it, because the second slip is in your hand and it says: Buy two ice creams and give one to a stranger.
+You are working out which stranger when you see him.
+Theo. Across the road. Under a café awning. With a coffee he has not drunk. He has been following you. All the way. Half a block back. Watching you walk the promenade, and watching everyone watch you.
+And he isn't red anymore. He's looking at the people looking at you, and there is something in his face you have not seen in a long time. It looks a lot like pride.
+He sees you see him. And he doesn't look away.
+? You're in the queue at a striped ice cream kiosk halfway along the promenade with a second dare in your hand to buy two ice creams and give one to a stranger, and across the road under a café awning you see Theo with an untouched coffee, who has been following you all the way watching everyone watch you, and his face looks a lot like pride.
+* Buy two ice creams and cross the road and give one to Theo, the stranger. [gave_theo]
+    You buy two ice creams. Cross the road. In red. Barefoot. Through the traffic, which stops. And hold one out to Theo. Excuse me, you say. I'm doing a dare. Would you like an ice cream, stranger? He takes it. Says: I'd love one. And laughs out loud.
+* Wave to Theo, give the ice cream to the woman behind you in the queue, then wave him over. [gave_grans]
+    You wave to Theo. Then give the ice cream to the woman behind you in the queue instead, who shrieks with joy. And then you wave Theo over. And he comes. Across the road. Not hurrying. Not hiding. Takes your hand.
+* Walk over to Theo without the ice creams and ask him how long he's been following. [asked_follow]
+    You walk over to Theo. Without the ice creams. And ask him how long he's been following. Since the hotel, he says. I couldn't not. And then: Everyone was looking at you. And I kept thinking: that's mine. That's who I came with. And it was. It was something.
+-> the_harbour_ferry
+
+:: the_promenade_together
+{if behind}
+Theo walks four steps behind you, hands in his pockets, looking at the sea, at the sky, at his feet, anywhere but at you, and you can hear him muttering I've never seen her before in my life.
+{else}
+Theo holds your hand so tight you can feel his pulse, and walks looking straight ahead, as if the promenade were a tightrope and the people on it were the drop.
+{/if}
+It is very bright. The paving is hot under your bare feet. Three grandmothers on the first bench stop talking as you pass. A jogger nearly runs into a lamp post. A dog barks at you with joy.
+Everyone looks. At you, and then at Theo, and then at you again. And Theo is red from his collar to his hair.
+theo: They're all looking.
+theo: Every single one of them.
+And you can see it costs him, every step. And you can see he is still walking.
+? You're walking barefoot in your cherry-red swimsuit along the hot crowded promenade with Theo, past grandmothers who go quiet, a jogger who nearly hits a lamp post and a joyful barking dog, everyone looks at you and then at him, and he's red from his collar to his hair saying they're all looking, and it costs him every step, and he's still walking.
+* Keep walking, and squeeze his hand once to say you see him. [kept_on] -> the_street_painter
+* Stop, because he's hating it, and say you'll go back to the hotel with him. [stopped] -> balcony_end
+* Stop under a palm, kiss him in front of everyone, then walk on. [kissed_palm] -> the_street_painter
