@@ -1,0 +1,67 @@
+:: hook
+*ENVELOPE. On your pillow. Contents: nothing, folded once.*
+You'll admit that you were asleep.
+It's two in the morning. You've got nothing on. There's a white envelope lying on your bare stomach, it's going up and down.
+"Special delivery," whispers somebody from the wardrobe. It smells of *lavender* in there.
+You turn it over. It says, in neat capitals that are running uphill: *YOU KNOW WHAT.*
+You're blushing. You've got no idea.
+? "Sign here," whispers the wardrobe. "Or I'll tell everybody." There's a hand coming out with a pen. It's got no *glove* on.
+* Fold back the quilt, bare. Hold it up to the lamp. "There's nothing on it." [exposure+7]
+    "Oh," the wardrobe said. "Not on the back either?"
+* Make a PAPER HAT! "*POST'S HEREEEE!*" [thrill+7]
+    It'd suited you. The wardrobe'd wanted one, *too*.
+* "Form nineteen. Describe the contents." [leverage+7]
+    There'd been a long rustling. "One wardrobe," it had said at last. "Embarrassed."
+
+:: echo_stratos {if end=rings or end=show or end=tomorrow or end=standing}
+~ stratos
+< One or two?
+* > Two. And come up [exposure+7]
+    < I'm on the stairs
+    < I was on the stairs *already*
+* > Are you carrying anything on your head? [thrill+7]
+    < Forty
+    < Why?
+    < Don't say anything FUNNY
+* > What are you looking at just now? [reputation+7]
+    < A seagull
+    < That was a lie
+
+:: echo_despina {if end=mantel or end=show or end=society or end=sender}
+~ despina
+< I've bought nail varnish. Is that dignified?
+* > What colour? [reputation+7]
+    < Red
+    < I've only done ONE
+* > Do your toes. I'm doing mine. Bare, on the balcony [exposure+7]
+    < I haven't seen those since 1991
+    < They've got *old*
+* > Leonidas would have had a joke about that [thrill+7]
+    < Two toes meet
+    < I don't know how it goes ON
+
+:: echo_sotiris {if end=sender or end=society or end=standing}
+~ sotiris
+< I've received a letter. From a real person. With something in it
+* > What does it say? [reputation+7]
+    < I haven't opened it
+    < I'm *frightened*
+* > Hold it up to the light [leverage+7]
+    < It says "HAPPY BIRTHDAY"
+    < It's *upside down*
+* > I'm coming over. In my cap [exposure+7]
+    < ONLY the cap?
+    < I'll clear the counter
+
+:: echo_fotini {if end=tomorrow or end=mantel or end=rings or end=show}
+~ fotini
+< I've got one plate left. Hold still
+* > I'm in the bath! [exposure+7]
+    < That's what I MEANT
+    < Eight seconds
+* > Which face would you like? [reputation+7]
+    < None
+    < *That* one
+* > SOUP [thrill+7]
+    < It's got splashes on
+    < It's my best one yet
