@@ -1,0 +1,64 @@
+:: hook
+*(6.58 a.m. The sleeper is observed.)*
+There's typing in your bedroom. It's very light. It stops when you open one eye.
+*(Opens one eye,)* it goes on.
+There's a strip of paper coming through the keyhole. It's already across the bed. *(The blanket is with the neighbours. The sleeper hasn't noticed yet.)*
+? You look down. *(Notices,)* types the door.
+* "Good morning. Let the record show my good side." Bare, turn over, slowly. [exposure+7]
+    *(Applause from 7A,)* it types. There really is some.
+* Pull the paper! ALL of it! [thrill+7]
+    There's a squeak, and a bump, and a very small typewriter's stuck in your *letter box*.
+* "What does it say on the next page?" [leverage+7]
+    There's a long pause. *(The sleeper has breakfast,)* it types. *(With somebody.)*
+
+:: echo_cora {if end=sworn or end=bench or end=thirteen}
+~ cora
+< (Picks up phone. Puts it down. Picks it up.)
+* > Hello, Cora. What did you want to say? [reputation+7]
+    < Hello
+    < That was it. It took me four drafts
+* > (Is standing at the window with nothing on. Waves.) [exposure+7]
+    < (Waves back)
+    < (Drops cup)
+* > What did you leave out? [leverage+7]
+    < An adjective
+    < It was "lovely". It isn't *neutral*
+
+:: echo_abel {if end=plumb or end=sworn or end=thirteen or end=settled}
+~ abel
+< Are you standing straight?
+* > As a string [reputation+7]
+    < Good
+    < Then have a sandwich
+* > Bare feet on the floorboards. It's humming [exposure+7]
+    < That's the fridge
+    < You should've felt your *face*
+* > Is that an inspection? [leverage+7]
+    < It's a Tuesday
+    < I haven't got a form for Tuesdays
+
+:: echo_jonah {if end=beam or end=sworn or end=bench}
+~ jonah
+< Tick
+* > Tick [thrill+7]
+    < Tick tick
+    < Now I'm awake *again*
+* > I'm lying under the new roof. I haven't got anything on, it's lovely [exposure+7]
+    < Is the ladder still there
+    < I'm only asking as a carpenter
+* > Will it hold? [reputation+7]
+    < Yes
+    < I'll come and check, though. Every day. Till I'm *ninety*
+
+:: echo_pilar {if end=settled or end=beam or end=plumb or end=bench}
+~ pilar
+< Everybody in?
+* > I am [reputation+7]
+    < That's one
+    < Move down inside, please
+* > In, and bare, and by the window [exposure+7]
+    < I can see that. I'm on the 15
+    < So's everybody *else*
+* > Where are you driving us? [leverage+7]
+    < West
+    < Always west. Bring something warm
