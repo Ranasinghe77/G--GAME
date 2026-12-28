@@ -1,0 +1,62 @@
+:: hook
+*03.00. Item one. The hostess is woken. Dress: none.*
+There's a basket hanging over your bed. It's come down from the ceiling on a string. There's an egg in it.
+There's a card. *Please do not be alarmed,* it says. *It's soft.*
+? The blanket's being drawn off you, very politely, by one *corner*.
+* "Good morning." Bare, sit up, eat it. Slowly. [exposure+7]
+    There's a tiny round of applause. It's coming from the *egg cup*.
+* Tie the string to your toe, and pull! [thrill+7]
+    Somebody upstairs says "Oh." There's a white glove in the basket now.
+* "Item two?" Turn the card over. [leverage+7]
+    *Item two: she always asks that,* it says. *Item three: we've grown rather FOND of it.*
+
+:: echo_hadeel {if end=accord or end=house or end=suite or end=corner}
+~ hadeel
+< There's a towel missing. It's one of the big ones
+* > I haven't got it. I haven't got anything on [exposure+7]
+    < I know
+    < That's why I thought of you
+* > How many keys have you got now? [leverage+7]
+    < Forty-one
+    < Don't ask. It was on the *cat*
+* > Are you allowed to talk at work now? [reputation+7]
+    < Yes
+    < They won't STOP
+
+:: echo_rakan {if end=wall or end=fortyfirst or end=house or end=accord}
+~ rakan
+< I'm outside. I've got my eyes shut
+* > You can open them [exposure+7]
+    < I've opened one
+    < It's enough for now
+* > How did you type that, then? [leverage+7]
+    < With my nose
+    < Sorry about the *g*
+* > SWING! [thrill+7]
+    < I'm in the laundry
+    < I've brought the geraniums
+
+:: echo_ilsabe {if end=accord or end=suite or end=fortyfirst or end=wall}
+~ ilsabe
+< It's ten past three. Are you awake as well?
+* > Wide [reputation+7]
+    < Good
+    < Goodnight, then. I only wanted to say it to *someone*
+* > I'm on the balcony. Bare. There's a moon [exposure+7]
+    < I've got the same one here
+    < Yours looks better kept
+* > What do people have to say to get five stars? [leverage+7]
+    < "Goodnight"
+    < I've changed the *system*
+
+:: echo_ghassan {if end=corner or end=house or end=suite or end=fortyfirst}
+~ ghassan
+< THIS IS GHASSAN. WHERE ARE THE SMALL LETTERS
+* > You press the arrow [reputation+7]
+    < I HAVE. IT WENT TO THE NEIGHBOUR
+    < she says hello
+* > How was the soup? [leverage+7]
+    < nearly
+* > I'm standing at the stove with nothing on, tasting it [exposure+7]
+    < then you'll have noticed
+    < it wants *salt*
