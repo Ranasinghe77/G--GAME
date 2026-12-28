@@ -1,0 +1,64 @@
+:: hook
+*(Sleeping figure. Early morning. Nice feet.)*
+There's something scratching. You open one eye. You're lying across your bed with nothing on, and there's an easel on the balcony, and behind the easel there's half of the evening class.
+"*Don't move,*" whispers the dentist. "I've nearly got the *elbow*."
+There's a slip of paper on your pillow. *(She'll wake up at about seven. Draw fast.)*
+? They've brought the dachshund. He's sitting on your robe.
+* Hold still. "Have you all got enough light?" [exposure+7]
+    "*(Bless her,)*" somebody writes.
+* Pillow fight! All cylinders! [thrill+7]
+    "It's an *action* study!" yells the widow. She's magnificent.
+* Look at the drawings before they hide them. [leverage+7]
+    It's eleven elbows. One of them's smiling.
+
+:: echo_nermina {if end=brackets or end=name or end=private}
+~ nermina
+< (Chin up.)
+* > How do you know that it was down? [leverage+7]
+    < (I've got a chair.)
+    < (It's opposite your *house*.)
+* > I'm standing in the hall with nothing on [exposure+7]
+    < (I see. Left shoulder.)
+    < (Leave it. It's right like that.)
+* > Did I do it well? [reputation+7]
+    < (Look again.)
+    < (Yes.)
+
+:: echo_faruk {if end=worst or end=frame or end=name}
+~ faruk
+< I've drawn an apple. It looks like an APPLE. I've had to sit down
+* > Eat it before somebody steals it [thrill+7]
+    < I've eaten the drawing
+    < It was *very* good
+* > I need a model. Have you got your slippers off? [exposure+7]
+    < One of them
+    < I'm working up to the other
+* > Hang it up in the window [reputation+7]
+    < In the WINDOW
+    < I'll hang it up *crooked*. To start with
+
+:: echo_ismet {if end=worst or end=private or end=guard}
+~ ismet
+< TOCK
+* > Is that cold or warm? [leverage+7]
+    < THINK ABOUT IT
+    < TOCK TOCK
+* > I'm on the roof, bare, fixing the hole [exposure+7]
+    < THAT'S WHAT I'M *SAYING*
+    < I CAN SEE YOU IN EVERY POT
+* > What are you making? [reputation+7]
+    < I DON'T KNOW
+    < GOOD, ISN'T IT
+
+:: echo_ajla {if end=frame or end=guard or end=brackets}
+~ ajla
+< Lighting test tonight. I need something BIG
+* > How big? [thrill+7]
+    < Have you still got that *wave*?
+    < The one with everything
+* > I'll bring my shoulder [exposure+7]
+    < Bring the other one, too
+    < The mountain's got *two sides*
+* > What's in the file under the file? [leverage+7]
+    < A shopping list
+    < It says *gum*. That might be mine
