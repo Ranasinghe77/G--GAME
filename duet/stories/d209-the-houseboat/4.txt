@@ -1,0 +1,28 @@
+== 4 | The Flight | houseboat-flight
+
+:: the_flight_bottom
+{if swam_cows}
+You swim in the shallows with the cows, in coral, while they watch you with their big calm eyes and don't move, and then you climb back aboard and cast off.
+{elif rode_bridge}
+The tourists on the bus are still waving out of the back window as you swing the bridge shut and climb back aboard.
+{elif dove_wall}
+The swimmers in the mill pool are still talking about the dive as you climb back aboard, dripping, and cast off.
+{/if}
+The three ways join again at the bottom of the lock flight. Six locks, one above another, going straight up a green hill, like a staircase of water. And at the top, a white cottage. And beside the cottage, a long stone channel going out over the valley on great stone arches. The aqueduct.
+And the flight is full. Boats queuing at the bottom. Crews on the lock sides. And people. On the hill beside the locks. On the bridge at the bottom. Picnics. Cameras. Because the flight is the thing to see on this river.
+And they see the Heron come in. And the woman in coral on its bow.
+? The three ways have joined again at the bottom of a flight of six locks going straight up a green hill like a staircase of water with a white cottage at the top beside a long stone aqueduct striding out over the valley on great arches, boats queue at the bottom, crews work the lock sides and picnickers with cameras crowd the hill and the bridge, and they all see the Heron come in with you in coral on its bow.
+* Work the flight from the lock side, running from lock to lock. [ran_flight] -> the_lock_side
+* Stay on the boat and ride it up the flight on the roof. [rode_flight] -> the_roof_ride
+* Wave to the hill from the bow, then jump off and run the flight. [waved_hill] -> the_lock_side
+
+:: the_lock_side
+You work the flight. Six locks. On foot. In coral. Running up the lock side with the windlass, winding the paddles, pushing the beams, running to the next one, and the next, while Bea brings the Heron up behind you, lock by lock, step by step up the hill.
+And the hill is watching. The picnics. The cameras. The other crews. And every lock you open, they clap. And by the fourth lock, they are counting. And by the fifth, they are on their feet.
+And at the top lock, an old man is standing by the white cottage with his hands on the beam. In a waistcoat and a cap, with a windlass in his belt. Cedric.
+cedric: Sixty years, he says. I've worked this flight sixty years.
+cedric: Nobody's run it like that since I did. And I wasn't wearing that.
+? You're working all six locks of the flight on foot in coral, running up the lock side with the windlass winding paddles and pushing beams lock after lock while your friend brings the houseboat up behind you step by step, the whole hill claps and counts and by the fifth lock is on its feet, and at the top lock an old keeper in a waistcoat and cap with a windlass in his belt stands by the white cottage with his hands on the beam and says nobody has run it like that since he did.
+* Ask Cedric to open the top lock with you. [cedric_together] -> the_top_lock
+* Ask Cedric who will keep the flight after him. [asked_cedric] -> key_end
+* Push the top beam open yourself while Cedric watches. [pushed_top] -> the_top_lock
