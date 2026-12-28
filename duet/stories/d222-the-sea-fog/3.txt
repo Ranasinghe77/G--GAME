@@ -1,0 +1,43 @@
+== 3 | The Bandstand and the Huts | sea-fog-middle
+
+:: the_bandstand
+{if kiosk_tea}
+You buy a tea at the kiosk in yellow and drink it on a bench, and the queue goes completely silent, and when you get up and walk off into the fog the queue claps.
+{elif beach_to_prom}
+You come up the steps from the empty beach onto the crowded promenade, out of the white and into the hum, and the first person who sees you drops a whole cone of chips.
+{/if}
+The bandstand is in the middle of the promenade. An old Victorian one. Round. Iron. Painted. With a little roof and steps up to it. And a brass band was meant to play at noon. And it's still trying. You can hear it before you see it. Muffled. Brass. A march. Very slow. In the fog.
+And round it, packed, the crowd that came for the band. Hundreds. On deckchairs. In blankets. Not seeing the band. Just hearing it.
+And you come out of the fog. At the bottom of the bandstand steps. In yellow.
+And the band sees you. All of it at once. Because they're up on the bandstand and you're right in front of them. And the trumpet stops. And the trombone stops. And the march falls apart. One instrument at a time. Until only the drum is left. Going boom. Boom. Boom.
+And the crowd in the deckchairs, who can't see anything, says: What's happened? Why have they stopped?
+And the bandleader, an old man in a peaked cap, looks down at you, and holds out his hand.
+? You've come out of the fog at the foot of the steps of the round painted Victorian iron bandstand in the middle of the promenade, where a brass band muffled by the white is still trying to play a slow march for hundreds of people in deckchairs and blankets who can only hear it, and the band sees you in yellow all at once and falls apart instrument by instrument until only the drum goes boom, the unseeing crowd asks why they've stopped, and the old bandleader in a peaked cap holds out his hand.
+* Take his hand and go up onto the bandstand while the band starts again. [on_bandstand]
+    You take his hand. And go up onto the bandstand. In yellow. And the band starts again. All of it. Loud. Fast. A different march. Triumphant. And the crowd in the deckchairs, who still can't see, can hear the difference. And cheers without knowing why.
+* Pick up the bandleader's baton and conduct the march back to life. [conducted]
+    You pick up the bandleader's baton. And conduct. In yellow. At the bottom of the steps. Up. Down. And the band comes back. One instrument at a time. Trumpet. Trombone. Tuba. Following you. And the crowd in the fog applauds a march it can't see.
+* Walk once round the bandstand slowly, so every side of the band sees you, then walk on. [round_bandstand]
+    You walk once round the bandstand. Slowly. In yellow. So every side of the band sees you. And the band plays on. But each player, as you pass, plays a wrong note. And the crowd in the deckchairs hears the wrong notes go round the bandstand like a wave. And laughs.
+-> the_pier_gates
+
+:: the_beach_huts
+{if gethin_walk}
+Gethin walks a little way along the sand with you, his board under one arm, telling you how the fog comes every August and never like this, then blows his whistle once in farewell and is gone into the white.
+{elif prom_to_beach}
+You go down the steps from the packed promenade onto the empty beach, and behind you the whole promenade leans over the railings into the fog, trying to see where you went.
+{/if}
+The beach huts are a long row of little wooden sheds at the top of the beach, painted every colour, pink, blue, mint, yellow, with their doors open and their owners sitting inside them in deckchairs, wrapped in blankets, with kettles on little stoves, waiting for the fog to go.
+And you walk along in front of them. On the sand. In yellow.
+And one by one, as you come out of the fog, three steps away, the owners see you. And sit up. In their deckchairs. In their blankets. With their kettles.
+And the owner of the yellow hut, an old man with a pipe, sees you. In yellow. In front of his yellow hut. And laughs till he coughs. And says: You match!
+And from hut to hut it goes along the row. Have you seen her. She's yellow. She matches Ernest's hut.
+And the huts start to offer things. A cup of tea. A biscuit. A blanket. A deckchair. From every door.
+? You're walking barefoot in yellow along the sand in front of the long row of little wooden beach huts painted pink, blue, mint and yellow, their owners sitting inside wrapped in blankets with kettles on stoves waiting out the fog, each one sitting up as you appear three steps away, the old pipe-smoking owner of the yellow hut laughing till he coughs that you match, the news going hut to hut along the row, and every door starting to offer tea, biscuits, a blanket or a deckchair.
+* Sit in a deckchair outside the yellow hut and have a cup of tea with Ernest. [ernest_tea]
+    You sit in a deckchair. Outside the yellow hut. In yellow. And have a cup of tea with Ernest. And he tells you about the hut. Fifty years. His. And every hut owner along the row leans out of their door to watch. And Ernest says it's the best fog he's ever had.
+* Turn down every blanket with a smile and walk the whole row. [whole_row]
+    You turn down every blanket. With a smile. And walk the whole row. In yellow. Hut after hut. Door after door. And every hut, as you pass, puts its blanket back. And watches you go. Into the fog. And at the end of the row, somebody rings a bell.
+* Stop in front of each hut for a moment so its owner can see you properly. [each_hut]
+    You stop in front of each hut. For a moment. So its owner can see you properly. In yellow. Pink. Blue. Mint. Yellow. And each owner looks. And nods. And says thank you. As if you were a show. And you are.
+-> the_rocks

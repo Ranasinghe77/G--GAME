@@ -1,0 +1,32 @@
+== 2 | The Promenade and the Beach | sea-fog-front
+
+:: the_promenade
+{if railing_edge}
+You walk right along the railings at the edge of the promenade, where the fog off the sea is thickest, with one hand on the cold wet iron, in yellow, so that people only see you when you're almost touching them.
+{/if}
+The promenade is packed. You can't see it, but you can feel it. Shoulders. Voices. The smell of chips and tea and wet wool. People everywhere. Leaning on the railings. Sitting on benches. Queuing at the kiosks. In jumpers. In coats. In towels round their shoulders.
+And you walk through them. In yellow. Barefoot. And they only see you when you're three steps away.
+And it happens again and again. A man with a tray of teas, turning round, and there you are, and he stops so suddenly the teas slop. A woman in a cardigan on a bench, looking up, and there you are, and she says: Oh! out loud. Two men in football shirts, and there you are, and one of them says: Where did you come from? And you say: The fog. And walk on. Into it. And you're gone.
+And behind you, every time, a little pocket of noise. Exclamations. Laughter. Did you see. Did you see that.
+And the promenade starts to talk about it. Down the length of it. In the white. The woman in yellow.
+And at the next steps, the beach is just below.
+? You're walking barefoot in yellow through the packed unseen promenade of shoulders, voices, chips, tea and wet wool, people at railings, benches and kiosks in jumpers and coats, each only seeing you three steps away, a man slopping a tray of teas, a woman on a bench crying out, a football fan asking where you came from as you answer the fog and vanish, leaving pockets of exclamation behind you while the whole promenade starts talking about the woman in yellow, and the next steps lead down to the beach.
+* Keep going along the promenade towards the bandstand. [stayed_prom] -> the_bandstand
+* Go down the steps to the beach and walk on along the sand. [prom_to_beach] -> the_beach_huts
+* Stop at the kiosk, buy a tea in yellow, and drink it on a bench, then walk on along the promenade. [kiosk_tea] -> the_bandstand
+
+:: the_tideline
+{if three_steps}
+You go down the steps knowing now exactly how far away you vanish, three steps, and you count them as you go.
+{/if}
+The beach is empty. Wide. White. Silent. The sand is wet and cold under your feet, and the sea is somewhere ahead, close, breathing. And you walk along the tideline. In yellow. Where the sand is hard. With the water coming in round your feet, cold, and going out.
+And there's nobody. Nobody at all. For a long way.
+And then there is. A shape. In the white. Coming towards you. A man. In red shorts and a red jacket. With a whistle. And a long yellow rescue board under his arm. Thirty-eight. Tall. Squinting. The lifeguard. Gethin.
+And he sees you. Three steps away. Yellow. In the water.
+And he stops. And stares. And then laughs, a great loud astonished laugh, in the silence.
+gethin: Fifteen summers, he says. I've had the whole beach off the water for half an hour, and I can't see any of it, and I thought I'd lost someone. And it's you. In yellow. Walking along the sea in a fog.
+gethin: Stay out of the water. And stay where I can find you.
+? You're walking barefoot in yellow along the hard cold tideline of the wide white silent empty beach with the unseen sea breathing ahead and the water washing round your feet, alone for a long way, until a tall squinting thirty-eight-year-old lifeguard in red with a whistle and a yellow rescue board appears three steps away, stops, stares and laughs, says in fifteen summers he's never lost sight of his beach and thought he'd lost someone, and asks you to stay out of the water and where he can find you.
+* Promise Gethin you'll stay on the sand and walk on along the beach. [promised_sand] -> the_beach_huts
+* Go up the next steps to the promenade, where he can hear you even if he can't see you. [beach_to_prom] -> the_bandstand
+* Ask Gethin to walk a little way with you, then go on along the beach alone. [gethin_walk] -> the_beach_huts

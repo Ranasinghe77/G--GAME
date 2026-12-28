@@ -1,0 +1,29 @@
+== 4 | The Pontoon | midnight-swim-pontoon
+
+:: the_rowing_pontoon
+Below the bridge, on the far bank, the rowing club. An old boathouse with a pontoon in the river. And the rowing club has stayed up. For you. All of them. On the pontoon. With blankets. And hot chocolate. And lights strung along the boathouse.
+And they reach down and pull you out. In black. Onto the pontoon. And the forty, one by one. And wrap them up. And you don't take a blanket.
+And on the boathouse balcony, an old rower, who has rowed this river for sixty years, raises a mug.
+And from here, the route goes up through the town. To the fountain square.
+? Below the bridge on the far bank the old rowing club boathouse has stayed up for you with its members on the pontoon in blankets with hot chocolate and lights strung along the boathouse, they reach down and pull you out in black and then the forty one by one and wrap them up while you refuse a blanket, an old rower on the balcony who has rowed this river sixty years raises a mug, and from here the route goes up through the town to the fountain square.
+* Drink a hot chocolate on the pontoon in your swimsuit and then lead the club up to the fountain square. [hot_chocolate]
+    You drink a hot chocolate. On the pontoon. In your swimsuit. In black. Dripping. And the rowers stare. And then cheer. And you lead the club up. Off the pontoon. Through the boathouse. Into the town.
+* Toast the old rower on the balcony and lead the club up to the fountain square. [toasted_rower]
+    You toast the old rower. On the balcony. With your hand. And he toasts you back. And says: Sixty years. Nobody's ever come out of the river at one in the morning and refused a blanket. And you lead the club up into the town.
+* Run up through the town to the fountain square ahead of the club. [ran_ahead]
+    You run up through the town. To the fountain square. Ahead of the club. In black. Barefoot. Through the empty streets. And windows open as you pass. And the club comes after you. Laughing. In their robes.
+-> the_fountain_square
+
+:: the_fountain_square
+{if sat_gate}
+You sit on the lock gate for a long time looking at the dark canal going away under the stars, and then you climb down and lead the club back along the towpath into the town.
+{elif ran_ahead}
+You come into the fountain square first, alone, barefoot, in black, ahead of everyone, and the square is empty, and the fountain is roaring in the dark.
+{/if}
+The fountain square at three in the morning. The biggest square in the city. Empty. Dark. The fountain in the middle, huge, roaring, its jets lit from below, white and gold. And all round the square, the old buildings. And the town hall. Lit. And windows. Hundreds. And in them, people. Awake. Because the word has gone round the whole city now.
+And two ways across the square. Into the fountain, which is forbidden on every other night of the year. Or up the town hall steps, where the mayor has left the doors open, as she promised, for the club, once a century.
+And then down to the harbour. For dawn.
+? At three in the morning you've reached the city's biggest square, empty and dark round a huge roaring fountain lit white and gold from below, with hundreds of lit windows in the old buildings and the town hall full of people awake because word has gone round the whole city, and there are two ways across it, into the fountain forbidden every other night of the year or up the town hall steps where the mayor has left the doors open for the club as promised, before going down to the harbour for dawn.
+* Go into the fountain. [into_fountain] -> the_fountain_basin
+* Go up the town hall steps. [up_steps] -> the_town_hall
+* Walk once round the fountain rim for every window, then go up the town hall steps. [rim_walk] -> the_town_hall

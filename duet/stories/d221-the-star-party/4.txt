@@ -1,0 +1,19 @@
+== 4 | The Hill | star-party-hill
+
+:: the_hill
+{if stayed_seat}
+Hallam laughs when you tell him the sky is the star of the show, and gives the best talk he has given in twenty years, and keeps looking at the second row.
+{elif one_turn}
+You stand on the platform for one turn, glowing, so all two hundred see you, then go back to your seat and tell Hallam the sky is the star, and the lawn applauds both of you.
+{/if}
+At two in the morning the whole star party walks to the hill. Two hundred people. With blankets. And lies down in the grass. All over the slope. On their backs. Looking up. Because the meteor shower is starting.
+And it starts. A streak. Bright. Fast. Across the sky. And two hundred people go: Oh.
+And another. And another. One a minute. Then two. Then more.
+And you stand at the bottom of the hill. Glowing. Looking up the slope. At two hundred people lying in the dark. And at the top of the hill, the summit, a little grassy dome, with nobody on it. Because nobody stands up at a meteor shower.
+And below the hill, on the far side, the lake. Black. Still. Full of stars. And falling stars in it.
+And in the east, very faintly, the sky is not quite black any more.
+And Thandiwe, beside you, says: Well? Where?
+? At two in the morning all two hundred stargazers lie on their backs on blankets all over the grassy hill as the meteor shower starts, one bright streak and a collective gasp, then two a minute and more, while you stand glowing at the foot of the slope looking up at the empty little grassy summit where nobody stands at a meteor shower, the black lake full of falling stars lies on the far side, the eastern sky is very faintly lightening, and your friend asks where.
+* Walk up through the lying crowd and stand on the summit. [summit] -> hill_end
+* Walk down the far side of the hill into the lake. [into_lake] -> lake_end
+* Lie down in the grass in the middle of them and stay until dawn. [stay_dawn] -> dawn_end

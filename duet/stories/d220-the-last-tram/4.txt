@@ -1,0 +1,29 @@
+== 4 | The Bay | last-tram-bay
+
+:: the_beach_bend
+Off the bridge, the line runs round the far side of the bay, along the shore, and here, at the far beach, there's a stop. Right on the sand. With a little shelter. And beyond it, the beach. Dark. Empty. Long. And the sea. Black. Warm. Calm. With the moon on it.
+And the tram stops. And the doors open. And the sound of the sea comes in. And the smell of it. And the warm air.
+And nobody gets on. And nobody gets off.
+And after this, the hospital. And the docks. And the depot. And the end of the line.
+? Off the bridge the line runs round the far side of the bay along the shore to a stop right on the sand at the far beach, dark, empty and long beyond its little shelter with the black warm calm sea under the moon, the tram stops and opens its doors to the sound, smell and warm air of the sea, nobody gets on or off, and ahead lie the hospital, the docks, the depot and the end of the line.
+* Stay on the tram as the doors close. [stayed_bay] -> the_hospital
+* Get off at the beach stop and walk down to the sea. [beach_stop] -> sea_end
+* Step off onto the sand for one breath of the sea, then get back on. [one_breath] -> the_hospital
+
+:: the_hospital
+{if one_breath}
+You step off onto the sand for one breath of the sea, in scarlet, barefoot, and the whole tram watches you breathe, and then you get back on, and the doors close behind you.
+{/if}
+The hospital stop. A big white building, lit, every window, at half past one in the morning. And Margo stands up. With her lunchbox. And her cardigan. For her night shift.
+And she looks at you. And at the tram, full, every face looking. And says: Walk me in?
+And you get off. With her. In scarlet. And walk her to the doors of the hospital. Across the forecourt. Past the ambulances. Past the paramedics having a break on the bench, who stop drinking their tea. Past the porter at the door.
+And at the doors, she turns round. And hugs you. And goes in. And the paramedics on the bench clap.
+And you walk back to the tram. And the whole tram is at the windows. Cheering.
+? At the big white hospital lit in every window at half past one in the morning, the night nurse stands up for her shift and asks you to walk her in, so you get off in scarlet and walk her across the forecourt past ambulances, paramedics on a tea break who stop drinking and the porter at the door, she turns at the doors, hugs you and goes in while the paramedics clap, and you walk back to the tram with every face at its windows cheering.
+* Get back on and sit in Margo's seat for the rest of the ride. [margo_seat]
+    You get back on. And sit in Margo's seat. For the rest of the ride. In scarlet. And the tram cheers again. And Wendell rings his bell. And the paramedics wave from their bench as you go.
+* Get back on and ride the last stops standing in the cab doorway with Wendell. [cab_doorway]
+    You get back on. And ride the last stops. Standing in the cab doorway. With Wendell. In scarlet. And he tells you about the night route. Every stop. Every regular. Twenty-two years.
+* Wave to the paramedics from the tram step as it pulls away. [waved_paramedics]
+    You wave to the paramedics. From the tram step. As it pulls away. In scarlet. And they stand up. And wave back. And one of them turns on the blue lights of the ambulance. Just for a second.
+-> the_docks

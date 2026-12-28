@@ -1,0 +1,29 @@
+== 5 | The Ends | sea-fog-ends
+
+:: the_pier_end
+{if crowd_out}
+The two hundred people who followed you out along the pier crowd in behind you at the end, in jumpers, in the fog, very quietly, as if they had walked into a church.
+{/if}
+The end of the pier is a wide wooden platform, round, with railings, out over the sea, and in the middle of it, the old foghorn station. A little white brick house, with a great black trumpet on its roof, pointing out to sea. And every minute, it sounds. And the whole pier shakes.
+And at the door of the foghorn station, there's a woman. Sixty-six. In a navy jumper with holes in it. With white hair in a bun. Agnes. And she's looking at you. In yellow. At the end of her pier.
+agnes: My father kept this horn, she says. And his father. And they want to switch it off for good. Next month. Electric buoy. And this might be its last fog.
+agnes: Would you like to sound it?
+And behind you, the sea. And the white. And somewhere, very high up, very faint, a patch of blue.
+? At the wide round railed platform at the end of the pier stands the little white brick foghorn station with its great black trumpet pointed out to sea, shaking the whole pier every minute, and its sixty-six-year-old keeper with white hair in a bun and a holed navy jumper says her father and grandfather kept the horn, the town will switch it off next month, this may be its last fog, and offers to let you sound it, while far overhead in the white a faint patch of blue appears.
+* Go in with Agnes and sound the foghorn. [sounded_horn] -> horn_end
+* Thank her and stand at the very end of the pier, looking up at the blue. [looked_up] -> lift_end
+* Sound the horn once with Agnes, then go out and stand at the end of the pier. [once_then_end] -> lift_end
+
+:: the_sandbar
+{if tallest_rock}
+The foghorn answers your call from the rock once more as you climb down to the sandbar, long and low, as if it were following you.
+{/if}
+The sandbar is a long ridge of hard wet sand running out into the sea, with water on both sides, flat and grey and still, and the fog over it so thick that after twenty steps the rocks behind you are gone. And the beach is gone. And the town is gone. And the foghorn is the only sound. Far off. Every minute.
+And you walk out along it. In yellow. Barefoot. Alone.
+And there's nobody. Nobody at all. Nobody can see you. Nobody knows where you are except the old woman on the rocks, and Hester, somewhere behind you, calling your name.
+And it's the strangest thing. You came out to be seen. And out here, there's nobody to see.
+And the sandbar goes on. Into the white. And the sea is on both sides. Calm. Grey. Warm, under the cold air. And at the end of the sandbar, there's the sea. Open. Only the sea.
+? You're walking alone and barefoot in yellow out along the long ridge of hard wet sand into the sea, flat grey still water on both sides and fog so thick the rocks, the beach and the town vanish after twenty steps, the far foghorn the only sound, nobody able to see you or knowing where you are but the old fisherwoman and your friend calling your name somewhere behind, and the strangeness that you came out to be seen and there's nobody here, with the calm open sea at the sandbar's end.
+* Walk off the end of the sandbar into the sea and swim. [swam_off] -> sea_end
+* Stand at the very end of the sandbar, alone, until the fog lifts. [stood_end] -> unseen_end
+* Wade in up to your waist and then come back to wait at the end. [waded] -> unseen_end
