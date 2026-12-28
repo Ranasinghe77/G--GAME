@@ -1,0 +1,77 @@
+:: hook
+They say it's you.
+You're lying in bed. You've got nothing on. There's a rope round it, it's red, it's got brass hooks. There's a lady from Ohio standing at the foot end, she's got a mug with your behind on it.
+"She *moved*," she says.
+There's a card on your pillow. "*Woman in a Bed, Unsigned. One dollar.*" You're blushing right down to the mattress. She's written that down.
+? "Is it blackmail," she's whispering to her husband, "if one looks?" He's put a dollar on your knee.
+* Hold still. One eyebrow. [exposure+7]
+    "*Ohhh*," goes the whole bus. They'd applauded your left one.
+* "BUUUUUH!" Up! Off with the rope! [thrill+7]
+    They'd dropped eleven mugs. You'd had your behind all over the carpet.
+* Refuse. Turn the card round. "*Closed. Woman's asleep.*" [leverage+7]
+    She'd turned off the light for you. "Shh, Harold," she'd said. "She's *resting*."
+
+:: echo_winifred {if end=signed or end=eye or end=unframed or end=vault}
+~ winifred
+< It was sixty-eight degrees this morning. You'll have your window shut
+* > It's open. I'm standing at it. I've got nothing on [exposure+7]
+    < Weight on the left?
+    < I can *hear* that
+* > What's the bill for this month? [reputation+7]
+    < One peach
+    < You had the bigger half. I'd noticed
+* > There's a mosquito on me [thrill+7]
+    < They've got no mosquitoes here
+    < Leave it. I'm painting it
+
+:: echo_lupe {if end=lupe or end=signed or end=vault}
+~ lupe
+< You're on at six. It's five to
+* > I'm coming! I've got the apron on. Only that [exposure+7]
+    < You've got it on back to front
+    < They'll tip *better*, though
+* > What does table seven take? [reputation+7]
+    < You tell me
+    < ...Yes. And no onions. Good
+* > I can do the fifth plate now [thrill+7]
+    < I heard that from here
+    < That's four eighty off your wages
+
+:: echo_ezra {if end=ezra or end=eye or end=view}
+~ ezra
+< Dear back. It was a hundred and two today
+* > Dear Ezra. I'm lying on my stomach. She says hello [exposure+7]
+    < I've just walked into a door
+    < It was a very *nice* door
+* > How far have you got? [reputation+7]
+    < Collarbone
+    < I may be some time
+* > Turn round. I'm behind you [thrill+7]
+    < *There's nobody th*
+    < Aaah. You've got cold feet
+
+:: echo_bench {if end=signed or end=unframed or end=view or end=lupe}
+~ bench
+< They say it's going to rain
+* > Who says? [reputation+7]
+    < We do
+    < We've been right *three* times now
+* > I'm in the fountain. Bare. It's lovely [exposure+7]
+    < We know
+    < We're looking
+* > Who wrote "somebody who's glad"? [thrill+7]
+    < Which of us d'you think?
+    < That's a dollar
+
+:: echo_dunning {if end=vault or end=eye or end=ezra or end=unframed}
+~ dunning
+< Honey, they still haven't said that I can come out from under the sheet
+* > Then stay there. It suits you [leverage+7]
+    < There's a pigeon
+    < She's *laid*
+* > Say "Lupe Archuleta, I'm sorry". Loudly [reputation+7]
+    < I did. She made me say it with my mouth full
+    < It was good pie
+* > What do they say about you out there? [thrill+7]
+    < They're guessing
+    < It's a *dollar*
