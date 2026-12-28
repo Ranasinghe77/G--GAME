@@ -1,0 +1,43 @@
+== 3 | The Ledges | cheese-roll-ledges
+
+:: the_middle_ledge
+The middle ledge is where the slope eases. A shelf. Grassy. Churned. Muddy. With a hay bale or two. And it's full of runners. Lying flat. Sitting up. Laughing. Checking their arms. Their legs. Their teeth. And a first-aider in a fluorescent jacket going from one to the next.
+And the crowd here is huge. The biggest part of the crowd. On both sides. Because this is where everybody lands. And they're cheering every runner who comes in. And they cheer you. In amber. Muddy. Grass-stained. Battered. Alive.
+And below the ledge, the hill goes on. Steep again. To the bottom. And the cheese is down there. Somewhere. Still rolling. And some runners are going on. Getting up. Throwing themselves off the ledge. After it.
+And some aren't. Lying on the ledge. Done. Watching. Happy.
+And from the ledge, you can see the whole race. The bottom. The field. The catching team. The finish line. And the cheese.
+? The middle ledge is a churned muddy grassy shelf where the slope eases, scattered with hay bales and full of runners lying flat or sitting up laughing and checking arms, legs and teeth while a fluorescent-jacketed first-aider moves among them, with the biggest crowd on both sides cheering every runner who lands, you included in amber, muddy, grass-stained, battered and alive, while below the hill steepens again to the bottom where the cheese still rolls and some runners hurl themselves off after it as others lie done, watching happily, and from here you can see the whole race, the field, the catching team, the finish line and the cheese.
+* Throw yourself off the ledge after the cheese. [off_middle] -> the_bottom
+* Stay on the ledge and watch the race finish. [stayed_ledge] -> ledge_end
+* Get your breath back, then throw yourself off the ledge. [breath_then] -> the_bottom
+
+:: the_fence_ledge
+The right-hand ledge is smaller. Quieter. A little flat place where the gorse and the fence come together. With a gate in the fence. And a few runners on it. Getting their breath. Picking gorse out of their arms.
+And the crowd here is close. And kind. Holding out water. Plasters. A bun.
+And below, the hill goes on. To the bottom. Steep again. And the race is still going. You can hear it. The roar from the bottom. Somebody's close to the cheese.
+And to the side, through the gate in the old fence, the far side of the hill. The side nobody runs. Soft. Green. Long. Rolling. Away from the race. Away from the crowd. Down to the fields. Empty. Gold in the afternoon.
+And it looks like the best slope in the world for rolling down.
+And the man in the kilt, beside you, follows your eyes. And says: Every year I think about it. Never done it.
+? The right-hand ledge is a smaller quieter flat place where the gorse and fence come together beside a gate in the fence, with a few runners getting their breath and picking gorse out of their arms while a close kind crowd holds out water, plasters and a bun, the hill going on steep below to the bottom where a roar says someone's close to the cheese, and through the gate lies the side of the hill nobody runs, long, soft, green and rolling away from race and crowd down to empty fields gold in the afternoon, the best slope in the world for rolling down, as the man in the kilt follows your eyes and says he thinks about it every year and has never done it.
+* Throw yourself off the ledge after the race. [off_fence] -> the_bottom
+* Go through the gate and roll down the far side of the hill. [rolled_far] -> roll_end
+* Take the man in the kilt through the gate with you and roll down together. [kilt_roll] -> roll_end
+
+:: the_bottom
+{if off_middle}
+You throw yourself off the middle ledge, in amber, straight after the cheese, and the whole ledge cheers you over the edge.
+{elif breath_then}
+You get your breath back on the ledge, then throw yourself off it, in amber, after the last runners, and the ledge cheers you over.
+{elif off_fence}
+You throw yourself off the fence ledge, in amber, down the last steep stretch on the right, and the kind crowd cheers you over the edge.
+{/if}
+The last stretch is the worst. Steep again. Steeper. And you go down it the only way anybody does. Head over heels. In amber. Rolling. Sliding. Bouncing. Over and over. And the crowd at the bottom of the hill is the loudest of all. A wall of sound.
+And then the slope ends. All at once. And you're on the flat. In the field. Still rolling. Into the hay bales. And into the arms of the catching team. Big. Strong. In fluorescent jackets. Who catch you. And stand you up. And let go.
+And you're standing. At the bottom. In amber. Covered in mud and grass. With a hundred runners scattered on the slope above you. And the finish line. Right there. Ten feet away.
+And the cheese. Lying on its side. Just short of the line. Stopped. In the grass. Where it rolled to a halt. And nobody's touched it yet.
+And the runners behind you are coming. Rolling. Sliding. Into the hay bales.
+And the marshal, Esmé, in her fluorescent jacket, at the end of the catching line, looks at you. And at the cheese. And at the runners coming down. And points. At the cheese. Or at the catching line. Beside her. Where there's a gap.
+? You go down the steepest last stretch the only way anyone does, head over heels in amber rolling, sliding and bouncing into the loudest wall of sound of all, until the slope ends at once and you roll across the flat field into the hay bales and the arms of big strong fluorescent-jacketed catchers who stand you up and let go, leaving you upright at the bottom covered in mud and grass with a hundred runners scattered on the slope above and the finish line ten feet away, the cheese lying on its side just short of it untouched as more runners roll into the bales behind you, and the marshal at the end of the catching line looks at you, the cheese and the incoming runners, and points either at the cheese or at a gap in the catching line beside her.
+* Run for the cheese and the line. [ran_cheese] -> cheese_end
+* Take the gap in the catching line beside Esmé. [took_gap] -> catch_end
+* Dive full length for the cheese across the line. [dived_cheese] -> cheese_end
