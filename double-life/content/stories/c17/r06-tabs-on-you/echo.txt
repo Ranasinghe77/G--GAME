@@ -1,0 +1,62 @@
+:: hook
+*On the tab: one landlady, asleep. On the counter. Again.*
+Something's tickling. It's a feather duster. It's going over your bare behind as if that were part of the furniture.
+You're lying on the long teak bar at Number One. It's eight in the morning. There are nine cooks sitting in front of you with their coffee. They've put their cups down round you, very considerately.
+"She's *moving*," says the smallest.
+"That's five ringgit to me," says another.
+? There's a saucer on your back. There's a hot cup on it. It's a bet, you can tell. Everybody's watching.
+* Get up. Slowly. With the cup. [exposure+7]
+    It holds! It holds! It *doesn't*.
+* "How long have I got to lie still?" [leverage+7]
+    "Till it's cold," says the smallest cook. "I've got ten on you."
+* "THAT'S HOT! THAT'S HOT! AAAH!" [thrill+7]
+    There's a round of applause. Somebody's lost a *moped*.
+
+:: echo_tab {if end=round or end=landlady or end=stool or end=wall}
+~ tab
+< 1 water, no ice. Outstanding
+* > I've got nothing on me [exposure+7]
+    < We've noticed
+    < So has the postman
+* > What's that in glasses washed? [leverage+7]
+    < 11. Without smears
+    < All right. 40
+* > I'll have an egg as well [reputation+7]
+    < Sit down, then
+    < And you'll eat the YOLK
+
+:: echo_jonah {if end=jonah or end=after or end=wall}
+~ jonah
+< I'm sitting down
+* > Prove it [leverage+7]
+    < I'm on your side of the bed. It's warm
+    < I'd never have thought
+* > I'm standing in the lane with nothing on and a tray [exposure+7]
+    < I know. I can hear Bar 17 clapping
+* > Stay there. I'm bringing noodles [reputation+7]
+    < With eggshell?
+    < I've got used to it
+
+:: echo_bobby {if end=round or end=landlady or end=after or end=jonah}
+~ bobby
+< Golden Throat, table 1. I've written you a verse
+* > Is it sad? [leverage+7]
+    < It's about a flamingo
+    < So yes
+* > I'm on my way. In boots. ONLY boots [exposure+7]
+    < That's in the verse
+* > Sing it to me now [reputation+7]
+    < I'm at the dentist
+    < Oh, what the heck. Ooooooh
+
+:: echo_iron {if end=stool or end=round or end=wall}
+~ iron
+< Have you got a minute, dear? I've got my elbow on the table
+* > I'll lose [reputation+7]
+    < I know. That's not what it's for
+* > Bare or with sleeves? [exposure+7]
+    < There aren't any sleeves on you, love
+    < There never have been
+* > How far did I get last time? [leverage+7]
+    < Sixteen
+    < I've had it done in cross-stitch
