@@ -1,0 +1,54 @@
+== 3 | The Second-Chance Side | volleyball-second
+
+:: the_back_court
+{if missed_inch}
+You miss the last ball by an inch and lie in the sand laughing in lime while the favourites, who have just beaten you, come under the net and help you up, and court nine applauds all three.
+{/if}
+The second-chance side is played on the back courts. Behind the stands. By the bins. With nobody watching. And the sand is lumpy. And the nets sag. And you play there all morning. Losers' match after losers' match. In lime. Diving. With Juno.
+And at first, nobody watches.
+And then the crowd from court nine finds you. Because they followed you. And sits in the lumpy sand by the bins. And watches. And cheers. Twenty people. Then fifty.
+And between matches, you stand at the edge of the back court. And there's the sea. Right there. Twenty metres away. Blue. Cool. Calm. And you're so hot. And so sandy. And so tired.
+And the next match is in ten minutes. And the sea is right there.
+? On the lumpy-sanded back courts behind the stands by the bins with sagging nets and nobody watching, you play second-chance match after match all morning in lime, diving, until the court nine crowd that followed you finds you and sits by the bins cheering, twenty and then fifty, and between matches at the edge of the court the cool calm blue sea lies twenty metres away while you're hot, sandy and tired with the next match in ten minutes.
+* Stay for the next match and keep fighting back. [kept_fighting] -> the_crowd_court
+* Walk off the back court and run into the sea. [ran_sea] -> sea_end
+* Run into the sea for one minute, then sprint back for the next match. [sea_minute] -> the_crowd_court
+
+:: the_crowd_court
+{if sea_minute}
+You run into the sea for one minute in lime, and come out dripping and cool and laughing, and sprint back up the beach to the back court with the fifty from by the bins running beside you, and win the next match.
+{/if}
+By the afternoon, after winning on the back courts, you're moved to the crowd court. Under the promenade. Right against the sea wall. And on the promenade above, leaning over the railings, the whole city. Thousands of people. Out for the afternoon. Looking down. At the volleyball. For free.
+And when you come onto the crowd court in lime, the promenade sees you. And leans further over.
+And you dive. Every ball. Against the sea wall. In the sand. And every time you dive, the whole promenade above you goes: Ohhh. Thousands of people. Looking down. Like a balcony at a theatre.
+And somebody up there drops a hat. And it floats down. Onto the court. And you pick it up. And put it on. And dive in it.
+And the promenade loves it.
+? After winning through the back courts you're moved to the crowd court under the promenade against the sea wall, where thousands out for the afternoon lean over the railings above to watch for free, leaning further when you come on in lime, the whole promenade going ohhh like a theatre balcony every time you dive against the sea wall, until someone drops a hat that floats down onto the court and you put it on and dive in it.
+* Keep the hat on for the whole match. [kept_hat]
+    You keep the hat on. For the whole match. In lime. Diving. And it falls off. And you put it back. Every time. And the promenade counts. And by the end, it's fallen off eleven times. And you've won. And you throw the hat back up. And someone catches it.
+* Throw the hat back up to the promenade with a bow. [threw_hat]
+    You throw the hat back up. To the promenade. With a bow. In lime. And it goes up. And up. And the owner catches it. And the whole promenade cheers. And then three more hats come down. And you throw them all back.
+* Wave up at the promenade before every serve. [waved_up]
+    You wave up. At the promenade. Before every serve. In lime. And the promenade waves back. Thousands of hands. And it becomes a thing. Wave. Serve. Wave. Serve. And by the end, the promenade is waving before you've even looked.
+-> the_losers_final
+
+:: the_losers_final
+{if spiked_net}
+Your spike goes into the net, the firefighters win, and you drop to the second-chance side with only one match left before the final.
+{elif front_row}
+You dive the wrong way and land in the front row of the stands, in lime, among five hundred people, who catch you and hand you back, laughing, but the point is lost and you drop to the second-chance side.
+{/if}
+The second-chance final is on court one. Beside the stadium. And the winner goes to the stadium. To the final. And the loser goes home.
+And it's against the firefighters. Or the favourites. Whoever came down. And they're good. Very good.
+And the five hundred seats are full. And the promenade crowd has come along the beach. And the court nine crowd. And the bins crowd. All of them. Packed round court one. Chanting. Lime. Lime. Lime.
+And you play the match of your life. Diving. Every ball. In lime. Taped. Scraped. Sand everywhere. And Juno is diving too now. Because you've been diving all day. And it's catching.
+And at the last point, you're one ahead. And their spike comes. And you dig it. Full length. And Juno sets it. And you hit it. And it lands.
+And the stadium court is yours.
+? The second-chance final on court one beside the stadium sends the winner to the final and the loser home, against whichever strong pair dropped down, before five hundred full seats ringed by the promenade, court nine and back court crowds chanting lime, and you play the match of your life diving taped and scraped while your friend dives too because it's catching, until one point ahead you dig their spike full length, she sets it, you hit it, it lands, and the stadium court is yours.
+* Run straight into the stadium without stopping. [ran_stadium]
+    You run straight into the stadium. Without stopping. In lime. Through the players' entrance. And three thousand people see you come out of the tunnel at a run. And stand up.
+* Fall on your back in the sand on court one and lie there laughing first. [lay_laughing]
+    You fall on your back. In the sand. On court one. In lime. And lie there laughing. And Juno falls on top of you. And the crowd round court one climbs over the rope. And picks you both up. And carries you to the stadium.
+* Hug both the players you just beat under the net. [hugged_rivals]
+    You hug both the players you just beat. Under the net. In lime. Covered in sand. And they hug you back. And one of them says: Go and win it. And you say: For you. And the crowd cheers all four of you.
+-> the_stadium_final
