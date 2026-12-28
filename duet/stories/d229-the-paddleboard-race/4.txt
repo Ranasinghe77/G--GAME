@@ -1,0 +1,27 @@
+== 4 | The Way Home | paddle-home
+
+:: the_lighthouse_buoy
+The lighthouse buoy is huge, red, rocking, with a light on top, and every paddler has to go round it. And there's a crowd here, because the judges' boat is anchored beside it. Barnabas. In his captain's hat. With his bell. And a little crowd of officials on his old wooden deck.
+And the champion, Celestine, is just ahead of you. Rounding the buoy. And you're right behind her.
+And you round it together. Side by side. In coral. With the champion in her black rash vest. And the judges' boat sees. And Barnabas stands up. And rings his bell. For no reason. Because he's excited.
+And then he leans over the side. And looks at you. And shouts: You! Coral! I need a finish judge! Mine's seasick! Come aboard and judge it, or race her home! Your choice!
+And ahead, the town beach. The finish. And the promenade, packed. Waiting.
+? Every paddler must round the huge rocking red lighthouse buoy where the judges' boat is anchored with the starter in his captain's hat, his bell and a little crowd of officials on the old wooden deck, and you round it side by side with the champion in her black rash vest, the starter standing to ring his bell from sheer excitement before leaning over to shout that his finish judge is seasick, so you can come aboard and judge it or race her home, with the packed promenade waiting at the town beach finish.
+* Race Celestine home to the town beach. [raced_home] -> first_end
+* Climb aboard the judges' boat and become the finish judge. [climbed_aboard] -> judge_end
+* Race her home, and hand Barnabas your paddle when you pass the boat. [handed_paddle] -> first_end
+
+:: the_fishing_harbour
+{if seal_escort}
+Your seal follows you all the way round the rocks to the harbour mouth, and only turns back when the fishermen on the wall start cheering, as if it had brought you there.
+{/if}
+The fishing harbour is old, stone, with a long harbour wall, and on the wall, the fishermen. In their jumpers. With their pipes. Sitting in a row with their legs over the edge. Watching the race go by below them. As they do every year. Saying nothing.
+And they see you. In coral. Standing on a blue board. Coming round the rocks.
+And they say nothing. And then one of them, the oldest, takes his pipe out of his mouth. And bangs it on the wall. Three times.
+And they all bang their pipes on the wall. Three times. Which is the most anyone's ever heard them do.
+And ahead, the town beach. And the finish. And the promenade, waiting. And you're tired now. Your legs are shaking. The board is wobbling.
+And out to the left, off the harbour mouth, the little island. Green. With a white chapel. And nobody on it.
+? The fishermen in jumpers sit silently in a row with their pipes and legs over the edge of the old stone harbour wall watching the race below as every year, and when you come round the rocks standing in coral the oldest takes out his pipe and bangs it three times on the wall, then they all do, the most anyone has ever heard from them, while ahead lie the town beach finish and waiting promenade, your legs shaking and board wobbling, and off the harbour mouth to the left the little green island with its white chapel and nobody on it.
+* Push on to the finish whatever your legs say. [pushed_on] -> last_end
+* Turn away from the race and paddle out to the island. [to_island] -> island_end
+* Wave to the fishermen and push on for the beach. [waved_fishermen] -> last_end

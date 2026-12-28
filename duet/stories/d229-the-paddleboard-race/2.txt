@@ -1,0 +1,24 @@
+== 2 | Inside or Outside | paddle-lines
+
+:: the_cliff_line
+{if follow_champion}
+You follow the champion, a lean grey woman of fifty-two in a black rash vest, Celestine, who has won nine times, and she glances back at you in coral on her tail and raises an eyebrow, and paddles harder.
+{/if}
+The inside line runs right under the cliffs. Close. The rock towering over you. And the water here is choppy, bouncing off the cliff, slapping your board from both sides. And you wobble. And you stand. And you paddle.
+And above you, on the clifftop path, the town. Right over your head. Looking straight down at you. A coral swimsuit on a blue board on green water under a grey cliff. Like a painting. And they cheer every wobble.
+And ahead, the line splits again. Left, a sea arch. A great hole in the headland. Dark. Echoing. With the waves going through it. Short, if you can stand through it. And right, round the seal rocks. A cluster of black rocks off the point. With seals on them. Calmer. Longer.
+And on the cliff above the arch, a crowd. Because everyone wants to see who goes through the arch.
+? On the inside line right under the towering cliffs the choppy water bounces off the rock and slaps your board from both sides while you wobble, stand and paddle, the town on the clifftop path looking straight down at you like a painting and cheering every wobble, until the line splits again: left through a great dark echoing sea arch where waves go through, short if you can stand, watched by a crowd on the cliff above, or right round the black seal rocks off the point, calmer and longer.
+* Paddle through the sea arch standing up. [through_arch] -> the_sea_arch
+* Go round the seal rocks. [round_seals] -> the_seal_rocks
+* Kneel to go through the arch, then stand up again on the far side. [knelt_arch] -> the_sea_arch
+
+:: the_open_bay
+The outside line goes straight across the open bay, away from the cliffs, out where the water is flat and blue and calm, and the wind is soft, and the boards spread out. And it's quiet. Just the slap of paddles. And your breathing. And the gulls.
+And the spectator boats. Because they're out here. Following the outside line. Dinghies. Fishing boats. The pleasure cruiser, with its upper deck crowded. All of them. Running alongside the paddlers. And they see you. A coral swimsuit. Standing. On a blue board. In the middle of the bay.
+And the pleasure cruiser turns. Slowly. And comes alongside you. Fifty metres off. And its whole upper deck lines the rail. And cheers. And its captain sounds the horn.
+And ahead, the outside line splits too. Left, through the anchored yachts. A crowd of big white boats at anchor, with people on their decks, having breakfast, watching the race. Or right, over the sandbank. Where the water is shallow and green and you can see the bottom, and the boats can't follow.
+? On the outside line straight across the open bay, away from the cliffs where the water is flat, blue and calm and the boards spread out in the quiet of paddles, breathing and gulls, the spectator dinghies, fishing boats and the pleasure cruiser follow along, the cruiser turning to run fifty metres off with its crowded upper deck lining the rail and cheering while its captain sounds the horn, and ahead the line splits left through the anchored white yachts where people breakfast on deck watching, or right over the shallow green sandbank where the boats can't follow.
+* Paddle through the anchored yachts. [through_yachts] -> the_yachts
+* Paddle over the sandbank. [over_sandbank] -> the_sandbank
+* Wave to the cruiser, then cut through the yachts. [waved_cruiser] -> the_yachts
