@@ -1,0 +1,36 @@
+== 3 | The Town | northern-lights-town
+
+:: the_main_street
+{if rolled_snow}
+Snow is still melting off you in the steam as you climb out of the tub for the last time and run for the main street, and the old man with frost in his beard shouts after you that you did it properly.
+{/if}
+The main street runs along behind the quay, and it's packed. The whole town. Shoulder to shoulder. In parkas. In the road. Because the cars have stopped. Because everyone has got out of them. And they're all looking up. And the sky has started.
+Properly started. Green. Huge. A great band of it, from one side of the sky to the other, over the mountains, over the fjord, over the town. Rippling. Like a curtain in a wind. With a pink edge. Moving.
+And you come up from the quay. In red. Steaming. Into the crowd.
+And the crowd parts. Not because it means to. Because people step back. In surprise. A woman in red. In a swimsuit. In the snow. Under the lights. And then they close in behind you. And follow. A little way. To see where she's going.
+And on the corner, the bakery is open. At eleven at night. Warm. Golden. Its windows steamed up. With cinnamon buns in the window.
+And beyond the main street, the old ferry, at the end of the harbour, glowing.
+? On the main street behind the quay the whole town stands shoulder to shoulder in parkas in the road beside cars they've left to look up at a sky that has properly begun, a huge rippling pink-edged green band from horizon to horizon over mountains, fjord and town, and as you come up from the quay in red steaming the crowd steps back in surprise and closes in to follow you, with the bakery on the corner open warm and golden at eleven at night with steamed windows full of cinnamon buns, and the old ferry glowing at the end of the harbour.
+* Walk on through the crowd towards the old ferry. [to_ferry] -> the_old_ferry
+* Duck into the warm bakery to thaw for a moment. [into_bakery] -> window_end
+* Stop in the middle of the road and look up at the lights with everyone, then walk on to the ferry. [middle_road] -> the_old_ferry
+
+:: the_old_ferry
+{if middle_road}
+You stop in the middle of the road in red, steaming, and look up with the whole town, and for a moment nobody looks at you at all, because the sky is doing something nobody has seen in eleven years, and then you walk on.
+{elif ladder_plunge}
+You walk back along the icy pontoon in red, still steaming from the fjord, and along the quay to the old ferry, with the bathers from the floating sauna following you in their towels.
+{/if}
+The old ferry is tied up at the end of the harbour. Big. Old. Rusty. Blue and white. With a funnel. And it's a sauna now. The whole car deck. Benches. Stoves. And windows cut into the side so you can sit in the heat and look at the fjord. And every porthole is glowing.
+And at the gangway, in a captain's cap and a parka, is a woman. Forty-four. Weathered. Grinning. Brita.
+brita: Bought her for one crown, she says. When they retired her. Made her into a sauna. Holds three hundred. Never had more than fifty.
+brita: Tonight, she says, looking past you, I think I'll fill her.
+Because behind you, the crowd that followed you along the main street is still following. Hundreds. In parkas. And it's stopped at the gangway. And it's looking at the woman in red going aboard. And it's looking at the warm glowing ferry. And it's thinking.
+? At the end of the harbour lies the big rusty blue and white old ferry with a funnel, its whole car deck turned into a sauna with benches, stoves and windows cut in the side onto the fjord and every porthole glowing, and the weathered grinning forty-four-year-old skipper in a captain's cap at the gangway says she bought it for one crown, it holds three hundred and has never held more than fifty, and tonight she thinks she'll fill it, as the hundreds who followed you stop at the gangway watching you go aboard and eyeing the warm glowing ferry.
+* Turn round on the gangway and call the whole crowd aboard. [called_crowd]
+    You turn round. On the gangway. In red. And call the whole crowd aboard. And they hesitate. For a second. And then they come. In their parkas. Up the gangway. Hundreds. Into the warm. Pulling off their parkas as they go. And Brita stands at the top. Counting. And laughing. And crying a little.
+* Go aboard alone and sit at a porthole window looking at the fjord. [porthole]
+    You go aboard alone. And sit at a porthole window. In red. In the heat. Looking at the fjord. Green. Shining. And outside, the crowd looks in at you. Through the porthole. A row of faces. And then, one by one, they come aboard too.
+* Climb up to the ferry's bridge with Brita and look down at the crowd from the wheelhouse. [wheelhouse]
+    You climb up to the ferry's bridge. With Brita. And look down at the crowd. From the wheelhouse. In red. Through the glass. And Brita sounds the ferry's horn. Once. Long. And the crowd cheers. And starts to come up the gangway.
+-> the_lights_field

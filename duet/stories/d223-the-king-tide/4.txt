@@ -1,0 +1,37 @@
+== 4 | The Bridge and the Market | king-tide-high
+
+:: the_bridge_top
+{if one_coffee}
+You climb down into the café and drink one coffee standing in the tide at the counter with Lucia, who laughs the whole time, and then you climb back up onto the walkway, dripping, and the café customers on their crates applaud you out.
+{elif coffee_rail}
+Lucia hands you a coffee over the walkway rail, and you drink it walking, in emerald, barefoot, and she shouts after you that you're the first customer she's ever served in a swimsuit.
+{/if}
+The high bridge is the tallest bridge in the town, white stone, steep, with steps up one side and down the other, arching over the grand canal. And it's dry. The only dry place for streets. And on top of it, at the crown, the whole town has stopped. Hundreds of people. To look out over the drowned town. And wait for the turn of the tide.
+And Benedetto is there. In his yellow jacket. At the very top. With his megaphone. Because he calls the turn every year. When the water stops rising. When the sirens stop.
+And you climb the steps. In emerald. Barefoot. Up out of the town. And the crowd on the bridge parts. And you come out at the top. Beside Benedetto.
+And he looks at you. For a long time.
+benedetto: Thirty years, he says. Every king tide. Everyone on the boards. In order. And you, all morning, in a swimsuit.
+benedetto: And it's turning, he says. I can feel it. Look.
+And below, in the canal, the water has stopped. Still. Not rising. Waiting.
+? You've climbed barefoot in emerald up the steps of the steep white stone high bridge over the grand canal, the only dry place for streets, where hundreds of people stand at the crown looking out over the drowned town waiting for the tide to turn, the crowd parts and you come out at the top beside the warden in his yellow jacket with the megaphone he uses every year to call the turn, who says thirty years of everyone on the boards and you all morning in a swimsuit, and that it's turning, as the canal water below stops rising.
+* Take the megaphone when Benedetto offers it and call the turn. [took_megaphone] -> clear_end
+* Stay on the bridge, dry, and watch the tide go out with everyone. [watched_out] -> board_end
+* Stand on the bridge parapet beside Benedetto while he calls it. [parapet] -> clear_end
+
+:: the_flooded_market
+{if into_cafe}
+You step down off the walkway into the café and stand at the counter in the tide with Lucia, who pours you a coffee and laughs and won't take your money, and then you wade out the back of the arcade into the streets.
+{/if}
+The old fish market is a long open hall of stone columns and a wooden roof by the canal, and every king tide the canal comes into it. And it's in it now. Knee deep. Waist deep in the middle. And the fishmongers have their stalls up on stilts. And they're still selling. Of course they are. Fish on ice, on stilts, above the sea, and the customers on a walkway along the middle.
+And you wade in. In emerald. Waist deep. Between the stalls. Under the fish.
+And the fishmongers see you. All of them. In their rubber aprons. Up on their stilts. And stop shouting their prices. One by one. And the market goes quiet. And then starts again. Louder. Shouting at you. Signora! Signora! Fresh! For you! Today!
+And the old woman with the shopping trolley is there, on the walkway, with your boots sticking out of her trolley. And she sees you. And holds one up. And you shake your head. And she laughs.
+And at the far end of the market, beyond the last stall, the long main street, drowned. And at the end of that, the stone steps down into the lagoon.
+? You're wading waist deep in emerald into the long old stone fish market by the canal where the king tide has come in among the columns, the fishmongers in rubber aprons still selling fish on ice from stalls on stilts to customers on the central walkway, every one of them going quiet then louder shouting fresh offers to you, the old woman from the water bus on the walkway holding up one of your boots from her trolley and laughing when you shake your head, with the drowned main street and the steps down into the lagoon beyond the last stall.
+* Buy a lemon from a fishmonger and wade on holding it up. [bought_lemon]
+    You buy a lemon from a fishmonger. Waist deep. In emerald. Reaching up to his stall on stilts. And he won't take your money. And you wade on holding it up. And the whole market cheers the lemon.
+* Wade the length of the market under every stall, saying good morning to each. [every_stall]
+    You wade the length of the market. Under every stall. In emerald. Saying good morning to each fishmonger. And each one says good morning back. And leans down from his stilts. And the last one gives you a flower from behind his ear.
+* Stop at the old woman's walkway and thank her for minding your boots. [thanked_trolley]
+    You stop at the old woman's walkway. And thank her. For minding your boots. In emerald. Waist deep. And she leans on her trolley. And looks down at you. And says: Keep going. I'll bring them to the end. And she does.
+-> the_drowned_street
