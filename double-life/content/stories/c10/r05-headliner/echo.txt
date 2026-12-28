@@ -1,0 +1,67 @@
+:: hook
+"Ladies and gentlemen," says the toaster, "this is your five-minute call."
+You've got one eye open. The curtains have gone up by themselves. There's light. You're lying there bare, in the middle of the bed, the duvet's exited left.
+There's a cough from the wardrobe. They're all in there. You can hear the hangers *settling down*.
+"I've seen her in better *mornings*," whispers a cardigan.
+? "And: legs," hisses the alarm clock from the wings. You've got no steps. The whole wardrobe's leaning forward.
+* Get up. Yawn. "That's all there is." [reputation+7]
+    There's a silence. "She didn't hold it," says the cardigan, quite moved.
+* Jump! Arms up! "TA-DAAA!" Into the lamp. [thrill+7]
+    "BOO," says the lamp. It's swinging. It means that *kindly*.
+* Refuse to go on. Send the pillow. [leverage+7]
+    It's sitting on the edge of the bed, very white. It's a triumph. You're a bit offended.
+
+:: echo_prompter {if end=boo or end=road or end=sign}
+~ prompter
+< Good morning. Cue one: *coffee*. I'm not blackmailing you. It's a habit
+* > What if I don't? [leverage+7]
+    < Then I'll review it
+    < "She lay there, {name}, and I believed her"
+* > Say something nice, Walter [reputation+7]
+    < Your left foot was in time yesterday. Once. I wrote down the *hour*
+* > I'm still in bed. Bare [exposure+7]
+    < No adjectives, please
+
+:: echo_cal {if end=cue or end=silence or end=boo}
+~ cal
+< Stand by
+* > For what? [thrill+7]
+    < I don't know
+    < I just like it when you're standing by
+* > Mmf [reputation+7]
+    < 7:05
+    < Logged
+* > Go [leverage+7]
+    < On my way. I forgot my shoes. That's *your* fault
+
+:: echo_mazie {if end=chorus or end=cue or end=silence or end=sign}
+~ mazie
+< Shoulders
+* > I'm lying down [exposure+7]
+    < I know. I can tell. Shoulders
+* > Ten o'clock? [reputation+7]
+    < Nine thirty for people with an accent
+* > What's your eyebrow doing? [thrill+7]
+    < It's still asleep, honey. Make the most of it
+
+:: echo_lou {if end=fivestars or end=silence or end=boo}
+~ lou
+< This is Lou Pasternak. I'd like to tell somebody that I don't like tapioca
+* > Bravo [thrill+7]
+    < Please
+    < Not before noon
+* > Since when? [leverage+7]
+    < Since 1961, I believe. I'd clapped for it
+* > What do you like today? [reputation+7]
+    < The window. It's open. That's *all*. Is that all right?
+
+:: echo_dixie {if end=road or end=fivestars or end=chorus}
+~ dixie
+< Up, sugar. You look terrible
+* > You can't see me [leverage+7]
+    < I've got an imagination
+* > Thank you [reputation+7]
+    < Don't mention it. I mean it every time
+* > Boo [thrill+7]
+    < Oh that's lovely
+    < From lower down. Again
