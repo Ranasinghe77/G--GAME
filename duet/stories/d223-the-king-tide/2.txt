@@ -1,0 +1,47 @@
+== 2 | The Square | king-tide-square
+
+:: the_square_edge
+{if stepped_down}
+You've waded in from the quay, ankle deep and rising, with the whole single file on the boards above turning to watch you go.
+{elif climbed_up}
+You've walked in from the quay on the boards in the single file, barefoot and emerald among the boots and coats, with the people ahead and behind you slowing to look.
+{/if}
+At the edge of the great main square, you stop. And look.
+It's the biggest square in the town. Huge. Paved. Surrounded by arcades and cafés and an old church with gold on its front and a tall bell tower. And it's full of sea. Silver. Flat. Still. A mirror. With the whole square upside down in it. The arcades. The church. The bell tower. The sky.
+And across it, the walkways. Long lines of them. Raised. Wooden. Criss-crossing. And on every board, people. Hundreds. In boots. In coats. Crossing. In single file. Above the mirror.
+And nobody is in the water. Nobody at all. The mirror is perfect. Untouched.
+And Ines, on the board beside you, says: Well. Up there with them, or down there on your own?
+? At the edge of the town's huge main square, paved, ringed by arcades, cafés and an old gold-fronted church with a tall bell tower, the sea has made a flat still silver mirror holding the whole square upside down, long raised wooden walkways criss-cross above it with hundreds of people in boots and coats crossing single file, nobody at all in the untouched water, and your friend asks whether you'll go up there with them or down there on your own.
+* Walk across the square on the boards with the town. [boards_square] -> the_walkway_square
+* Step down and wade across the mirror on your own. [wade_square] -> the_flooded_square
+* Walk out onto the boards to the middle of the square, then step down into the mirror. [middle_down] -> the_flooded_square
+
+:: the_walkway_square
+The walkway across the square is long and narrow, one board wide, with a thin rail on one side, and it's slow. Single file. Boots. Coats. Shuffling. Nobody can overtake. Nobody can turn round. Everybody is in a line, in order, crossing.
+And you're in the line. In emerald. Barefoot on the wet wood.
+And the line knows. All of it. Ahead and behind. Because people keep turning their heads. And then the people beside them on the next walkway, the parallel one, a few metres away, turn their heads. And then the walkway after that. Until the whole square, every board, every line, is looking at one place. At the woman in emerald on the middle walkway.
+And in the mirror below, upside down, there you are too. Emerald. In the silver. Among the boots.
+And the line in front of you stops. Because a man has stopped to look. And the line behind you stops. And the whole walkway stops. In the middle of the square. With you in the middle of it.
+And below, the water is very close. And very still. And very inviting.
+? You're barefoot in emerald on the wet wood in the middle of a long narrow single-board walkway with a thin rail across the square, shuffling in a single file of boots and coats where nobody can pass or turn, while heads turn along your walkway and the parallel ones until every board in the square looks at you, your upside-down emerald reflection lies in the silver among the boots, the whole walkway stops in the middle of the square because a man has stopped to look, and the still water is very close below.
+* Stay on the board and wait for the line to move, smiling at everyone. [waited_line] -> the_cafe_tables
+* Climb over the rail and drop into the water. [over_rail] -> the_church_porch
+* Sit on the edge of the board with your feet in the water until the line moves, then walk on. [feet_dangle] -> the_cafe_tables
+
+:: the_flooded_square
+{if middle_down}
+You walk out on the boards to the very middle of the square, in emerald, and then step down off the walkway into the mirror, and the whole square hears the splash.
+{/if}
+The water is cold, then not cold. Clear. Knee deep. And under it, the paving stones of the square, old and smooth, perfectly visible. And you walk across them. Slowly. In emerald. Barefoot. Through the mirror.
+And the mirror breaks. Round you. In rings. Spreading out across the whole square. The upside-down church wobbles. The upside-down bell tower shivers. The arcades ripple. And every board in the square, every line of people, feels it, and looks down, and sees the rings, and follows them back to the middle.
+To you. Wading. Alone. Through the drowned square. While the whole town walks above you on boards.
+And from the walkways, a sound. Not a cheer. Not yet. A gasp. A laugh. A whistle. Benedetto's whistle, somewhere, blown in despair.
+And ahead, across the square, the café with its tables on crates. And beyond it, the church, its porch full of water. And the bell begins to ring.
+? You're wading knee deep in clear water across the drowned square's old smooth visible paving stones, barefoot in emerald, breaking the mirror into rings that spread across the whole square, wobbling the upside-down church, bell tower and arcades until every line of people on the boards looks down and follows the rings back to you alone in the middle, gasping, laughing and whistling, with the warden's whistle blowing somewhere in despair, the café with its tables on crates and the flooded church porch ahead, and the bell beginning to ring.
+* Wade straight on towards the church porch as the bell rings. [to_porch]
+    You wade straight on. Towards the church porch. As the bell rings. In emerald. And the rings go out from you. Wider. And the bell rings louder. And somebody on a walkway shouts: They're ringing it for her! And they're not. But it feels like it.
+* Stop in the very middle of the square and stand still until the mirror is perfect again. [stood_still]
+    You stop. In the very middle of the square. And stand still. In emerald. Knee deep. Until the mirror is perfect again. Flat. Silver. With you in it, upside down, in the middle of the upside-down square. And the whole town, on the boards, stands still too. Waiting. And nobody moves.
+* Turn slowly round and wave to every walkway in the square. [waved_walkways]
+    You turn slowly round. Knee deep. In emerald. And wave to every walkway in the square. One by one. And one by one, the walkways wave back. Boots. Coats. Hands. Umbrellas. And the rings spread out from you in every direction at once.
+-> the_church_porch
