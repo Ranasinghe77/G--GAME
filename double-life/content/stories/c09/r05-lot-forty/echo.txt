@@ -1,0 +1,60 @@
+:: hook
+*Tock.*
+"Lot One," says the alarm clock. "A lady in bed. Bare, slightly crumpled. Who'll start me at five more minutes?"
+You open one eye. The room's full. There's the bathrobe, there's the coffee pot, there are both slippers. They've each got a small paddle.
+"FIVE," says the pillow at once.
+"Work," says the briefcase from the corridor. "I'm bidding *work*."
+There's a disgusted murmur.
+? "Against you, madam," the alarm clock says to your bare shoulder. They're all looking at you. The coffee pot's gone quite pink.
+* "TEN minutes. And I dreamt about a lion." [reputation+7]
+    "That's a *truth*," says the clock, moved. "Sold."
+* Throw off the blanket. "Any more bids?" [exposure+7]
+    There's a clatter. All the paddles are up. The briefcase's, too.
+* Refuse to be sold. Buy the clock. [leverage+7]
+    "What d'you want with me?" it's asking in a small voice. You've put it under the pillow. It's snoring.
+
+:: echo_quincy {if end=cold or end=house or end=zero}
+~ quincy
+< Good morning. I've slept badly. I'm rather well. It's raining. All of that's true, I've tested it
+* > I'm fine [thrill+7]
+    < My nose is running, {name}
+    < Try again
+* > I miss you a bit [reputation+7]
+    < Oh
+    < Quite clear. I can smell the *toast*
+* > Estimate for this morning? [leverage+7]
+    < One lady, one sheet, some wear. I'm not selling
+
+:: echo_posy {if end=bellows or end=thirteen or end=buttoned}
+~ posy
+< And one and two and are you up
+* > And three [reputation+7]
+    < You're early
+    < That's new
+* > How many bars have I got left? [leverage+7]
+    < Rests count, too
+    < Take your time. That's an order in Italian
+* > I've got nothing on [exposure+7]
+    < Neither has the organ. I've got its front off. It's *blushing*, I think
+
+:: echo_cordelia {if end=thirteen or end=ride or end=zero or end=buttoned}
+~ cordelia
+< THIS IS YOUR AUNT. I HAVE BEEN GIVEN A MACHINE
+* > Good morning, Aunt Cordelia [reputation+7]
+    < SIT UP STRAIGHT
+    < I can't see you. One assumes
+* > I'm lying down [exposure+7]
+    < So am I. Don't tell anybody
+* > Is it cold enough yet? [thrill+7]
+    < It squeaked this morning. FOUR O'CLOCK. Left lion
+
+:: echo_dolores {if end=house or end=ride or end=bellows or end=cold}
+~ dolores
+< First question: are you awake? Second question: *why*?
+* > Because you're ringing me up [leverage+7]
+    < I ring everybody up now. I'm at Hu
+* > Because it's quiet [reputation+7]
+    < I'm printing that. Front page. It's all I've got. It'll do
+* > Third question? [thrill+7]
+    < There's a THIRD one?
+    < Oh. What are you having on your sandwich
