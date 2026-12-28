@@ -1,0 +1,79 @@
+:: hook
+*07.10. She is asleep. I have warmed the room.*
+You aren't asleep. You've got one eye open. You're lying there bare on the sheet, and there's a pencil scratching by the bed. There's nobody holding it.
+*She has got one eye open*, it's writing.
+You've shut it.
+*She is pretending. She is blushing on the left.*
+You're blushing on the *right* as well. It's put that down, too.
+? "Is it blackmail," you're thinking, "if somebody only wants me to eat a bun?" Yes, writes the pencil. *A small* one.
+* Eat it. Bare, in bed, with crumbs. [exposure+7]
+    *Four bites. She has got sugar on her* knee. *I am not going to mention it.*
+* GRAB it! Write "HAHA"! [thrill+7]
+    *HAHA*, it'd said. It'd looked at that for a long time. *That isn't* my handwriting.
+* Refuse. Turn over. Show it your behind. [leverage+7]
+    *07.11*, it'd written after a pause. Good morning.
+
+:: echo_torkel {if end=torkel or end=coffee or end=page or end=christened}
+~ torkel
+< It is ten past seven. I have not made anybody any coffee. It is *awful*
+* > Then ask me something [reputation+7]
+    < What are you wearing?
+    < I mean: are you warm enough?
+* > I'm at the window. Bare. The ferry says hello [exposure+7]
+    < I can hear her
+    < So can I. I'm on her
+* > What did you want to write just now? [thrill+7]
+    < Nothing
+    < It had got your *knee* in it
+
+:: echo_ragnhild {if end=christened or end=deck or end=bow}
+~ ragnhild
+< You're on at four. Bring your own potato
+* > Aye aye. What does one wear? [exposure+7]
+    < Whistle
+    < *On a string*, if you're shy
+* > Long, long, short [reputation+7]
+    < ...
+    < Don't do that. I'm holding a *soup*
+* > Is there still ice on the ladder? [thrill+7]
+    < Yes
+    < Sit down on it. Then there isn't
+
+:: echo_synne {if end=bow or end=torkel or end=page}
+~ synne
+< Got a plank here. It's got your shoulder in it
+* > Then let it out [reputation+7]
+    < I'm being careful
+    < It's *ticklish*
+* > I've still got gold in places [exposure+7]
+    < I know which
+    < I put it there
+* > Force nine on Thursday. Are you coming? [thrill+7]
+    < I've packed the linseed oil
+    < And a towel. That's for me
+
+:: echo_sverre {if end=torkel or end=deck or end=christened or end=coffee}
+~ sverre
+< Good morning. I'm supposed to write something without a demand in it. It's for a course
+* > And? How's it going? [reputation+7]
+    < This is the ninth draft
+    < "It is raining." Is that all *right*?
+* > Say please [leverage+7]
+    < Pl
+    < I'll need another week
+* > It's raining here, too. I'm standing in it. Bare [thrill+7]
+    < I'd have charged you for that, once
+    < Is it nice?
+
+:: echo_board {if end=minutes or end=bow or end=deck or end=page}
+~ board
+< Item 1: is it warm? All those in favour?
+* > Aye. I've already taken everything off [exposure+7]
+    < Seconded
+    < We're out of *hangers*
+* > Item 2: who's got something to confess? [leverage+7]
+    < Eleven hands
+    < This'll run on till lunch
+* > I move that we slide [thrill+7]
+    < Carried!
+    < WIIIIIII
