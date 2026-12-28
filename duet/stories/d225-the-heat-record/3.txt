@@ -1,0 +1,64 @@
+== 3 | The River | heat-record-river
+
+:: the_river_steps
+{if in_jet}
+You're still dripping from the hydrant jet, and the fire crew's applause is still in your ears, as you come down the street to the river.
+{elif catwalk}
+You come out of the bottom of the park straight off your catwalk, with the lawns still applauding behind you.
+{/if}
+The river runs through the middle of the city, wide, slow, brown-green, glittering, and along its bank, the river steps. Wide stone steps going down into the water, the whole length of the embankment. And on them, the whole city. Thousands and thousands of people. Sitting. Lying. Paddling. Up to their knees. In the heat.
+And above the steps, on the bridge, a huge old thermometer. On a tower. With a dial. And the needle is on forty-five. One degree above the record. And a crowd under it, watching it.
+And downriver, round the bend, you can see the old floating baths. White. Wooden. With a diving tower. And flags.
+And there are three ways to get there. The river ferry, at the landing, packed. The city beach, a strip of trucked-in sand on the bank, packed. Or across the bridge, where there's a fountain jet in the middle of it.
+And Zainab, fanning herself with the carrier bag, says: Pick one. I'm melting.
+? Along the wide slow glittering brown-green river through the middle of the city the whole length of the embankment is wide stone steps into the water packed with thousands sitting, lying and paddling in the heat, a crowd under the huge old dial thermometer on its tower above the bridge watches the needle sit on forty-five, one above the record, the old white wooden floating baths with a diving tower and flags lie downriver round the bend, and three ways lead there: the packed ferry, the packed city beach of trucked-in sand, or across the bridge past a fountain jet, and your friend tells you to pick one, she's melting.
+* Take the river ferry down to the baths. [took_ferry] -> the_ferry_deck
+* Walk along the city beach to the baths. [took_beach] -> the_city_beach
+* Cross the bridge past the fountain jet. [took_bridge] -> the_fountain_bridge
+
+:: the_ferry_deck
+The river ferry is an old wooden boat, open-decked, with benches, and a striped awning, and it's packed. Three hundred people. On the benches. Standing. Hanging off the rails. In the heat. Fanning. And there's one space left. Right at the front. On the bow. In the sun. Where nobody will stand because it's too hot.
+And you stand there. On the bow. In tangerine. In the sun.
+And the ferry pulls out. Into the river. And goes down it. Slowly. Past the river steps. Thousands of people on them. Who look up. At the ferry going by. And see, on the very front of it, like a figurehead, the woman in orange.
+And they wave. All of them. All along the steps. As the ferry goes by. A wave running down the embankment.
+And the ferry captain, an old man in a vest, comes out of his little cabin, and looks at you on his bow, and sounds his horn. Twice.
+? The old open-decked wooden river ferry under its striped awning is packed with three hundred people on benches, standing and hanging off the rails, the only space left the sun-blasted bow where nobody will stand, so you stand there in tangerine as the ferry pulls slowly down the river past thousands on the steps who look up to see you on the front like a figurehead and wave in a wave running down the embankment, while the old captain in a vest comes out of his cabin, looks at you on his bow and sounds his horn twice.
+* Wave back to the whole embankment from the bow. [waved_bow]
+    You wave back. To the whole embankment. From the bow. In tangerine. Both arms. And the embankment roars. And the three hundred people on the ferry behind you start waving too. And the whole river is waving.
+* Sit on the very tip of the bow with your feet over the water. [bow_tip]
+    You sit on the very tip of the bow. With your feet over the water. In tangerine. And the river splashes up. Cool. On your feet. And the ferry goes on. And the captain shouts: Hold on! And you do. And the embankment cheers you round the bend.
+* Ask the captain if you can sound the horn yourself. [ferry_horn]
+    You ask the captain. If you can sound the horn yourself. And he lets you. And you pull the cord. In tangerine. On the bow. And the horn goes. Long. Over the whole river. And the whole embankment cheers.
+-> the_floating_baths
+
+:: the_city_beach
+The city beach is a long strip of sand on the riverbank, trucked in for the summer, with deckchairs and umbrellas and a volleyball net and a bar in a shipping container. And it's packed. Every square metre. Towels. Deckchairs. People. Lying in the sun. In swimsuits, some of them. The only other swimsuits in the city.
+And you walk along it. In tangerine. On the sand. Between the towels.
+And the beach, which is full of swimsuits, still looks. Because yours has walked across the whole city to get here. And they know. Because the whole city knows by now. The woman in orange from the office tower. And here she is.
+And the volleyball game stops. And the bar stops. And a man on a deckchair takes off his sunglasses.
+And someone at the volleyball net shouts: Play! Play with us!
+? You're walking in tangerine along the long packed strip of trucked-in sand on the riverbank among deckchairs, umbrellas, a volleyball net and a bar in a shipping container, past people in the only other swimsuits in the city, who still look because the whole city now knows about the woman in orange who walked here from the office tower, so the volleyball game and the bar stop, a man on a deckchair takes off his sunglasses, and someone at the net shouts for you to play.
+* Play one point of volleyball with the whole beach watching. [played_point]
+    You play one point. Of volleyball. With the whole beach watching. In tangerine. And you jump. And hit it. And it goes straight into the net. And the whole beach cheers anyway. Louder than if it had gone over.
+* Walk the whole length of the beach along the water's edge. [water_edge]
+    You walk the whole length of the beach. Along the water's edge. In tangerine. With your feet in the river. And every towel you pass, someone sits up. And by the end of the beach, the whole beach is sitting up. Watching you go.
+* Lie down on the sand in the middle of the beach for one minute in the sun. [lay_sand]
+    You lie down on the sand. In the middle of the beach. For one minute. In the sun. In tangerine. And the towels round you shuffle back. To give you room. And watch. And somebody times it. And at sixty seconds, the beach applauds.
+-> the_floating_baths
+
+:: the_fountain_bridge
+The bridge is old, stone, with lamp posts, and in the middle of it, in the very centre, a fountain. A single jet. Shooting up from the parapet. High. Arching out over the river and falling into it. And under the arch of water, people are walking. Getting splashed. Screaming.
+And at the end of the bridge, the thermometer tower. And the crowd under it. Watching the needle. Forty-five. Forty-five and a half.
+And you walk across the bridge. In tangerine. Through the crowd. To the fountain.
+And under the arch. Where the water falls.
+And the crowd on the bridge sees you. And the crowd under the thermometer sees you. And the people on the river steps below, thousands, look up. And see. The woman in orange. On the bridge. Under the fountain. In the spray.
+And the needle on the thermometer goes to forty-six.
+And the crowd under the tower screams. A new record. Again.
+? On the old stone bridge with lamp posts a single fountain jet shoots up from the parapet in the very centre and arches out to fall into the river, splashing screaming walkers beneath, while at the bridge's end the crowd under the thermometer tower watches the needle at forty-five and a half, and as you walk through in tangerine to stand under the falling arch the crowds on the bridge, at the tower and on the river steps below all look up to see you in the spray just as the needle goes to forty-six and the tower crowd screams a new record again.
+* Stand under the arch of water with your arms up for the new record. [arms_record]
+    You stand under the arch of water. With your arms up. For the new record. In tangerine. In the spray. And the whole river sees. And cheers. As if you'd made it happen. And someone on the steps shouts: She broke it!
+* Climb onto the parapet beside the jet and stand above the river. [parapet_jet]
+    You climb onto the parapet. Beside the jet. And stand. Above the river. In tangerine. In the spray. And the river steps go silent. Thousands of people. And then they roar. And you climb down. And walk on.
+* Walk through the arch slowly, then on towards the baths without stopping. [walked_through]
+    You walk through the arch. Slowly. In tangerine. Getting soaked. And on. Towards the baths. Without stopping. And the crowd under the thermometer turns to watch you go. And forgets to look at the needle.
+-> the_floating_baths
