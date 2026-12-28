@@ -1,0 +1,18 @@
+== 5 | The Boat | hostel-boat
+
+:: the_party_boat
+{if duet_mae}
+Mae is still glowing from the duet as you walk up the gangplank together, and she keeps saying I did that, I actually did that.
+{elif sang_table}
+The waterfront is still singing your chorus as you climb the gangplank.
+{/if}
+The party boat is old and wooden and painted blue and white, with a lower deck full of dancing and an upper deck open to the sky, and a captain at the top of the gangplank. Stelios. Fifty-five. White shirt. Captain's hat. A cigar he isn't smoking.
+He looks at you. In sea green. At the gangplank.
+stelios: Twenty years, he says. Twenty years I take this boat out to the rock and back, every night. I hear about the dare at the bar. I don't believe it.
+stelios: The boat goes out now. You come?
+And the boat goes out. Into the bay. With two hundred people on it. And the island lit up behind. And the moon. And the rock, ahead, black and flat in the silver water.
+And at the stern, on the bench, an old woman in a black dress, with a walking stick, watching you. Vasso. Who founded the hostel. Who pinned the dare.
+? You've reached the old blue and white wooden party boat with a dancing lower deck and an upper deck open to the sky where its fifty-five-year-old captain says he heard about the dare at the bar and didn't believe it, the boat goes out into the moonlit bay with two hundred people towards the flat black rock with the island lit up behind, and on the stern bench sits the old woman in a black dress with a walking stick who founded the hostel and pinned the dare, watching you.
+* Climb up to the top deck. [to_top] -> deck_end
+* Go and sit with Vasso at the stern. [sat_vasso] -> board_end
+* Dance on the lower deck, then climb to the top deck. [danced_lower] -> deck_end
