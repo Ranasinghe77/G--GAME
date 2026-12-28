@@ -1,0 +1,38 @@
+== 3 | The Last Shot | music-video-last
+
+:: the_last_shot
+Out on the seafront, the afternoon is going. The sun is low. Gold. And the song has thirty seconds left. The last chorus. And the ending.
+And Bartholomew stands on the pavement with his camera. And looks up the hill. At the water tower. Old. Brick. Tall. On top of the hill above the town. With an iron ladder up the side and a flat top. Where you could stand. With the whole town and the sea below you. In the last of the light.
+And he looks the other way. Down the seafront. At the pier. Long. Wooden. Going out into the gold sea. With the beach beside it. Where you could walk to the very end. Or off it.
+And he says: Thirty seconds. One shot. One take. Up there or out there.
+And the band waits. With their instruments. And Ezra, the singer, says, quietly, the first thing he's said to you all day: The song's about a summer that never happened. Make it happen.
+? On the seafront the low gold afternoon is going with thirty seconds of the song left, the last chorus and the ending, and the director looks up the hill at the old tall brick water tower with an iron ladder and a flat top where you could stand above the whole town and sea in the last light, then down the seafront at the long wooden pier into the gold sea with the beach beside it where you could walk to the end or off it, and says one shot, one take, up there or out there, while the band waits and the singer says quietly, for the first time all day, that the song is about a summer that never happened and you should make it happen.
+* Climb the water tower for the last shot. [to_tower] -> the_water_tower
+* Walk out along the pier for the last shot. [to_pier] -> the_pier
+* Ask Ezra which he'd choose, and do that: the pier. [ezra_chose] -> the_pier
+
+:: the_water_tower
+The water tower is at the top of the hill, behind a fence with a gap in it, and the iron ladder goes up the side. Old. Rusty. Forty rungs. And at the top, a flat brick roof. With a little rail. And the whole world below.
+And you climb. In teal. In sandals. Rung by rung. And Bartholomew films from the bottom. Looking up. At you going up into the gold sky.
+And the band, at the foot of the tower, plays the last chorus. Loud. And the town below hears it. And comes out. Into the streets. Onto the balconies. Looking up the hill. At the tower. And the woman in teal climbing it.
+And you reach the top. And stand. On the flat brick roof. In teal. In the last of the sun. With the whole town below. And the sea. And the pier. And the sun going down into the sea.
+And the town is looking up. All of it. Every street.
+And Bartholomew shouts up: Ten seconds! And then: Do you want the camera? Throw me your sandals and I'll throw you the camera.
+? The water tower at the top of the hill, reached through a gap in a fence, has a rusty forty-rung iron ladder up its side to a flat brick roof with a little rail above the whole world, and you climb in teal and sandals rung by rung while the director films you rising into the gold sky from below and the band at the foot plays the last chorus loud enough that the town comes out into streets and onto balconies to look up the hill, until you stand on the roof in the last sun over the town, the sea, the pier and the sinking sun with every street looking up, and the director shouts ten seconds and offers to throw you the camera.
+* Stand with your arms open over the town as the sun goes down. [arms_open] -> frame_end
+* Take the camera and film the last shot yourself. [took_camera] -> chair_end
+* Stand at the rail and wave down at the whole town as the song ends. [waved_town] -> frame_end
+
+:: the_pier
+{if ezra_chose}
+Ezra looks at the pier for a long time, and says the summer in the song ended at the end of a pier, and that's where it should end, and you nod and walk.
+{/if}
+The pier is long and wooden and old, going straight out into the sea, with railings and lamps and benches, and at this hour it's full. People walking. Fishing. Sitting on the benches. Watching the sunset. And at the very end, a wide platform. And the sea. Gold. All the way to the sun.
+And you walk out along it. In teal. In sandals. Slowly. In the middle. Like a tide.
+And Bartholomew walks backwards in front of you. Filming. And the band walks behind. Playing the last chorus. And the pier stops. Every bench. Every fishing rod. Every person walking. And turns. To watch the woman in teal walk out to the end of the pier with a band behind her.
+And at the end, the platform. And the rail. And below it, the sea. Deep. Gold. Warm. And the beach beside the pier, gold sand, empty now.
+And the sun is touching the sea. And there's a cloud. Coming. Grey. Towards the sun.
+? The long old wooden pier of railings, lamps and benches runs straight out into the gold sea crowded with evening walkers, anglers and sunset watchers, and you walk slowly down its middle in teal and sandals like a tide with the director walking backwards filming and the band behind playing the last chorus while every bench, rod and walker turns to watch, until at the end's wide platform you reach the rail above the deep warm gold sea beside an empty golden beach, with the sun touching the water and a grey cloud coming towards it.
+* Climb down the ladder at the end and swim out into the gold. [swam_out] -> swim_end
+* Stand at the rail and wait for the cloud to pass. [waited_cloud] -> light_end
+* Turn your back to the sea and face the whole pier as the song ends. [faced_pier] -> light_end

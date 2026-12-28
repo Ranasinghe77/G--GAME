@@ -1,0 +1,22 @@
+== 4 | The Evening | travel-show-evening
+
+:: the_island_square
+{if ran_down}
+You run down the volcano in the dusk in saffron, sliding on the black stones, past the shrine and the old man who waves, through the vineyards where the pickers cheer, and into the square as the lamps come on.
+{elif presented_surf}
+You present the piece standing in the surf on the black sand, in saffron, with the white water round your knees, in one take, and then walk back up the cliff path to the square.
+{elif lay_sand}
+You lie down on the black sand in saffron and present the piece lying on your back looking up at the camera, which Gus holds over you, and then walk back to the square with black sand all down your back.
+{elif rang_once}
+You ring the auction bell once for the camera, in saffron, and the whole shed cheers, and you hand it back and walk the long road back to the square.
+{/if}
+The evening square is in the middle of the harbour town. A little square of white stone with a church and a big old tree in the middle. And under the tree, a long table. Very long. Made of all the tables on the island, end to end. With white cloths. And candles. And food. Fish. Bread. Wine. Tomatoes. Olives. Everything. And the whole island sitting at it.
+And Lucinda at the head of it. In her black dress. Waiting.
+And you come into the square. In saffron. With the microphone. And the whole table turns round.
+And Lucinda stands up. And says: There's a place. Next to me.
+And Gus says, quietly: The light's nearly gone. One more piece to camera. To end the episode. Or not.
+And the candles flicker. And the island waits.
+? The evening square in the middle of the harbour town is a little white-stone square with a church and a big old tree under which a very long table of every table on the island end to end under white cloths and candles is laden with fish, bread, wine, tomatoes and olives and the whole island sits, your café host waiting at its head in her black dress, and when you come in in saffron with the microphone the whole table turns, she stands to offer the place beside her, the cameraman says quietly the light is nearly gone and asks for one more piece to end the episode or not, and the candles flicker as the island waits.
+* Put the microphone down, sit at the table, and eat with the island. [sat_table] -> table_end
+* Present one last piece to camera from the head of the table. [table_piece] -> table_end
+* Hand the microphone to Lucinda and let her end the episode. [lucinda_mic] -> table_end

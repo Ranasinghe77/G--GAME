@@ -1,0 +1,33 @@
+== 3 | The Top | ferrata-top
+
+:: the_chimney
+{if rested_overhang}
+You rest at the top of the overhang, hanging in your harness, and wave down to the lake, and the lake waves back, and then you climb on.
+{/if}
+The chimney is the last steep part. A crack in the cliff. Wide enough for a body. Going straight up. Forty metres. With rungs in both walls. And you climb up inside it. Back to one wall. Feet on the other. Rungs. Cable. Clip. Clip.
+And inside the chimney, you can't see the lake. Just rock. Grey. Close. And a strip of blue sky at the top.
+And then you come out of it. At the top. Into the sun. Onto a ledge. Near the summit.
+And there's the hut. Twenty metres above you. Wooden. Red roof. Flag. And a bell on a post outside it. And a woman standing by the bell. In an apron. Waiting.
+And between you and the hut, one more ladder.
+And beside the ladder, a little ledge. With a bench. The rescue ledge. Where climbers who can't go on wait for a guide.
+And you're tired. So tired. Your arms. Your legs. And the lake is below you. All of it. Four hundred metres down.
+? The chimney is the last steep part, a body-wide crack climbing straight up forty metres with rungs in both walls where you climb back against one wall and feet on the other, clipping, seeing only close grey rock and a strip of blue sky, until you come out into the sun onto a ledge near the summit with the red-roofed wooden hut, its flag and a bell on a post twenty metres above, an aproned woman waiting by the bell, one more ladder between you, and beside it the little rescue ledge with a bench where climbers who can't go on wait, as you stand utterly tired four hundred metres above the lake.
+* Climb the last ladder to the hut and the bell. [last_ladder] -> the_summit
+* Sit down on the rescue ledge and rest. [rescue_rest] -> rescue_end
+* Sit on the rescue ledge for one minute, then climb the last ladder. [one_minute] -> the_summit
+
+:: the_summit
+{if one_minute}
+You sit on the rescue ledge for one minute, in jade, with your legs over the four hundred metres, and Tobiah sits beside you, and then you get up and climb the last ladder.
+{/if}
+The last ladder. Twenty rungs. And at the top, a lip of rock. And the hut. And the woman by the bell. Sixty-seven. Tall. Grey plait. In an apron. Brunhilde. Who has kept the hut for thirty summers and rings the bell once for every climber. Exactly once.
+And you climb over the lip. In jade. In your harness. Onto the summit. And stand up.
+And the whole world is below you. The lake. Turquoise. The town. The boats. The beach. The mountains. All of it. And the sky over all of it.
+And Brunhilde looks at you. In jade. Scratched. Dusty. Grinning. With your helmet on.
+brunhilde: Thirty summers, she says. Once for every climber. Never twice.
+And she puts her hand on the bell rope.
+And then looks at you. And at the lake, far below, where, you can see, every boat has turned to face the cliff. And then back at the rope. And holds it out. To you.
+? At the top of the last twenty-rung ladder you climb over a lip of rock onto the summit in jade and harness and stand up with the whole turquoise lake, town, boats, beach, mountains and sky below you, while the tall sixty-seven-year-old hut keeper with a grey plait and an apron who has rung the bell exactly once for every climber in thirty summers looks at you scratched, dusty and grinning, puts her hand on the bell rope saying once for every climber and never twice, then glances at the lake where every boat has turned to face the cliff, and holds the rope out to you.
+* Let Brunhilde ring the bell for you, once. [her_bell] -> bell_end
+* Take the bell rope yourself. [took_rope] -> rope_end
+* Take the rope with her, both hands together, and ring it once. [together_bell] -> bell_end

@@ -1,0 +1,52 @@
+== 3 | The Second Chances | game-show-chances
+
+:: the_mud_pit
+{if knocked_off}
+The arm takes you at the knees, in crimson, and you fly off the post into the pool, and on the big screen it replays three times in slow motion while two thousand people cheer the most beautiful fall of the series.
+{elif ducked_sweeper}
+You duck under the arm and fall in sideways, in crimson, a splash so big it reaches the front row, and the big screen replays it from four angles.
+{/if}
+The second chance is the mud pit. A long trough beside the pool, full of thick brown mud, with a rope net over the top. And you have to crawl. Under the net. Through the mud. To the other end. In under a minute. Or you're out.
+And you climb out of the pool. In crimson. Dripping. And walk to the mud pit. And the stands know what's coming. And so does the big screen. Which zooms in.
+And you look at the mud. And at your crimson swimsuit. And at the stands.
+And you get in.
+And it's thick. Warm. Heavy. And it gets everywhere. And you crawl. Under the net. In the mud. Pulling. Kicking. And the stands are screaming. And the clock is going.
+And halfway, you're stuck. Thick in it. And the clock says twenty seconds.
+? The second chance is the mud pit, a long trough of thick brown mud beside the pool under a rope net that you must crawl through end to end in under a minute or go out, so you climb dripping in crimson from the pool, the stands and the zooming screen knowing what's coming, look from the mud to your swimsuit to the crowd, and get in, crawling warm, heavy and everywhere-reaching under the net while the stands scream and the clock runs, until halfway you're stuck thick in it with twenty seconds left.
+* Haul yourself through with everything you have. [hauled_mud] -> the_big_balls
+* Stop crawling, sit up in the mud, and wave at the stands. [waved_mud] -> mud_end
+* Roll over onto your back and push through the rest of the way. [rolled_mud] -> the_big_balls
+
+:: the_big_balls
+{if jumped_sweeper}
+You jump with everything you have, and the arm goes under you, and the whistle goes, and you're the first contestant this series to beat the sweeper without falling, and the stands go up like a wave.
+{elif hauled_mud}
+You haul yourself out of the far end of the mud pit with two seconds left, brown from head to foot with a stripe of crimson showing, and the stands roar, and you run straight through a hose and on to the balls.
+{elif rolled_mud}
+You roll onto your back in the mud and push through the rest of the way, and slide out of the far end on your back with one second left, and the stands lose their minds.
+{/if}
+The giant red balls. Four of them. Huge. Inflatable. Each the size of a car. Floating on the pool in a row. Bobbing. Slippery. And you have to jump from a platform onto the first. And bounce. Across all four. To the far platform. And nobody, this series, has done it.
+And Dashiell, on his stage, in his white suit: The big red balls, ladies and gentlemen. Nobody gets across. Nobody.
+And you stand on the platform. In crimson. Or crimson and mud. And look at the balls. And at the stands. Two thousand faces. And the big screen. You. The size of a house.
+And you jump.
+And land on the first. And it rolls. And you bounce. To the second. And it rolls the other way. And you bounce. To the third. And you're sliding. Sliding off.
+? The four huge car-sized slippery inflatable red balls bob in a row on the pool between two platforms, and nobody this series has bounced across all four, as the white-suited host reminds the crowd, so you stand on the platform in crimson, perhaps with mud, look at the balls, the two thousand faces and your house-sized self on the screen, and jump, landing on the first as it rolls, bouncing to the second as it rolls the other way, then to the third, where you're sliding off.
+* Throw yourself at the fourth ball. [threw_fourth] -> the_ad_break
+* Slide off and fall into the pool. [slid_off] -> the_long_slide
+* Hug the third ball and let it roll you round and into the water. [hugged_ball] -> the_long_slide
+
+:: the_long_slide
+{if slid_off}
+You slide off the third ball, in crimson, and go into the pool with a splash, and the big screen shows you sliding off in slow motion, very slowly, and the stands sigh and then cheer.
+{elif hugged_ball}
+You hug the third ball, in crimson, arms and legs round it, and it rolls you slowly over and into the water, and the big screen shows it from below, through the water, and the stands are helpless.
+{/if}
+The second second chance is the long slide. A huge yellow water slide, steep, from a tower thirty feet high, down into the far end of the pool. And at the bottom, you have to hit a target. A floating red ring. And land inside it. Or you're out.
+And you climb the tower. In crimson. Dripping. Up the ladder. Thirty feet. And at the top, you can see everything. The whole film lot. The stands. The pool. The big screen. And the sky. Blue. Huge. And beyond the lot, the fields.
+And you sit at the top of the slide. And the stands go quiet. And the big screen shows you from the front. In crimson. Looking down.
+And you go.
+And it's fast. So fast. Down the yellow. Water everywhere. And you fly off the end. Out over the pool. And the red ring is right there. Below you.
+? The second second chance is the huge steep yellow water slide from a thirty-foot tower into the far end of the pool, where you must land inside a floating red target ring or go out, so you climb dripping in crimson to the top, seeing the whole film lot, stands, pool, screen, the huge blue sky and the fields beyond, sit at the top as the stands go quiet and the screen shows you looking down, and go, flying fast down the yellow and off the end out over the pool with the red ring right below you.
+* Twist in the air and land inside the ring. [hit_ring] -> the_ad_break
+* Miss the ring and swim away across the pool. [swam_away] -> slide_end
+* Land in the ring, then swim one victory length before climbing out. [ring_length] -> the_ad_break
