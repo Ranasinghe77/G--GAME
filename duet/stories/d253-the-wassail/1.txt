@@ -43,7 +43,18 @@ And across the yard, the farmhouse kitchen door. Open. Warm. Firelit. With a big
 ? Then comes the bowl, huge, old, carved wooden with handles and full of steaming spiced hot cider with apples and toast floating in it, carried by the strong fifty-six-year-old wassail master in a long red hooded cloak with ivy in her hair, slowly round the fire as everyone lifts it, drinks with faces in the steam, says wassail and passes it on, until she holds it out to you in forest green and you lift its heavy heat smelling of apples, cloves, ginger and something stronger, drink it hot, sweet and strong all the way down so you're warm all over for the first time, and say wassail as the yard roars it back, while across the yard the warm firelit kitchen door stands open on a big old range, a rocking chair, a window onto the orchard and your friend's coat on the hook.
 * Drink again, and lift the bowl high for the whole yard. [lifted_bowl]
     You drink again. And lift the bowl. High. Over your head. For the whole yard. In forest green. In the firelight. With the steam rising off it. And the yard roars. Wassail! And Tamar laughs. And takes it back. Before you drop it.
-* Go into the warm kitchen and watch from the window. [into_kitchen] -> kitchen_end
+* Go into the warm kitchen and watch from the window. [into_kitchen] -> the_farm_kitchen
 * Pass the bowl to the big man with the drum. [passed_drum]
     You pass the bowl. To the big man with the drum. In forest green. And he drinks. Enormously. And says the word. Enormously. And bangs the drum. And Tamar says: That's enough for him. And the yard laughs.
 -> the_lanterns
+
+:: the_farm_kitchen
+You go into the kitchen. In forest green. Out of the cold. And it's warm. So warm. The old range glowing red behind its iron door. A rocking chair beside it with a cushion. A long scrubbed table with bread and cheese and a pie. The smell of baking and woodsmoke. And Briar's coat on its hook by the door.
+And you stand by the range. And the heat comes into you. Slowly. Into your hands. Your arms. Your face. And you could stay here all night.
+And through the window, the yard. The bonfire. And the village lighting its lanterns from it. A hundred little lights. Forming up. Two by two. And going. Across the yard. Towards the orchard gate. Without you.
+And the kitchen door is still open. And the cold is coming in through it. And the song is going away with the lights.
+And an old woman at the table, cutting bread, who has watched forty wassails from this kitchen, looks at you over her glasses. And says: You can catch them up. They're slow. They stop at every tree. Or you can sit. Nobody'll think the less of you.
+? You go into the warm kitchen out of the cold, with the old range glowing red behind its iron door, a cushioned rocking chair beside it, a long scrubbed table of bread, cheese and pie, the smell of baking and woodsmoke and your friend's coat on its hook, and stand by the range as the heat comes slowly into your hands, arms and face, while through the window the village lights a hundred lanterns from the bonfire and goes two by two across the yard to the orchard gate without you, the open door letting in the cold as the song goes away with the lights, until an old woman cutting bread at the table who has watched forty wassails from this kitchen tells you over her glasses that you can catch them up because they're slow and stop at every tree, or you can sit and nobody will think the less of you.
+* Sit in the rocking chair by the range and watch from the window. [sat_rocker] -> kitchen_end
+* Warm through, then run out and catch them up at the old tree. [late_noise] -> the_noise
+* Stay until you hear the last song begin, then run out to join it. [late_song] -> the_last_song
