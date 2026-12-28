@@ -1,0 +1,73 @@
+== 6 | The Tower | lifeguard-tower
+
+:: the_tower
+{if board_rescue}
+You grab a rescue board on the way in and paddle out on it, which is slower, and get Dougal onto it, which is hard, and paddle him back, which is slower still, and the crowd cheers you in, and the clock says you're over.
+{elif steady_rescue}
+You swim out steady and careful, the way Siobhan showed you, and reach Dougal and turn him and tow him back, and it's a good rescue, and the clock says it's three seconds over.
+{/if}
+The tower is white and tall at the top of the beach, with steps up to its platform, and the competitors who have passed are going up the steps one by one to get their red caps from Dougal at the top.
+And you're not one of them. By seconds.
+And you sit down. On the bottom step. In red. Dripping. With fourteen still on your arm. And watch them go up.
+And at the foot of the tower, in a deckchair, an old woman. Ninety. In a navy cardigan. With a brass whistle on a cord round her neck. Win.
+She looks at you. For a long time.
+? The competitors who passed are going up the steps of the tall white lifeguard tower one by one to get their red caps from the chief lifeguard at the top, you missed by seconds and sit on the bottom step in red dripping with fourteen still on your arm, and in a deckchair at the foot of the tower a ninety-year-old woman in a navy cardigan with a brass whistle on a cord round her neck looks at you for a long time.
+* Stay on the step alone and watch the others get their caps. [stayed_step] -> steps_end
+* Go and sit on the sand beside Win's deckchair. [sat_win] -> whistle_end
+* Climb up the tower steps anyway to clap the others at the top. [clapped_top] -> steps_end
+
+:: cap_end
+You pass the trials, and the chief lifeguard puts the red cap on your head at the top of the tower while five thousand people on the sand cheer number fourteen.
+You run. Into the surf. In red. And swim. Flat out. Fifty metres. And reach him. And turn him. And get your arm across his chest the way Siobhan showed you on the hut floor last week. And swim him back. Kicking. Through the waves. And drag him up the sand. And drop to your knees beside him.
+And Dougal opens one eye. And looks at the clock. And opens the other eye.
+And sits up. And takes the loudspeaker from Siobhan. And says, lying on the sand, dripping: Fourteen. Under the time.
+And five thousand people go absolutely mad.
+And you climb the tower. The white steps. In red. With sand on your knees. To the platform at the top. And Dougal is there. And puts a red cap on your head. And shakes your hand.
+And you turn round. And the whole beach is below you. Five thousand people. Cheering number fourteen. Waving towels. Windbreaks. Ice creams. And the sea beyond.
+And Siobhan, at the bottom of the tower, who failed three times, is shouting louder than anyone.
+And at the foot of the tower, the old woman in the deckchair blows her brass whistle, once, long, the way she used to when she was the only lifeguard on the beach.
+!end the_red_cap
+
+:: swim_end
+You jump off the end of the old pier mid-trials and swim away along the coast past the whole beach, and leave the trials behind.
+{if dove_away}
+You dive headfirst off the ten-metre platform, in red, and the beach gasps, and you slice into the green water and come up a long way out.
+{elif rail_away}
+You climb onto the platform rail and stand on it, ten metres up, in red, with the whole beach holding its breath, and then jump.
+{else}
+You jump, feet first, ten metres, in red, and the beach screams, and you go deep into the green and come up laughing.
+{/if}
+And you don't swim back.
+You turn. Away from the pier. Away from the beach. And swim. Along the coast. In red.
+And behind you, the loudspeaker. Dougal. Fourteen? Fourteen, come back, that's not the course. And then, after a pause, laughing: Fourteen has left the trials, folks.
+And the beach. Five thousand people. Watching a red swimsuit swim away from them along the coast. And cheering.
+And the cliffs. Going past. Grey. Green on top. Gulls. And coves. Small. Empty. Sand. And the swell, long and slow, lifting you. And the sun.
+And you swim. And float. And swim. Past the first cove. The second. And the next beach comes round the headland. Small. Quiet. With a café. And a dog.
+And you walk out of the sea onto it, in red, with fourteen still on your arm, and sit down on the sand, and an hour later a red jet ski comes round the headland with Siobhan on the back, waving a red cap she has no right to give you, and throws it to you anyway.
+!end the_long_swim
+
+:: steps_end
+You miss the time by seconds in the last drill and sit alone on the tower steps while the others get their caps.
+{if clapped_top}
+You climb up the tower steps anyway and clap every one of them as they get their caps at the top, in red, and they all shake your hand, and then you come back down to the bottom step.
+{/if}
+And you sit. On the bottom step. In red. With fourteen on your arm. And watch.
+The rookie lifeguard you raced. The Channel swimmer. Ten of them. Going up the tower. Getting their red caps. And the crowd cheering each one.
+And it's a little sad. Three seconds.
+And it's all right. The sun. The sea. The crowd, who keep looking over at you on the step, and waving, and shouting fourteen. An old man with an ice cream comes over and gives it to you, without a word, and goes away.
+And the beach empties, slowly, in the evening. The towels go. The windbreaks. The ice cream van. And the tower, at the top of the beach, white, in the gold light.
+And Siobhan sits down beside you on the step, in her red cap, and takes it off, and puts it on your head, and says: Next year. I failed three times. You've only failed once. And you sit there together until the lifeguards take the flags down.
+!end the_tower_steps
+
+:: whistle_end
+The beach's first lifeguard gives you her old brass whistle and the seat beside her by the tower for every trials day to come.
+You go and sit on the sand. Beside Win's deckchair. In red. And she looks at you. And then at the tower. At the others. With their red caps.
+win: Seventy years ago, I stood on this beach and asked to be a lifeguard. They laughed. There weren't any women. I swam the bay and back to show them. They still didn't give me a cap. So I started my own club.
+win: I failed their trials. And I was the best one on this beach for forty years.
+And she takes the whistle from round her neck. Brass. Old. Dented. On its cord.
+win: You came in that. You did every bit of it in front of all of them. That's what it's for.
+win: I'm ninety. Sit with me. Every trials day. And next year, you blow this for the start.
+And she puts it round your neck. And it's heavy, and warm from her.
+And Dougal, at the top of the tower, sees. And picks up the loudspeaker. And says: Folks. Win Tate has just given away her whistle. For the first time in seventy years.
+And five thousand people stand up. For number fourteen. Who didn't pass.
+!end the_brass_whistle

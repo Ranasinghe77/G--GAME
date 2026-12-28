@@ -1,0 +1,32 @@
+== 5 | The Rescue | lifeguard-rescue
+
+:: the_jet_ski
+The jet ski is red and loud and driven by a lifeguard in sunglasses, and it goes out ahead of the swimmers, slowly, breaking the waves, and three competitors swim in its wake, where the water is flat.
+And you're one of them. In red. Behind the red jet ski. And the crowd can see exactly what you're doing. And boos. Cheerfully.
+dougal: Fourteen's taking the easy way, folks. Let's see if she gets away with it.
+And the jet ski driver looks back at you, and laughs, and slows down even more.
+? You're swimming in red in the flat wake of a loud red jet ski driven slowly ahead of the swimmers by a lifeguard in sunglasses to break the waves, along with two other competitors, the crowd can see exactly what you're doing and boos cheerfully, the chief lifeguard announces that fourteen is taking the easy way, and the driver looks back, laughs, and slows down even more.
+* Grab the back of the jet ski and get towed round the buoy. [towed]
+    You grab the back of the jet ski. And get towed. Round the buoy. In red. Holding on. Laughing. And the crowd boos louder. And laughs louder. And the driver waves to them. And Dougal says: That's definitely not allowed.
+* Leave the jet ski's wake and swim the rest of the way through the waves. [left_wake]
+    You leave the jet ski's wake. And swim the rest of the way. Through the waves. In red. And the crowd stops booing. And starts cheering. And Dougal says: Changed her mind. Good.
+* Wave to the crowd from the wake as you swim. [waved_wake]
+    You wave to the crowd. From the wake. As you swim. In red. One arm up. And they boo. And cheer. At the same time. And the driver does a little circle round you.
+-> the_rescue_drill
+
+:: the_rescue_drill
+{if bodysurfed}
+You come up off the sand from your bodysurf with the crowd still screaming, and Siobhan is there with a towel you don't take.
+{elif towed}
+Dougal comes down from his loudspeaker to the water's edge and tells you, with a face that is trying very hard not to laugh, that being towed by the jet ski is a penalty, so you'll need a fast rescue.
+{elif passed_two}
+You come out of the sea from the rocks with your lungs burning and the crowd still cheering your two overtakes.
+{/if}
+The rescue drill is the last event. Everyone who's left. A lifeguard lies in the water fifty metres out, playing drowned. You run in, swim out, get them, and bring them back to the sand, against the clock.
+And it's not just any lifeguard. It's Dougal. Who has come down off his loudspeaker. Fifty-eight. In his red shorts. Floating face up in the waves. Waiting.
+And the crowd goes quiet. Because this is the bit that matters.
+And the clock starts.
+? The last event is the rescue drill against the clock with a lifeguard playing drowned fifty metres out to be swum out to and brought back to the sand, and the one waiting face up in the waves is the fifty-eight-year-old chief lifeguard himself in red shorts, the crowd goes quiet because this is the bit that matters, and the clock starts.
+* Run in and swim out for Dougal as fast as you can. [fast_rescue] -> cap_end
+* Run in, but stop to grab a rescue board first. [board_rescue] -> the_tower
+* Swim out steady and careful, the way Siobhan showed you. [steady_rescue] -> the_tower
