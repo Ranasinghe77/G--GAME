@@ -1,0 +1,58 @@
+:: hook
+*On air.*
+There's a small red light on the ceiling. You're lying underneath, bare, half a blanket, one foot out. "Good morning," says the coffee machine hoarsely. "I'm *listening*."
+There are four members in this morning. There's the lamp, there's the rubber plant, there are both slippers. They've each got a gold edge.
+*She's awake*, writes the left slipper. *She's got a crease on her cheek*, writes the right one. *I like that.*
+? The camera stops at your chin. It's trembling. The rubber plant's leaning *forward*.
+* Push it up. Yawn into it. [reputation+7]
+    *There's a FACE*, writes the lamp. It's gone out for joy.
+* Turn it round. "And what's with YOU lot?" [leverage+7]
+    There's a rustle. The rubber plant's crossed its leaves in front of it. "I've got *greenfly*," it's whispering.
+* Refuse. Blanket over the lens. [exposure+7]
+    That was the only one. You're lying there without it now. Upgrade, all four of them are typing. UPGRADE.
+
+:: echo_member {if end=line or end=collar or end=ice or end=shoulders}
+~ member
+< Good morning, {name}. It's the third. Or the eighth. There's sun on it, in any case
+* > It's the third [reputation+7]
+    < Thank you. It does look nicer lying down
+* > What would you like to blackmail me into today? [leverage+7]
+    < A bun
+    < Two
+    < I'm sorry, that was greedy
+* > I'm still lying here with nothing on [exposure+7]
+    < I've turned my telephone round. It's looking at the *wall*
+
+:: echo_love {if end=chin or end=glass or end=ice or end=buffer}
+~ love
+< Everything quiet this morning
+* > Where are you? [thrill+7]
+    < In the kitchen
+    < Four metres. I can hear you typing
+* > Come here and say that [reputation+7]
+    < I've been standing in the door for quite a while
+* > What do you see? [exposure+7]
+    < Two ears
+    < I'm not saying any more. It'll *sag*
+
+:: echo_vendela {if end=shoulders or end=glass or end=collar or end=buffer}
+~ vendela
+< Good morning, dear
+* > That's three words. You usually only write them at ten at night [leverage+7]
+    < One gets reckless with age
+* > Good morning, dear [reputation+7]
+    < Oh
+    < I've dropped a stitch. I'm leaving it
+* > Did you sleep? [thrill+7]
+    < From two till five. I had it on in the background. It was only the *armchair*. It snores a bit
+
+:: echo_ebba {if end=glass or end=collar or end=line or end=chin}
+~ ebba
+< Six letters. "Not covered." Second one's an N
+* > I'm in bed [exposure+7]
+    < I know. It fits
+    < "UNCLAD". Thank you
+* > You've got the answer already [leverage+7]
+    < Of course. I only wanted to *ring* somebody
+* > Would you like some breakfast? [reputation+7]
+    < I'm downstairs. I've been past the door twice
