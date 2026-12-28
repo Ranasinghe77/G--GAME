@@ -1,0 +1,59 @@
+:: hook
+*YOUR BEDROOM. Boasts one owner, asleep.*
+It's six in the morning. There's a man at the foot of your bed with a clipboard. There's a couple behind him in blue shoe covers.
+"Don't get up," he whispers. "We're only here about the *light*."
+? They're looking at the blanket. They've read that it's included.
+* Blanket off. Bare, one arm out. "Morning sun. East-facing. It comes in there." [exposure+7]
+    They've put in an offer. It's for the arm.
+* "Boo." [thrill+7]
+    There are three pairs of shoe covers in the hall. There's nobody *in* them.
+* "What did it say under defects?" [leverage+7]
+    He looks it up. He goes pink. "'Snores,'" he reads. "'*In a pleasant alto.*'"
+
+:: echo_beryl {if end=keys or end=porch or end=furniture or end=agent}
+~ beryl
+< Is this the right button
+< Hello
+* > Hello Beryl. It's the right button [reputation+7]
+    < Good. I've been talking to the oven
+* > I'm in the shower. You're on the shelf next to the soap [exposure+7]
+    < I can hear that. You've missed a verse
+* > What's seven letters, late, but came anyway? [leverage+7]
+    < I've got it. I'm not telling you
+    < It's *you*. It doesn't fit but I've put it in
+
+:: echo_arlo {if end=van or end=keys or end=room or end=porch}
+~ arlo
+< Got a box here. It says BITS
+* > What's in it? [leverage+7]
+    < Bits
+* > Bring it over. I haven't got anything on, though [exposure+7]
+    < I'll put it down outside
+    < I've put it down. I'm still outside
+* > Where would YOU put it? [reputation+7]
+    < Nobody's ever asked me that
+    < By the window. No. Yes. By the window
+
+:: echo_priyanka {if end=agent or end=keys or end=room or end=furniture}
+~ priyanka
+< Did you read the attachment?
+* > Yes [thrill+7]
+    < There wasn't one. This was a TEST
+* > Every word. Out loud. On the balcony. Bare [exposure+7]
+    < It was my shopping list
+    < The neighbours have sent me the milk
+* > What did I sign THIS time? [reputation+7]
+    < A birthday card
+    < For yourself. It's lovely. You got the year wrong
+
+:: echo_vendor {if end=van or end=furniture or end=agent or end=room}
+~ vendor
+< This correspondence boasts a new number
+* > You're nervous, Dom [leverage+7]
+    < It boasts nothing of the kind
+* > What am I bid? [thrill+7]
+    < I've got forty minutes of phone credit and a pudding
+    < It's a good pudding
+* > I'm on the balcony. No blazer [exposure+7]
+    < I know
+    < They've got the bus shelter in here on the wall. Somebody's drawn a moustache on it
