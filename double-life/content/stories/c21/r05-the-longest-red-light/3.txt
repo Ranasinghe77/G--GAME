@@ -1,0 +1,160 @@
+== 4 | The Ramp | 6.40 p.m., the last red light | malee cold, radio smile, uncle worried
+
+:: g1_ramp
+!show malee cold, uncle worried
+!sound engine
+Stop.
+It's twenty to seven. It's the ramp. It's where all of it comes together, eleven roads and one slope, and there's a box in the middle, it's got red and white stripes on it, and the last light's hanging over that. It's as big as a dustbin lid. It's red.
+Everybody's here. They've left their cars, they've walked up here to see who'll be coming. It's like a stadium. They're sitting on bonnets, on bollards, on each other. You're coming through the middle, bare, there's a lane, it's just as wide as you are.
+{if way=soi}
+{crawledcounter or washedbuses ? You smell of cherry wax or of noodles, depending on who's sniffing. "That's the one who said it," they're whispering on the left. | Uncle's pushing the tuk-tuk behind you. He's run out. He's still got one hand out in front of you at the *kerbs*.}
+{/if}
+{if way=bike}
+{wroteitdown or handbyhand ? There are people holding up their palms, all along there. There's still a bit of you on them. | You've got the helmet on. It's orange. It clashes.}
+{/if}
+{if way=roofs}
+{servedcurry or curryfrisbee ? They've still got their spoons in their hands. There's somebody who's licking his lid. | They've got dents in their roofs, all of them. They've put their fingers in, they're *comparing*.}
+{/if}
+There's Sergeant Malee, she's up on the box. She's come down here on foot. There's the tuk-tuk, there's Uncle Daeng, he's wringing out his towel. There's Ploy. And there's a grey van that says Fish, it's put up its aerial, ssssst.
+!heart
+~ radio
+< Last light. It's a big one, isn't it
+~ radio
+< They've been waiting for three hours. They'd like to know who it was, now. I've got the permit in my hand. I can read it out
+< Or you do that, {name}, up there on the box, bare, with the sergeant's whistle. They're not that far away. They've got shoes in their hands
+~ radio
+< Or you turn round now, and I tell them that it was the old man with the tuk-tuk. He's been hanging about since five. He's got a gold envelope. He'd never say that it isn't true
+"What's he say?" asks Uncle Daeng. He hasn't got his glasses with him.
+It's gone so quiet. You can hear the light humming. There are thousands of them, you've met them all, they've been staring at you for an hour and they've not seen you yet. You're standing at the foot of a striped box, naked, your knees are knocking, the blush is coming up in you like water in a lock.
+It's the last dare, and it's double or nothing. He's got your secret in one hand and somebody else's neck in the other. Everybody's staring at your bare, trembling knees. That's blackmail, at its very *best*.
+? Somebody goes meep. It's a very small, very tired one.
+* Up. Bare, on to the box. No whistle. "It was me. It was for a photo. There were going to be swans." [reputation+20, exposure+20, ownedup] -> g2_father
+    You'd thought that they'd shout.
+    There's nothing. There's a door, somebody's leaning on it. You can hear a man of about sixty blow his nose.
+    "Not once?" says somebody. It's the man with the curry.
+    "No." You've got to hold on to something. There's nothing there. There are just your own bare arms. "I'd had a map. There were no people on it. It'd got arrows." You're standing up there in the light of nine thousand headlamps, there's not a shadow on you, you're red from your forehead down to your feet, there's snot, there's soot. "I've met you now. That's worse. I know your names."
+    There's a shoe coming. It's a flip-flop. It isn't a hard throw. It's got you on the shoulder, pat, and has dropped down.
+    You'd picked it up. You'd got down off your box and taken it back to him. "I'm sorry," he'd said. "No," you'd told him. "Have you got the other one, too?"
+* "I DID IT! WHO'S ANGRY? LET'S HEAR it! THREE HOURS' WORTH! ON MY WHISTLE!" Bare! TWEEEEEEEEEET! [thrill+20, leverage+18] -> g2_father
+    *BEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEP!*
+    It's a wall! It's coming up the ramp like a train! It's nine thousand horns and twenty thousand throats! "AAAAAAAAAAAAAARGH!" "MY CURRYYYYY!" "MY FEEEEET!" "MY MOTHER-IN-LAAAAW!" It's blowing your hair straight back! There are windows going! There's a flock of pigeons that's fainted!
+    "LOUDER!" you're screaming! You're bare, you're crimson, you've got your arms wide open, it's hitting you full in the front! "I DESERVE IT! GIVE ME the REST!" "AAAAAAAAAAAAAAAAAAAAH!" "AND YOU at the BACK!" "Aaaaah," goes somebody at the back!
+    It's running out. It's getting thinner. There's one Fiat left, it's going meeeeeeep, it's going meep. It's going mp.
+    They were standing there with their hands on their knees. They were looking at each other. "Ooh," said the nurse. "Ooh, I'd needed that." There was somebody who'd begun to giggle. You'd still got the whistle in your mouth. You weren't able to get your lips shut.
+* "He's got your permit, Sergeant. He's got a copy. Shall we have a look at yours?" [leverage+20, reputation+19, readlastline] -> g2_father
+    She's bent down to her boot. She's got it. She's reading it with her finger, she's a precise person, she's got eleven hours of sun in her head.
+    "'*Valid*,'" reads Sergeant Malee. She's stopped.
+    "Louder," you say. You're standing next to her, naked, with your arm still stretched out, and there's a gooseflesh on it that one can see from the third row.
+    "'*Valid until five p.m.*'"
+    There's a hum. It's going down the ramp. "What time is it?" "It's twenty to seven."
+    "That can't be right," says Sergeant Malee. "It's still shut."
+    "Who said so?"
+    She's opened her mouth. She's looking at the traffic light, she's looking at the kiosk, she's looking at a grey van that says Fish. You're blushing with excitement, it's running down you like a fuse. "It was me who'd shut it," you tell them all. "That's true. That's my name on there. It was for a photo with swans. But that was only until five."
+    There were twenty thousand people who'd turned their heads. The van'd pulled in its aerial.
+    !clue permit
+* Refuse to turn round. Refuse to get up there. There's the railing. There's the river. It's the only thing here that's moving. [thrill+20, leverage+18] -> z_river
+    You'd gone past a sign on your way down. NO STOPPING, it'd said. *Splash.* It was so cool.
+
+== 5 | The Gold Envelope | 6.47 p.m., thirteen minutes | uncle soft, radio cold
+
+:: g2_father
+!show uncle soft, radio cold
+!sound door
+"There's something in that, for them," says Uncle Daeng.
+He's come forward. He's got it in his hand, it's gold, he'd had it behind the sun visor. He's holding it out to you by both corners, as one does with somebody important. "For the people," he says. "For the curry. I haven't touched it. I don't know how much it is."
+!clue envelope
+You know. It's five hundred thousand.
+You've got a good secretary, she'd phrased it so nicely. *In view of the photographs. In view of the seating plan. We'd be grateful if you'd feel* unwell.
+!heart
+There's a wind. It's got under his towel. You can see the white shirt, the bit of jasmine. The licence is hanging round his neck, he'd had to take it with him, that's the rule if one leaves one's vehicle. It's swinging. It's turned round.
+It's got a photo on it from thirty years back. He's got ears like that, he's got that chin. Wongsa, it says. *Daeng Wongsa.*
+!clue licence
+"You're Tawan's father," you say.
+Nobody goes meep.
+"Yes, Miss," says Uncle Daeng. He's so embarrassed. "I'd not wanted to say. I'd seen your car, back there, with the steam coming out. I'd thought, she'll be late. He does worry so, if somebody's late." He's looking at his shoes. "I'd have let you out round the corner. I'd not have come in."
+He's driven you. He's driven you for an hour, through all of that, with a towel over the mirror. And he'd known the whole time.
+!heart off
+And there's the van. The door's open, there he is, Johnny Chai, he's quite a small man, he's got a paunch, he's got a microphone. He's got a face like somebody who's found a purse. He's got his hand over it, he's talking very fast, just to you. "That's gold," he's whispering. "That's gold, do you know that? A million a minute. You don't have to say it was you, say it was him, say that he'd begged, that he'd threatened you, he won't contradict. You'd come out of that like an angel. They'd carry you over that bridge. I've got a coach here with a bed in it, I've got a contract. Every night at six. You'd only need to stay here."
+He's holding the microphone up to your mouth. It's got a furry thing on, it's tickling your bare chin. Twenty thousand people are waiting to see what's coming out. You're standing there naked before the one person in this whole city who's said nothing, and you're burning so that the envelope's going limp.
+It's the best offer that you've had all day, and it's a lie, and it's got your price on it to the last satang. A blackmailer who's paying you. Everybody's watching your bare shoulders, to see which way they'll *shake*.
+You're ashamed. You'd thought you'd got to the bottom of it, at the market, on the stairs, on the roofs. There's a cellar. You're standing in it, bare, trembling, and it's so quiet that you'd beg somebody to hoot.
+? "It's all right, Miss," says Uncle Daeng very quietly. "You can say that."
+* Kneel. Bare, on the asphalt, before him. Into the microphone. "This is my groom's father. I'd paid him to be ill." [reputation+20, exposure+20, knelttouncle] -> g3_open
+    It's going out over all of it, over the whole of the jam, it's got an echo.
+    You've got gravel in your knees. You've got your forehead right down, on his shoes, they're polished, there's a drop falling on them, there's another. "I'd thought that you wouldn't fit," you say to the shoes. "I didn't know you. I'd only seen a photo with a *tuk-tuk* in it."
+    One can see all of you, from behind, from the side, there are people standing on their roofs. You don't care. That's to say, you do care, you're scarlet down to the soles of your feet. It's just that there's something that's bigger.
+    "Oh, get up, get up," says Uncle Daeng. He's quite desperate. "You'll be getting dirty." He's got you under the arms. He's looking round for something. He's taken the towel off his neck and is wiping your knees with it, first the one, then the other. He'd done that before, one could see. He knew how one does it so that it doesn't hurt.
+    "I do fit," he'd said after a bit. "I'd measured it. She's one metre thirty wide."
+* "THIS is my FATHER-IN-LAW! LOOK AT HIM! LIFT HIM UP! WHO'S EVER HAD A LIFT FROM HIM? HONK!" [thrill+20, leverage+18] -> g3_open
+    *MEEP!* That's one! *MEEP MEEP!* "He got me to the INFIRMARY!" *TOOOOT!* "He WAITED for me! In the RAIN!" *BAAARP!* "He brought back my TEETH!" It's going through them like a rocket! It's a hundred! It's thousands! There's nobody in this city who's not had a lift from him!
+    You've got him up! He weighs nothing! He's sitting there on your bare shoulders with his towel, he's holding on to your tiara, "Oh dear," he's saying, "oh dear, oh dear," and you're turning round and round, crimson, naked, bellowing, "THAT'S HIM! THAT'S MY FATHER-IN-LAW! I'D PAID HIM TO STAY AT HOME! I'M AN IDIOT!"
+    "YES!" roars all of Bangkok!
+    "THREE CHEERS!" *BEEP! BEEP! BEEEEEEEEP!*
+    There was one who was crying into her crash helmet. "I owe him the eleven baht," yelled Ploy. He'd waved them all off. He'd got both his gold teeth out for everybody. "One can see such a long way up here," he called down to you. "There's nothing on the bridge!"
+* "'You'd only need to stay here.' What's it cost you, if I drive on?" Bare, take the microphone out of his hand. [leverage+20, reputation+20, turnedmike] -> g3_open
+    "That's," says Johnny Chai, and it's coming out of nine thousand windows. He's jumped. He's never heard himself in the street.
+    "Tyres," you say. "Coffee. A bank. As long as nobody moves."
+    "It's quite normal in the."
+    "You'd put up the loudspeakers at eight. I'd not even had the stamp by then. Who'd told the office that they ought to grant me that?" You're so close to him that he can feel how hot you are. You're bare, he's got a waistcoat with eleven pockets, and he's looking for something to put his hands in. "I shut it until five. That's mine. That's on me. And who shut it after that?"
+    "Nobody!" shouts Johnny Chai. He's quite hoarse. "Nobody's shut it! I've only not said anything!"
+    *Anything, anything, anything*, says the street.
+    It's terribly quiet. He's heard it himself. He's got his hand in front of his mouth, one can see how it's going to and fro behind his eyes. "Not said what?" asked Sergeant Malee. She'd got down from her box. She'd taken off a glove.
+    !clue echo
+* Refuse to look at him. He's said that it's all right. Nod. Get in. It's got air conditioning. It's got a bed. [leverage+7, thrill+9] -> z_air
+    "*And here she is again!*" said the radio. The light stayed red. There was a tuk-tuk, it'd turned round, very carefully, so as not to touch anybody.
+
+== 6 | The One in Front | 6.52 p.m., eight minutes | malee worried, tawan soft, ploy smile
+
+:: g3_open
+!show malee worried, ploy smile
+!sound steps
+"I'd like to see that," says Sergeant Malee.
+She's walking. She's walking up the ramp, in the middle of the road, she's got her whistle between her teeth. You're going with her, bare, and Uncle Daeng, and Ploy, and then there's a man with a cleaver and fifty women with buckets, and then it's all of them. It's four hundred metres. One's never walked there, it's got such fine asphalt.
+And there it is. That's the front. That's the very first car in the longest jam that Bangkok's ever had.
+!clue swan
+It's white. It's a convertible. It's got two swans on its bonnet, they're made of plaster, their necks make a heart. It's got a ribbon on. JUST ABOUT TO, it says on the back, that was your idea. It's standing across both lanes.
+There's nobody in it.
+!heart
+There's a note under the wiper. '*Permit up at five*,' it says. '*Bride didn't come. We've gone home. Drones are in the boot.*'
+There's no barrier. There's no tape. There's the bridge, it's eight lanes wide, it's got the evening on it. It's open. It's been open for two hours. And behind that there's a taxi, he's got his engine off, he's reading the paper. "Is it going on?" he asks. He's been standing there since four. "I'd thought that they know what they're doing."
+"You could've gone round it," says Sergeant Malee faintly.
+"Nobody else did," says the taxi.
+They've all come up. They're standing in a long row to the left and right of you, and are looking at an empty car. There are twenty thousand of them. They've cursed the government, they've cursed the weather, they've cursed you. There wasn't anything there. There was only somebody who isn't there, and everybody was waiting for her.
+*Ping.*
+~ tawan
+< It's gone so quiet over there. All of a sudden. Is that good or bad?
+!heart off
+"Eight minutes," says Uncle Daeng. He's got his licence in his hand. He's still got that voice, as if he'd be a nuisance. "She'd do that in five."
+The key's in it. It's cream leather, it's got champagne, it's got your name on the seat. They've all turned to you. You're standing at the very front, bare, with your arms hanging down, with nobody before you and nine thousand cars behind. You're blushing in all of their headlights, there's a shadow going out over the bridge from you, it's enormous.
+No blackmail, no dares, no red light. It was a bluff. It's been a bluff since five, and everybody's *paid*. You're ashamed, from your bare shoulders to your bare knees, and they're all staring at the same thing as you.
+There's somebody who's begun to laugh. There's somebody who's begging him to stop. "Three hours," they're saying. "For a swan." You're trembling so hard that your tiara's *ringing*.
+? "Well?" says somebody. "What's the one in front doing?"
+* Push the swans aside. Get up on the bonnet, bare. Whistle. "EVERYBODY! The left lane first! Slowly! The curry's got priority!" [thrill+20, exposure+20] -> z_green
+    There's a first gear that's been waiting since four. *Krrk.* It'd moved.
+* "Sergeant. Give me the glove. How many other things in this town are only shut because nobody's asked?" [leverage+20, reputation+18] -> z_whistle
+    She'd given you the right one. She kept the left. "Eleven hundred," said Sergeant Malee. She'd had a list.
+* Tuk-tuk. In the back. "Uncle Daeng? The other side, please. And you're coming in with me." [reputation+20, exposure+14] -> g4_across
+    "I'll just have to fetch the suit," he'd said. Ploy'd held it up. She'd had it on the handlebars the whole time.
+* Refuse to be the one in front. Let them go past you. All of them. [thrill+20, leverage+18] -> z_red
+    They'd driven by. They'd waved. It'd taken until midnight. "*You don't have to* stay," somebody'd said, over your head.
+
+:: g4_across
+!show uncle soft, tawan soft
+!sound engine
+*Rattattattatta.* It's four minutes to seven. You're going over a bridge.
+It's a very beautiful one. He's never once told you that it's his, he only said that he'd worked on it. You've got eight lanes for the two of you. The river's down there, there's the wind, it's got you all over. Uncle Daeng's got his grey suit on, he'd changed behind the swans. He's sitting up very straight. He's crying, you can see it in the mirror, he's taken away the towel.
+{knelttouncle or ownedup ? "I'd have liked it at the back, too," he says. "One sees more there." | {turnedmike or readlastline ? "You talk so quickly," he says. "He'll like that. He always says that he's too slow." | "I've still got that in my ears," he says and is shaking his head. "All that honking. For *me*."}}
+There's the terrace. There are the lanterns, there are three hundred gold chairs. There are the photographers. And there's Tawan. He's standing right at the front by the railing, he's got his jacket off. He's not looking at his watch. He's looking at a tuk-tuk. He knows that sound. He's known that since before he could walk.
+You haven't got anything on. You've got a tiara, a bit of soot and a leaf.
+"I could stop round the corner," says Uncle Daeng.
+It's a gravel drive. It's white, it's raked. They're all getting up from their chairs, three hundred of them, there's a sort of a rustle and then nothing. You're sitting there naked behind an old man in a new suit, and you're blushing towards somebody who's coming to meet you on foot.
+There's nobody daring you. There's no blackmailer who'd make you say it. You're ashamed, bare from your shoulders to your knees, you're trembling, and it's the only secret tonight that you'd like to give away for *nothing*.
+? He's walking faster. "He'll be cross about that chair," you say. "Yes," says Uncle Daeng. "But never for long."
+* Get out. Bare, across the gravel, with his father on your arm. "I'm late. It was all me. I've brought you somebody." [reputation+20, exposure+20] -> z_chair
+    "I know," said Tawan. He'd heard it on the kitchen radio. He'd looked at you, and it wasn't over yet.
+* Stay sitting. "You go. It's your chair. I don't think that I've earned mine. Tell him that I'm sorry." [reputation+20, thrill+13] -> z_meter
+    He'd put the key in your hand. "She likes to be asked nicely," he said, "in second."
+* "We've got NINE THOUSAND GUESTS! They're RIGHT BEHIND US! TURN ROUND, UNCLE! OPEN the GATES! WHO needs CHAIRS?" Bare! MEEEEEP! [thrill+20, exposure+18] -> z_green
+    You could see it from the terrace. It was coming over the bridge like somebody pouring out a box of lights.
+* Refuse to get out. Refuse to go in. Drop him off, kiss him on both cheeks. [thrill+18, leverage+18] -> z_river
+    It'd said ONE WAY. It hadn't said which.

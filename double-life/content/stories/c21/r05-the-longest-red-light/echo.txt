@@ -1,0 +1,63 @@
+:: hook
+*Meep.* That was your pillow.
+*Meep-meep.* That's the one behind it. You open one eye. It's a jam. It's going from your headboard to the door: there's your bed in the middle, and there are slippers, bumper to bumper, there's a laundry basket with its hazard lights on. They've all got their windows down. They're looking at *you*.
+You're lying across both lanes. You haven't got a thing on.
+? "*What's the one in front* doing?" somebody's shouting from the bathroom. There's a lamp over you. It's red. So are you.
+* Get up, stretch. "Sorry. That's me. You may all have a look first." [exposure+7]
+    They'd switched off their engines. It'd got so quiet. "*Take your time*," said a *sock*.
+* "ALL TOGETHER!" BEEEEEEP! On the mattress! [thrill+7]
+    There was a tuba in the wardrobe. It'd been waiting for that for years.
+* Refuse. Turn over. It's your lane. "*Go round*." [leverage+7]
+    They did. They went under the bed. It'd turned out that that's quicker *anyway*.
+
+:: echo_uncle {if end=green or end=meter or end=whistle or end=river}
+~ uncle
+< GOOD MORNING MISS. NO PROBLEM
+* > What's no problem? [leverage+7]
+    < I ONLY WANTED TO SAY IT FIRST
+    < THERE'S A SMALL DUCK
+* > I'm still in bed. I haven't got anything on [exposure+7]
+    < I'VE HUNG THE TOWEL OVER THE PHONE
+    < DRIVE *CAREFULLY*
+* > Sixty? [thrill+7]
+    < SIXTY-TWO
+    < SHE'S BLUSHING
+
+:: echo_tawan {if end=chair or end=meter or end=green or end=red}
+~ tawan
+< I'll be five minutes late. I'm telling you now so that you don't wonder
+* > I've been lying here with nothing on since six [exposure+7]
+    < Then I'll be four minutes late
+    < I've just overtaken a *priest*. I apologised
+* > Who's sitting on the chair today? [reputation+7]
+    < Somebody from the bus. He'd nodded off
+    < I've put a blanket over him
+* > Are you cross with me? [leverage+7]
+    < I've got that down for ten
+    < Come early. I'll have *cake*
+
+:: echo_malee {if end=whistle or end=green or end=river}
+~ malee
+< You were seen at 6.14. Without a light. Without anything
+* > Which way was I going? [thrill+7]
+    < The wrong one
+    < I've put "sightseeing"
+* > Are you sitting down? [reputation+7]
+    < Officially, no
+    < It's a very good *chair*
+* > What's the fine? [leverage+7]
+    < Read the last line. Always read the last line
+    < "*Valid until Monday*"
+
+:: echo_radio {if end=air or end=red or end=chair}
+~ radio
+< This is Johnny Chai. I'm on the ferry. There's nobody listening. It's *lovely*
+* > I'm listening. In bed. Bare [exposure+7]
+    < Oh
+    < I'll turn myself down a bit
+* > What's the traffic like? [thrill+7]
+    < There's a boat. It's going past
+    < Now there's no boat
+* > What does a minute cost now? [reputation+7]
+    < I tried to charge myself
+    < I couldn't *afford* it. I just sat there
