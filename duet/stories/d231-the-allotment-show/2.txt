@@ -1,0 +1,78 @@
+== 2 | The Two Ways | allotment-ways
+
+:: the_main_path
+{if main_waving}
+You stop to wave at every plot on the way, in lilac, and every plot waves back with whatever it's holding, a spade, a leek, a bucket of dahlias, a cabbage.
+{/if}
+The main path is wide and straight and gravel, and it's busy. Every plot holder on the site is on it. Pushing wheelbarrows. Carrying crates. In wellies. In cardigans. A procession. Up to the show tent. With their vegetables.
+And you join it. In lilac. Pushing the marrow.
+And the procession sees you. And slows down. And then stops. And the whole path, a hundred plot holders, stands still with their entries in their arms, and watches the woman in a swimsuit push a giant marrow up the middle of the allotments.
+And somebody at the back says: Is that allowed? And somebody else says: Show rules don't say what the barrow pusher wears. And a third says: They do now.
+And halfway up the main path, by the standpipe, there's an old stone cattle trough. Full of water. Cold. For filling watering cans. Glittering in the sun.
+And it's hot. And the marrow is heavy.
+? On the busy wide straight gravel main path every plot holder on the site pushes barrows and carries crates in wellies and cardigans in a procession up to the show tent, and when you join it in lilac pushing the marrow the whole path of a hundred holders stops with their entries in their arms to watch, someone asks if it's allowed, someone says show rules don't cover the barrow pusher, a third says they do now, and halfway up by the standpipe an old stone cattle trough full of cold water for watering cans glitters in the heat while the marrow weighs heavy.
+* Push on past the trough to the show tent. [pushed_past] -> the_show_tent
+* Park the marrow and climb into the cattle trough to cool off. [into_trough] -> trough_end
+* Splash your face and arms in the trough, then push on to the tent. [splashed_trough] -> the_show_tent
+
+:: the_back_plots
+The back plots are wild. Old. Overgrown. With tall sheds made of old doors and windows. And hedges. And narrow grassy paths between them, just wide enough for a wheelbarrow. And nobody on them. Except the oldest plot holders, who've had these plots for forty years and don't enter the show, because they say they don't need to.
+And they're sitting outside their sheds. In deckchairs. In the sun. Drinking tea from flasks. And watching you go by. In lilac. With the marrow.
+And one of them, a man of ninety with no teeth and a straw hat, says: Fine marrow. And then: Fine everything. And goes back to his tea.
+And the path forks. Left, to the polytunnels. Long plastic tunnels, steaming, full of tomatoes, where it's forty degrees inside. Right, to the beehives. A row of white wooden hives in a meadow, humming.
+? The wild old overgrown back plots have tall sheds built of old doors and windows, hedges and narrow grassy barrow-wide paths, empty but for the oldest plot holders of forty years who don't enter the show because they say they don't need to, sitting in deckchairs outside their sheds with flasks watching you pass in lilac with the marrow, a toothless ninety-year-old in a straw hat calling it a fine marrow and then fine everything, until the path forks left to steaming forty-degree polytunnels of tomatoes or right to a humming row of white beehives in a meadow.
+* Go left through the polytunnels. [to_tunnels] -> the_polytunnel
+* Go right past the beehives. [to_hives] -> the_beehives
+* Stop and have a cup of tea with the old man in the straw hat, then go past the beehives. [old_tea] -> the_beehives
+
+:: the_polytunnel
+The polytunnel is long and white and plastic, and inside it's a jungle. Tomatoes. Hundreds of plants. Taller than you. Hanging with fruit. Red. Yellow. Striped. And cucumbers. And chillies. And the heat. Forty degrees. Wet. Like a steam room. And the light comes through the plastic white and soft.
+And there are people in here. Three of them. The polytunnel club. Old women in sun hats and aprons. Picking tomatoes for the show. Sweating. Fanning themselves.
+And you come in. Pushing the marrow. In lilac. And they look at you. And at their own cardigans. And at you.
+And the oldest of them says: Well. You're the only one dressed for it.
+And she hands you a tomato. Warm. Straight off the plant. And says: Eat that. Best thing you'll taste all year.
+And the tunnel runs on, steaming, to the far end, and out into the pumpkin patch.
+? Inside the long white polytunnel is a steaming forty-degree jungle of hundreds of taller-than-you tomato plants hanging with red, yellow and striped fruit among cucumbers and chillies under soft white light, where three old women of the polytunnel club in sun hats and aprons sweat and fan themselves picking for the show, look from you pushing the marrow in lilac to their own cardigans and back, and the oldest says you're the only one dressed for it and hands you a warm tomato straight off the plant, before the tunnel runs on to the pumpkin patch.
+* Eat the warm tomato in one bite. [ate_tomato]
+    You eat the warm tomato. In one bite. In lilac. In the steam. And it's the best thing you've tasted all year. And the juice goes everywhere. And the polytunnel club laughs. And hands you another.
+* Help the polytunnel club pick tomatoes for the show. [picked_tomatoes]
+    You help the polytunnel club. Pick tomatoes for the show. In lilac. In the steam. Reaching up into the plants. And they tell you which ones. And you pick them. And by the end, you're dripping. And so are they. And they say you can come back any day.
+* Walk the whole steaming tunnel slowly, pushing the marrow between the plants. [slow_tunnel]
+    You walk the whole steaming tunnel. Slowly. Pushing the marrow between the plants. In lilac. And the leaves brush your arms. And the heat wraps round you. And the polytunnel club follows you down the tunnel. Fanning you with their hats.
+-> the_pumpkin_patch
+
+:: the_beehives
+{if old_tea}
+You sit on an upturned bucket outside the old man's shed and have a cup of tea from his flask, in lilac, and he tells you he has grown the same potatoes on the same plot since before the town had traffic lights.
+{/if}
+The beehives are in a meadow at the very back of the site. Ten of them. White. Wooden. In a row. Humming. And bees everywhere. In the clover. In the air. Gold in the sun.
+And standing among the hives, in a white suit and a veil, the beekeeper. Fifty-eight. Calm. Slow. Ngozi. With a smoker in her hand, puffing.
+And she sees you. In lilac. With a marrow. At the edge of her meadow.
+ngozi: Twenty years, she says. Nobody's ever come to my bees in a swimsuit. They come in coats. Scared. Slapping.
+ngozi: Stand still. Be calm. They won't bother you. They like lilac.
+And a bee lands on your arm. And walks along it. And another. On your shoulder. And another. On the marrow.
+And Ngozi lifts her veil. And smiles.
+? In the meadow at the very back of the site ten white wooden hives hum in a row with bees gold in the clover and air, and the calm slow fifty-eight-year-old beekeeper in a white suit and veil with a puffing smoker sees you in lilac with a marrow at the edge of her meadow, says in twenty years nobody has come to her bees in a swimsuit instead of scared and slapping in coats, tells you to stand still and calm because they like lilac, as bees land and walk along your arm, your shoulder and the marrow, and she lifts her veil and smiles.
+* Stand very still and let the bees walk on you. [still_bees]
+    You stand very still. And let the bees walk on you. In lilac. In the sun. And they do. Dozens. Gold. Humming. And it doesn't hurt. It tickles. And Ngozi says: There. Now they know you. And they fly off. One by one.
+* Ask Ngozi to show you inside a hive. [inside_hive]
+    You ask Ngozi. To show you inside a hive. And she does. Lifting the lid. Puffing the smoke. Lifting out a frame. Gold. Dripping. Covered in bees. And holds it up. In front of you. In lilac. And you've never seen anything like it.
+* Buy a jar of honey and walk on through the clover slowly. [bought_honey]
+    You buy a jar of honey. From Ngozi. And walk on. Through the clover. Slowly. In lilac. With the bees round your ankles. And the jar in the wheelbarrow beside the marrow. And Ngozi waves you off with her smoker.
+-> the_pumpkin_patch
+
+:: the_pumpkin_patch
+The pumpkin patch is the last plot before the show tent. Huge. Sprawling. Leaves the size of umbrellas. And pumpkins. Orange. Enormous. The size of armchairs. Lying in the leaves. And their growers, a pair of brothers in their sixties, in matching overalls, trying to lift the biggest one into a trailer with a winch.
+And they've stopped. Because they can't do it. And they're arguing.
+And then they see you. In lilac. Coming out of the back plots. With your marrow.
+And stop arguing.
+And one of them says: You've got arms. And the other says: Help us with her. And they mean the pumpkin.
+And beyond the patch, the show tent. Big. White. And the judges going in.
+? The last plot before the show tent is a huge sprawling pumpkin patch of umbrella-sized leaves and armchair-sized orange pumpkins, where two brothers in their sixties in matching overalls have stopped arguing over winching the biggest into a trailer when they see you in lilac coming out of the back plots with your marrow, and ask for your arms to help them with her, meaning the pumpkin, while the judges go into the big white show tent beyond.
+* Help the brothers lift the giant pumpkin into the trailer. [lifted_pumpkin]
+    You help the brothers. Lift the giant pumpkin. Into the trailer. In lilac. With your gloves. Three of you. Heaving. And it goes in. And the trailer sags. And the brothers shake your hand. Both of them. At once.
+* Sit on the biggest pumpkin while they work out the winch. [sat_pumpkin]
+    You sit on the biggest pumpkin. While they work out the winch. In lilac. In wellies. Like a queen on an orange throne. And people coming out of the show tent see you. And come over. To look. And the brothers forget the winch entirely.
+* Race the brothers to the show tent, your marrow against their pumpkin. [raced_brothers]
+    You race the brothers. To the show tent. Your marrow against their pumpkin. In lilac. Pushing the wheelbarrow. And they push the trailer. And it's slow. Very slow. And the whole site comes to watch. And you win. By a marrow.
+-> the_show_tent
