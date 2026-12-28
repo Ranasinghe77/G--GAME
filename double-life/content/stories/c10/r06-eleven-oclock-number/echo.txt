@@ -1,0 +1,63 @@
+:: hook
+*Bedroom. Morning. The lady's asleep on her front. That wasn't rehearsed.*
+There's a drum roll. You sit up. Your bed's standing on a stage. There are eleven people at the foot of it, with trombones.
+"*Good morning, {name},*" whispers the front row. There *is* a front row.
+You've got nothing on but one feather. It's stuck on with honey.
+? "*Five, six,*" says somebody under the mattress.
+* Get up. Do the walk to the bathroom. [exposure+7]
+    They count along. You get it wrong at *four*.
+* "SEVEN, EIGHT!" Straight off the mattress! [thrill+7]
+    It's got excellent springs. The trombones duck.
+* Lift up the blanket. Who's down there? [leverage+7]
+    It's the prompter. She's ninety. "You snore," she says. "It's in fours."
+
+:: echo_rui {if end=duet or end=box or end=boto}
+~ rui
+< I've lost a note. It was here yesterday. Have you got it?
+* > Pom. Pa. POM [reputation+7]
+    < THERE it is
+    < It was under your hip the whole time
+* > I'm out on the balcony with nothing on. Come and look for it [exposure+7]
+    < I'm in the middle of Act Three
+    < I'm being *stabbed*. I'll be right OVER
+* > What's that hat doing in the bath? [leverage+7]
+    < That isn't mine
+    < Is it wet?
+
+:: echo_yara {if end=square or end=box or end=prompt or end=dalva}
+~ yara
+< 104. Good morning. That was only you getting out of BED
+* > Lower [reputation+7]
+    < 51
+    < You're wearing socks, aren't you
+* > I'm wearing NOTHING [exposure+7]
+    < I know. It's got a different *echo*
+    < The nut man says hello
+* > LOUDER! [thrill+7]
+    < 119!!
+    < Dona Luz is banging on the wall. In time
+
+:: echo_dalva {if end=boto or end=duet or end=square}
+~ dalva
+< Hip
+* > What? [leverage+7]
+    < You're sitting on it wrong. I can hear it from here
+* > Like THIS? [exposure+7]
+    < Lord. Yes
+    < There's a *bus* stopped outside, sweetheart
+* > Heel, toe, and what? [thrill+7]
+    < Don't THINK
+    < Now you've broken the lamp. That was a good one
+
+:: echo_otavio {if end=prompt or end=dalva}
+~ otavio
+< Dear Miss {name}. It's the Maestro. My shoes are making a noise by themselves
+* > In which time? [leverage+7]
+    < Four-four
+    < I'm at a *funeral*, unfortunately
+* > Then dance! [thrill+7]
+    < The widow's started too
+    < It's very good for the knees
+* > Say what you're thinking, Otávio. Nobody's prompting you [reputation+7]
+    < Er
+    < I think that I'm happy. Is that the line?
