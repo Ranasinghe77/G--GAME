@@ -1,0 +1,64 @@
+:: hook
+...
+Somebody's typing. You can hear it. It's coming from under your *blanket*.
+It's three grey dots, they're bobbing about on your bare stomach. They're quite warm. There's a hen sitting on the end of your bed with sunglasses on. You've got nothing on. You've got a small blue tick on each *knee*.
+"Read," says the hen sternly. She's staring at you. You're looking down at yourself. There's something written there, across you, from the left hip to the right.
+? It's still wet. You're blushing, it's going violet. "Well?" says the hen. "What does it say?"
+* Read it out loud. "'Magni.' There's a crease in it." [exposure+7]
+    "*...ficent*," the hen'd said. She'd been so *proud*.
+* "FORWARD IT!" Roll over! PATSCH! [thrill+7]
+    It'd come out on the sheet the wrong way round. It's framed now.
+* Refuse. Press the crossed-out bell on your nose. Pling. [leverage+7]
+    It hadn't been crossed out. "GAAACK," said the hen.
+
+:: echo_coumba {if end=cloth or end=muted or end=dots or end=range}
+~ coumba
+< HOW DOES ONE TURN OFF THESE BIG LETTERS
+* > Leave them. I like hearing you [reputation+7]
+    < GOOD
+    < I WAS SHOUTING ANYWAY. THERE IS A HEN ON IT
+* > Guess what I'm wearing [exposure+7]
+    < YOU ARE WEARING NUMBER TWELVE
+    < WITHOUT THE *CLOTH*
+* > I dare you to send a picture [thrill+7]
+    < HERE
+    < THAT IS MY EAR. IT IS MAGNIFICENT
+
+:: echo_rokhaya {if end=admin or end=range or end=grey}
+~ rokhaya
+< Number 407. Are you awake. Are you awake. Are you awake
+* > I'm awake [reputation+7]
+    < Oh
+    < I hadn't got any further than that. That's *new*
+* > Bare. With coffee. Go on, ask me [exposure+7]
+    < What sort of coffee
+    < I've got twenty thousand people here who want to know
+* > You're muted [thrill+7]
+    < I'LL COME ROUND
+    < I'm on the stairs
+
+:: echo_samba {if end=samba or end=cloth}
+~ samba
+< I've got a pin left over. It's making me nervous
+* > It's in me. Come and get it [thrill+7]
+    < Where
+    < Don't *say*. I'll look
+* > I've not got anything on for you to pin [exposure+7]
+    < I know that. By heart
+    < I'd like to check
+* > Did you sleep? [reputation+7]
+    < I counted you
+    < I always fall asleep at *sixty-two*
+
+:: echo_latyr {if end=grey or end=admin or end=muted or end=dots}
+~ latyr
+< Good morning. This is General Seck. I am typing. Over
+* > I'm reading. Over [reputation+7]
+    < Splendid
+    < I have nothing further to report. It was only to *say* so
+* > I'm standing on the balcony. Bare. Can you see me? [exposure+7]
+    < I have the binoculars the wrong way round
+    < You are a very distant sunrise
+* > What's in the fish pond? [thrill+7]
+    < The other telephone
+    < The carp has *three* ticks

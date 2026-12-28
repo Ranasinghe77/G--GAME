@@ -1,0 +1,162 @@
+== 4 | Sunday Lunch | two o'clock, one table, two hundred and fourteen plates | number cold, latyr calm, rokhaya calm
+
+:: g1_lunch
+!show number cold, latyr calm
+!sound crowd
+14.00 ...
+It's a street. They've closed it off, they do that every Sunday. There's an awning over it made of a hundred sheets, and underneath there's one table. It's a hundred metres long. It's got rice on it, it's got fish, it's got two hundred and fourteen plates. They're all sitting there. They've got their jackets on, buttoned up to their necks, in thirty-four degrees.
+There's an empty chair right in the middle. It's got a cushion.
+You're coming down the middle of the street, bare. "*As in the picture*," it'd said on your wrist at noon. "*Or I'll put number two up on the water tower.*"
+{if way=ferry}
+{notsorry or inspectedtroops or lookedtogether ? The General's got up. He's put his hand to his cap. There are eleven veterans who've done the same with their forks. | There's a hen running along in front of you. There's a piece of seaweed on you, or an ice cube. Nobody's mentioned it.}
+{/if}
+{if way=arena}
+{facedworker or learnedtofall or confessedmute ? Rokhaya's banging on the seat next to her. "*Number two hundred and thirty-two!*" she's mouthing. | You've still got the sand in all the folds. You're trickling, with every step.}
+{/if}
+{if way=market}
+{honestfigures or askedwall or enteredvat ? There's a man sitting there between two aunts, with pins in his sleeve. He's looking at you. He's looking at you. | You've got thread in your hair and a bit of turquoise behind one ear. It's a hen's. She'd wanted you to have it.}
+{/if}
+You've sat down. It's a wicker chair. It's got a pattern. Two hundred and thirteen faces have turned to you and have turned away. It's so quiet that one can hear the fish cooling.
+There's a clay pot by the door, all the telephones are in there. That's the rule on Sundays. There's just the one that isn't. It's an old one, it's got a washing line on it. Somebody'd opened it at the top end of the table, and now it's going from hand to hand. Everybody's looking at it. Everybody's looking at it for quite some time. And passes it on.
+!clue typing
+!heart
+~ number
+< I do love your family. Look at them. Not a word. It's thirty more places till it gets to you
+~ number
+< There's something under your plate. It's four pages, it's the dye works and the street and what goes with it. There's a pen there
+< If you've signed by the time that thing's got to you, I'll stop. If you haven't, eleven more are going round the table. And after that round the country
+~ number
+< I dare you to say one single word to them, {name}. You wouldn't know what. You've never asked them anything
+*Twenty-six. Twenty-five.* There's Uncle Birane. He's got his glasses on. There's a tear running down beside his nose. He's passed it on.
+It's like when somebody's coming down a corridor. *Nineteen.* You're sitting there on wicker, naked, between the salt and the tomatoes, in front of everybody who's ever held your hand at an airport, and you, eight centimetres high, wet and beaming, are coming nearer from plate to plate. You're so ashamed that you're steaming like the rice. There's the pen. It's silver. It's cool. You know that pen. Your bare shoulders are trembling, everybody can see it and nobody's saying so.
+It's the last round. It's sign or lose, it's your nerve against his. You're naked in front of everybody, and the clock's a *telephone*.
+? *Eleven. Ten.* You could sign. You could run. "Could you pass the lemon?" asks somebody quite close by, in despair.
+* Stand up. Bare, on your own two feet. Take that telephone and hold it up. "That's me." [reputation+20, exposure+20, askedthefamily] -> g2_table
+    It's a hundred metres. It's carried right down to the end.
+    "I pay you," you say. "I'd thought that that's the same thing. I didn't know about Sall. I didn't know that you'd had a wedding, and a flood. There were fourteen thousand of them, I've been reading since yesterday." You've got to hold on to the edge of the table, your bare thighs are shaking. The sun's coming through a sheet, it's lying on you, it's got a bit of a flower on it. "You were asking if I'm eating."
+    There's not a fork moving.
+    "I took this at two in the morning," you say. You're holding yourself up, quite small, at arm's length. You're as red as the tomatoes, it's running down your cheeks and off your chin on to your bare collarbones. "I was so happy that night. And then I looked for somebody to send it to. I'd got eleven thousand contacts. I didn't know one. So I called it 'Tax'."
+    There'd been a chair scraping, right at the far end. It was an old chair, it'd got somebody old on it. "Well," she'd said. "At last."
+* "PASS IT ON? I'LL PASS IT ON! WHO WANTS TO SEE the ORIGINAL?" Bare! UP on the table! THROUGH the rice! [thrill+20, leverage+19] -> g2_table
+    *PLATSCH!* That's the sauce! "MIND the FISH!" You're running! It's a hundred metres of tablecloth, you're skating through it, bare, crimson, up to the ankles in rice! "HELLO, TANTE MAME! HELLO, UNCLE BIRANE! HOW'S the KNEE?" *KLIRR!* "FATOU ONE! FATOU TWO!" "THAT WAS MY LEMON!" You're doing the pose at every tenth plate! One arm up! Mouth open! "HAAAAAA! *COMPARE!*"
+    "SAME!" roars the General! "NO! THE KNEE'S REDDER!" They can't any more! There's somebody who's snorted! It's got the soup, it's coming out of his nose! "PRRRRRRT!" It's going down the table like a row of dominoes! They've been holding it in since fourteen minutes past nine! There are aunts lying under the benches!
+    "SAY SOMETHINNNNNNG!" you're bawling at them! You're standing at the far end, bare, streaming with sauce, you've got a red mullet in each hand! "SAY ANYTHINNNNNG!"
+    There was an old woman sitting there right in front of your navel. She'd got sunglasses on. She'd taken a grain of rice off your hip and'd eaten it. "Needs salt," said Tata Coumba.
+* Take the pen instead. Bare, turn it over in your fingers. "That's yours, Malick. Come on. Say it yourself. *Out loud*." [leverage+20, reputation+18, namedmalick] -> g2_table
+    He's sitting nine places up. He's got a light grey suit on. He's just been dabbing at his mouth.
+    "I beg your pardon?" says Malick Gueye.
+    You're leaning over the rice, with both hands on the cloth. You're naked, everything about you's bare and burning, two hundred and twelve pairs of eyes are going from you to him. You're so ashamed, but there's something that's got firm in the middle of that, like a stone in a peach. "'*They're just too polite to send it*,'" you say. "'*They've got their monthly transfer to think about.*' That's how you write. You always put the verb last."
+    "She's upset," says Malick to all of them, warmly. "It's quite understandable. After such a picture."
+    "What picture?" asks the General. "It hasn't got to you yet."
+    It's true. It was at Fatou Dakar 2. She'd got it in her hand. She was looking at him.
+    Malick'd folded his napkin. He'd done it very neatly, edge to edge. He'd got a wet upper lip. Bzzz, it'd gone on your wrist. It'd come from under his part of the tablecloth.
+    !clue corner
+* Refuse to sit there. Get up, bare, push your chair in. [thrill+20, leverage+18] -> z_range
+    "Can you row?" the one in front'd called. "No," you'd shouted and'd been running.
+
+== 5 | The First Telephone | twenty past two, the far end | coumba smile, number cold
+
+:: g2_table
+!show coumba smile, number cold
+!sound click
+14.21 ...
+"I'm the one who sent it," says Tata Coumba Diagne.
+She's got up. She isn't much taller than when she was sitting. She's got her sunglasses on, she's got the washing line round her neck, there's nothing hanging on it now. It's gone round the table and has come back.
+"She'd left her telephone at my place, in May," she tells everybody. "In the hen house. It'd been ringing. So I press on it, and there's a folder. '*Tax*,' it says there. Well, I thought, I'm interested in that." She's lifted that thing up in her blue hands and is holding it to the light like a piece of cloth. "And there she was."
+!clue hens
+!heart
+"I dye," says Tata Coumba. "I've been looking for a red like that for sixty years. Here. Look, on the shoulder. That's not a red that one can mix." She's got quite a cracked voice. "I used to know her when she was twenty, she'd laugh so that the hens'd stop laying. And then she'd got that tower. And then there'd come an invoice, when one'd written to her. I'd thought that she's gone. I'd thought, we've been getting money every month from somebody who's dead." She's wiped under her glasses. She's got a blue nose. "And then there she's standing, at two in the morning. She's there. I sat with it for a whole week. I'd never sent a picture before. I'd had to press for ever so long until it was gone."
+"I thought it was magnificent," she says. "I said so straight away. There'd been a hen in front."
+!heart off
+You can't say anything. You've got a hand over your mouth.
+"Touching," says Malick Gueye. He's got up as well. He's done up his jacket. He's got a sheet of paper in his hand. "Really. But it doesn't alter anything. There are two hundred and thirteen transfers going out tomorrow. Or not. I'm the one who presses the button. Every single person at this table lives on that." He's looking round, he's still speaking kindly. "So she's going to sign that now. You'll all be looking at your plates. And I'll sell the picture to Paris, they'll give me four million for it. With the laugh."
+He's put it down in front of you. It's four pages. You're standing there, bare, with rice on you or tears, and it's as if somebody'd turned the light on and off in one go. *Magnificent.* You hadn't known that one can blush from that end, too, it's quite a different colour, it's coming up from the heart. And there's the pen. Two hundred and twelve people aren't looking at their plates. They're looking at you. It's blackmail with everybody's rent in it.
+That's his highest card, and it's two hundred and thirteen people. He's daring you to call. You could lose everybody in one *round*.
+? You're naked in front of the ones who'd pay for it. Your bare knees are trembling. "I'm waiting," says Malick.
+* Pass the paper on. Bare, to the left, to the first one. "I can't sign that on my own. It's yours." [reputation+20, leverage+20, passedpaper] -> g3_cloth
+    He's called Aliou. He's a second cousin of somebody. He's got a door with him, he's leaned it on the wall.
+    He's reading it. He's moving his lips. He's looking at that button that Malick's got his thumb on.
+    "I've got rent to pay," says Aliou. One can hear that he's afraid. You're standing next to him, naked, you've got nothing that you could promise him. You're shaking. You're so ashamed that somebody's got to be frightened like that because of a stamp of yours. "No," says Aliou. He's passed it on as if it were hot.
+    "No," says Tante Mame. "I'll limp, then."
+    "No." "*No.*" "What does it say? Read it to me. *No.*" It's a hundred metres. It's a very small word, it's going from mouth to mouth down one side and it's coming up the other, some of them are crying, there's one who's only shaken her head. It's got fingerprints on it, that contract, at every place, a whole row of them. They're blue.
+    It'd got back to you. You couldn't read the small print any more for all those thumbs. You'd added yours. "Two hundred and thirteen to one," you'd said. It'd been hardly a voice. "That's a signature, Malick."
+* "FOUR MILLION? FOR THAT? THEY CAN HAVE THAT FOR NOTHING!" SNATCH that button! Bare! "CATCH, GENERAL! CATCH, ROKHAYA! *HE'S GETTING ITTTT!*" [thrill+20, leverage+19] -> g3_cloth
+    *WUSCH!* It's a small, grey telephone! It's flying over the fish! "GIVE THAT HERE!" "HOPP!" "*I've got it!*" "TO ME!" "NOT to HIM!" He's running! He's running round a table a hundred metres long in handmade shoes! *WUSCH!* "HERE, MALICK!" "*TOO LATE!*" You're jumping about on the benches, bare, puce, waving both arms! "HERE! HERE! *I'M OPEN!*"
+    There's Uncle Birane! He's caught it in his teeth! There's Tante Mame! She's got it in her hat! "THROW IT!" "WHERE TO?" "INTO the RICE!" *PLOPP!*
+    It's sunk. It's gone quite quiet. There are two hundred and thirteen people panting. Malick's standing there up to the elbows in the big dish, he's feeling about. He's got parsley on his tie.
+    Pling, it'd said, from deep down.
+    "What was that?" he'd whispered.
+    You'd looked at your wrist. You'd started to laugh so much that you'd got to sit down in the salad, bare as you were. "*You've sent it*," you'd gasped. "*All of it. You've paid out for the whole* YEAR."
+* "Who's the administrator?" You've stopped reading. Bare, you're holding out your hand. "Of the group. Somebody must be. I want the rights." [leverage+20, reputation+18] -> z_admin
+    "Me," Fatou Dakar 1'd said. She'd got the hiccups. "I've been wanting to get rid of it for years."
+* Refuse to make it any worse. Pick up the pen. Four pages. "Eat, please. It's getting cold." Sign. [leverage+7, thrill+9] -> z_muted
+    "*...*," the whole table'd been saying. Then it'd stopped. It'd been like when somebody turns off a fridge.
+
+== 6 | Eleven Thousand Metres | three o'clock, somebody's counting to three | coumba smile, samba soft, rokhaya smile
+
+:: g3_cloth
+!show coumba smile, rokhaya smile, samba soft
+!sound applause
+15.02 ...
+He's gone. He'd walked down the whole length of the table. Nobody'd said a word to him, either. That'd been a different silence.
+It's hot. They're sitting there in their jackets. There's sweat running down their faces. They're looking at each other. They're looking at Tata Coumba.
+"*Now?*" whispers Rokhaya.
+"It's meant to be after the dessert," says Tata Coumba.
+"I'm melting, Tata," says the General.
+"Well, then," says Tata Coumba. "One. Two."
+!heart
+They've all stood up. It's two hundred and thirteen people, all at once. They've undone their buttons. The jackets are falling.
+It's you.
+It's on their shirts, their dresses, their headscarves. It's wax print, it's the best, both sides. It's you, with your arm up and your mouth open. You're as big as a hand, you're as big as a plate, you're standing between waves and washbasins and small, yellow tape measures. You're laughing on Uncle Birane's stomach. You're laughing on Tante Mame's behind, very large. There are eleven of you on the General, in rows, like medals. It's in blue. It's all in that one deep, impossible blue, and in the middle, at your shoulders, your cheeks, there's red.
+!clue blue
+"Nineteen hours for the ground," says Tata Coumba. "And then the red. I'd got it at five this morning."
+They've pulled down the awning. It's a hundred sheets, they'd been the wrong way round. It's falling open above the street from one roof to the other, it's as long as a ship. You're up there forty times over against the sky, naked, and the sun's shining through you.
+!heart off
+"We hadn't known how to say it," says Tante Mame. She's crying. "I'd typed since nine. I'd got '*My dear {name}*'."
+"'*I had to*,'" says somebody. "I'd got as far as '*I had to*'."
+"One can't write it," says Rokhaya. "So we printed it."
+You're standing in the middle of the street. There are two hundred and thirteen of them, and they've all got you on. It's the most awful thing that's ever happened to anybody. You can't look anywhere where you aren't bare. You're on napkins, you're on a hen. You're blushing, and then you're looking up at yourself, and you're the same colour, it's exactly the same, she's got it, she's really got it. Your naked shoulders are trembling. You've been naked since yesterday morning so that somebody'd be ashamed. There's nobody here who's ashamed apart from you, and it's slipping.
+You'd bluffed your way through six years, and they've beaten you in one night, with a *pot*. You're ashamed, your bare shoulders are shaking.
+? "Say something," says Tata Coumba. She's got hold of Samba's hand, she's frightened. "Is it too much blue?"
+* You can't. Laugh. It's coming by itself. Bare, arm up, mouth open, in the middle of the street. [reputation+20, exposure+20, laughedsame] -> g4_blueevening
+    "That's it," said Tata Coumba. "Did you hear? The hens've stopped."
+    They'd fetched their telephones out of the clay pot. They'd stood up one after the other in their shirts with you on.
+    "'*My dear {name}*,'" Tante Mame'd read. "'*I don't know how to say this. When I saw that picture this morning, I had to sit down on the stairs. I'd forgotten that anybody can be so pleased with a knee.*'"
+    "'*Miss {name}*,'" that was Uncle Birane. "'*You were always so brave. I'd not been sure if that'd been the last time.*'"
+    You were sitting on the edge of the table, naked, with your feet on a bench, you were listening. It was like when one gets washed. It went over your bare shoulders, your knees, over all the places where they'd looked at you, and you'd thought it was something else. You'd cried, you'd laughed, you'd had the red coming and going. Two hundred and thirteen. The shortest'd been from Aliou. "'*Nice*,'" he'd read out. He'd turned the page over. "That's all."
+* "ELEVEN THOUSAND METRES? *AND THEY'RE ALL JUST LYING ABOUT HERE?* OUT with IT! *ONTO the STREETTTTT!*" Bare! ROLL IT OUT! [thrill+20, leverage+20] -> z_cloth
+    It'd rolled as far as the lighthouse. There was a lorry driver who'd braked for it. He'd got out. He'd saluted.
+* Go to the one who isn't wearing it. He's standing by the wall. Bare, right up to him. "And you, Samba?" [reputation+20, leverage+17, askedsambashirt] -> g4_blueevening
+    "I'd sewn them," says Samba Faye. "All of them. Two hundred and thirteen. Since Friday." He's got plasters on eight fingers.
+    You're standing in front of him, and there's the whole family leaning forward, you're listening along from two hundred and thirteen shirts.
+    "And for yourself there wasn't any left?"
+    He's shaken his head. He's undone the top button. He's undone the second. He's got it on the inside. He's sewn it into the lining, on the left, just the one, it's as big as a playing card, with the printed side against his skin.
+    "I hadn't wanted anyone to see," he says. He's looking at you. It isn't at the wall. "That it rubs off."
+    He'd got a blue mark there. It'd got one arm up.
+    You'd gone red so fast that Tata Coumba'd called for a bit of cloth to hold against it. You'd put your bare hand on it. One could feel it hammering. "*Sixty-two*," you'd said. "No," said Samba. "That's more like a *hundred and forty*."
+* Refuse to look, it's all too much. Look at the wall, at the group. There's one still typing. "..." Who's that? [thrill+20, leverage+18] -> z_dots
+    They were small, they were three of them, they were going up and down. "Sorry," the first'd said. "Are we late?"
+
+:: g4_blueevening
+!show coumba soft, latyr calm, samba soft
+!sound splash
+19.12 ...
+It's blue. It's that quarter of an hour when everything's blue.
+They've turned the table round so that it's facing the sea. There's somebody playing on a pot. You're sitting on the ground with your back against a house wall that's still warm, bare, you've got a melon in your lap. Tata Coumba's asleep next to you with her mouth open. She hasn't been to bed since Thursday. She's got a small hen on her.
+{askedthefamily or passedpaper or laughedsame ? You've no voice left. You've answered every single one. You've got it written up your arm in pen: *Mame, knee. Birane, shoe. Fatou 2, twins.* | {namedmalick or askedsambashirt ? You've gone through the books with the General. He's got a feeling for it. "That's an ambush," he'd say at every second line. | You've got tomato in your ear. You've been through the rice eleven times by *popular request*.}}
+You've got the telephone in your hand. LA FAMILLE (214). You've got your thumb on that small, crossed-out bell. You've pressed. It isn't crossed out any more.
+Pling, it's gone at once. *Pling. Pling. Pling pling pling.* It's a goat in a hat.
+!clue muted
+There are two places empty at the table. The one's yours. There's still somebody's napkin lying at the other. "That's Sall's," says the General when he sees you looking. "He'd always said, '*Lay it, she might bring somebody along.*' He'd written to you. In January. I'd dictated it to him."
+You've found it. It's quite short. There are two ticks next to it, they're grey. "*Miss {name}, it's only Sall. When you've got two minutes. It isn't urgent.*"
+It's cool now, on your bare skin. There's nobody looking. There are two hundred and thirteen backs, you're waving from every one of them. You've got till tomorrow, you've got till the first of the month, you've got time, for the first time since the airport. You're blushing, very gently, like something that's left on overnight. You're still quite naked, and you'd noticed about an hour ago that it's only just that: naked. There's a boat going out, it's got a lantern on it. There's a man folding a white shirt.
+The game's over. You've lost every round of it, you've been caught by the whole table, and you've never felt so much like the one who's *won*.
+? There's a message that's got no answer to it. "What are you doing now, then?" mumbles Tata Coumba without opening her eyes.
+* Get up. Bare, over to the man with the shirt. Hold your arms out to the side. [reputation+20, exposure+20] -> z_samba
+    He'd got the tape round his neck. He'd let it hang there. "I'll use my hands," said Samba.
+* Write to Sall. "*I've got two minutes.*" Send it. Look at that grey tick until it's quite dark. [reputation+20, exposure+18] -> z_grey
+    It'd stayed grey. You'd written a second one. "It was urgent," you'd written.
+* "TOMORROW? TOMORROW WE'RE OPENING! *SEVEN O'CLOCK! ELEVEN VATS! WHO'S COMING ALONG?*" Bare! With the melon! [thrill+20, exposure+18] -> z_cloth
+    "SIX O'CLOCK!" two hundred and thirteen people'd shouted. The hen'd laid an egg.
+* Refuse to do anything. Put the telephone in the clay pot. Run along the beach, there's that lantern. "WAIT!" [thrill+18, leverage+18] -> z_range
+    It'd plinged once more, in the pot. "*Have you landed?*" Rokhaya'd written.
