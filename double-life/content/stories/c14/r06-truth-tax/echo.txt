@@ -1,0 +1,64 @@
+:: hook
+*Good MORNING, Bogotá! And good morning to our contestant! She's in the bath!*
+"Who's *that*?" you ask. You're lying under the foam. There's nobody there.
+It's the shampoo bottle. Somebody's stuck a tiny loudspeaker on it, with splicing tape. *Click.* "First. Question," it says. It's your own voice. "Have. You. Washed. Behind. The *ears*?"
+The window's open. The people at the tram stop have turned round.
+? The truth costs you some foam. A lie's free.
+* Stand up. "No!" All of you. Tax paid. [exposure+7]
+    The tram stop's impressed. "At least she's *honest*," says a lady with a dog.
+* "ASK THE DUCK!" Throw it. [thrill+7]
+    It's got a very good arc. "Quack," says the tram driver. He's wearing it.
+* "Evaristo. Is the budgerigar awake?" [leverage+7]
+    *Click.* It takes a moment. "Closer," says the shampoo. It's got feathers in its voice.
+
+:: echo_socorro {if end=live or end=bread or end=renata or end=julian}
+~ socorro
+< There's a roll on your window sill. It's still warm. I threw it
+* > From WHERE? [leverage+7]
+    < From the street
+    < I've got the arm for it. It's the dough
+* > I'm at the window. I've got nothing on. Do you see me? [exposure+7]
+    < The whole number 6 can see you
+    < Eat it before it gets cold
+* > You didn't watch if I'd take it [reputation+7]
+    < No
+    < I didn't, did I
+
+:: echo_julian {if end=julian or end=bread or end=floor}
+~ julian
+< I've got something to tell you. It's long
+* > Start at the front [reputation+7]
+    < Well. I got up
+    < Then there was the matter of the sock
+* > I'm lying in the sun with nothing on. I've got time [exposure+7]
+    < Oh
+    < I'd better do the short version. I'm on my way
+* > And the POINT is? [thrill+7]
+    < There's a cat on the crane
+    < It's got my sock
+
+:: echo_pinto {if end=ear or end=live or end=floor}
+~ pinto
+< Good evening. I only wanted to say good evening
+* > It's half past nine in the morning, Mr Pinto [leverage+7]
+    < Yes. I'm rather behind
+    < I've got six years to catch up on
+* > Good evening, Evaristo [reputation+7]
+    < Oh
+    < I'll just play that again
+* > I'm standing on the balcony in my skin. Say it louder [exposure+7]
+    < GOOD EVENING
+    < A lady in the bus has said it back
+
+:: echo_voz {if end=ear or end=renata or end=floor}
+~ voz
+< Click. Please. Look. Out. Of. The. Window
+* > You've got a new word [reputation+7]
+    < I've got nine
+    < Rhubarb. That's my favourite
+* > There's a crowd down there. I'm bare [exposure+7]
+    < I know. I asked them
+    < I said PLEASE
+* > Who's typing? [leverage+7]
+    < You are, dear
+    < I'm only the scissors
