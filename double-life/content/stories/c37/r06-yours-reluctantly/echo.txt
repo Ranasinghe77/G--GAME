@@ -1,0 +1,62 @@
+:: hook
+~ reluctant
+< Dear {name}. I've had to begin this 11 times. I hope that somebody's told you today how your handwriting leans (1)
+~ reluctant
+< (1) As though it were walking into the wind. Page 3, line 1. Kindly go to a window and CHECK
+* > Who are you? [leverage+7]
+    < Yours. Reluctantly (2)
+    < (2) Very reluctantly
+* > The window's open. [exposure+7]
+    < I hadn't expected that (3)
+    < (3) Neither had I
+* > IMPLAUSIBLE! [thrill+7]
+    < Ow (4)
+    < (4) That's what he said LAST time
+
+:: echo_angus {if end=chapter or end=edition}
+~ angus
+< I'm in the shop, {name}. Somebody's asked how it ends. I said I'd have to look it up with you
+* > Tell them it doesn't. [reputation+7]
+    < I did. They've sat down
+* > I'm in the bath. Page 112. [exposure+7]
+    < I'm shutting the shop
+    < I've dusted FIRST
+* > COME HOME, YOU IDIOT! [thrill+7]
+    < There ought to be a comma
+    < There WAS one. I'm running
+
+:: echo_dot {if end=critic or end=blank}
+~ reluctant
+< It's Dot. I've got a letter here that somebody's begun and not finished. I'd say from the slant that it's you (1). (1) I'm not demanding anything
+* > What does it say? [reputation+7]
+    < "Dear". That's as far as it gets. I've set it all the same. It looks very well
+* > I'm sitting here with nothing on and can't think of a word. [exposure+7]
+    < That's how it's DONE, dear
+* > TUESDAY! [thrill+7]
+    < Don't you start
+    < Patricia says hello
+
+:: echo_vane {if end=vane}
+~ reluctant
+< (21) Westerly tomorrow, then it's coming round. I'm at the crossing at five. I'll be holding up a page. Look SOUTH
+* > Which page? [leverage+7]
+    < He's written a new one. It's about someone on a roof
+* > There's a bit of skin showing. On the left. [exposure+7]
+    < I can see it
+    < I'm not telling anyone. I'm telling EVERYONE
+* > PUSH HARDER! [thrill+7]
+    < I've passed that on
+    < It's rolling up its sleeves
+
+:: echo_southerly {if end=southerly}
+~ reluctant
+< GOOD EVENING. IT'S ME. SHE'S ASLEEP WITH HER PHONE ON THE WINDOW SILL. HAVE YOU GOT THE LATCH UP
+* > Where did we stop? [reputation+7]
+    < LEFT KNEE
+    < I'D TURNED DOWN THE CORNER
+* > I'm lying on top of the sheet. [exposure+7]
+    < I KNOW
+    < THAT'S ME ON THE CURTAIN
+* > TAKE THE ROOF OFF! [thrill+7]
+    < AGAIN?
+    < THE NEIGHBOURS HAVE ONLY JUST PUT THEIRS BACK
