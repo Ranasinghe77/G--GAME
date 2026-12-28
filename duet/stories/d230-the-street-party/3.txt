@@ -1,0 +1,34 @@
+== 3 | Halfway Up | street-party-middle
+
+:: the_odd_middle
+{if carried_cakes}
+You carry the trays of cakes from number eight across the road to the odd side, in sky blue, barefoot, three trays stacked, and the whole street holds its breath until you put them down safely on a garden wall.
+{elif kept_odd}
+You keep going up the odd side, garden by garden, and the gardens behind you start following along the pavement to see what the next garden does.
+{/if}
+Halfway up the odd side, the gardens get bigger. And there's a garage with a flat roof. And on the roof, a band. The street band. Four of them. Neighbours. A drummer from number fifteen. A guitarist from number nineteen. A man with a trumpet. A woman with a tambourine. Playing old songs. Badly. Loudly. Happily.
+And they see you. In sky blue. Coming up the pavement below them.
+And the song stops. And then starts again. A different song. Faster. And the man with the trumpet points the trumpet at you. And plays. Right at you. And the woman with the tambourine shouts: Up! Come up!
+And there's a ladder. Against the garage.
+And across the road, on the even side, a crowd has gathered. To watch.
+? Halfway up the odd side the gardens grow bigger and the street band of four neighbours plays old songs badly, loudly and happily on a flat-roofed garage, a drummer from number fifteen, a guitarist from number nineteen, a trumpeter and a woman with a tambourine, and when they see you in sky blue on the pavement below they stop, start a faster song, the trumpeter plays straight at you, the tambourine shouts for you to come up the ladder against the garage, and a crowd gathers across the road on the even side to watch.
+* Climb the ladder and dance on the garage roof with the band. [roof_dance] -> the_old_garden
+* Wave to the band and cross the road to the even side. [crossed_band] -> the_cake_table
+* Climb up, play the tambourine for one song, then climb down and keep up the odd side. [one_song] -> the_old_garden
+
+:: the_even_middle
+{if hose_seven}
+You turn the hosepipe at number seven on yourself in the heat, in sky blue, and the whole odd side shrieks, and you cross the road dripping to the even side, and the even side shrieks louder.
+{elif kept_even}
+You keep going up the even side, doorstep by doorstep, and the doorsteps behind you pick up their cushions and follow you along the pavement.
+{/if}
+Halfway up the even side, the doorsteps give way to the corner shop. Small. Old. With crates of fruit outside. And a striped awning. And the woman who runs it, who has sold you milk and bread every morning for years, standing in her doorway. In her overall. With her arms folded.
+And she looks at you. In sky blue. On her pavement. Barefoot.
+And says nothing. For a long time.
+And then she goes inside. And comes out. With an ice lolly. Blue. Like your swimsuit. And holds it out.
+And says: On the house. Today only.
+And across the road, on the odd side, a crowd has gathered. To see what the corner shop would do.
+? Halfway up the even side the doorsteps give way to the small old corner shop with fruit crates outside under a striped awning, where the woman who has sold you milk and bread every morning for years stands in her overall in the doorway with her arms folded, looks at you barefoot in sky blue on her pavement in silence for a long time, then goes in and comes out with a blue ice lolly to match your swimsuit, saying on the house, today only, while a crowd on the odd side watches to see what the corner shop would do.
+* Eat the lolly sitting on the fruit crates outside the shop. [lolly_crates] -> the_cake_table
+* Thank her and cross the road to the odd side. [crossed_shop] -> the_old_garden
+* Eat the lolly walking on up the even side, waving it at the odd side. [lolly_wave] -> the_cake_table
