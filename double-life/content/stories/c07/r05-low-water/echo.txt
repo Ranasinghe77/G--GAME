@@ -1,0 +1,61 @@
+:: hook
+Attention all bedding.
+You're lying in your bed, bare, arms and legs in all directions. There's a voice coming out of the bedside lamp. It's quite calm.
+"Pillow: southwesterly, crumpled. Blanket: falling slowly, now on the floor. Left foot: out. Visibility good."
+You pull up the foot.
+"*Occasionally poor*," the lamp corrects itself, a bit hurt.
+There's water running out of the room. It hadn't been in there before. It's going out under the door, very politely, and it's left a crab.
+? The crab's looking at your bare shoulders. It's *blushing*. One wouldn't have thought that crabs could get any redder.
+* "Good morning. When's it coming back?" [reputation+7]
+    "Seven fourteen," says the lamp. "We've checked."
+* Throw off the rest as well. "Outlook?" [exposure+7]
+    "Fair," says the lamp. It coughs. "Very fair. *Fair Isle*."
+* Refuse to get up without water. [leverage+7]
+    "One bed," says the lamp, "aground." Somebody's putting a ladder up against the mattress.
+
+:: echo_noel {if end=slack or end=orange or end=tin}
+~ noel
+< I've been thinking, {name}
+* > What about [reputation+7]
+    < I'll tell you at 13.04
+    < It's got to settle first
+* > Is it the engine? [thrill+7]
+    < No
+    < She says good morning, though
+* > I'm in the water [exposure+8]
+    < I know. The kettle's on
+    < I'm not counting
+
+:: echo_peggy {if end=orange or end=edge or end=dry or end=where}
+~ peggy
+< H.W. 07.14. Yours?
+* > 07.14 [reputation+7]
+    < Good
+    < That's one biscuit
+* > 07.15 [leverage+7]
+    < Look again
+    < Oh. No. You're right. Damn
+* > Good morning, Peggy [thrill+7]
+    < That's not a time
+
+:: echo_clemmie {if end=tin or end=between or end=where or end=dry}
+~ clemmie
+< We're LIVE! I'm on an air mattress! It's for a report!
+* > Clemmie. Where's the shore? [reputation+7]
+    < It's
+    < Oh
+* > I'll get the bucket [thrill+7]
+    < Bring a BISCUIT
+* > How long have you got? [leverage+7]
+    < It says eleven minutes here. That's you in the picture
+
+:: echo_perchard {if end=edge or end=between or end=slack}
+~ perchard
+< THIS IS A TEXT MESSAGE. AM I SHOUTING
+* > A bit [reputation+7]
+    < SORRY
+    < Sorry. I've been out this morning. As far as the buoy. In a BOAT
+* > On your marks [thrill+7]
+    < Oh I say. Wait. I've only got one sock on
+* > How was the water? [leverage+7]
+    < Wet. It was marvellous. Kindly do not mention this to anyone
