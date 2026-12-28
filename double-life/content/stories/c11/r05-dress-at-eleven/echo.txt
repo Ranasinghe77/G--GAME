@@ -1,0 +1,57 @@
+:: hook
+*Article 1.* The alarm clock is sacred.
+It's ringing. You're lying there bare on top of the sheet, it's thirty degrees. There's a heron standing on one leg at the foot of the bed. It's got a very small urn under its wing.
+"The draw," says the heron. It's rattling. There's one single ball in there. It's got your nose on it.
+"*Bed*," it's announcing. "You've got to take off the bed."
+? They've drawn you again. There's a flamingo in the doorway, there's a toucan with a stopwatch. They're looking at your bare knees, quite politely.
+* Get up. Leave the bed lying there. [reputation+7]
+    "She's taken it *off*," whispers the flamingo. It looks very naked, a bed like that.
+* "Double or QUITS!" Shake the heron! [thrill+7]
+    There are eleven more balls falling out of it. It's blushing. "So THAT'S where they were," says the toucan.
+* Refuse. Put the urn on your head. [leverage+7]
+    It's dark. It's cool. There's a click. "*Occupied*," you say.
+
+:: echo_leo {if end=carnival or end=wing or end=sequins or end=mask}
+~ heron
+< Are you picking up? This is only a message, {name}. I'm practising
+* > First ring [reputation+7]
+    < Oh
+    < I hadn't got anything to say. I hadn't expected *that*
+* > I'm lying here with nothing on [exposure+7]
+    < It's eight o'clock. Who isn't
+* > You're standing on one leg [leverage+7]
+    < I'm NOT
+    < Now I am
+
+:: echo_bento {if end=beat or end=carnival or end=wing}
+~ bento
+< .
+* > That's one [thrill+7]
+    < .
+    < Two
+* > Is that a word? [leverage+7]
+    < It's the bit after
+* > Come here [reputation+7]
+    < I'm on the stairs. Listen. That's *me*
+
+:: echo_iolanda {if end=sequins or end=carnival or end=faces or end=mask}
+~ iolanda
+< Something of yours has been handed in. Item: one sock, one good intention
+* > Which one's worse for wear? [leverage+7]
+    < The sock's got a hole
+    < The other one's as good as new. Hardly *used*
+* > Label it "mine" [reputation+7]
+    < With pleasure. I had to look up how that's spelt
+* > I've got nothing on that you could label [exposure+7]
+    < I've got string. Hold out your toe
+
+:: echo_evaristo {if end=house or end=faces or end=beat}
+~ evaristo
+< Dear lady, I bet you that you're still in bed. A thousand
+* > You've got somebody watching me [leverage+7]
+    < Of course. It's no fun OTHERWISE
+* > I'm up [thrill+7]
+    < Damn. *Honestly*?
+    < I've lost! How delightful
+* > Heads I am, tails I'm not [reputation+7]
+    < I've got a coin with neither. Let's use that
