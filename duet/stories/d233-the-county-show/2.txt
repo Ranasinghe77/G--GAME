@@ -1,0 +1,66 @@
+== 2 | The Show | county-show-morning
+
+:: the_livestock_side
+The livestock side of the show is all sheds. Long. Wooden. Old. Full of animals. And farmers. And judges in white coats with clipboards. And the crowd here is small, and serious, and in wellies, and knows everything.
+And they see you. In cornflower. Walking between the sheds. And they say nothing. They nod. Like you belong. Because you're in wellies. And somehow that's enough.
+And there are three places to be. The shearing stage, where a crowd is gathering and a woman in a vest is sharpening her shears. The cattle lines, where enormous bulls stand in rows being washed with hoses. And the sheep shed, where the judging will be, already full of people saving seats on hay bales.
+? The livestock side is all long old wooden sheds full of animals, farmers and white-coated judges with clipboards, its small serious crowd in wellies knowing everything, and when they see you in cornflower walking between the sheds they say nothing but nod as if you belong because the wellies are somehow enough, with three places to be: the shearing stage where a crowd gathers as a woman in a vest sharpens her shears, the cattle lines where enormous bulls are hosed down in rows, and the sheep shed already full of people saving hay-bale seats for the judging.
+* Go to the shearing stage. [to_shearing] -> the_shearing
+* Go to the cattle lines. [to_cattle] -> the_cattle_lines
+* Go to the sheep shed to save a seat for the judging. [to_shed] -> the_sheep_shed
+
+:: the_shearing
+The shearing stage is a wooden platform under a canvas roof, with a pen of sheep at the back, a clock on a pole, and a crowd in front. Hundreds. On hay bales. Standing. Because the champion is about to shear.
+And the champion is on the stage. Forty-five. Strong. In a black vest and shearing trousers and moccasins. Philomena. With her shears buzzing. And a sheep between her knees.
+And the clock starts. And she shears. And the wool comes off in one piece. Like a coat. In forty-one seconds. And the crowd roars.
+And she looks up. At the crowd. And sees you. In cornflower. At the front.
+And grins. And says, into the microphone on her vest: Eleven years, I've been the only one up here dressed for the heat. Not any more. Come up. Hold the fleece.
+And she holds out the fleece. Huge. White. Warm. In one piece.
+? On the canvas-roofed wooden shearing stage with a pen of sheep behind and a clock on a pole, hundreds sit on hay bales and stand before the strong forty-five-year-old champion in black vest, shearing trousers and moccasins who shears a sheep's fleece off in one coat-like piece in forty-one seconds to a roar, then sees you in cornflower at the front and says into her microphone that for eleven years she's been the only one up there dressed for the heat, inviting you up to hold the fleece.
+* Climb onto the stage and hold the fleece up for the crowd. [held_fleece] -> shearing_end
+* Clap from the front and then hurry back for the sheep judging. [back_judging] -> the_sheep_shed
+* Hold the fleece for one shearing, then go back to Gideon. [one_fleece] -> the_sheep_shed
+
+:: the_cattle_lines
+The cattle lines are a long open shed of enormous animals. Bulls. Cows. Black. Brown. White. Red. Each the size of a car. Standing in a row. Tied. Being washed. Their farmers with hoses and brushes and buckets of soapy water, scrubbing them for the ring. And the floor running with water. And the air full of spray.
+And you walk down the line. In cornflower. In wellies. Through the spray. Between the hoses.
+And the farmers turn. With their hoses. Without meaning to. And you get soaked.
+And there's a pause. Everyone waiting to see what you'll do.
+And you laugh. And the whole cattle line laughs. And then a farmer, a big woman with a bull called Dennis, says: Well, you're wet now. You might as well help. And hands you a brush.
+? The long open cattle shed holds a row of car-sized black, brown, white and red bulls and cows tied and being scrubbed for the ring by farmers with hoses, brushes and buckets of soapy water, the floor running wet and the air full of spray, and as you walk the line in cornflower and wellies the farmers turn their hoses without meaning to and soak you, everyone pausing to see your reaction until you laugh, the whole line laughs, and a big woman with a bull called Dennis hands you a brush since you're wet now and might as well help.
+* Scrub Dennis the bull with her. [scrubbed_dennis]
+    You scrub Dennis the bull. With her. In cornflower. Soaked. With a brush. And Dennis stands there. Enormous. Patient. And lets you. And the whole cattle line stops to watch. And by the end, Dennis is gleaming. And so are you.
+* Take a hose and rinse the whole row of bulls. [rinsed_row]
+    You take a hose. And rinse the whole row of bulls. In cornflower. Walking down the line. Spraying. And the bulls stand in the spray. And the farmers stand back. And cheer. And you rinse them too.
+* Hand the brush back with a smile and walk the rest of the line dripping. [walked_dripping]
+    You hand the brush back. With a smile. And walk the rest of the line. Dripping. In cornflower. Through the spray. And every farmer turns their hose away from you. Politely. One after another. Like a guard of honour.
+-> the_sheep_shed
+
+:: the_food_hall
+{if took_gideon}
+You lead Gideon on his halter out of the sheep lines and into the crowds, a woman in a cornflower swimsuit and a ram like a duke, and the crowds part in front of you like the sea.
+{/if}
+The food hall is a huge marquee full of stalls. Cheese. Honey. Pies. Jam. Cider. Bread. Sausages sizzling. And thousands of people. In sun hats. Tasting. Queuing. Buying. Sweating.
+And you walk in. In cornflower. In wellies. And the food hall turns round.
+And a cheese seller holds out a sliver of cheese on a knife. And a pie seller holds out half a pie. And a cider seller holds out a tiny cup. And the honey seller holds out a spoon. All at once. Because they've seen you. And word is going round. The swimsuit. From the sheep lines.
+And through the far end of the marquee, outside, you can see the vintage tractor parade lining up. And beyond that, the horse lines, and the long stone water trough.
+? In the huge food hall marquee of stalls selling cheese, honey, pies, jam, cider, bread and sizzling sausages, thousands of sun-hatted people taste, queue, buy and sweat, and when you walk in in cornflower and wellies the whole hall turns, a cheese seller, a pie seller, a cider seller and a honey seller all holding out samples to you at once as word goes round about the swimsuit from the sheep lines, while through the far end the vintage tractor parade lines up outside with the horse lines and the long stone water trough beyond.
+* Taste every sample and walk on to the tractor parade. [tasted_all]
+    You taste every sample. One after another. In cornflower. Cheese. Pie. Cider. Honey. And every seller watches you taste. And waits. And you say it's wonderful. Every one. And they cheer. And you walk on to the tractors with honey on your chin.
+* Buy a pie and eat it standing in the middle of the food hall. [ate_pie]
+    You buy a pie. And eat it. Standing in the middle of the food hall. In cornflower. With thousands of people going past. Looking. And the pie seller comes out from behind his stall. To watch you eat his pie. And beams.
+* Walk the whole length of the hall slowly, waving to every stall. [waved_stalls]
+    You walk the whole length of the hall. Slowly. In cornflower. Waving to every stall. And every stall waves back. With a cheese knife. A ladle. A loaf. And by the far end, the food hall is clapping.
+-> the_tractor_parade
+
+:: the_tractor_parade
+The vintage tractor parade is lining up on the track outside the food hall. Fifty old tractors. Red. Green. Blue. Orange. Polished. Puffing smoke. With their owners on them. Old men in overalls. Old women in headscarves. And the crowd along the track, waiting for them to go.
+And at the front, the oldest tractor. Grey. Tiny. With iron wheels. And an old man of ninety on it, in a flat cap, at the wheel.
+And he sees you. In cornflower. At the side of the track.
+And pats the iron mudguard beside him. And says: There's room. If you're brave.
+And the whole parade is waiting. Fifty tractors. To see if you'll get on.
+And beyond the tractors, the horse lines. And the long stone water trough, full, glittering.
+? On the track outside the food hall fifty polished red, green, blue and orange vintage tractors puff smoke in line with owners in overalls and headscarves aboard and crowds waiting along the track, the oldest at the front a tiny grey iron-wheeled tractor driven by a ninety-year-old in a flat cap, who sees you in cornflower and pats the iron mudguard beside him saying there's room if you're brave, while all fifty tractors wait to see whether you'll get on, with the horse lines and the long glittering stone water trough beyond.
+* Climb onto the mudguard and ride at the head of the parade back to the sheep shed. [rode_tractor] -> the_sheep_shed
+* Wave the parade off and go to the horse trough. [to_trough] -> trough_end
+* Ride the tractor to the horse lines, then hurry back to the sheep shed. [tractor_then_back] -> the_sheep_shed
