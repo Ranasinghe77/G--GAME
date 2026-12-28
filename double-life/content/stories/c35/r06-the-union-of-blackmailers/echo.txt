@@ -1,0 +1,61 @@
+:: hook
+~ local
+< Dear Sister Halloran. This is a threat. We've got 400 sticks and one word on each. We only need to get them in the right ORDER
+~ local
+< Monday, six o'clock, at the gate. Nothing up your sleeves, {name}. It's best if you leave the sleeves at home. In solidarity
+* > Who are you? [leverage+7]
+    < A trade union
+    < Est. 1919. We've got a bowling team
+* > And if I haven't got any sleeves on? [exposure+7]
+    < Then the meeting's got a QUORUM
+* > BRING A DRUM! [thrill+7]
+    < We've got four
+    < Dutch is crying already
+
+:: echo_ride {if end=ride or end=walkout}
+~ calvin
+< I'm sitting in the car. On the right. I've got the map and two sandwiches, they're the same size. I'm not saying anything, {name}
+* > Where are we going? [reputation+7]
+    < I'd have an opinion on that. It's new. There's an OWL
+* > I've got nothing on. [exposure+7]
+    < The heater's been running for ten minutes
+    < Purely as a precaution
+* > MOVE OVER, I'M COMING THROUGH THE WINDOW! [thrill+7]
+    < It's OPEN
+    < Mind the cat
+
+:: echo_union {if end=contract or end=chair}
+~ dutch
+< hello sister. new chant for monday. "WE WANT CAKE." it doesn't rhyme. i think that's all right now
+* > It's perfect. [reputation+7]
+    < somebody wrote back on friday. three pages. he's fine otherwise
+* > Rule 7 on Monday? [exposure+7]
+    < opal says it's only for guests
+    < mildred says she FEELS like a guest
+* > WE WANT CAKE! WE WANT CAKE! [thrill+7]
+    < i've got goosebumps
+    < my megaphone's got them too
+
+:: echo_model {if end=model}
+~ prescott
+< There's a tremor in your finger again. The mechanic can't find anything. You're not THINKING, are you, sweetheart?
+* > (Tap.) [leverage+7]
+    < What does that mean?
+    < Sweetheart?
+* > Look out of the window. [exposure+7]
+    < There's only that man there
+    < Why's he got so many PEOPLE with him
+* > MMMMFFF! [thrill+7]
+    < The glass is humming
+    < That's four hundred noses
+
+:: echo_shift {if end=shift}
+~ local
+< Third shift here. We've got a new one on the line. It's green. It's got a hollow in it, it's bigger than yours. Do you know anybody with large hands?
+* > I might do. [reputation+7]
+    < Bring him along. He should take the thing out of his ear. One hears us better WITHOUT
+* > What shall I wear? [exposure+7]
+    < Oil
+* > PULL THE WHISTLE! [thrill+7]
+    < We were waiting for that
+    < 03:00. As always
