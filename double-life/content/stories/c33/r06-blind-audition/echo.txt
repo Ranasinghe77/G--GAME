@@ -1,0 +1,56 @@
+:: hook
+~ seven
+< Good evening. There's an empty chair in your orchestra, {name}. It's cold. You know why
+~ seven
+< Wear the fur tonight. And nothing else. I'll hear it if you cheat. Cloth has got a sound
+* > Who are you? [leverage+7]
+    < I was number seven. You paid for number four
+* > What does skin sound like? [exposure+7]
+    < Tonight, at eight. D flat, I'd say
+    < I'd like to be proved wrong
+* > I'M COMING! AND I'M GOING TO BE LOUD! [thrill+7]
+    < Bar 118. There's room for it there
+
+:: echo_him {if end=him or end=rest}
+~ jorin
+< It's Four. The fridge has stopped. It's so quiet here that I can't sleep. Would you hum something?
+* > What would you like? [reputation+7]
+    < The one without a name
+* > Flat or in tune? [exposure+7]
+    < Flat. By a hair. You know which hair
+* > OPEN THE WINDOW, I'M STANDING DOWN HERE! [thrill+7]
+    < I know. I heard you two streets ago
+    < Third floor. It's not locked
+
+:: echo_seat {if end=seat or end=screen}
+~ henrike
+< My dove, rehearsal at ten. I forgot the whole second page yesterday. It was glorious. Bring liquorice
+* > Which one of us is second best this month? [reputation+7]
+    < The harp. She's so proud. She's had it framed
+* > What are we wearing? [exposure+7]
+    < It's the slow movement. So, as usual
+* > FORTISSIMO! [thrill+7]
+    < Fenja's bought new sticks
+    < WITHOUT felt
+
+:: echo_stand {if end=stand}
+~ seven
+< Tuesday, four o'clock. I've got to tune the B flat. It's been in tune for weeks. Don't tell anyone
+* > Is the lid open? [leverage+7]
+    < By two hairs now
+* > What are they playing upstairs? [exposure+7]
+    < Eight bars of nothing. Everybody was looking at the lamp
+* > LETTER K! [thrill+7]
+    < The dentist hums it at work
+    < His patients have started as well
+
+:: echo_seventytwo {if end=seventytwo}
+~ seven
+< Good evening, {name}. It's the hall. There's somebody asleep in row nine. Should I wake him or shall I just play more softly?
+* > More softly. [reputation+7]
+    < That's what I thought. He's smiling
+* > Did you practise today? [leverage+7]
+    < All of it. I only got stuck once. I liked it there
+* > I'M COMING OVER! KEEP MY SEAT WARM! [thrill+7]
+    < Which one? I've got two thousand
+    < They're all warm
