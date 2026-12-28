@@ -1,0 +1,37 @@
+== 3 | The Village | bale-village
+
+:: the_village_green
+{if turned_green}
+You sprint, in olive green, faster than ever, and throw yourself at the bale from the side, and it turns, just, onto the green, and you fall over in the grass, and the green roars.
+{elif turned_together}
+You shout to Clover to take the left, and you take the right, in olive green, and between you, shoulders down, you turn it onto the green, and fall over together in a heap, laughing.
+{/if}
+The green is chaos. Bales everywhere. Rolling. Spinning. Stuck. Against the maypole. Against the old stone cross. Against each other. And pushers everywhere. Shoving. Shouting. Falling over. And the village round the edge. Packed. Screaming with laughter.
+And your bale is in the middle of it. And you push it. In olive green. Through the chaos. Past the pirates' bale, which is stuck against the cross. Past a bale with two tutus lying under it. Past a dog that's chasing all of them.
+And at the far side of the green, two ways on. To the river. The ford. Wide. Shallow. Where the bales go through the water. And everyone watches from the bridge. Or the churchyard path. Through the graveyard. Narrow. Round the church. Past the yew trees. To the bridge.
+And Shadrach is on the green. Leaning on his stick. And sees you. And points. With his horn. At the ford. And at the churchyard. And shouts: Your pick!
+? The green is chaos of bales rolling, spinning and stuck against the maypole, the old stone cross and each other, with pushers shoving, shouting and falling over and the packed village round the edge screaming with laughter, and you push your bale in olive green through it past the pirates' bale stuck against the cross, a bale with two tutus lying under it and a dog chasing them all, to the far side of the green where two ways go on: to the wide shallow ford where bales go through the water watched from the bridge, or along the narrow churchyard path round the church past the yew trees to the bridge, and the old farmer leaning on his stick on the green points his horn at both and shouts your pick.
+* Push the bale down to the ford. [to_ford] -> the_river_ford
+* Push the bale along the churchyard path. [to_church] -> the_churchyard
+* Help the pirates free their bale first, then head for the ford. [helped_pirates] -> the_river_ford
+
+:: the_river_ford
+The ford is wide. Shallow. Brown. The river running over stones. And the bank going down into it. Steep. Muddy. And the bridge above it. Stone. Packed. With people. Leaning over. Shouting. Waiting for the bales to go in.
+And your bale goes in. Down the bank. Into the water. With a huge splash. Brown. Over you. Over Clover. Over the people at the edge. And it doesn't stop. It floats. Half. And rolls. Half. Across the ford. With the current pushing it.
+And you go in after it. In olive green. Into the river. Up to your knees. Your thighs. Your waist. Cold. Gasping. Pushing the bale. Through the water. With Clover. And the bale is heavy. Soaked. Twice as heavy. And slow. And the bridge screams.
+And you push. And push. And it comes. Out of the water. Up the far bank. Dripping. Steaming. And you come up after it. Soaked. Muddy. Hay stuck to you everywhere. In olive green. And the bridge roars.
+And there are two bales ahead of you. Still. Between the ford and the pub. On the last field. And the pub garden. At the bottom. Packed. With the barrel.
+? The ford is wide, shallow and brown with the river running over stones below a steep muddy bank and a stone bridge packed with people leaning over shouting for the bales to go in, and yours goes down the bank into the water in a huge brown splash over you, your friend and the people at the edge and half floats, half rolls across with the current while you go in after it in olive green to your knees, thighs and waist, cold and gasping, pushing the soaked bale now twice as heavy and slow through the water with your friend as the bridge screams, until it comes out up the far bank dripping and steaming and you follow soaked, muddy and hay-covered to a roar from the bridge, with two bales still ahead between the ford and the packed pub garden at the bottom of the last field where the barrel waits.
+* Push the dripping bale hard down the last field to the pub. [last_field] -> the_finish_garden
+* Stop in the ford and float on your back while the bale goes on. [floated_ford] -> the_finish_garden
+* Climb on top of the wet bale and ride it down the last field. [rode_bale] -> the_finish_garden
+
+:: the_churchyard
+The churchyard path is narrow. Between the graves. Old. Mossy. Leaning. Under the yew trees. Dark. Cool. After the sun. And the bale only just fits. Between the yews. And you push it. Slowly. Carefully. In olive green. Round the church. With Clover. Past the porch. Where the vicar is standing. In his cassock. Holding a pint. Raising it.
+And it's quiet here. After the green. Just the bale. Rolling on the gravel. And your breath. And Clover laughing. Quietly. Because it's a churchyard.
+And then the path goes downhill. Round the back of the church. Steep. And the bale starts to roll. On its own. Faster. And you grab it. And it pulls you. And at the bottom of the path, two ways. A gate. Onto the bridge. And the last field. And the pub. Or a gate. The other way. Open. Onto the hayfields. Empty. Cut. Gold. Going away up the valley. Where nobody is.
+And the bale is heading for the open gate.
+? The narrow churchyard path runs between old mossy leaning graves under dark cool yews after the sun, the bale only just fitting as you push it slowly and carefully round the church in olive green with your friend past the porch where the vicar in his cassock raises a pint, quiet here but for the bale on the gravel, your breath and your friend's hushed laughter, until the path goes steeply downhill round the back of the church and the bale starts rolling on its own faster, pulling you as you grab it, towards two gates at the bottom: one onto the bridge, the last field and the pub, and one the other way open onto empty cut gold hayfields going away up the valley where nobody is, and the bale is heading for the open gate.
+* Let the bale go through the open gate into the hayfields, and follow it. [let_fields] -> fields_end
+* Hold it, turn it, and take the gate onto the bridge. [turned_bridge] -> the_finish_garden
+* Shout to the vicar for help, and turn it onto the bridge together. [vicar_help] -> the_finish_garden

@@ -1,0 +1,33 @@
+== 3 | The Moss | bog-moss
+
+:: the_boardwalk
+The boardwalk goes out across the bog. Planks. Old. Grey. Wet. On wooden stilts sunk into the peat. Narrow. With no rail. And on both sides, the bog. Soft. Green. Brown. Wobbling when you step near it. With pools. Black. And heather. And moss. Red. Green. Gold.
+And you walk out. In bright orange. Barefoot on the wet planks. With your flippers in your hand. Away from the trenches. Away from the race. And the noise of the banks fades behind you. The cheering. The shouting. The laughter.
+And a few people follow. Not many. A man with a camera. An old woman with a stick and a dog. Two walkers in waterproofs. Who've come for the bog, not the race.
+And the drizzle stops. And the sun comes. Through the cloud. Low. And the whole bog lights up. Gold. And the cotton grass, ahead, round the far pool, white. Glowing. Like snow on fire.
+And a curlew calls. Somewhere. Long. Lonely. Over the moss.
+And the old woman with the dog, behind you, says: Forty years I've walked this. Never seen anyone go out to the pool in a swimsuit.
+? The old grey wet narrow railless boardwalk of planks on wooden stilts sunk into the peat runs out across the soft green-brown bog that wobbles when you step near it, with black pools, heather and red, green and gold moss on both sides, and you walk out barefoot on the wet planks in bright orange with your flippers in your hand away from the trenches and the race as the banks' noise fades behind you, followed by only a few, a man with a camera, an old woman with a stick and a dog and two walkers come for the bog not the race, until the drizzle stops and the low sun comes through lighting the whole bog gold and the white cotton grass round the far pool glows like snow on fire, a curlew calls long and lonely over the moss, and the old woman behind you says in forty years walking this she's never seen anyone go out to the pool in a swimsuit.
+* Walk on to the far pool. [walked_on]
+    You walk on. To the far pool. In bright orange. On the wet planks. And the old woman and her dog follow. And the man with the camera. And the walkers. And nobody speaks. And the curlew calls again. And the cotton grass gets closer. White. Bright.
+* Stop and listen to the curlew. [listened_curlew]
+    You stop. And listen to the curlew. In bright orange. On the boardwalk. In the middle of the bog. With the sun on you. And the old woman stops too. And her dog. And they listen with you. And the curlew calls three times. And then goes quiet.
+* Step off the boardwalk onto the moss for a moment and feel it wobble. [on_moss]
+    You step off the boardwalk. Onto the moss. For a moment. In bright orange. Barefoot. And it wobbles. Like a jelly. Like a waterbed. Under you. And you laugh. And the old woman laughs. And says: Don't go too far. It'll have you. And you step back on.
+-> the_far_pool
+
+:: the_far_pool
+{if to_far_pool}
+You leave the mud bath, still dripping from the hose, in bright orange, and walk out along the boardwalk alone, with the banks cheering you away across the moss, until their noise fades and the far pool is in front of you.
+{/if}
+The far pool. At the end of the boardwalk. Round. Dark. Still. Like a black mirror. In the middle of the moss. With the cotton grass all round it. White. Soft. Nodding. And the sky in the water. Gold. Grey. Blue.
+And nobody here. Nobody swimming. The race is a mile back. Across the bog. Small. You can just see the umbrellas. And hear the cheering. Faint.
+And you stand at the edge. On the end of the boardwalk. In bright orange. And look at the pool.
+And it's deep. You can tell. Black. Bottomless. Cold.
+And the few who followed stand behind you. On the boardwalk. Silent. The old woman. Her dog. The man with the camera. Who doesn't lift it.
+And you put on your mask. And your snorkel. Or you don't. And look at the black water. And the sky in it.
+And behind you, across the bog, the banks are beginning to pack up. Umbrellas coming down. The race is ending. And soon the bog will be empty.
+? The far pool at the end of the boardwalk is round, dark and still like a black mirror in the middle of the moss ringed with soft nodding white cotton grass holding gold, grey and blue sky in its water, with nobody swimming and the race a mile back across the bog where you can just see umbrellas and hear faint cheering, and you stand at the end of the boardwalk in bright orange looking at the deep, black, bottomless, cold pool while the few who followed, the old woman, her dog and the man with the camera who doesn't lift it, stand silent behind you, with your mask and snorkel on or not, as across the bog the banks begin to pack up their umbrellas with the race ending and the bog soon to be empty.
+* Slide into the pool and swim out alone among the cotton grass. [swam_alone] -> moss_end
+* Wait until the banks have gone, then swim the pool last of all. [waited_last] -> snorkel_end
+* Ask the old woman to keep watch, and swim the pool as the town goes home. [woman_watched] -> snorkel_end
