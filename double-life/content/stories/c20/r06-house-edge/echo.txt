@@ -1,0 +1,65 @@
+:: hook
+*Six in the morning. The cleaners are placing their bets.*
+You wake up on table one. You've got nothing on but a green cloth, and that's slipped. There's a chip stuck to your cheek.
+There are nine women with buckets standing round you. They've got their mops at the slope.
+"Two on her getting up on the left," says one of them.
+"Five on her not knowing where she *is*," says another.
+? They've put down real money, it's lying on the third dozen. They're watching you like a wheel that's running out. One of your feet's twitching.
+* Sit up. Look round, bare. "Where am I?" [exposure+7]
+    "*FIVE!*" The whole bucket brigade's dancing.
+* Roll off in the middle! "ZEROOOO!" [thrill+7]
+    *Rums.* There's a pause. "Nobody had that," says the one with the till.
+* "What's the highest stake?" Without opening your eyes. [leverage+7]
+    There's some whispering. "That you'll bring us coffee," says the oldest. "It's thirty-seven to one."
+
+:: echo_ermelinda {if end=wishes or end=dealer or end=once}
+~ ermelinda
+< I've bought a pair of gloves. For GARDENING
+* > What are you planting? [leverage+7]
+    < A lemon tree. Number 19, by the gate
+    < It's got one leaf. I call it out every morning
+* > I'm on the balcony without gloves. Without anything [exposure+7]
+    < Black, red? What colour are you
+    < Red. I thought so
+* > Would you like some soup, Linda? [reputation+7]
+    < I'm downstairs already
+    < I've been ringing the bell. It's the one that doesn't work
+
+:: echo_zito {if end=zito or end=jackpot or end=still}
+~ zito
+< I'm at the traffic lights and it's red and I'm thinking of you
+* > Because of the lights? [leverage+7]
+    < Because you go that colour
+    < Now it's green. They're hooting. I don't care
+* > I'm standing at the stop. As usual [exposure+7]
+    < I can see you from the BRIDGE
+    < So can the bridge
+* > Say hello to the dog [reputation+7]
+    < He's nodded
+    < He always does. But this time he MEANT it
+
+:: echo_tembe {if end=once or end=still or end=dealer}
+~ tembe
+< What time is it, please
+* > Ten past seven [leverage+7]
+    < I don't believe you
+    < Oh. The sun's up. All right
+* > It's time that you came to breakfast. I'm not wearing anything [exposure+7]
+    < I'll write that down
+    < That's the 212th time. It's a very stable series
+* > What was it last night? [reputation+7]
+    < Seven, thirty, two, two
+    < TWO TWICE, {name}. I'm so happy
+
+:: echo_salomao {if end=wishes or end=jackpot or end=zito}
+~ salomao
+< One cashew. I'm practising with ONE
+* > And how does it taste? [leverage+7]
+    < Lonely
+    < No. Wait. Rather GOOD
+* > I'm in the bath. Practise somewhere else [exposure+7]
+    < In a bath for one
+    < How restful
+* > You could give one away [reputation+7]
+    < To whom
+    < The doorman opposite has just waved. I've thrown it. He's caught it in his mouth
