@@ -1,0 +1,80 @@
+:: hook
+"I do beg your pardon," says somebody. "You're asleep."
+You're lying in your bed. You've got nothing on. It's snowing in there. There's a man in white gloves kneeling on the bedside rug, he's holding a tray with your alarm clock on it.
+"It's going to ring in one minute," he says. "I'm so sorry. I could *stop* it."
+You're blushing right into the pillow. He's got the quilt over his arm, folded in a square. When did he do that?
+? "It's a small blackmail," he's admitting. "If you don't get up, I shall have to go on being *polite*." It's got fifty-nine seconds.
+* Hold out your arms, bare. "One more minute. Please." [exposure+7]
+    "Certainly," he'd said. He'd bowed. The clock had bowed, too.
+* SNOWBALL! From the pillow! FLATSCH! [thrill+7]
+    "Thank you," he'd said, with white eyebrows. "That was *overdue*."
+* "Stop." [leverage+7]
+    It'd all stopped. The snow. The clock. It was still hanging there at one second to. "How long would you like?" he'd whispered.
+
+:: echo_kazuo {if end=please or end=twelve or end=last or end=thirteen}
+~ kazuo
+< I beg your pardon. Would it be a bad moment?
+* > I'm in the bath. Bare. Go on [exposure+7]
+    < I'll come back later
+    < I'm still here
+    < I've dropped the phone in the *soup*
+* > Have you apologised to anybody today? [reputation+7]
+    < Only four times
+    < And one was a *lamp post*
+* > Hokkaido's itching [thrill+7]
+    < I'm on my way
+    < May I run?
+
+:: echo_setsuko {if end=twelve or end=last or end=stars or end=plinth}
+~ setsuko
+< You've got no socks on
+* > How do you know that? [reputation+7]
+    < Hmpf
+    < *Wave*
+* > I've got NOTHING on [exposure+7]
+    < I can see that
+    < Weight on the left
+* > Would you like some soup? I made it [thrill+7]
+    < Too much salt
+    < Bring two bowls
+
+:: echo_daigo {if end=stopped or end=plinth or end=twelve or end=last}
+~ daigo
+< I've delivered a birthday cake to the RIGHT HOUSE
+* > I'm so proud of you [reputation+7]
+    < I'm crying
+    < The cake's *crying*
+* > What number was it? [thrill+7]
+    < 69
+    < I turned it round to be sure
+* > Is there any left? I'm standing outside. Bare [exposure+7]
+    < Which house?
+    < NO WAIT. I'll do it myself
+
+:: echo_akemi {if end=plinth or end=stopped or end=thirteen or end=please}
+~ akemi
+< I'VE GOT ONE PLINTH LEFT OVER
+* > You're writing in capitals [reputation+7]
+    < IT'S THE MEGAPHONE
+    < IT'S GOT *TEXTING* NOW
+* > I'll take it. What does one wear? [exposure+7]
+    < SNOW
+    < JUST A BIT
+* > Put a penguin on it [thrill+7]
+    < I DID
+    < HE'S RESIGNED
+
+:: echo_isamu {if end=stars or end=please or end=stopped}
+~ isamu
+< I've been told to put my slippers out. For somebody else. What's the *point*?
+* > Which way are they facing? [reputation+7]
+    < At me
+    < Oh. Wait
+    < Now I see
+* > Say please [leverage+7]
+    < P
+    < It's a very long word
+* > Nobody's coming, I'm in the snow. Bare [exposure+7]
+    < I hadn't asked
+    < Is it *cold*?
+    < That's a real question

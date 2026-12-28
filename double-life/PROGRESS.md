@@ -2,9 +2,9 @@
 
 Written by `tools/finish.sh` after every story. A new session can resume from here.
 
-- Finished stories: **191** (goal 1,000)
-- Words in finished stories: **3,823,631** (counted by `tools/validate.ts`, player-visible text only)
-- Shortest story: 12,098 words. Longest: 29,015 words.
+- Finished stories: **192** (goal 1,000)
+- Words in finished stories: **3,853,250** (counted by `tools/validate.ts`, player-visible text only)
+- Shortest story: 12,098 words. Longest: 29,619 words.
 
 ## Where things stand (kept by hand in docs/NOTES.md)
 
@@ -63,7 +63,7 @@ Written by `tools/finish.sh` after every story. A new session can resume from he
 | 29 | The lost phone | blackmail | 5 | 96,972 | 01 02 03 04 05 |
 | 30 | Her secret persona discovered | blackmail | 5 | 101,771 | 01 02 03 04 05 |
 | 31 | A blackmailer she trusts | blackmail | 5 | 102,245 | 01 02 03 04 05 |
-| 32 | A blackmailer she wants | blackmail | 4 | 73,126 | 01 02 03 04 |
+| 32 | A blackmailer she wants | blackmail | 5 | 102,745 | 01 02 03 04 05 |
 | 33 | A rival with a secret | blackmail | 4 | 82,709 | 01 02 03 04 |
 | 34 | The perfect bluff | blackmail | 4 | 76,929 | 01 02 03 04 |
 | 35 | Turning the tables | blackmail | 4 | 83,760 | 01 02 03 04 |
