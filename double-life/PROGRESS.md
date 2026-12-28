@@ -2,8 +2,8 @@
 
 Written by `tools/finish.sh` after every story. A new session can resume from here.
 
-- Finished stories: **212** (goal 1,000)
-- Words in finished stories: **4,377,813** (counted by `tools/validate.ts`, player-visible text only)
+- Finished stories: **213** (goal 1,000)
+- Words in finished stories: **4,404,452** (counted by `tools/validate.ts`, player-visible text only)
 - Shortest story: 12,098 words. Longest: 30,031 words.
 
 ## Where things stand (kept by hand in docs/NOTES.md)
@@ -44,7 +44,7 @@ Written by `tools/finish.sh` after every story. A new session can resume from he
 | 10 | Burlesque nights | exhibitionism | 6 | 132,098 | 01 02 03 04 05 06 |
 | 11 | Masked balls | exhibitionism | 6 | 128,490 | 01 02 03 04 05 06 |
 | 12 | A secret online persona | exhibitionism | 6 | 127,945 | 01 02 03 04 05 06 |
-| 13 | A private show for one | exhibitionism | 5 | 107,779 | 01 02 03 04 05 |
+| 13 | A private show for one | exhibitionism | 6 | 134,418 | 01 02 03 04 05 06 |
 | 14 | Anonymous dares by text | dares | 5 | 96,725 | 01 02 03 04 05 |
 | 15 | Secret dare clubs | dares | 5 | 93,434 | 01 02 03 04 05 |
 | 16 | Truth or dare | dares | 5 | 89,539 | 01 02 03 04 05 |

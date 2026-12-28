@@ -1,0 +1,60 @@
+:: hook
+*Listen. That's your letter box. That's something landing. It hasn't got a stamp on.*
+You get out of bed with nothing on and pick it up. It's a white sheet. It's empty. You run your finger over it.
+*Iiiing.*
+"It's *Braille* again!" you call down the stairs. The door's open. The milkman says good morning to your knees.
+? Forty bumps, one milkman. He's taken off his cap.
+* Hold it out to him, bare. "Would you know?" [exposure+7]
+    "I only do *yoghurts*, miss," he says. He's gone the colour of the strawberry one.
+* Read it with your toes. [thrill+7]
+    It says *buy onions*, or possibly *your house is on fire*. You sniff. It's onions.
+* Shut your eyes. Read it slowly. You've been practising. [leverage+7]
+    *G. O. O. D.* It takes you ten minutes. The rest's got butter on it.
+
+:: echo_jadwiga {if end=room or end=konrad or end=hass or end=loupe}
+~ jadwiga
+< You're standing at the window with nothing on
+* > How do you know that? [leverage+7]
+    < I don't. I just say it. It's nearly always right
+    < Well?
+* > Yes. The tram's just gone by [exposure+7]
+    < I know. It braked
+* > Good morning, Mrs Kos [reputation+7]
+    < Good morning, dear. Third step's icy
+    < I've already found it
+
+:: echo_konrad {if end=konrad or end=room or end=jurata}
+~ konrad
+< Like a cat that's found out about the butter
+* > Who? [reputation+7]
+    < You. I can see you from the quay
+    < So can the pilot boat
+* > I'm not wearing anything [exposure+7]
+    < That's what I based it on
+* > Is that so? [thrill+7]
+    < I'd sign for it
+    < I've got a pen here somewhere. Hold still
+
+:: echo_dorota {if end=loupe or end=jadwiga or end=hass}
+~ dorota
+< i've learned a new song. it's got a high bit
+* > Sing it to me [reputation+7]
+    < now?? i'm in the fish shop
+    < all right. they've asked me to go outside
+* > I'm in the bath. I'll do the bass. The window's open [exposure+7]
+    < oh is that what that was
+    < i thought it was a SHIP
+* > How high? [leverage+7]
+    < i don't know. a glass broke
+    < it was the fish shop's
+
+:: echo_table {if end=jurata or end=jadwiga}
+~ table
+< Iiiing
+* > Who's there? [leverage+7]
+    < Shut your eyes. THEN ask
+* > I'm lying in the sun with nothing on [thrill+7]
+    < I know. It sounds like bread
+* > Jadwiga? [reputation+7]
+    < Third drawer, under the felt. There's a peppermint
+    < I was saving it
