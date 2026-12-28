@@ -1,0 +1,41 @@
+== 3 | The Bandstand | dog-walker-bandstand
+
+:: the_bandstand
+{if danced_band}
+You dance the pack along the path towards the bandstand in lilac, twelve dogs bouncing round you, and the brass band sees you coming and plays faster, and the people on the grass get up to clap.
+{/if}
+The bandstand is old and iron and green, with a brass band in red jackets playing in the heat, and people all round it on the grass, on blankets, in deckchairs, listening. And when you come round the lawn with twelve dogs, in lilac, the people on the grass stop listening and start watching.
+And the band sees you too. And the conductor, a tall woman with a baton, turns round. And looks. And turns back. And the band starts to play something new. Something that sounds very much like a march for dogs.
+And twelve dogs sit down. On the grass. In front of the bandstand. In a row. And listen.
+And the whole lawn bursts out laughing.
+? At the old green iron bandstand where a brass band in red jackets plays in the heat to people on blankets and deckchairs, everyone stops listening to watch you come round the lawn in lilac with twelve dogs, the tall conductor turns, looks, turns back and has the band strike up something that sounds very much like a march for dogs, twelve dogs sit down in a row on the grass to listen, and the whole lawn bursts out laughing.
+* Sit down on the grass in the middle of the row of dogs and listen too. [sat_row]
+    You sit down. On the grass. In the middle of the row of dogs. And listen too. In lilac. Cross-legged. Twelve dogs. And you. In a row. In front of the band. And the conductor bows to you all at the end.
+* Walk the pack round the bandstand once in time to the march. [marched_round]
+    You walk the pack. Round the bandstand. Once. In time to the march. In lilac. Twelve dogs. Marching. More or less. And the band plays louder. And the lawn claps in time.
+* Ask the conductor if Brian can conduct one bar. [brian_conducts]
+    You ask the conductor if Brian can conduct one bar. And she laughs. And holds the baton down. And Brian sniffs it. And the band plays one bar. And stops. And the lawn cheers Brian. And you.
+-> the_dog_show
+
+:: the_dog_show
+{if every_jet}
+You come out of the fountain with twelve wet dogs who have each had their turn under a jet, and people on the benches are still counting to twelve as you go.
+{elif invited_keeper}
+The park keeper walks beside you to the end of the avenue in his bare feet with his boots in his hand, telling everyone you pass it was his idea.
+{elif sat_row}
+The conductor's bow is still in your head as you lead the row of dogs off the lawn.
+{/if}
+At the end of the avenue, on the big lawn, the Sunday dog show. A roped ring. Little tents. Rosettes. Owners with their single dogs, brushed and bowed. A judge in a sun hat with a clipboard. Priya. And a crowd round the ring three deep.
+And you come out of the avenue. In lilac. With twelve dogs. Wet, maybe. Muddy, maybe. Not brushed. Not bowed.
+And the crowd turns.
+And Priya, in the ring, looks up from her clipboard. At you. At the twelve. And her pen stops.
+priya: Twelve summers, she says. I've never had twelve in one class.
+priya: There's a class for the dog with the waggiest tail. Bring them all in.
+? At the end of the avenue on the big lawn the Sunday dog show has a roped ring, little tents, rosettes and owners with single brushed and bowed dogs, a three-deep crowd turns as you come out in lilac with twelve unbrushed dogs, and the judge in a sun hat looks up from her clipboard with her pen stopped and says in twelve summers she has never had twelve in one class and invites you to bring them all into the class for the waggiest tail.
+* Walk all twelve into the ring and round it in front of the crowd. [into_ring]
+    You walk all twelve into the ring. And round it. In front of the crowd. In lilac. Twelve leads. Twelve tails. Wagging. And the crowd counts the wags. Or tries. And Priya writes on her clipboard. And writes. And writes.
+* Let each dog go round the ring on its own while you stand in the middle. [one_by_one]
+    You let each dog go round the ring. On its own. While you stand in the middle. In lilac. Holding the other eleven. And one by one they go round. And the crowd cheers each one. And Brian goes round twice.
+* Run round the ring with all twelve as fast as they want to go. [ran_ring]
+    You run round the ring. With all twelve. As fast as they want to go. In lilac. Which is very fast. And the crowd screams. And the ropes nearly go. And you go round three times before you can stop.
+-> show_end
