@@ -1,0 +1,65 @@
+:: hook
+*DECK PLAN. You are here: bed. Wearing: a sheet.*
+It's rocking. That's odd, you don't live on the sea.
+There's a plank sticking out of the end of your bed. It's got a red carpet on for the first yard. There are nine deckchairs standing round it. They're empty. They're *looking* at you.
+"The vote," whispers somebody out of the radiator, "was *nine to one*."
+There's a light on the plank. You've got nothing on. You're blushing, right down into the pillow.
+? "Sheet off and walk," hums the radiator. "Or I'll tell the deckchairs what you're dreaming." It's got ruled lines.
+* Get up, bare. Walk it. Right to the end. [exposure+7]
+    There was only the bedside rug there. It'd been *very* deep.
+* "ALL ABOARD!" JUMP on the plank! BOINGGGG! [thrill+7]
+    You'd hit the lampshade. It'd got a fringe. It'd suited you.
+* Put your ear to the radiator. "And what do you dream?" [leverage+7]
+    It'd gurgled for a bit. "Of being *turned on*," it had said. "In October."
+
+:: echo_roscoe {if end=lunch or end=overboard or end=cruise}
+~ roscoe
+< Ma'am? I'm in the bathtub. It's full
+* > How deep? [reputation+7]
+    < Up to the ankles
+    < It's *fine*
+* > Move up. I'm on my way. Bare already [exposure+7]
+    < There isn't room for anybody
+    < I'll let some out
+* > MAKE A WAVE! [thrill+7]
+    < Done
+    < The neighbours are here
+
+:: echo_ozzie {if end=cruise or end=lifeboat or end=eleven or end=queen}
+~ ozzie
+< I've sat down in an armchair. In my own home. Nobody's told me to
+* > And what's that like? [reputation+7]
+    < Soft
+    < I've got up again. *Twice*
+* > Put your feet up [leverage+7]
+    < On the table?
+    < I've put a napkin under them
+* > I'm ringing at your door. Bare, with key lime pie [exposure+7]
+    < One moment
+    < I'm just looking for my gloves. No. I'm not
+
+:: echo_wade {if end=queen or end=lifeboat or end=eleven or end=deckchair}
+~ wade
+< I bet you I can go a whole day without betting
+* > How much? [thrill+7]
+    < Fifty
+    < DAMN
+* > You've lost [leverage+7]
+    < Yeah
+    < It's getting *easier*
+* > If you win I'll walk down the pier bare [exposure+7]
+    < I'm gonna lie down and not move
+    < Is breathing a bet?
+
+:: echo_cleo {if end=deckchair or end=overboard or end=cruise or end=lunch}
+~ cleo
+< I've got the camera with me. I'm not lifting it
+* > What do you see? [reputation+7]
+    < A dog. A bus. A man with a melon
+    < It's all so *close*
+* > I'm standing at the window. Bare [exposure+7]
+    < I know
+    < I'm using my eyes
+* > Then say CHEESE yourself! [thrill+7]
+    < Cheese
+    < That felt weird. Again
