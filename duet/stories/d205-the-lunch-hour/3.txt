@@ -1,0 +1,41 @@
+== 3 | The Roses | lunch-hour-roses
+
+:: the_rose_garden
+{if hired_boat}
+You row a boat across the lake in your blue swimsuit, badly, in circles at first, and the other boats cheer and the benches all round the lake cheer, and you tie up at the far end and climb out onto the grass.
+{/if}
+The rose garden is a square of red brick paths and old roses, in beds, hundreds of them, red and white and yellow and pink, at their best in the heat, and the smell is so thick you could lean on it.
+And it is full. Office workers on the grass between the beds. Tourists with cameras. A wedding couple, being photographed under an arch, in a white dress and a grey suit, with a photographer and a crowd round them.
+And the photographer sees you. Blue swimsuit. Red roses. And forgets the wedding.
+And across the rose garden, through the far arch, the lawn, and the fountain, and the bandstand beyond.
+? You've come into the square rose garden of red brick paths and hundreds of red, white, yellow and pink roses at their best in a heat so thick with scent you could lean on it, it's full of office workers, tourists and a wedding couple being photographed under an arch, the wedding photographer sees your blue swimsuit among the red roses and forgets the wedding, and through the far arch lie the lawn, the fountain and the bandstand.
+* Walk on through the far arch to the fountain. [roses_fountain] -> the_fountain_lawn
+* Cut across the rose garden to the bandstand instead. [roses_bandstand] -> the_bandstand
+* Ask the wedding couple whether you can be in one photograph, then go on to the fountain. [wedding_photo] -> the_fountain_lawn
+
+:: the_lake_island
+The little island is three steps across, with one willow, one bench, and a lot of ducks. You row there in a hired boat, badly, in circles at first, in your blue swimsuit, and the whole lake cheers you across, and you tie up to the willow and climb out.
+And sit on the bench.
+And the island is quiet. The willow hangs round you like a curtain. Through it, the whole park: the lawn, the boats, the benches, the roses, the fountain. And the bank clock, through the trees, says twenty-five to two.
+Nobody else can get here without a boat. Nobody is coming.
+And the hour is going.
+? You've rowed a hired boat badly in circles across the cheering lake in your blue swimsuit to the little island three steps across with one willow, one bench and a lot of ducks, and you sit on the bench inside the willow's curtain looking out at the whole park while the bank clock says twenty-five to two and nobody else can get here without a boat.
+* Stay on the island bench and let the hour go. [stayed_island] -> island_end
+* Lie down on the island bench under the willow and close your eyes. [lay_island] -> island_end
+* Feed the ducks with the crusts from your bag and lose track of the time. [fed_ducks] -> island_end
+
+:: the_open_lake
+You give the man in the cap twenty pounds and say: All afternoon. He looks at the bank clock, at your swimsuit, at your bag of work clothes, and gives you the oars without a word.
+And you row out. Into the middle of the lake. Badly at first, in circles, and then better. In blue. Barefoot. With the bag in the bottom of the boat and the sun on your shoulders.
+And the four boats of office workers row round you, cheering. And then their half hours run out, one by one, and they row back to the jetty, and wave, and go.
+And the bank clock, through the trees, says quarter to two. Then ten to.
+And the whole lawn, and every bench, and the bandstand, and the fountain, can see the woman in the blue swimsuit sitting in a rowing boat in the middle of the lake with nowhere she has to be.
+Your phone buzzes in the bag. Dana. Where are you.
+? You've hired a rowing boat for the whole afternoon and rowed out in your blue swimsuit into the middle of the lake, the office workers' boats have cheered round you and gone back as their half hours ran out, the bank clock through the trees says ten to two, the whole park can see you sitting in the middle of the lake with nowhere you have to be, and your friend texts asking where you are.
+* Send Dana a photo of the lake and turn your phone off. [photo_dana]
+    You send Dana a photo. The lake. The sky. Your bare feet on the bottom boards. And turn your phone off. And put it in the bag. Under the work clothes.
+* Lie back in the boat with your feet up on the oars. [feet_oars]
+    You lie back in the boat. With your feet up on the oars. In blue. And let the boat turn slowly in the middle of the lake. And the lawn watches it turn. And so do you.
+* Stand up in the boat and wave to the whole lawn. [stood_boat]
+    You stand up in the boat. Carefully. And wave. To the whole lawn. In blue. And the whole lawn waves back. A thousand office workers. And then they get up, and go back to work. And you sit down.
+-> long_end

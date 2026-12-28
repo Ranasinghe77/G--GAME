@@ -1,0 +1,53 @@
+== 4 | The New Street | moving-day-new-street
+
+:: the_new_street
+{if took_bus}
+You take the crosstown bus in your swimsuit, sitting on the top deck at the front, and every stop more people get on and see you, and Priya, three rows back, gives up counting and just writes LOTS.
+{elif rode_van}
+You ride across town in the back of the van with the doors tied open, sitting on the sofa, holding the mirror, waving at everyone at every red light.
+{elif sofa_sale}
+You stand on the sofa in the middle of the market and announce that it's for sale, and three people try to buy it, and you have to tell them you were joking, and carry it the rest of the way while they follow you, still bidding.
+{elif mirror_two}
+You prop the mirror against the van and stand beside it, two of you in green, and the whole corner of the market laughs and claps.
+{/if}
+The new street is quiet and leafy and nothing like the market. Tall old houses with steps up to their doors. Trees. Window boxes. People washing cars, reading on their steps, walking small dogs. A street where everyone knows everyone and nobody wears a swimsuit.
+And your new building is in the middle of it, tall and white, with a courtyard behind a gate, and five floors, and your flat is on the fourth, just under the roof.
+And as the van pulls up, every single person on the street turns to look.
+A man washing his car forgets to stop the hose. Two women on a step put their books face down. The small dogs bark.
+Priya, climbing out of the cab, looks at the street and grins.
+priya: Fresh audience.
+? You've arrived on your quiet leafy new street of tall old houses with steps, trees and window boxes where nobody wears a swimsuit, your new white five-storey building with its gated courtyard is in the middle with your flat on the fourth floor under the roof, every person on the street turns to look as the van pulls up, a man forgets his hose and two women on a step put their books down, and your friend grins at the fresh audience.
+* Introduce yourself to the whole street from the van step, in your swimsuit. [introduced] -> the_unloading
+* Carry the first box straight in, ignoring everyone. [straight_in] -> the_unloading
+* Leave the boxes on the pavement and ask the man with the hose where the river is. [asked_river] -> river_end
+
+:: the_unloading
+{if introduced}
+You stand on the van step in green and tell the whole street your name and which flat is yours, and there is a silence, and then the two women on the step say their names back, and the man with the hose says his, and Priya writes on her hand until she runs out of room.
+{elif straight_in}
+You carry the first box straight in without looking at anyone, chin up, in green, and you can feel the whole street watching you the entire way, which is somehow worse, and better.
+{/if}
+The unloading takes an hour. The van is parked half on the pavement, its back open, and the gate to the courtyard is propped with a brick, and you go back and forth between them, again and again, with boxes, with lamps, with bags of shoes, in the full heat of the afternoon.
+And the street watches. It can't not. The man with the hose has washed the same car three times. A woman across the road has come out to water her window boxes and is still watering them, long after they're drowned. Someone on a first-floor balcony has brought out a chair.
+Kemal carries the bookcase on his back, alone, without a word. Priya carries one cushion at a time and talks to everyone.
+And on every trip, someone new is on the pavement, pretending to be passing.
+? You're unloading the van for an hour in the full afternoon heat, going back and forth in green between its open back and the courtyard gate propped with a brick, while the man with the hose washes the same car three times, a woman drowns her window boxes, someone brings a chair out onto a balcony to watch, and on every trip someone new is on the pavement pretending to be passing.
+* Stop in the middle of the pavement with a lamp and pretend to be a statue for the balcony. [statue_lamp]
+    You stop in the middle of the pavement. With a standard lamp. And hold it up. And stand still. In green. Like a statue. For the balcony. The man on the balcony stands up and applauds. The man with the hose turns it on himself by accident.
+* Ask the woman watering her window boxes if she'd like to water you. [watered]
+    You ask the woman watering her window boxes if she'd like to water you instead. She looks at her can. At you. Then crosses the road and tips the whole thing over your head. Cold. Wonderful. And the street laughs. And Priya writes FIVE on her wrist.
+* Keep going, trip after trip, and say good afternoon to everyone you pass. [kept_going]
+    You keep going. Trip after trip. Good afternoon. Good afternoon. Good afternoon. In green. And by the tenth trip, they're saying it first.
+-> the_courtyard
+
+:: the_courtyard
+The courtyard behind the gate is cool and shady, with a fig tree and a bench and washing lines across it, and windows all round on five floors. And at a window on the top floor, a face. Old. Sharp. Watching.
+Then the window shuts. And a minute later, the building's front door opens, and an old woman comes out into the courtyard with a stick and a string round her neck with a key on it.
+Odile. Your landlady. Eighty-four. She looks at you, in green, with a box in your arms, for a long time.
+odile: You are the new one for under the roof.
+odile: I watched you come up the street. In that. Everyone did.
+And then she sits down on the bench under the fig tree and says nothing else, and waits, to see what you will do.
+? In the cool shady courtyard of your new building with its fig tree, bench and washing lines, your eighty-four-year-old landlady comes out with a stick and a key on a string round her neck, looks at you in green with a box in your arms for a long time, says she and everyone watched you come up the street in that, and sits on the bench under the fig tree waiting to see what you'll do.
+* Put the box down, sit beside Odile on the bench and ask her about the building. [sat_odile] -> key_end
+* Ask Odile whether the whole street will talk about you now. [asked_talk] -> welcome_end
+* Carry on moving in, and ask the street to help with the last boxes. [asked_street] -> welcome_end

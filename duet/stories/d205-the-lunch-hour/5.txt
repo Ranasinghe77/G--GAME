@@ -1,0 +1,17 @@
+== 5 | The Fountain | lunch-hour-fountain
+
+:: the_fountain_lawn
+{if wedding_photo}
+You ask the wedding couple, and the bride laughs and says yes, and you stand beside them under the arch of roses in your blue swimsuit, and the photographer takes one picture and then twenty more.
+{elif roses_fountain}
+You come through the far arch of the rose garden still smelling of roses, onto the hot open lawn.
+{/if}
+The big fountain is a round stone basin as wide as a road, with a bronze figure in the middle holding up a bowl, and today it is off. Dry. A few leaves in the bottom. People sitting on its rim in the sun.
+Beside it is a little wooden hut with a green door, and outside the door, on a chair, an old man in a keeper's cap and a waistcoat, in the heat. Albert.
+He watches you come across the lawn. Barefoot. Blue. And he gets up off his chair, slowly.
+albert: Fifty years, he says. I switch it on at two. Every day. Nobody's ever been in it when it goes.
+albert: It's quarter to. You've got a choice.
+? You've come across the hot lawn to the big round stone fountain as wide as a road, dry and off with a bronze figure holding up a bowl in the middle and people sitting on its rim, and the old park keeper in a cap and waistcoat gets up from his chair outside his little green-doored hut and says he has switched it on at two every day for fifty years, nobody has ever been in it when it goes, and it's quarter to.
+* Climb into the dry fountain and stand under the bronze bowl to wait for two o'clock. [in_fountain] -> lobby_end
+* Ask Albert to show you how he switches it on. [asked_switch] -> wheel_end
+* Ask Albert whether you could switch it on yourself. [asked_turn] -> wheel_end
