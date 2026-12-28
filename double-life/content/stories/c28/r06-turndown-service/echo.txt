@@ -1,0 +1,57 @@
+:: hook
+~ service
+< Good evening, {name}. Your bed's been turned down. You talked again last night, at 3:14. It's 2 pages. It's about floor cleaner
+~ service
+< We'd be sorry if the hotel guide read that. Would you kindly not lie down? And leave the towel on the hook
+* > WHO are you?! Please, nobody may know that! [exposure+7]
+    < We only carry the cards
+    < The one about your aunt is rather good
+* > Why are there gaps in the page? [leverage+7]
+    < Madam's reading very closely
+    < Please stay like that
+* > KEEP THE TOWEL! I'M NOT TIRED! [thrill+7]
+    < That's exactly what we'd hoped
+    < Pardon. We meant: how dreadful
+
+:: echo_awake {if end=awake or end=card}
+~ ammini
+< IT'S THREE. ARE YOU UP
+* > I'm lying down. I was ASLEEP, Ammini. [exposure+7]
+    < GOOD. I ONLY WANTED TO CHECK. GO BACK TO SLEEP
+* > What's the matter? Who's with you? [reputation+7]
+    < A NIGHT PORTER FROM OSLO. HE CAN'T MAKE AN OMELETTE. I'M SHOWING HIM
+* > I'M COMING! PUT THE COFFEE ON! [thrill+7]
+    < PUT SOMETHING ON
+    < OR DON'T. THE STOVE'S WARM
+
+:: echo_bell {if end=bell or end=glass}
+~ service
+< There's a man on the ferry with a bell in his pocket. He says he'll go on ringing it until somebody says the word with the corner
+* > No. [reputation+7]
+    < There it is
+    < He's sat down on his suitcase. He's crying a bit. Thank you
+* > Who's asking me that? And is he using his LOUD voice? [leverage+7]
+    < HE IS NOW, MADAM
+* > RING IT! ALL NIGHT! [thrill+7]
+    < With pleasure. The Swiss have complained already
+
+:: echo_kurian {if end=kurian}
+~ kurian
+< Page 112. 2:58 a.m. "He's got cold feet, but the rest's all right." Is that about me?
+* > I was asleep! That doesn't count! [exposure+7]
+    < I've underlined it
+* > What did you answer? [leverage+7]
+    < It says here: "Move over." I don't remember that. I was asleep, too
+* > COME BACK TO BED! WITHOUT THE NOTEBOOK! [thrill+7]
+    < Very good, madam
+    < I'm leaving the gloves on
+
+:: echo_rower {if end=rower}
+~ ammini
+< THERE'S MIST ON THE STERN PLANK. AND WET FEET. TWO PAIRS THIS TIME. ONE'S YOUR SIZE
+* > I've got a blister. I dreamed about roofs. [exposure+7]
+    < THAT'LL HAVE BEEN THE NEW ROUTE. I SLEPT LIKE A BABA CAKE
+* > Did he say anything? [leverage+7]
+    < HE ASKED IF YOU LIKE TEA. HE'S NEVER ASKED ANYBODY THAT
+* > TELL HIM I'LL TAKE THE LEFT SIDE TONIGHT! [thrill+7]
+    < HE SAYS NOT SO JERKILY
