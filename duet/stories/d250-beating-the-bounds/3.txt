@@ -1,0 +1,81 @@
+== 3 | The Hill | bounds-hill
+
+:: the_halfway_stone
+On top of the hill, the halfway stone. Tall. Old. Leaning. Older than the church. With marks on it. Initials. Dates. Crosses. Hundreds of years of them. And round it, the whole parish laid out below. The church. The green. The pub. The mill. The meadow. The pond. All of it. Small. Green. Inside its old line.
+And the village comes up the hill. Everyone who came your way, behind you, out of breath. And they stand round the stone. And look at you.
+And Absalom, at the stone, takes off his hat.
+absalom: The old way, he says. The newest one to walk the bounds gets bumped on the stone. So they remember where it is. Sat on it. Lifted. Gently. Three times. If you'll have it.
+And the old farmer and three others are already rolling up their sleeves.
+And below, the way home. Two ways again. Down by the duck pond and the lane. Or round by the boundary oak and the vicarage.
+? On the hilltop stands the tall old leaning halfway stone, older than the church and scored with hundreds of years of initials, dates and crosses, with the whole parish laid out small and green inside its old line below, and when everyone who came your way arrives breathless behind you and stands round it the clerk takes off his hat and explains the old way of bumping the newest walker on the stone, sat on it and lifted gently three times so they remember where it is, if you'll have it, while the old farmer and three others roll up their sleeves, and two ways lead home below, by the duck pond and the lane or round by the boundary oak and the vicarage.
+* Be bumped on the stone, then go home by the duck pond. [bumped_pond] -> the_duck_pond
+* Be bumped on the stone, then go home by the boundary oak. [bumped_oak] -> the_boundary_oak
+* Ask to bump the old farmer instead, then go by the duck pond. [bumped_farmer] -> the_duck_pond
+
+:: the_duck_pond
+{if bumped_farmer}
+You ask to bump the old farmer instead, and the village roars, and four of them sit him on the halfway stone and lift him three times while he shouts that he's been bumped before, in nineteen-something, and then you all go down the hill.
+{else}
+You sit on the halfway stone in plum, and four of them lift you, gently, three times, and set you down on it, and the whole hill counts, and then you go down the hill.
+{/if}
+The duck pond is at the bottom of the hill. Round. Green. Muddy. With ducks. And reeds. And a little island with a duck house on it. And the boundary, on the map, goes straight across the middle. Through the island. Through the duck house, nearly.
+And the village gathers on the bank. And looks at the pond. And at you. Nobody has walked straight across the duck pond, Absalom says, in his time. They walk round. And beat the water.
+And you look at the pond. And at the line on the map.
+And on the far side of the pond, beyond the hedge, the parish ends. The old line. And past it, open fields. Big. Empty. Golden in the sun. Going on to the edge of the sky.
+? At the foot of the hill the round green muddy duck pond has ducks, reeds and a little island with a duck house, and the boundary on the map runs straight across its middle and nearly through the duck house, though as the village gathers on the bank the clerk says nobody in his time has walked straight across, they walk round and beat the water, and you look at the pond and the line on the map while beyond the hedge on its far side the parish ends at the old line and open fields run big, empty and golden in the sun to the edge of the sky.
+* Wade straight across the duck pond on the line. [crossed_pond] -> the_hedged_lane
+* Step through the hedge and walk on into the open fields. [into_fields] -> field_end
+* Swim across to the island and beat the duck house, then go on. [beat_duckhouse] -> the_hedged_lane
+
+:: the_hedged_lane
+{if crossed_pond}
+You wade straight across the duck pond on the line, in plum, waist-deep in green water and mud, with the ducks scattering and the whole village on the bank screaming, and climb out the far side covered in weed.
+{elif beat_duckhouse}
+You swim across to the little island, in plum, through the green water, and stand beside the duck house and beat it three times with your willow stick, and the ducks complain, and the village roars, and you swim on to the far bank.
+{/if}
+The lane home is narrow. Sunken. With hedges higher than your head on both sides. Hawthorn. In flower. White. And cow parsley. And the boundary runs along it. Down the middle. And the village walks it. Behind you. Two hundred. Muddy. Wet. Tired. Happy. Singing again.
+And at every gate along the lane, people. Who didn't walk. Who've come out to see the bounds come home. And at every gate, they cheer. A woman in plum, soaked, weedy, barefoot, at the front of the whole muddy village.
+And a man at one gate hands you a slice of cake. And a woman at another hands you a flower. And a very old man at the last gate, leaning on two sticks, says: I walked it in nineteen-fifty. Never saw it done like that.
+And at the end of the lane, the church. And the green. And the bell tower.
+? The narrow sunken lane home runs between hedges higher than your head, white with flowering hawthorn and cow parsley, the boundary down its middle and two hundred muddy wet tired happy villagers singing again behind you, while at every gate people who didn't walk have come out to cheer the bounds home led by a soaked weedy barefoot woman in plum, one handing you cake, another a flower, and a very old man on two sticks at the last gate saying he walked it in nineteen-fifty and never saw it done like that, until the lane ends at the church, the green and the bell tower.
+* Walk the last stretch with the cake in one hand and the flower in the other. [cake_flower]
+    You walk the last stretch. With the cake in one hand. And the flower in the other. In plum. And your willow stick under your arm. And the village behind you laughs. And sings louder. And Jessamy, beside you, takes a bite of your cake.
+* Give the very old man your willow stick. [gave_stick]
+    You give the very old man your willow stick. In plum. At the last gate. And he takes it. With his shaking hand. And holds it up. And the whole lane cheers him. And he says: Next year. I'll walk it next year. And means it.
+* Run the last stretch to the church with the village running after you. [ran_last]
+    You run. The last stretch. To the church. In plum. Barefoot. Down the lane. And the village runs after you. Two hundred. In wellies. Laughing. Shouting. And the people at the gates cheer you all the way in.
+-> the_church_again
+
+:: the_boundary_oak
+{if bumped_oak}
+You sit on the halfway stone in plum, and four of them lift you, gently, three times, and set you down on it, and the whole hill counts, and then you go down the far side of the hill towards the oak.
+{/if}
+The boundary oak stands alone in a field at the bottom of the hill. Huge. Old. Five hundred years old, Absalom says. Hollow. With a stone set into its roots. And the boundary goes through it. Not round. Through. In one side of the hollow trunk and out the other.
+And the village stands round it. And looks at the hollow. Dark. Narrow. And at you.
+And you go in. In plum. Barefoot. Into the hollow of the oak. And it's dark. And smells of wood. And earth. And something old. And it's narrow. And you have to turn sideways. And squeeze. And the bark is rough against your shoulders.
+And from outside, you hear the village. Counting. Like they're counting a race. One. Two. Three.
+And you come out the other side. Into the sun. Covered in bark dust. And the village cheers.
+And Absalom, beside the oak, says: Up. The old ones used to go up as well. To see the line.
+? Alone in a field at the bottom of the hill stands the huge hollow five-hundred-year-old boundary oak with a stone set into its roots and the boundary running through its trunk, in one side of the hollow and out the other, and as the village stands round looking at the dark narrow hollow and at you, you go in barefoot in plum and squeeze sideways through the dark smell of wood and earth with rough bark against your shoulders while the village counts outside like a race, until you come out the other side into the sun covered in bark dust to a cheer, and the clerk says the old ones used to go up as well to see the line.
+* Climb up into the crown of the oak. [climbed_oak]
+    You climb up. Into the crown of the oak. In plum. Barefoot. Branch by branch. High. Higher than the hedges. And sit in a fork of the old tree. And look out. And see the whole boundary. The line. All the way round. And the village below you looks up. And cheers.
+* Stay on the ground and beat the oak with the village. [beat_oak]
+    You stay on the ground. And beat the oak. With the village. In plum. Two hundred willow sticks. On the old bark. Tapping. Swishing. And the oak takes it. As it has for five hundred years. And a cloud of dust comes off it. And settles on everyone.
+* Go back through the hollow a second time, the other way. [twice_through]
+    You go back through the hollow. A second time. The other way. In plum. And nobody, Absalom says afterwards, has ever gone through twice. And the village counts again. Louder. And cheers louder.
+-> the_vicarage_lawn
+
+:: the_vicarage_lawn
+The vicarage lawn is the last thing before the church. Long. Green. Smooth. With trestle tables down the middle. White cloths. Sandwiches. Scones. Urns. And the boundary goes straight across it. Under the tables. Between the urns.
+And the village tea is waiting. For the walkers. And the people who laid it are standing behind the tables. In aprons. Watching you come. A woman in plum. Dusty. Muddy. Barefoot. At the front of two hundred tired villagers.
+And the boundary goes under the tables.
+And Absalom, behind you, very tired now, leaning on Jessamy, says: Under. The old way.
+And you look at the long table. And the white cloths. And the sandwiches. And the people behind them. Waiting. And the line going under.
+? The vicarage lawn, the last thing before the church, is long, green and smooth with trestle tables down the middle laid with white cloths, sandwiches, scones and urns, the boundary running straight across under the tables and between the urns, and the aproned people who laid the village tea stand behind them watching you come dusty, muddy and barefoot in plum at the front of two hundred tired villagers, until the very tired clerk leaning on your friend says under, the old way, and you look at the long table, the white cloths, the waiting people and the line going under.
+* Crawl under the whole length of the tea table. [crawled_under]
+    You crawl under. The whole length of the tea table. In plum. On the grass. Under the white cloths. And the people behind the tables bend down. And look. And laugh. And hand you scones. Under the cloth. As you go. And you come out the far end. With a scone in each hand. And the lawn roars.
+* Ask the tea ladies to lift the table so the whole village can walk under. [lifted_table]
+    You ask the tea ladies. To lift the table. So the whole village can walk under. And they do. Ten of them. Lifting the long trestle. Urns and all. Rattling. And you walk under. In plum. Upright. And two hundred villagers walk under after you. And not a cup falls.
+* Climb over the table instead, between the urns. [climbed_table]
+    You climb over the table. Instead. Between the urns. In plum. On the white cloth. Barefoot. Very carefully. Over the sandwiches. And the tea ladies scream. And then laugh. And Absalom says: That's not the old way. And then: But I'll allow it.
+-> the_church_again
