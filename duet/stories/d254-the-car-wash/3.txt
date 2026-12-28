@@ -1,0 +1,44 @@
+== 3 | The Count | car-wash-count
+
+:: the_bucket_count
+{if fire_engine}
+The fire crew carry you up to the market square on their shoulders, in royal blue, soaked, with the buckets, and set you down on the steps by the bucket table.
+{elif coach_count}
+You carry the overflowing bucket up to the market square, in royal blue, with fifty tourists following and taking pictures all the way.
+{elif to_count}
+You help Cressida carry the buckets up the hill to the market square, in royal blue, soaked, one in each hand, with the queue hooting you all the way.
+{/if}
+The market square is at the top of the hill above the harbour. Cobbled. With a clock tower. And a long table set up under it. And on the table, the buckets. Twelve of them. Full. Notes. Coins. Foreign money. A watch, somebody put in. A ring. And a crowd round the table. Hundreds. The whole town. Waiting to hear the total.
+And you stand by the table. In royal blue. Soaked. Soapy. In front of the whole town. And you count. With Cressida. And two of the crew. And Maureen, the traffic warden, who has come up the hill to see, and has rolled up her sleeves, and is counting too. Fast. Like a bank.
+And the clock tower strikes six.
+And the counting goes on. Pile after pile. Note after note. And the town watches every one. And starts to count out loud with you. Hundreds of voices. Fifty. Sixty. Seventy.
+And on the far side of the square, down the hill, you can see the car park. Empty now. Shining. And one car. Still in it. On its own. Waiting. With its owner sitting on the wall beside it. An old man. Who has waited all day.
+? The cobbled market square on the hill above the harbour has a clock tower and a long table beneath it loaded with twelve full buckets of notes, coins, foreign money, a donated watch and a ring, ringed by hundreds of townspeople waiting for the total, and you stand soaked and soapy in royal blue counting in front of the town with your friend, two crew and the traffic warden who has come up, rolled her sleeves and counts as fast as a bank, the clock striking six and the town counting aloud with you pile by pile, while down the hill the empty shining car park holds one last car with an old man sitting on the wall beside it who has waited all day.
+* Finish the count and read the total to the whole square. [read_total] -> total_end
+* Leave the count to the others and go down to wash the last car. [last_car] -> lastcar_end
+* Climb on the table and let the town count the last pile with you. [table_count] -> total_end
+
+:: the_station
+{if coach_ride}
+You ride on the tour coach to the end of the quay, in royal blue, with fifty tourists singing something in a language you don't know, and they all get off at the lifeboat station to take the photograph.
+{elif on_bumper}
+You stand on the tour coach's front bumper for the ride to the end of the quay, in royal blue, holding the wing mirror, with the whole harbour cheering, and fifty tourists photographing you through the windscreen.
+{elif rain_wash}
+You stand in the rain in the car park and let it wash the mud off you, warm and heavy, until you're royal blue again, and then you walk down the quay to the station through the downpour.
+{elif tractor_ride}
+The farmer drives you to the lifeboat station on the tractor, in royal blue under the mud, standing on the step and holding the cab, with the rain starting to fall.
+{elif tractor_wave}
+You climb up on the tractor and wave to the whole harbour as the rain comes, and the harbour waves back through the first drops, and then the farmer drives you down the quay.
+{else}
+You walk down the quay to the station, in royal blue, with the afternoon going gold.
+{/if}
+The lifeboat station is at the end of the quay. Big. Blue doors. Open. And inside, the lifeboat. Orange and blue. On its cradle. On the slipway. Gleaming. And in front of it, the crew. All of them. In their yellow. In a row. And Garfield. In front.
+And the crowd has followed you. Down the quay. Hundreds. Standing on the quay. On the harbour wall. On the boats.
+And Garfield looks at you. In royal blue. And at the crew. And at the crowd.
+garfield: Twenty years, he says. I've been coxswain. And I've seen a lot of people do a lot for this boat. And I've never seen anybody wash a fire engine and a tractor in one day for it.
+And over the harbour, the sky is going dark. Warm. Heavy. A summer storm, coming in off the sea. And the first drops on the slipway.
+And Garfield holds out something. Yellow. Folded. A crew jacket.
+? The lifeboat station at the end of the quay has big open blue doors on an orange and blue lifeboat gleaming on its cradle on the slipway, with the whole crew in yellow in a row before it and the coxswain in front, and hundreds who've followed you stand on the quay, the harbour wall and the boats as he looks at you in royal blue, the crew and the crowd and says in twenty years as coxswain he's seen people do a lot for this boat but never wash a fire engine and a tractor in one day for it, while a warm heavy summer storm darkens the sky coming in off the sea with the first drops on the slipway, and he holds out a folded yellow crew jacket.
+* Take the crew jacket and put it on over your swimsuit. [took_jacket] -> jacket_end
+* Thank him, and run back out into the empty car park as the storm breaks. [into_storm] -> rain_end
+* Ask the crew to hold the jacket while you dance in the first of the rain on the slipway. [slipway_rain] -> rain_end
