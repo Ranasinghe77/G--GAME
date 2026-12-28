@@ -1,0 +1,148 @@
+== 4 | Noon | twelve o'clock, under the roses | dot calm, murdo smile, prejudice cold
+
+:: g1_altar
+!show dot calm, murdo smile
+!sound crowd
+Twelve o'clock. Ding, says the cow bell. You're there.
+You're hanging under the arch. They'd thought that it'd be prettier like that, the photographer'd thought so, Kahu's let you down until your fingertips are touching the sand. It's you, it's a rope, it's eleven thousand roses. Your hair's a brush. You're bare from the knots at your ankles to the parting on your head, you've got a hundred and eighty people in a half circle round you, and two hundred more on the bridge, and there's the press, there are eleven of them, they've been promised a date.
+{if way=up}
+{toldweight or weighedall ? Somebody on the bridge has painted a sheet. "SIXTY-ONE!" it says. They're cheering the number. | The queue's still got its pies. They've been saving you a *bite*.}
+{/if}
+{if way=down}
+{shorn or grazed ? There's still a bit of wool behind your ear. It's merino. | There's a ram in the third row. He's got the other half of your dress on. He's weeping, or it's hay fever.}
+{/if}
+{if way=hang}
+{toldbees or queenbee ? There's one bee left. She's sitting on your shoulder like a witness. | They've all kept their cards in their hands. They don't know what to do with them *now*.}
+{/if}
+"DEARLY BELOVED," bawls Dot Tait. She's the great-aunt, she's standing on a beer crate, she's got the book the wrong way up. "IF ANY PERSON HERE PRESENT!" She's left a gap. There's just the river. There's Murdo, he's your groom, he's standing in front of you on his knees, so that you're level. He's got the rings. He's got one knot left.
+!heart
+~ prejudice
+< 106. Now. 107. There'll be a "yes" from you, loudly. 108. And then somebody will hold out a clipboard to you, and you'll sign where the cross is. You needn't read it. It's the register
+~ prejudice
+< 109. Your road. Your factory. Your Tuesday, and nobody'll ever have known. 110. It's one syllable, {name}
+~ prejudice
+< 111. Or you can say "no", as you are, upside down, in front of eleven newspapers, and tell them why. 112. I dare you. In my experience people always say yes
+"DO YOU?" roars Dot.
+They've all leaned forward. There's a camera a hand's breadth away from your bare stomach, it's breathing on it. Everybody's staring, you're naked, you're blushing uphill, the whole of you's trembling so that there are petals coming down.
+It's the last round. There's a blackmailer with a clipboard, a deadline with a cow bell, and a dare that's got one syllable. Whatever you say, you'll be ashamed of it in front of *everybody*.
+It's a trap, you can smell it, it smells of ink. You've laid enough of them. There's a contract, there's a lie, there's money at the back of it. You just don't know whose secret it is.
+? He's looking at you with those ears. "You can take your time," says Murdo Tait. "I've got nothing on till Tuesday."
+* "No." Bare, upside down, out loud. "I don't. I wanted his signature and his river." [reputation+20, exposure+20, saidnoaltar] -> g2_form
+    There's a hat that's rolled down the beach. One can hear it the whole way.
+    Eleven pencils have stopped. They'd all been going to write "radiant".
+    "It's dated Tuesday, a quarter past nine," you say. You're saying it to all of them, you're turning, there's no way of saying it to only one. You can't hide a thing, there's your bare back, there are your bare sides, there's the red coming up all over them. "He'd asked if I'd like to see a lamb. I'd looked at my watch. That's all there is to know about me."
+    You've come round to him again. He's still kneeling. He's still got those two rings on his palm.
+    "That's that one, then," said Murdo Tait. He'd looked at the last knot. "No. It isn't, you know. It was something else."
+* "YES! NO! YES! WAIT! I want to HEAR it from the OTHERS! HANDS UP, WHO'D MARRY ME? With THIS BEHIND?" Bare! SPIN! [thrill+20, leverage+17, auctionedbride] -> g2_form
+    "ME!" "ME!" "MEHHH!" That was the ram! "What's she BRING with her?" "A FACTORY! ELEVEN HOUSES! NINE TOASTERS!" "And what's WRONG with her?" "EVERYTHING! I LIE! I SNORE! I'm GONE by TUESDAY!" "SO'S MY HUSBAND!" shrieks a lady with a parasol! "EVERY WEEK!"
+    The press is bidding! The bishop's bidding! You're going round and round, bare, scarlet, petals flying off you like off a sprinkler, "DO I HEAR a GOAT? I HEAR a GOAT! TWO GOATS and a TRAILER!"
+    "I'd got here FIRST," says Murdo, quite upset!
+    "SOLD!" yells Dot and has banged on the crate! "To WHOM?" "To the ONE who's ASKING!" It'd gone quiet. They'd looked round. "Asking what?" somebody'd said. There was a clipboard, it was hanging in the air in front of your nose. "Just here," it'd said, in a waistcoat. "Where the cross is."
+* "I'd like to see the register, Mr Thorne. I'll read it from here. I'm very good upside down." [leverage+20, reputation+18] -> g2_form
+    He's got it against his chest. "It's just the usual," says Crispin Thorne. He's the family's lawyer, he's sweating through his waistcoat.
+    "I've bought eleven farms with 'the usual'."
+    You've got it. He hadn't quite let go. You're hanging there, bare, with your arms out, you're reading from the bottom to the top, it's much quicker, that's where the truth usually is. "'*The Vendor*,'" you're reading out. "'*sells to Thorne & Partners Hydro everything that belongs to her in the valley, as of today.*' There's a cross. It's got my name under it."
+    "That's a," says Crispin.
+    "But I don't own anything in the valley," you say.
+    There's something in his face. It's only there for a moment. It's the look of somebody who's hidden an egg and is watching where you're walking. "Exactly," said Crispin Thorne, a little too fast. "So it can't do any harm."
+    !clue gondola
+* Refuse. Not yes, not no. "I'd just like to hang here, quite by myself, until I know what's down." [thrill+20, leverage+18] -> z_gravity
+    There was something round your ankles. It wasn't the rope. "*Sixty-one*," it said, very deep and very shy.
+
+== 5 | Second Line | ten past twelve, somebody's coming down a rope | kahu worried, crispin cold
+
+:: g2_form
+!show kahu worried, crispin cold
+!sound rain
+*Zzzzzip.*
+That's a rope. That's another one, there's somebody coming down it, hand under hand, with a sheet of paper between his teeth. He's landed in the sand on both feet. It's Kahu Renata, he's the rope master, he hasn't been down here for years, he doesn't like the ground.
+"Stop," says Kahu. He's out of breath. He's taken it out of his mouth. "You can't. Either way. I'd have said it before, I've had to read it three times." He's red as a rooster. He isn't looking at you. He's holding it out, there's a crest on it. "It's the form. From the bridge."
+!heart
+"It's from the registry office," says Kahu Renata. "It says, '*Solemnised at Skippers Bridge, eleven o'clock.*' There's a line for the bride. That's where you've signed." He's swallowing. "And there's a line for the groom. I'd thought that it's for the rope master. I always sign on the second one."
+!clue waiver
+There's a kind of rustling, that's three hundred and eighty people all working something out.
+"And I'd said, 'Do you want this?'" says Kahu. "I always ask that. And you'd said, 'Yes, get on with it.' In front of forty tourists."
+You've been married for an hour and ten minutes. It's to the one with the rope.
+!heart off
+You look at Crispin Thorne. You're upside down, bare, there's a petal in your eye, and it's fallen into place like a key. He'd brought that form. He'd held out the pen to you. "Now why would you do that?" you ask him.
+"A regrettable mix-up," says Crispin. He's come quite close. He's squatting down to your ear, he smells of cake. "And one that's easily cleared up," he's murmuring. It's just for you, there's no number on it. "Listen. You sign here, on the clipboard. I'll tear that other thing up. You'll have never been married, not to him, nor to him. You'll be put down from there, somebody'll hang a coat on you, and there's a cheque in my pocket for *four hundred million*. For something that you don't even know that you've got." He's laid the pen between your fingers. "And they'll all have forgotten it by supper. I'll say that the farmer'd arranged it. The whole nasty business. To get at your money. Who'd believe a man with nine knots?"
+It's a very good pen. You can feel the weight of it. You're hanging there naked, somebody's husband, somebody's wife, that is, you're dizzy and scarlet and four hundred million's exactly your size. There's Murdo, he's holding one ring out to Kahu, since he thinks that's how it goes now.
+It's blackmail that's put on its Sunday best. He's got a secret for sale, he's got a price for it, and he's betting that you'll never ask *what* you've won. Everybody's staring at your bare, trembling shoulders.
+There's giggling. There's whistling. There's somebody taking a photo of all three of you. You're so ashamed that your bare knees are knocking together, high up over your head.
+? You'd only have to scribble. You've done it eleven times.
+* "Not Murdo. You can hang me out, you can print Tuesday, you can print all of me." [reputation+20, exposure+20, stoodformurdo] -> g3_paper
+    It's gone krk. There's green ink running down your arms, that's to say up, that's to say down, past your elbows, over your shoulders. It's dripping off your nose.
+    "It was all mine," you say. You're so loud that the swallows have gone up. "The whole of the nasty business. I'd thought it up in the bath. He's the only one here who hasn't wanted anything from anybody." You've got ink in your mouth. You're hanging there bare, green, blotchy with shame, you must look like a map. "And if you write one word about him, I'll buy your newspapers and print nothing but sheep."
+    They haven't written it down. They'd only looked.
+    "She's got quite a temper," said somebody respectfully. Murdo Tait'd stood up. He'd gone round you, looking for a clean spot. He'd found one, it was on the heel. He'd patted it. "She doesn't mean the thing about the sheep," he'd told Crispin. He'd been wrong about that.
+* "I've got TWO HUSBANDS! WHO'S got MORE? I'M taking ALL of them! DOT! The BOOK! MARRY EVERYBODY! NOW! CROSSWISE!" Bare! RINGS! [thrill+20, leverage+20, marriedall] -> g3_paper
+    "DO YOU?" "I DO!" "DO YOU?" "I DO!" "WHO ARE you?" "NO IDEA! I DO!" It's going through them like a sheepdog through a paddock! The bishop's got a shearer! The cellist's got the cello! Eleven bridesmaids have taken a rugby team, it's four over! There's a run on the ONION RINGS!
+    "I hereby, WHAT was it?" bawls Dot! "PRONOUNCE!" "I hereby PRONOUNCE you ALL!"
+    *HOORAAAAY!* Everybody's kissing! It isn't always the right one! You're swinging through the midst of it like the clapper in a bell, bare, crimson, "I DO! I DO! I DO!" You've got a ring on every finger, you've got one on your nose!
+    "And ME?" says a small, dry voice. He's standing there in his waistcoat, there's a hole round him. Nobody'd taken Crispin.
+    It'd gone rather quiet. He'd looked at his clipboard. There'd been a bleat. "I," said Dot, "wouldn't be too picky." Kevin'd had his front hooves on his shoulders already.
+* "Four hundred million. For something that I don't know I've got. So I've got something." Bare, look past him. "Kahu." [leverage+20, reputation+19] -> g3_paper
+    "I've promised," says Kahu Renata.
+    "I know. You needn't say what's in it. Only say whether he knows." You're nodding at the waistcoat. It's a very odd-looking nod.
+    Kahu's thinking it over. He's an honest man, one can hear it creaking. "He'd driven the car," he says.
+    "Then he knows what I've got, and I don't, and Murdo's forgotten." You're counting it off on your fingers, upside down, bare, a hundred and eighty people are counting along. "And if I'd married Murdo, half of it'd have been his. And the Taits don't sell. So you've married me off to somebody else." It's really good. You're blushing, it's nearly from admiration. "And then I'd sell you what I didn't know about, and I'd only have thought that I'm signing for the toasters."
+    There's no sound from the waistcoat. It'd come undone, a button had gone. "You're wasted on jackets," said Crispin Thorne. It'd been the first honest thing that he'd said all day.
+    !clue jacket
+* Refuse to ask. It's four hundred million. It's a scribble. It's upside down, it hardly counts. [leverage+7, thrill+9] -> z_tuesday
+    "*113*," said Crispin Thorne and had blown on the ink. "Thank you." There'd been a knot that nobody'd got undone any more.
+
+== 6 | The Last Knot | a quarter past twelve | murdo soft, kahu soft, dot soft
+
+:: g3_paper
+!show murdo soft, kahu soft
+!sound paper
+"I'VE GOT IT!" shouts Murdo Tait.
+He's undone it. He's used his teeth. He's standing there with a square of checked cloth in his hand, it's got no knots in it any longer, it's all crumpled, and he's shining like a lamp. "It's the GATE! It was the gate! I'd told Kahu that he's to give it to you AFTERWARDS! So that you wouldn't think it's because!"
+!clue knot
+"Can I now?" asks Kahu. He's got it out before anybody's answered. It's blue. It's got a hoofmark on it. For after, it says, uphill.
+!heart
+You're hanging there. You've opened it.
+It's in pencil. It's on the back of a feed bill. There's a stamp on it, so it's real, they'd had to go to town for that. '*Monday,*' it says. '*I give the valley to {name}. She looks at it so nicely. She always looks at it for a long time, when she's having her tea. I don't think that she's got anything of her own to look at. It's just that the gate's got to stay open. M. Tait.*'
+!clue jacket
+You'd been looking at the contours.
+You'd sat there on that verandah for forty cups of tea, and had thought about where you'd put the gravel, and he'd seen you doing it, and had thought: *there's somebody who likes it*.
+Monday. That's five days. You'd had it already. You'd had it when you'd bet on the rings, when you'd typed, when you'd jumped. You need never have married anybody. "You'd only," you say. It won't come out. "I'd only have had to ask?"
+"You needn't have asked," says Murdo. He's quite worried now, he's bent down. "Isn't it right? I'd got it all ready. I'd thought, then she'll have it, and if she wants to go anyway, she'll have it, too."
+It isn't shame, what's coming up. Shame's got a floor. You're hanging bare in front of everybody by both your feet, green or gold or sticky, and are crying so hard that it's raining on the sand. It's got a little hole in it, there.
+!heart off
+Crispin Thorne's sat down on a toaster. Nobody's holding him. He's got his copy in his hand, he's reading it over again, he's shaking his head. "One can't work with people like that," he's saying.
+"Shall I cut you down?" asks Kahu. He's got the knife out. He's got to know, he's your husband. They're all watching: three hundred and eighty people, eleven newspapers, one bee. You're holding a feed bill with both hands. You're bare, you're the richest woman south of Auckland, you've just been given something.
+There goes the blackmail. It's worth nothing, the secret's out, the proof's a feed bill. You've lost, and you've never been so ashamed of *winning* anything. Everybody's watching your bare shoulders shake.
+Nobody's laughing. Nobody's whistling. They're only staring at you, the whole crowd of them, from your bare knees down to your wet lashes.
+No price, no demand, no deal. There's a name on it, it's yours. You keep turning it over, you're looking for the *trap*.
+? You're blushing like somebody who's never been given anything. "What does one say?" you're asking. You really don't know.
+* "Then I'll jump again. I'd only fallen, the first time." Bare, up to the bridge. "Who's coming?" [thrill+20, exposure+20] -> z_yes
+    There'd been a pause. Then there'd been somebody's braces, flitsch. It was the old man with the medal.
+* "Mr Thorne. Hand me your contracts. All of them." [leverage+20, reputation+18] -> z_ask
+    "And if somebody says no?" he'd asked. He'd really wanted to know. "Then it's no," you'd said. You were just trying it out yourself.
+* "Thank you." Bare, very quietly, to him. And nothing else. Then: "Kahu? Down, please." [reputation+20, exposure+15] -> g4_beach
+    He'd held you while he'd cut it. You'd come down on all fours, like something that's been born on a farm.
+* Refuse to be given a valley. Refuse to have two husbands. Hang on to the rope! [thrill+20, leverage+17] -> z_bounce
+    "THE GATE'S OPEN!" you'd yelled, on the way up. Doinnnng. Murdo'd waved after you with his handkerchief. It was smooth.
+
+:: g4_beach
+!show murdo calm, kahu soft
+!sound rain
+Evening. It's nine o'clock, it's still quite light. It's got quiet.
+They've gone home. They'd danced, they'd eaten the cake, they'd none of them known what they were celebrating. The press has written about sheep. Crispin Thorne's sitting in Dot's boat, she's just taking him to town, by way of the rapids. One can hear him, off and on.
+You're sitting on the sand, bare, with your feet in the river. It's nice, to have a down again. Murdo's sitting on your left with a cup of tea. {stoodformurdo or saidnoaltar ? He's looking at the green on your arm. "That'll come off with milk," he says. | {marriedall or auctionedbride ? He's married to a cellist now, and to a goat. He isn't sure about the order. | "I'd thought that Crispin was just carsick," says Murdo. He's still working on it.}} And Kahu Renata's sitting on your right, he's coiling up the rope. He's sitting quite a bit further off. He's your husband, he doesn't want to be a nuisance.
+"I'm a bit cross," says Murdo suddenly. He's surprised at it himself. "About Tuesday. I've only just noticed." He's having a think. "I'd have liked to marry somebody, and not have her be looking at something else the whole time."
+"Yes," you say.
+"I'll have forgotten it by the morning," says Murdo Tait, and he's said it quite sadly. "That's not right, is it? Somebody ought to remember it."
+Nobody says anything. There's a lamb, far off. Kahu's got to the end of the rope, he's got nothing left to coil. "We'd have to go to the office," he says to his hands. "To get it annulled. They've got it open on Tuesday. From a quarter past nine."
+The gate's open, up there, it's knocking a bit in the wind. You're sitting between two men with nothing on, one's cross with you and one's married to you, and you're blushing on both sides, slightly differently. You've got sand everywhere.
+Nobody's daring you, nobody's threatening you, there's no clock. You're still ashamed. It's got quieter, it's sitting next to you with its bare knees drawn up and is *shivering* a bit.
+? You've got a feed bill. For the first time since you can remember, there's nothing that you're going to have to do.
+* To the right. "Tuesday's no good. I've got nothing to put on. What do you do, of an evening, when nobody's jumping?" [thrill+20, exposure+16] -> z_knot
+    "Splice," said Kahu Renata. He'd looked at you, up from the feet. "I could show you a bowline."
+* To the left. "I'll remember it for you. Every morning. I'll tell you why you're cross." [reputation+20, leverage+15] -> z_flock
+    "Can you dag?" Murdo'd asked. You couldn't. "It's at the back," he'd said. "You'll get the hang of it."
+* "WHY are we SITTING here? The BRIDGE is STANDING! The MOON'S coming UP! ONE TWO THREE!" Bare! DRAG them both! [thrill+20, exposure+18] -> z_yes
+    There'd still been a light on up there. It was the queue. Number eleven'd never had his go.
+* Refuse Tuesday. Refuse the morning. Take that coil of rope off him. "May I borrow it?" [thrill+18, leverage+18] -> z_bounce
+    "It's a hundred and twenty metres," Kahu'd said. He'd put something else in your hand. It was a tape measure. "Twice's not enough. Three times."
