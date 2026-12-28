@@ -1,0 +1,64 @@
+:: hook
+*Dear Madam,*
+It's lying on your pillow. The ink's still damp.
+*You'll climb into the cup. All of you. Bare. It's one of the big ones.*
+It's standing at the foot of the bed, it's as high as the wardrobe, it's steaming. There's a spoon coming down from the ceiling, very slowly.
+? *P.S.*, it says. *It's only just the right temperature. I tested it with my ELBOW.*
+* In you go, bare. Right up to your chin. And draw. [exposure+7]
+    "Coppery," the ceiling'd said. It'd sounded pleased.
+* "TWO SUGARSSSSS!" PLATSCHHHH! [thrill+7]
+    You'd been the sugar. You'd gone round three times.
+* Turn the letter over. "And who's going to dry me off?" [leverage+7]
+    There'd been a towel on the radiator. It'd got a *duck* on.
+
+:: echo_nimal {if end=postscript or end=rain or end=broom or end=locket}
+~ nimal
+< P.S. I've found your other sock
+* > Where? [reputation+7]
+    < In the hibiscus
+    < It's grown
+* > Dear Sir. Come here at once [leverage+7]
+    < I'm on the step
+    < I've been here since *six*
+* > I'm standing at the window. With nothing on [exposure+7]
+    < I'm watering the path
+    < I'm watering my shoes
+
+:: echo_bandara {if end=sweepings or end=tongue or end=connoisseur or end=postscript}
+~ bandara
+< I've had a cup of tea. On purpose
+* > AND? [thrill+7]
+    < Horrible
+    < I had *another* one. To make sure
+* > What did it taste of? [reputation+7]
+    < Of you being brave on a table
+    < And leaves
+* > I'll come down for a coffee. Bare, I've been tasting [exposure+7]
+    < I'll close the shutters
+    < Two *sugars*? I've got them HERE
+
+:: echo_delphine {if end=tongue or end=connoisseur or end=sweepings or end=locket}
+~ delphine
+< I have put something new in the locket, chérie
+* > What? [reputation+7]
+    < A biscuit crumb
+    < From a saucer
+* > Smell it. Now. Loudly [thrill+7]
+    < SNIIIIIIF
+    < The entire Métro has turned *round*
+* > I'm lying in the bath. In your Darjeeling [exposure+7]
+    < The good one??
+    < Then stay in there till it's drawn
+
+:: echo_kusum {if end=broom or end=sweepings or end=rain}
+~ kusum
+< You've missed a bit
+* > Where? [reputation+7]
+    < Under the bed
+    < I'm *guessing*
+* > I'm sweeping. With nothing on. Left of the door [exposure+7]
+    < With or against the wind?
+    < Good
+* > Come and SHOW me [leverage+7]
+    < I'm sitting down
+    < I'm sitting down till Thursday
