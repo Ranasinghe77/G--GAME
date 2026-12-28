@@ -1,0 +1,48 @@
+== 2 | The Winners' Side | volleyball-winners
+
+:: the_first_match
+Court nine is an outer court, at the far end of the beach, with a rope round it and a high chair for Percival, and normally nobody watches the outer courts. But today there are two hundred people round court nine. Sitting in the sand. Standing on cool boxes. To watch the favourites play the lime swimsuit.
+And it's hopeless. The favourites are two metres tall. They spike the ball down at you like a hammer.
+And you dive. For every one. In lime. In the sand. Full length. And mostly you miss. And sometimes you don't.
+And every time you dive, the crowd roars. Two hundred people. On an outer court. Roaring. And people come from the other courts to see why.
+And the score is close. Closer than anyone thought. Because the favourites are watching you dive. And missing.
+And it comes down to the last point.
+And the taller favourite spikes it. Hard. Into the far corner. Where nobody could possibly get it.
+? On outer court nine at the far end of the beach two hundred people sit in the sand and stand on cool boxes to watch the two-metre-tall favourites hammer spikes at you while you dive full length in lime for every one, mostly missing, the crowd roaring at every dive and drawing people from other courts, the score closer than anyone thought because the favourites keep watching you and missing, until on the last point the taller favourite spikes it hard into the far corner where nobody could possibly reach it.
+* Dive for it with everything you have. [dived_last] -> the_semi_final
+* Watch it land, then laugh and shake their hands. [watched_land] -> the_back_court
+* Dive for it, miss by an inch, and stay lying in the sand laughing. [missed_inch] -> the_back_court
+
+:: the_semi_final
+{if dived_last}
+You dive for the corner with everything you have, in lime, across the whole court, and get a fingertip under it, and it pops up, and Juno, somehow, puts it over, and it drops, and you beat the favourites, and court nine goes completely mad.
+{/if}
+By the afternoon, after two more wins on the outer courts, you're in the semi-final of the winners' side. On court one. The court next to the stadium. With seats. Five hundred of them. And they're full. And the big screen over the stadium court is showing your match.
+And the beach knows who you are now. The lime swimsuit. The diving. They've been following you all day. From court nine. And they chant. Lime. Lime. Lime.
+And your opponents are a pair of firefighters. Big. Strong. Grinning. In red shorts. Who've won the cup twice.
+And it's close. Point for point. And you're diving. Every ball. And the sand is hot now. Burning. And you're covered in it. Lime and sand.
+And at the last point, the firefighters serve. And it's coming straight at you.
+And beyond the court, the stadium. Three thousand seats. Waiting. For whoever wins.
+? After two more outer-court wins you're in the winners' semi-final on court one beside the stadium with five hundred full seats and the big screen showing your match, the whole beach that's followed you since court nine chanting lime, against two big grinning red-shorted firefighters who've won the cup twice, point for point with you diving for every ball in burning sand until on the last point their serve comes straight at you, with the waiting stadium beyond.
+* Dig it up and let Juno win the point. [dug_serve] -> the_players_tent
+* Go for a spike yourself and put it into the net. [spiked_net] -> the_losers_final
+* Dive the wrong way, land in the front row of the stands, and lose the point. [front_row] -> the_losers_final
+
+:: the_players_tent
+{if dug_serve}
+You dig the serve up, in lime, and Juno smashes it down between the firefighters, and you're in the final on the winners' side, and the five hundred seats of court one are on their feet.
+{/if}
+The players' tent is behind the stadium court, a big white marquee, with fans blowing and ice baths and massage tables and a long table of fruit and water. And only the finalists are allowed in. So it's quiet. Just you, and Juno, and a physio with a sports bag, and through the canvas, the sound of three thousand people filling the stadium.
+And the physio looks at you. In lime. Covered in sand. Scraped knees. Scraped elbows. And says: You've been diving on everything.
+And you say: Every ball.
+And she says: Right. Ice bath. Two minutes. Then I'll tape you.
+And there's an ice bath. A big plastic tub. Full of ice. Right by the tent door. Which is open. Onto the walkway to the stadium. Where the crowd is going in.
+And through the canvas, Rosamund, the commentator, warming up the stadium on the microphone: And in the final, from court nine, the pair the whole beach has been following all day.
+? In the quiet big white players' tent behind the stadium court, with fans, ice baths, massage tables and a long table of fruit and water, only you, your friend and a physio, three thousand people filling the stadium audible through the canvas, the physio sees your scraped knees and elbows under the sand, orders two minutes in the ice bath by the open tent door facing the crowd going in, and promises to tape you, while the commentator warms up the stadium announcing the pair from court nine.
+* Sit in the ice bath by the open door with the crowd walking past. [ice_door]
+    You sit in the ice bath. By the open door. In lime. With the crowd walking past. Into the stadium. And they see you. In the ice. And stop. And cheer. And a queue forms. To walk past the ice bath. And Rosamund, inside, says: I'm told she's in the ice bath. And the stadium laughs.
+* Skip the ice and have the physio tape you standing in the doorway. [taped_door]
+    You skip the ice. And have the physio tape you. Standing in the doorway. In lime. Knees. Elbows. Shoulder. With the crowd going past. Watching. And the physio says: There. Now you look like a real player. And you say: I am one.
+* Eat a slice of watermelon in the ice bath while Juno does the talking. [watermelon_ice]
+    You eat a slice of watermelon. In the ice bath. In lime. While Juno does the talking. To the physio. To the crowd at the door. To Rosamund's assistant, who comes to check you're ready. And you just eat the watermelon. And shiver. And smile.
+-> the_stadium_final

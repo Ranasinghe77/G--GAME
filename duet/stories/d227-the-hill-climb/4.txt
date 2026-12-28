@@ -1,0 +1,18 @@
+== 4 | The Top | hill-climb-top
+
+:: the_snow_walls
+{if painted_cobalt}
+Behind you on the fifteenth bend, the word COBALT lies across the whole road in letters two metres high, and every rider after you rides over it.
+{elif straight_through}
+You ride straight through the fan zone without stopping, head down, and the ten thousand shout you all the way out of it and up the next three bends.
+{/if}
+The last straight. Above the last hairpin. Two kilometres. Straight. Steep. Up to the summit. And on both sides, walls of snow. Even in summer. Cut by the snowploughs. Three metres high. White. Glittering. And on top of the snow walls, both sides, the whole length, fans. Standing on the snow. Thousands. Looking down on the road.
+And at the top, the summit. A little stone café. A flag. A finish line. And a woman in an apron at the café door.
+And you ride in between the snow walls. In cobalt. Exhausted. Slowly. So slowly.
+And the snow walls see you.
+And the noise. From both sides. From above. Off the snow. Coming down on you. Thousands of voices. Your number. Cobalt. Cobalt. Cobalt.
+And Fabrizio comes up beside you on his motorbike. And rides alongside. And lifts his visor. And says: Nearly there. And then: When you get to the top. Come and find me.
+? On the last two-kilometre steep straight above the final hairpin, between three-metre glittering summer snow walls cut by the ploughs and lined along their tops on both sides by thousands of fans looking down, you ride exhausted and very slowly in cobalt towards the little stone summit café, its flag, finish line and a woman in an apron at the door, as the noise comes down off the snow chanting cobalt, and the marshal rides up alongside, lifts his visor, says nearly there and asks you to find him at the top.
+* Ride to the finish line and stop there. [rode_finish] -> summit_end
+* Ride over the line and go straight to Fabrizio. [found_fabrizio] -> marshal_end
+* Stand on the pedals for the last hundred metres and sprint for the line. [sprinted] -> summit_end
