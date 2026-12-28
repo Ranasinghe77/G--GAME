@@ -1,0 +1,62 @@
+:: hook
+*Good morning, my darling. It's 5.29. There's something in your bathtub.*
+You're lying in it. You must have dropped off. The water's gone cold, and the window's open, and on the sill there's a small radio that you don't own.
+"*Forty people on the roof opposite,*" it says. "*They've brought breakfast. Visibility excellent. Will the lady kindly* wave*?*"
+? The towel rail's empty. There's a dolphin drawn on the mirror, in soap.
+* Stand up. Bare, dripping, and wave. [exposure+7]
+    "*Swell in bathroom,*" says the radio. "*One metre.*"
+* Pull the plug and go DOWN with it! [thrill+7]
+    "*She's stuck,*" says the radio with great interest. "*Hip.*"
+* "Who's reading this from what?" Look behind the radio. [leverage+7]
+    There's a slice of pineapple. There's a *lot* of chilli on it.
+
+:: echo_devi {if end=report or end=open or end=members}
+~ devi
+< It's forty centimetres. I'm LOOKING at it. I just wanted to say
+* > Is it nice? [reputation+7]
+    < It's outrageous
+    < I've let the kettle boil dry *twice*
+* > I'm on my balcony. What can you see? [exposure+7]
+    < A lady. No cloud cover whatever
+    < I've put it in the bulletin
+* > Whose secret have you got today? [leverage+7]
+    < Mine
+    < I've never liked cardamom
+
+:: echo_sizwe {if end=flags or end=open or end=wave or end=crate}
+~ sizwe
+< Conditions good
+* > Is that all? [reputation+7]
+    < Conditions very good
+    < I've got *red ears*. It doesn't go in the log
+* > I'm in the water. I haven't got anything on [exposure+7]
+    < I know
+    < I'm looking at the horizon. You're in front of it
+* > HELP! I'M DROWNING! [thrill+7]
+    < You're in eleven centimetres
+    < I'm coming *anyway*
+
+:: echo_dlomo {if end=crate or end=open or end=flags}
+~ dlomo
+< I'VE FOUND ONE LAST CRATE. IT WAS UNDER THE BED. COME AND FETCH
+* > I'm coming, Ma [reputation+7]
+    < WALK SLOWLY. PEOPLE BUY MORE IF THEY'VE HAD TIME TO LOOK
+* > In the apron, or without? [exposure+7]
+    < HM
+    < *TUESDAY'S* WITHOUT
+* > What's the price today? [leverage+7]
+    < DEPENDS WHO'S ASKING
+    < FOR YOU IT'S DOUBLE. YOU CAN AFFORD IT
+
+:: echo_busi {if end=report or end=wave or end=members}
+~ busi
+< Miss! There's a THIRD page
+* > What does it say? [leverage+7]
+    < "P.S. Do it again"
+    < It's got a *tick box*
+* > I'm standing here with nothing on. Read it slowly [exposure+7]
+    < I'm in the *office*, Miss. I'm on speaker
+    < They've all stood up
+* > TICK IT! [thrill+7]
+    < Ticked!
+    < It says you've got till sunrise
