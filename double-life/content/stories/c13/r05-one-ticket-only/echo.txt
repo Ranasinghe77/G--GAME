@@ -1,0 +1,59 @@
+:: hook
+There's ice on your bed.
+It's only a small rink, it goes from the pillow to your knees. You're lying in the middle, bare, your hair's frozen on. There's a red mitten driving round on it, very neatly, in circles. It's *humming*.
+There's one spot that it's driving round. That's you.
+? It's stopped in front of your chin. It's lifted its thumb. There's a warm bucket steaming on the bedside table.
+* "Morning. Is there something under me?" [leverage+7]
+    It's tilting its head, as far as a mitten's got one. *Sunday*, it says there. *Slept well.*
+* Fall out of bed. Soft. No hands. [thrill+7]
+    *Flump.* There's a tiny patter from the carpet. It's the slippers. They're giving you nine point six.
+* Refuse to get up. Pull it on. Stay lying. [exposure+7]
+    It's warm. There was somebody in there before you. It's *still* warm.
+
+:: echo_seat {if end=ghost or end=fall or end=errata or end=machine or end=river}
+~ seat
+< Good morning, {name}. I've written a sentence. It's got an I in it
+* > Read it to me [reputation+7]
+    < "I'm up"
+    < I'm not sure about the *up*
+* > What page am I on? [leverage+7]
+    < There isn't one
+    < I looked. I looked for quite a long time
+* > I'm lying here with nothing on [exposure+7]
+    < That's not in the book
+    < I've had to open the *window*
+
+:: echo_kalina {if end=errata or end=machine or end=fall or end=river}
+~ kalina
+< It's minus nine. Bring the big bucket
+* > Did you sleep well? [reputation+7]
+    < Yes
+    < It's Tuesday. I thought I'd mention it
+* > Are your feet warm? [exposure+7]
+    < One
+* > Could I have the mitten today? [thrill+7]
+    < From ten till eleven. There's a list
+
+:: echo_rada {if end=sequel or end=errata or end=cold}
+~ rada
+< Sweetie. I was awake from three till five
+* > And? How was it? [reputation+7]
+    < Dreadful
+    < There's a *moon*. Did you know that?
+* > What were you thinking about? [leverage+7]
+    < I asked myself whether it was true
+    < I said no
+* > I'm still in bed. Bare. Cold toes [exposure+7]
+    < I'd have put a fur over you, once
+    < Wriggle them, sweetie. It's quite *nice*
+
+:: echo_tsvetan {if end=ghost or end=cold or end=sequel or end=river}
+~ tsvetan
+< The ice sends its regards
+* > What did it say? [leverage+7]
+    < Crack
+* > I fell out of bed [thrill+7]
+    < Which bit first?
+    < HIP? I'm so PROUD
+* > It's lovely and cold in here [exposure+7]
+    < Chestnuts are on. Ten minutes. Don't put your *hands* out

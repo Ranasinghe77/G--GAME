@@ -1,0 +1,173 @@
+== 4 | Gala | half past seven in the evening, nine hundred publishers in furs | rada smile, seat worried, tsvetan calm
+
+:: g0_wings
+!show rada smile
+!sound door
+It's half an hour to go. You're standing in the wings, bare, on two blade guards, there's a stove for the guests, and they're being led past you.
+It's the "Premium Tour". Radoslava Petkova's your publisher, she's thought that one up. There's a red rope, there are sixty people with sekt behind it, they've paid a hundred euros to see the author *freezing*. "She does it all herself!" says Radoslava. "Do look at that gooseflesh! That's *first edition*!" There's a gentleman from Milan with an eyeglass. He's bending forward. He's going along your bare shoulder like somebody who's checking the *printing*.
+You're standing on a small round platform. It turns. You hadn't been told that.
+!heart
+~ seat
+< I'm at the back, by the coats. I've paid the hundred as well. I'm ashamed of it
+~ seat
+< They may each touch the book. Nobody may touch you. They may each ask what it *cost* you. That's in the programme, {name}: "Ask her what it cost"
+~ seat
+< I'd like you to tell them. In euros. If you say, "Everything," I'll play the tape from the stove now, and there won't be any gala
+"And what did it *cost* you?" asks the gentleman with the eyeglass. He's got tears in his eyes already. They've all got tears ready. They're staring at you, everybody, from all sides, the platform's turning, there's no side on you that isn't having its *turn*.
+It's an odd sort of blackmail: he's threatening you with the truth so that you'll tell the truth.
+It's a price, you know that to the last cent. You're blushing, it's running down from your bare shoulders to your knees.
+? The rope's swaying. There are sixty people who are waiting for a *wound*.
+* "Four cups of tea. A pot of honey biscuits. A lap. Eleven euros, about." [reputation+19, exposure+18] -> g1_gala
+    There was one who'd written it down. "*Eleven euros*," the gentleman from Milan said. "It's a metaphor for poverty." He'd bowed. There was somebody back there by the coats who hadn't.
+* "WHO'LL bid MORE? What did it cost YOU? A HUNDRED! For a GOOSE PIMPLE!" Bare! Spin that platform! "FASTER!" [thrill+20, leverage+15] -> g1_gala
+    It'd got a lever. *Wheeeeeee!* There was sekt on the ceiling. You'd auctioned off a goose pimple to Portugal, for four thousand. It'd *gone down* again by the time he'd *paid*.
+* "You with the eyeglass. When were you last cold?" Bare, bend down over the rope. Ask each of them. [leverage+20, reputation+14] -> g1_gala
+    "In 1971," he'd said after a while, quite astonished. "There was a lady. We were waiting for a bus." They'd stood there. They'd each got one. There were sixty people who were thinking of a *bus*.
+* Refuse to turn. Stop. The platform doesn't. Walk against it. [leverage+13, thrill+16] -> g1_gala
+    You'd walked four kilometres. You hadn't got anywhere. "What stamina," said Milan. In the end you'd been sitting on the stove. It was *lit*.
+
+:: g1_gala
+!show rada smile, seat worried
+!sound crowd
+For the first time there's somebody sitting on every seat.
+It's nine hundred publishers from forty countries, they've got furs on and sekt in their hands, they've got headphones for the translation. The red star on the ceiling's lit. There's one single seat with a ticket that somebody's paid for himself. It's row one, seat one. He's got his grey hat on his knees.
+{if way=lesson}
+{waitedbench or fellopen ? You've got a bruise on your hip and a brass star printed on your soles. You haven't covered them with make-up. | You still smell of beans and railway.}
+{/if}
+{if way=diary}
+{borroweddress or laidopen ? Somebody's hung a flowered cotton dress over the barrier. It's drying. | There's an imprint of you in the ice, one can see it from the balcony. It's got its arms *out*.}
+{/if}
+{if way=bath}
+{washedscar or firstsentence ? Your left foot's bare. You haven't drawn anything on it. It feels as if it'd got a hole in it. | There's still a bit of "Cherry Kiss" on your left foot. It looks like *jam*.}
+{/if}
+You've danced it. The coat went on page 90, the dress on page 160. You've come to page 212. You're standing in the middle, bare, in that one white light, on two blades, over a spot as big as a plate. Nine hundred people are sniffing into their headphones. The music's stopped.
+"And NOW," cries Radoslava Petkova from the balcony, she's your publisher, she's got a megaphone and a contract, "live! From the author's own lips! PAGE ONE of VOLUME TWO!" There's a microphone coming down out of the dark on a long, long wire. It's stopped in front of your mouth. It's swaying.
+!heart
+~ seat
+< Page 211. It's the last one that I know. I've got the tape here, it's in the machine. It's January, it's your stove, it's your voice: "And then? Go on. Did you cry?"
+~ seat
+< I'd thought that I'd enjoy this. My hands are wet through. I've been preparing for it for two years, {name}, and now you're standing up there with nothing on, and I know every sentence that you're wearing
+~ seat
+< Take them off. That's the last thing that I'm demanding. Take off the book. Nine hundred of them have paid for it. If you read them a page one that isn't yours, I'll press the key
+There are nine hundred faces. You can hear the translators breathing. At the gate there's the ice machine, there's the driver on it, there's one red mitten on the lever.
+The engine's off. You've never noticed that before: that he's always there when page 212 comes. He's always leaning forward.
+You're bare. You'd have said that one couldn't be any barer than that. It turns out that you've been wearing somebody else's winter the whole time, like a fur, it goes down to the ground.
+It's your last chance to lie. He's got the proof under his thumb. Everybody's staring at your bare skin, and nobody's staring at the *truth*, it's standing there quite openly by the gate.
+? Your knees are trembling, there's a drop hanging from your chin. The microphone's listening.
+* Take it off. Bare, into the microphone. "None of it's mine. I've never been cold." [reputation+20, exposure+20, tookoffbook] -> g2_seat
+    It's going out in forty languages. You can hear it, a small chirping from nine hundred headphones, it's always a bit late: *none of it, rien, nichts, nada*.
+    You're saying it all. You've got it by page numbers, that's the only way that you know how. "Page 14, that's hers. Page 40, the mitten. Page 88, that bench. Page 33's lipstick. Page 212," you've got to swallow, "I don't know whose that is."
+    With each number there's something coming off you. It's odd, you can feel it on your skin, as if somebody were pulling a coat off you that's been frozen on. You're standing there scarlet, steaming, with your arms hanging down, and you've got nothing left on now but two blades and a name.
+    There's one who's taken his headphones off. He's holding them a little away from himself, as one holds something that's been used.
+* "PAGE ONE! '*It was a dark and stormy WINTER, and I was RICH!*'" Bare! BACKFLIP! "'*I had FORTY ROOMS and a COLD!*'" [thrill+20, leverage+17] -> g2_seat
+    "WHAT did she say?" "RICH?" "'*I'd RING for SOUP!*'" you're roaring, there's a leap, there's a spin, bare, scarlet, arms like a windmill! "'*CHAPTER TWO! The SOUP was LATE!*'" There are the translators, they're galloping along behind! "'*La SOUPE! Die SUPPE!*'"
+    There's a laugh! It's somebody from Finland! "'*I'd NOBODY to eat it WITH! So I INVITED somebody! She'd got such INTERESTING FEET!*'" It's getting quieter. You're still spinning, though, you can't stop, the words are coming out of you in circles! "'*And I ATE her UP! WINTER and ALL! With a SILVER SPOON!*'"
+    You've lost your balance. You've sat down, hard, bare behind on ice, legs apart, hair over your face. The microphone's swung back and has hit you on the forehead. Bonk, it said, in forty languages.
+    "'*It was DELICIOUS,*'" you said into it. You'd started to cry. There were nine hundred people who hadn't known if they were supposed to clap.
+* Point at row one. "He knows it by heart. He knows it from before it was printed. Stand up, please." [leverage+20, reputation+17] -> g2_seat
+    The light's wandering. It's hanging on the rim of a hat. He's put up his arm, as if somebody'd thrown something.
+    "You've been demanding for two days that I should take something off," you're saying. You're bare, they can see how your stomach's trembling at every word, all nine hundred of them. "I'll do it. I've started already. But I'm not standing up here by myself. You've got a hat on, and a coat, and no name."
+    He's looking at the tape recorder on his knees. He's looking at the balcony, at that fur with the contract. His lips are moving. He's looking for the page.
+    "It isn't in there," you say quietly. It booms. "Is it?"
+    He's got up. It takes a very long time. There's somebody behind him saying, "*Sit down, one can't see anything.*"
+* Refuse. You don't say anything. You lie down on that spot. Bare, on your back. [thrill+20, leverage+18] -> z_cold
+    It'd gone very quiet. Then something had lain down next to you. It was big, and it'd hardly dared to breathe.
+
+== 5 | The Man with the Commas | twenty past eight, nobody's drinking | seat soft, rada calm
+
+:: g2_seat
+!show seat soft, rada calm
+!sound steps
+He's climbed over the barrier. He hasn't got any skates on. He's coming across the ice in street shoes, in tiny little steps, with a tape recorder under his arm and his hat in his hand.
+"My name's Ivaylo Stanev," says Seat One. It's the first time you've heard him say anything that hasn't got a number on it.
+He's thirty-five, he writes other people's lives. He's done two ministers, a weightlifter and a bear tamer. He's never been in any of them. "I put in the commas," he says into the microphone. "And the words between them. There was a shoebox with eleven tapes in it. They said it was the author's voice. I'd put it on, and I'd heard within half an hour that there were two of them. The one was telling. And the other one was going, '*And then?*'"
+!clue page
+"Clause ELEVEN!" screams the balcony!
+!heart
+"I ought to have asked," says Ivaylo. He isn't looking at you, he's looking at the spot in the ice. "I thought: she'll have been paid for it. I thought: it isn't my business. I wrote, '*deciding*'. I was so proud of that word. I'd sit there at night with my new heater and would play the bit with the laugh. I believe I've, I'd got quite." He's turned his hat round. "I know what she had for breakfast on 9 January. I've never seen her face. And then it came out, and there was yours on it. I've been so furious with you. It took me two years to notice that I was sitting in row one."
+Nobody's clapping. There are nine hundred people, they've all of them got a man with commas at home.
+!heart off
+And there's Radoslava. She's come down. She's walking over the ice in snow boots with her fur open, quite calmly. That's not a megaphone any longer. That's just her voice, it's warm, it's like a hand on the back of one's neck.
+"Sweetie," she says. She's laid the fur round your shoulders. Oh, it's so warm. You hadn't noticed how cold you are. "Ladies and gentlemen. What an evening. What theatre. You've just heard page one." She's smiling up at the stands. "Volume Two: a rich woman who believes that she's made up her own misery. A ghost who comes out of the audience. And a friend, *Kalina Doneva*." She's leaving a pause. "Who doesn't exist. Who's never existed. She was just so lonely that she'd had to invent one."
+There's a sound going through nine hundred people. It's "*Ahhh.*" There's one who's begun to clap. It's spreading. They're on their feet. "GENIUS!" somebody's yelling. They're holding up their chequebooks.
+"You'd only have to nod," Radoslava's saying in your ear. She smells of cloves. "It'd all be art. You'd have lied to nobody. He'd be an actor. It'll be six million. Nobody's ever asked for her, sweetie. In two years. Not one single person."
+Up at the gate the engine's started. It's quite soft, it's stumbling a bit.
+The red mitten's lying on the lever and isn't moving it.
+You're standing there in somebody else's fur with nothing on underneath. It's warm. It's so warm. They're cheering, nine hundred of them, they love you.
+It's the loveliest lie that anybody's ever offered you. No blackmailer could touch you after that, there'd be no proof, no secret, there'd be only *applause*. They're all staring at the fur, at your bare knees under it. You're so ashamed that you're sweating.
+"Look, she's blushing," somebody's whispering in row one. "Is that in the script as well?"
+? Ivaylo's standing next to you with his mouth open. You're blushing, you're trembling. It'd just be a nod.
+* Let the fur drop. Bare. "She exists. She takes two sugars. She laughs through her nose. And I've asked for her." [reputation+20, exposure+20, droppedfur] -> g3_driver
+    It's slid down. The cold's hit you like a plank.
+    "KALINA?" You're calling it. You haven't got the microphone. It's a very big hall. You've got both your hands round your mouth, you're naked, you're turning round on your blades, into every direction, there are nine hundred faces, they're still clapping, it's getting thinner, there's one who's still going, there's one who's stopped.
+    "She's got brown eyes!" you're calling. Your voice has cracked. "She's got a scar on her left foot, it's real! She'd darned a mitten eleven times! She'd got cold feet, I held them! I never asked where she'd gone to! KALINA!"
+    *Lina, lina,* said the red star. The clapping had stopped. You'd stood there with your arms hanging, your breath was going in and out like a bellows. Nobody'd answered. There was only that engine.
+* "If she DOESN'T exist, then NEITHER DO YOU! Then NOBODY does!" Bare! Rip off headphones! CHEQUES! CONFETTI! [thrill+20, leverage+18] -> g3_driver
+    *RATSCH!* That was the contract! *RATSCH!* That was six million! You're over the boards! You're in row one, bare, skates on, scarlet, you're climbing over the backs, "DO YOU EXIST?" you're roaring at a gentleman from Milan! "I, I THINK so!" "PROVE it! What's your WIFE'S favourite SOUP?" "I DON'T KNOW!" "THEN you're INVENTED!"
+    It's a panic! They're ringing up their homes! "DARLING? What d'you LIKE?" There are cheques snowing down from the balcony, there are headphones flying, there's a Dane who's crying into his hat, "I've never ASKED her!" You're standing on the back of row nine, naked, arms out, wobbling, one blade in somebody's sekt cooler!
+    "HER name's KALINA DONEVA! TWO SUGARS!" There's an echo. You've stopped, you've got no breath left. "It's two," you said. "I know that one."
+    Radoslava was standing on the ice by herself, in her snow boots. She'd looked at the fur. She'd put it on. It didn't seem to be warming her.
+* Listen. Don't look at anybody. "Everybody's clapping. Who isn't?" Turn towards the gate. Bare, one finger to your lips. [leverage+20, reputation+18] -> g3_driver
+    You've let the fur slip off, so as to be able to hear better. It's got such a rustle.
+    Finger on lips. It takes a while. The first row's noticed it, then the fifth. It's dying away like rain. You're standing there, bare, in the white, your ribs are going up and down. Nobody knows what you're listening for.
+    There's a drip. There's a translator who's still whispering something. There's an engine. It's running unevenly, there's somebody who's got a foot on the pedal and it's trembling.
+    "It's a good driver," you say. Quite softly. "Always leaves out one spot." You're looking down at your skates. They're standing on it. "I thought it was a mistake. I complained about it. I had a note written."
+    You've lifted your eyes. It's thirty metres. There's a red mitten on a lever, and over that there's wool with two holes in it. "I've been dancing on you," you said. "Every night."
+* Refuse to take off the fur. Pull it tighter. It's so warm, it's only a nod, and then it's art. Nod. [leverage+6, thrill+9] -> z_sequel
+    They'd lifted you on to their shoulders. It was warm up there. There was an engine that had been switched off behind the gate. You hadn't heard that.
+
+== 6 | The Driver | nine o'clock, nobody's gone home | kalina calm, seat soft, tsvetan calm
+
+:: g3_driver
+!show kalina calm, seat soft
+!sound engine
+The machine's coming.
+It's coming quite slowly through the gate, in a straight line, out into the middle. It's drawing a black, shining stripe behind it. It's stopped a metre in front of you. It's warm, it's breathing on your bare stomach. The engine goes off.
+The driver's pulling off the balaclava.
+There's a lot of hair. It's flat, it's brown, it's sticking to her forehead. There's a face that's got narrower. She's twenty-seven. She's looking at you, and she isn't smiling, and she isn't not smiling, either. It's Kalina.
+"You drop your shoulder," says Kalina Doneva.
+!clue spot
+!heart
+Nobody's coughing. There are nine hundred people sitting there and don't know any longer what's in the programme.
+"I took the job for the winter," she's saying. She doesn't raise her voice. She never did. The microphone's got to come to her. "I'd wanted to throw something at you. I'd got a wrench with me the first night. And then you came on, and you took off my coat, and my dress. And I sat up there in three jumpers. And I thought: she's freezing." There's a snort. It's come through her nose. "It was the first time I'd been warm on the ice in my life. I couldn't throw it. I'd have hit the radiator."
+!clue laugh
+She's climbed down. She's got thick boots on. She's bent over, she's brushing some snow away from between your skates with the red mitten.
+"That's 212," says Kalina. "I took it out before I gave you the notebook to read. You never noticed that there was one missing. He noticed." She's nodding at Ivaylo Stanev without looking at him. He's holding on to his hat. "I put it down there on the first night, I drive round it. I thought: if one day she asks what's on it, I'll tell her. That's a hundred and forty performances."
+You're looking down. It's milky. There's something blue in there. You've been standing on it with your blades.
+"I haven't forgiven you," says Kalina quite pleasantly. "So that you don't get cold for it. That doesn't help me at all."
+!heart off
+It's got loud, somewhere. There's Tsvetan on the barrier, he's crying into his wool hat. Somewhere up there Radoslava Petkova's sitting on a step with her chin on her knees. "I never asked," she's telling an usherette. "I sleep so well." There are nine hundred publishers looking down on to a piece of ice as big as a plate. Nobody's leaving. They want to know what it says.
+You're kneeling. You don't know when that happened. You're bare on the ice, your knees are burning, she's standing over you in three jumpers. You've got that question in your mouth at last, it's two years old, it tastes of iron.
+Everybody's watching. You're kneeling there, bare from your neck to your blades, shoulders shaking, scarlet with shame, and it's the first time that they're looking at you and seeing the *truth*. Nobody's judging. That's what's so hard to bear.
+There's no blackmail any more, there's no secret. There's only a question, and it's making you blush worse than all the tapes.
+? You're so ashamed that it's melting under you.
+* "What's on it? Would you read it? And then: would you show us all how one FALLS? ALL nine hundred?" [thrill+20, exposure+20] -> z_fall
+    "It says 'Sunday. Nothing. Slept well,'" said Kalina. There was a pause. Then somebody'd started to laugh, and it was coming from everywhere. She'd held out the mitten to you. "One goes soft," she said.
+* "It's your book. Name, money, every comma. I'd like to PRINT that. What's wrong in it, page by page. Will you dictate?" [leverage+20, reputation+18] -> z_errata
+    "All of it?" asked Kalina. "Page one," you'd said, you'd had a pencil from Ivaylo. "It wasn't a Thursday," said Kalina Doneva.
+* "Can I help you? With the ice? I can carry a bucket. I don't want anything for it. You needn't talk." [reputation+18, thrill+14] -> g4_ice
+    "It starts at five," said Kalina. She'd thrown you a pair of overalls. She'd taken them back again. "No. Come as you are. Then I'll know that you're working."
+* Refuse to stay in this hall one minute longer. The gate's open. It's snowing. "Those letters. From the benches." [thrill+20, leverage+18] -> z_river
+    There were eleven sacks. They'd been standing in the boiler room, for heating. "They're for you," Kalina'd said. "No," you'd said. "They're for bench four."
+
+:: g4_ice
+!show kalina calm, seat soft
+!sound splash
+It's midnight. They've gone. There are sekt corks frozen in all over the place. She drives, you walk behind with the bucket and pour, wherever there's a hole. You've got nothing on but felt boots. It's steaming, it's hot water, it's got to be hot or it won't bind.
+You haven't talked. She's said "There," a few times, with the mitten.
+There's still somebody sitting in row one. He's got his hat on his knees. He's called Ivaylo, that's new, he looks as if it'd been put on him too tight. He hasn't got a page number left. He's got eleven tapes in a shoebox, and he's put them on the barrier.
+"What d'you want with those?" Kalina calls. The engine's off.
+"I'd wanted to give them back," says Ivaylo. "I don't know to whom. There are two people on them."
+{tookoffbook or droppedfur ? She's looked at you. It wasn't for long. It was like when somebody's testing with his foot whether it'll hold. | She's snorted. She's wiped her nose on the mitten.}
+"I don't need them," she says at last. "I was there." She's climbed up again. "One of you can come with me, there's the outdoor rink still to be done, it takes till morning. It's cold and it's boring. And one of you can take him home. He doesn't look as if he knew where that is."
+You're standing between the two of them, bare, with a steaming bucket. You're as red as a crab from the heat and from everything else.
+The tapes are lying there, the whole proof, with nobody to blackmail. You're ashamed of your bare, trembling knees, and nobody's *watching* them.
+? There's the machine. There's row one. The snow's falling through a hole in the roof, right down on to the red star.
+* Put down the bucket by row one. "I've never read anything of yours, Ivaylo." [exposure+20, reputation+17] -> z_ghost
+    "A shopping list," he said. He'd looked for it in every pocket. "It's quite short." You'd sat down on seat two. It'd never been sold.
+* Pick up the bucket. "The outdoor rink. Till morning. It's cold and boring. Good." [reputation+20, leverage+16] -> z_machine
+    "You're walking behind," said Kalina. "Yes," you'd said. "Not in the track." "No."
+* "HEY! They're still OUT there! At the TRAM STOP! Nine HUNDRED! Without a TRAM! FETCH them back IN!" Bare! HORN! [thrill+20, exposure+18] -> z_fall
+    *HOOOONK!* She'd driven the machine right out into the street. She'd been wanting to do that for two winters.
+* Refuse to choose. Take the box of tapes under your arm. "There are more people on here than two." [thrill+18, leverage+17] -> z_river
+    "What, now?" said Ivaylo Stanev. "It's frozen all the way to the Danube," said Kalina. She'd looked at your felt boots. "Take the hockey skates."
