@@ -1,0 +1,63 @@
+:: hook
+*FOUND: ONE LADY. STILL ASLEEP. SECOND NOTICE.*
+Something's tickling the sole of your foot. It's sticking out of the bed, and the bed's standing on the pavement.
+There's an index card tied to your big toe. *PLEASE DO NOT WAKE,* it says. *WE'RE HAVING A VOTE.* There are eleven people round you with their shopping. Somebody's just put up his hand.
+? The blanket's hanging on the lamp post. It's been *ironed*.
+* "What are we voting on?" Bare, sit up, put your hand up, too. [exposure+7]
+    "That," they say. It's unanimous.
+* Tip the bed! It's on a hill! [thrill+7]
+    "She's taken the corner!" cries somebody, with real respect.
+* Turn the card over first. [leverage+7]
+    *YOU ALWAYS DO THAT,* it says on the back. *THERE'S A BUN UNDER THE PILLOW.*
+
+:: echo_edie {if end=notice or end=row or end=gate}
+~ edie
+< HAVE YOU EATEN
+* > Yes, Edie [reputation+7]
+    < WHAT
+    < THAT ISN'T FOOD. COME DOWN
+* > I'm at the window with a piece of toast. And that's all [exposure+7]
+    < I CAN SEE THAT. SO CAN THE TRAM
+    < THERE'S JAM ON YOUR *ELBOW*
+* > Where's my other slipper? [leverage+7]
+    < I'M AN OLD WOMAN
+    < ASK THE LADIES' CIRCLE
+
+:: echo_callum {if end=gate or end=fog or end=tidy or end=shop}
+~ callum
+< I'm sorry. Good morning. Is it a bad time
+* > It's four in the afternoon [reputation+7]
+    < I know
+    < I've been practising
+* > I'm in the grass behind the gate, with nothing on [exposure+7]
+    < I've knocked
+    < I'm still *knocking*
+* > What have you got of mine? [thrill+7]
+    < A button
+    < I'd like to keep it, if that's all right. I've ironed it twice
+
+:: echo_bea {if end=row or end=fog or end=tidy}
+~ bea
+< It's 9.00 metres. I've checked. I just like *saying* it
+* > Say it louder [reputation+7]
+    < NINE METRES
+    < Somebody's clapped
+* > Which bit of me are you measuring from today? [exposure+7]
+    < The freckle
+    < It's the most reliable point in *Nova Scotia*
+* > What's on the other side of the line? [leverage+7]
+    < Another line
+    < It's lines all the way *down*, {name}
+
+:: echo_dot {if end=shop or end=notice or end=row}
+~ dot
+< LOT 412. ONE GREEN SILK GOWN. SALT WATER DAMAGE. DO I HEAR FIVE
+* > Is there anybody bidding? [leverage+7]
+    < A gull
+    < He's serious
+* > I'll model it. Without it [exposure+7]
+    < THAT'S FIFTEEN
+    < That's *TWENTY*. LORD. HANG ON
+* > SOLD! To the ferry! [thrill+7]
+    < She's had it up all morning
+    < We've done four KNOTS

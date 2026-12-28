@@ -2,8 +2,8 @@
 
 Written by `tools/finish.sh` after every story. A new session can resume from here.
 
-- Finished stories: **205** (goal 1,000)
-- Words in finished stories: **4,201,888** (counted by `tools/validate.ts`, player-visible text only)
+- Finished stories: **206** (goal 1,000)
+- Words in finished stories: **4,226,114** (counted by `tools/validate.ts`, player-visible text only)
 - Shortest story: 12,098 words. Longest: 30,031 words.
 
 ## Where things stand (kept by hand in docs/NOTES.md)
@@ -37,7 +37,7 @@ Written by `tools/finish.sh` after every story. A new session can resume from he
 | 3 | Rooftop nights | exhibitionism | 6 | 117,355 | 01 02 03 04 05 06 |
 | 4 | Daring dresses | exhibitionism | 6 | 115,149 | 01 02 03 04 05 06 |
 | 5 | Glass elevators | exhibitionism | 6 | 115,211 | 01 02 03 04 05 06 |
-| 6 | The watcher across the street | exhibitionism | 5 | 92,876 | 01 02 03 04 05 |
+| 6 | The watcher across the street | exhibitionism | 6 | 117,102 | 01 02 03 04 05 06 |
 | 7 | Midnight swims | exhibitionism | 5 | 103,283 | 01 02 03 04 05 |
 | 8 | Modelling for an artist | exhibitionism | 5 | 96,246 | 01 02 03 04 05 |
 | 9 | Private photo shoots | exhibitionism | 5 | 104,729 | 01 02 03 04 05 |
