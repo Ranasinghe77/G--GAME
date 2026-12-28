@@ -1,0 +1,38 @@
+== 3 | The Lawn and the Meadow | star-party-lawn
+
+:: the_lawn
+{if saw_saturn}
+Saturn is still in your eye, small and gold with its rings, as you come back down the ladder to the lawn.
+{elif real_orion}
+The nebula in Orion's sword is still in your eye as you come down the spiral stair from the dome, pale green, like your hip.
+{/if}
+At midnight, everybody gathers in the middle of the lawn for the talk. Two hundred people. In the dark. On folding chairs and blankets. In a great half circle. Round a little wooden platform with a rail. And on the platform, Dr. Hallam Price, with his green laser pointer, the kind whose beam you can see going right up into the sky.
+And he gives the talk every year. To an audience he can't see.
+And this year he can see one of them. Because she's glowing. In the second row.
+And he stops. In the middle of his first sentence. And looks at you. And looks at his laser. And looks at you again.
+hallam: I have had an idea, he says. And I have never had an idea during this talk in twenty years.
+hallam: Would you come up here?
+? At midnight two hundred people gather in the dark on chairs and blankets in a great half circle round the little railed platform in the middle of the lawn for the yearly talk, and the astronomer with his green laser pointer, who has given it for twenty years to an audience he can't see, stops in his first sentence when he sees you glowing in the second row, says he's just had his first ever idea during the talk, and asks you to come up.
+* Go up onto the platform and stand beside him. [went_up] -> constellation_end
+* Stay in your seat and tell him the sky is the star of the show. [stayed_seat] -> the_hill
+* Go up, stand on the platform for one turn so everyone sees, then go back and say the sky is the star. [one_turn] -> the_hill
+
+:: the_meadow
+{if corinne_walk}
+Corinne walks the dark shore path with you to the meadow without her torch, and leaves you at the gate with a wave you can see because you're glowing.
+{elif round_balcony}
+You come down the zigzag stair on the far side of the tower with the whole park still cheering faintly behind you, as if a lighthouse were coming down.
+{/if}
+The meadow is a wide field of wildflowers, waist high, dark, smelling of hay and night, and in it, the fireflies. Hundreds. Blinking. Green. Like your stars. All through the meadow.
+And there's a path mown through the middle of it. And people walking it. With red torches. On their way to the hill, for the meteor shower.
+And you walk into the meadow. Glowing. Among the fireflies.
+And the fireflies come. They come to you. Because you glow like they do. And they land on you. On Orion. On the Plough. Blinking. Dozens of them. Until you're not sure which stars are paint and which are fireflies.
+And the people on the path stop. And stare. And somebody says: She's got them all.
+? You've walked glowing into a wide dark meadow of waist-high wildflowers smelling of hay and night, full of hundreds of blinking green fireflies, with a mown path through the middle where people with red torches are heading to the hill for the meteor shower, and the fireflies come to you because you glow like them and land blinking on Orion and the Plough until nobody can tell paint from fireflies, while the walkers stop and stare.
+* Stand still in the middle of the path and let the fireflies cover you. [firefly_still]
+    You stand still. In the middle of the path. And let the fireflies cover you. Glowing. Blinking. And the people on the path stand round you. In a circle. With their red torches off. And watch. And nobody says anything. For a long time.
+* Walk slowly on through the flowers with the fireflies following you. [firefly_walk]
+    You walk slowly on. Through the flowers. Glowing. With the fireflies following you. A trail of them. Blinking. Behind you. Like a comet's tail. And the people on the path follow too. A procession. To the hill.
+* Turn round slowly with your arms out so the fireflies swirl round you. [firefly_swirl]
+    You turn round slowly. With your arms out. Glowing. And the fireflies swirl round you. Rising. Falling. Blinking. And for a moment you're the middle of a little galaxy. Turning. And the people on the path gasp.
+-> the_hill
