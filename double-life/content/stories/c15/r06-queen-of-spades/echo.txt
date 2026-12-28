@@ -1,0 +1,60 @@
+:: hook
+*Good morning. Five cards. Heat: thirty-four degrees. Stake: your blanket.*
+You open one eye. There's a card on your bare stomach. It's a two. You're lying on the balcony, you went out there to sleep because of the heat. There's a bus standing in front of it. It's got a red light and sixty people in it.
+There's another card on your knee. The parrot's dealing.
+"*Raise!*" he screeches. "*Raise!*"
+? The bus has rolled down its windows. You've got a two and a feather.
+* Get up. "I'll see you." All sixty of you. [exposure+7]
+    The bus folds. Then it changes its mind.
+* Eat the TWO. [thrill+7]
+    "*Cheat!*" shrieks the parrot. He's thrilled. He throws you a *king*.
+* "What have you got, then?" Look under the parrot. [leverage+7]
+    There are four aces. And a biscuit. "*Always give the tea lady the sevens*," he mutters.
+
+:: echo_ovidio {if end=table or end=harp or end=galeano or end=house}
+~ ovidio
+< THIS IS THE CAPTAIN. ARE YOU DECENT. OVER
+* > No [exposure+7]
+    < GOOD. THAT IS ON THE SAFE SIDE. OVER
+    < ZUNILDA SAYS THERE IS A KEY FOR SMALL LETTERS. I DO NOT TRUST IT
+* > Where are you? [leverage+7]
+    < ON DECK
+    < THERE IS A TREE IN THE FUNNEL. IT HAS GOT A LEMON ON IT
+* > It's Sunday. I'll do the other side of the bell [reputation+7]
+    < SHE HAS BEEN WAITING. SO HAVE I. OVER
+    < BRING A CAKE
+
+:: echo_ramiro {if end=ramiro or end=court or end=galeano}
+~ ramiro
+< There she is
+* > You can't see me [leverage+7]
+    < I'm on the roof opposite. I'm mending a drum
+    < You look dreadful
+* > I've got nothing on and I slept on a zip [exposure+7]
+    < Turn round
+    < It says ykk. I'll have that tattooed
+* > I'm going round the corner for rolls [reputation+7]
+    < How long
+    < Eleven. All right. I'm counting
+
+:: echo_zunilda {if end=house or end=table or end=ramiro or end=harp}
+~ zunilda
+< I've made you something. It's got a front and a back
+* > What is it? [leverage+7]
+    < I don't know yet. It started out as a collar
+* > I don't wear anything, Zunilda. You know that [exposure+7]
+    < It's got HOLES in it. You'll hardly notice
+* > How long did it take? [reputation+7]
+    < Finally somebody ASKS
+    < Sit down. In May I had a blue thread
+
+:: echo_reina {if end=court}
+~ reina
+< psst
+* > Agostina? [leverage+7]
+    < she's asleep. I'm on top today
+* > I'm sitting on the floor with nothing on [thrill+7]
+    < we know. we're lying under your left foot
+* > Who's winning? [reputation+7]
+    < nobody. we keep looking at each other's cards
+    < it's MUCH nicer
