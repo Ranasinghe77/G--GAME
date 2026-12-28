@@ -1,0 +1,59 @@
+:: hook
+*Ping!*
+It's your pillow. It's orange, it's got a small clock on it. LEVEL ONE, it says. *Open one eye.*
+You're lying there bare, crossways, one foot out of bed. You've opened one. *Ta-daa!* says the pillow. LEVEL TWO: *Now the other one.* There's a drone hanging over the bed. It's wearing a paper hat.
+? The blanket's crept down to your knees, it's got stars on it. *LEVEL THREE*, it's saying. It's holding its *breath*.
+* Get up. Wave to the drone. Bare, with both arms. [exposure+7]
+    It's waving back. It's dropped a scoop of vanilla on your stomach. *Style bonus!*
+* "Who's asking?" [leverage+7]
+    It's quiet for a bit. "Me," says the pillow. "I'm all by myself in here with your *head*."
+* Refuse. Turn it over. Cool side. [thrill+7]
+    That's where the grey button is. You're lying on it. Everything's off. Oh, that's nice.
+
+:: echo_dare {if end=dark or end=shed or end=range or end=seven or end=coat}
+~ dare
+< Morning love. It's Barney. I still can't get out of this thing. YAY
+* > What's today's dare? [thrill+7]
+    < There isn't one
+    < There's *porridge*
+* > I'm still in bed. Bare. No clock [exposure+7]
+    < Dog's looking out of the window
+    < So am I. It's going to be a hot one
+* > Did you sleep, Barney? [reputation+7]
+    < Seven hours. I've had it *framed*
+
+:: echo_noor {if end=dark or end=dial or end=range or end=coat}
+~ noor
+< I've done a graph of you
+* > And? Which way does it go? [leverage+7]
+    < Sideways
+    < It's the nicest one I've got
+* > I've burnt my toast, and nobody saw it [reputation+7]
+    < I did
+    < I'm in the *kitchen*
+* > I'm lying across the bed with nothing on [exposure+7]
+    < As a safety officer I've got to ask: is there room?
+
+:: echo_wes {if end=wharf or end=dial or end=dark or end=seven}
+~ wes
+< This is Trev's phone. Wes says hello
+* > What else does he say? [leverage+7]
+    < He's thinking
+    < He's still thinking
+    < He's gone to get his *cap*
+* > Tell him I've hung out the flag [exposure+7]
+    < He's dropped the rope
+* > Tell him he could've just come up [reputation+7]
+    < He's on the stairs. He's been there since six
+
+:: echo_prue {if end=shed or end=wharf or end=seven or end=coat}
+~ prue
+< I've been off it for nine days. I rang my brother. Twice!!
+* > What did he have for tea? [reputation+7]
+    < Fish. FISH! He TOLD me!
+* > Is your thumb still going round? [leverage+7]
+    < Only on Mondays
+    < I've taken up *knitting*. It counts
+* > I'm in bed, bare, doing absolutely nothing [exposure+7]
+    < How many users has that got?
+    < Sorry. Sorry. How LOVELY
