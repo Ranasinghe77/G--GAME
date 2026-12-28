@@ -1,0 +1,59 @@
+:: hook
+~ postmaster
+< This is an automated message. Do not reply. At 07:58 you sent a picture to 1 train driver. It has 11,042 recipients
+~ postmaster
+< I've got my finger on the button that can call it back, {name}. I've got a few conditions. Do you still have the hat?
+* > PLEASE call it back!! I'll do anything! [exposure+7]
+    < "Anything" is a very long word
+    < Please begin with the jacket
+* > Why does it say there are TWO attachments? [leverage+7]
+    < You're the first person today who
+    < Do not reply
+* > THEY'VE SEEN IT? THEN I'M COMING IN! [thrill+7]
+    < Without a
+    < Oh. You've still got the hat on. That's all right then
+
+:: echo_open {if end=open or end=town}
+~ dot
+< Monday reading. We've got to page 6, and there's a word that nobody knows, not even legal
+* > I'm coming! Which one is it? [reputation+7]
+    < "Notwithstanding". Big Col thinks it's somebody who's sitting down
+* > Did anyone sign anything without me? [leverage+7]
+    < Mrs Abbott's budgie walked across it. We've counted that as an abstention
+* > THE PICTURE'S IN THE CALENDAR!! [thrill+7]
+    < February. You've got the hat on. They've ordered 11,000. Nobody's asked for a grey one
+
+:: echo_chair {if end=chair or end=spam}
+~ dot
+< I rang to ask how you are. I'm asking. I've got a cup of tea and all the time in the world
+* > Honestly? I'm blushing again. It's eight o'clock. [exposure+7]
+    < It always comes at eight, does it. Sit down. Put your feet up. There
+* > Has anyone ever asked YOU back? [leverage+7]
+    < One person. On a staircase. She had nothing on but a hat. The hip's fine, thank you
+* > REPLY ALL! [thrill+7]
+    < You'd better check that twice, love
+    < All right, once
+
+:: echo_reuben {if end=reuben}
+~ reuben
+< got something from you. it opened this time. R.
+* > And?? Say something! TWO lines! [exposure+7]
+    < i nearly missed a signal
+    < it was a green one. i think
+* > Where are you just now? [reputation+7]
+    < km 411. there's a cow. it's fine. we're both looking at the moon
+* > WHAT'S UNDER YOUR PILLOW? [thrill+7]
+    < an apple
+    < and the hat. come thursday
+
+:: echo_draft {if end=draft}
+~ postmaster
+< This isn't Dot. She's asleep. I only wanted to say that you've got 0 drafts. That's the first time since 1982
+* > Is it lonely now? [reputation+7]
+    < It's roomy. I've put up a picture. It's got a bath on it
+* > Do you ever write anything yourself? [leverage+7]
+    < Dear {name}
+    < I always get that far
+* > SEND IT! WHATEVER IT IS! [thrill+7]
+    < Thank you
+    < That was it, really
