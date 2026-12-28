@@ -1,0 +1,64 @@
+:: hook
+*To do: 9 a.m., return everything.*
+You're standing in the lobby. It's the morning after. You've got a sack on your shoulder with a headscarf, forty ties, a consul's sash and one white glove in it, and otherwise there's nothing on you at all.
+The string quartet's having breakfast. They stop, one after another, the cello last.
+"Is that yours?" asks the porter. He's pointing at a sock.
+? There are two hundred people with suitcases queueing up to check out. They're all looking for something. They're all looking at *you*.
+* Put the sack down. Bare, hold everything up, one after another. "Whose is that? And *thank you*." [exposure+7]
+    It takes an hour. Nobody's in a hurry to get to the airport.
+* "*AUCTION! ONE GLOVE! WHO'S GOT THE OTHER HAND?*" [thrill+7]
+    The harbour master bids against himself. He *wins*.
+* "Who's got my nightdress?" Look along the queue. [leverage+7]
+    A gentleman with a carnation's gone scarlet. "It was on my chair," he says. "I'd filled it already."
+
+:: echo_xenia {if end=party or end=stopper or end=oneday or end=dress}
+~ xenia
+< Good morning. I've nothing to tell you. I'm just practising
+* > I've got nothing on and nothing on the list [exposure+7]
+    < Nothing at all?
+    < Oh that's lovely. May I write that down
+* > Did you eat the cake? [leverage+7]
+    < A corner
+    < All right. A storey
+* > Have you sat down today, Xenia? [reputation+7]
+    < I'm sitting
+    < There's a chair under me. It's quite SOFT
+
+:: echo_vakis {if end=vakis or end=oneday or end=merged}
+~ vakis
+< I've apologised to the door
+* > What had it done? [leverage+7]
+    < It was open
+    < I'd expected it to be shut
+* > I'm on the balcony. Without [exposure+7]
+    < I know
+    < I was just looking up. That's how it happened, with the door
+* > Number 2,014 [reputation+7]
+    < What does it say
+    < No. Tell me tonight. I'll have something to look forward to
+
+:: echo_loulla {if end=party or end=dress or end=merged}
+~ loulla
+< THIS IS LOULLA. IS IT ON
+* > It's on, Kyria Loulla [reputation+7]
+    < THE TREE'S GOT A LEAF
+    < IT'S A SMALL ONE. DON'T COME RUNNING. WELL. COME
+* > I've got nothing to wear for that [exposure+7]
+    < WHEN HAVE YOU EVER
+    < BRING A SPADE
+* > Have you made up a verse? [thrill+7]
+    < ONE. IT'S ABOUT YOUR KNEES
+    < I CAN'T WRITE THAT DOWN
+
+:: echo_marilena {if end=stopper or end=vakis or end=merged}
+~ marilena
+< Darling. I've bought a watch
+* > What does it say? [leverage+7]
+    < No idea. It's only got one hand
+    < Isn't it HEAVENLY
+* > I'm still in the bath, and I'm staying there [exposure+7]
+    < It's ten past
+    < No. Forget that. It's bath time
+* > Do you miss it? My chair? [reputation+7]
+    < It was very hard
+    < You might have SAID
