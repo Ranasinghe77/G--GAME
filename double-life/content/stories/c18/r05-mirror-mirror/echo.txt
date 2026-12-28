@@ -1,0 +1,62 @@
+:: hook
+You're lying in bed, and it's a stage.
+The curtain's going up. That's the blanket. It's doing it very slowly, it's got tassels, there's a draught at your bare ankles, at your bare knees. There's somebody prompting out of the bedside drawer. "*She stretches*," it's whispering. "*She hasn't got a thing on. Pause.*"
+There are eleven rows of slippers. They've all got their toes pointing at *you*.
+? "*Well?*" hisses the drawer. "*It's your line!*" You're blushing from the gallery down to the stalls.
+* Stretch. All of it. "I've got no lines. I've got a back." [exposure+7]
+    There'd been a sigh from the slippers. "It's a *modern* piece," said the left one. The right one'd had its mouth open.
+* "ENCORE!" Jump UP! Bow! Fall OFF! [thrill+7]
+    You'd gone into the orchestra pit. It was the laundry basket. There'd been a bra playing the cello.
+* Refuse. Blanket down. "Interval." [leverage+7]
+    They'd queued for ices. You can hear them now, under the bed. They're saying it's *deep*.
+
+:: echo_fernanda {if end=double or end=eleven or end=barge or end=glass}
+~ fernanda
+< You were late on "alas"
+* > It's seven in the morning. I'm in bed with nothing on [reputation+7]
+    < That's no excuse
+    < I was late on "good morning". It's *catching*
+* > How's the knee? [leverage+7]
+    < It's saying something
+    < It's got better timing than you
+* > Alas [thrill+7]
+    < THERE. You see?
+    < Now again, without the yawn
+
+:: echo_nil {if end=light or end=barge or end=stars}
+~ nil
+< It's getting light on the left
+* > I haven't got anything on, on the left [exposure+7]
+    < I know
+    < I've gone *round* it
+* > What colour's that? [thrill+7]
+    < Tuesday. With a bit of milk
+    < I've only got a small piece
+* > Come down off that ladder [reputation+7]
+    < I'm on the third rung
+    < I'm practising
+
+:: echo_paquita {if end=claque or end=double or end=eleven or end=light}
+~ paquita
+< HAVE YOU EATEN
+* > Not yet. I'm still lying here, bare as a bone [exposure+7]
+    < THEN I'LL BRING THE BARROW ROUND
+    < IT'S GOT SOUP IN IT. DON'T ASK
+* > What've you got in the jar? [leverage+7]
+    < PINS. TWO EARRINGS. ONE EYEBROW
+* > Thank you for the blanket. Behind the potatoes [reputation+7]
+    < WHAT BLANKET
+    < IT WAS A *SACK*
+
+:: echo_seat {if end=stars or end=claque or end=glass}
+~ seat
+< ☆☆☆☆☆ That's me. I've had a look in the shaving mirror
+* > Was it that bad? [reputation+7]
+    < I bumped into the washbasin
+    < I said "Sorry" to it
+* > I'm in bed. Without anything. What do you give me? [exposure+7]
+    < One isn't supposed to do that any more
+    < ... *It's rather a nice morning, isn't it*
+* > Are you being paid for this? [leverage+7]
+    < No!
+    < It's *extraordinary*. One does it all the same
