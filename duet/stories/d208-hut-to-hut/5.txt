@@ -1,0 +1,30 @@
+== 5 | The Second Pass | hut-to-hut-pass
+
+:: the_second_pass
+{if stood_ice}
+You stand waist-deep among the floating ice in violet while every camera on the shore fires, and the walking club in red jackets starts to sing, and you climb out unable to feel your legs and walk on.
+{elif touched_ice}
+You swim out through water like knives to the nearest iceberg and put your hand on it, and the whole shore shouts, and you swim back faster than you have ever swum.
+{elif doorway_drink}
+You drink the hot chocolate standing in the cable car doorway while forty new arrivals edge round you, and then you hand back the mug and walk out onto the path again.
+{/if}
+The second pass is a notch in the ridge, and the wind comes through it hard, and on the far side, below you, at last, the top hut. Stone. With red shutters. And a terrace. Full of hikers. Flags. A bell on a post.
+And from the pass, two ways.
+The path, down to the hut and onto its terrace.
+The ridge, going off along the top, high, empty, gold in the afternoon.
+And the hut terrace is so close now you can hear the voices on it, and a bell.
+? You've reached the second pass, a windy notch in the ridge, and below you at last stands the stone top hut with red shutters, a terrace full of hikers, flags and a bell on a post, close enough to hear the voices, while from here the path goes down to the terrace and the high empty gold ridge goes off along the top.
+* Go down the last of the path to the hut. [to_hut] -> the_hut_door
+* Walk off along the high ridge instead. [to_ridge] -> ridge_end
+* Stand in the notch of the pass in the wind for a minute, then go down to the hut. [stood_pass] -> the_hut_door
+
+:: the_hut_door
+The last of the path comes down off the pass to the top hut, and the terrace sees you coming before you're halfway. A woman in violet, in boots, with a pack, coming down off the snow.
+And it stands up. All of it. Fifty hikers. With their beers and their soup and their boots off.
+And the warden, Marit, at the door, with her hand on the bell rope.
+And at a table at the end of the terrace, alone, an old man with a white beard and a coil of rope on the bench beside him, who doesn't stand, but watches you come the whole way down. Henrik.
+marit: Twenty-six summers. I ring it for everyone who walks in. Nobody's ever walked in like that.
+? You're coming down the last of the path from the pass to the top hut where the whole terrace of fifty hikers with beers, soup and bare feet stands up to see you, the warden waits at the door with her hand on the bell rope saying in twenty-six summers nobody has walked in like that, and alone at the end of the terrace an old white-bearded man with a coil of rope on the bench beside him watches you all the way down without standing.
+* Walk up onto the terrace as Marit rings the bell. [rang_bell] -> terrace_end
+* Go straight to the old man with the rope and sit down at his table. [sat_henrik] -> rope_end
+* Ring the bell yourself and walk up onto the terrace. [rang_self] -> terrace_end
