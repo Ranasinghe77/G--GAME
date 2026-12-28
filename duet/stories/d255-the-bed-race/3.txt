@@ -1,0 +1,51 @@
+== 3 | The Last Stretch | bed-race-last
+
+:: the_cobbled_lane
+{if bed_chooses}
+You pull both sides of the rope and the bed decides for itself, swinging hard left into the cobbled lane, and the pushers shout, and the crowd at the bottom of the hill screams.
+{/if}
+The cobbled lane is steep. Narrow. Straight. With old houses on both sides. Close. And people in every doorway. Every window. Leaning out. Right over you.
+And the bed goes down it. Like a sledge. On the cobbles. Rattling. Shaking. Every bone in your body. In sunflower. On the mattress. Holding the rope. And the pushers running behind. Not pushing now. Chasing. Holding on to the bedstead to slow it. And failing.
+And the people in the windows scream. As you go under them. A woman in sunflower on a bed, going down a cobbled lane like a rocket.
+And the coins in the bed jump. And fly. Out. Onto the cobbles. Behind you. Like sparks.
+And at the bottom of the lane, the green. And the finish. A tape. Across the grass. And the whole town round it. And ahead of you, one bed. The balloon bed. Just ahead. Its balloons popping one by one on the cobbles. Bang. Bang.
+And beside the finish, on a little stage, Ivor. Who has come the short way. Holding up a golden pillow.
+? The steep narrow straight cobbled lane runs between close old houses with people in every doorway and window leaning right over you, and the bed goes down it like a sledge, rattling and shaking every bone as you lie in sunflower holding the rope while the pushers chase behind trying and failing to slow it by the bedstead, screaming faces in the windows as you go under like a rocket and coins jumping out of the bed onto the cobbles behind you like sparks, until at the bottom lies the green with the finish tape across the grass and the whole town round it, the balloon bed just ahead with its balloons popping bang by bang on the cobbles, and on a little stage by the finish the organiser, who came the short way, holds up a golden pillow.
+* Sit up, lean forward, and drive the bed past the balloon bed to the tape. [drove_past] -> win_end
+* Steer for the little stage and the golden pillow. [to_stage] -> pillow_end
+* Let the pushers catch up and cross the line all together. [together_line] -> win_end
+
+:: the_old_bridge
+{if to_bridge_hill}
+You steer right along the top road, in sunflower, and the bed swings round onto the old stone bridge at full speed with the pushers hanging off the back.
+{elif to_bridge_river}
+You steer up off the river road, in sunflower, and the six pushers heave the bed up the ramp onto the old stone bridge with the crowd pushing too.
+{/if}
+The old bridge is stone. Humped. Narrow. With low walls on both sides. And the whole bridge packed. People sitting on the walls. Standing in the middle. Parting as the beds come through. And below, the river. Brown. Wide. Slow.
+And the bed goes over the hump. In sunflower. Up. And over. And for a moment, at the top, all four wheels leave the ground. And you're flying. On a bed. Over a bridge. In front of the whole town.
+And then you land.
+And there's a crack. Loud. And the back left wheel comes off. And rolls. Away. Across the bridge. Through the crowd. And off the end.
+And the bed lurches. And tips. And stops. In the middle of the bridge. On three wheels. Leaning. With you still on it. In sunflower. Holding the rope.
+And the crowd on the bridge gasps. And then cheers. Because you haven't fallen off.
+And down the far side of the bridge, the green. And the finish. And Ivor on his little stage. Waving the golden pillow. At you.
+And behind you, the other beds. Coming. Rattling. Over the hump.
+? The humped narrow old stone bridge has low walls packed with people sitting and standing who part as the beds come through over the wide slow brown river, and the bed goes over the hump in sunflower so that for a moment at the top all four wheels leave the ground and you fly on a bed over a bridge before the whole town, until you land with a loud crack as the back left wheel comes off and rolls away through the crowd and off the end, the bed lurching, tipping and stopping on three wheels mid-bridge with you still on it holding the rope to a gasp and then a cheer, while down the far side the organiser on his little stage by the finish waves the golden pillow at you and the other beds come rattling over the hump behind.
+* Lie back on the broken bed and wave as the others go past. [waved_others] -> broken_end
+* Climb off and carry the golden pillow's challenge to Ivor on foot. [walked_ivor] -> pillow_end
+* Stay on the broken bed and let the crowd cheer you as you wave. [crowd_wave] -> broken_end
+
+:: the_ford
+{if waved_past}
+You wave the hospital bed past, and its rider in the fake cast waves back, astonished, and then the rugby club's bed swings down off the river road to the ford.
+{/if}
+The ford is wide. Shallow. Brown. Where the river runs over the road. A foot deep. Maybe more. With a depth post at the side. And the crowd on both banks. Packed. Waiting. Because the ford is where the beds get wet.
+And the rugby club's bed goes into it. Fast. With a huge splash. Brown water flying. Over the pushers. Over the crowd. Over you. In sunflower. On the mattress. Soaked.
+And the pushers wade. Shoving. Through the water. Up to their knees. And the bed rolls. Slowly. Through the ford. With the water lapping at the mattress.
+And then the middle. Where it's deepest. And the bed stops. And the pushers shove. And it doesn't move. And then it does. But not forward. Sideways. Downstream. Slowly. Lifting.
+And you realise the mattress is floating. And the bed is floating. Just. With you on it. In sunflower. In the middle of the river.
+And the pushers grab the bedstead. And shout. And on the far bank, the green. And the finish. Twenty yards.
+And downstream, the river. Wide. Slow. Gold in the sun. Going away from the town. Between the fields.
+? The ford is a wide shallow brown crossing a foot or more deep where the river runs over the road beside a depth post, with crowds packed on both banks waiting for the beds to get wet, and the rugby club's bed hits it fast in a huge brown splash over pushers, crowd and you soaked in sunflower on the mattress, rolling slowly as the pushers wade knee-deep shoving with water lapping the mattress, until in the deepest middle it stops, won't move, then moves sideways downstream, slowly lifting, and you realise the mattress and the bed are just floating with you on them in the middle of the river, the pushers grabbing the bedstead and shouting with the finish twenty yards away on the far bank and the river running wide, slow and gold away from the town between the fields.
+* Paddle with your hands and help the pushers drag the bed out to the finish. [paddled_finish] -> broken_end
+* Let go of the rope and let the bed float away downstream. [floated_away] -> river_end
+* Tell the pushers to let go, and lie back on the floating bed. [told_go] -> river_end
