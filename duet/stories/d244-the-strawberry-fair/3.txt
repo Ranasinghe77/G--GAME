@@ -1,0 +1,58 @@
+== 3 | The Fair | strawberry-fair
+
+:: the_fair_green
+The fair is on the farm green. Bunting. Tents. Stalls. Strawberry everything. Strawberry ice cream. Strawberry lemonade. Strawberries dipped in chocolate. A coconut shy. A tug of war rope. A little stage with hay bales in front. And people. Hundreds. In sun hats. With punnets. Wandering.
+And you walk onto the green. In red. And the green turns round.
+A man with a tray of strawberries dipped in chocolate stops. And holds one out. A woman at the coconut shy throws and misses. A tug of war team, mid-pull, loses its grip. And falls over. In a heap. And sits there. Looking at you. And then laughs.
+And there are two big tents. The jam tent. White. Long. With tables of jam in jars, judged at noon. And the cream tea marquee. Striped. With tables and cakes and pots of tea and strawberries with cream, and a queue round the outside.
+And Posy, appearing from the farm shop with a tray, says: Jam or cream?
+? The fair on the farm green is bunting, tents and stalls of strawberry everything, ice cream, lemonade, chocolate-dipped berries, a coconut shy, a tug of war rope and a little stage before hay bales among hundreds of wandering sun-hatted people with punnets, and as you walk on in red the green turns round, a man holds out a chocolate-dipped strawberry, a woman misses at the coconut shy, a tug of war team loses its grip and falls in a laughing heap, and your friend appears with a tray asking whether you want the long white jam tent of jars judged at noon or the striped cream tea marquee with its queue.
+* Go to the jam tent. [to_jam] -> the_jam_tent
+* Go to the cream tea marquee. [to_cream] -> the_cream_tea
+* Take the chocolate strawberry, eat it, and then go to the jam tent. [took_choc] -> the_jam_tent
+
+:: the_jam_tent
+{if took_choc}
+You take the chocolate-dipped strawberry from the man's tray, in red, and eat it in one bite, and the chocolate melts on your fingers, and he says it's the best advertisement he's ever had, and you go into the jam tent licking your fingers.
+{/if}
+The jam tent is long and white and cool, with trestle tables down the middle, and on the tables, jars. Hundreds. Strawberry jam. Every jar in the county. Each with a little label. And a number. And women and men, in their best summer clothes, walking up and down. Looking. Peering. Tasting from little spoons. Very seriously.
+And at the end of the tent, at a table of her own, a tiny old woman in a lilac hat. Seventy-eight. Gwendolyn. Thirty years champion. Sitting beside her own jar. Watching everyone. Like a hawk.
+And you walk in. In red. The colour of jam. And the tent goes quiet. And the jam-makers look at you. And at their jam. And at you.
+And Gwendolyn looks at you. Through little glasses. For a long time.
+And then holds up a spoon. With a little jam on it. Her jam. And says: Taste. Tell me.
+? The long cool white jam tent's trestle tables hold hundreds of labelled numbered jars of the county's strawberry jam inspected, peered at and tasted from little spoons very seriously by people in their best summer clothes, and at a table of her own at the end sits the tiny seventy-eight-year-old thirty-year champion in a lilac hat beside her own jar, watching like a hawk, and when you walk in in jam-red the tent goes quiet, the jam-makers look from you to their jam, and she studies you through little glasses before holding up a spoon of her own jam and telling you to taste and tell her.
+* Taste Gwendolyn's jam and tell her the truth: it's perfect. [tasted_truth]
+    You taste her jam. And tell her the truth. It's perfect. In red. And she nods. Once. Satisfied. And says: Thirty years. And then, looking down the tent at the other jars: But I'm tired, dear. I'm so tired of being right.
+* Taste every jar in the tent, one spoon each. [tasted_all]
+    You taste every jar. In the tent. One spoon each. In red. Walking down the tables. And every jam-maker watches you taste theirs. Holding their breath. And you nod at every one. And by the end, the whole tent is following you. And Gwendolyn is watching.
+* Taste her jam, then hold up a strawberry from your punnet and ask her to taste that. [gave_berry]
+    You taste her jam. And then hold up a strawberry. From your punnet. And ask her to taste that. In red. And she does. And closes her eyes. And says: Top field. Third row. By the hedge. And she's right.
+-> the_fair_stage
+
+:: the_cream_tea
+The cream tea marquee is striped, pink and white, with tables and chairs and bunting inside, and pots of tea, and plates of scones, and bowls of strawberries with cream. And it's packed. Every table. And a queue round the outside.
+And you join the queue. In red. And the queue turns round. And then the whole queue, very politely, steps aside. And lets you to the front. Without a word.
+And the woman at the urn, in a pinny, looks at you. And pours you a cup. And puts two scones on a plate. And a bowl of strawberries. And a jug of cream. And says: On the house. For the outfit.
+And there's one table free. In the middle of the marquee. And you sit. In red. With your cream tea. In the middle of a hundred people having theirs.
+And they all watch you eat it. Every bite. The scone. The jam. The cream. The strawberries. And the cream gets on your fingers. And your lip. And the marquee watches.
+? The pink and white striped cream tea marquee is packed with tables of tea pots, scones and bowls of strawberries and cream under bunting with a queue round the outside, and when you join it in red the whole queue turns and politely steps aside to let you to the front, the woman at the urn in a pinny pours you tea and gives you two scones, strawberries and a jug of cream on the house for the outfit, and you sit at the one free table in the middle of a hundred people who watch every bite of scone, jam, cream and strawberry as cream gets on your fingers and lip.
+* Eat your cream tea slowly, enjoying every bite in front of everyone. [slow_tea]
+    You eat your cream tea. Slowly. Enjoying every bite. In front of everyone. In red. And the marquee, which has been eating fast, slows down. And eats slowly too. And it's the quietest, happiest cream tea in the history of the farm.
+* Share your strawberries with the table next to you. [shared_berries]
+    You share your strawberries. With the table next to you. In red. Four old women in sun hats. Who take one each. And then ask you to join them. And you move your chair. And by the end of the tea, you know everything about all four of them.
+* Stand up and offer a toast to the farm with your teacup. [toasted_farm]
+    You stand up. And offer a toast. To the farm. With your teacup. In red. And the whole marquee stands up. With their teacups. And toasts the farm. And the woman at the urn cries into her pinny.
+-> the_fair_stage
+
+:: the_fair_stage
+At three o'clock, the little stage. Hay bales in front. And the whole fair sitting on them. For the prizes. And on the stage, a table. With rosettes. And a microphone. And the farmer's wife, with a list.
+And she reads out the prizes. The biggest punnet. The best scone. The tug of war. And then: The jam.
+And the jam tent comes out. All of it. To hear. And Gwendolyn, in her lilac hat, sits in the front row. With her hands folded.
+And the farmer's wife looks at her list. And then at Gwendolyn. And then at you. In red. In the second row.
+And says, into the microphone: Mrs. Ashcombe has asked for something unusual this year. She's asked if someone else can judge the jam. And she's chosen who.
+And Gwendolyn turns round. In the front row. And looks at you. And holds out her little silver judging spoon.
+And beyond the green, by the farmhouse, the pond. Under the willows. Where the fair always ends. With the crowning.
+? At three the whole fair sits on hay bales before the little stage where the farmer's wife reads prizes from a list beside a table of rosettes, biggest punnet, best scone, tug of war, and then the jam, with the jam tent filing out to listen and the lilac-hatted champion sitting hands folded in the front row, until the farmer's wife looks from her list to the champion to you in red in the second row and announces that Mrs Ashcombe has asked for someone else to judge the jam this year and has chosen who, and the champion turns and holds out her little silver judging spoon to you, while the pond under the willows by the farmhouse awaits the crowning that always ends the fair.
+* Take the silver spoon and judge the jam. [took_spoon] -> judge_end
+* Thank her, and go on to the pond for the end of the fair. [to_pond] -> the_farmhouse_pond
+* Ask Gwendolyn to judge it with you, and then go to the pond. [judged_together] -> the_farmhouse_pond

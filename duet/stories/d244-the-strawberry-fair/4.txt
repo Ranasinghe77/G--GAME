@@ -1,0 +1,17 @@
+== 4 | The Pond | strawberry-pond
+
+:: the_farmhouse_pond
+{if judged_together}
+You judge the jam with Gwendolyn, side by side at the table on the stage, one spoon each, and agree on every jar, and she wins again, and laughs, and says it was the best judging she's ever done because she had company.
+{elif mudguard}
+You ride down to the fair on the tractor's mudguard beside Eldridge, in red, holding on, and the hay trailer behind you cheers all the way to the green.
+{/if}
+The farmhouse pond is at the end of the green. Round. Old. With willows hanging over it. And ducks. And a little wooden jetty. And round it, at five o'clock, the whole fair gathers. For the end. For the crowning. Of the strawberry queen.
+And there's a throne. On the jetty. A garden chair. Painted red. Covered in strawberry leaves. And a crown. Made of strawberries. On a cushion.
+And Eldridge stands on the jetty. In his flat cap. With the crown. And looks at the crowd. Hundreds. And at you. In red. At the edge of the pond.
+And the evening light comes through the willows. Gold. And the strawberry fields, up on the hill, go red in it.
+And at the edge of the pond, a strawberry bed. The last one. Wild. Unpicked. Full.
+? The old round farmhouse pond at the end of the green under willows with ducks and a little wooden jetty draws the whole fair at five for the crowning of the strawberry queen, a garden chair painted red and covered in strawberry leaves serving as a throne on the jetty with a crown of strawberries on a cushion, and the farmer in his flat cap stands on the jetty holding it, looking from the hundreds to you in red at the pond's edge, as gold evening light comes through the willows, the hill fields go red, and one last wild unpicked strawberry bed waits full at the pond's edge.
+* Walk out onto the jetty to the strawberry throne. [to_throne] -> queen_end
+* Kneel at the last strawberry bed and start to pick. [last_bed] -> punnet_end
+* Walk out onto the jetty with a handful from the last bed for the crown. [handful_crown] -> queen_end
