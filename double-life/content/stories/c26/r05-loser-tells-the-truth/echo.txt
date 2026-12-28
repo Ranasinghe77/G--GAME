@@ -1,0 +1,63 @@
+:: hook
+Pink. Blue. *Pink.*
+There's a mirror ball over your bed. It wasn't there last night. There's a screen on the wardrobe, it's got a palm beach on, and there's a small tambourine lying on your bare stomach. It's going up and down. *Tsching.* You're lying there with nothing on. You've got a microphone in your hand.
+*DINGELING*, says the wardrobe. *GOOD MORNING. 62 POINTS. LOSER TELLS THE TRUTH.*
+? It's staring at you. It's gone dark in the room apart from you, you're glowing already. You're sitting up. It's your cue.
+* The truth, then. Into the microphone: "I'd like to stay in bed." [exposure+7]
+    99, the wardrobe'd said. It'd wept.
+* "ENCOOOORE!" TSCHINGGG! On the mattress! [thrill+7]
+    Next door they'd been holding up their *lighters*.
+* Refuse. Sing the instrumental bit. "Mm-mm-mmm." [leverage+7]
+    DRAW, it'd said. You'd both had another hour.
+
+:: echo_sera {if end=sera or end=both or end=bank or end=sold}
+~ sera
+< I bet you're still in bed
+* > I bet you are, too [thrill+7]
+    < DRAW
+    < What've you got on? I've got *flour*
+* > Bare. With toast. You've lost [exposure+7]
+    < That's not fair
+    < Truth: I'd counted on jam
+* > How did you sleep? [reputation+7]
+    < Don't be nice. It throws me
+    < Well. I slept well
+
+:: echo_jun {if end=jun or end=sold or end=zero}
+~ jun
+< Good m. I can write it, how silly. Good morning. But it isn't the same
+* > I'll wait. Ring me [reputation+7]
+    < It rang for four minutes. That was me, *breathing*
+    < Did you hear the C sharp?
+* > Sing it to me. I'm lying here bare [exposure+7]
+    < ♪
+    < The neighbour says, agaaain
+* > Give me a Y [thrill+7]
+    < Y
+    < Y. Y. Yes
+
+:: echo_okja {if end=both or end=encore or end=sold}
+~ okja
+< SOUP IS ON. HE IS LOOKING AT ME. THE OCTOPUS
+* > Tell him I say hello [reputation+7]
+    < HE HAS GONE PINK
+    < THAT IS YOUR *COLOUR*
+* > I've got nothing on. Can I still come? [exposure+7]
+    < SINCE WHEN HAS THAT EVER BEEN A QUESTION
+    < BRING A SPOON
+* > I'll race you up the crane [thrill+7]
+    < I AM ALREADY UP
+    < I CAN SEE YOUR *KITCHEN*
+
+:: echo_score {if end=bank or end=encore or end=zero}
+~ score
+< ♪ GOOD MORNING ♪ I got to twelve. The singing coach'd sat down
+* > Truth. What did you sing? [reputation+7]
+    < The thing with the umbrella
+    < I did both parts. It's *cheaper*
+* > I dare you to sing it on the bus [thrill+7]
+    < There are people on there
+    < Oh. That's the dare
+* > I'm dancing with nothing on. Any points? [exposure+7]
+    < I've switched off the display
+    < I'm just *looking out* of the window. It's a nice day
