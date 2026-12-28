@@ -1,0 +1,34 @@
+== 3 | The Beach | last-shift-beach
+
+:: the_ice_cream_hatch
+The ice cream hatch is a window in the side of the café that opens onto the beach, with a counter and twenty flavours under glass, and a queue on the sand that goes all the way down to the water.
+And you open the hatch. In blue. And lean out. And the beach sees you.
+And the queue doubles. Then triples. People get up off their towels. People come out of the sea. People who don't even want ice cream.
+And you serve them. Cone after cone. Leaning out of the hatch. In blue. With the sun on you and the whole beach in front of you.
+And a man in the queue says: I'll have whatever you'd have. And you give him your favourite. And he says it's the best ice cream he's ever had.
+? You've opened the ice cream hatch in the side of the café onto the beach in blue, leaning out over twenty flavours under glass, and the queue on the sand that already ran to the water doubles and triples as people get up off their towels and come out of the sea, and you serve cone after cone in the sun in front of the whole beach while a man asks for whatever you'd have and calls your favourite the best ice cream he's ever had.
+* Climb out of the hatch and serve the queue on the sand. [out_hatch] -> the_pier_end
+* Stay at the hatch until the last cone of the day, then go up to the roof. [last_cone] -> the_roof
+* Give a free cone to everyone in the queue and go and swim. [free_cones] -> the_pier_end
+
+:: the_delivery_boat
+The café's boat is a little wooden rowing boat, painted in the café's stripes, and the beach huts are a long row of them along the cove round the point, and they order lunch every day, and somebody has to row it round.
+And you row it. In blue. In your apron. With the lunches in baskets at your feet. Out from the slipway below the café. Towards the point. And the whole beach turns to watch you row.
+? You're rowing the café's little wooden boat painted in its stripes in blue with your apron on and baskets of lunches at your feet round the point towards the cove of beach huts while the whole beach behind you watches you row.
+* Row standing up, like a gondolier, the whole way round the point. [rowed_standing]
+    You row standing up. Like a gondolier. The whole way round the point. In blue. With one oar. Badly. In circles at first. And then less badly. And the beach behind you cheers every circle.
+* Row fast round the point so the lunches are still hot. [rowed_fast]
+    You row fast. Round the point. So the lunches are still hot. In blue. Pulling hard. And the boat flies. And the beach watches you go round the point like a race.
+* Wave to the beach behind you with an oar as you go. [waved_oar]
+    You wave to the beach behind you. With an oar. As you go. In blue. And the whole beach waves back. Towels. Hats. Spades. And then you put the oar back in and row.
+-> the_beach_huts
+
+:: the_beach_huts
+The beach huts are a long row of little wooden huts along the cove round the point, painted every colour, with their doors open and their owners sitting outside them in deckchairs. And they order lunch from the café every day, and somebody rows it round.
+And today the somebody is you. In blue. In your apron.
+And as you come along the cove, every hut comes out. Every deckchair stands up. Every door opens wider. And at every hut, someone comes down to the water's edge, and you hand their lunch to them over the side, and they look at you, and say: So it's true, then.
+And at the end of the cove, the pier. And beyond the pier, the open sea.
+? You've rowed round the point to the long row of little wooden beach huts painted every colour along the cove where owners in deckchairs order lunch from the café every day, every hut comes out and every deckchair stands up as you come along in blue in your apron, at each hut someone comes down to the water's edge to take lunch over the side and say so it's true, and at the end of the cove stands the pier with the open sea beyond.
+* Row back round the point to the café. [rowed_back] -> the_roof
+* Tie up at the end of the pier. [tied_pier] -> the_pier_end
+* Deliver the last lunch by swimming it ashore, then row back to the café. [swam_lunch] -> the_roof

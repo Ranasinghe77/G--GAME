@@ -1,0 +1,29 @@
+== 4 | The Harbour | ice-cream-van-harbour
+
+:: the_harbour
+The harbour at five o'clock. Fishing boats coming in. Gulls. People on the wall with chips. And at the end of the quay, the harbour café, and Nadia, in her apron, waiting at the door, the way she has every Saturday for six years, with money in her hand for the last tub.
+And she sees you. In pink. And drops the money.
+nadia: Six years, she says. Six years I've bought the last one. And Gemma never once looked like that.
+And the people on the harbour wall have turned round. And the fishermen on the boats coming in are shouting.
+And the last tub is in the freezer. One. Vanilla.
+And from the harbour, the coast road goes on up to the clifftop.
+? At five o'clock in the harbour, with fishing boats coming in, gulls and people on the wall with chips, the café owner at the end of the quay waits at her door as she has every Saturday for six years with money for the last tub, sees you in pink and drops the money saying Gemma never once looked like that, the people on the wall and the incoming fishermen are shouting, one last tub of vanilla is in the freezer, and the coast road goes on up to the clifftop.
+* Give Nadia the last tub and sit on the harbour wall. [gave_tub] -> wall_end
+* Keep the last tub and drive on up to the clifftop. [kept_tub] -> the_clifftop
+* Share the last tub with Nadia on the harbour wall and stay. [shared_tub] -> wall_end
+
+:: the_clifftop
+{if kept_tub}
+You keep the last tub of vanilla, and tell Nadia she'll get it next week, and she laughs and waves you up the coast road.
+{elif to_clifftop}
+You serve Frank his usual cone, the same one for forty years, and he eats it standing by the gates, and waves you up the hill.
+{/if}
+The clifftop car park is high and windy and gold in the evening, at the end of the coast road, with the whole bay below. And the sea. And the sands, long and gold, with the tide out and the whole town on them at the end of the day.
+And people in the car park. Watching the sunset. And they see the pink van come up the hill. And hear the chimes.
+And below, on the sands, people look up. At the clifftop. At the van. And start waving.
+And the cliff path goes down. Steep. To the sea.
+And the beach road goes down. Slower. To the sands. Where you can park the van right on the beach.
+? You've driven up to the high windy gold clifftop car park at the end of the coast road above the whole bay with the tide out and the whole town on the long gold sands below, people in the car park watching the sunset see the pink van come up and hear the chimes, people on the sands below look up and start waving, and from here the steep cliff path goes down to the sea and the slower beach road goes down to the sands where you can park right on the beach.
+* Drive down the beach road onto the sands. [to_sands] -> sands_end
+* Leave the van and run down the cliff path into the sea. [cliff_path] -> cliff_end
+* Play the chimes from the clifftop for the whole bay, then drive down onto the sands. [chimes_bay] -> sands_end

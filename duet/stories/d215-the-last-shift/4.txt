@@ -1,0 +1,41 @@
+== 4 | Closing | last-shift-closing
+
+:: the_roof
+{if sea_wall}
+You climb up onto the sea wall with a tray and serve a pot of tea to a couple sitting on it, in front of the whole promenade, and the promenade applauds the pour.
+{elif sat_dot}
+You sit down at Dot's table for a minute, in blue, and ask her what she'd like, and she says she would like you to stay, and then she laughs and says a teacake will do.
+{elif last_cone}
+You serve the last cone of the day at the hatch to the man who asked for your favourite, and he comes back for another, and you close the hatch.
+{elif swam_lunch}
+You jump over the side of the boat with the last lunch held over your head and wade ashore with it to the last hut, and its owner applauds, and you swim back to the boat and row home.
+{/if}
+At six the café closes. The last orders go out. The chairs go up. And the regulars don't leave. They stand on the promenade. All of them. And more. Hundreds. Waiting.
+And Rafa says: Roof.
+And there's a ladder in the yard, and a flat roof over the kitchen, and from it you can see the whole promenade, and the beach, and the pier, and the sea, gold in the evening.
+And you climb up. In blue. In your apron. And stand on the café roof.
+And the promenade sees you. And goes quiet.
+And there's one order left on your pad. Table one. Dot. A cup of tea. And she's on the promenade, looking up.
+? At six the café closes with the chairs going up while the regulars and hundreds more stay standing on the promenade waiting, the cook sends you up the ladder in the yard onto the flat roof over the kitchen with the whole promenade, the beach, the pier and the gold evening sea below, the promenade goes quiet as you stand there in blue in your apron, and there's one order left on your pad, a cup of tea for the oldest regular, who is looking up from the promenade.
+* Lower Dot's tea down to her from the roof on a string, and take your apron off. [lowered_tea] -> promenade_end
+* Stay up on the roof alone after everyone has gone home. [stayed_roof] -> empty_end
+* Climb down, take Dot her tea yourself, and ask Nell what she'll do without you. [asked_nell] -> keys_end
+
+:: the_pier_end
+{if served_wall}
+You serve the crowd on the sea wall until the café runs out of cups and they're drinking out of jam jars, and then you take off your apron and walk along the promenade to the pier.
+{elif out_hatch}
+You climb out of the hatch onto the sand and serve the queue there, in blue, barefoot, with cones in both hands, until the tubs are empty, and then you walk down the beach to the pier.
+{elif free_cones}
+You give a free cone to everyone in the queue, the whole beach, until there is no ice cream left in the café, and then you go down to the water.
+{elif tied_pier}
+You tie the café's striped boat to the iron ladder at the end of the pier and climb up onto it, in blue, in your apron.
+{/if}
+The end of the pier. Wood. Old. Iron railings. The sea all round. Deep. Green. Gold in the evening sun. And behind you, the whole town. The café. The promenade. Five summers.
+And people on the pier. Fishing. Walking. Watching the sunset. And they see the waitress from the café in her swimsuit at the end of the pier.
+And you take the apron off. Fold it. Put it on the railing.
+And the sea. And the evening. And tomorrow, the train.
+? You're at the end of the old wooden pier with iron railings with deep green-gold sea all round in the evening sun and the café, the promenade and five summers behind you, people fishing and watching the sunset see the café waitress in her swimsuit, you take off your apron, fold it and put it on the railing, and ahead are the sea, the evening and tomorrow's train.
+* Climb the railing and jump off the end of the pier, and swim. [jumped_pier] -> swim_end
+* Walk back down the pier to the café for the very last order. [walked_back] -> the_roof
+* Dive off the end of the pier and swim, leaving the apron behind on the railing. [dove_pier] -> swim_end

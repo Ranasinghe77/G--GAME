@@ -1,0 +1,31 @@
+== 5 | The Shore | dog-walker-shore
+
+:: the_jetty
+The jetty is wooden and long and goes out over the deep water, and at the end of it people are jumping in, and dogs are jumping in after them, and the lake round it is full of swimmers and splashing.
+And you walk the pack out along it. In lilac. Twelve dogs. Their nails clicking on the boards. And everyone on the jetty turns round.
+And at the end, you stop. And look at the water. And at the twelve.
+And unclip the first lead.
+? You're walking the twelve dogs in lilac with their nails clicking out along the long wooden jetty over deep water where people jump in with their dogs after them into a lake full of swimmers, everyone on the jetty turns round, and at the end you stop, look at the water and the twelve, and unclip the first lead.
+* Unclip every lead and jump in after them. [jumped_in] -> swim_end
+* Jump in first and call them in after you. [called_in] -> swim_end
+* Let Moose go first, then all the rest, then you. [moose_first] -> swim_end
+
+:: the_terrace
+The café terrace is cool and shady under umbrellas, with water bowls by every table and a waiter who loves dogs. And you sit down at a table at the edge. In lilac. And the twelve dogs lie down round your chair. In a circle. Panting. Then asleep.
+And the terrace watches. And the lake path watches. A woman in a swimsuit at a café table with twelve sleeping dogs round her chair like a clock face.
+And the waiter brings you a lemonade without being asked.
+? You've sat down in lilac at an edge table on the cool shady café terrace under umbrellas with water bowls by every table, the twelve dogs lie down round your chair in a circle, pant and fall asleep like a clock face while the terrace and the lake path watch, and the waiter brings you a lemonade unasked.
+* Stay at the table as long as the dogs sleep. [stayed_table] -> terrace_end
+* Close your eyes and sleep too, in the chair, with the dogs. [slept_too] -> terrace_end
+* Order twelve sausages and wait for the dogs to wake up. [twelve_sausages] -> terrace_end
+
+:: the_willow_bench
+The bench under the willow is old and green and in the shade, and the old man on it is in a white shirt and braces and a straw hat, and he's eighty-six, and he has his hand in his jacket pocket, and twelve dogs pull you straight to him as if they've known him all their lives.
+And maybe they have. He takes his hand out of his pocket. A tin. Old. Dented. Biscuits. And gives one to each dog. By name. All twelve. Moose. Brian. Even the one that's mostly ears.
+lionel: Fifty years, he says. I walked them. Before anybody called it a job. Every dog in this city knows this bench.
+And he looks at you. In lilac. With twelve leads. And laughs.
+lionel: Never in a bathing suit, though.
+? At the old green shaded bench under the willow the eighty-six-year-old man in a white shirt, braces and straw hat whom twelve dogs pull you straight to takes an old dented biscuit tin from his pocket and gives a biscuit to each dog by name, even the one that's mostly ears, says he walked the city's dogs for fifty years before anyone called it a job and every dog knows this bench, and laughs that he never did it in a bathing suit.
+* Sit down on the bench beside Lionel. [sat_lionel] -> tin_end
+* Ask Lionel how he knows all their names. [asked_names] -> tin_end
+* Ask Lionel to hold the leads while you swim. [lionel_leads] -> tin_end
