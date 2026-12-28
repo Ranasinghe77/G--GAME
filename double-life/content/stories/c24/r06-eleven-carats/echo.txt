@@ -1,0 +1,55 @@
+:: hook
+~ tome
+< FORM 11-C. BOX 1, NAME: ______. BOX 2, GOODS: 11 diamonds, 1 key (swallowed). BOX 5, CLOTHING: none declared
+~ tome
+< There are 300 people behind you. Three hundred and one. That one's got a cello. Do you want to say anything before I stamp it?
+* > Is there a box for "embarrassed"? [exposure+7]
+    < That's not a box. That's the whole back page
+* > I'd like to see what's written under the eleven names. [leverage+7]
+    < There's nothing there. Kindly don't touch it. Please take your thumb away
+* > WHERE DOES THAT BAGGAGE BELT GO? [thrill+7]
+    < Not in front of the
+    < Senhora
+    < SENHORA
+
+:: echo_table {if end=table}
+~ mingas
+< It's Friday. 412 have come. You're 12 rolls short, I counted. And you've put on the apron the wrong way ROUND, my dear, they've been laughing since the soup
+* > Which way's the right way?? [exposure+7]
+    < There isn't one. That's what's so nice about it. Table 9 would like more butter
+* > Who ordered 60 night portions? [leverage+7]
+    < Nobody. I only wanted to see if you check the list. Good. Eat something
+* > TELL THEM I'M COMING! WITH THE SOAP BEANS! [thrill+7]
+    < They've all run away. No, they're back. They've brought their trombones
+
+:: echo_counter {if end=counter}
+~ tome
+< Colleague. A gentleman at counter 3 says that he's got nothing to declare. He's sweating and he's clinking
+* > I'll come. I'll just button up my uniform. [reputation+7]
+    < It's 6 minutes past closing time. It's Friday. You needn't. Senhor Paulino's already wringing out the mop
+* > What's clinking? High or low? [leverage+7]
+    < High. I say spoons. You say?
+    < It was spoons
+* > STAMP HIM! ON THE FOREHEAD! [thrill+7]
+    < That was one time, under special circumstances. I've ordered washable ink
+
+:: echo_isaias {if end=isaias or end=source}
+~ isaias
+< i found something this morning. i don't know what it is. it's round and it hums. it was lying on your side of the bed
+* > That's my alarm clock. I threw it. [exposure+7]
+    < oh. then i'll put it on the shelf
+    < come back, it's still dark. the water's warm
+* > Did you write a label for it? [leverage+7]
+    < "alarm clock. 5.10 a.m. finder: me. owner: standing in the door with nothing on"
+* > LAST ONE IN IS A TADPOLE! [thrill+7]
+    < honk
+
+:: echo_river {if end=river or end=vitrine}
+~ tome
+< It's 4 in the morning. Not on my watch, in general. I'm standing here in front of a pane of glass that needs cleaning and I'm thinking about the river
+* > Is it warm? [reputation+7]
+    < Warmer than the air. People don't believe that
+* > Did the last crate get out of Kalunda? [leverage+7]
+    < All of them. I counted twice. And one goat. She's well
+* > BRING A SIEVE! AND A CROWBAR! [thrill+7]
+    < In triplicate?
