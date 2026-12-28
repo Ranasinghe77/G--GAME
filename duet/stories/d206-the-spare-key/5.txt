@@ -1,0 +1,26 @@
+== 5 | The Square | spare-key-square
+
+:: the_market_square
+The market square is the busiest place in the neighbourhood on a Saturday, and you have to go right through the middle of it. Fruit. Cheese. Fish. Flowers. Bread. Old records. Old clothes. Every stall has a queue and every queue turns round.
+A fishmonger whistles. A cheese seller gives you a piece of cheese on the end of a knife as you pass. A woman selling old clothes holds up a dress at you, hopefully, and you shake your head, and she laughs.
+And across the square, outside the bar, at his usual table, with his little coffee and his newspaper and his key ring on the table beside him like a dinner plate: Aurelio. Your landlord. Eighty-three. In a straw hat.
+And he has seen you. Coming across the whole square. And put down his paper.
+? You're crossing the middle of the busy Saturday market square in your orange swimsuit past stalls of fruit, cheese, fish, flowers, bread, records and old clothes where every queue turns round, a fishmonger whistles, a cheese seller offers you a piece on his knife and an old clothes seller hopefully holds up a dress you decline, and across the square your eighty-three-year-old landlord in a straw hat at his usual table outside the bar, with his coffee and his plate-sized key ring, has seen you coming and put down his paper.
+* Sit down at Aurelio's table and ask for your key. [sat_aurelio] -> the_bar_table
+* Ask Aurelio for directions to the gym and go there instead. [from_square] -> the_gym_door
+* Stop in the middle of the square and wave to him across the whole market. [waved_aurelio] -> the_bar_table
+
+:: the_bar_table
+{if waved_aurelio}
+You stop in the middle of the market square and wave to him across the whole market, in orange, and every stall turns to see who you're waving at, and Aurelio stands up, slowly, and raises his straw hat to you, and the whole square laughs.
+{/if}
+Aurelio's table is small and round and tin, outside the bar, under an awning, with two chairs. You sit in the other one. In orange. He looks at you over his coffee for a long time.
+aurelio: Fifty years I've owned that building. Two hundred tenants. A hundred lost keys. They all phone me. They all wait.
+aurelio: Nobody has ever come across the square like that to get one.
+And he picks up the key ring. Huge. Iron. Brass. A hundred keys. Every door in the building. And he doesn't give you your key off it.
+He holds the whole ring and looks at it.
+aurelio: I'm eighty-three. I can't do the stairs any more. Nobody in that building knows anyone. You've just met all of them on your way down.
+? You've sat down at your landlord's small round tin table under the bar's awning in your orange swimsuit, and he looks at you a long time over his coffee, says in fifty years and a hundred lost keys every tenant phoned and waited and nobody ever came across the square like that, then picks up his huge ring of every key in the building and, instead of taking yours off it, says he can't do the stairs any more and you've just met everyone in the building on your way down.
+* Ask Aurelio what he wants you to do with the key ring. [asked_ring] -> ring_end
+* Ask only for your own key, and thank him. [own_key] -> pool_end
+* Tell Aurelio you'll look after the building if he wants you to. [offered_help] -> ring_end

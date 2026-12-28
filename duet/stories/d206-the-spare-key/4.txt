@@ -1,0 +1,35 @@
+== 4 | The Gym | spare-key-gym
+
+:: the_climbing_wall
+{if coffee_go}
+You walk across the canal with Lena's coffee in a paper cup, in your orange swimsuit, as if this were any Saturday, and three people on the bridge say good morning to you as if it were.
+{elif waved_boat}
+You walk into the warehouse wearing the paper crown from the party boat, and you decide not to take it off.
+{/if}
+The climbing gym is one huge room of red brick and coloured holds, walls going up three floors, ropes hanging, mats on the floor, chalk dust in the sun from the windows. It's full. A Saturday class. Twenty people on the walls, and twenty more on the mats, and Sam at the bottom, holding a rope, looking up.
+And then looking at you.
+sam: Nine years, they say. Nobody has ever walked in here dressed like that.
+sam: Your neighbour's keys. They're in my locker. Top of the wall, actually. I keep it up there so nobody nicks them.
+And they point. Up. Three floors. To a little locker bolted to the brick at the very top of the tallest wall.
+? You've walked into the climbing gym, one huge red-brick room with coloured holds on walls three floors high, ropes and mats and chalk dust in the sun, full of a Saturday class with twenty climbers on the walls and twenty on the mats, and the instructor holding a rope at the bottom looks at you, says nobody in nine years has walked in dressed like that, and points to the little locker with your neighbour's keys bolted to the brick at the very top of the tallest wall.
+* Put on a harness over your swimsuit and climb to the locker yourself. [climbed_wall]
+    You put on a harness. Over your swimsuit. In orange. And chalk your hands. And climb. And the class stops. All of it. Forty people. Watching. And you go up. Hold by hold. Slowly. And Sam holds the rope. And at the top you open the locker. And the whole gym cheers.
+* Ask Sam to climb up for the key while you wait on the mats. [sam_climbed]
+    You ask Sam to climb up for the key. While you wait on the mats. In orange. Sitting cross-legged. And the class gathers round you on the mats while Sam climbs. And asks you questions. And you tell them about the door. And they laugh.
+* Climb the easiest wall in your flip-flops while Sam fetches the key. [easy_wall]
+    You climb the easiest wall. In your flip-flops. While Sam fetches the key. In orange. Badly. Slipping. One flip-flop falls off. Then the other. And you finish it barefoot. And the class cheers like you've done the hardest one.
+-> the_gym_door
+
+:: the_gym_door
+{if from_square}
+You come into the gym through its side door from the square, with Aurelio's directions in your ears, and Sam is waiting at the door with your neighbour's keys already in their hand.
+{/if}
+The key is in your hand now. Your neighbour's. Which opens your neighbour's door. And Mrs Ferraro has your spare. You think. Probably.
+You stand in the door of the gym, in orange, with the key, and the street beyond, and the sun.
+And the whole class is behind you. Sam. The climbers. The mats.
+sam: So, they say. Home?
+And you look at the street. The canal. The bridge. The whole neighbourhood, out in the sun. And you've got a key now. You could go home whenever you like.
+? You're standing in the door of the climbing gym in your orange swimsuit with your neighbour's key in your hand, the whole class and the instructor behind you, the canal, the bridge and the whole sunny neighbourhood beyond, and now that you have a key you could go home whenever you like.
+* Go home, get in, and go up to the rooftop pool at last. [went_home] -> pool_end
+* Put the key on a string round your neck and spend the day out as you are. [kept_out] -> door_end
+* Invite the whole class up to the rooftop pool, and go home. [invited_class] -> pool_end

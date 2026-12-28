@@ -1,0 +1,30 @@
+== 3 | The Café | spare-key-cafe
+
+:: the_cafe
+The café is small and crowded and smells of coffee and cinnamon. Lena turns round from the coffee machine with a cup in each hand and sees you.
+She stares. She puts the cups down. She looks at the queue, who are all looking at you, and back at you.
+lena: You're locked out.
+lena: You're locked out and you walked here. Like that.
+lena: I've been telling you for six years to keep a key somewhere other than my till.
+And she opens the till. And there's no key. Because she gave it back to you a month ago, for your sister, and you both forgot.
+lena: Sam's got your neighbour's. At the gym. Across the canal.
+And then, after a moment, very quietly, so the queue can't hear:
+lena: Or you could just stay here for a bit. I've got a window seat.
+? You've come into your friend's small crowded café smelling of coffee and cinnamon, she turns from the machine, stares at you and the staring queue, says she has told you for six years to keep a key somewhere other than her till, opens it and finds no key because she gave it back a month ago, and says the climbing instructor across the canal has your neighbour's spare, or you could just stay a while in her window seat.
+* Go on across the canal to the climbing gym for Sam's key. [cafe_gym] -> the_climbing_wall
+* Sit in the café window and stay. [window_seat] -> window_end
+* Ask Lena for a coffee to go, and go on to the climbing gym with it. [coffee_go] -> the_climbing_wall
+
+:: the_canal_bridge
+The canal bridge is iron and humped, and on a Saturday morning it is the place to stand. People lean on its railings with ice creams. Boats go underneath with music on. A man with an accordion plays at the top.
+And you come up over the hump in an orange swimsuit and flip-flops, and the accordion stops, and then starts again with something faster.
+And from the boats underneath, people look up. A whole boat full of people at a birthday party looks up at the bridge and cheers.
+And down the other side, the warehouse. Red brick. Huge windows. Inside, coloured walls. And people climbing them.
+? You're coming up over the humped iron canal bridge in your orange swimsuit where people lean on the railings with ice creams and a man with an accordion plays at the top, the accordion stops and starts again faster, a boat full of people at a birthday party passing underneath looks up and cheers, and down the far side stands the red-brick warehouse with huge windows full of coloured walls and climbers.
+* Stop at the top of the bridge and dance to the accordion. [danced_accordion]
+    You stop at the top of the bridge. And dance. To the accordion. In orange. Flip-flops slapping. And the bridge claps. And the boats cheer. And the accordion man plays faster. And faster. Until you're both laughing too hard to go on.
+* Lean over the railing and wave to the party boat. [waved_boat]
+    You lean over the railing. And wave to the party boat. In orange. And the whole boat waves back. And someone throws you a paper crown. And you put it on.
+* Walk straight over the bridge without stopping. [straight_over]
+    You walk straight over the bridge. Without stopping. In orange. And the accordion man follows you with his eyes. And plays you down the other side.
+-> the_climbing_wall
