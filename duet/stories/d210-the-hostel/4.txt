@@ -1,0 +1,54 @@
+== 4 | The Bonfire | hostel-bonfire
+
+:: the_bonfire_beach
+{if in_hammock}
+You get out of the hammock when the sun has gone and the stars are out, and follow the noise of the roof going down the hill.
+{elif water_chicken}
+You climb out of the pool still laughing, with Mae, the champions, and the whole courtyard follows you down the hill.
+{/if}
+The bonfire is on the beach at the bottom of the hill. A huge one. Driftwood. Flames higher than a house. And the whole hostel is there. And the hostels next door. Two hundred backpackers on the sand. Guitars. Drums. People dancing in the firelight. People swimming in the dark sea, shrieking.
+And you walk down onto the sand. In sea green. Barefoot. In the firelight.
+And the bonfire sees you. And a cheer goes up. Because the board's dare has gone round every hostel on the island by now.
+And out in the bay, black against the moonlit water, a rock. Flat. Lonely. Half a mile out.
+And along the beach, the harbour. And a boat. Lit up. With music. Two decks.
+? You've come down to a huge driftwood bonfire higher than a house on the beach at the bottom of the hill where two hundred backpackers from every hostel dance to guitars and drums and swim shrieking in the dark sea, a cheer goes up as you walk barefoot in sea green into the firelight because the dare has gone round the whole island, a flat lonely rock lies half a mile out in the moonlit bay, and along the beach a two-decked boat glows with music in the harbour.
+* Swim out alone to the rock in the bay. [swam_rock] -> rock_end
+* Dance by the fire, then walk along the beach to the boat. [danced_fire] -> the_harbour_road
+* Walk back up the hill to the hostel roof alone. [back_up] -> hammock_end
+
+:: the_harbour_road
+{if cooked_table}
+Thirty people who ate your pasta walk down the harbour road with you, still toasting you with whatever they're holding.
+{elif middle_window}
+The crowd from the laundry window follows you down the harbour road as if you were leading a procession.
+{elif danced_fire}
+You dance by the fire with two hundred people until you're too hot to stand it, and then you walk away along the beach towards the lights of the harbour with half of them following.
+{/if}
+The harbour road runs along the waterfront under strings of lights, past bars with their tables out, and boats tied up, and fishermen mending nets on the quay at midnight, and people everywhere. Locals. Tourists. Backpackers.
+And you walk down it. In sea green. And the waterfront turns. Every table. Every boat. The fishermen stop mending.
+And at the end, the party boat. Two decks. Lights. Music. A gangplank. And a captain in a white shirt at the top of it.
+? You're walking in sea green along the harbour road under strings of lights past bars with tables out, moored boats and fishermen mending nets on the quay at midnight while every table, boat and fisherman turns, and at the end the lit two-decked party boat thumps with music and its captain in a white shirt waits at the top of the gangplank.
+* Walk the edge of the quay all the way to the boat. [quay_edge]
+    You walk the edge of the quay. All the way to the boat. In sea green. One foot in front of the other. With the black water below. And every bar on the waterfront watches. And when you reach the gangplank, they clap.
+* Stop and help the fishermen hold a net for a minute. [held_net]
+    You stop. And help the fishermen hold a net. For a minute. In sea green. And they show you. And laugh. And one of them says something in Greek that makes the others laugh harder. And then they let you go.
+* Walk straight down the middle of the harbour road, as if it were a catwalk. [catwalk_road]
+    You walk straight down the middle of the harbour road. As if it were a catwalk. In sea green. Hand on hip. And the bars play along. Whistling. Clapping. And somebody puts on music. And you walk in time.
+-> the_harbour_bar
+
+:: the_harbour_bar
+{if held_net}
+The fishermen shout something after you as you go, and the oldest of them, laughing, translates: He says you should come back tomorrow and do it properly.
+{/if}
+Just before the gangplank, on the last corner of the quay, there is the harbour bar. The oldest on the island. Blue chairs. Blue tables. Old men playing cards. And tonight, a karaoke machine on a crate, and a microphone, and a queue of backpackers waiting to sing badly.
+And when you come round the corner, the old men put down their cards. And the queue for the microphone parts, all at once, without anyone saying anything.
+And the barman, behind the counter, holds out the microphone to you across the bar, and says: Dare number two. On the house.
+And the whole waterfront behind you, every bar, every table, every fisherman, waits.
+? On the last corner of the quay before the gangplank, the island's oldest harbour bar of blue chairs and tables where old men play cards has a karaoke machine on a crate tonight, the old men put down their cards and the queue of backpackers waiting to sing parts for you without a word, and the barman holds the microphone out across the bar and calls it dare number two on the house while the whole waterfront waits.
+* Stand on a blue table and sing one song for the whole waterfront. [sang_table]
+    You stand on a blue table. And sing one song. For the whole waterfront. In sea green. Badly. Loudly. And the old men bang the table with their cards. And the backpackers sing along. And the fishermen on the quay join in on the chorus. And the boat sounds its horn when you finish.
+* Hand the microphone to the oldest card player and dance while he sings. [card_player]
+    You hand the microphone. To the oldest card player. And he looks at it. And at you. And stands up. And sings. An old island song. Slowly. In a cracked voice. And you dance. In sea green. On the quay. And the whole waterfront goes quiet to listen.
+* Sing a duet with Mae in front of the whole queue. [duet_mae]
+    You sing a duet with Mae. In front of the whole queue. In sea green. She's shaking. You hold her hand. And by the second verse, she's louder than you. And the queue cheers her. Not you. Her.
+-> the_party_boat
