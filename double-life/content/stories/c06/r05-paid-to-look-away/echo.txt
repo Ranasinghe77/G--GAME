@@ -1,0 +1,59 @@
+:: hook
+There's a peg on your nose.
+You're lying in your bed, and there's a washing line going through the bedroom, from the wardrobe to the lamp. There's an envelope hanging on it, over your face. *Squeak*, goes the pulley.
+"Who's there?" you ask through the peg.
+"Accounts," says the wardrobe.
+You open it. *To: eight hours of sleeping, bare, on top of the blanket. Seen by: moon, 1. Moth, 2. Man in the wallpaper, 1.*
+? The man in the wallpaper's looking at his shoes. "I only glanced," he mumbles. He's got very red, and that doesn't go with the *pattern*.
+* Pay. One fig, on the bedside table. [reputation+7]
+    "Too much," says the wardrobe. There's a rustling. You get half a moth in change.
+* "Per glance? Then look PROPERLY, all of you!" [exposure+7]
+    The moon's come right up to the pane. The man in the wallpaper has put on a second pair of glasses.
+* Refuse. Send it back with the peg on the wardrobe's nose. [leverage+7]
+    "Received," says the wardrobe through it. "With *thangs*."
+
+:: echo_tome {if end=backs or end=sail or end=third}
+~ tome
+< Received: one good morning. I'm just confirming it, {name}
+* > I haven't said good morning yet [thrill+7]
+    < You've put your left foot on the floor
+    < That's how it starts
+* > What are you doing? [reputation+7]
+    < Looking for my glasses
+    < I was going to look at your message with them
+* > I've got nothing on [exposure+8]
+    < I'm turning my phone round
+
+:: echo_livia {if end=feathers or end=float or end=mrs}
+~ livia
+< You've left a needle in the cushion. I found it. With my behind
+* > Sorry [reputation+7]
+    < That's the right word
+    < You're getting quicker at it
+* > Which one was it? [thrill+7]
+    < The LONG one
+* > I'll shut the shutters myself tonight [leverage+7]
+    < Good
+    < I'd have looked, though. Just to see
+
+:: echo_iara {if end=float or end=feathers or end=third or end=sail}
+~ iara
+< One long two short. What does that mean
+* > Charge [thrill+7]
+    < CORRECT. Four o'clock. Bring the hips
+* > Dinner [reputation+7]
+    < It does now
+* > Turn round [leverage+7]
+    < I am. There's nobody there
+    < Oh. Very funny. Come down off that tree
+
+:: echo_caetano {if end=invoice or end=mrs or end=sail}
+~ caetano
+< I'm sweating. I wanted to tell somebody. Is it supposed to run into one's eyes?
+* > Yes [reputation+7]
+    < How do people LIVE like this
+* > To: one drop. Per glance [leverage+7]
+    < I haven't got that much
+* > Have you paid the baker? [thrill+7]
+    < He's teaching me rolls. I'm to do it "until they're even"
+    < There's no end in sight
