@@ -1,0 +1,66 @@
+:: hook
+"*Your cue*," whispers somebody.
+It's three in the morning. There's a small wooden box standing at the foot of your bed. It's got a lamp in it. It wasn't there when you went to sleep.
+You're sitting up. You've got nothing on. There's your wardrobe, it's got its doors open like a stage. There are twenty thousand candles in there. They're *small* ones.
+"Bar one," it's hissing. "Quilt off. To the front."
+? You're blushing. The wardrobe's rustling its programmes. "Or I'll read out your *shopping list*," whispers the box. It's got proof.
+* Throw it off, bare. Arms out. "*I am the salt of the earth!*" [exposure+7]
+    "*And thirsty*," the box had added. There was a glass of water there. It'd got a *saucer* on.
+* "ENCORE!" Jump on the mattress! BOING! [thrill+7]
+    There'd been applause from the wardrobe. One coat hanger'd whistled.
+* Lean down to the lamp. "What's your line?" [leverage+7]
+    There was a very long silence. "Nobody's ever asked," it had breathed.
+
+:: echo_orsola {if end=duet or end=whisper or end=market or end=ladder}
+~ orsola
+< You were rushing
+* > I'm at the dentist's [reputation+7]
+    < In the waiting room as well
+    < Breathe *lower*
+* > I'm lying in the bath. Bare. Prompt me something [exposure+7]
+    < "*Come out*"
+    < No. Wrong page
+    < "*Move up*"
+* > MOOOOO [thrill+7]
+    < That was a G
+    < It was nearly mine
+
+:: echo_baldo {if end=diva or end=duet or end=season or end=eighth}
+~ baldo
+< There's a MOTH in my dressing room
+* > Sing it something [reputation+7]
+    < I did
+    < It's *crying*. We both are
+* > I'm coming. I've got nothing on, I'm in the middle of changing [exposure+7]
+    < THEN I'LL FAINT
+    < I've already *lain down*
+* > Is it a big one? [thrill+7]
+    < It's got a HAT
+    < Oh. That's a *hat*
+
+:: echo_lodovico {if end=duet or end=market or end=whisper or end=season}
+~ lodovico
+< I've joined a choir. I'm the worst one there
+* > And what's that like? [reputation+7]
+    < Nobody's looking at me
+    < I went flat. They *moved up*
+* > Which part are you singing? [leverage+7]
+    < The triangle
+    < I've got one entry. I've marked it in *green*
+* > I'd have come. But I'm standing here bare in the rain [exposure+7]
+    < What key?
+    < Sorry
+    < Would you like an umbrella?
+
+:: echo_fiammetta {if end=ladder or end=diva or end=eighth or end=season}
+~ fiammetta
+< I've sewn a new one. With NO thread at all
+* > What's holding it up? [reputation+7]
+    < Good manners
+    < It won't last the *evening*
+* > I'm trying it on. It's lying on the floor [exposure+7]
+    < That's how it's worn
+    < It suits you
+* > What's that prickling? [thrill+7]
+    < That'll be pin eleven
+    < DON'T SIT DOWN
