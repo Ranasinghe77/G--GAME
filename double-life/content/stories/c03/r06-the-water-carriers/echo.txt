@@ -1,0 +1,64 @@
+:: hook
+*There was and there was not, a woman who'd fallen asleep on the roof.*
+Something's dripping on your bare stomach. *Plip.* There isn't a cloud in the sky.
+There's a cup hanging over you on a violet thread. There's a label on it. *Fourteen euros,* it says. That's been crossed out. *Say please.*
+? It's tilting. Two roofs away somebody's put down his tea.
+* "Please." Bare, mouth open, eyes shut. [exposure+7]
+    It's cold. It misses.
+    "Again!" call the neighbours. "From the *beginning*!"
+* Bite the thread through! [thrill+7]
+    You've got four hundred metres of it in your lap by breakfast. Somebody at the other end's still holding a pencil.
+* "What comes after that?" Ask the cup. [leverage+7]
+    It turns over slowly. *That depends,* it says on the bottom, *on what she's got on.*
+
+:: echo_safia {if end=well or end=blue or end=tenth or end=bottle}
+~ safia
+< Your washing's flapping
+* > I haven't got any washing. That's me [exposure+7]
+    < I see
+    < You want more pegs
+* > Is that a complaint? [leverage+7]
+    < It's an observation
+    < A complaint would come through the *wall*
+* > Do you need water? I'm just off to the river [reputation+7]
+    < One bucket
+    < Two. And hold it straight
+
+:: echo_yahya {if end=cup or end=well or end=bottle}
+~ yahya
+< Ting
+* > Are you texting the bell? [thrill+7]
+    < I'm on the stairs
+    < I didn't want to startle you
+* > Come up. I've only got the hat on [exposure+7]
+    < Ting ting ting
+    < Sorry. That was the *steps*
+* > What are you drinking, just now? [reputation+7]
+    < Nothing
+    < I was waiting for you to have some first
+
+:: echo_soukaina {if end=story or end=bottle or end=tenth or end=blue}
+~ soukaina
+< I need a word for the colour you went on the plank
+* > Which part of me? [exposure+7]
+    < All of it
+    < I'll take *pomegranate*
+* > What comes next? [leverage+7]
+    < She writes back
+    < See? I'm good at this
+* > Have you had lunch? With a break? [reputation+7]
+    < YES
+    < It's got my name on it. It was a sandwich
+
+:: echo_driss {if end=story or end=well or end=cup or end=tenth}
+~ driss
+< He's dictating this. I'm only the nephew. He says: is it dark yet
+* > Not quite. There's one red bit left over the hill [reputation+7]
+    < He says: tell him slower
+    < He says he's nearly got it
+* > Tell him that I'm on the roof with nothing on [exposure+7]
+    < He says: he can hear that
+    < He says there's an *echo*
+* > And if it never gets dark? [thrill+7]
+    < He says: then I'll shut the eyes
+    < He says that's how he's always done it
