@@ -1,0 +1,17 @@
+== 4 | The Last Shot | advert-last
+
+:: the_sandbank
+{if together_shot}
+Valentine looks at you for a long time, and then laughs, and says: Two women. One sandbank. Why not. And Cassius, hearing it, puts his hat back on and says: Yes. That. Go.
+{elif waited_choice}
+Cassius looks from you to Valentine and back, for a long time, and then says: Both of you. On the sandbank. I'll decide in the edit. Go.
+{/if}
+The sandbank is out in the sea, a long gold back of sand, wet, shining, with the water on both sides, flat and gold and pink with the sunset. And the camera is on the crane at the edge of the beach. And the whole beach is lined up along the water's edge. Ten thousand people. Watching.
+And you wade out. In lemon. With the lemonade. Onto the sandbank. And the sun is going down behind you. Gold. Huge. Into the sea.
+And there's one take. One. Before the sun goes.
+And Cassius, on the radio, from the crane, says: Action.
+And at the same moment, on the pier, the little old man in the pale suit, the owner, lifts his cane, and his two people in dark suits start running down the pier towards the beach, and Leocadia's phone rings, and it's for you.
+? Out in the sea the long wet shining gold back of the sandbank lies with flat gold and pink sunset water on both sides, the camera on the crane at the beach's edge and ten thousand people lined along the water watching, and you wade out onto it in lemon with the lemonade as the huge gold sun sets behind you for one single take, the director saying action over the radio from the crane, just as the old owner in the pale suit lifts his cane on the pier, his two dark-suited people run down it towards the beach, and your friend's phone rings for you.
+* Ignore the phone and do the take. [did_take] -> billboard_end
+* Answer the phone. [answered_phone] -> campaign_end
+* Do the take, then wade back and take the call. [take_then_call] -> billboard_end
