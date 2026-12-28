@@ -1,0 +1,59 @@
+:: hook
+~ undersigned
+< Dear Madam. Enclosed please find an empty envelope. You know very well what's not in there, {name}
+~ undersigned
+< One o'clock. Row 1 to row 30. Kindly leave the swimsuit at the counter
+* > Who IS this? [leverage+7]
+    < The Undersigned
+    < It says so at the bottom
+* > Which counter? [exposure+7]
+    < The one with the blushing clerk. You can't miss him
+* > AT LAST! I WAS SO BORED! [thrill+7]
+    < We know. It's in box 3
+    < Bring water. It's 38 degrees
+
+:: echo_him {if end=him or end=free}
+~ loris
+< I'm on the bicycle. I'm not on the way to a claim. I noticed that at the second traffic light. I've got peaches with me, {name}
+* > How many minutes? [reputation+7]
+    < Four. I've stopped counting. It's four
+* > Shall I put something on? [exposure+7]
+    < I'd have to look that up
+    < No
+* > THE DOOR'S OPEN AND I'M STANDING IN IT! [thrill+7]
+    < I've just ridden into a lamp-post
+    < It was WORTH it
+
+:: echo_mutual {if end=mutual or end=adjuster}
+~ bruna
+< Good evening. 313. That was a dentist, he'd only wanted to lie on his back. How do I write that down?
+* > "Seen". [reputation+7]
+    < I like that. I'm going to change some of the old ones
+* > Is there a place free next to you tomorrow? [exposure+7]
+    < There's always a gap. Bring your behind
+* > RACE YOU TO THE RAFT! [thrill+7]
+    < I'm there already
+    < I'm 66, I start EARLIER
+
+:: echo_card {if end=card}
+~ undersigned
+< Automatic reminder no. 48. Question 14, second half, is still open. The company's got plenty of time
+* > Is somebody reading that down there? [leverage+7]
+    < Ilda. She's got your photo on the tube machine. She waters it
+* > Yes. [exposure+7]
+    < One moment
+    < We've been waiting for that. Please don't stand on the platform on Friday. There'll be a strong SUCTION
+* > GET ME OUT! [thrill+7]
+    < Received
+    < *Tock*
+
+:: echo_wind {if end=wind}
+~ undersigned
+< Good evening. South-east, force three. There's a gap in the formation. It's got your shape
+* > What shall I bring? [reputation+7]
+    < Nothing. It'd only fall down
+* > Is it far tonight? [leverage+7]
+    < There's a mountain that's never had any shade
+* > I'M ON THE WINDOW SILL! [thrill+7]
+    < We can see that. So can the bakery
+    < Jump

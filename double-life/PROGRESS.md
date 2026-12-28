@@ -2,9 +2,9 @@
 
 Written by `tools/finish.sh` after every story. A new session can resume from here.
 
-- Finished stories: **233** (goal 1,000)
-- Words in finished stories: **4,984,695** (counted by `tools/validate.ts`, player-visible text only)
-- Shortest story: 12,098 words. Longest: 32,562 words.
+- Finished stories: **234** (goal 1,000)
+- Words in finished stories: **5,017,378** (counted by `tools/validate.ts`, player-visible text only)
+- Shortest story: 12,098 words. Longest: 32,683 words.
 
 ## Where things stand (kept by hand in docs/NOTES.md)
 
@@ -65,7 +65,7 @@ Written by `tools/finish.sh` after every story. A new session can resume from he
 | 31 | A blackmailer she trusts | blackmail | 6 | 132,844 | 01 02 03 04 05 06 |
 | 32 | A blackmailer she wants | blackmail | 6 | 134,549 | 01 02 03 04 05 06 |
 | 33 | A rival with a secret | blackmail | 6 | 141,784 | 01 02 03 04 05 06 |
-| 34 | The perfect bluff | blackmail | 5 | 104,980 | 01 02 03 04 05 |
+| 34 | The perfect bluff | blackmail | 6 | 137,663 | 01 02 03 04 05 06 |
 | 35 | Turning the tables | blackmail | 5 | 111,920 | 01 02 03 04 05 |
 | 36 | Two blackmailers | blackmail | 5 | 112,912 | 01 02 03 04 05 |
 | 37 | Blackmailing the blackmailer | blackmail | 5 | 110,960 | 01 02 03 04 05 |
