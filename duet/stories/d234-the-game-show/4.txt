@@ -1,0 +1,36 @@
+== 4 | The Final | game-show-final
+
+:: the_ad_break
+{if threw_fourth}
+You throw yourself at the fourth ball, in crimson, and land on it, and bounce, and land on the far platform, the first contestant across the balls in the show's history, and the stands erupt so loudly the cameras shake.
+{elif hit_ring}
+You twist in the air and land inside the red ring with a splash, in crimson, dead centre, and the big screen replays it from above, and the stands cheer like it's a goal.
+{elif ring_length}
+You land in the ring and then swim one victory length of the pool, in crimson, and the stands cheer every stroke, and the safety divers swim alongside you laughing.
+{/if}
+Before the final wall, the ad break. The cameras stop. And the contestants who are left, three of you, rest on a floating pontoon in the middle of the pool. With towels. And water. And the stands. Two thousand people. Who don't stop. Who chant. Seven. Seven. Seven.
+And Dashiell walks out along the pontoon. In his white suit. Carefully. Not wet. And crouches beside you. In crimson. Dripping. Scraped. Grinning.
+dashiell: Nine series, he says. Nobody's ever got this far without padding. They're going mad up there. The producers are going mad in the truck. You know they want the button.
+dashiell: And I'll tell you a secret. I've hosted nine series and never been in. Not once. In this suit.
+And the floor manager shouts: Back in thirty! And the stands roar.
+? Before the final wall, in the ad break, the three contestants left rest with towels and water on a floating pontoon in the middle of the pool while two thousand people chant seven nonstop, and the host walks carefully along the pontoon in his dry white suit, crouches beside you dripping, scraped and grinning in crimson, says that in nine series nobody has got this far without padding, the stands and the producers are going mad and want the button, and confides that he's never once been in, not in that suit, as the floor manager calls back in thirty.
+* Tell Dashiell you'll get him the button. [promised_button]
+    You tell Dashiell. You'll get him the button. In crimson. And he grins. And stands up. Carefully. And walks back along the pontoon. Not wet. And turns round at the end. And says: I believe you.
+* Look at his white suit for a long time and say nothing. [looked_suit]
+    You look at his white suit. For a long time. And say nothing. In crimson. And he sees you looking. And goes slightly pale. And walks back along the pontoon very, very carefully.
+* Stand up on the pontoon and lead the stands in the chant. [led_chant]
+    You stand up. On the pontoon. In crimson. And lead the stands in the chant. Arms up. Seven. Seven. Seven. And two thousand people follow you. And the floor manager gives up trying to quiet them.
+-> the_final_wall
+
+:: the_final_wall
+The final wall. At the far end of the pool. Tall. Thirty feet. Red. Covered in handholds. And sloping outwards, so you hang over the water. And jets of water spraying at it, from both sides. And at the very top, on a little platform, the big red button. And nobody this series has pressed it.
+And beside it, on the platform at the top, Dashiell. In his white suit. With his microphone. Waiting. Because the host always waits at the top. For the one who never comes.
+And you swim to the bottom of the wall. In crimson. And start to climb.
+And it's hard. The handholds are slippery. The water jets hit you. In the face. In the back. And the wall leans out over the pool. And your arms are burning.
+And the stands. Two thousand people. On their feet. Silent. Then screaming. Then silent.
+And you climb. And climb. And reach the top. And put your hand on the edge of the platform.
+And Dashiell, in his white suit, reaches down. To help you up.
+? The final wall at the far end of the pool rises thirty feet, red, covered in handholds, sloping out over the water under spraying jets from both sides, with the big red button nobody has pressed this series on a little platform at the top where the white-suited host waits with his microphone as always for the one who never comes, and you swim to its foot in crimson and climb through slippery holds and stinging jets with burning arms while two thousand people stand silent and screaming by turns, until you put your hand on the platform's edge and the host reaches down in his white suit to help you up.
+* Take his hand, climb up and press the button. [pressed_button] -> button_end
+* Take his hand and pull him into the pool. [pulled_host] -> suit_end
+* Take his hand, press the button, and then jump into the pool with him. [both_button] -> button_end
