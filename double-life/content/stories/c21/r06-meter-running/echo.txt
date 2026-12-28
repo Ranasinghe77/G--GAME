@@ -1,0 +1,64 @@
+:: hook
+*Good morning, Kampala. It's seven past seven. Here's the traffic. There isn't any.*
+You wake up, and there's a stork looking at you. It's got a tie on. That's to say, it's got a face as if it were wearing one.
+You're lying on the roof of the number four, bare, on a sack of green bananas. The bus is standing in the middle of the clock tower roundabout, and it seems that it's been standing there all night.
+"She's *moving*," says a small radio, somewhere below.
+? There are about nine hundred people on the kerb. They've brought breakfast. They're looking up like people waiting for a sunrise.
+* Sit up. Stretch, bare, all the way. "Good morning." [exposure+7]
+    "*GOOD MORNING!*" It's nine hundred of them. It's half a second later on the *radio*.
+* "*ALL ABOARD! WHO KNOWS WHERE THIS THING'S* GOING*?*" [thrill+7]
+    Nobody does. It's full in a minute.
+* Look at the stork. "And who put you up to it?" [leverage+7]
+    The stork looks at Mama Rose. Mama Rose looks at the *hen*.
+
+:: echo_control {if end=night or end=depot or end=zero}
+~ control
+< Car seven, what's your position? Over
+* > In the bath [exposure+7]
+    < Received
+    < Any traffic? Over
+* > Are you on the air right now, Flavia? [leverage+7]
+    < Would I do that
+    < Say hello to Uganda
+* > Sitting by the window. There's rain coming over the lake [reputation+7]
+    < Go on
+    < No hurry. I've turned the clock to the wall
+
+:: echo_okello {if end=okello or end=fivestars or end=night}
+~ okello
+< I'm singing in the shower. Guess what
+* > The one with the chicken [reputation+7]
+    < Which one
+    < They've ALL got a chicken now
+* > I'm standing outside the door. As I am [exposure+7]
+    < The soap's just jumped out of my hand
+    < It's never done that before
+* > You've left your sunglasses here [leverage+7]
+    < I know
+    < I wanted to see what everything looks like. It's quite COLOURFUL
+
+:: echo_rose {if end=depot or end=upcountry or end=okello}
+~ rose
+< THIS IS ROSE. PAUL SAYS ONE DOESN'T HAVE TO SHOUT WHEN ONE'S TYPING
+* > He's right [leverage+7]
+    < all right
+    < NO. I DON'T LIKE IT
+* > Is there still a seat free? I've got nothing on [exposure+7]
+    < WHEN HAS THAT EVER STOPPED ANYBODY
+    < SIT NEXT TO MINISTER
+* > When are you coming home today? [reputation+7]
+    < TWENTY PAST SEVEN
+    < HE'S STILL TAKING THE CHAIR. HE SAYS HE'S GOT FOND OF IT
+
+:: echo_mukasa {if end=fivestars or end=upcountry or end=zero}
+~ mukasa
+< Good morning. I am standing at the kerb with my indicator on. It is safe to write
+* > Where are you off to today, Mr Mukasa? [reputation+7]
+    < To number nineteen
+    < I have been invited. I have ironed the cap
+* > I'm sitting in the back. Bare, belt on [exposure+7]
+    < Very good
+    < I am looking at the road
+* > How fast? [leverage+7]
+    < Fifty-one
+    < I do not know what came over me
