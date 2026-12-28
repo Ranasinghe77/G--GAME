@@ -1,0 +1,63 @@
+:: hook
+Dear Diary. It's got into bed with you.
+It's the diary. It's lying on the pillow next to yours, it's got its cover off. It's writing. You're lying there bare, there's a gull sitting on the end of the bed, he's got a chip and an *opinion*.
+? "*7.31*," it's scratching. "*She's awake. She's got nothing on. She's going red.*" It's looking at you with all its pages. "*What'll she dare* today?" You're blushing already, it's written down when.
+* Read it over its shoulder. "You've spelt 'gorgeous' wrong." [exposure+7]
+    It'd blushed as well. It's got pink *edges*, since then.
+* "PILLOW FIGHT! PAGE ONE!" WUMP! [thrill+7]
+    The gull'd won. He'd got the chip.
+* Refuse. Close it. Sit on it. "Dear Diary, you're warm." [leverage+7]
+    "Mmpf," it'd written. In capitals.
+
+:: echo_page {if end=twelve or end=postcard or end=perfect or end=june}
+~ page
+< Dear Diary. It's Doreen. I've seen something in the ball. It was my own nose
+* > What's it say about me? [reputation+7]
+    < A long journey
+    < As far as the *kettle*
+* > I dare you to tell me something true [thrill+7]
+    < I've kept the button
+    < I like it when you ask for it
+* > I'm sitting in the window. Bare [exposure+7]
+    < I know, dear
+    < I'm selling *tickets*
+
+:: echo_theo {if end=theo or end=postcard or end=twelve or end=perfect}
+~ theo
+< I've tuned a piano that's never been played. It said thank you
+* > In which key? [reputation+7]
+    < In yours
+    < It's the one with all the *sharps*
+* > Look at me in daylight. I'm on the roof [exposure+7]
+    < I've walked into a lamp post
+    < It's an E. It was worth it
+* > What's number fourteen? [thrill+7]
+    < Send this without checking it first
+    < Oh no
+    < Oh, *good*
+
+:: echo_ivy {if end=rules or end=donkeys or end=june}
+~ ivy
+< THERE IS A RULE ABOUT TELEPHONES AT BREAKFAST
+* > Which one? [reputation+7]
+    < You've got to ring me
+    < I've just made it up. I'm having two eggs
+* > I'm sliding down the banister. Bare [thrill+7]
+    < Mind the knob
+    < I polished it. I thought to myself, *Sunday*
+* > I've forgotten something again [exposure+7]
+    < I can see that from here
+    < Marmalade's behind the clock
+
+:: echo_major {if end=donkeys or end=theo or end=rules}
+~ major
+< BICKERSTAFF HERE. REHEARSAL AT SIX. BRING YOUR B FLAT
+* > It's a bit cold today [exposure+7]
+    < THEN IT'LL BE A B
+    < CAPITAL. NOBODY'S *GOT* A B
+* > How many are coming? [reputation+7]
+    < ALL OF THEM. AND THE DONKEYS
+    < I'VE WRITTEN THEM IN. THEY COME IN WHENEVER
+* > I can do a drum roll with my knees [thrill+7]
+    < GOOD GOD
+    < *AGAIN*, MADAM
