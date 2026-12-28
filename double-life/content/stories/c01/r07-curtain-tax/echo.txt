@@ -1,0 +1,79 @@
+:: hook
+~ collector
+< To the owner of the red curtains. You're in arrears, {name}. One thousand and ninety-six evenings of closed curtain, payable in kind
+~ collector
+< We've got drawings. They're very good. You drop the left stocking first
+* > I know nothing about any stockings. [leverage+7]
+    < Page nine
+    < You hum while you're doing it
+* > In KIND? How does one pay that? [exposure+7]
+    < Lamp behind, nothing in front
+    < Payment by instalments is possible
+* > THEN BRING CHAIRS! [thrill+7]
+    < We've got chairs
+    < We've had chairs for three years
+
+:: echo_nuwan {if end=open or end=pane}
+~ nuwan
+< I'm standing downstairs with the shopping, {name}. Your lamp's lit. I know that I live here. I'd just like to look for another five minutes
+* > Come up. It's getting cold. The soup, I mean. [reputation+7]
+    < One minute
+    < There. Now you've bent down for the lid. Thank you
+* > Then I'll do the left stocking. [exposure+7]
+    < I've dropped the eggs
+    < All of them
+* > FIVE MINUTES! AND THEN I'LL COME DOWN AND GET YOU! LIKE THIS! [thrill+7]
+    < Lionel says take your time
+    < Row A says take your time
+
+:: echo_malkanthi {if end=walk}
+~ malkanthi
+< The sailor's asked me to go round with him tomorrow evening, dear. Just the two of us. Blossom's going to walk twenty metres behind and pretend that she's a tourist. What does one WEAR
+* > Two buttons undone. The mole's got to show. [reputation+7]
+    < Two! At my age!
+    < I've tried three
+* > What I wore. [exposure+7]
+    < He's got a weak heart
+    < I'll ask him
+* > EVERYTHING OPEN AND FULL SAIL! [thrill+7]
+    < Blossom's got the hiccups again
+    < She's writing that down
+
+:: echo_aubrey {if end=tax}
+~ aubrey
+< To the Office. I'm in arrears by one evening. It was raining. I'd like to pay double today and ask what one does if one's got no buttons left
+* > Sleeves, Aubrey. There are always sleeves. [leverage+7]
+    < Of course. Sleeves
+    < They're coming up rather well
+* > Then I'll come by. I'll show you what comes after buttons. [exposure+7]
+    < How regr
+    < How very kind
+* > THEN IT'S TIME FOR THE HAT! [thrill+7]
+    < Which one
+    < The one with the ostrich? In DAYLIGHT?
+
+:: echo_lamp {if end=lamp}
+~ nuwan
+< I've found an island without a name. It's got a hollow on the south side, one could lie down in that. I've got to enter something. How's the lamp
+* > It's burning. It's asking about you. [reputation+7]
+    < Tell it four hundred and six miles
+    < I can still see it. Don't work it out
+* > It's standing behind me. I've got nothing on. Draw THAT. [exposure+7]
+    < I've entered it
+    < The name can't be put on an official chart
+* > THEN COME HOME AND SHOW ME WHERE THAT HOLLOW IS! [thrill+7]
+    < The captain's asking what the shouting is
+    < In March, {name}. I've asked. In March
+
+:: echo_drawn {if end=drawn}
+~ aubrey
+< A small complaint. Row four says that the shadow looked out of the window yesterday. That isn't possible, as there's no window. Kindly keep to the programme
+* > It won't happen again. [reputation+7]
+    < I'm so glad
+    < You sound quite flat, my dear. That's good
+* > What did it see? [leverage+7]
+    < Nothing
+    < A kite. It's being dealt with
+* > PULL OUT THE NAILS! [thrill+7]
+    < There are four hundred and eleven of them
+    < Four hundred and ten. Where's the other one
