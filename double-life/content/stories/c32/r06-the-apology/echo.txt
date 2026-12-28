@@ -1,0 +1,56 @@
+:: hook
+~ sorry
+< Good evening, {name}. I'm so sorry to disturb you. This is blackmail. I've brought rum
+~ sorry
+< I'm outside on your terrace. I've knocked. Rather quietly, I'm afraid
+* > How long have you been standing there? [reputation+7]
+    < Only an hour. I didn't like to interrupt
+* > What do you want? [leverage+7]
+    < Something quite dreadful. On the beach road. I'd rather put that in writing
+    < I apologise in advance for the drums
+* > COME IN! WHAT KIND OF RUM? [thrill+7]
+    < Twenty-one years old
+    < You weren't meant to be PLEASED
+
+:: echo_him {if end=him or end=draw}
+~ tobias
+< I've put the broom away. The grass is asleep. I wanted to ask you something and it isn't in the book
+* > Is it a long question? [exposure+7]
+    < It's got one word. It's "now?"
+* > Are you sorry? [reputation+7]
+    < Not in the least. I've checked twice
+* > I'M ON THE ROLLER! IT'S STILL WARM! [thrill+7]
+    < I'm running. I've lost my hat
+    < Leave it
+
+:: echo_win {if end=win or end=law}
+~ ottoline
+< Good evening, dear. Sylvester would like to describe your knee again next Sunday. There were letters
+* > Which one? [exposure+7]
+    < The one with the comma
+* > What's in the second book now? [leverage+7]
+    < Recipes. And one other thing. He said it on air, you know. Finally
+* > I'LL COME AS I AM! [thrill+7]
+    < We'd counted on that. The chair's been wiped
+
+:: echo_trophy {if end=trophy}
+~ sorry
+< It's nearly five. I've got the soft cloth. Which side did they put you?
+* > Facing the window. I can see yellow. [exposure+7]
+    < She's put a lamp in it. For the nights
+* > Did you oil the castors? [leverage+7]
+    < Yes. Four of them. And the hinge
+* > TODAY! OVER THE WALL! [thrill+7]
+    < There are eleven people on the other side with their hands up
+    < They're ready
+
+:: echo_light {if end=light}
+~ sorry
+< Good evening. This isn't Tobias. Could you bring a thermos tonight? We can't drink it, but we like the steam
+* > How many cups? [reputation+7]
+    < Twenty-two. He's bringing his own. He's so proud of it
+* > Who's winning? [leverage+7]
+    < Nobody's asked that since 1961
+* > I'M BRINGING THE WHOLE VILLAGE! [thrill+7]
+    < They're here already
+    < They've just not noticed yet
