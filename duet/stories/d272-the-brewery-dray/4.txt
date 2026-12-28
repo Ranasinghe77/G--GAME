@@ -1,0 +1,79 @@
+== 4 | The Square | dray-square
+
+:: the_market_square
+{if high_street}
+You come off the high street into the square with the sausages still round Duke's neck and half the high street walking behind the dray.
+{elif back_lanes}
+You come up from the bridge into the square from the back, the old way, with the cat on the barrels and the whole river behind you.
+{/if}
+The market square. Huge. Packed. Stalls round the edge. A band on a stage. Brass. Loud. Playing. And bunting. And flags. And the whole town in it. Thousands. Waiting for the dray.
+And the dray comes in. And the square sees it. And the band stops. And starts again. Louder. A march. And the crowd parts. And the horses walk through it. Slowly. Huge. With the barrels. And you. On top. In copper. In the blazing sun.
+And at the far side of the square, the pub. Big. Red brick. With its doors wide. And in the doorway, the landlady. Sixty. Wide. Grey. In a black dress. With her arms folded. Wenna. Waiting for the last barrel.
+And she sees you. On the barrels. In copper. And unfolds her arms. And laughs.
+wenna: Thirty years, she says. That beer's been on my bar. Thirty years. And I've never been to the brewery. Not once. And now the brewery's come to me. And brought you.
+And Godfrey stops the horses. In front of her pub. And looks back at you. And says: Last barrel here. Then back to the yard. That's the round.
+And beyond the square, at the edge of the town, the road out. To the water meadows. Green. Flat. Gold. Going down to the river. Where Duke and Bramble graze on their days off. And the horses' heads are turned that way. Both of them. Ears forward.
+? The huge packed market square has stalls round its edge, a loud brass band on a stage, bunting, flags and thousands from the town waiting, and when the dray comes in the band stops and restarts louder with a march as the crowd parts for the huge slow horses, the barrels and you on top in copper in the blazing sun, while in the doorway of the big red brick pub on the far side the wide grey sixty-year-old landlady in a black dress unfolds her arms laughing to say the beer's been on her bar thirty years and she never once went to the brewery and now it's come to her and brought you, and the drayman stops before her pub saying last barrel here then back to the yard and that's the round, as both horses turn their heads with ears forward towards the road out of town to the green flat gold water meadows by the river where they graze on their days off.
+* Hand Wenna the last bottle and ride the dray back to the brewery. [back_to_brewery] -> the_tap_room
+* Let the horses have their heads and take the road to the water meadows. [to_meadows] -> meadows_end
+* Pull Wenna up onto the barrels and take her back to the brewery with you. [took_wenna] -> the_tap_room
+
+:: the_tap_room
+{if took_wenna}
+You lean down and pull Wenna up onto the barrels, in her black dress, and she screams and laughs and sits beside you, and the whole square follows the dray back to the brewery to see her get there at last.
+{/if}
+The dray comes back into the brewery yard. Empty. Light. Rattling. With the horses tired. And sweating. And the crowd behind it. The whole town. Following. Pouring through the gates. Filling the yard. Thousands. Under the chimney.
+And Maudie is there. In her rubber boots. On the steps of the tap room. With a last barrel. The hundredth. Beside her. With a wooden mallet. And a brass tap.
+And Godfrey stops the horses. In the middle of the yard. Where he started. And sits there. On the seat. With the reins. And doesn't get down. For a moment. And then he does. Slowly. And goes to Duke's head. And Bramble's. And stands there. With his hands on their noses.
+And the yard goes quiet. Because the yard knows.
+And Maudie looks at you. On the dray. In copper. Dusty. Glowing. With the empty crate beside you.
+maudie: A hundred years, she says. And one round. And look at them. And she nods at the yard. The whole town.
+And she holds up the mallet.
+? The empty dray comes back light and rattling into the brewery yard with the horses tired and sweating and the whole town pouring through the gates behind it to fill the yard in thousands under the chimney, where your friend stands in rubber boots on the tap room steps beside the hundredth barrel with a wooden mallet and a brass tap, and the drayman stops the horses in the middle of the yard where he started, sits on the seat with the reins a moment, then climbs down slowly to stand at Duke's and Bramble's heads with his hands on their noses as the yard goes quiet because it knows, and your friend looks at you on the dray in copper, dusty and glowing beside the empty crate, says a hundred years and one round and look at them, nodding at the whole town in the yard, and holds up the mallet.
+* Climb onto the hundredth barrel and lead the toast. [led_toast] -> toast_end
+* Climb down and go to Godfrey and the horses. [to_godfrey] -> last_round_end
+* Take the mallet when Maudie holds it out to you. [took_mallet] -> crest_end
+
+:: toast_end
+You stand on the last barrel in the brewery yard and lead the whole town in the hundredth toast, and the old chimney blows its whistle for you.
+You climb down from the dray. And up onto the hundredth barrel. On the tap room steps. In copper. Above the whole yard. And Maudie knocks the tap in. With the mallet. One blow. And the beer comes. Gold. Into a glass. And she hands it up. To you.
+And you hold it up. Over the yard. Over the whole town. In the sun. In copper. Standing on the barrel.
+And the yard holds up its glasses. Its bottles. Thousands. All at once. And waits.
+And you say it. As loud as you can. A hundred years!
+And the yard says it back. Thousands of voices. In the brick yard. Under the chimney. A hundred years! And drinks.
+And at the top of the chimney, the brass whistle goes. Somebody's pulled it. For the first time in fifty years. Long. High. Screaming. Over the yard. Over the town. Over the river. And the town hears it. All of it. And cheers. And the band in the square, which can hear it, starts to play.
+And you stand on the barrel with your glass in the air while the whistle screams, and Godfrey lifts his bowler hat to you from the horses' heads, and Wenna in her black dress cries into her first ever pint at the brewery, and the whole town drinks the hundredth barrel dry before the sun goes down behind the chimney.
+!end the_hundredth_toast
+
+:: crest_end
+The head brewer pins the brewery's old brass crest on you in the tap room and asks you to lead the dray round the town every year from now on.
+You take the mallet. In copper. On the dray. And Maudie looks at you. And nods. And you climb down. And go to the hundredth barrel. And knock the tap in. One blow. And the beer comes. And the yard cheers.
+And afterwards, in the tap room, when the yard is full and loud and singing, Maudie takes you to the wall behind the bar. Where there's a glass case. Old. Dusty. And in it, a crest. Brass. Round. The brewery's. A hundred years old. The one the first drayman wore on his apron. On the first round.
+And she opens the case. And takes it out. And pins it on you. On your copper swimsuit. Over your heart. Heavy. Warm from the room.
+maudie: A hundred years, she says. And there's always been a drayman. And Godfrey's done. And the horses don't want anyone else. I asked them. And she laughs. But they let you on. All day. They've never let anyone on.
+And Godfrey comes in. From the stables. And sees the crest. On you. And takes off his bowler hat. And puts it on your head.
+godfrey: Next year, he says. You drive. I'll ride on the barrels.
+And the next summer, on the brewery's hundred and first birthday, the dray goes out through the gates with two shire horses in front, a woman in a copper swimsuit and a bowler hat on the driver's seat with the reins in her hands and a brass crest over her heart, and an old man in a leather apron sitting on the barrels behind her, handing out the bottles.
+!end the_brewery_crest
+
+:: meadows_end
+The shire horses turn off the road into the water meadows, and you ride the empty dray away along the river, far from the party, in the evening light.
+You let the horses have their heads. In copper. From the barrels. And Godfrey feels it. Through the reins. And looks at you. And at the horses. And lets the reins go slack. And Duke and Bramble turn. Away from the pub. Away from the square. Out of the town. Down the road. To the water meadows.
+And the square watches you go. Silent. Then laughing. Then cheering. And Wenna in her doorway shouts: Bring my barrel back!
+And the dray goes down the road. Out of the town. And through the gate. Onto the grass. And the iron wheels go quiet. On the grass. And the horses walk. Slowly. Into the meadows. Green. Gold. Long grass. With the river beside. Wide. Slow. Bright.
+And the noise of the town fades. The band. The crowd. All of it. Behind the trees. Gone.
+And it's just the dray. And the horses. And Godfrey. And you. On the barrels. In copper. In the long gold light of the evening. With the river going by. And the swallows. And the smell of the grass.
+And it's the freest you have ever felt.
+And the horses stop by the river under the willows, and put their heads down, and graze, and Godfrey climbs down and unhitches them, and lets them go into the meadow, and sits down on the grass with his back against the dray wheel, and you sit beside him in copper, and you open the very last bottle and share it, and he says it's the best round he ever did, and the horses don't know it was the last, and he's never going to tell them.
+!end the_water_meadows
+
+:: last_round_end
+The old drayman takes the horses round for the very last time with you beside him, and leaves the reins on the stable door.
+You climb down. From the dray. In copper. And go to Godfrey. At the horses' heads. And stand beside him. And put your hand on Bramble's nose. Warm. Soft. And Godfrey doesn't say anything. And neither do you.
+And the yard watches. Silent.
+And then Godfrey takes the horses. By their bridles. And walks them. Slowly. Across the yard. To the stables. And you walk with him. On the other side. With your hand on Duke's shoulder. In copper. And the crowd parts. And lets you through.
+And it's a little sad. The last round. Forty years. Ending. In the evening light. In the brick yard.
+And it's lovely. The horses' hooves on the cobbles. Slow. The smell of malt. The quiet crowd. The gold light on the chimney.
+And at the stable door, Godfrey stops. And unbuckles the harness. Piece by piece. With the brasses jingling. And hangs it on its hooks. And takes the reins. And looks at them. For a long time. In his hands. Old leather. Worn smooth.
+And he hangs them on the stable door, on the nail where they've hung every night for forty years, and touches his bowler hat to the horses, and to you, and walks out through the crowd, and the whole yard, the whole town, starts to clap, slowly, and doesn't stop until he's gone through the gates, and the horses in the stable put their heads over the door and watch him go.
+!end the_last_round
