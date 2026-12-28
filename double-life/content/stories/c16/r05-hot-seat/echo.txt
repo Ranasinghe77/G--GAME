@@ -1,0 +1,62 @@
+:: hook
+You're lying in bed, and you're melting.
+It's not unpleasant. You're made of ice, it's a very good likeness, there's a small lamp inside you, about where one's breakfast goes. You're bare, of course. There's a drip running down your hip, it's taking its *time*.
+Somebody's put a bucket under you. There's a kitchen chair sitting on the edge of the bed. It's holding a thermometer.
+? "Say something," says the chair. "Something true. Then I'll know if you're done." You've gone pink, one can see it right through you.
+* "I'm not wearing anything, and I quite like it." [exposure+7]
+    "Thirty-six point six," says the chair. "Perfectly *normal*." It'd blushed at the back rest.
+* "I'll RUN! I'll run ALL OVER the FLOOR!" [thrill+7]
+    You had. You'd gone under the door. The chair'd come after you with a mop.
+* Refuse. "I'm not a soup." [leverage+7]
+    "That's what the soup said," the chair'd told you. It'd added *cardamom*.
+
+:: echo_ilta {if end=tell or end=dark or end=seat or end=understudy}
+~ ilta
+< Good morning. This is Ilta. I'm talking and the telephone's writing. It smells of snow
+* > It's grey. There's a crow. I'm still in bed, with nothing on [exposure+7]
+    < What sort of grey?
+    < You breathed in too early. You've got *socks* on
+* > Did you sleep? [reputation+7]
+    < Like a dog. It was on me
+    < I dreamt that I saw something. It was your elbow
+* > Have you still got the recording? [leverage+7]
+    < Oh, that. I taped the radio over it
+    < There's a lovely *polka* on it now
+
+:: echo_eero {if end=thumb or end=sledge or end=dark}
+~ eero
+< Minus 12. Good ice. I wanted to say that
+* > Is that all you wanted to say? [thrill+7]
+    < No
+    < I've been standing here for *twenty minutes*
+* > I'm two and a half thumbs. Bare. From the window [exposure+7]
+    < I can see that
+    < I've dropped the saw. It was *four*
+* > You've got frost in your beard [reputation+7]
+    < How do you know?
+    < It's gone now
+
+:: echo_tuuli {if end=dark or end=dome or end=thumb or end=seat}
+~ tuuli
+< i woke up by myself!! is that what that's LIKE
+* > What time is it? [leverage+7]
+    < tuesday
+    < i think it's *tuesday*
+* > Go back to sleep. I'll do it. I'm up anyway, bare and all [exposure+7]
+    < ok
+    < zzz. i typed that. i can't help it
+* > There was something green just now [thrill+7]
+    < i know
+    < it's not me!! i'm in *BED*
+
+:: echo_chair {if end=sledge or end=understudy or end=dome or end=tell}
+~ chair
+< 21 degrees. Somebody's sitting on me. It's a cat
+* > What's it saying? [leverage+7]
+    < Nothing. It's telling the truth
+* > I miss you a bit. My behind does [exposure+7]
+    < 24 degrees
+    < That was *true*. I've gone and got warm all the same
+* > Are you still cross with me? [reputation+7]
+    < No
+    < Tsss. All right. On Fridays
