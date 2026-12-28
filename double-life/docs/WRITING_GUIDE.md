@@ -37,6 +37,7 @@ Every chapter ends on a cliffhanger, a reveal or a dangerous choice.
 ## 3. Voice and style
 
 - Second person, present tense. "You". The first line starts in the middle of the tension. No weather reports, no waking up, no "it was a night like any other".
+- **The answer to a reply is present tense, too** ("He looks up", not "He'd looked up"). "There'd been", "he'd got", "you'd not known" are banned as a habit. No stretched shouting (NOOOOO), one or two words in capitals are loud enough. Not every scene needs the same four replies (strip, shout, detective, refuse): mix kinds, lengths and tones. Write people as they really speak English: "she has", "he's holding", "nobody moves", not "one's got to".
 - She is 24, bold, clever, playful, and funny. She likes being looked at and knows it. She is never stupid, never helpless, never a victim for long. Use `{name}` where people would really say a name, about 8 to 25 times in the file set.
 - **Never describe her hair, skin, eyes or figure** (the player picks her look). Never give her a fixed profession, home town, parents or a past that other stories would contradict. A reason for being here tonight is enough. In a couples story the partner belongs to that story only.
 - Write for a phone: paragraphs of 1 to 4 sentences, most under 50 words, none over 90. Chat messages short, like real ones.

@@ -6,13 +6,13 @@
 It's the lowest that it ever gets. There's no sound at all. The whole sea's gone, right back over the edge, and what it's left lying there is you.
 You're standing on the deck of the *Good Cause*, at the rail.
 {if way=walk}
-You've been driven back here by the whole front. Your feet are sore, there's a second line of prints beside your first. {drummedhymn or marchedband ? The band's come along. The tubas are full of sand. | {ranhorses or walkedtape ? Somebody's brought the horses, they're looking for the finish. | They've got their sandwiches with them.}} {threetruths ? They know it all already. They only want to see it. | {tookmicrophone ? *I'm standing on*, you'd yelled. It's still hanging there. | Clemmie's cable is trailing after her with a deckchair in it.}}
+You've been driven back here by the whole front. Your feet are sore, there's a second line of prints beside your first. {drummedhymn or marchedband ? The band's come along. The tubas are full of sand. | {ranhorses or walkedtape ? Somebody's brought the horses, they're looking for the finish. | They've got their sandwiches with them.}} {threetruths ? They know it all already. They only want to see it. | {tookmicrophone ? *I'm standing on*, you yelled. It's still hanging there. | Clemmie's cable is trailing after her with a deckchair in it.}}
 {/if}
 {if way=stay}
 {strippedship ? She's got no furniture any more. She sounds different when somebody knocks on her. | {threwgowns or soldgowns ? They're standing on silk, up to the horizon. | Someone's hung your captain's hat back on you.}} {toldauction ? The woman with the five-pound note's still there. She's got the seahorse in her apron. | {soldhours ? You've got nine sheep on Tuesday. | The hammer's lying on the deck. You keep stepping over it.}}
 {/if}
 {if way=tower}
-{readbook or shoutedbook ? They've got the book with them, they'd unscrewed the chain. | {foundsignature ? You've still got pencil on your thumb. It's the loop of an N. | You've got a chain mark round one ankle.}} {toldfrench ? The French are standing a bit apart, with their caps on. | {wavedcounted ? *Fifty.* You've still got it in your shoulders. | There's a seal who's come along. Nobody's said anything to him.}}
+{readbook or shoutedbook ? They've got the book with them, they unscrewed the chain. | {foundsignature ? You've still got pencil on your thumb. It's the loop of an N. | You've got a chain mark round one ankle.}} {toldfrench ? The French are standing a bit apart, with their caps on. | {wavedcounted ? *Fifty.* You've still got it in your shoulders. | There's a seal who's come along. Nobody's said anything to him.}}
 {/if}
 And there's everybody. It's three and a half thousand people, right round the hull, in a circle, on foot, on horses, on tractors. They've put their heads back. You're naked, you're six metres up on a white stage in the morning sun, there's sand and salt and mud on you, and there isn't one cloud, one mast, one flag that you could stand behind.
 The circle's opening. It's seven people, they're walking in single file, in boots, in old blue jerseys, and they're carrying a ladder.
@@ -26,8 +26,8 @@ One's got a radio on a strap. He's lifted it to his mouth. He's coughed.
 "Weather," says Noel Renouf to the toolbox.
 "Visibility," says Peggy Le Sueur. She hasn't got a cough. "Good."
 They've been taking turns. It's all of them. Your blackmailer's got seven heads and three survival suits.
-"Since the first spring," says Peggy. She doesn't raise her voice, it carries of its own accord. "Tom saw you, he was out for bass. There was a naked woman going up and down on a boat with lights. He thought it was a mermaid. Then he read the name on the stern." She's looking up at you, she's got very pale eyes. "Two years, we've been waiting. We'd thought: *she'll say something*. Every Sunday I asked you. We'd thought: *she's young. She'll be swimming in one night, and it'll come to her*."
-You can't say anything. They'd known it at every gala. They'd stood at the back in their jerseys and clapped.
+"Since the first spring," says Peggy. She doesn't raise her voice, it carries of its own accord. "Tom saw you, he was out for bass. There was a naked woman going up and down on a boat with lights. He thought it was a mermaid. Then he read the name on the stern." She's looking up at you, she's got very pale eyes. "Two years, we've been waiting. We thought: *she'll say something*. Every Sunday I asked you. We thought: *she's young. She'll be swimming in one night, and it'll come to her*."
+You can't say anything. They knew it at every gala. They stood at the back in their jerseys and clapped.
 "We never wanted any money from you," says Noel, very fast, he's got red ears. "It's not that sort of blackmail. We only wanted you to be out here once. When it's gone."
 !heart off
 Three and a half thousand people are holding their breath. You can feel all of them on your bare skin, your knees are trembling, there's nothing left of your secret but you. "Well, miss?" says Peggy Le Sueur. "We've got the ladder. It goes up, and it goes down."
@@ -37,8 +37,8 @@ So this is what your blackmail looks like by daylight: it's got darned elbows. Y
 * Climb down. Bare, backwards, rung by rung, till you're standing in front of the seven of them. "I'm sorry." [reputation+20, exposure+20, climbeddown] -> g2_seven
     It's a very long ladder if one's going down it backwards with nothing on and three and a half thousand people below. You look at the rungs. They're worn hollow in the middle.
     Then there's sand. You turn round. They're standing there in a row, there's not a metre between you.
-    "I'm sorry," you say. "I stole your boat." There's more you'd wanted to say. That's all that there was in it. You're so hot that the salt's crackling on you.
-    Old Tom's scratched his chin. "Well," he says to Peggy, "that's what we'd said she'd have to say." He sounds almost disappointed. "Now what do we say?"
+    "I'm sorry," you say. "I stole your boat." There's more you wanted to say. That's all that there was in it. You're so hot that the salt's crackling on you.
+    Old Tom's scratched his chin. "Well," he says to Peggy, "that's what we said she'd have to say." He sounds almost disappointed. "Now what do we say?"
 * "Then come UP, all SEVEN of you! It's YOURS!" Pull them up over the rail! Bare! "WHO wants to steer?" [thrill+20, leverage+17] -> g2_rail
     "In our BOOTS?" says one of the brothers.
     "In your BOOTS!" You've got him by the jersey, you're hauling, he's flying over the rail, there's the next one! "Mind the CARPET!" "SOD the carpet!" There's a cheer going up, right round the ship! You're standing there with your legs apart, naked, scarlet, sweat in your eyes, heaving in one lifeboatman after another like sacks of flour. "WELCOME ABOARD!"
@@ -48,13 +48,13 @@ So this is what your blackmail looks like by daylight: it's got darned elbows. Y
 * Hold on to the rail. "Read it out. My weather. All of it. The entire two years. And I'll stand here." Bare. [exposure+20, reputation+17] -> g2_rail
     They look at each other. They've got it in an old logbook, in oilcloth.
     "Third of May," reads one of the young women. "'Owner on board. Rising. Dancing by herself.' Ninth of June. 'Owner on board. Rain. Crying a bit, we think. Good.'" They're passing it along. "November. 'Gala. Said *any day now*. Falling.' February." That's Noel's turn. He's handed it on.
-    You're standing there. You'd thought that you'd been alone. You feel each day going over your naked skin, one like hail and one like sun, three and a half thousand people are listening to the weather that you were, and you're redder than any warning light.
+    You're standing there. You thought that you were alone. You feel each day going over your naked skin, one like hail and one like sun, three and a half thousand people are listening to the weather that you were, and you're redder than any warning light.
     "'Twenty-seventh of July,'" Peggy's reading. That's today. "'Owner on deck. *Hasn't run away*.'"
 * Refuse to choose between up and down. Sit on the rail. Wait. It's their turn for once to stand about not knowing. [leverage+17, thrill+18] -> g2_seven
     It's quite a cool rail. You're swinging your bare legs.
     They wait. They're good at that. You wait. A minute's a long time with three and a half thousand people in it. There's a horse that's sighed.
-    You'd wanted to look superior. It's only that one gets redder when one isn't doing anything, and it's a well-polished rail, and you've got sweat on your thighs. You're feeling how you start to slide. You're squeezing your knees together. "Take your time," says Peggy.
-    *Squeeeeeeak.*
+    You wanted to look superior. It's only that one gets redder when one isn't doing anything, and it's a well-polished rail, and you've got sweat on your thighs. You're feeling how you start to slide. You're squeezing your knees together. "Take your time," says Peggy.
+    *Squeak.*
     You've gone down the ladder without touching a single rung. You're sitting in the sand in front of fourteen boots. "Down it is, then," said old Tom, and has entered it in the log.
 
 == 4 | Slack | twenty to nine, the sea can't make up its mind | giles smile, noel soft
@@ -66,7 +66,7 @@ You're standing there on the sand, bare, before seven people in jerseys, and all
 {climbeddown ? *Now what do we say?* Nobody's found anything yet. | You've got sand on your behind, and the Commodore's pointing it out to somebody.}
 Then there's somebody coming through. He's saying, "Excuse me, excuse me, just a moment." It's Giles Marquand, your treasurer, he's got his blazer on and his trousers rolled up, and he's got an envelope. He's smiling so much that one can see his gums.
 !heart
-"Ladies and gentlemen!" He's put his arm round your bare shoulders. It's damp. "She's not well! She's confused, she's been in the water. It's quite simple. The money was there. It was taken out in small sums, by somebody with access to the shed." He's got the letters out. You know them. You'd seen them in March, he'd shown you them, *just in case*. You'd said, "That's horrible, Giles." You hadn't said no. "I've got proof in writing. It grieves me. Mrs Le Sueur has got a problem. It comes in bottles."
+"Ladies and gentlemen!" He's put his arm round your bare shoulders. It's damp. "She's not well! She's confused, she's been in the water. It's quite simple. The money was there. It was taken out in small sums, by somebody with access to the shed." He's got the letters out. You know them. You saw them in March, he showed you them, *just in case*. You said, "That's horrible, Giles." You hadn't said no. "I've got proof in writing. It grieves me. Mrs Le Sueur has got a problem. It comes in bottles."
 It's quite silent.
 Peggy Le Sueur isn't saying anything. She's gone grey. "That was in ninety-eight," she says at last. "When we lost the Marie. That was one winter." She's looking at her boots. She's fetched four hundred people out of the sea, and she's standing there and one can see it working, how three and a half thousand pairs of eyes are swinging round, from you to her. It's such a relief, that's what's so vile about it. It's getting cool on your skin.
 "All that you've got to do is nod," Giles is whispering, his lips are touching your ear. "We'll be out of it. That's what they do in the end, the likes of them. They'll believe it. I've got the crew's blackmail on tape. We'd have them all. Then you'll go on board and get yourself something nice to wear."
@@ -77,16 +77,16 @@ It's a lie with an envelope round it. He'd even have the blackmail pinned on her
     It's good paper. It takes a lot of chewing.
     There's nobody who says a thing. You're standing there naked with your cheeks full and look at Peggy. You've got tears in your eyes, that's partly the ink. "No," you say with your mouth full. "NO. She's never taken a penny. I did. He did the sums, and I wrote my name under it."
     You swallow. It's going down like a stone. You're burning, you're the only spot of colour on two miles of sand.
-    "And she knows it," you say to Giles. "They've all known it. She could've said it any Sunday." Peggy's raised her head. "I'd have liked the second one back," she said hoarsely. "I'd wanted to correct the spelling."
+    "And she knows it," you say to Giles. "They've all known it. She could've said it any Sunday." Peggy's raised her head. "I'd have liked the second one back," she said hoarsely. "I wanted to correct the spelling."
 * "GILES! What've you got in your SOCK?" Grab him by the ankle! Upside DOWN with him! Bare! "SHAKE him!" Everybody! [thrill+20, leverage+18] -> g3_table
     "That's an INVASION of my SOCK!" squeals Giles.
     You've got the left leg, the brothers have got the right one. He's hanging! "SHAKE!" There's a pen. There's a comb. There's a hip flask, clonk, with his monogram on it, that's going to go down well. "AHA!" roars the crowd. "HARDER!" You're shaking him like a rug, bare feet braced in the wet sand, scarlet, hair in your mouth.
     There it is! It's small and black, it's got a rubber band round it! The second set of books!
     "Read it OUT!" You've got it! You're holding it up! "'Chairwoman: ONE YACHT! Treasurer: ONE VILLA!' GILES! You've got a VILLA?"
-    "It's only a SMALL one," comes a voice from below. They'd let go of him. He was standing on his head in a tide pool for quite a while. There was a crab that'd wanted to know more about it.
+    "It's only a SMALL one," comes a voice from below. They let go of him. He was standing on his head in a tide pool for quite a while. There was a crab that wanted to know more about it.
 * Step out from under his arm. Stand beside Peggy. Bare, close. [exposure+19, leverage+18] -> g3_table
-    She's half a head shorter than you. You'd never noticed that.
-    You feel her sleeve against your bare arm, it's scratchy, it's shaking. You'd thought that it was the wind. You take a small step forward. So now it's you whom they're staring at, all of them, you're standing in it as one stands in front of somebody when a stone's coming. It's hot. It hits you on the stomach, on the throat. You're keeping still.
+    She's half a head shorter than you. You never noticed that.
+    You feel her sleeve against your bare arm, it's scratchy, it's shaking. You thought that it was the wind. You take a small step forward. So now it's you whom they're staring at, all of them, you're standing in it as one stands in front of somebody when a stone's coming. It's hot. It hits you on the stomach, on the throat. You're keeping still.
     "She's drunk one winter," you say. "I've been drunk for two years." You'd have liked it to come out a bit louder.
     There's nobody moving. There's only Giles, he's looking for his smile, he's patting his pockets. "You don't have to do that," Peggy says out of the corner of her mouth. "Yes," you say. "It's eleven minutes. I can manage that."
 * Refuse to go through all that. You're so cold. It'd be over. Look at the sand, and nod. [leverage+6, thrill+9] -> z_dry
@@ -102,10 +102,10 @@ Noel Renouf's stopped in the wheelhouse. He's the mechanic. He's kneeling, he's 
 "You've seen that, then," he says to the plate.
 !heart
 "What is it?"
-"That's her number." He's got oil on his ears, he's looking at everything except for you. "They've all got a number, lifeboats. Tom screwed it on at Whitsun. We'd come out here sometimes. When you weren't. We'd only sit here." He's swallowing. "We'd worked it out. Where the stretchers'd go. She's got a good heart, this boat, it's only that nobody's ever asked her anything."
-You hadn't known that you could get any redder. You'd been dancing about in here, naked, on Tuesdays, and on Wednesdays seven people with wet feet sat on your white sofa and pretended to have a lifeboat.
+"That's her number." He's got oil on his ears, he's looking at everything except for you. "They've all got a number, lifeboats. Tom screwed it on at Whitsun. We came out here sometimes. When you weren't. We'd only sit here." He's swallowing. "We worked it out. Where the stretchers'd go. She's got a good heart, this boat, it's only that nobody's ever asked her anything."
+You hadn't known that you could get any redder. You were dancing about in here, naked, on Tuesdays, and on Wednesdays seven people with wet feet sat on your white sofa and pretended to have a lifeboat.
 "In February," you begin.
-"I was all right," says Noel quickly. "I'd got the lamp."
+"I was all right," says Noel quickly. "I had the lamp."
 "Ahem," says somebody. It's Giles Marquand, your treasurer, he's stuck his head through the hatch, he's got an envelope and a smile. "Just between ourselves. I've had a word with the constable. They've confessed, haven't they? In front of everybody. Seven counts of blackmail, trespass, one carpet. I've got it on tape." He's holding out a pen to you. "You press charges. Then nobody'll ever talk about money any more. They'll be locked up by lunch. You sign here."
 There's a pen. It's quite still in the wheelhouse. Seven people in socks are looking at you, and behind them the island's looking, through all that glass. You're standing there bare. It's so tempting that you're feeling sick. *You'd have the boat.*
 Noel's still got his hand on the brass plate. He's not taking it away. He's gone white under the oil.
@@ -116,21 +116,21 @@ Seven blackmailers in socks. One signature, and it'd be your secret again.
     It's a good firm back. You're writing in capital letters. You're reading it out as you go along, so that they can hear it at the back: "TWO million SIX hundred THOUSAND. RECEIVED WITH THANKS. TWO YEARS LATE." You're standing there naked with one knee against his blazer. You're trembling so much that the full stop's gone through the lining.
     There's a silence. Then somebody's blown his nose, it's old Tom.
     "That's not legal," says Giles from below. "It's on a jacket."
-    "Then we'll hang it up," said Peggy Le Sueur through the hatch. She'd come up after all. She was looking at your handwriting. "You've got a nice S," she said. It was the first nice thing that she'd ever said to you. You'd gone off like a rocket.
+    "Then we'll hang it up," said Peggy Le Sueur through the hatch. She came up after all. She was looking at your handwriting. "You've got a nice S," she said. It was the first nice thing that she ever said to you. You went off like a rocket.
 * "Constable! COME IN! I'd like to confess TOO! And I'll have THAT recorded!" Bare, both wrists out! "Handcuffs, PLEASE!" [thrill+20, exposure+18] -> g3_table
     He's a very young constable. He's never arrested anybody. He's got a bicycle clip on.
     "Which one of you," he says.
     "ME!" "US!" say seven people. "HE'S got a VILLA!" "Where'd you like me to START?" you're shouting, you've got him by the notebook, naked, burning, "TWO MILLION! Write it DOWN! One WINE cooler!" "We took the TOWELS!" "I've got the TAPE!" cries Giles. "He's got the TAPE! Arrest the TAPE!"
-    He's only got the one pair. He's got nine people. He'd done what he could.
+    He's only got the one pair. He's got nine people. He did what he could.
     In the end you were standing there in a circle, chained together with a ship's rope, a brother, a sister, Tom, you in the middle of it with nothing on, and the constable had got caught up in it as well. "Is anybody," he asked, "not guilty?" The horse had put up its head.
 * Give the pen to Noel. "You write it. What do YOU want? Not for me. Not for the boat. YOU." Bare, wait. [leverage+18, reputation+18] -> g3_table
     "Me?" he says to the pen.
     It's the first time that anybody's asked him. One can see it. He's turning it round and round, he's leaving black fingerprints on all that gold. There are thousands of people looking in, and he's got a naked woman in front of him who's the colour of a buoy, and he's thinking about it.
     "I'd like to have a bath," says Noel Renouf. It's hardly audible. "I'd like to go under with my ears. And not count."
     You feel it going right through you, from the top to the bottom. You can't say anything. You nod.
-    He's bent down to the paper. He's written it there, in block capitals, right across all seven counts of blackmail. BATH. Giles had pulled it away from him. "That's not a legal term," he'd said.
+    He's bent down to the paper. He's written it there, in block capitals, right across all seven counts of blackmail. BATH. Giles pulled it away from him. "That's not a legal term," he said.
 * Refuse to look at their faces. It's only a signature. You'd have the boat. You're good at that. Sign. [leverage+6, thrill+9] -> z_dry
-    It's got such a nice big loop, your name. "Thank you," said Giles. They'd put on their boots again, all seven of them, and it had taken a dreadfully long time, since nobody would hurry. Noel had wiped the brass plate with his sleeve before he went.
+    It's got such a nice big loop, your name. "Thank you," said Giles. They'd put on their boots again, all seven of them, and it had taken a dreadfully long time, since nobody would hurry. Noel wiped the brass plate with his sleeve before he went.
 
 == 5 | Rising, Faster Than a Horse | ten to nine, an hour too early | noel worried, peggy worried, perchard worried
 
@@ -145,11 +145,11 @@ Peggy Le Sueur's looking down. Then she's looked up, out to the horizon. That gl
 "Eight thirty-one," says Peggy.
 !heart
 It's gone so quiet in you that you can hear your own blood.
-*L.W. 08.31.* You've seen that, on squared paper, an hour ago. You see something else. You see a desk, in May. You see a proof lying there, there's a note stuck to it: *Times are winter time. Add/subtract? Do have it checked. £40.* You'd been on the phone. You'd thought, *forty pounds, for somebody to look at the clock?* You'd put your initials on it.
-You'd saved it.
+*L.W. 08.31.* You've seen that, on squared paper, an hour ago. You see something else. You see a desk, in May. You see a proof lying there, there's a note stuck to it: *Times are winter time. Add/subtract? Do have it checked. £40.* You were on the phone. You thought, *forty pounds, for somebody to look at the clock?* You put your initials on it.
+You saved it.
 !clue table
 "It's an hour out," you say. You can't hear yourself. "It's out by an hour. The programme's wrong. I had it printed."
-They've come out here because you told them that they'd got time. It's two miles to the shore. The sea comes in here faster than a horse, everybody knows that, it doesn't come from the front, it comes round the back, through the gullies. And there's three and a half thousand people in the middle of the bay with sandwiches.
+They've come out here because you told them that they had time. It's two miles to the shore. The sea comes in here faster than a horse, everybody knows that, it doesn't come from the front, it comes round the back, through the gullies. And there's three and a half thousand people in the middle of the bay with sandwiches.
 "How many does yours hold?" you ask.
 "The old one? Eleven," says Peggy Le Sueur. "If nobody bails."
 You look at her, she looks at you. You're naked, you're standing in the sea up to your ankles. It's your secret, your money, your boat, your clock. There's nobody blackmailing you any more. It's just the truth that's coming in, it's got foam on it, and it's bloody fast.
@@ -162,7 +162,7 @@ Nobody's noticed yet. They're still staring at you. They've been staring at you 
 * Tell them. Aloud. "It's my fault. The programme's wrong. You've got to go NOW." Then hand Peggy the megaphone. "You say how." [reputation+20, exposure+19] -> g4_ropes
     She's got it at her mouth before you've finished. She's said four words. You've never heard anybody be obeyed like that.
 * Refuse to run from it, once they're all moving. Turn round. Walk towards it, bare. "Where do you GO, all that time?" [thrill+20, exposure+17] -> z_where
-    They were all running in the one direction. You'd sent off the last of them, the horse, the Commodore. Peggy'd got them, one could see that. Then you'd gone out to have a word with it.
+    They were all running in the one direction. You sent off the last of them, the horse, the Commodore. Peggy had them, one could see that. Then you went out to have a word with it.
 
 :: g4_ropes
 !show noel worried
@@ -174,23 +174,23 @@ And the sea's here. It's brown, it's got weed in it, it's up to the gold propell
 "She's not coming UP," shouts Noel Renouf from below. He's the mechanic, he's up to his chest in the engine room. "She's lying on her side! She's too heavy! She's going to FILL!"
 You know what's heavy. You're standing on it. It's marble. It's walnut, it's gold taps, it's two tonnes of grand piano.
 "OVER with it!" you scream.
-There's nothing that you'd ever been prouder of. You've got an axe. You're standing naked in the middle of the saloon, wet through, hair in your eyes, two thousand people are staring at you, and you swing it. *CRACK.* That's the bar! "Pass it ALONG!" *CRASH!* There goes the chandelier! It's going from hand to hand, sofas, mirrors, the ugly painting, over the rail, splash, splash, it's floating away, it's a whole life.
+There's nothing that you were ever prouder of. You've got an axe. You're standing naked in the middle of the saloon, wet through, hair in your eyes, two thousand people are staring at you, and you swing it. *CRACK.* That's the bar! "Pass it ALONG!" *CRASH!* There goes the chandelier! It's going from hand to hand, sofas, mirrors, the ugly painting, over the rail, splash, splash, it's floating away, it's a whole life.
 You're sobbing with effort. You're scarlet down to the soles of your feet, it's running down your bare back, somebody's pushing beside you, shoulder to shoulder, he smells of oil. "The PIANO!" "One, two!"
 She's sighed. You can feel it in your knees. She's trembling. And then, quite gently, as somebody gets up out of an armchair, the *Good Cause* has raised herself from the sand and is standing upright.
 There's such a cry. You hadn't known that there was a sound like that.
 "Engine," says Peggy Le Sueur. She's standing at the walnut wheel in her jersey as though she'd never stood anywhere else. "Noel. Talk to her."
 He's talked to her. She's come on.
 !heart off
-She's running in over the water, white, battered, empty, up to the rail with people. There's a bell. There's the harbour wall, it's black with everybody who'd got there on foot, and they're singing. You're hanging on to the bow, bare, axe in your hand, with skinned knees, and are howling like a foghorn. You haven't lost one.
+She's running in over the water, white, battered, empty, up to the rail with people. There's a bell. There's the harbour wall, it's black with everybody who got there on foot, and they're singing. You're hanging on to the bow, bare, axe in your hand, with skinned knees, and are howling like a foghorn. You haven't lost one.
 "Eleven minutes," says Peggy. She's looked at her watch.
 The quay's coming closer. Ropes are flying. In a moment there'll be the constable, the newspapers, the bill. Everybody's going to look at you again.
 ? You've got salt on your lips, you're trembling, you're glowing, and he's just come up out of the engine room and is looking at you, straight at you, for the first time.
 * Go up to Peggy. Take the wheel out of her hand, and put it back in. "She's yours." [reputation+20, thrill+18] -> z_orange
     "You'd have to be on time," said Peggy Le Sueur. "Four in the morning, some days. And you'd need a jersey. Now and then."
 * Look back at him. Bare, axe lowered. "You went in up to your ears just now, Noel. Did you count?" [exposure+20, leverage+15] -> z_slack
-    He'd stood there, dripping. He'd thought about it. "No," said Noel Renouf, quite astonished.
+    He stood there, dripping. He thought about it. "No," said Noel Renouf, quite astonished.
 * Down on to the quay, bare, through all of them. Pick up the old tin from the harbour wall. [reputation+20, exposure+18] -> z_tin
-    *Clink.* It was the emptiest sound that you'd ever heard. There'd been two million, five hundred and ninety-nine thousand, nine hundred and ninety-nine pounds, and a bit, to go.
+    *Clink.* It was the emptiest sound that you ever heard. There were two million, five hundred and ninety-nine thousand, nine hundred and ninety-nine pounds, and a bit, to go.
 
 :: g4_gully
 !show perchard worried
@@ -201,7 +201,7 @@ The others are on the ship. You can hear the bell. You've got the ones who can r
 "LOOK AT ME!" you're yelling. "Not at THAT! At ME! What've I got ON?"
 "NOTHING!" roar fifteen hundred people.
 "LOUDER! And what have I DONE?"
-"NICKED A YACHT!" They're running! They've got the band in the middle of them, *BOOM-tata*, they're running in time. You're running backwards for a stretch, naked, scarlet, arms going round like a windmill, so that they've got something to stare at that isn't water. You'd never thought that it could be good for anything, that. You'd paid for this skin with so much shame, and now it's a lamp.
+"NICKED A YACHT!" They're running! They've got the band in the middle of them, *BOOM-tata*, they're running in time. You're running backwards for a stretch, naked, scarlet, arms going round like a windmill, so that they've got something to stare at that isn't water. You never thought that it could be good for anything, that. You paid for this skin with so much shame, and now it's a lamp.
 "How much FURTHER?" wheezes Clemmie Vibert into her microphone.
 "It's EASING!" you're lying. It's up to your knees.
 There's one who isn't running. You see him over their heads. Commodore Perchard's stopped, back there, with his eleven medals. The water's round his hips. He isn't looking at you. He's looking at it, as one looks at somebody whom one's been expecting since 1998. The megaphone's slid out of his hand.
@@ -210,7 +210,7 @@ So you've taken his hand. You put it flat on your bare shoulder. It's hot, it's 
 He blinks.
 "On your marks," whispers the Commodore.
 !heart off
-You were the last ones up on the wall, the two of you. They'd made a chain, forty cockle women and a horse. You're lying on warm granite on your stomach, bare, coughing up half the Channel, fifteen hundred pairs of wet shoes round you. Behind you there's just water. It's quite smooth. It's looking as if it had always been there.
+You were the last ones up on the wall, the two of you. They made a chain, forty cockle women and a horse. You're lying on warm granite on your stomach, bare, coughing up half the Channel, fifteen hundred pairs of wet shoes round you. Behind you there's just water. It's quite smooth. It's looking as if it had always been there.
 "Twelve minutes, forty," said somebody with a stopwatch.
 You get up on your elbows. They're looking at you, they're gasping for breath, they're steaming, everybody's here. And out there, between the wall and the ship, the thing that nearly had you all is glittering in the sun.
 ? You're scraped, you're naked, you're trembling. You've never seen it like that. It isn't the island that you're looking at.
@@ -219,4 +219,4 @@ You get up on your elbows. They're looking at you, they're gasping for breath, t
 * Give back the megaphone. "I'll learn it properly. Every gully. On foot." Bare, along the edge, till there's no more edge. [thrill+19, exposure+18] -> z_edge
     "That's the whole of EUROPE!" the Commodore called after you. "Yes," you shouted back over your shoulder. "I thought I'd begin with Tuesday."
 * Refuse to be thanked. Down into the lifeboat shed. There's a bucket. There's somebody missing on it. [reputation+20, leverage+16] -> z_orange
-    You'd bailed for a good hour before one of the brothers looked in. "She's in the dry, miss," he'd said. "That's the roof."
+    You bailed for a good hour before one of the brothers looked in. "She's in the dry, miss," he said. "That's the roof."

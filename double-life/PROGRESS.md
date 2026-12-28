@@ -3,8 +3,8 @@
 Written by `tools/finish.sh` after every story. A new session can resume from here.
 
 - Finished stories: **200** (goal 1,000)
-- Words in finished stories: **4,082,282** (counted by `tools/validate.ts`, player-visible text only)
-- Shortest story: 12,098 words. Longest: 30,062 words.
+- Words in finished stories: **4,082,017** (counted by `tools/validate.ts`, player-visible text only)
+- Shortest story: 12,098 words. Longest: 30,031 words.
 
 ## Where things stand (kept by hand in docs/NOTES.md)
 
@@ -32,43 +32,43 @@ Written by `tools/finish.sh` after every story. A new session can resume from he
 
 | # | Category | Theme | Stories | Words | Rounds done |
 |---|---|---|---|---|---|
-| 1 | Open curtains | exhibitionism | 5 | 102,023 | 01 02 03 04 05 |
-| 2 | Hotel balconies | exhibitionism | 5 | 96,627 | 01 02 03 04 05 |
-| 3 | Rooftop nights | exhibitionism | 5 | 92,259 | 01 02 03 04 05 |
-| 4 | Daring dresses | exhibitionism | 5 | 91,803 | 01 02 03 04 05 |
-| 5 | Glass elevators | exhibitionism | 5 | 91,709 | 01 02 03 04 05 |
-| 6 | The watcher across the street | exhibitionism | 5 | 92,879 | 01 02 03 04 05 |
-| 7 | Midnight swims | exhibitionism | 5 | 103,286 | 01 02 03 04 05 |
-| 8 | Modelling for an artist | exhibitionism | 5 | 96,248 | 01 02 03 04 05 |
-| 9 | Private photo shoots | exhibitionism | 5 | 104,734 | 01 02 03 04 05 |
-| 10 | Burlesque nights | exhibitionism | 5 | 105,785 | 01 02 03 04 05 |
-| 11 | Masked balls | exhibitionism | 5 | 103,572 | 01 02 03 04 05 |
-| 12 | A secret online persona | exhibitionism | 5 | 101,955 | 01 02 03 04 05 |
-| 13 | A private show for one | exhibitionism | 5 | 107,780 | 01 02 03 04 05 |
-| 14 | Anonymous dares by text | dares | 5 | 96,730 | 01 02 03 04 05 |
-| 15 | Secret dare clubs | dares | 5 | 93,440 | 01 02 03 04 05 |
+| 1 | Open curtains | exhibitionism | 5 | 102,022 | 01 02 03 04 05 |
+| 2 | Hotel balconies | exhibitionism | 5 | 96,624 | 01 02 03 04 05 |
+| 3 | Rooftop nights | exhibitionism | 5 | 92,252 | 01 02 03 04 05 |
+| 4 | Daring dresses | exhibitionism | 5 | 91,800 | 01 02 03 04 05 |
+| 5 | Glass elevators | exhibitionism | 5 | 91,703 | 01 02 03 04 05 |
+| 6 | The watcher across the street | exhibitionism | 5 | 92,876 | 01 02 03 04 05 |
+| 7 | Midnight swims | exhibitionism | 5 | 103,283 | 01 02 03 04 05 |
+| 8 | Modelling for an artist | exhibitionism | 5 | 96,246 | 01 02 03 04 05 |
+| 9 | Private photo shoots | exhibitionism | 5 | 104,729 | 01 02 03 04 05 |
+| 10 | Burlesque nights | exhibitionism | 5 | 105,780 | 01 02 03 04 05 |
+| 11 | Masked balls | exhibitionism | 5 | 103,566 | 01 02 03 04 05 |
+| 12 | A secret online persona | exhibitionism | 5 | 101,949 | 01 02 03 04 05 |
+| 13 | A private show for one | exhibitionism | 5 | 107,779 | 01 02 03 04 05 |
+| 14 | Anonymous dares by text | dares | 5 | 96,725 | 01 02 03 04 05 |
+| 15 | Secret dare clubs | dares | 5 | 93,434 | 01 02 03 04 05 |
 | 16 | Truth or dare | dares | 5 | 89,539 | 01 02 03 04 05 |
-| 17 | A stranger's challenge at a bar | dares | 5 | 91,160 | 01 02 03 04 05 |
-| 18 | Dares between rivals | dares | 5 | 94,055 | 01 02 03 04 05 |
-| 19 | Lost bets | dares | 5 | 97,444 | 01 02 03 04 05 |
-| 20 | Casino forfeits | dares | 5 | 103,313 | 01 02 03 04 05 |
-| 21 | Dares against the clock | dares | 5 | 97,796 | 01 02 03 04 05 |
-| 22 | Party dares | dares | 5 | 103,417 | 01 02 03 04 05 |
-| 23 | Swapped identities | dares | 5 | 105,888 | 01 02 03 04 05 |
-| 24 | Sneaking in where she shouldn't be | dares | 5 | 106,117 | 01 02 03 04 05 |
-| 25 | Couples' dares | dares | 5 | 105,283 | 01 02 03 04 05 |
-| 26 | Double or nothing | dares | 5 | 110,142 | 01 02 03 04 05 |
-| 27 | "I know what you did" | blackmail | 5 | 98,086 | 01 02 03 04 05 |
-| 28 | Someone saw her | blackmail | 5 | 95,613 | 01 02 03 04 05 |
+| 17 | A stranger's challenge at a bar | dares | 5 | 91,159 | 01 02 03 04 05 |
+| 18 | Dares between rivals | dares | 5 | 94,046 | 01 02 03 04 05 |
+| 19 | Lost bets | dares | 5 | 97,439 | 01 02 03 04 05 |
+| 20 | Casino forfeits | dares | 5 | 103,311 | 01 02 03 04 05 |
+| 21 | Dares against the clock | dares | 5 | 97,792 | 01 02 03 04 05 |
+| 22 | Party dares | dares | 5 | 103,416 | 01 02 03 04 05 |
+| 23 | Swapped identities | dares | 5 | 105,883 | 01 02 03 04 05 |
+| 24 | Sneaking in where she shouldn't be | dares | 5 | 106,113 | 01 02 03 04 05 |
+| 25 | Couples' dares | dares | 5 | 105,279 | 01 02 03 04 05 |
+| 26 | Double or nothing | dares | 5 | 110,139 | 01 02 03 04 05 |
+| 27 | "I know what you did" | blackmail | 5 | 98,085 | 01 02 03 04 05 |
+| 28 | Someone saw her | blackmail | 5 | 95,612 | 01 02 03 04 05 |
 | 29 | The lost phone | blackmail | 5 | 96,972 | 01 02 03 04 05 |
-| 30 | Her secret persona discovered | blackmail | 5 | 101,771 | 01 02 03 04 05 |
-| 31 | A blackmailer she trusts | blackmail | 5 | 102,245 | 01 02 03 04 05 |
-| 32 | A blackmailer she wants | blackmail | 5 | 102,745 | 01 02 03 04 05 |
-| 33 | A rival with a secret | blackmail | 5 | 109,231 | 01 02 03 04 05 |
-| 34 | The perfect bluff | blackmail | 5 | 104,992 | 01 02 03 04 05 |
-| 35 | Turning the tables | blackmail | 5 | 111,936 | 01 02 03 04 05 |
-| 36 | Two blackmailers | blackmail | 5 | 112,928 | 01 02 03 04 05 |
-| 37 | Blackmailing the blackmailer | blackmail | 5 | 110,982 | 01 02 03 04 05 |
-| 38 | Setting a trap | blackmail | 5 | 111,745 | 01 02 03 04 05 |
-| 39 | The secret deal | blackmail | 5 | 121,328 | 01 02 03 04 05 |
-| 40 | The unmasking | blackmail | 5 | 116,724 | 01 02 03 04 05 |
+| 30 | Her secret persona discovered | blackmail | 5 | 101,768 | 01 02 03 04 05 |
+| 31 | A blackmailer she trusts | blackmail | 5 | 102,242 | 01 02 03 04 05 |
+| 32 | A blackmailer she wants | blackmail | 5 | 102,736 | 01 02 03 04 05 |
+| 33 | A rival with a secret | blackmail | 5 | 109,222 | 01 02 03 04 05 |
+| 34 | The perfect bluff | blackmail | 5 | 104,980 | 01 02 03 04 05 |
+| 35 | Turning the tables | blackmail | 5 | 111,920 | 01 02 03 04 05 |
+| 36 | Two blackmailers | blackmail | 5 | 112,912 | 01 02 03 04 05 |
+| 37 | Blackmailing the blackmailer | blackmail | 5 | 110,960 | 01 02 03 04 05 |
+| 38 | Setting a trap | blackmail | 5 | 111,731 | 01 02 03 04 05 |
+| 39 | The secret deal | blackmail | 5 | 121,300 | 01 02 03 04 05 |
+| 40 | The unmasking | blackmail | 5 | 116,693 | 01 02 03 04 05 |

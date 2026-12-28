@@ -298,6 +298,13 @@ export function check(f: Found, opts: { index?: IndexEntry[]; plays?: number } =
     const n = (body.match(re) ?? []).length;
     if (n > max) err(`tired phrase "${label}" used ${n} times, allowed ${max}: rewrite`);
   }
+  // Round 5 had drifted into "he'd looked, there'd been" and stretched shouting. Decision 20 stops that from coming back.
+  if (Number(story.id.slice(4)) >= 5) {
+    const had = (body.match(/\w['’]d\b/g) ?? []).length / (rep.words / 1000);
+    if (had > 12) err(`"he'd, you'd, there'd" ${had.toFixed(1)} times per 1000 words, allowed 12: write plain present tense`);
+    const long = (body.match(/([A-Za-z])\1\1+/g) ?? []).length / (rep.words / 1000);
+    if (long > 5) err(`stretched words (NOOOO) ${long.toFixed(1)} per 1000 words, allowed 5: write them normally`);
+  }
   const dashes = (body.match(/[—–]/g) ?? []).length;
   if (dashes / (rep.words / 1000) > 5) err(`${dashes} dashes (—) is ${(dashes / (rep.words / 1000)).toFixed(1)} per 1000 words, allowed 5: use full stops and commas`);
   const sent = new Map<string, number>();
