@@ -1,0 +1,66 @@
+:: hook
+*LEFT: a pillow. RIGHT: a pillow. MIDDLE: you.*
+There's somebody lying on the left. "SPEAK," they're saying. There's somebody lying on the right. "hush," they're saying.
+You've got a rope round your stomach and nothing else on. It's snowing in your bedroom, quite gently.
+"She's gone red," says the left.
+"let her," says the right.
+? They've each got hold of one end of your blanket. They're counting to three.
+* Let go. Bare. Look from the one to the other. And blush. [exposure+7]
+    They'd fallen out on both sides. *RUMMS. rumms.*
+* "PILLOWWWWW FIGHTTTTT!" FLUFF! [thrill+7]
+    It'd snowed feathers. The left one had giggled. In capitals.
+* Take both ends. Tie them together. "There. Now you've got *each other*." [leverage+7]
+    You'd slept like a stone. In *soup*.
+
+:: echo_veikko {if end=both or end=open or end=helm or end=third}
+~ speak
+< GOOD MORNING
+< Good morning
+* > Was that you? The second one? [reputation+7]
+    < Yes
+    < I'm trying it out. It's quieter in here
+* > LOUDERRRR [thrill+7]
+    < ELEVEN PER CENT
+    < Kaarina's dropped the *milk*
+* > I'm standing on the balcony. Bare. It's minus ten [exposure+7]
+    < We can see you
+    < You're a very good lighthouse
+
+:: echo_onni {if end=paint or end=both or end=open or end=soup}
+~ onni
+< I've got some black left over
+* > How much? [reputation+7]
+    < Enough for one word
+    < It's a *long* one
+* > I'm taking my shirt off [exposure+7]
+    < I'm looking for my brush
+    < I'm holding it. I'm looking for it
+* > Then write it here [leverage+7]
+    < Here
+    < Oh. That WAS it
+
+:: echo_seppo {if end=helm or end=statement or end=both}
+~ seppo
+< I've been looking at myself in the mirror for an hour. What am I supposed to be seeing?
+* > Think of the sock-less day [thrill+7]
+    < There's something at the ears
+    < Is that *normal*?
+* > Say something true [leverage+7]
+    < I get cold feet
+    < Oh. There it GOES
+* > I'll come and look at you. With nothing on, that's only fair [exposure+7]
+    < One moment
+    < It's everywhere now
+
+:: echo_tuulikki {if end=soup or end=statement or end=paint or end=third}
+~ tuulikki
+< Have you eaten?
+* > Not yet [reputation+7]
+    < I can see that from here
+    < *Twelve* minutes
+* > Yes [leverage+7]
+    < You're going red
+    < TEN minutes
+* > I've got nothing on [exposure+7]
+    < Then you can't spill anything on it
+    < *Bring a bowl*
