@@ -1,0 +1,51 @@
+== 4 | The Tie-Break | quiz-night-tie-break
+
+:: the_pub_return
+{if sang_lamp}
+You walk out to the lamp at the end of the harbour wall in yellow and sing one verse of the only song you know all the words to, loudly, to the boats, and the boats sound their horns, and the lifeboat station flashes its lights, and you walk back to the pub to a standing ovation from the harbour.
+{elif sang_walking}
+You sing the whole way out along the harbour wall, in yellow, and the people on the boats join in, and by the lamp there's a choir, and you all sing the last line together and walk back.
+{/if}
+The Anchor, when you come back in through the door, has moved. Not the furniture. The people. Everyone has turned their chairs to face the door. Sixteen teams. Waiting for you.
+And when you walk in, in yellow, with the cold of the harbour on your arms, the whole pub stands up. And sits down. And stands up again. It's become a thing. Every time you come in.
+And the next round has already started without you. General knowledge. And your team is huddled round the sheet, and Hattie is waving you over, frantic, because question seven is about swimming.
+And the whole pub is watching your table to see if you know.
+? You've come back into the pub, where all sixteen teams have turned their chairs to face the door and now stand up, sit down and stand up again as you walk in in yellow with the cold of the harbour on your arms, the general knowledge round has started without you, your friend waves you frantically over because question seven is about swimming, and the whole pub watches your table to see if you know.
+* Whisper the answer to Hattie so nobody else hears. [whispered]
+    You whisper the answer to Hattie. So nobody else hears. And she writes it down. And then the next one. And the next. Because you know more than you thought. And the next table leans over to listen. And Gordon says: No conferring. Looking straight at them.
+* Stand on the table and shout that you don't know. [shouted_dont]
+    You stand on the table. In yellow. And shout that you don't know. And the pub roars. And somebody at the bar shouts the answer. And it's right. And Gordon says: That's a point to the bar. And the bar cheers.
+* Sit down on Hattie's lap and write the answer yourself. [wrote_answer]
+    You sit down. On Hattie's lap. Because there are no chairs. In yellow. Dripping slightly. And write the answer yourself. And it's right. And Hattie shrieks. And the pub cheers your table for the first time in eleven months.
+-> the_tie_break
+
+:: the_tie_break
+You go up to the bar. In yellow. And Gordon, eating chips from somewhere, says into the microphone: Delicious.
+And then he says: Well. Something strange has happened.
+And he reads out the scores. And the Last Resort, while you were out, answered the history round. Priyesh knew it was all about railways. Every question. Ten out of ten.
+And the scores are close. The Usual Suspects, eighty-one. The Last Resort, eighty-one.
+A tie. For the first time in ten years.
+And the whole pub stands up.
+gordon: Tie-break, he says. One question. One person from each team. At the bar.
+And Rosalind gets up from her chair by the fire. Slowly. With her stick. And walks to the bar. And waits for you.
+? You've come back into the pub in yellow with the quizmaster's chips and he announces that while you were out your team scored ten out of ten in a history round that was all about railways, so for the first time in ten years it's a tie between the champions and your team on eighty-one, the whole pub stands up, and the eighty-eight-year-old champion walks slowly with her stick to the bar for the one-question tie-break and waits for you.
+* Climb up and stand on the bar for the tie-break question. [on_bar] -> the_final_question
+* Stand at the bar beside Rosalind and shake her hand first. [shook_rosalind] -> the_final_question
+* Ask Hattie to take the tie-break instead and stand behind her. [hattie_tiebreak] -> the_final_question
+
+:: the_final_question
+{if on_bar}
+You climb up onto the bar, in yellow, between the beer taps, and stand there over the whole pub, and Rosalind looks up at you and laughs out loud.
+{elif hattie_tiebreak}
+Hattie stares at you, and then walks to the bar, white-faced, and you stand behind her with your hands on her shoulders, in yellow, and the whole pub goes quiet.
+{/if}
+Gordon reads the question. Slowly. Into the microphone.
+gordon: In what year was this town's lifeboat station built?
+And the pub holds its breath.
+And Rosalind looks at you. And smiles. And doesn't answer. She knows. You can see she knows. Everyone in the pub knows she knows. She's eighty-eight and she's lived here all her life.
+And she says nothing. And waits.
+And you know too, because it's carved over the door of the lifeboat station across the harbour, and you were just looking at it, from the end of the wall, while you sang.
+? The quizmaster asks into the microphone in what year the town's lifeboat station was built, the pub holds its breath, the eighty-eight-year-old champion who has lived here all her life plainly knows and says nothing and waits, smiling at you, and you know too because it's carved over the lifeboat station door you were looking at from the end of the harbour wall while you sang.
+* Say the year. [said_year] -> bell_end
+* Say nothing, and look at Rosalind, and wait for her. [waited_rosalind] -> book_end
+* Say the year, then ask Rosalind if she knew. [asked_knew] -> book_end
