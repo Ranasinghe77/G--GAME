@@ -1,0 +1,63 @@
+:: hook
+*First dance: horizontal. Partner: a pillow.*
+Someone's counting. "One. One. One." You open your eyes. You're lying on the stone lion in the courtyard, with nothing on but a guitar.
+Four hundred people are having breakfast round you. They're being very quiet about it. They've got crumbs on their masks.
+"She's awake," says a heron. It can't lie. "She's been *dribbling*."
+? There's a mask on your stomach. It's looking at you.
+* Sit up. "Good morning. I do that." [exposure+7]
+    "So do I!" shouts the colonel, thrilled.
+* Put the mask on the lion! [thrill+7]
+    "*I'M BORED STIFF*," says the lion. Well, it had to come *out*.
+* Who's holding the guitar at the other end? [leverage+7]
+    It's Alonso. He's mending a string. "Would you mind," he says, "*breathing in*?"
+
+:: echo_alonso {if end=waltz or end=ledger or end=shop or end=notary}
+~ alonso
+< Good morning. Would you mind if I asked you something?
+* > No [reputation+7]
+    < Good
+    < Now I've forgotten what it WAS
+* > I'm lying on the roof with nothing on. Ask me THAT [exposure+7]
+    < Are you cold?
+    < That's not what I meant to write. That's just what my THUMB does
+* > What time is it with you? [leverage+7]
+    < Ten past eight, twenty to four and Tuesday
+    < I miss you in ALL of them
+
+:: echo_rocio {if end=rocio or end=lining or end=ledger}
+~ rocio
+< PUT YOUR PHONE ON THE FLOOR AND STAMP. I WANT TO SEE IF IT WORKS
+* > Tack, tack [reputation+7]
+    < GOOD MORNING TO YOU TOO
+    < YOU'RE LATE
+* > BOOM! [thrill+7]
+    < THAT WAS A HORSE
+    < DO IT AGAIN
+* > I'm barefoot. I'm bare EVERYTHING, actually [exposure+7]
+    < I KNOW. IT SOUNDS *ROUNDER*
+
+:: echo_candela {if end=shop or end=lining or end=notary}
+~ candela
+< You've had it for eleven hours. I'm only mentioning it
+* > I'll bring it back myself [reputation+7]
+    < I've put the coffee on
+    < I did that BEFORE I wrote
+* > It's the only thing I'm wearing [exposure+7]
+    < So take the long way round
+    < The baker's asked if you COULD
+* > What does it say when I'm not there? [leverage+7]
+    < Nothing. That's why they like it
+    < You could learn something from that, dear
+
+:: echo_nicanor {if end=waltz or end=rocio}
+~ nicanor
+< I've got a key here that doesn't fit anything. Is that yours?
+* > What does it look like? [leverage+7]
+    < Small. Friendly
+    < It hums when I walk past your window
+* > Throw it up here! I'm on the balcony. As usual [exposure+7]
+    < I'm looking at my SHOES, señorita
+    < They're very shiny. Oh dear
+* > Sing to it! [thrill+7]
+    < I did
+    < Now the BUTCHER'S is open
