@@ -1,0 +1,49 @@
+== 3 | The Traders | car-boot-traders
+
+:: the_traders_row
+The old traders' row is along the hedge at the top of the field, and it's all vans. Big old white vans with their back doors open, and inside them, everything. Furniture. Bikes. Lawnmowers. Boxes of everything. And the traders, men and women who've done this every Sunday for thirty years, sitting on folding chairs in front of their vans, drinking tea, doing deals with each other before the public even gets near.
+And Big Lem walks you down it. In peach. Like he's showing you off.
+lemuel: This is the one, he says, at every van. Pitch forty. Not for sale.
+And every trader laughs. And looks. And offers you tea. And a deal. A fiver for the rocking chair. A tenner. A swap. A bike for the lampshades. A lawnmower for the records.
+And at the end of the row, a trader with a table and a sign that says BARTER ONLY. No money. Swaps.
+? Along the hedge at the top of the field the old traders' row is all big white vans with open doors full of furniture, bikes, lawnmowers and boxes, the traders of thirty Sundays sitting on folding chairs with tea doing deals among themselves before the public arrives, and Big Lem walks you down it in peach showing you off at every van as pitch forty, not for sale, every trader laughing, looking, offering tea and deals, a fiver or a tenner for the rocking chair, a bike for the lampshades, a lawnmower for the records, until at the row's end a trader's table bears a sign reading BARTER ONLY.
+* Do a swap at the barter table. [did_swap]
+    You do a swap. At the barter table. In peach. A teapot for a straw hat. And put the hat on. And the whole traders' row applauds the first swap of the morning.
+* Take Big Lem's tenner for the rocking chair in front of everyone. [took_tenner]
+    You take Big Lem's tenner. For the rocking chair. In front of everyone. In peach. And spit on your hand. And shake on it. And the whole traders' row cheers. And Big Lem says it's the worst deal he's made in thirty years. And he's grinning.
+* Sit on a trader's folding chair, have tea, and let them come to you. [held_court]
+    You sit on a trader's folding chair. And have tea. And let them come to you. In peach. And they do. One by one. With offers. And you turn them all down. Politely. And they love it.
+-> the_barter_stall
+
+:: the_barter_stall
+The barter stall is run by an old woman in a headscarf, sitting behind a table covered in things nobody would ever buy. A china dog. A single boot. A clock with no hands. A box of keys to nothing. And a sign: BARTER ONLY. Name your swap.
+And she looks at you. In peach. In a straw hat, perhaps, or not.
+- Forty years, she says. Every Sunday. I've swapped a lawnmower for a goat. And a goat for a car. And a car for a caravan. And a caravan for this table. And I've had everything offered to me. And nobody's ever offered me what you're wearing.
+And she taps the table.
+- So, she says. What'll it be?
+And the traders' row has stopped to watch. All of it. Every van. Every folding chair. To see what you swap.
+? The barter stall's old woman in a headscarf sits behind a table of unbuyable things, a china dog, a single boot, a handless clock and a box of keys to nothing, under a sign reading BARTER ONLY, name your swap, and says that in forty years she has swapped a lawnmower for a goat, a goat for a car, a car for a caravan and a caravan for this table, has been offered everything except what you're wearing, and asks what it'll be, while every van and folding chair on the traders' row stops to watch.
+* Swap her a lampshade for the clock with no hands. [swapped_clock]
+    You swap her a lampshade. For the clock with no hands. In peach. And she wraps it in newspaper. And hands it over. And says: Now you've got all the time in the world. And the traders' row cheers.
+* Tell her the swimsuit is the only thing not for sale, and swap a song instead. [swapped_song]
+    You tell her the swimsuit is the only thing not for sale. And offer to swap a song instead. And she thinks. And nods. And you sing. In peach. Standing on the grass. One verse. To the whole traders' row. And they applaud. And she gives you the china dog.
+* Swap her the box labelled MISC without opening it. [swapped_misc]
+    You swap her the box labelled MISC. Without opening it. For the box of keys to nothing. In peach. And she opens the box. And looks inside. And laughs. And won't say what's in it. Ever.
+-> the_auction_tent
+
+:: the_auction_tent
+{if trophies_auction}
+You carry the old swimming trophies straight into the auction tent, in peach, and the farmer puts them first on her list.
+{elif admired_mirrors}
+You admire yourself once in every old mirror on the stall, in peach, dozens of you, and the woman with the rings laughs and waves you off to the auction tent.
+{/if}
+The auction tent is a big old canvas marquee at the top of the field, by the farmer's tractor, and at eleven every Sunday the farmer auctions off whatever the traders couldn't sell. Off the back of her trailer. With a gavel. And the whole field comes.
+And it's packed. Hundreds of people. On hay bales. Standing at the back. Fanning themselves. And on the trailer, piled up, a hundred unsold things. A wardrobe. Three bicycles. A stuffed fox. A canoe.
+And Agnetha climbs up onto the trailer. In her flat cap. With her gavel. And looks out at the tent. And sees you. At the front. In peach.
+And stops.
+agnetha: Twenty-five years, she says, into her microphone. I've run this auction. And my voice is going. And I can see somebody in this tent with a better one. And a better outfit.
+And she holds out the gavel.
+? In the big old canvas auction marquee at the top of the field by the farmer's tractor, where at eleven every Sunday she auctions the traders' unsold goods off the back of her trailer with a gavel, hundreds sit on hay bales and stand fanning at the back before a trailer piled with a wardrobe, three bicycles, a stuffed fox and a canoe, and the farmer in her flat cap climbs up, sees you in peach at the front, stops, and says into her microphone that her voice is going after twenty-five years and she can see someone with a better voice and a better outfit, holding out the gavel.
+* Take the gavel and climb onto the trailer. [took_gavel] -> auction_end
+* Cheer her on from the front and bid for the canoe. [bid_canoe] -> the_closing_bell
+* Climb up, sell one thing, then hand the gavel back and go to the stall for the bell. [sold_one] -> the_closing_bell

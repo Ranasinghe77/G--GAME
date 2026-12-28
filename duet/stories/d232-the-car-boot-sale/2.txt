@@ -1,0 +1,42 @@
+== 2 | The Field | car-boot-field
+
+:: the_pond_gate
+Behind the hedge, through a little gate, there's the farm pond. Round. Green. Cool. With reeds. And willows. And ducks. And a wooden jetty, old, where the cows come to drink. And nobody. The whole car boot sale is on the other side of the hedge. You can hear it. Thousands of people. Haggling. And here, nothing. Just the ducks.
+And it's hot. Very hot. And you're pink.
+And the water is right there. Green. Cool. Still.
+And on the other side of the hedge, through a gap, you can see the end of the middle row. And the people at the end of it, who can see you. A woman in peach. At the gate to the pond. Looking at the water.
+And they nudge each other.
+? Through a little gate behind the hedge lies the round cool green farm pond with reeds, willows, ducks and an old wooden cow jetty, empty and silent while the whole sale haggles audibly on the other side, and you stand hot and pink in peach at its gate looking at the still water, while through a gap in the hedge the people at the end of the middle row can see you and nudge each other.
+* Walk down the jetty and slip into the pond. [into_pond] -> pond_end
+* Splash your face from the jetty and go back to the stall. [splash_pond] -> the_closing_bell
+* Sit on the jetty with your feet in the water for a minute, then go back through the hedge to the bric-a-brac row. [feet_pond] -> the_mirror_stall
+
+:: the_bric_a_brac_row
+The bric-a-brac row is at the far side of the field, and it's where the oldest things are. Tables of brass. Tables of china. Boxes of buttons. Old tools. Old lamps. Old clocks. Stuffed owls. And the buyers here are the serious ones. Collectors. Dealers. With magnifying glasses. Turning things over to look at the marks.
+And you walk down it. In peach. With an armful of things from the stall. The trophies. A teapot. A lampshade on your head, because you ran out of hands.
+And the collectors look up. From their magnifying glasses. At the woman in peach with a lampshade on her head.
+And one of them, an old man with a jeweller's glass in his eye, looks at your trophies. Swimming trophies. Old ones. Silver. And says: Those are good. Those are very good. Where did you get them?
+And you say: Juniper's loft. And he says: I'll give you fifty for the lot.
+And at the end of the row, a stall of old mirrors. Dozens. Leaning against a van. Catching the sun.
+And beyond the mirrors, the auction tent.
+? The bric-a-brac row on the far side of the field holds the oldest things, tables of brass, china, buttons, tools, lamps, clocks and stuffed owls, worked by serious collectors and dealers turning things over under magnifying glasses, who look up at you in peach carrying the trophies, a teapot and a lampshade on your head for lack of hands, until an old man with a jeweller's glass in his eye praises the old silver swimming trophies and offers fifty for the lot, with a stall of dozens of old mirrors leaning against a van and catching the sun at the row's end and the auction tent beyond.
+* Sell him the trophies and walk on to the mirror stall. [sold_trophies] -> the_mirror_stall
+* Keep the trophies and take them straight to the auction tent. [trophies_auction] -> the_auction_tent
+* Haggle him up to eighty in front of the whole row, then go on to the mirrors. [haggled_trophies] -> the_mirror_stall
+
+:: the_mirror_stall
+{if feet_pond}
+You sit on the jetty with your feet in the cool pond for a minute, with the ducks round your toes, and then go back through the hedge into the heat and the noise, and straight down the bric-a-brac row.
+{elif haggled_trophies}
+You haggle the old collector up to eighty for the trophies in front of the whole bric-a-brac row, in peach, with a lampshade on your head, and the row applauds every pound.
+{/if}
+The mirror stall is a van with its doors open, and leaning against it, on the grass, dozens of old mirrors. Big ones. Small ones. Gilt frames. Wooden frames. Round. Oval. Tall. All of them catching the sun. And all of them, as you walk up, catching you. In peach. Dozens of you. From every side.
+And the woman who runs it, sitting on a stool, old, with long grey hair and rings on every finger, looks at you in all her mirrors. And smiles.
+- Forty years I've sold mirrors, she says. And I've never had one look so happy to be looked in.
+And she points. At one mirror. Tall. Old. With a carved wooden frame. Leaning at the back.
+- That one, she says. That one's been waiting for you. Ten pounds. Or a swap.
+And you haven't bought a single thing all morning.
+? The mirror stall is a van with open doors and dozens of old gilt, wooden, round, oval and tall mirrors leaning on the grass all catching the sun and catching dozens of you in peach from every side, and the old woman with long grey hair and rings on every finger on a stool says that in forty years she's never had a mirror look so happy to be looked in, and points at a tall old carved wooden one at the back, saying it's been waiting for you, ten pounds or a swap, though you haven't bought a thing all morning.
+* Swap the last thing you're carrying for the tall mirror. [swapped_mirror] -> mirror_end
+* Thank her, admire yourself in every mirror once, and go to the auction tent. [admired_mirrors] -> the_auction_tent
+* Leave the mirror and hurry back to the stall for the closing bell. [back_bell] -> the_closing_bell
