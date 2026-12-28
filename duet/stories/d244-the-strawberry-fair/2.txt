@@ -1,0 +1,60 @@
+== 2 | The Fields | strawberry-fields
+
+:: the_field_path
+{if shop_first}
+You buy a cream tea from the farm shop in a paper box, in red, and carry it up the field path, and Posy, behind the counter, says the whole queue turned round to watch you buy it.
+{/if}
+The field path goes up the hill between the rows. Grass. Dry. Warm. And on both sides, strawberries. And pickers. In the rows. Bent over. Who straighten up. As you walk past. In red. With your punnet. And watch you go.
+And at the top of the path, it splits. Left, up to the top field. On the brow of the hill. The best berries, people say. The sunniest. And the most crowded. With a view of the whole county. And the whole county able to see you. Right, down to the low field. By the stream. Under the willows. Cooler. Quieter. Sweeter, some say.
+And a farm worker on a quad bike, going past with a trailer of punnets, slows down. And looks at you. And says: Top field's busier. Low field's got the stream. And drives on. Grinning.
+? The dry warm grass field path climbs the hill between rows of strawberries where bent pickers straighten to watch you walk past in red with your punnet, and at the top it splits left up to the top field on the brow of the hill with the best, sunniest berries, the biggest crowd and a view of the whole county that can see you, or right down to the cooler quieter low field by the stream under the willows that some say is sweeter, while a farm worker on a quad bike towing punnets slows to tell you the top field's busier and the low field has the stream and drives on grinning.
+* Go up to the top field. [to_top] -> the_top_field
+* Go down to the low field by the stream. [to_low] -> the_low_field
+* Ask the quad bike driver for a lift to whichever field he's going to: the top. [quad_lift] -> the_top_field
+
+:: the_top_field
+{if quad_lift}
+You ride up to the top field on the back of the quad bike's trailer among the punnets, in red, holding on, and every picker on the hill watches you go by.
+{/if}
+The top field is on the brow of the hill. In the full sun. And it's packed. Couples. Friends. Old men. Hundreds of people. In the rows. Picking. In hats. And from up here, you can see the whole county. Green. Gold. Fields. Villages. Church spires. And everyone in the field can see you. Standing in the row. In red.
+And you pick. Bent over. In the row. In red. Among the strawberries. Red on red. And the row round you stops picking. And watches.
+And an old man in the next row says: You're hard to find in there. And laughs. And his wife says: Not that hard.
+And the strawberries are warm. Sun-hot. Sweet. And you eat as many as you pick. And the juice runs. Down your chin. Down your arms.
+And somebody further down the row starts to sing. And somebody else joins in. And the whole top field is singing. Picking. In the sun.
+? The top field on the brow of the hill is packed in full sun with hundreds of couples, friends and old men in hats picking in the rows with the whole green and gold county of fields, villages and church spires spread round, everyone able to see you standing in red in the row, and as you bend to pick red among red the row stops to watch, an old man jokes you're hard to find in there and his wife says not that hard, the sun-hot strawberries go into you as fast as the punnet with juice down your chin and arms, and someone starts singing until the whole top field sings as it picks.
+* Stand up on the brow of the hill and wave to the whole county. [waved_county]
+    You stand up. On the brow of the hill. In red. And wave. To the whole county. Both arms. And the top field cheers. And down below, on the green, the fair looks up. And waves back. Tiny. Far off.
+* Sing along with the field as you pick. [sang_field]
+    You sing along. With the field. As you pick. In red. Bent over. In the row. And your voice carries. Over the strawberries. And the old man in the next row sings louder. To keep up. And the whole field laughs. And sings on.
+* Fill your punnet to overflowing and hold it up to the field. [full_punnet]
+    You fill your punnet. To overflowing. Strawberries piled high. Red. Shining. And hold it up. To the field. In red. And the field applauds. And the old man says: That's the best punnet of the day. And his wife says: That's not why he's clapping.
+-> the_tractor_ride
+
+:: the_low_field
+The low field is down the hill. By the stream. Under the willows. And it's cooler. Greener. Quieter. Fewer pickers. And the strawberries are smaller. Darker. Sweeter.
+And at the bottom of the field, the stream. Clear. Shallow. Fast. Running over stones. With willows hanging in it.
+And you pick. In red. In the rows. Close to the stream. And the pickers here are slower. Older. Sitting on little stools in the rows. And they watch you. Quietly. And smile.
+And an old woman on a stool, with a punnet on her knee, says: My mother picked this field. In a swimsuit. In nineteen fifty-something. On a dare. And the farmer then was so shocked he gave her the field for the day.
+And she points at the stream. And says: And then she went in there. To wash the juice off. And the whole field watched her. And clapped.
+And the stream is right there. Cold. Clear. Running.
+? The low field down the hill by the willow-hung stream is cooler, greener and quieter with fewer pickers and smaller, darker, sweeter strawberries, the clear fast shallow stream running over stones at its foot, and as you pick near it in red the slower older pickers on little stools in the rows watch quietly and smile, an old woman with a punnet on her knee telling you her mother picked this field in a swimsuit on a dare in the fifties, so shocking the farmer he gave her the field for the day, and that afterwards she went into the stream to wash off the juice while the whole field watched and clapped.
+* Walk into the stream to wash off the juice, like her mother did. [into_stream]
+    You walk into the stream. To wash off the juice. Like her mother did. In red. Up to your knees. Cold. Clear. And scoop the water over your arms. Your shoulders. And the low field stands up. From its stools. And claps. And the old woman cries.
+* Sit on a stool beside the old woman and pick with her. [sat_stool]
+    You sit on a stool. Beside the old woman. And pick with her. In red. Slowly. In the low field. And she tells you about her mother. And the farm. And the field. And by the end, your punnet is full. And so is hers.
+* Ask her what the farmer said to her mother. [asked_farmer]
+    You ask her. What the farmer said to her mother. And she laughs. And says: He said: Pick what you like, my dear. Just don't stop. And she looks at you. And says: That farmer was this one's father.
+-> the_tractor_ride
+
+:: the_tractor_ride
+At the bottom of the fields, the tractor. Old. Red. Huge. With a hay trailer behind. Piled with bales. And on the bales, people. Sitting. Riding down to the fair. And at the wheel, in a flat cap and a check shirt, the farmer. Sixty-four. Weathered. Calm. Eldridge.
+And he sees you. In red. With your punnet. And stops the tractor. Beside you. And looks down at you from the seat. For a long time.
+eldridge: My father, he says, gave a woman in a swimsuit the low field for a day, once. Nineteen fifty-something. He talked about it for the rest of his life.
+eldridge: Hop on.
+And you climb up. Onto the hay trailer. In red. And sit on a bale. Among the people riding down. Who make room. And stare. And smile.
+And the tractor goes. Down the farm track. Bumping. Towards the fair.
+And at the bottom, by the gate to the green, Eldridge stops again. And turns round. And says: I'm taking the trailer back up the hill after. For the sunset. Over the fields. You can stay on, if you like. Or get off here for the fair.
+? At the bottom of the fields waits the huge old red tractor with a bale-piled hay trailer where people ride down to the fair, driven by the weathered calm sixty-four-year-old farmer in a flat cap and check shirt, who stops beside you in red with your punnet, looks down a long time and says his father once gave a woman in a swimsuit the low field for a day in the fifties and talked about it for the rest of his life, so you climb up and sit on a bale among the staring, smiling riders as the tractor bumps down the farm track, and at the gate to the green he turns to offer you the trailer back up the hill for the sunset over the fields, or getting off here for the fair.
+* Stay on the trailer for the sunset ride. [stayed_trailer] -> trailer_end
+* Get off at the gate and go to the fair. [off_fair] -> the_farmhouse_pond
+* Ride on the tractor's mudguard beside Eldridge down to the fair. [mudguard] -> the_farmhouse_pond

@@ -1,0 +1,54 @@
+== 4 | The Lagoon | coconut-lagoon
+
+:: the_lagoon_shallows
+{if dropped_lagoon}
+You let go of the trunk at the first ring and drop, in coral, into the soft sand at the lagoon edge of the grove, and the island laughs and cheers as you roll into the shallows.
+{elif stopped_five}
+You stop at five coconuts, laughing, in coral, covered in husk and sand, and run down the beach into the lagoon to wash it all off, and the husking ring cheers you into the water.
+{/if}
+The lagoon is turquoise. Clear. Warm. Shallow. Knee deep for a long way. With white sand under it. And little fish. And the sun on it, making patterns on the bottom.
+And on the shallows, the outriggers. Long thin canoes. With a float on one side. Painted. Lined up. For the race. And people in them. Paddles ready.
+And you wade out. In coral. Through the shallows. With the island on the beach behind you. Watching the woman in pink wade out to the canoes.
+And an outrigger at the end of the line is empty. One paddle. One seat.
+? The lagoon is warm clear turquoise shallows, knee deep a long way over white sand with little fish and sun patterns on the bottom, and the long thin painted outrigger canoes with floats on one side line up for the race with paddlers ready, as you wade out in coral with the island watching from the beach to where one outrigger at the end of the line sits empty with a single paddle and seat.
+* Climb into the empty outrigger. [into_outrigger]
+    You climb into the empty outrigger. In coral. And it wobbles. And the float steadies it. And you pick up the paddle. And the paddlers in the next canoes look at you. And grin. And one of them says: You know how? And you say: No. And he says: Good. Neither did I, once.
+* Float on your back in the shallows for a while first. [floated_first]
+    You float on your back. In the shallows. For a while first. In coral. In the warm water. With the fish round you. And the sky. And the island on the beach watches you float. And then you get up. And wade to the empty canoe.
+* Splash the line of outriggers, and climb into the empty one. [splashed_line]
+    You splash the line of outriggers. In coral. With both hands. And every paddler shrieks. And splashes back. And the whole line of canoes is splashing. And the island laughs. And you climb into the empty one. Soaked. Laughing.
+-> the_outrigger
+
+:: the_outrigger
+{if canopy_lagoon}
+You drop from the rope walk twenty metres up, in coral, feet first, into the deep part of the lagoon behind the grove, and the island screams, and you come up laughing and swim to the outriggers.
+{elif nut_lagoon}
+You drop the old coconut down to Tomas, who catches it, and then slide down the leaning trunk to the lagoon side and into the water, in coral, and swim to the outriggers.
+{elif danced_lagoon}
+You dance one round of the drum circle in coral and then run, down the beach and into the lagoon, and the drums follow you all the way to the water.
+{/if}
+The outrigger race is across the lagoon. To the reef. And back. And the canoes go. Paddles flashing. Spray. Shouting. And you go with them. In coral. Paddling. Badly. Then better.
+And the island on the beach is screaming. Because the visitor in pink is in the race. And she's not last. And she's not first. And she's paddling like she means it.
+And halfway across, at the reef, the canoes turn. And head back. To the beach.
+And you stop. At the reef. And look.
+The reef. White. Coral. Breaking the waves. And beyond it, the deep blue. The open ocean. Huge. Calm. Dark blue. Going on forever.
+And the canoes are heading back. And the island is calling you back. And the deep blue is right there.
+? The outrigger race crosses the lagoon to the reef and back with paddles flashing, spray and shouting, and you paddle in coral badly and then better while the island screams because the visitor in pink is in the race, not last, not first, paddling like she means it, until halfway across at the reef the canoes turn for the beach and you stop to look at the white coral reef breaking the waves and the huge calm dark deep blue ocean beyond going on forever, while the canoes head back, the island calls you, and the deep blue is right there.
+* Paddle over the reef towards the deep blue. [deep_blue] -> the_reef_gap
+* Turn and race the others back to the beach. [raced_back] -> the_sand_stage
+* Sit in the canoe at the edge of the reef and watch the deep blue, then paddle back. [watched_reef] -> the_sand_stage
+
+:: the_reef_gap
+The reef has a gap in it. A channel. Narrow. Where the waves come through and the lagoon water goes out. And on the reef either side, standing in the shallow water on the coral, fishermen. With nets. Throwing them. Silver in the sun. And they stop throwing. And watch you come.
+A woman in coral. In an outrigger. Paddling towards the gap. Alone. With the race gone back to the beach.
+And the oldest fisherman, standing on the reef with his net over his shoulder, waves you over. And points at the gap. And shows you with his hands: wait for the wave. Then go.
+And you wait. In the canoe. Rocking. At the edge of the gap. And the waves come through. One. Two.
+And behind you, on the beach, far away, the island has seen. And gone quiet.
+? A narrow channel cuts through the reef where waves come in and lagoon water goes out, fishermen standing on the coral either side throwing silver nets in the sun stop to watch a woman in coral paddle an outrigger alone towards the gap after the race has gone back, the oldest waving you over and showing with his hands to wait for the wave and then go, so you wait rocking at the edge of the gap as the waves come through, one, two, while the faraway island on the beach falls quiet watching.
+* Go through the gap on the next wave. [gap_wave]
+    You go through the gap. On the next wave. In coral. Paddling hard. And the wave lifts you. And carries you. And drops you. On the other side. In the deep blue. And the fishermen on the reef cheer. And throw their nets in the air.
+* Ask the fisherman to guide you through by hand. [guided_through]
+    You ask the fisherman. To guide you through. And he wades out. Waist deep. On the coral. And takes the front of your canoe. And walks it through the gap. Between the waves. And lets go on the other side. And waves. And you're in the deep blue.
+* Get out and swim the gap beside the canoe, holding its float. [swam_gap]
+    You get out. And swim the gap. Beside the canoe. Holding its float. In coral. Through the channel. With the waves pushing. And the fishermen shouting. Encouraging. And you come out the other side. Into the deep blue. And climb back in. Gasping. Laughing.
+-> reef_end

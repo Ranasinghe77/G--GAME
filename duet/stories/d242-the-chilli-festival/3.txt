@@ -1,0 +1,57 @@
+== 3 | The Cure | chilli-cure
+
+:: the_dunk_tank
+{if tapped_one}
+You tap out after round one with your mouth on fire, in orange, and jump off the hay bales, and two thousand people chant tank all the way across the field.
+{elif tapped_two}
+You tap out after the habaneros, in orange, blind with tears, and run, and the crowd parts for you like a river and chants tank as you go.
+{elif tapped_three}
+You tap out after the black chilli, in orange, your whole head on fire, and you don't remember running across the field, but two thousand people do.
+{/if}
+The dunk tank. Big. Red. Full of cold water. With a seat on a lever above it. And a fire engine beside it. And the fire officer. Forty. Short hair. In her yellow trousers and red T-shirt. Imogen. With a hose. And a grin.
+And she sees you coming. In orange. Red-faced. Crying. And says: Seat. Now.
+And you climb up. Onto the seat. Over the water. In orange. With the whole festival watching. Two thousand people. Who've followed you across the field.
+And Imogen puts her hand on the lever. And looks at the crowd. And says: Who wants to do it?
+And a hundred hands go up.
+And she picks one. A small old woman with a walking stick. Who walks up. Slowly. And looks at you. And says: Sorry, dear. And pulls the lever.
+And you drop. Into the cold. Into the water. And it's the best feeling of your life.
+And you come up. Gasping. And the crowd roars.
+And beyond the tank, at the bottom of the field, the river. Cool. Green. Shady. Under the willows.
+? The big red dunk tank of cold water with its lever seat stands by the fire engine where the short-haired forty-year-old fire officer in yellow trousers and red T-shirt with a hose grins and orders you onto the seat, so you climb up red-faced and crying in orange over the water with two thousand who followed you across the field watching, she asks who wants to do it, a hundred hands go up, and a small old woman with a walking stick apologises and pulls the lever, dropping you into the cold water in the best feeling of your life as the crowd roars, with the cool green willow-shaded river at the bottom of the field beyond.
+* Climb out and run down the field into the river. [to_river] -> river_end
+* Climb back onto the seat and ask to be dunked again and again. [again_tank] -> tank_end
+* Stay in the tank and watch the rest of the contest from the water. [stayed_tank] -> tank_end
+
+:: the_cooling_tent
+{if one_minute}
+You hold up one hand, in orange, shaking, and ask for one minute, and Magnus gives it to you, and the crowd counts it down, and at zero you nod.
+{/if}
+Before the final, a break. Five minutes. And the two of you, you and the old man, are taken to the cooling tent. A little tent behind the stage. With buckets of ice. Jugs of milk. Slices of bread. And a fan.
+And you sit. In orange. On a hay bale. With your feet in a bucket of ice. And a jug of milk. And your whole head still on fire.
+And the old man sits opposite. With his feet in a bucket too. And a glass of milk. And looks at you.
+- Twenty years, he says. Every year, I get to the box. And every year, I can't. And every year, I sit in this tent with somebody who's about to go in the tank. And tell them they did well.
+- But you, he says. You're not going in the tank. Are you.
+And the tent flap is open. And outside, two thousand people. Waiting. Chanting your contest number. And his.
+And Magnus puts his head in. With the key. And the box under his arm.
+? Before the final the two of you get five minutes in the little cooling tent behind the stage of ice buckets, milk jugs, bread and a fan, and you sit on a hay bale in orange with your feet in ice and a jug of milk, head still on fire, opposite the old man with his own feet in a bucket, who says that for twenty years he reaches the box and can't, and sits in this tent telling the person about to go in the tank they did well, but you're not going in the tank, are you, while two thousand outside chant both your numbers and the farmer puts his head in with the key and the box under his arm.
+* Tell him you're not going in the tank, and go out for the final. [no_tank]
+    You tell him. You're not going in the tank. In orange. With your feet in the ice. And he laughs. Quietly. And says: Good. Neither am I. And you both stand up. And walk out. Together. Into the noise.
+* Ask him what's in the box. [asked_box]
+    You ask him. What's in the box. And he looks at the box. Under Magnus's arm. And says: Something that came up in the corner of a field. And that nobody has ever eaten. And then: Let's find out.
+* Pour the jug of milk over your own head before you go out. [milk_head]
+    You pour the jug of milk. Over your own head. Before you go out. In orange. And it runs down your face. Cold. White. And the old man laughs so hard he has to put his glass down. And you walk out to the final dripping milk. And the crowd screams.
+-> the_walk_back
+
+:: the_walk_back
+To get from the cooling tent to the final stage, you have to walk round the front. Through the crowd. Two thousand people. On the bales. On the grass. On each other's shoulders. And they make a path. Just wide enough. And line it. On both sides.
+And you walk it. In orange. Red-faced. Wet with milk or sweat or both. With the old man beside you. Down the path. Through the middle of the whole festival.
+And the crowd reaches out. Hands. Patting your shoulders. Your back. A woman hands you an ice cube. A man fans you with his hat. Somebody hands you a slice of watermelon. And somebody else hands you a chilli. As a joke. And the crowd laughs.
+And at the end of the path, the hay bale steps up to the stage. And Magnus, at the top, with the box.
+? To reach the final stage from the cooling tent you must walk round the front through two thousand people on bales, grass and shoulders who make and line a narrow path on both sides, and you walk it red-faced and wet with milk or sweat in orange beside the old man while hands reach out to pat your shoulders and back, a woman hands you an ice cube, a man fans you with his hat, someone gives you watermelon and someone else jokingly a chilli, until the hay bale steps lead up to the farmer waiting with the box.
+* Eat the slice of watermelon on the way, in front of everyone. [ate_melon]
+    You eat the slice of watermelon. On the way. In front of everyone. In orange. And it's cold. And sweet. And the juice runs down your chin. And the crowd cheers every bite. And the old man takes the rind from you and throws it to a goat by the fence.
+* Hold the joke chilli up to the crowd, then hand it back with a wink. [held_chilli]
+    You hold the joke chilli up. To the crowd. In orange. As if you might eat it. And the crowd screams. And you hand it back. With a wink. And the man who gave it to you nearly faints with relief.
+* Put the ice cube on the back of your neck and walk the path slowly. [ice_neck]
+    You put the ice cube. On the back of your neck. And walk the path slowly. In orange. With the water running down your back. And the crowd watches the ice cube melt. And counts your steps. All the way to the stage.
+-> the_final_stage

@@ -1,0 +1,51 @@
+== 3 | The Beach | coconut-beach
+
+:: the_husking_race
+{if slid_beach}
+You climb halfway up the palm in coral, wave to the whole island on the sand, and slide back down the trunk to a roar, and land on the beach laughing.
+{elif second_nut}
+You twist a second coconut and drop it, and then climb all the way down the trunk in coral, and the island cheers you off the palm onto the sand.
+{/if}
+The husking race is on the sand. A long line of stakes. Sharp. Iron. Stuck in the beach. And a pile of coconuts at each. And contestants. Kneeling. Driving the coconuts down onto the stakes. Tearing the husk off. Brown. Fibrous. Fast. The fastest to husk ten wins.
+And the island is round it. In a ring. Cheering. Banging coconuts together.
+And you kneel at a stake. In coral. On the hot sand. With a pile of coconuts. And no idea.
+And an old woman at the next stake, very small, very fast, already on her third coconut, looks at you. And laughs. And shows you. Once. Slam. Twist. Pull. Husk off.
+And you try. Slam. Twist. Pull. And it comes. Half. And the island cheers.
+And you do another. And another. Faster. With the husk flying. And the sand flying. And the island roaring. And your arms burning.
+? The husking race runs along a line of sharp iron stakes driven into the beach with a pile of coconuts at each, contestants kneeling to slam the nuts down and tear off the brown fibrous husk, fastest to ten winning, ringed by the cheering island banging coconuts together, and you kneel in coral on the hot sand with a pile and no idea until a tiny very fast old woman at the next stake laughs and shows you once, slam, twist, pull, and you try, get half, and go on faster with husk and sand flying, the island roaring and your arms burning.
+* Race to finish all ten before the old woman. [raced_ten] -> the_sand_stage
+* Stop at five, laughing, and go to the lagoon to wash off. [stopped_five] -> the_lagoon_shallows
+* Finish ten and hand the last husked coconut to the old woman. [gave_last] -> the_sand_stage
+
+:: the_drum_beach
+{if canopy_beach}
+You climb down the last palm of the rope walk in coral, and the whole island that followed you along the sand closes round the foot of the tree.
+{elif brought_nut}
+You climb down the tallest palm with the old coconut under your arm, notch by notch, and put it into Tomas's hands, and he holds it and cries, and the whole island is silent and then roars.
+{/if}
+Further along the beach, the drums. A circle of them. Twenty drummers. On the sand. With big wooden drums between their knees. And in the middle, the leader. Forty-five. Strong. Barefoot. With a huge drum on a strap. Mele. Beating the rhythm. And the whole beach round them. Dancing.
+And you come along the sand. In coral. Into the circle. And the drums see you. And change. The rhythm. Faster. Louder. For you.
+And Mele, in the middle, laughs. And beats her drum. And points at you with her stick.
+And the beach, dancing, makes a space. In the middle. Next to Mele. For you.
+? Further along the beach a circle of twenty drummers sits on the sand with big wooden drums between their knees round their strong barefoot forty-five-year-old leader beating the rhythm on a huge strapped drum while the whole beach dances, and when you come along the sand in coral into the circle the drums change for you, faster and louder, the leader laughs, beats her drum and points her stick at you, and the dancing beach clears a space in the middle beside her.
+* Dance in the middle of the circle. [danced_middle] -> the_sand_stage
+* Sit down among the drummers and take a drum. [took_drum] -> drum_end
+* Dance one round of the circle, then run down to the lagoon. [danced_lagoon] -> the_outrigger
+
+:: the_sand_stage
+{if raced_ten}
+You finish the tenth coconut one slam ahead of the tiny old woman, in coral, covered in husk and sand, and she laughs and slaps the sand and declares she let you win, which she did not.
+{elif gave_last}
+You finish your ten and hand the last husked coconut to the tiny old woman, and she looks at it, and at you, and laughs so hard she sits down in the sand.
+{elif danced_middle}
+You dance in the middle of the drum circle in coral, barefoot in the sand, and the drums go faster, and you go faster, until the whole beach is dancing round you.
+{/if}
+At the top of the beach, the sand stage. A platform of driftwood, with palm leaves woven over it for shade. And the festival's prizes. A ring of woven palm leaves, green, like a crown. And a table of coconut cups. And a microphone on a coconut stand.
+And the whole island gathers in front of it. On the sand. Hundreds.
+And the island's oldest woman, the one who runs the festival, very small, in a flowered dress, stands on the stage. With the palm crown in her hands.
+And says, into the microphone: The visitor. In pink. Come up.
+And the island cheers.
+? At the top of the beach the driftwood sand stage woven over with palm leaves for shade holds the festival's prizes, a green crown ring of woven palm leaves, a table of coconut cups and a microphone on a coconut stand, the whole island gathers on the sand before it, and the island's very small oldest woman in a flowered dress who runs the festival stands holding the palm crown and calls the visitor in pink to come up as the island cheers.
+* Go up onto the sand stage and be crowned. [crowned] -> crown_end
+* Ask her to crown the tiny old woman from the husking race instead. [crowned_other] -> crown_end
+* Go up and kneel on the driftwood so she can reach your head. [knelt_crown] -> crown_end
