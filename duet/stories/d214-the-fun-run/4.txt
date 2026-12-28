@@ -1,0 +1,27 @@
+== 4 | The River | fun-run-river
+
+:: the_embankment
+The embankment is a path along the river at the water's edge, below the road, under the arches of the bridges, and it's quiet. A few runners. A few people fishing. Swans. The river, wide and brown and slow, right beside you.
+And steps. Old stone steps. Going down into the water. With a ring for tying boats. And nobody on them.
+And it's hot. And you've run six kilometres. And the river is right there.
+And up the next steps, the course goes back up to the road, and on to the hill.
+? You're running in white along the quiet embankment path at the river's edge below the road under the bridge arches past a few runners, a few people fishing and swans, the wide brown slow river right beside you, old stone steps with a boat ring go down into the water with nobody on them, it's hot after six kilometres, and the next steps lead back up to the road and on to the hill.
+* Run on up the next steps and back to the course. [ran_on_two] -> the_hospital_hill
+* Go down the old steps and jump into the river. [jumped_river] -> river_end
+* Sit on the bottom step with your feet in the river for a minute, then run on. [feet_river] -> the_hospital_hill
+
+:: the_hospital_hill
+{if through_fountain}
+You run out of the fountain square still soaked from the jets, and you can hear the presenter saying picture of the day behind you as you start up the hill.
+{elif feet_river}
+You sit on the bottom step with your feet in the cool river for exactly one minute, and a swan comes to look at you, and then you run up the steps and on.
+{/if}
+The hill. The worst part. Long and steep, up past the hospital, which is what the run is for. And the hospital has come out. Nurses. Doctors. Porters. Patients in dressing gowns in wheelchairs on the pavement. People at every window. Waving. Holding signs. Thank you. Thank you.
+And the runners slow down. Walk. Stagger. In their costumes. The dinosaurs. The caterpillar. The armour, which has stopped clanking because the man inside it has stopped.
+And you run up it. In white. Slowly. And the hospital cheers you. Every window.
+And at the top of the hill, the third split. Crowded side: the main road, all the way to the stadium. Quiet side: the old cemetery gardens, green and shady, a shortcut.
+And beside you on the hill, walking, slowly, with a wooden stick that isn't a walking stick, an old woman. Eighty-nine. In running shorts and a vest that says FORTY. Hilda.
+? You're running slowly in white up the long steep hill past the hospital the run is for, where nurses, doctors, porters and patients in dressing gowns in wheelchairs line the pavement and fill every window with thank-you signs, costumed runners slow, walk and stagger, the armour has stopped clanking, the hospital cheers you from every window, at the top comes the third split between the crowded main road to the stadium and the shady shortcut through the old cemetery gardens, and an eighty-nine-year-old woman in running shorts and a FORTY vest walks beside you carrying a wooden stick that isn't a walking stick.
+* Take the crowded side all the way to the stadium. [crowd_three] -> the_last_kilometre
+* Walk the rest of the hill with Hilda and ask her about the stick. [asked_hilda] -> baton_end
+* Take the quiet shortcut through the cemetery gardens. [quiet_three] -> the_cemetery_gardens

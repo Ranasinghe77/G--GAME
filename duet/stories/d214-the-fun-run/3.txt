@@ -1,0 +1,36 @@
+== 3 | The Bridge | fun-run-bridge
+
+:: the_bridge_band
+{if tea_minute}
+You sit on the old man's wall for one minute exactly and drink his tea, in white, while he tells you he ran the first fun run forty years ago in a rabbit costume, and then you thank him and run on.
+{elif coffee_running}
+You come off the market road with coffee down the front of your white swimsuit and the taste of it still in your mouth, and the crowd on the corner points at the stain and cheers.
+{elif tunnel_twice}
+The stallholders are still shouting after you as you come off the market road, and one of them has started a chant of your race number.
+{elif another_bucket}
+You come out of the market road still shivering from your second bucket, in a dripping white swimsuit, with the sun drying you as you run.
+{/if}
+The bridge is the big one over the river, old and stone, with a brass band playing on it, at the halfway point, and a marshal in a yellow bib keeping everyone moving. Kit.
+And the band is playing something fast, and runners are dancing as they cross, because Kit lets them.
+kit: Eight years, they shout. Everyone dances on my bridge. Go on.
+And on the far side of the bridge, the second split. Crowded side: the fountain square, where the television cameras are. Quiet side: the river embankment, down the steps to the water's edge.
+? You've reached the big old stone bridge over the river at the halfway point where a brass band plays fast and runners dance as they cross while the yellow-bibbed marshal keeps them moving and shouts that everyone dances on their bridge, and on the far side comes the second split between the crowded fountain square with the television cameras and the quiet river embankment down steps to the water's edge.
+* Dance across the bridge, then take the crowded side to the fountain square. [crowd_two] -> the_fountain_square
+* Take the quiet side down to the river embankment. [quiet_two] -> the_embankment
+* Dance with Kit on the bridge, then take the crowded side to the fountain square. [danced_kit] -> the_fountain_square
+
+:: the_fountain_square
+{if danced_kit}
+You grab Kit's hands in the middle of the bridge and dance, in white, with the band playing faster, and the runners round you form a ring and clap, and Kit waves you off the far end laughing.
+{/if}
+The fountain square is where the television is. Two cameras on cranes. A presenter with a microphone. A big screen on the side of a building showing the runners as they come through. And the crowd. Thirty deep. Round the square. And the fountain in the middle, a big one, with jets of water going up and runners running through it to cool down.
+And you come into the square. In white. And the camera on the crane swings round. And there you are. On the big screen. Ten metres high. A woman in a white swimsuit among the dinosaurs.
+And the crowd sees the screen. And then sees you. And roars.
+? You've come into the fountain square where two television cameras on cranes, a presenter and a big screen on a building show the runners, thirty-deep crowds ring the square round a big fountain whose jets runners dash through to cool down, a crane camera swings round to you so you appear ten metres high on the screen in white among the dinosaurs, and the crowd sees the screen, then you, and roars.
+* Run through the middle of the fountain jets while you're on the big screen. [through_fountain]
+    You run through the middle of the fountain jets. While you're on the big screen. In white. Soaked. Laughing. And the screen shows it. Ten metres high. And the square goes wild. And the presenter says: Well, that's the picture of the day.
+* Stop and wave at the camera on the crane. [waved_camera]
+    You stop. And wave at the camera on the crane. In white. And on the big screen, ten metres high, you wave back at yourself. And the crowd waves at the screen. And the presenter waves too.
+* Let the presenter interview you as you jog on the spot. [interviewed]
+    You let the presenter interview you. As you jog on the spot. In white. And she asks where your costume is. And you say this is it. And she asks what it is. And you say: Brave. And the whole square hears. And cheers.
+-> the_hospital_hill

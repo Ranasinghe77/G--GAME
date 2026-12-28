@@ -1,0 +1,30 @@
+== 5 | The Last Split | fun-run-last-split
+
+:: the_cemetery_gardens
+The cemetery gardens are old and green and quiet, with yew trees and long grass and paths between old stones, and a few runners cutting through, quietly, as if they shouldn't be. And it's cool. And still. After the hill.
+And at the far gate, the course goes back onto the main road, for the last kilometre to the stadium.
+And there's a bench under a yew tree. In the shade. With nobody on it.
+And the noise of the stadium, far off. Forty thousand people.
+? You're running in white through the old quiet green cemetery gardens of yew trees, long grass and paths between old stones where a few runners cut through quietly, it's cool and still after the hill, at the far gate the course rejoins the main road for the last kilometre to the stadium, there's an empty shaded bench under a yew, and the far-off noise of forty thousand people comes from the stadium.
+* Run on out of the far gate to the last kilometre. [ran_gate] -> the_last_kilometre
+* Sit on the bench under the yew and stop there. [sat_yew] -> garden_end
+* Walk through the gardens slowly, then run the last kilometre. [walked_gardens] -> the_last_kilometre
+
+:: the_last_kilometre
+{if ran_gate}
+You run out of the far gate of the cemetery gardens straight into the noise of the last kilometre, and it hits you like weather.
+{/if}
+{if walked_gardens}
+You walk slowly through the old gardens under the yews, getting your breath, and then go out of the far gate and start to run again.
+{elif crowd_three}
+You take the main road from the top of the hill, and the crowds on it are the biggest of the whole day, all the way to the stadium.
+{/if}
+The last kilometre. The main road to the stadium. Lined. Both sides. Thirty deep. Everyone who has watched the whole run has come here to see the end. And the noise. A wall of it. And bells. And horns. And people banging on the barriers.
+And you run. In white. With your number on your strap. Six. Seven. Eight. Nine kilometres. And the crowd sees the white swimsuit coming. And the shout goes up. Because they've seen you on the big screen. And on their phones. All morning.
+And Femi. The pineapple. Catches you up. Puffing. Sweating. Laughing. And grabs your hand.
+femi: Together. We go in together.
+And the stadium gate. Ahead. Open. And forty thousand people inside.
+? You're running the last kilometre to the stadium in white along the main road lined thirty deep on both sides by everyone who has watched the whole run, a wall of noise, bells, horns and barrier-banging, the crowd shouts as it sees the white swimsuit it has watched on the big screen and their phones all morning, your friend in her pineapple suit catches you up puffing and laughing and grabs your hand to go in together, and the stadium gate stands open ahead with forty thousand people inside.
+* Run in through the gate hand in hand with Femi. [hand_in_hand] -> stadium_end
+* Sprint ahead and wait for Femi at the finish line. [sprinted_ahead] -> stadium_end
+* Pick Femi up on your back for the last hundred metres. [carried_femi] -> stadium_end
