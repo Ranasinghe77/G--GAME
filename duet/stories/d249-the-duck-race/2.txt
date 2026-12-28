@@ -1,0 +1,42 @@
+== 2 | In the River | duck-race-river
+
+:: the_long_reach
+{if other_way}
+Lionel says the bank, always the bank, at his age, and you laugh and go the other way, into the water, and he shouts after you: That's what I'd have done at yours.
+{/if}
+The long reach below the bridge is shallow. Gravel. Clear water. Slow. With willows on both banks trailing their branches in the river. And the ducks are spread out along it. Hundreds of yards. Yellow. Drifting. Spinning in the eddies.
+And you go with them. In ultramarine. Wading. Swimming. Wading again. Down the middle of the river. With your pole. Freeing ducks caught in the willow branches. Pushing on ducks caught in the eddies. Herding them. Like sheep.
+And the towpath is right there. On the left bank. Packed. People running alongside. Level with you. Ten feet away. Cheering. Shouting. Pointing. My duck's stuck. There. By the willow. Number four thousand and six. Can you get it.
+And you get it. And they cheer.
+And at the end of the reach, the river splits. Round an island. On the left, the weir. A low stone step across the river. White water. Fast. Where most of the ducks are going. On the right, a backwater. Round the back of the island. Through tall reeds. Slow. Quiet. Where the stragglers drift.
+? The long shallow gravel reach below the bridge runs clear and slow between willows trailing branches in the river, with ducks spread yellow along it for hundreds of yards drifting and spinning in eddies, and you go down the middle in ultramarine wading, swimming and wading again with your pole, freeing ducks from willow branches and herding them out of eddies like sheep while the packed towpath runs level ten feet away cheering and shouting numbers of stuck ducks for you to fetch, until at the end of the reach the river splits round an island: the low stone weir with fast white water on the left where most ducks go, and a slow quiet reedy backwater behind the island on the right where stragglers drift.
+* Follow the main flock down the weir. [to_weir] -> the_weir
+* Follow the stragglers into the reeds. [to_reeds] -> the_reeds
+* Ask the towpath which way their ducks went, and follow the loudest answer. [asked_towpath] -> the_weir
+
+:: the_weir
+The weir is a long low step of old stone across the river. A foot high. Maybe two. With the water pouring over it. White. Loud. Fast. And below it, a deep pool. Green. Churning. And the ducks go over. Hundreds at a time. Tumbling. Bobbing up. Racing on.
+And the weir is the best place to watch. Everybody knows it. And the bank by the weir is packed tighter than anywhere. People on the wall. On the footbridge above it. In the trees.
+And they see you coming. Down the reach. In ultramarine. With the ducks. Towards the weir.
+And Lionel's voice, from somewhere on the bank, shouts: Sit and slide. Feet first. It's the only way.
+And you sit. On the lip of the weir. In the white water. In ultramarine. With the river pouring round you. And the ducks pouring past. And the crowd on the footbridge above, directly over you, looking down.
+And you slide.
+And the weir takes you. Over. Down. Into the pool. Under. And up. Gasping. Laughing. In a cloud of ducks.
+And the crowd roars.
+And below the pool, the river runs fast and straight to the finish bridge. And the net. And in front of you, bobbing, alone, ahead of all the others, a single duck. Racing.
+? The weir is a long low old stone step across the river with white loud fast water pouring over it into a deep churning green pool as ducks tumble over hundreds at a time and race on, the best place to watch and so packed tighter than anywhere on the wall, the footbridge and in the trees, and as you come down the reach in ultramarine the warden shouts from the bank to sit and slide feet first, so you sit on the lip in the white water with the river pouring round you and the crowd on the footbridge directly above looking down, and slide over, under and up gasping and laughing in a cloud of ducks to a roar, with the fast straight run to the finish net ahead and a single duck bobbing alone in front of all the others.
+* Swim after the leading duck all the way to the finish net. [chased_leader] -> gold_end
+* Let the current carry you past the finish with the runaways. [let_current] -> river_end
+* Wave to the footbridge, then swim after the leading duck. [waved_footbridge] -> gold_end
+
+:: the_reeds
+The backwater is quiet. Round the back of the island. The reeds tall. Taller than you. Green. Rustling. And the water slow. Brown. Still. With lily pads. And a heron, standing on one leg, watching you come.
+And the ducks here are the stragglers. The ones that drifted wrong. A few dozen. Caught in the reeds. Spinning slowly. Going nowhere.
+And you go in after them. In ultramarine. Wading. Waist-deep. Through the reeds. With your pole. Freeing them. One by one. And sending them out. Into the current. Towards the race.
+And it's private here. After the bridge. After the reach. The town can't see you. Mostly. Except a few. On a little footpath on the island. A man with a dog. Two old women with sticks. Who stop. And watch. And clap, quietly, when you free a duck.
+And then, deep in the reeds, right at the back, where nobody would ever look, one duck. Stuck. Wedged in a tangle of roots. Turning. Alone.
+And from the main river, faint, through the reeds, you hear the crowd at the weir roaring. And further off, the finish. Starting to cheer.
+? The backwater round the back of the island is quiet, with green rustling reeds taller than you, slow still brown water and lily pads, a heron on one leg watching you come, and a few dozen straggler ducks caught spinning in the reeds going nowhere, which you free one by one wading waist-deep in ultramarine with your pole and send out into the current, watched in near privacy only by a man with a dog and two old women with sticks on an island footpath who clap quietly, until deep at the back where nobody would look you find one duck wedged alone in a tangle of roots, while through the reeds you hear the weir crowd roaring and the finish starting to cheer.
+* Stay and free the last lost duck however long it takes. [stayed_lost] -> lost_end
+* Free it quickly, then run across the island to the finish bridge. [ran_island] -> the_finish_bridge
+* Leave it to the heron and run across the island to the finish. [left_heron] -> the_finish_bridge

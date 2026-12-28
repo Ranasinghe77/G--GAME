@@ -1,0 +1,58 @@
+== 3 | On the Bank | duck-race-bank
+
+:: the_towpath
+You climb out. Up the steps. Dripping. In ultramarine. Barefoot. With your pole. Onto the towpath. And into the town.
+And the town is running. The whole of it. Along the towpath. Beside the river. Following the ducks. And you run with it. In ultramarine. In the middle of the crowd. Wet. Barefoot on the gravel. With a duck round your neck.
+And the crowd sees you. And makes room. And then closes round you. And runs with you. Hundreds of people. Cheering you along. Patting your back. Handing you a bun. And shouting: Marshal! There's one stuck! There! And there! And you jump in. Free it. Jump out. And run on. Dripping. To cheers.
+And Lionel is beside you. In his waders. Walking very fast. And grinning. And saying: In and out. In and out. That's the way.
+And the towpath forks. At the edge of the green. One way goes straight on, along the river, to the finish bridge, where the whole town is going. And the other goes up the side of the green, past the tea tent, to the market square, where there are stone steps down to the water and the ducks go by close enough to touch.
+? You climb out dripping in ultramarine onto the towpath and run barefoot on the gravel in the middle of the whole running town, which makes room and closes round you cheering, patting your back, handing you a bun and shouting for the marshal to free stuck ducks so you jump in, free them and jump out to cheers, the warden beside you in waders walking very fast and grinning in and out, until at the edge of the green the towpath forks straight on along the river to the finish bridge where the whole town is going, or up past the tea tent to the market square whose stone steps go down to water where the ducks pass close enough to touch.
+* Run straight on to the finish bridge with the town. [to_finish] -> the_finish_bridge
+* Go up to the market square and the steps. [to_market] -> the_market_steps
+* Run on to the finish bridge with the bun still in your hand. [bun_finish] -> the_finish_bridge
+
+:: the_finish_bridge
+{if ran_island}
+You free the lost duck with one twist of your pole, send it out of the reeds, and run across the island on the little footpath, past the man with the dog, in ultramarine, dripping, and come out on the bank by the finish bridge just in time.
+{elif left_heron}
+You leave the last duck to the heron, who looks at it with interest, and run across the island on the little footpath in ultramarine, dripping, to the finish bridge.
+{/if}
+The finish bridge is new. Iron. Painted green. And under it, strung across the river from bank to bank, a net. Where the ducks will end. And the first to touch it wins.
+And the bridge above it is packed. Solid. The whole town. Leaning over the railings. And both banks. And the mayor. In the middle of the bridge. With her chain. And her megaphone. And a trophy. A golden duck. On a wooden stand.
+And you're on the bank. By the net. In ultramarine. With your pole. And the ducks are coming. Down the river. Fast. Yellow. Hundreds. Thousands. And the town is screaming numbers.
+And at the front, one duck. Alone. Racing. Heading for the net. And the bank where you stand.
+And the mayor, on the bridge, looks down at you. And beckons. With her megaphone. Up the steps. Onto the bridge.
+? The new green-painted iron finish bridge has a net strung under it from bank to bank where the first duck to touch wins, and the bridge above is packed solid with the whole town leaning over the railings with both banks full and the chained mayor in the middle holding her megaphone and a golden duck trophy on a wooden stand, while you stand on the bank by the net in ultramarine with your pole as thousands of yellow ducks come down fast to screamed numbers, one alone at the front racing for the net and your bank, and the mayor looks down and beckons you with her megaphone up the steps onto the bridge.
+* Wade into the river and carry the leading duck into the net. [carried_leader] -> gold_end
+* Climb the steps onto the bridge to the mayor. [to_mayor] -> chain_end
+* Stand at the net with your pole raised and let the leading duck come to you. [pole_raised] -> gold_end
+
+:: the_market_steps
+The market square is cobbled, with old houses round it and a market cross in the middle. And on the river side, a long flight of wide stone steps going right down into the water. Where people used to wash. Where boats used to land. And today, the steps are full. People sitting on every step. All the way down. To the water's edge. With their feet in the river.
+And the ducks come past. Right past the bottom step. Close enough to touch. And the people on the steps reach out. And touch them. And squeal when their own number comes by.
+And you come down the steps. Through them. In ultramarine. Barefoot. With your pole. And they shift aside. And let you through. And you go down. Step by step. To the water. And stand on the bottom step. In the river. Up to your knees. In front of hundreds of people sitting on the steps above you.
+And the ducks come by. And you free the ones that catch on the steps. One. Then ten. Then fifty. And with every duck, the steps cheer.
+And at the top of the steps, by the market cross, the mayor appears. Out of breath. With her chain. She's come the short way from the finish to find you. And she waves. And shouts: The tea tent. Now. Before the presentation.
+? The cobbled market square of old houses round a market cross has a long flight of wide stone steps down into the river where people once washed and boats landed, today full of people sitting all the way down with their feet in the water, reaching out to touch the ducks that pass close by the bottom step and squealing at their numbers, until you come down through them in ultramarine with your pole as they shift aside and stand knee-deep on the bottom step before hundreds above you, freeing one, ten, then fifty ducks caught on the steps to a cheer each time, when the breathless chained mayor appears at the top by the market cross having come the short way from the finish and shouts for you to come to the tea tent now before the presentation.
+* Go up the steps through the crowd to the mayor. [up_steps]
+    You go up the steps. Through the crowd. In ultramarine. Dripping. And every step stands up as you pass. And claps. And at the top the mayor takes your arm. And walks you across the square. And the whole square follows.
+* Free one last duck from the bottom step, then go up to the mayor. [one_last]
+    You free one last duck. From the bottom step. And hold it up. And the steps cheer. And then you go up. Through them. In ultramarine. To the mayor. Who has been watching. With her megaphone at her side. And smiling.
+* Ask the steps to pass you up from hand to hand. [passed_up]
+    You ask the steps. To pass you up. Hand to hand. And they do. Laughing. Lifting you. Step by step. In ultramarine. From the bottom step to the top. And put you down. Gently. In front of the mayor. Who has her hand over her mouth.
+-> the_tea_tent
+
+:: the_tea_tent
+The tea tent is on the green. Striped. Big. With trestle tables and urns and cakes and the whole of the town's tea committee behind the tables. In aprons. And it's full. Of people who've run the towpath. Steaming. Drinking tea.
+And the mayor brings you in. In ultramarine. Dripping. Barefoot on the grass. With your pole. And the tent stops. And looks. And then, as one, the tea committee comes out from behind the tables. And surrounds you. With towels. And tea. And cake. And Kitty's rain jacket, which she's left on a chair.
+And the mayor stands on a chair. In her chain. And looks down at you. And at the tent. And says, through her megaphone, in the tent, much too loud: Three years I've worn this chain. And I've never been in that river. And she's been in it all afternoon.
+And the tent cheers.
+And she looks at you. And at her chain. And at the tent. And you can see her deciding something.
+? The big striped tea tent on the green is full of steaming towpath runners drinking tea at trestle tables with urns and cakes served by the town's aproned tea committee, and when the mayor brings you in dripping and barefoot in ultramarine with your pole the tent stops and stares and then the whole committee comes out round you with towels, tea, cake and your friend's rain jacket from a chair, until the mayor climbs on a chair in her chain and announces through her megaphone much too loud that in three years wearing the chain she's never been in that river and you've been in it all afternoon, as the tent cheers and she looks at you and at her chain, deciding something.
+* Stand very still in your swimsuit and let her decide. [let_decide]
+    You stand very still. In ultramarine. In the middle of the tent. With a towel round your shoulders. Or not. And let her decide. And the tent goes quiet. And waits with you.
+* Climb on the chair next to hers. [chair_next]
+    You climb on the chair next to hers. In ultramarine. Dripping onto the tea committee's tablecloth. And stand beside her. Above the whole tent. And the tent roars. And the mayor laughs. And grips your arm.
+* Hand her your hooked pole. [gave_pole]
+    You hand her your hooked pole. In ultramarine. And she takes it. And holds it up. Like a sceptre. And the tent roars. And she says, into the megaphone: Well. That settles it.
+-> chain_end

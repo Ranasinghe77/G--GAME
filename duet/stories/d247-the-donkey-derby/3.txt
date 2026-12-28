@@ -1,0 +1,53 @@
+== 3 | The Final | donkey-final
+
+:: the_final_start
+The final is the whole length of the beach. From the pier to the finish post in front of the promenade. Half a mile. Twelve donkeys. And the whole bank holiday watching.
+And at the start, under the pier, you line up. In turquoise. On Biscuit. Ten to one. And the promenade is chanting her name. And yours, now, because somebody has found it out.
+And there are three ways down the beach. The inside line, right along the waterline, on the hard wet sand, fastest, but right beside the sea. And Biscuit loves the sea. Or the middle, on the soft sand, slower, crowded, with all the other donkeys. Or the outside line, along the top of the beach, past the sandcastles and the deckchairs and the crowd, longest, but nobody in your way.
+And Arthur, at the start, with his handkerchief, looks at you. And at Biscuit. And at the sea. And says: Your choice. She'll go where you point her. Mostly.
+And he raises the handkerchief.
+? The final runs the whole half-mile length of the beach from the pier to the finish post before the promenade with twelve donkeys and the whole bank holiday watching, and you line up under the pier in turquoise on ten-to-one Biscuit as the promenade chants her name and now yours, with three ways down: the fastest inside line along the hard wet waterline right beside the sea Biscuit loves, the slower crowded middle of soft sand with all the other donkeys, or the longest outside line along the top past sandcastles, deckchairs and crowd with nobody in the way, and the donkey man tells you she'll go where you point her, mostly, and raises the handkerchief.
+* Point her down the inside line by the sea. [inside_line] -> the_waterline
+* Point her down the middle with the pack. [middle_pack] -> the_pack
+* Point her along the outside line past the sandcastles. [outside_line] -> the_sandcastles
+
+:: the_waterline
+Arthur drops the handkerchief. And Biscuit goes. Down the inside line. On the hard wet sand. Fast. With the sea right there. Waves breaking round her hooves. Spray. And you in turquoise on her back. Holding on.
+And she's flying. Past Jasper. Past Captain. Out in front. On her own. With the sea beside her. And the promenade above screaming.
+And then she looks at the sea.
+And slows.
+And looks at it. A wave comes in. Round her legs. Cool. Blue. And she stops. And stands. And looks at you over her shoulder. Through her fringe. As if to ask.
+And behind you, the pack is coming. Captain. Jasper. Primrose. Thundering.
+And the finish post is ahead. A quarter of a mile.
+? The donkey man drops his handkerchief and Biscuit flies down the inside line on the hard wet sand with waves breaking round her hooves and spray as you hold on in turquoise, past Jasper and Captain and out in front alone beside the sea with the promenade screaming above, until she looks at the sea, slows, stands as a cool blue wave comes round her legs, and looks back at you through her fringe as if to ask, while the thundering pack comes on behind and the finish post lies a quarter of a mile ahead.
+* Talk her out of the sea and race on to the finish post. [talked_on] -> post_end
+* Let her walk into the waves and paddle. [let_paddle] -> paddle_end
+* Promise her the sea after the race, and race on. [promised_sea] -> post_end
+
+:: the_pack
+Arthur drops the handkerchief. And you point Biscuit down the middle. Into the pack. On the soft sand. And she goes. In among the other donkeys. Captain. Jasper. Primrose. Nine others. Bumping. Jostling. Bells ringing. Riders shouting. Sand flying.
+And it's chaos. Wonderful chaos. Twelve donkeys in a bunch. Going nowhere very fast. In the soft sand. And the crowd screaming with laughter.
+And Biscuit is in the middle of it. Squashed. Between Captain and a black donkey called Admiral. And she doesn't like it. Her ears go back. And she stops. Dead. In the middle of the pack. And the pack goes round her. On both sides. Like water round a rock. And goes on. Without her.
+And you're sitting on Biscuit. In turquoise. In the middle of the beach. Alone. With the race going away from you. And the promenade laughing.
+And Biscuit turns her head. Away from the race. Towards the top of the beach. Where the sandcastles are. And it's empty.
+? When the handkerchief drops you point Biscuit down the middle into the pack on the soft sand among Captain, Jasper, Primrose and nine others bumping, jostling, bells ringing, riders shouting and sand flying in wonderful chaos going nowhere fast to the crowd's screaming laughter, until squashed between Captain and a black donkey called Admiral Biscuit puts her ears back and stops dead so the pack flows round her like water round a rock and away, leaving you alone in turquoise in the middle of the beach with the promenade laughing, as Biscuit turns her head towards the empty sandcastles at the top of the beach.
+* Let her go to the top of the beach and ride the outside line. [let_her_top] -> the_sandcastles
+* Get off, lead her round the pack on foot, and get back on at the sandcastles. [led_round] -> the_sandcastles
+* Wave at the laughing promenade, then point her up the beach. [waved_laugh] -> the_sandcastles
+
+:: the_sandcastles
+{if led_round}
+You slide off Biscuit in the middle of the beach, in turquoise, barefoot, and lead her up the sand round the back of the pack on foot, and the promenade cheers every step, and at the sandcastles you get back on.
+{elif let_her_top}
+You let Biscuit have her head and she trots straight up the beach away from the race to the empty top, and the promenade, which was laughing, starts to cheer.
+{/if}
+The outside line runs along the top of the beach. Past the sandcastles. Dozens of them. Built since breakfast. Towers. Moats. Flags. And past the deckchairs. In rows. Striped. Full. And past the crowd. Right there. At arm's length. Holding out their hands.
+And Biscuit trots. Down the outside line. In and out of the sandcastles. Carefully. Not touching one. Her bells ringing. And you on her back. In turquoise. With your bare feet nearly brushing the towers.
+And the deckchairs stand up. As you go past. And cheer. And hold out ice creams. And chips. And Biscuit eats one. Without stopping.
+And the crowd at the top of the beach is running alongside you. Hundreds of them. Cheering. Chanting.
+And ahead, down the beach, the pack. Bunched. Slow. In the soft sand. And you're catching them. On the outside. Where nobody is.
+And the finish post is coming. And beyond the finish post, the beach goes on. Empty. Long. All the way to the far end of the bay.
+? The outside line runs along the top of the beach past dozens of sandcastles built since breakfast with towers, moats and flags, rows of full striped deckchairs and a crowd at arm's length holding out their hands, and Biscuit trots it weaving carefully round every castle without touching one, bells ringing, your bare feet nearly brushing the towers, as deckchairs stand to cheer and offer ice creams and chips that she eats without stopping, hundreds running alongside chanting, while you catch the bunched slow pack on the outside where nobody is, the finish post coming, and beyond it the empty beach running on to the far end of the bay.
+* Race her down the outside line for the finish post. [raced_outside] -> post_end
+* Ride her past the finish post and keep going along the empty beach. [kept_going] -> long_end
+* Pull up at the post and wait for Arthur and the other donkeys. [waited_arthur] -> string_end

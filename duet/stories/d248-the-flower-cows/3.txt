@@ -1,0 +1,37 @@
+== 3 | The Valley | flower-cows-valley
+
+:: the_village_square
+{if down_ridge}
+You come down the steep path off the ridge, in poppy red, sliding on the grass in your clogs, and arrive above the square on the church steps just as the herd comes in, and the square looks up.
+{elif rang_cairn}
+You ring your bell from the cairn, once, and the whole valley hears it, and looks up, and then you come down the steep path to the church steps above the square, and the square is already cheering.
+{elif road_village}
+You follow the herd up the road from the ford to the village, in poppy red, wet to the knees, with your clogs back on, squelching.
+{elif rang_ford}
+You stand in the ford and ring your bell as the last cow crosses, and the banks roar, and then you follow the herd to the village, dripping.
+{/if}
+The village square. Cobbled. With a stone fountain in the middle. And painted houses round it. With flowers in every window. And balconies. And on every balcony, people. And in every window. And round the fountain, and along every side, and on the church steps, and on the roofs, people. Hundreds. The whole valley.
+And the herd comes in. Into the square. Forty cows. Crowned. Clanging. Round the fountain. And the noise is incredible. The bells. The cheering. The accordion. The church bell, ringing too.
+And you're there. In the square. In poppy red. With your bell. And the square has seen you.
+And Theres is at the fountain. With the queen cow. Holding her rope. And looking at you. And holding it out.
+And on the far side of the square, the road goes on. Down. To the lake.
+? The cobbled village square with its stone fountain and painted houses with flowers in every window is packed with hundreds from the whole valley on balconies, in windows, round the fountain, on the church steps and on roofs, as the forty crowned clanging herd comes in round the fountain to incredible noise of bells, cheering, accordion and the church bell ringing too, and you stand there in poppy red with your bell having been seen by the whole square, while the cheesemaker at the fountain holds out the queen cow's rope to you and on the far side the road goes on down to the lake.
+* Take the queen cow's rope and lead her round the fountain. [led_queen] -> queen_end
+* Walk on through the square and down the road to the lake. [on_to_lake] -> the_lake_shore
+* Climb up on the fountain's edge and ring your bell over the square, then walk on to the lake. [on_fountain] -> the_lake_shore
+
+:: the_lake_shore
+{if stream_lake}
+You go on down the stream through the meadows, alone, in poppy red, barefoot, with the bells of the herd going away up the road to the village, and come out at the lake long before anyone else.
+{elif on_fountain}
+You climb up on the edge of the fountain, in poppy red, and ring your bell over the whole square, and the square goes wild, and then you climb down and walk on down the road to the lake.
+{/if}
+The lake. At the bottom of the valley. Green. Glassy. Cold. With the mountains in it upside down. And a meadow round it. Where the cows will spend the winter. And a little wooden landing. And a cheese hut. Where the summer's cheese is stacked. Wheels of it. Golden.
+And people. Even here. Along the shore. Waiting. For the herd to come down from the village to the winter meadow.
+And then the herd comes. Down the road. Into the meadow. Forty cows. Crowned. Clanging. And they spread out. Over the grass. And put their heads down. And eat. And the bells go quiet. One by one. As the cows stop moving.
+And the herders come down behind them. And Alois. With his stick. Tired. Old. And he sees you. By the lake. In poppy red. With your bell. And comes over.
+And the sun is going down. Behind the peaks. And the lake is going gold.
+? At the bottom of the valley the cold glassy green lake holds the mountains upside down, with a winter meadow round it, a little wooden landing and a cheese hut stacked with golden wheels of the summer's cheese, and people waiting even here along the shore until the forty crowned herd comes down the road into the meadow, spreads over the grass, puts its heads down to eat and falls quiet bell by bell, followed by the herders and the tired old herder with his stick, who sees you by the lake in poppy red with your bell and comes over as the sun goes down behind the peaks and the lake turns gold.
+* Wait with Alois while he takes the great bell off the queen cow. [waited_alois] -> bell_end
+* Walk out along the landing and swim in the lake alone. [swam_alone] -> light_end
+* Ring your bell one last time for the herd. [last_ring] -> bell_end

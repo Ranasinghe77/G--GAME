@@ -1,0 +1,56 @@
+== 2 | The Beach | horse-swim-beach
+
+:: the_beach_gathering
+The horses gather on the beach. In a line. Facing the sea. Thirty. Stamping. Snorting. Their riders on their backs. And the old man on the black horse rides out in front. And turns. And faces them. Cathal. Seventy-four. Fifty years leading the swim.
+And he looks along the line. At every rider. At every horse. And stops at you. In gold. On Mab.
+cathal: Fifty years, he says. The sea decides who gets to swim. Not me.
+cathal: We ride the beach first. Up to the headland and back. Then into the sea. Together. But if anyone wants to go in early, on foot, and wait for us in the water, they can. Some do.
+And behind you, the dunes. Thousands. Silent. Waiting.
+And in front, the sea. Silver. With the sun just coming up. Gold on the water.
+? On the beach the thirty horses gather in a line facing the sea, stamping and snorting with riders on their backs, and the seventy-four-year-old old man who has led the swim fifty years rides out in front on his black horse, turns to face them, looks along every rider and horse and stops at you in gold on the grey mare, says the sea decides who gets to swim, not him, and explains that they ride the beach to the headland and back before going into the sea together, though anyone can go in early on foot to wait in the water, while thousands wait silent on the dunes behind and the silver sea ahead turns gold as the sun comes up.
+* Ride the beach with the line. [ride_beach] -> the_gallop
+* Slide off Mab and wade into the sea on foot to wait for the horses. [wade_first] -> the_shallows
+* Ride to the front of the line beside Cathal and the black horse. [beside_cathal] -> the_gallop
+
+:: the_gallop
+{if beside_cathal}
+You ride Mab to the front of the line, in gold, beside the old man and his black horse, and he looks at you sideways, and says nothing, and nods.
+{/if}
+And the line goes. Along the beach. Walking. Then trotting. Then cantering. Then galloping. Thirty horses. On the hard wet sand. At the edge of the sea. Hooves thundering. Spray flying. Riders whooping.
+And you hold on. In gold. To Mab's mane. With your knees. With everything. And she gallops. Big. Strong. Old. Faster than you thought possible. And the wind. And the spray. And the sand flying. And the sun coming up gold over the sea.
+And the dunes. Thousands of people. Running along the tops. Following. Cheering. Screaming. At thirty horses galloping along the sea at dawn. And at the gold one on the grey mare.
+And halfway along the beach, the sea comes up close. Right beside you. The waves breaking round Mab's hooves.
+And Mab turns her head towards it. As if she wants to go in. Now.
+? The line moves off along the beach, walking, trotting, cantering, then galloping thirty horses over the hard wet sand at the sea's edge with hooves thundering, spray flying and riders whooping, as you hold on in gold to the mane with your knees and everything while the big strong old mare gallops faster than you thought possible through wind, spray and flying sand under the gold rising sun, thousands running and screaming along the dune tops, until halfway along the waves break round her hooves and she turns her head towards the sea as if she wants to go in now.
+* Hold her on the line and gallop on to the headland. [held_line] -> the_headland
+* Let her have her head and turn into the sea early. [let_her_go] -> the_swimming_horses
+* Gallop on, waving one arm to the dunes, holding on with the other. [one_arm_gallop] -> the_headland
+
+:: the_headland
+{if one_arm_gallop}
+You gallop on with one arm up to the dunes and the other knotted in Mab's mane, in gold, and the dunes scream, and Nuala, galloping beside you, shouts: You're mad! And laughs.
+{/if}
+At the end of the beach, the headland. Rocks. Grass. A cliff. And the horses slow. And turn. In a big circle on the sand. Snorting. Steaming. Blowing. And face back down the beach. Towards the sea. Towards the dunes. Towards the swim.
+And beside the headland, a path. Up into the dunes. The highest dune. Where you can see everything. The beach. The sea. The village. The whole swim.
+And Nuala, beside you, on her bay, breathing hard, looks at you. In gold. Flushed. Salt-sprayed. Grinning.
+nuala: She's never galloped like that for me, she says. Not in years.
+nuala: Now the sea. Or, if you'd rather, take her up the dune and watch. Plenty do, the first time. No shame in it.
+And the line of horses is turning. Towards the water. Cathal, at the front, on the black horse, raising his arm.
+? At the headland of rocks, grass and cliff at the beach's end the horses slow and turn snorting, steaming and blowing in a big circle on the sand to face back towards the sea, the dunes and the swim, and beside the headland a path climbs to the highest dune overlooking everything, as the owner on her bay beside you, breathing hard, looks at you flushed, salt-sprayed and grinning in gold, says the mare hasn't galloped like that for her in years, and offers the sea or taking her up the dune to watch as plenty do the first time with no shame, while the old man on the black horse at the front raises his arm.
+* Ride into the sea with the line. [into_sea] -> the_charge
+* Take Mab up the highest dune to watch. [up_dune] -> dune_end
+* Ride to the front beside Cathal and go in first. [first_in] -> the_charge
+
+:: the_charge
+{if first_in}
+You ride Mab to the front beside Cathal and the black horse, in gold, and he looks at you, and lowers his arm, and you go in first, side by side.
+{/if}
+And Cathal drops his arm. And the line goes. Into the sea.
+Thirty horses. All at once. Into the waves. Splashing. Plunging. Throwing up spray. White. Gold in the sunrise. And the riders shouting. And the horses snorting. And the dunes, thousands of people, roaring.
+And Mab goes in. With you on her back. In gold. And the water comes up. Her knees. Her chest. Your legs. Cold. Gasping cold. Then your waist. And the waves breaking over you both. Spray in your face. Salt. Sun.
+And then she's swimming. You feel it. The ground goes. And she's swimming. Her big grey head up. Her nostrils wide. Her legs going under you. And you're floating. Beside her. On her. Holding her mane. In the sea.
+And all round you, horses swimming. Heads up. Riders holding on. And the deep water ahead.
+? The old man drops his arm and all thirty horses plunge into the sea at once, splashing and throwing up spray white and gold in the sunrise while riders shout, horses snort and thousands roar from the dunes, and the mare goes in with you on her back in gold, the gasping cold water rising past her knees, chest, your legs, your waist, waves breaking spray, salt and sun in your face, until the ground goes and she's swimming with her big grey head up and nostrils wide, legs working under you as you float on her holding her mane among swimming horses and riders heading for deep water.
+* Hold on and swim with her into the deep water. [deep_with_mab] -> the_deep_water
+* Swim beside her, holding her mane, into the deep water. [beside_mab] -> the_deep_water
+* Lie forward along her neck and let her carry you out. [lay_neck] -> the_deep_water
