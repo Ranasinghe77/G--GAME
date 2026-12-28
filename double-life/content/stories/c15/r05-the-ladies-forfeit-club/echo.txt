@@ -1,0 +1,60 @@
+:: hook
+It is a truth universally acknowledged that you're lying in a pack of cards.
+You're the queen of hearts. You're on your back, bare, with a rose in your hand, and there's another of you growing out of your waist, upside down. She's got her eyes open already. "Good *morning*," she says from below. "You've got cold feet."
+Somebody's shuffling. It's tickling all over. There's a very large thumb coming down out of the ceiling.
+? It's feeling for your top left corner. The whole pack's holding its *breath*. You're blushing at both ends.
+* Hold still. "There's nothing there. You can look." [exposure+7]
+    It's stroking your hair. It's only a thumb. It'd just wanted to know if you're smooth.
+* Swap with the lower one. "It's your turn to be on top." [thrill+7]
+    There's a turn. "Oh, it's *draughty* up here," she's saying. She's got the better rose.
+* Refuse. Fall out of the pack. Under the bed. [leverage+7]
+    There's the three of clubs lying there, and a button. "We're waiting for a fourth," says the button.
+
+:: echo_marker {if end=trumps or end=honest or end=box or end=rooke}
+~ marker
+< Madam, I write to you in pencil. I have been advised that it is less *final*
+* > Good morning, Cressida. What do you demand? [leverage+7]
+    < Nothing. I am at a loss
+    < Would there be toast?
+* > I'm still in bed. With nothing on [exposure+7]
+    < I shall not print it
+    < I have written it on a *napkin*. It's only for me
+* > Come round on Friday. There's a chair [reputation+7]
+    < With a back to it?
+    < I shall bring a cake. It will be quite safe
+
+:: echo_hester {if end=box or end=crescent or end=honest or end=dummy}
+~ hester
+< Collins has eaten your hat
+* > I haven't got a hat [leverage+7]
+    < Then I don't know *whose* that was
+    < He's got a feather in his teeth
+* > I'm on my way. I've only got gloves on [exposure+7]
+    < It's four degrees
+    < Bring the brown ones
+* > Did you sleep well? [reputation+7]
+    < Yes
+    < I was winning. In the dream. It was with *threes*
+
+:: echo_rooke {if end=rooke or end=ballast or end=crescent}
+~ rooke
+< I have nothing to say. I thought that you should know
+* > You could say something rude [thrill+7]
+    < Your two is crooked
+    < I've been looking at it for an *hour*
+* > What do you see from the roof? [leverage+7]
+    < Sky. It is overrated
+    < There's nobody in it this morning
+* > I'm lying here bare and I've got glue on my knee [exposure+7]
+    < I've walked into the press
+    < It is of no consequence. *Which* knee?
+
+:: echo_augusta {if end=ballast or end=trumps or end=dummy or end=honest}
+~ augusta
+< WHAT DOES ONE DO WITH A SATURDAY
+* > One stays in bed, Lady Augusta [exposure+7]
+    < WITH WHOM
+* > Have you still got the mirror? [leverage+7]
+    < I LOOK AT MYSELF IN IT. I'M MUCH NICER THAN I THOUGHT
+* > Would you like to play? [reputation+7]
+    < SNAP
