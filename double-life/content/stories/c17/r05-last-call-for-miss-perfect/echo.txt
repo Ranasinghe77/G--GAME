@@ -1,0 +1,63 @@
+:: hook
+You're lying in bed, and you're a song.
+You can tell by the way that you go on. You've got no clothes, of course, songs don't. You've got a chorus in the middle, about where one's hips are, and it keeps coming *back*. Somebody's humming you. It tickles.
+"How does she start?" asks a voice. "I've only got her from the knees down."
+? There's a big soft finger moving along your bare toes, looking for the beginning. You're blushing in *four-four time*.
+* "Higher. It's the bit with the yawn." [exposure+7]
+    "Ohhh," says the voice. "She's a *slow* one." It'd gone back to the top and had taken its time.
+* Change KEY! Jump OUT of the bed! [thrill+7]
+    You'd come down on the off-beat, on a slipper. "Now it's a polka," said the voice, quite out of breath.
+* Refuse. "I'm an instrumental." [leverage+7]
+    There was some rustling. "Then what's this *word* here?" it'd asked. It was on your behind. It said "and".
+
+:: echo_opaline {if end=verse or end=onions or end=hum or end=road}
+~ opaline
+< Hollis got me one of these phones. I don't trust it. Is this on
+* > It's on. I'm in bed, bare as an egg [exposure+7]
+    < Over or sunny side
+    < Don't answer that. I've got *customers*
+* > What are you frying? [reputation+7]
+    < Tuesday's special
+    < I put one on the back. It's got you in it. You snore
+* > I've got a line. "The moon's a big spoon" [thrill+7]
+    < Lord
+    < Whose soup is it in
+
+:: echo_cal {if end=eight or end=bside or end=verse}
+~ cal
+< Morning
+* > Morning, Cal. I've got nothing on [exposure+7]
+    < One
+    < Two
+* > Is that all? [leverage+7]
+    < No ma'am
+    < I'm *getting* there
+* > How's the bull? [reputation+7]
+    < He's got a hen on him
+    < She's been on for nine days. That's a record
+
+:: echo_hollis {if end=road or end=gold or end=onions or end=hum}
+~ hollis
+< I've learned a third chord
+* > Which one? [reputation+7]
+    < I don't know what it's called
+    < It sounds like a *door*
+* > Play it for me. I'm lying here with no clothes and no blanket [thrill+7]
+    < I just did
+    < The neighbor's asked if somebody's hurt
+* > Do you still carry it around? [leverage+7]
+    < Not all the time
+    < Yesterday I put it down for an *hour*
+
+:: echo_jukebox {if end=gold or end=eight or end=bside}
+~ jukebox
+< Now playing: "WHO'S THIS, I WAS ASLEEP"
+* > You wrote first. Who's in there? [leverage+7]
+    < Next up: "NOBODY BUT US RECORDS"
+    < That man in the cream suit left his *number* in here. We're only borrowing it
+* > Play me something. I'm in the bathtub [exposure+7]
+    < Next up: "SOAP GETS IN MY EYES"
+    < We're *looking the other way*
+* > Play Z-9 [thrill+7]
+    < Oh! She'll be so pleased
+    < She's doing her *hair*

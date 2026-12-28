@@ -1,0 +1,143 @@
+== 1 | A-1, Hello Stranger | ten o'clock, ninety-one degrees, neon on everything | hollis calm, cal calm, jukebox cold
+
+:: a1_stool
+!show hollis calm
+!sound crowd
+The stool's red vinyl, your behind's bare, and the jukebox just called you by your name.
+Let's take that slowly, honey, it's a hot night.
+The place is called the Last Call. It's one room, it's got a bar, a stage the size of a mattress, and a mechanical bull with a mean streak. There are three hundred people in here in boots. You only came in for one whiskey. You're twenty-four, you're Miss Perfect, you've got eleven number ones and a dress made of nine thousand rhinestones. Across the road they're about to make you Songwriter of the Year. You had an hour to kill.
+Then somebody sat down next to you with a guitar that hasn't got any strings.
+"I'll bet you that you can't finish your own songs," he'd said. He's got a soft voice and a ring on a chain. His name's Hollis Tate. "I'll say a line, you say the next. For each one that you don't know, you take something off." And you'd laughed, for goodness' sake, they're your songs. Three hundred people had pulled up their chairs.
+That was twenty minutes ago. You had on boots. You had on nine thousand rhinestones. They're lying over the bull.
+"There's a chair by the stove," says Hollis quietly, and waits.
+You open your mouth. There's nothing in it. You've never heard that line in your life. "That's not one of mine," you say.
+"It's how '*Perfectly Fine*' starts," says Hollis. "It's the first verse, ma'am."
+!clue verse
+!heart
+~ jukebox
+< Now playing: "I KNOW WHERE YOU GOT 'EM, SUGAR"
+~ jukebox
+< It was a guitar case, it was eleven dollars, and there wasn't a word in there that you wrote. I've got a photo of the pawn ticket, {name}. It's got your signature on it
+~ jukebox
+< Next up: "STAY RIGHT THERE (WITHOUT A STITCH)". You'll keep playing till midnight. Get up off that stool, and the picture goes up on the big screen across the road, right behind your prize
+Over by the wall the jukebox has lit up pink. Nobody's put in a nickel. There's somebody in the kitchen, behind the hatch, who's humming. It's your tune. It goes on a little longer than yours does.
+!clue hum
+You've got nothing left on you to bet. You're sitting on hot vinyl, it's sticking to the backs of your bare thighs, there's sweat between your shoulder blades.
+So it's a dare on top and blackmail underneath. You know the rules of the one, and you haven't seen the rules of the other. Either way you lose something, and everybody gets to *watch*.
+? Everybody's staring at the sweetheart of the nation. "Well?" says Hollis Tate, not unkindly. "There's a chair by the stove..."
+* Look him in the eye. Bare, hands in your lap. "I don't know it." [reputation+14, exposure+17, saidnofirst] -> a2_pad
+    One could've heard a peanut drop. One did.
+    "She don't know it?" somebody says at the back. "She wrote it."
+    You aren't moving. The blush has started somewhere around your knees, it's coming up like floodwater, and three hundred people in hats are watching it get to your throat. You'd thought that being naked was the bad part. You've still got such a nice, bright smile on. You can feel it there, like something that you've forgotten to take off.
+    Hollis has let out his breath. "Well, now," he said. "That's the first true thing I've ever heard you sing."
+* "I'll SING it! I'll make one UP! 'There's a CHAIR by the STOVE! And a GOAT in the CLOVE!'" On the bar! [thrill+20, leverage+9, goatverse] -> a2_pad
+    "And my MAMA'S gone OUT with a FELLA called GROVE!" The band's in! They don't care, they're paid by the hour! You're stomping up and down the bar, bare as a peeled egg, kicking peanuts, *YEE-HAW!* "He's got NO TEETH in FRONT, but he's GOT a nice HAT!"
+    "AND A CAT!" roars the Last Call! "AND a BAT!" "AND they BOTH of 'em SAT!" There's a fella swinging from the fan! It's the worst song that's ever been sung in Tennessee! They're crying with joy!
+    You've taken a bow. You're scarlet, you're dripping, you've got a pretzel stuck to you.
+    It's gone quiet by the hatch. The humming's stopped. "Lord," said a voice in there, over the sizzling. "That one she wrote herself."
+* "Who told you that there's a first verse?" Turn on the stool, bare, all the way round. "It's never been printed." [leverage+18, reputation+12, askedheard] -> a2_pad
+    He hadn't been expecting that. He's put his hand up to the ring on his chain.
+    "I used to go to sleep to it," says Hollis Tate.
+    You're looking at him. He's got a plain, tired, decent face. You've got your bare elbows on the bar behind you, everybody's looking at the rest, you aren't thinking about it for once. There are eleven songs in your act that begin in the middle. There's one that begins with "*and*". The critics call it "bold".
+    "Who sang it to you?" you ask.
+    He's shaken his head. "It's not my story," he said. He'd glanced over your bare shoulder, just for a second, at the kitchen. Then he'd picked up his glass, and it was empty.
+* Refuse. "Folks, I'm on STRIKE!" You stand up. The STOOL comes WITH you. [leverage+12, thrill+15] -> a2_pad
+    It's the vinyl. It's ninety-one degrees. You two have bonded.
+    "Good night, y'all," you say and sweep to the door, bare, with a barstool on your behind, its one leg sticking out like the tail of something. It's knocked over a table. It's knocked over a judge.
+    "Is that part of the act?" "It's modern."
+    They've got you by the arms, they've got the stool by the leg. "On three!" *SHHHHLUPP.* It was heard in Memphis. You're lying in the sawdust, and there's a perfect circle on you as red as a stop sign.
+    "She's been branded," somebody'd breathed. Three of them had taken off their hats.
+
+== 2 | B-Side, Two Eggs Over | twenty past ten, the grease is hot | duke smile, hollis calm, jukebox cold
+
+:: a2_pad
+!show duke smile, hollis calm
+!sound door
+"SUGAR!" says Duke Lovelace.
+He's come in through the side door in a cream suit. He's your manager, he's got rhinestones on every knuckle. He found you when you were waiting on tables in Knoxville with a guitar case that wasn't yours. He's looked you over once, from top to toe, and his smile hasn't moved a hair. "Well, look at you. Is it for charity?"
+"It's a bet," you say.
+"She loves a bet," Duke's telling the room. He's put his arm around your bare shoulders. He smells of cloves. He's speaking into your ear. "You stay right there and have your fun. The TV folks'll wait. I'd only want you to sign me something, before midnight. It's just clause nineteen. It's housekeeping."
+!clue clause
+{saidnofirst ? "She says there's a first verse, Duke!" calls somebody. He's laughed for a little too long. | {goatverse ? "What was that about a goat?" he's asking. | {askedheard ? He's looked at Hollis Tate like one looks at a stain. | "And is that a barstool?" he's asking.}}}
+Hollis has put something on the bar. It's a green order pad. It's yellowed, it's got a grease spot. There's a poem on the back of the top page, it's in pencil, it's in a round, careful hand. You'd know that handwriting anywhere. You've got eleven million dollars' worth of it in a safe.
+"Turn it over," says Hollis.
+On the front it says: TABLE 6. 2 EGGS OVER. NO ONIONS.
+Oh, Lord.
+"*Two eggs over, no onions, and you're gone from my door*." It's the bridge of your biggest hit. It's on T-shirts. There's a professor in Boston who's written a book about it. You'd told them that the onions stand for grief.
+!clue onions
+!heart
+~ jukebox
+< Now playing: "SHE SANG THE BREAKFAST ORDER"
+~ jukebox
+< I've got that on film too, sugar. You, on breakfast television, explaining the onions. You cried
+~ jukebox
+< Next: "WALK THE BAR". From one end to the other. Bare, on your hands and knees, slow.
+~ jukebox
+< And at each stool you'll stop and ask if they'd like onions with that. If you skip one, {name}, I'll ask for you, on the big screen
+It's forty feet of bar. There are thirty-one stools. They've all got their elbows on it, they're looking up at you like cattle at a gate. The hatch to the kitchen has opened a crack.
+You're blushing so hard that the neon looks pale. You're kneeling on a bar in the heart of Nashville, naked, your palms are in somebody's beer, and your knees are trembling on the wet wood.
+That's the price of the secret, then: forty feet of bar. You dare not refuse. He's got proof, he's got you on film, and all that you've got left to bet is your bare, trembling *nerve*.
+? "Go on, sugar," Duke's saying out of the corner of his smile. "Give 'em a show."
+* Do it. Slow. Bare, on hands and knees. Look every one of them in the face. "Would you like onions with that?" [exposure+20, reputation+12] -> a3_bet
+    The first one's laughed so hard that he's fallen off. The second one's said, "Yes, ma'am," and hasn't known where to look.
+    It's a long bar. The wood's sticky, there are peanut shells, they're getting you in the knees. You can feel three hundred people behind you, that's the worst direction. "Would you like onions with that?" By the ninth you've stopped smiling. It's a perfectly ordinary question. Somebody'd asked that all day long, in an apron, with a pencil behind her ear, and at night she'd turned over the pad.
+    By the twentieth nobody's laughing. They're saying, "No, thank you." They're saying, "Just a few."
+    At the thirty-first stool there's an old fella with a hearing aid. "She always gave me extra," he'd told you, quite kindly. "The other one."
+* "ONION RINGS for EVERYBODY! On ME! ALL over ME!" SLIDE down the bar! Bare! RINGS on your toes! "WHO wants KETCHUP?" [thrill+20, leverage+11] -> a3_bet
+    *WHOOOOSH!* It's forty feet, it's been polished by eighty years of elbows! You're shooting down it on your bare behind with a tray in each hand! "COMING THROUGH!" There are rings flying! They're catching them in their hats! They're catching them on their noses!
+    "OLÉ!" There's one on each of your big toes, there's one over each ear, there's one that nobody's mentioning! *SPLASH!* That was the ice bucket! "WOOOOO-HOOO!"
+    You've come up with a lemon in your mouth, bare, bright red, sizzling! They've got you on their shoulders! "NO ONIONS!" they're bawling, all three hundred, they're stamping it, "NO ONIONS! AND YOU'RE GONE FROM MY DOOOOOR!"
+    In the hatch there'd been a face, for a second. It was round and shiny with heat. It'd got a pencil behind its ear. "I dropped that one," it'd said to nobody. "That was only ever table six."
+* Sit up on your heels. "You've got the front of the pad, Mr Tate. So you've got the date." [leverage+20, reputation+13] -> a3_bet
+    There's a stamp. It's nearly gone. It's the ninth of March, it's six years ago. There's something printed in the corner, it says LAST CALL, kitchen.
+    It's from here.
+    You're kneeling on that bar, bare, with a piece of green paper against the light, and it's as if somebody'd poured a cold glass of water down your spine. You'd bought that case in a pawnshop three streets off. You'd always imagined some dead fella in a boxcar. You'd wanted him dead. It was so much easier to thank him.
+    "It was written right here," you say. "On shift."
+    "Sugar, give me that," says Duke and is reaching for it. He'd been quick. You'd been quicker. You'd sat on it.
+* Refuse to crawl. "I'll WALK it!" In BOOTS! They're on the bull! You'll have to go and GET them! [leverage+13, thrill+16] -> a3_bet
+    It's off. It's just standing there, it's got your dress on, it looks good in it. You've climbed up. You've got hold of the left boot.
+    Click, says something.
+    "Whoa," you say.
+    It's only going slowly. It's going round like a cake in a window. There you are, bare, on all fours, on top of nine thousand rhinestones, going round and round with a boot in your teeth, one side at a time, for everybody.
+    "What's she selling?" asks a tourist from Ohio.
+    It took four minutes. Nobody could find the switch. The fella who runs it had been looking for it, he said. It was in his hand. He'd been so struck that he'd forgotten.
+
+:: a3_bet
+!show cal calm, duke smile
+!sound click
+It's ten to eleven, and it's gotten out onto the street. There's a crowd at the windows. They've got their hands cupped around their eyes.
+You're sitting on the edge of the stage with a beer mat. Hollis Tate's standing in front of you with that guitar.
+"I'll make you a proper bet," he says. He's not loud, the place has gone quiet by itself. "It's everything. All eleven songs. If you can sing me one, just one, from the first line to the last, I'll walk out of here and you'll never see me again. And if you can't, by midnight, you'll stand up in front of folks and say who did write them."
+"Do you know who?" you ask.
+"Yes, ma'am."
+"Is it you?"
+He's looked down at the place where the strings ought to be. "I can't write a grocery list," says Hollis. It got lost. Somebody'd dropped a tray in the kitchen. You'd only seen his lips move.
+!clue hum
+"Take it!" says Duke Lovelace behind you, a little too fast. He's holding a pen. "Take the bet, sugar! In front of witnesses! That's television!"
+There's a number that you know by heart. It'd been written inside the lid. You'd rung it once, on the night of the first gold record. It'd rung eleven times. Then somebody'd picked up, and there'd been a noise of frying, and a voice'd said, "Hello?" And you'd hung up.
+!clue number
+!heart
+~ jukebox
+< Now playing: "PICK A NUMBER, ANY NUMBER"
+~ jukebox
+< A-8 is the bull. Eight seconds. Nobody's ever done it. You'll do it in what you've got on.
+~ jukebox
+< C-3 is the street, with a hat on the ground, like where you came from. K-1 is across the road. They're about to read out your name
+~ jukebox
+< Your choice, {name}. It's all being filmed, whichever. I want you good and undone by midnight. If you quit, the pawn ticket sings
+By the bull there's a long fella with his hat pushed back, leaning on the switch box. He's Cal Pruitt, he runs it. He's looking at you like at weather. "He pulls to the left," says Cal. "Just so's you know."
+Three hundred in here, six thousand out there, four million at home. You're sitting on a stage, naked, sweat running down your ribs, blushing in three kinds of neon.
+It's one bet inside another. You're the stake in both. If you win, it's a lie, and if you lose, it's the truth, and there's somebody blackmailing you to play it out in *public*.
+? The jukebox is blinking at you like a mean old cat. Everybody's holding their breath.
+* A-8. The bull. Slide off the stage. "Eight seconds. I've stood up on lies for six years." [thrill+18, exposure+16, way=bull] -> t1_saddle
+    "That's what they all say," said Cal Pruitt. He'd wiped the saddle for you. He'd wiped it twice.
+* C-3. The street. Barefoot, out through the swinging doors, with his guitar. "I used to be able to do this." [exposure+19, reputation+13, way=street] -> s1_corner
+    "It ain't got strings," Hollis called. "Neither have I," you'd told him. It was a good line. It was yours. You'd had to stop for a second.
+* K-1. Across the road. Bare as you are. "They want a songwriter. Let's go and see if there's one in there." [leverage+17, reputation+14, way=stage] -> h1_carpet
+    "That's my star," said Duke Lovelace and had dabbed at his lip. There'd been sweat on it. It wasn't that hot.
+* Refuse all three. Kick the jukebox! "Play something ELSE!" It does. It's the BULL's song. It's got a magnet. [leverage+13, thrill+18, way=bull] -> t1_saddle
+    *CLONK.* It's lit up like a slot machine. It's playing "*Turkey in the Straw*" at double speed.
+    The lights have gone red. There's a hook coming down from the ceiling, it's for the drunks, it's got you under both arms. "Whoa, WHOA!" You're flying, bare, legs pedalling, over three hundred hats, "Evenin'!" "Evenin', ma'am!"
+    It's dropped you. It's very exact. *Flump.*
+    There's leather between your thighs. There's a horn. There's a big steel neck, and it's turned round, slowly, and has looked at you with two red light bulbs.
+    "That's never happened before," said Cal. He'd sounded worried.
