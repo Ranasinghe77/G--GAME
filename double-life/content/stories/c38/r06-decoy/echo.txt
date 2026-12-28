@@ -1,0 +1,66 @@
+:: hook
+~ officer
+< Good morning, {name}. We've got a film of you, 14 March, 2.10 a.m. You're steering a very expensive ship with your bare FOOT
+~ officer
+< Three assignments. In person, in public, undressed. Don't even think about sending somebody else
+* > I'll send a double. [leverage+7]
+    < Oh?
+    < Is that so. What a pity. How tall would she have to be
+* > Which foot? [exposure+7]
+    < The left one. You lift the heel
+    < That's got nothing to do with the matter
+* > BEST NIGHT OF MY LIFE! [thrill+7]
+    < One could see that
+    < We've watched it rather often
+
+:: echo_loic {if end=coffee or end=cover}
+~ loic
+< Flat calm. I've got the pot on. There's a stripe on the water where a ship ought to be, {name}. Two sugars or none
+* > None. Thank you. [reputation+7]
+    < There it is again, that word
+    < I never get used to it
+* > I'm on deck with nothing on. [exposure+7]
+    < I know. I'm on the companionway
+    < I haven't said anything
+* > REEF AHEAD! [thrill+7]
+    < LEFT
+    < There. I've been wanting to say that for a YEAR
+
+:: echo_odile {if end=both or end=handler}
+~ odile
+< Tell me quickly: am I horrible today or is it you. There's a gentleman here and I've already raised an eyebrow
+* > It's Tuesday. You're nice. [reputation+7]
+    < Damn. It was such a GOOD eyebrow
+* > I'm in the bath. Send him in to me. [exposure+7]
+    < We don't SEND anybody any more
+    < I'll ask him if he'd like to walk
+* > ASSIGNMENT! NOW! THE FOUNTAIN! [thrill+7]
+    < Code word?
+    < Never mind, I'm already undressed
+
+:: echo_copy {if end=copy}
+~ odile
+< I've stolen the bookkeeper's phone. I've got 40 seconds. The lieutenant was here. He asked me which heel I lift. I lifted the WRONG one
+* > Did he notice? [leverage+7]
+    < He underlined it. TWICE
+* > I'm on a plinth in the bank till eleven. [exposure+7]
+    < I know. I'm booking you for Friday. Under MY name
+    < I'll come and sit at the next table
+* > IT'S ME! [thrill+7]
+    < Louder
+    < I'm writing it down
+
+:: echo_third {if end=third}
+~ officer
+< .gninrom dooG
+~ officer
+< Good morning. I'm in the kettle, I'm rather wide today. Slack water's at 6.40. Are you coming, {name}
+* > What's it like in there? [reputation+7]
+    < Quiet. One waits
+    < Today it was a SPOON
+* > I'm coming as I am. [exposure+7]
+    < I know how you are
+    < I'm that way round as well
+* > JUMP! [thrill+7]
+    < !WON
+    < !HSALPS
