@@ -1,0 +1,65 @@
+:: hook
+You wake up, and you're the pot.
+You're lying in the middle of it, on green, it's your sheet, only it's got a table under it. You've got nothing on. There are chips on you, one on each knee, there's a tall stack on your stomach that goes up and down. There are five people sitting round the bed, one can only see their hands.
+"*I'll see your blanket*," says one of them, "*and raise you a* pillow."
+? There's a warm lamp over you. It's the *sun*. You're blushing in all four suits, and somebody's just asked for a card.
+* Sit up. The whole stack slides. "I'm in." [exposure+7]
+    They'd all put down their hands. There were ten of them. They'd applauded.
+* "ALL IN!" Pull the tablecloth! With YOU on it! [thrill+7]
+    You'd landed under the bed. There were some shoes there. "Evening," they'd said. They were playing snap.
+* Refuse. Turn over, face down. "Fold." [leverage+7]
+    It'd made such a nice crease. "She's bluffing," whispered the pillow. "She's awake."
+
+:: echo_pym {if end=house or end=book or end=forty or end=road or end=marker}
+~ pym
+< Good morning dear. I've been through your week. There's an hour missing on Thursday
+* > I was lying in the bath. Bare. Doing nothing [exposure+7]
+    < I'll put it under *repairs*
+    < Do have another on Friday
+* > Are you still counting? [leverage+7]
+    < Only the nice ones
+    < You're on eleven
+* > Thank you for the scarf [reputation+7]
+    < What scarf
+    < It's a *tea towel* that got out of hand
+
+:: echo_sol {if end=straight or end=house or end=joker}
+~ sol
+< Good morning ma'am. I wasn't thinking of you
+< I was
+* > What were you thinking? [thrill+7]
+    < Oh Lord
+    < I'll have to sit *down* for that
+* > I'm still in bed with nothing on, Solomon [exposure+7]
+    < I've dropped the cards
+    < I've dropped the table
+* > Tell me a lie. Just a small one [reputation+7]
+    < It's raining
+    < No it isn't. I'm *sorry*
+
+:: echo_harold {if end=forty or end=road or end=house or end=straight}
+~ harold
+< IS THIS ON
+< I'M IN OIL
+* > You're in Withernsea, Harold [leverage+7]
+    < I'M IN THE CONSERVATORY
+    < THERE'S A BISCUIT
+* > What's in it? [reputation+7]
+    < CREAM
+    < RIGHT TO THE *EDGE*
+* > I'm driving the bed round the room. Bare. Do you want to get on? [thrill+7]
+    < DOES IT STOP AT THE INFIRMARY
+    < GO ON THEN. *GIDDY UP*
+
+:: echo_lucky {if end=marker or end=book or end=joker}
+~ lucky
+< Morning sugar. Straw hat? No obligation. Just looking's *free*
+* > I'd wear it in bed. With nothing else [exposure+7]
+    < That's how it's meant to be worn
+    < My old man said
+* > How's business? [reputation+7]
+    < Some lady tried on forty
+    < She asked me my name
+* > Have you still got a queen up your sleeve? [leverage+7]
+    < I've got short sleeves now
+    < It's *draughty*. It's nice

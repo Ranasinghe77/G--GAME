@@ -1,0 +1,163 @@
+== 4 | Last Hand | half past four, everybody's up | lucky cold, sol worried, pym calm
+
+:: g1_final
+!show lucky cold, sol worried
+!sound chip
+Half past four. One hand left before the sun's allowed in.
+They've pushed all the small tables away. There's just the one, and the lamp, and a ring of people that goes back as far as the walls and halfway up them. Lucky Delancey's got a clean shirt on. You've got what you came in with, sugar, minus everything.
+{if way=high}
+{foldedaces or saidpension ? Somebody's put a cushion on your stool. Nobody's saying who. You sit down on it, bare, like on thin ice. | There's glass crunching under everybody's shoes. It's you that did that.}
+{/if}
+{if way=floor}
+{satfor34 or readnumbers ? You've still got that sign round your neck. SHE LOOKED. You've got used to the string. | You've got a map of Florida on your bare stomach, it's running. It's got as far as *Cuba*.}
+{/if}
+{if way=below}
+{litdome or domemoon ? There's still a print on the glass over your head. It's got your hips. People keep on comparing. | You're the cleanest you've been in years. You squeak when you cross your legs.}
+{/if}
+"I'm a fair man," says Lucky. Somebody coughs. "So here's what's on the table." He counts it off on his fingers. "The bank. The bar. The whole night's take. Against you."
+"You've had me."
+"I've had the use of you." He leans in, he's got gin on his tooth. "I want you on the wall. On that wheel, for good. Every night, just like that, and a brass plate under it. So that whenever some dame walks in here with her nose up, there's somebody hanging there who used to be worse. And you'd be fed."
+!heart
+~ eye
+< Last card, {name}. I've got no dare for this one
+~ eye
+< The house wants a witness for each player. Somebody who'll say out loud that you're good for it. That's the rule, it's in the book, page four. Nobody can sit down to a hand like that alone
+~ eye
+< So you'll have to ask. There's 800 people in here. Bare, on your feet, tell them what you are, and ask if there's one. I'll be as interested as you are
+"Page four's been eaten," says Solomon Bethel. "But that's what it said."
+You turn round on your bare heel. It's a wall of faces, they've all had a piece of you tonight. They know how you laugh, they know your freckles, they know what you did. You're naked, you're shaking from your shoulders to your knees, there's that heat coming up again, you'd have thought that you'd run out of it.
+It's the last bet, and it isn't blackmail. Nobody's threatening you. You've got to ask, and everybody's heard your secrets, everybody knows the *truth*.
+? "*Anybody?*" says Lucky, cupping his ear. The ice machine drops one.
+* "I'm no good for it. I've lost three hundred people's old age, and I did it with my nose up." [reputation+20, exposure+20, askedwitness] -> g2_auditor
+    It's a long wait.
+    You count the bulbs. You count your own breath, in and out, everybody can see it go. There's a man looking at his shoes. There's a woman who starts to put up a hand and then pushes back her hair with it. It's very hot under that lamp and very cold everywhere else.
+    You've never asked for anything that you couldn't pay for. It's like leaning on a door that you can't see.
+    "That's a no, then," says Lucky Delancey, and he's almost sorry.
+    *Clack.*
+    It's a small sound, it's wood on wood. It's somebody putting down a pair of number eight needles.
+* "NOBODY? Then I'LL be MY OWN! I'LL SIT on MY OWN KNEE! WHO'S in? BET on ME! BET AGAINST me!" [thrill+20, leverage+17, betoncry] -> g2_auditor
+    "FIFTY she CRIES!" "TWENTY she SINGS!" "HUNDRED on the CARPET!" There's paper flying! You're stamping up and down on the green in your bare feet, scarlet, waving them in like a man bringing down a plane! "COME ON! I'm a DISASTER! I'm the WORST BET in the BAHAMAS! WHO LOVES a LONG SHOT?"
+    "ME!" "ME!" "I'm on my FOURTH MARRIAGE!" "That's the SPIRIT!"
+    You've got it all round your ankles, dollars, watches, a set of teeth! You've got your arms up! You're grinning so hard that it hurts! And there's something running down your face, it's running into the grin, it's salty.
+    You stop. You touch it.
+    "TEN to ONE!" somebody yells. They've all gone and won. "Oh, dear," said a voice from the next chair, very low. "Come down off there, before you catch cold."
+* "One. There's one who's been sitting next to me since midnight." Bare, don't look at the crowd. Look at the yellow scarf. [leverage+20, reputation+19] -> g2_auditor
+    "I beg your pardon, dear?" says Mrs Pym.
+    "It's knit for a high card. It's purl for a low one. You've dropped a stitch every time there was a queen." You're standing in front of her with nothing on, dripping a bit. "You don't look at your wool. You look at the shoe."
+    There's a hush. Lucky's got his head on one side.
+    "And there are eight ladies in the back saloon who've got the same pattern," you say, slowly, because it's coming in one piece at a time. "And they all look round when you put your needles down."
+    She's got very pale blue eyes. You hadn't noticed that they don't blink.
+    "It's moss stitch," said Ottoline Pym. And she put her needles down.
+    !clue knitting
+* Fold. Refuse to ask. You've never in your life asked anybody for anything. Climb up on the wheel by yourself. [leverage+7, thrill+9] -> z_marker
+    "That's more like it," said Lucky Delancey and did up the strap. There was a clack behind you, wood on wood. You'd never found out what it was.
+
+== 5 | The Auditor | twenty to five, somebody's put down her knitting | pym calm, lucky worried, harold soft
+
+:: g2_auditor
+!show pym calm, lucky worried, harold soft
+!sound steps
+"I'll stand for her," says Ottoline Pym.
+She's got up. She isn't very big standing, either. She's taken her phone out of the wool, she's typing with one finger, she's got her tongue between her teeth. *Send.* And down on the table yours lights up.
+~ eye
+< It's me, dear
+{litdome ? You'd known since that light went on. It's still something, to see her press it. | Your eyes go from the one to the other. It's a face like a scone. It's *I lick stamps*.}
+!heart
+"Pym," she tells the table. "O. M. Pym, chartered accountant, retired. I did thirty-four years on biscuits." She puts a ledger down next to the chips, it was under the wool all that time. "They'd asked me to have a look at the books. As a favour. I'm on them, you see. I'm number three hundred."
+Three hundred. You know that number. That was the last ball in the cage, that's the last line on the page.
+"You blackmailed me," you say.
+"Yes," says Mrs Pym. "I'm ever so sorry about the frock. I needed something that they'd look at." She turns to the hall, she claps her hands twice, like somebody calling in the cat. "Harbour Lights! *Cards down!*"
+!clue knitting
+And they get up. All over the ship. There's the count, there's the tiara, there's the man with the two monocles. They're taking off their moustaches. They've got shopping bags, they're putting them down on the green, one after another, thump, thump, and there's money coming out at the top.
+"Blackjack," says Harold Tibbs. He's got his Stetson against his chest. "Ottoline counted for us. We've been at it since eleven. We'd never have got away with it if anybody'd looked." He's as red as a pillar box. "You were champion, love."
+!clue label
+!heart off
+"Forty-one million," says Mrs Pym. She's got it in her head. "It's not ninety. But it'll do for some of us." And then she holds out the ledger to you. It's got your name on the spine. It's got a stamp on it, all ready. "And this is what you'd earned. I said that I'd post it if you folded. Well, you haven't. So now I don't know what to do with it. I thought I'd ask you. In front of them."
+Three hundred people. They've got sore feet, they've got glue on their upper lips. They've seen each inch of you tonight, and they've known who you were since the gangway. You're naked in the middle of them with your own ledger in your hands. You're blushing so that the paper's curling.
+That's your blackmailer, then. She's got the proof in one hand and a peppermint in the other. She could ruin you with a stamp. She's leaving it to you.
+Everybody's staring. You're ashamed, from your bare shoulders to your bare knees, you're trembling so hard that the pages rustle. You'd kneel, you'd beg, only nobody's *asking* you to.
+"She's shaking," whispers the tiara. "Look at her shoulders, poor lamb. Look at her blush." "Let her shake," says the count.
+? "It's three hundred and eleven pages," says Mrs Pym. "I'd got quite cross by page nine."
+* Open it at page one. Bare, on your knees, by the lamp. Read it to them. "'*Item: one hat. For a boat." [reputation+20, exposure+20, readledger] -> g3_ship
+    Your knees hurt after page four. You don't move them.
+    You've got a voice like a rusty gate by now. "'*Item: moons.*'" There's somebody breathing in through his nose. "'*Item: flowers for herself, from the office.*'" You'd forgotten that. You've got to read that one twice. It's hot all the way down your back, there's a line of sweat, there's nobody who's not looking.
+    They aren't angry at the right places. They wince at the flowers.
+    "'*Item*,'" you read, and then you can't see. "'*Custard creams. Less cream. Saves eleven thousand.*'"
+    "That was you?" says the lady in the tiara. It's the first time that anybody's raised her voice. "That was you? I had a letter from *Mum's cousin in Goole*!"
+    "Yes," you say. You're kneeling there, naked, howling over a biscuit. There was a silence, and then somebody'd snorted. It was Harold. "She'd sent one back," he'd wheezed. "By registered post."
+* "THREE HUNDRED against ONE! I've had it COMING! WHO wants a GO? CUSTARD! WHERE'S the CUSTARD?" Bare! STAND at the wall! [thrill+20, leverage+20, custardwall] -> g3_ship
+    "We couldn't," says the count. "It's not NICE," says the tiara. "There's ELEVEN GALLONS of it in the GALLEY," says Harold Tibbs.
+    They look at each other.
+    *SPLATSCH!* "That's for my HIP!" "YES!" *SPLATSCH!* "That's for WHITBY!" "GOOD ONE!" *SPLOTSCH!* "And that's for the CREAM!" "I'd put that BACK! I'd put DOUBLE!" It's warm! It's vanilla! It's running down you from your hair to your heels, you're bare, you're yellow, you're roaring along with them!
+    "MY TURN!" yells a bachelor! "You're not even OLD!" "I'm SAD!" "LET him!"
+    They're lining up! They're getting an arm on them! There's one who used to bowl for Yorkshire! Lucky ducks! *SPLATSCH!* Oh, that was beautiful!
+    You wiped your eyes. They were standing there, all three hundred, out of breath, with ladles. "Feel better?" you asked. "Ooh, yes," said the lady in the tiara. She'd picked up a bit of you with her finger. She'd tasted it. "Now, that's custard."
+* "Page three hundred and twelve. You'd stopped at eleven. *Item four.* You'd laughed so much that you had to sit down." [leverage+20, reputation+20] -> g3_ship
+    She's gone pink. It's only a little bit, at the edges.
+    "I was saving that," says Ottoline Pym.
+    "For what?"
+    "For a good hand." She looks at Lucky Delancey. He's got up. He's looking for something with his foot, behind him, he thinks that it's a door. "I'd hoped that you'd get there on your own, dear. You're not stupid. You've just never read anything that didn't have a ribbon on it."
+    So you're reading. You're standing there naked by a lamp, with everybody's eyes on you, with your lips moving, like somebody with her first newspaper. It's your signature. There's butter on it. "'*Purchase by the fund of*,'" and there's a grease spot. "'*of one*,'" you read. "'*fully crewed*.'"
+    It's gone up your bare back like a mouse. "I'd thought that that was a restaurant," you said.
+    !clue item
+* Refuse to take it. Refuse to be sorry on request. [thrill+20, leverage+18] -> z_road
+    "Let her," said Mrs Pym. "She'll have to walk it off." You'd taken the first card that came. It was a two.
+
+== 6 | Item Four | five o'clock, there's a dart in it | lucky worried, sol soft, pym smile
+
+:: g3_ship
+!show lucky worried, sol soft, pym smile
+!sound chip
+"One hand," says Lucky Delancey. He's got to say something. He's sweating through the clean shirt. "I said one hand. The bank against the lady. A deal's a deal."
+So you play it. You sit down, bare, opposite him. Solomon breaks a deck that Harold had in his sponge bag. No nicks. He deals, and he's crying a little, he's so happy. It's the first straight deck he's had in his fingers for eleven years.
+You pick up your cards. A two. A four. A seven. A nine. A jack. All colours. It isn't a hand, it's a bus queue.
+Lucky's looking at his. The vein jumps. It jumps like a frog.
+"I'm all in," you say.
+"With what?" says Lucky.
+!heart
+And there's a chip lying in front of you. It's two dollars. "That's for her shoe," says Harold Tibbs. "The left one." There's another. "I'll have the right," says the count. "For the lady." And they're coming, sugar, they're coming up in a line, the whole three hundred, on their bad feet. "The frock." "The other stocking." "I'll go halves on the necklace, if somebody," and each of them's putting down two dollars of his own. They're playing for your clothes. They don't want to have them. They want to give them back.
+It's worse than the custard. It's worse than all of it. You're sitting there naked with your hand over your mouth.
+"I fold," says Lucky Delancey. He's said it to the cloth.
+!heart off
+"In that case," says Mrs Pym, "Mr Bethel. Would you be so good as to take out that dart?"
+He's got the frame under his arm. He takes hold. Plop. "'Owner,'" reads Solomon. He'd have to read it, he couldn't not. "'*H.L.L. IV, a wholly owned subsidiary of the Harbour Lights Pension Fund, Hull.*'"
+!clue plate
+!clue item
+You could hear a custard drip.
+"It's ours?" says the lady in the tiara.
+"Since two years ago last March," says Ottoline Pym. "She'd bought it for us. By accident. Over a lobster. He'd never told anybody, he'd put a dart in it. The purchase price is still down there on a shelf, with the bank's band round it." She folds up her scarf. "We've just spent the whole night winning forty-one million off ourselves."
+It's Harold who starts. It's just his shoulders. You're sitting there on your bare behind in your own casino, that's to say, in theirs, holding a two, a four, a seven, a nine and a jack, and it's coming up from your toes, hot, it's a blush and a laugh, they're fighting over who gets out first. There's a pile of clothes in front of you.
+No blackmail left, no threats, no secrets. Everybody's watching you, bare and trembling, ashamed to the tips of your ears. You've lost every hand tonight, and it seems that you've *won*.
+Your shoulders are shaking. Your bare knees are knocking on the brass. *H.L.L. IV*, they're knocking, *H.L.L. IV*. You'd paid for that secret with somebody else's money, and there was butter on the proof.
+? Three hundred people are looking at you, to see what you'll do with your hands.
+* Leave it lying. Bare, up on the table. "It's yours. The boat, the bank, the bar." [reputation+20, exposure+20] -> z_house
+    "Have you got any experience?" asked the count. "Since midnight," you said.
+* Pick up the ledger. Not the dress. "There must be more of those. Funds. With somebody like me on top." [leverage+20, reputation+18] -> z_book
+    She'd looked at you over her glasses. "Knit one," said Ottoline Pym and had handed you the needles.
+* Put on one shoe. The left. "That's Harold's." Bare, limp out on deck with it. You need some air. [reputation+19, thrill+13] -> g4_dawn
+    Clack, pat. Clack, pat. There were three of them who'd come after you.
+* Refuse to cash in. There's one card on the floor. It's been under the table all night, nobody's dealt it. [thrill+20, leverage+18] -> z_joker
+    It was warm. "Oh," it said, quite faintly. "*Me?*"
+
+:: g4_dawn
+!show harold soft, sol soft, pym calm
+!sound rain
+It's getting light. The sea's the colour of the inside of a shell.
+They're all in bed, or they're asleep in the armchairs, three hundred ship owners with their mouths open. Lucky Delancey's gone off in the dinghy. He'd asked for his old man's hats. They'd given him a sandwich.
+You're sitting on a coil of rope in one shoe. {readledger or askedwitness ? "I'd thought that you'd skip the flowers," says Mrs Pym. She's sitting on a deckchair, she's unpicking the scarf. "I would have." | {custardwall or betoncry ? You've still got custard behind your ears. Mrs Pym's got a hanky, she's spat on it, she's cleaning you. "Hold still." | "I'd have liked to have had you on the third floor," says Mrs Pym. "In Accounts. In *seventy-six*."}}
+"What happens now?" you ask.
+"Now it's Tuesday," says Mrs Pym. "I'll be home for the bins." She's winding the wool on to your bare hands, you're holding them out for her. "There's still a hole, mind. Boat or no boat. It's forty thousand here and sixty there. All that cheese. Somebody's got to put that back. It's nine pounds a week, if one does it properly."
+"I used to be on the buses," Harold says. "After. On the forty. They're always short of a driver."
+And there's Solomon Bethel. He's standing by the rail. He's got a deck of cards in his hands, a straight one, he's just letting them run from left to right, over and over, he can't get enough of it. He sees that you're looking. He drops all fifty-two.
+"I'm not looking at your foot, ma'am," says Solomon. "I'm looking at. Oh, Lord."
+There's a wind coming up, it's soft, it's got you all over. You've got yellow wool round both wrists, you're naked, you're wearing one shoe that somebody's paid two dollars for. You're blushing with the sky.
+Nobody's blackmailing you. Nobody's bet on anything. You're still ashamed, it's got its bare feet up on the rail next to yours, it looks as though it means to *stay*.
+? There isn't a chip on you. It's funny how that feels. It's like having put down a piano.
+* Kneel down with him, bare. Help him pick them up. "Solomon. What were you looking at? You've got to say. I'm asking." [exposure+20, thrill+17] -> z_straight
+    "Your ears," he said. "They're the last thing that goes red." He'd got the queen in his hand. She'd got all four corners.
+* "Nine pounds a week. How many weeks is that?" And don't laugh. "What time does the forty start?" [reputation+20, exposure+13] -> z_forty
+    "Ten to five," said Harold. "You'll want a flask."
+* "BED? It's MORNING! We've got a CASINO! HAROLD! BREAKFAST BINGO! WAKE them UP!" Bare! ONE SHOE! BANG the gong! [thrill+20, exposure+17] -> z_house
+    "I've only just got my feet up," the tiara'd said, and was the first one there.
+* Refuse the bus. Refuse the boat. Wind the wool off. "I've never been anywhere where I wasn't somebody." Take one card. [thrill+18, leverage+18] -> z_road
+    "Leave the shoe," Mrs Pym called down. "That one's Harold's."
