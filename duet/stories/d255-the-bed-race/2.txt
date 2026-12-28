@@ -1,0 +1,40 @@
+== 2 | The Race | bed-race-race
+
+:: the_start_line
+The start line is chalked across the market place. And the beds line up on it. Four rows of ten. And the pushers crouch behind them. Six to a bed. Hands on the bedsteads. Ready.
+And the old organiser climbs up on a crate. Seventy. Small. Bald. In a nightcap and a nightshirt over his trousers. Ivor. With a starting pistol. A cap gun.
+ivor: Forty years, he shouts. Three beds, the first year. Forty this year. Two ways to the green. The hill, past the church, down the lane. Or the river road, along the water, to the bridge or the ford. Both legal. Both mad. Your riders choose.
+And forty riders look at each other. In their pyjamas. And you. In sunflower. On the rugby club's bed. With the steering rope in your hands.
+And Peony, behind you, says: Hill's faster. River's flatter. Your call.
+And Ivor raises the cap gun.
+? The start line is chalked across the market place and the beds line up four rows of ten with six pushers crouched behind each holding the bedsteads, as the small bald seventy-year-old organiser in a nightcap and nightshirt over his trousers climbs a crate with a cap gun and shouts that there were three beds the first year and forty now, with two legal and mad ways to the green, the hill past the church and down the lane or the river road along the water to the bridge or the ford, for the riders to choose, while forty pyjamaed riders look at each other and at you in sunflower holding the steering rope, your friend saying the hill is faster and the river flatter, and he raises the cap gun.
+* Steer for the hill road. [hill] -> the_hill_road
+* Steer for the river road. [river] -> the_river_road
+* Shout to the team to go for the hill, and hold on. [shout_hill] -> the_hill_road
+
+:: the_hill_road
+{if shout_hill}
+You shout to the team to go for the hill, and grab the bedstead with one hand and the rope with the other, and the six of them roar and push.
+{/if}
+Bang.
+And the beds go. Forty. All at once. Out of the market place. Rattling. Bouncing. Squeaking. Pushers shouting. Riders screaming. And the rugby club's bed goes left. Up the hill road. Towards the church.
+And the hill is steep. Up first. And the six pushers dig in. Grunting. Shoving. And the bed climbs. Slowly. With you on it. In sunflower. Holding the rope. And the crowd on the hill road cheering them up. Pushing too. Hands on the bedstead. Strangers. Helping.
+And then the top. By the church. And then down.
+And down is fast. Very fast. The pushers running. Then not pushing. Then just holding on. And the bed rattling. Faster. And faster. Down the hill. Past the church. Past the churchyard wall. With the crowd on the wall screaming. And you on the bed. In sunflower. With the wind in your face. And the rope in your hands. And the mattress bouncing.
+And at the bottom of the hill, two ways. Left, down the cobbled lane, steep, narrow, straight to the green. Right, along the top road, to the old stone bridge.
+? Bang, and all forty beds burst out of the market place rattling, bouncing and squeaking as pushers shout and riders scream, the rugby club's bed going left up the steep hill road towards the church with six pushers grunting and shoving and strangers in the cheering crowd putting their hands on the bedstead to help, until at the top by the church it goes down very fast, the pushers running, then just holding on, the bed rattling faster and faster past the church and the screaming crowd on the churchyard wall with you in sunflower, wind in your face, rope in hand and mattress bouncing, to the hill's foot where the steep narrow cobbled lane runs left straight to the green and the top road runs right to the old stone bridge.
+* Steer left down the cobbled lane. [to_lane] -> the_cobbled_lane
+* Steer right for the old bridge. [to_bridge_hill] -> the_old_bridge
+* Pull both sides of the rope and let the bed choose. [bed_chooses] -> the_cobbled_lane
+
+:: the_river_road
+Bang.
+And the beds go. Forty. All at once. Out of the market place. And the rugby club's bed goes right. Down the river road. Flat. Along the water. With the river on one side, wide and brown and slow, and the crowd on the other, along the wall, cheering.
+And it's fast. On the flat. The six pushers running. Flat out. And the bed rolling. Smooth. Fast. With you on it. In sunflower. Lying back. With the rope. And the river flashing by. And the boats on it. Hooting. And the people in the boats waving.
+And there are other beds beside you. A four-poster. Its curtains flapping. A hospital bed with a rider in a gown and a fake plaster cast. Racing. Neck and neck. And the riders shouting at each other. And the pushers shoving. And the crowd screaming.
+And the four-poster swerves. And hits the wall. And stops. And its curtains fall down. Over its pushers.
+And ahead, the road splits. Up, to the old stone bridge over the river, and across to the green. Or down, to the ford. A wide shallow crossing. Where the river goes over the road. Straight across. Wet. To the green on the other side.
+? Bang, and the rugby club's bed goes right down the flat river road along the wide brown slow river with the cheering crowd along the wall on the other side, fast on the flat as six pushers run flat out and you lie back in sunflower with the rope while the river and hooting boats full of waving people flash by, neck and neck with a curtained four-poster and a hospital bed ridden by someone in a gown and fake cast, riders shouting and pushers shoving to screams, until the four-poster swerves into the wall and its curtains fall over its pushers, and ahead the road splits up to the old stone bridge across to the green or down to the wide shallow ford where the river runs over the road straight across to the green.
+* Go up to the old bridge. [to_bridge_river] -> the_old_bridge
+* Go down through the ford. [to_ford] -> the_ford
+* Wave the hospital bed past, then take the ford. [waved_past] -> the_ford
