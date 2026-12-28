@@ -1,0 +1,39 @@
+title: Silent Auction
+tagline: Between a samovar and a weekend at the spa there's a small white slip. It's got one of your own secrets on it, and somebody's bid four hundred.
+themes: dares blackmail
+mood: glittering, cold, sly
+setting: Minsk in January, eighteen degrees below, the Palace of Weavers with its marble stairs and nine chandeliers, a charity gala from seven in the evening until the first trolleybus
+premise: You're twenty-four, they call you the Linen Queen, and every flax mill in the country is yours. Once a year you put on a ballgown for Warm Hands, the fund that takes hot soup to nine hundred old people. There's a silent auction. One writes one's bid on a slip and says nothing. Tonight there are eleven lots on the table that aren't in the catalogue. They're from a notebook that you wrote when you were twenty. It was called Things I'd Never Dare.
+opening: Lot 40. One lady, hardly used, small faults. Starting bid: a plate of soup.
+meters: thrill 40, exposure 40, reputation 80, leverage 10
+
+[cast]
+slips | The Slips | 40 | - | - | texts like an auction catalogue, "condition", "provenance", dry, very exact | wants the lady to find out what a thing costs | never uses an exclamation mark
+alesya | Alesya Korsak | 27 | - | - | clerk at the fund, writes all the slips by hand in tiny letters, a pencil behind each ear | wants somebody to read the bank statement | gets the hiccups when she's lying
+zinaida | Zinaida Karp | 63 | - | - | cook at the soup kitchen, a ladle in her belt, arms like a baker, hums while she's thinking | wants nine hundred full plates tomorrow | tastes everything, people included, with one look
+kastus | Kastus Bely | 32 | - | - | drives the soup van, big hands, says little, collects potatoes that look like somebody | wants to be let in by the front door | goes round to the kitchen entrance out of habit
+arkadi | Arkadi Sabo | 48 | - | - | director of the fund, silver hair, kisses hands, his own are always cold | wants to catch the night train | winds a pocket watch that's stopped
+
+[routes]
+hall | The Gala | Nine hundred guests, a marble staircase, a stage. They buy the lots from your notebook and watch you deliver them.
+van | The Soup Van | The other round. Through the frozen city with a hot cauldron, up the stairs, to the people that the money's for.
+ice | The River | It's eighteen below. There's an ice slide, a steam bath and a hole in the river. And somebody's bid for all three.
+
+[clues]
+notebook | The green notebook | You wrote it at twenty and hid it in the lining of a trunk. The trunk was given to the charity's jumble sale.
+statement | The bank statement | Nine hundred old people, one account. It says fourteen roubles.
+paddles | The paddles | The bidders with the low numbers have got red hands and smell of onions.
+watch | The pocket watch | The director winds it all the time. It's stopped at 0.47. That's when the night train goes.
+eleven | The eleventh thing | There are eleven numbers in the notebook and ten things. After the eleven there's only a dot.
+
+[twists]
+g2_paddles | The mysterious bidders are the fund's own cooks and drivers. They've put their savings together to fill the pot, a rouble at a time | planted: a1_table, a2_stairs
+g3_fourteen | The fund's empty because of the gala. It was Arkadi who spent the soup on chandeliers, with your signature, and he's sold one last lot behind your back: you | planted: a2_stairs, a3_slips
+
+[endings]
+soup | Nine Hundred Plates | triumph | The chandelier's gone. There's a hook there now, and a cauldron on it.
+hammer | Going, Going | power | You've got the hammer. You know what everything costs.
+kastus | The Front Door | romance | He's brought you a potato. It looks like you.
+stranger | Table for One | bittersweet | Nobody here knows who you are. You wash up on Thursdays.
+lot | Permanent Collection | ruin | Please do not touch. That includes you.
+*eleventh | The Eleventh Thing | mystery | After the eleven there's only a dot. It's a very deep one.

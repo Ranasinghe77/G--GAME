@@ -1,0 +1,64 @@
+:: hook
+*Lot 1. One awakening. Condition: a bit crumpled.*
+You wake up, and there's a hammer lying on your stomach.
+You're lying on a green cloth, bare, between a samovar and half a ham. There's a small white slip leaning against your foot. *Do not disturb*, it says. *Bids so far: 3.*
+There's a queue. They've got glasses in their hands, they're bending down to read.
+? One of them's holding a potato up beside your face. He's comparing.
+* Sit up. Bare, take the slip, write something under it. "Four. I'll keep her myself." [exposure+7]
+    "*Going*," sighs somebody. They all take their hats off.
+* "*WHO BID THREE? COME HERE! I'M WORTH AT LEAST A* HAM*!*" [thrill+7]
+    They weigh you. It's close.
+* Turn the slip over, look at the handwriting. "It's like fleas. Where is she?" [leverage+7]
+    There's a hiccup under the table.
+
+:: echo_slips {if end=hammer or end=soup or end=eleventh}
+~ slips
+< Lot 1: one good morning. Condition: fresh. Any bids?
+* > One kiss on the forehead [reputation+7]
+    < Sold
+    < I'd have given it away
+* > I'm lying in the bath. Describe THAT [exposure+7]
+    < Item: pink. Steam. Provenance: hot tap
+    < I've got the hiccups now
+* > Have you been to bed at all, Alesya? [leverage+7]
+    < Yes
+    < Hic
+
+:: echo_kastus {if end=kastus or end=soup or end=stranger}
+~ kastus
+< I've got a new one. It looks like a hand
+* > Send me a picture [leverage+7]
+    < I can't do that
+    < I'll bring it round. By the front door
+* > I'm still in bed. As I am. It's cold here [exposure+7]
+    < I'm checking the tyres
+    < All four are fine. I'm coming up
+* > What does it say to you? [reputation+7]
+    < Nothing
+    < It's holding mine
+
+:: echo_zinaida {if end=soup or end=lot or end=stranger}
+~ zinaida
+< have you eaten
+* > Yes, Mrs Karp [reputation+7]
+    < what
+    < thats not food
+* > I'm standing in the kitchen with nothing on, looking for the salt [exposure+7]
+    < on the left behind the barley
+    < put slippers on. nobody ever died of the rest
+* > What's on today? [leverage+7]
+    < soup
+    < why does everyone ask that
+
+:: echo_arkadi {if end=lot or end=eleventh or end=hammer}
+~ arkadi
+< Dear lady! I'm writing from an institution. They've taken my watch away. What time is it?
+* > 0.47 [leverage+7]
+    < Oh
+    < You're cruel. It suits you
+* > Time to peel. What have they got you doing? [reputation+7]
+    < The kitchen
+    < I'm slow. But they say that I've got very cool HANDS for pastry
+* > It's morning. I'm sitting in the window as I am, and there's sun [exposure+7]
+    < Is there? What does that cost?
+    < Nothing. Fancy that. I must write that down
