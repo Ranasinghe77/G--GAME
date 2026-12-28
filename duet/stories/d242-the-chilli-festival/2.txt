@@ -1,0 +1,43 @@
+== 2 | The Rounds | chilli-rounds
+
+:: the_first_round
+Round one. A plate. With three green chillies on it. Fat. Shiny. And Magnus says: Jalapeño. Easy. Three each. One minute. Keep them down. And the crowd counts.
+And you eat them. In orange. One. Two. Three. And it's hot. Warm. Then hot. Then very hot. And your mouth is on fire. And your eyes water. And your face goes red. And the crowd, two thousand people, watches your face go red. And cheers.
+And beside you, one of the brothers taps out. Hand up. Red. Gasping. And runs off the stage. To the dunk tank. And the crowd roars. And the fire officer pulls the lever. And he's in.
+And then Magnus says: Round two. And brings out the next plate. Orange chillies. Small. Wrinkled. Evil.
+And your mouth is still burning from round one.
+? In round one each contestant gets three fat shiny green jalapeños to keep down in a minute while the crowd counts, and you eat them in orange, warm then hot then very hot, mouth on fire, eyes watering, face going red as two thousand people watch and cheer, one of the brothers beside you taps out red and gasping and runs to the dunk tank where the fire officer pulls the lever and he's in to a roar, and the farmer brings out round two's small wrinkled evil orange chillies while your mouth is still burning.
+* Stay in for round two. [stayed_one] -> the_second_round
+* Tap out and run for the dunk tank. [tapped_one] -> the_dunk_tank
+* Drink a glass of milk from the table, then stay in. [milk_one] -> the_second_round
+
+:: the_second_round
+{if milk_one}
+You drink the glass of milk on the table in one go, in orange, with the crowd chanting, and it helps for exactly four seconds.
+{/if}
+Round two. Three little orange chillies each. Habanero. And the crowd goes quiet. Because round two is where people go. Every year.
+And you eat them. In orange. One. And it's a fire. Not hot. Fire. In your mouth. Your throat. Your ears. Two. And you can't see. Tears. And the crowd is roaring. And you can't hear them. Three.
+And you're still sitting. Red. Sweating. Shaking. Shining. In orange. Holding the edge of the table.
+And beside you, the chef taps out. And the other brother. And they run. To the tank. And in. Splash. Splash. And the crowd cheers each one.
+And there are three of you left. You. The big man in the vest, who is purple. And the old man with the beard, who looks completely calm.
+And Magnus, at the microphone, says: Round three. And holds up a little black chilli. Wrinkled. Shiny. Like a beetle.
+? In round two everyone gets three small orange habaneros as the crowd goes quiet because this is where people go every year, and you eat them in orange, one a fire through mouth, throat and ears, two blinding you with tears and deafening you to the roar, three leaving you still sitting red, sweating, shaking and shining as you grip the table, while the chef and the other brother tap out and splash into the tank one after the other, leaving you, the purple big man in the vest and the calm bearded old man, as the farmer holds up round three's little wrinkled shiny black chilli like a beetle.
+* Stay in for round three. [stayed_two] -> the_third_round
+* Tap out and run for the dunk tank. [tapped_two] -> the_dunk_tank
+* Stand up on your chair, show the crowd you're still in, and stay. [stood_chair] -> the_third_round
+
+:: the_third_round
+{if stood_chair}
+You stand up on your chair on the hay bale stage, in orange, red-faced, shaking, and hold both fists in the air, and two thousand people come to their feet, and you sit down for round three.
+{/if}
+Round three. One black chilli each. One. And Magnus says, very quietly, into the microphone: This is the one that stops everyone. Except the old man. Every year. And then he goes in the final. And stops there.
+And you eat it.
+And for a second, nothing.
+And then everything. Your whole head. On fire. Your eyes. Your nose. Your ears ringing. Sweat running down your face. Down your neck. And you can't breathe. And you can't move. And you can't stop it. And you sit there. In orange. Holding the table. Shaking. With two thousand people screaming at you.
+And the big man in the vest stands up. And taps out. And falls off the hay bales. And runs for the tank. And dives in. Head first.
+And it's you. And the old man with the beard. Who looks at you. Calm. Sweating very slightly. And smiles.
+And Magnus walks to the back of the stage. To the locked box. And takes out the key.
+? Round three is one black chilli each which, the farmer says quietly, stops everyone except the old man, who then stops in the final every year, and when you eat it there is nothing for a second and then everything, your whole head on fire, eyes, nose, ears ringing, sweat running down face and neck, unable to breathe, move or stop it as you grip the table shaking in orange with two thousand screaming, the big man in the vest taps out, falls off the hay and dives head first into the tank, and it's you and the calm, barely sweating old man who smiles at you as the farmer walks to the locked box with the key.
+* Stay in for the final. [stayed_three] -> the_cooling_tent
+* Tap out and run for the dunk tank. [tapped_three] -> the_dunk_tank
+* Hold up a hand, ask for one minute, and stay in. [one_minute] -> the_cooling_tent
