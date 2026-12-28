@@ -1,0 +1,66 @@
+:: hook
+~ martes
+< Good evening, {name}. I'm blackmailing you. I've got it here in writing, "Ask her for it, she'll pay anything". I've only forgotten what it's about
+~ martes
+< I hit my head. There was snow in it, and a fire, and you hadn't got anything on. Could you help me
+* > You've got the wrong number. [leverage+7]
+    < That may well be
+    < I wouldn't notice
+* > Nothing on? Which side did you see? [exposure+7]
+    < Mostly the back
+    < I've got half a photo. I'm holding it very politely
+* > THEN COME AND LOOK AGAIN! [thrill+7]
+    < Oh
+    < I'll put my shoes on. If I find out which ones are mine
+
+:: echo_martes {if end=nine or end=tenth}
+~ martes
+< It's Wednesday again, {name}. According to the plan we're supposed to quarrel at half past eight. I've made myself some notes. What's your view on the window
+* > Shut, today. For your sake. [reputation+7]
+    < That's not in the script
+    < Now I don't know what to do with my face
+* > Open. I'm lying right beneath it, with nothing on. [exposure+7]
+    < I've lost the thread
+    < I've lost the NOTES
+* > OPEN! OPEN! OPEN! [thrill+7]
+    < SHUT
+    < There. Now I feel at home
+
+:: echo_ramona {if end=sixteen or end=lamp}
+~ ramona
+< Harbour radio. All quiet, wind from the south, the light's on. I've got nothing to report. I only wanted to hear if somebody's there. Copy
+* > I'm here. [reputation+7]
+    < Good
+    < That's all that I ever wanted to know in 40 years
+* > I'm on the gallery with nothing on. [exposure+7]
+    < I know, dear. Two flashes, eight seconds
+    < Three ships have asked for the timetable
+* > MAYDAY! NOTHING'S HAPPENING! [thrill+7]
+    < Copy
+    < I'll send you the dogs
+
+:: echo_tuesday {if end=tuesday}
+~ martes
+< It's Tuesday, 8 p.m. I've got a lighthouse here with nobody in it but me and a goat. How's she. And then: how are YOU
+* > I've learned to like pears. [reputation+7]
+    < Really
+    < Say that again. Not for her. Just say it again
+* > I'm standing at the window. As on the platform. [exposure+7]
+    < I've got that picture
+    < It's the only one that I've got where someone's looking at ME
+* > COME OVER AND SHOUT AT ME! [thrill+7]
+    < It's 1,100 kilometres
+    < What time
+
+:: echo_evaristo {if end=bronze}
+~ evaristo
+< You're to be repainted on Friday, my dear, the gold's wearing off on the left hand. You keep on opening it. Do try to leave that
+* > What did I have in it? [leverage+7]
+    < Nothing
+    < You ask me that every Friday
+* > Leave the light on tonight. [exposure+7]
+    < Whatever for
+    < Everybody's gone
+* > THERE'S A SHIP OUT THERE! [thrill+7]
+    < There's always a ship out there
+    < Good night
