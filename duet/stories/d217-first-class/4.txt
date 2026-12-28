@@ -1,0 +1,36 @@
+== 4 | The High Street | first-class-high-street
+
+:: the_high_street
+{if borrowed_dog}
+The spaniel trots beside you onto the high street as if it has always been a postal dog, and stops at every shop door before you do.
+{elif watered_again}
+You come out of the allotments onto the high street still dripping from every hose on the estate, leaving wet footprints on the hot pavement.
+{elif flats_roof}
+You come down from the roof of the flats with the whole town still in your eyes, and onto the high street.
+{/if}
+The high street at ten in the morning. Every shop open. Doors propped in the heat. Shopkeepers on their steps. And the post for every shop. The bank. The butcher's. The chemist. The bakery. The pub. The hairdresser's, where everyone under a dryer turns round.
+And you go door to door. In navy. With the bag. And every shop stops what it's doing.
+The butcher comes out in his apron and takes his post and gives you a sausage roll. The bank manager comes out in her suit and takes the bank's post and says, very seriously: Thank you. The chemist gives you sun cream. The hairdresser's comes out onto the pavement, all of it, customers in gowns and foils, to watch you go past.
+? At ten in the morning you're going door to door in navy along the high street where every shop is open with doors propped in the heat and shopkeepers on their steps, every shop stops for you, the butcher in his apron gives you a sausage roll, the bank manager in her suit very seriously thanks you, the chemist gives you sun cream, and the whole hairdresser's comes out onto the pavement in gowns and foils to watch you pass.
+* Put the chemist's sun cream on in the middle of the high street. [sun_cream]
+    You put the chemist's sun cream on. In the middle of the high street. In navy. Arms. Face. Neck. And the high street watches. And the chemist, on his step, shouts: Don't forget your ears! And you don't.
+* Eat the butcher's sausage roll sitting on the bank's front step. [bank_step]
+    You eat the butcher's sausage roll. Sitting on the bank's front step. In navy. With your bag. And the bank manager comes out. And sits down beside you. In her suit. And eats half of it.
+* Deliver the pub's post and let the landlord pour you a glass of water on the step. [pub_water]
+    You deliver the pub's post. And let the landlord pour you a glass of water. On the step. In navy. From a jug. Over ice. And the people inside the pub, at ten in the morning, raise their glasses to you through the window.
+* Leave the station post for Precious and ride straight on to the last road. [skip_station] -> the_last_road
+-> the_station
+
+:: the_station
+The station is at the bottom of the high street, small and old, with one platform and a footbridge and a little ticket office. And a train in. The ten-twenty. Full. Commuters. Day-trippers. Going to the city.
+And the station's post goes in the ticket office. And to get to the ticket office you have to walk the whole length of the platform. Past the whole train. In navy.
+And every window of the train fills with faces.
+And the guard, on the platform, with his flag, holds the train. Thirty seconds. Then a minute. Until you've delivered the ticket office and walked back. And then blows his whistle. And the whole train waves as it goes.
+? At the small old one-platform station at the bottom of the high street the full ten-twenty train is in with commuters and day-trippers for the city, the station's post goes to the ticket office at the far end so you have to walk the whole platform past the whole train in navy while every window fills with faces, and the guard with his flag holds the train a full minute until you've delivered and walked back, then blows his whistle and the whole train waves as it goes.
+* Wave the train off from the end of the platform. [waved_train]
+    You wave the train off. From the end of the platform. In navy. With both arms. And the whole train waves back. Every window. Until it's round the bend. And the guard, beside you, salutes.
+* Ride your bicycle along the platform beside the train as it pulls out. [raced_train]
+    You ride your bicycle along the platform. Beside the train. As it pulls out. In navy. Racing it. And the windows cheer. And you lose. Obviously. And the guard laughs until he has to sit on a bench.
+* Stand on the footbridge as the train passes underneath. [footbridge]
+    You stand on the footbridge. As the train passes underneath. In navy. And every face on the train looks up. Through the windows. At the postwoman on the bridge. And then the train is gone. And it's quiet.
+-> the_last_road

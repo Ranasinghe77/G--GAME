@@ -1,0 +1,27 @@
+== 5 | The Last Road | first-class-last-road
+
+:: the_last_road
+{if skip_station}
+You leave the station's post in Precious's basket with a note, and ride straight past the station and out of the bottom of the high street, and the shopkeepers on their steps wave you off.
+{/if}
+The last road out of town. Past the pond. Past the post office. To the last letterbox on the corner where the town ends. And then the farm lane, up the hill, to the farm on the top, where the round finishes.
+And it's noon. And thirty-four degrees. And your bag is nearly empty. Four letters left.
+One for the post office counter, back in town, which is the end of the round if you turn back now.
+One for the pond house, beside the village pond, which is green and still and cool and has ducks.
+One for the last letterbox on the corner. Which is addressed to nobody you know.
+And one for the farm on the hilltop. To Olwen. Who was the postmistress for forty-five years. And waits at her gate every morning for the last letter.
+? At noon in thirty-four degrees you're on the last road out of town past the pond and the post office to the last letterbox on the corner where the town ends, with the farm lane going up to the hilltop farm where the round finishes, and you have four letters left: one for the post office counter which ends the round if you turn back now, one for the house by the cool green duck pond, one for the last letterbox addressed to nobody you know, and one for the old postmistress at the hilltop farm who waits at her gate every morning for the last letter.
+* Turn back and deliver the post office counter's letter to end the round. [to_counter] -> office_end
+* Deliver the pond house's letter, then walk into the pond. [to_pond] -> pond_end
+* Sit down against the last letterbox with the letter addressed to nobody. [to_letterbox] -> letterbox_end
+* Take Olwen's letter up the farm lane. [to_farm] -> the_farm_lane
+
+:: the_farm_lane
+The farm lane goes up the hill between hedges, steep, dusty, white in the sun, with the fields falling away behind and the whole town below. And you push the bicycle up it. In navy. With one letter left in the bag.
+And it's quiet. Bees. Grasshoppers. A tractor somewhere far off. And nobody. The town's noise left behind.
+And at the top of the lane, a farmhouse. Stone. Old. With roses. And a gate. And at the gate, waiting, an old woman. Ninety-one. Small. In a summer dress and a cardigan. With a leather bag over her shoulder, old, empty, the kind postmen used to carry.
+And she sees you coming up her lane. In navy. With your bicycle. And her hand goes to her mouth.
+? You're pushing the bicycle up the steep dusty white farm lane between hedges in navy with one letter left as the fields and the whole town fall away behind you into a quiet of bees, grasshoppers and a far-off tractor, and at the stone farmhouse with roses at the top a ninety-one-year-old woman in a summer dress and cardigan waits at her gate with an old empty leather post bag over her shoulder, sees you coming up her lane, and puts her hand to her mouth.
+* Hand Olwen her letter at the gate. [gave_letter] -> bag_end
+* Sit down on the wall by the gate with Olwen and read her letter to her. [read_letter] -> bag_end
+* Ask Olwen about the old leather bag on her shoulder. [asked_bag] -> bag_end
