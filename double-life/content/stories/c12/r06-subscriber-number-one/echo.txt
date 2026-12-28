@@ -1,0 +1,64 @@
+:: hook
+*You're live. You weren't going to be. You've rolled over on the button.*
+Something's pinging. You open one eye. You're lying on the sofa with nothing on and your cheek on the camera. There are two thousand hearts.
+*good morning*, writes NumberOne. *we've been looking at your ear for three hours. it's a very nice ear.*
+*berit says there's something IN it*, writes mrs_and_mr_b.
+? The red light's on. Three thousand people are having their coffee with you.
+* Sit up. All of you. "Good morning, block eleven." [exposure+7]
+    *there she is*, writes the wall. *bo, put down that egg.*
+* Do the forecast. As a walrus. [thrill+7]
+    *9*, writes everybody. *it lacks conviction in the flippers.*
+* "Who's typing this morning?" [leverage+7]
+    *it's my turn*, writes NumberOne. *it's yusuf. the others are BREATHING on me.*
+
+:: echo_one {if end=bank or end=score or end=zero or end=krona}
+~ one
+< good morning dear. it's me. well. it's all of us
+* > What are you doing? [reputation+7]
+    < looking at your window. your light's on
+    < berit says you ought to eat something
+* > Look a bit closer. I've got nothing on [exposure+7]
+    < we KNOW dear
+    < it's anders's turn with the binoculars. he's holding them the wrong way round. out of respect
+* > How many points have I got today? [leverage+7]
+    < we don't do that any more
+    < 104
+
+:: echo_rasmus {if end=sauna or end=krona or end=zero}
+~ rasmus
+< Hello. Can you talk? I've had an idea. It's unrealistic
+* > Go on [reputation+7]
+    < Breakfast
+    < In BED. On a plank
+* > I'm not dressed [exposure+7]
+    < Oh
+    < Good. It's about 90 degrees, my idea
+* > Does it float? [leverage+7]
+    < It leans
+    < I've told it that you're coming. It's very excited
+
+:: echo_gunilla {if end=majken or end=bank or end=score}
+~ gunilla
+< Good morning, dear. I've got a form here that I don't understand. It's got YES on it
+* > Then stamp it [reputation+7]
+    < I have
+    < I've stamped it eleven times. It makes such a nice noise
+* > What's it for? [leverage+7]
+    < A set of drums
+    < She's delivering them HERE
+* > Bring it up. I'm on the sofa in my skin [exposure+7]
+    < I'll just look at the lift, shall I
+    < I've brought biscuits. Proper ones
+
+:: echo_majken {if end=sauna or end=majken}
+~ majken
+< I found this in my drafts. It isn't sent. "good night miss {name}"
+* > When's that from? [leverage+7]
+    < All of them. One for every night
+    < It's 19 years. You'd better sit down
+* > Good NIGHT, Majken [reputation+7]
+    < There
+    < Now it's sent
+* > I'm sitting. On the marble. With nothing on. It's COLD [exposure+7]
+    < That's what I kept the hot-water bottle for
+    < It's behind the third pillar. It always was
