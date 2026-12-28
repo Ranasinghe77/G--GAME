@@ -1,0 +1,63 @@
+:: hook
+*DARK: your bedroom. LIGHT: your left foot.*
+It's three in the morning. There's a lamp shining on your left foot. There isn't a lamp there.
+*Klack.* Now it's your knee.
+"Eleven *seconds*," something's whispering from the socket by the bed. "I've been *saving up*."
+? The blanket's sliding. It's got a very slow way of doing that. It's asking.
+* Blanket off. Bare, starfish. "*Take twelve.*" [exposure+7]
+    It'd gone so bright that the alarm clock had put on *sunglasses*.
+* "CATCH MEEEEEE!" UP and downnnnn! *KLACK! KLACK!* [thrill+7]
+    You'd won. It'd been out of breath. It'd blown a fuse.
+* Lie down by the socket. "*And what does the TOASTER say about that?*" [leverage+7]
+    There'd been an embarrassed hum. It'd been his idea.
+
+:: echo_ismael {if end=shift or end=candles or end=switch or end=outage}
+~ ismael
+< I've bought a lamp. It's got three settings
+* > Which one are you on? [reputation+7]
+    < The lowest
+    < I didn't want to *startle* it
+* > I'm at the window with nothing on. Three short, one long [exposure+7]
+    < I've seen that
+    < I've dropped the lamp
+* > LOUDER [thrill+7]
+    < GOOD EVENING
+    < Sorry. That was the *whole street*
+
+:: echo_milagros {if end=grid or end=dimmed or end=outage or end=candles}
+~ milagros
+< Position nine. I've got somebody on the line for you. He's breathing
+* > Put him through [thrill+7]
+    < It's the *goat*
+    < He'd like to apologise
+* > Who's winning? [leverage+7]
+    < Me
+    < I'm playing alone. It's harder
+* > I'm on the roof. Bare. It's lovely [exposure+7]
+    < I know
+    < Eleven people have *rung in* about it
+
+:: echo_yadira {if end=grid or end=switch or end=glow or end=dimmed}
+~ yadira
+< I've got half a flamingo left. D'you need it?
+* > Which half? [leverage+7]
+    < The one that *thinks*
+* > Hang it round my neck. I've got nothing on anyway [exposure+7]
+    < It's got 9,000 volts
+    < It says it'd be careful
+* > What does your sign say today? [reputation+7]
+    < SHUT
+    < That's the first honest one. I'm at the beach
+
+:: echo_nereo {if end=glow or end=shift or end=grid or end=outage}
+~ nereo
+< I've got one left over. It's a quiet one
+* > What does it do? [reputation+7]
+    < It goes up
+    < Then it *thinks about it*
+* > SHOOT IT [thrill+7]
+    < I have
+    < It's still *up there*. Look
+* > I'm lying in the garden, bare. I can see it [exposure+7]
+    < It can see *you*, too
+    < It's gone pink
