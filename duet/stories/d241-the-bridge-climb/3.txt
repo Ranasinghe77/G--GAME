@@ -1,0 +1,30 @@
+== 3 | The Top | bridge-climb-top
+
+:: the_summit
+{if blew_kiss}
+You lean on the rail of the platform and blow the stopped ferry a kiss, in sapphire, and the whole open deck blows one back, and the ferry sounds its horn and moves on, and you climb the last rungs to the top.
+{elif waved_on}
+You wave down at the stopped ferry with both arms, and its whole deck waves back, and its horn sounds once, long, and it moves on, and you climb the last rungs to the top.
+{/if}
+The summit. The top of the arch. A flat steel walkway along the crown of the bridge, a hundred and thirty-four metres over the harbour, with railings, and the wind, and the whole world.
+And at the very top, in the middle, the flag mast. Tall. With the national flag on it. Huge. Snapping in the wind.
+And the whole harbour is below you. Every boat. The tall ships, coming in under you now. Their masts so tall they nearly reach the arch. The ferries. The foreshore. Thousands of people. The city. The sea. Everything.
+And everyone can see you. From every boat. From every street. From every window in every tower. A woman in sapphire. At the top of the arch. In the wind.
+And the group gathers round the flag mast. For the photograph. And Petronella says: Five minutes at the top, then we go down the far side.
+And the first of the tall ships is coming under the arch. Right now. Its topmast passing beneath your feet.
+? At the summit a flat steel railed walkway runs along the crown of the arch a hundred and thirty-four metres over the harbour in the wind with the huge national flag snapping on its tall mast in the middle, the whole harbour below you, the tall ships passing under with masts nearly touching the arch, ferries, the foreshore of thousands, the city and the sea, everyone in every boat, street and tower window able to see the woman in sapphire at the top, as the group gathers at the flag mast for the photograph, your friend allows five minutes before going down the far side, and the first tall ship's topmast passes beneath your feet.
+* Go down the far side with the group. [far_side] -> the_far_descent
+* Stand alone at the foot of the flag mast as the tall ship passes under. [flag_mast] -> mast_end
+* Let the group go ahead and stay at the summit to watch all six ships pass under. [stayed_summit] -> wait_end
+
+:: the_far_descent
+The far side of the arch goes down. Steps. Curving. Towards the north shore. And the north shore is where the festival's main stage is. On the foreshore. Under the bridge. And the main stage has a big screen. And a crowd. Ten thousand people.
+And the big screen is showing the bridge. Live. Because the festival has a camera on the arch. And the camera has found the climb. And it's showing you. Huge. In sapphire. Coming down the arch.
+And the ten thousand on the north shore look up from the screen. At the arch. At you. And back at the screen. And back at you.
+And the presenter on the main stage, a woman with a microphone, says, so loudly you can hear it from the arch: Ladies and gentlemen, the bridge climb! And look at the one in blue!
+And ten thousand people cheer.
+And the steps go on down. To the north pylon. And the base. And the foreshore.
+? The far side of the arch goes down in curving steps towards the north shore and the festival's main stage on the foreshore under the bridge, where ten thousand people watch a big screen showing the bridge live from a festival camera that has found the climb and shows you huge in sapphire coming down the arch, so they look from the screen to the arch to you and back, and the presenter on the main stage shouts so loudly you hear it from the arch, introducing the bridge climb and the one in blue, as ten thousand cheer and the steps go on down to the north pylon, the base and the foreshore.
+* Wave to the main stage with both arms as you come down. [waved_stage] -> far_end
+* Come down the last steps slowly, one at a time, letting the screen follow you. [slow_steps] -> far_end
+* Sit on a step halfway down and wave at yourself on the big screen, then go on down. [sat_screen] -> far_end
