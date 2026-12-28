@@ -1,0 +1,58 @@
+:: hook
+~ stubbs
+< INVOICE No. 0. For: standing in the corridor of the bridal suite disguised as a coat stand since 5 a.m. To: the bride. I know what's in your drawer in Calgary. 41 pages, still in the wrapping
+~ stubbs
+< Your husband's about to say that you snore. I can confirm that. No charge. Any questions before we begin?
+* > Are you the coat stand with the hat? [exposure+7]
+    < They've all got hats. That's the brilliant thing about it
+* > Who else are you sending these to? [leverage+7]
+    < Nobody. There's no client B. I never said "client B". Please forget "client B"
+* > I'M COMING OUT! HOLD MY DRESSING GOWN! [thrill+7]
+    < I'm a coat stand
+    < I can't move
+    < Oh. Oh dear. Yes, I've got it
+
+:: echo_again {if end=again or end=cabin}
+~ cormac
+< I've written a list of everything you were right about this week. For the anniversary. It's got one item on it
+* > One?? I can be there in 4 minutes. [thrill+7]
+    < I'm in cabin 19. It's got stuck. I can't explain it
+* > What's the item? Is it spelt correctly? [leverage+7]
+    < "Gondola." I looked it up. You can have that one in writing
+* > I'm coming up as I am. [exposure+7]
+    < You've got to wear the ring. That's the rule
+    < That's the whole rule
+
+:: echo_rules {if end=rules or end=guest}
+~ hattie
+< Your aunt's at the edge again. She's got her toe in. She's been standing there like that for 20 minutes with a mini golf club
+* > Tell her: slowly. [reputation+7]
+    < I did. She said "delicious". But quite quietly, not for anybody
+* > Is she writing anything down? [leverage+7]
+    < A slip. She's put it in the jar. It says "ask me how I AM"
+* > PUSH HER! [thrill+7]
+    < 31 years, and I've always wanted to
+    < Ten. TEN
+
+:: echo_single {if end=single}
+~ cormac
+< I've got a question. It isn't THE question. It's just one to practise on
+* > I'm sitting down. Go on. [reputation+7]
+    < Do you want to have the window seat on Thursday
+    < I was so nervous that I dropped the phone in the grease
+* > Did you have help with that? [leverage+7]
+    < Stubbs is standing here as a lamp. He says that I should breathe
+* > YES. WHATEVER IT IS. I'M IN THE POOL WITH NOTHING ON! [thrill+7]
+    < That's what I like about you. You read the question first
+
+:: echo_bride {if end=bride}
+~ hattie
+< There's a phone lying on the edge of the pool, wet. It isn't mine. It's typing by itself. I'll just hold it for her
+~ hattie
+< It's YOUR turn. (brown ink. it smells of roses.)
+* > Violet?? Who gave you a telephone? [exposure+7]
+    < It was lying in the pool. How does one make the little yellow faces
+* > Is it steam or fog tonight? [leverage+7]
+    < We've agreed on "mist". We're not speaking
+* > RACE YOU DOWN THE BANISTERS! [thrill+7]
+    < HOOOOOO
