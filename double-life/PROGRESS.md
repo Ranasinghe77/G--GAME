@@ -2,8 +2,8 @@
 
 Written by `tools/finish.sh` after every story. A new session can resume from here.
 
-- Finished stories: **215** (goal 1,000)
-- Words in finished stories: **4,456,181** (counted by `tools/validate.ts`, player-visible text only)
+- Finished stories: **216** (goal 1,000)
+- Words in finished stories: **4,482,388** (counted by `tools/validate.ts`, player-visible text only)
 - Shortest story: 12,098 words. Longest: 30,031 words.
 
 ## Where things stand (kept by hand in docs/NOTES.md)
@@ -47,7 +47,7 @@ Written by `tools/finish.sh` after every story. A new session can resume from he
 | 13 | A private show for one | exhibitionism | 6 | 134,418 | 01 02 03 04 05 06 |
 | 14 | Anonymous dares by text | dares | 6 | 122,496 | 01 02 03 04 05 06 |
 | 15 | Secret dare clubs | dares | 6 | 119,392 | 01 02 03 04 05 06 |
-| 16 | Truth or dare | dares | 5 | 89,539 | 01 02 03 04 05 |
+| 16 | Truth or dare | dares | 6 | 115,746 | 01 02 03 04 05 06 |
 | 17 | A stranger's challenge at a bar | dares | 5 | 91,159 | 01 02 03 04 05 |
 | 18 | Dares between rivals | dares | 5 | 94,046 | 01 02 03 04 05 |
 | 19 | Lost bets | dares | 5 | 97,439 | 01 02 03 04 05 |

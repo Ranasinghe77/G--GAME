@@ -1,0 +1,61 @@
+:: hook
+*06:55. Wind south, force two. Passenger Harrow: asleep. In the way.*
+There's something cold on your bare stomach. It's a hoof.
+You're lying on a car deck. You must have dropped off between two wool bales. There are eleven cars standing in front of you with their engines running. They'd like to get through.
+"She's got a *ticket*," says somebody, very quietly. It's stuck to your knee.
+? The first car's flashing its lights. "Truth or dare, love?" calls the driver. "It's the early shift."
+* "Dare." Get up. All eleven of them turn on their *full beam*. [exposure+7]
+    One of them turns on the wipers, too.
+* "TRUTH! I'VE GOT SHEEP ON MY STOMACH!" [thrill+7]
+    Eleven hooters. Four sheep. One of them knows the *tune*.
+* "Who's got the Bridge today?" [leverage+7]
+    The loudspeaker crackles. "*Not me*," it says. "*I'm only here for the* pie*.*"
+
+:: echo_fergus {if end=fergus or end=opened or end=fog}
+~ fergus
+< I've recalculated bench four. Could you sit on it for a moment
+* > I've got nothing on. It's July [exposure+7]
+    < That makes it easier
+    < I'd have to subtract the coat
+* > What for? [leverage+7]
+    < I haven't thought of a reason yet
+    < It's quite a nice view
+* > I'm already on it [reputation+7]
+    < I know. I can feel it down here. It's a very slight difference
+
+:: echo_nerida {if end=toll or end=last or end=lionel or end=opened}
+~ nerida
+< Pulse?
+* > No idea. High. I'm on the ramp with nothing on [exposure+7]
+    < Then it's normal
+    < I'd only worry if it were LOW
+* > Yours first [leverage+7]
+    < Nobody ever asks me that
+    < 68. No. 74. It's your fault
+* > It's Thursday. I'm bringing the cake [reputation+7]
+    < A whole one?
+    < Good. We're even, then
+
+:: echo_merv {if end=toll or end=lionel or end=last or end=fergus}
+~ merv
+< sheep's got your dress on again
+* > Tell her it suits her [reputation+7]
+    < told her
+    < she knows
+* > Then what am I going to wear? [exposure+7]
+    < never bothered you before
+* > How much for the dress? [leverage+7]
+    < fifty cents
+    < i counted it out
+
+:: echo_bridge {if end=fog or end=toll or end=opened or end=lionel}
+~ bridge
+< 19:00. This is the Bridge. Who's asking
+* > You wrote to ME [leverage+7]
+    < Oh. So I did
+    < It's Bernard. I'm new on this. There's a sheep in my chair
+* > Truth: I'm standing on deck in my skin [exposure+7]
+    < Dare: wave
+    < Thank you. I've put it in the log. Visibility: excellent
+* > Is it my shift? [reputation+7]
+    < It's Sunday. It's green. It's got your name on it
