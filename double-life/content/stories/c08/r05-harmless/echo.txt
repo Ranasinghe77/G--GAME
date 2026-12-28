@@ -1,0 +1,63 @@
+:: hook
+*Scratch, scratch.*
+Somebody's drawing you while you're asleep. You're lying in your bed with one bare leg over the blanket. The bedside lamp's sitting on the chair with its shade on one side. It's holding a pencil.
+"Don't move," says the lamp.
+"I've got to go to work," you say out of the corner of your mouth.
+"Five minutes," says the lamp. "Title: 'Knee, Yawning'."
+The wardrobe's looking over its shoulder. "You've got the *foot* too big," it says.
+? They've both narrowed one eye. They're measuring your bare knee with a thumb each. One hadn't known that wardrobes had thumbs.
+* Hold still. Weight on the left. [exposure+7]
+    "Oh, she's good," whispers the wardrobe.
+* "Show me." Sit up, blanket off. [thrill+7]
+    It's a potato. It's got a very sleepy *knee*.
+* Refuse. Turn over. [leverage+7]
+    "And that's the back," says the lamp, delighted, and turns the page.
+
+:: echo_valentin {if end=words or end=frame or end=paper}
+~ valentin
+< I've written down how you said good night, {name}
+* > How did I? [reputation+7]
+    < With a full stop
+    < It'd got a small tail, though. I've been awake since four because of that
+* > I'm lying here with nothing on [exposure+8]
+    < I know
+    < I mean: I didn't know. I'd *hoped* it, as a sentence
+* > Draw me something [thrill+7]
+    < o
+    < That was supposed to be round
+
+:: echo_alois {if end=salon or end=hour or end=raft or end=frame}
+~ alois
+< Somebody's given me a telephone. It's got a small window. Good morning
+* > Good morning, Alois! [reputation+7]
+    < You've changed the side you sleep on
+    < One hears it from the way that you type
+* > What do you see through it? [exposure+7]
+    < A kettle. It's got my face on it
+    < I'll have to have a closer look at that
+* > Mind the step [thrill+7]
+    < Yes. That's right. *Thank* you
+
+:: echo_zenzi {if end=hour or end=walls or end=salon}
+~ zenzi
+< Elbow?
+* > It's gone to sleep [reputation+7]
+    < Then you were lying on it like a countess again
+    < On the BONES
+* > Which pose is this called? [exposure+7]
+    < Breakfast. Twelve euros
+* > I blushed yesterday [thrill+7]
+    < Where
+    < Good. That's where it belongs
+
+:: echo_gundula {if end=walls or end=paper or end=raft or end=words}
+~ gundula
+< Look, don't think. What's in front of you? Quick
+* > A cup [reputation+7]
+    < You THOUGHT that
+    < Look again
+* > Something white with a hole in it [thrill+7]
+    < THAT'S it. Now I need a cigarette
+* > You, eleven years ago [leverage+7]
+    < Cheeky
+    < I've started again, by the way. It's a hand. It's dreadful. Good night
