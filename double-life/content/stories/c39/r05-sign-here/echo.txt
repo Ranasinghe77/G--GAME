@@ -1,0 +1,64 @@
+:: hook
+*§ 104. The Bed. In this one the Parties shall sleep. Breach: see § 4.*
+It's three in the morning. You're awake. There's a very small notary sitting on your bedpost, he's got three pairs of glasses on, *hic*.
+"Breach," he's squeaking. "One garment. Payable at once."
+? You've got a sheet on. That's all. The pillows have lined up as witnesses.
+* Hand it over. Bare. "*With thanks. Receipt, please.*" [exposure+7]
+    He'd written one. It'd been as big as a crumb. Hic. You've still got it.
+* "INTERESTTTTTT!" BLANKET OVER HIMMMM! WUFF! [thrill+7]
+    One'd heard him hiccuping through it. All night. In paragraphs.
+* "Whose? It says a garment." Point at his. [leverage+7]
+    He'd got a very small pair of spotted underpants. They're hanging on the lamp.
+
+:: echo_jost {if end=postage or end=annex or end=notice or end=blank}
+~ jost
+< I've been reading the back of the milk
+* > And? [reputation+7]
+    < It ends *well*
+    < I'll read it to you tonight
+* > I'm lying here with nothing on. It's four minutes to eight [exposure+7]
+    < That clock's slow
+    < I'm on the stairs
+* > SIGN HERE [thrill+7]
+    < Here
+    < Here
+    < And here
+
+:: echo_philomena {if end=lectern or end=undersigned or end=void or end=notice}
+~ philomena
+< The oven says good morning
+* > Good morning, oven. With a curtsy [reputation+7]
+    < It's gone quite *pink*
+    < It's burnt something
+* > I'm coming down. As I am [exposure+7]
+    < There's a draught in the pantry
+    < And there's the postman
+* > What does it say in the margin today? [leverage+7]
+    < Really?
+    < Yes, really
+
+:: echo_ruprecht {if end=undersigned or end=postage or end=void or end=annex}
+~ ruprecht
+< I beg to announce that I'm lying down
+* > In the presence of the lady? [leverage+7]
+    < On her *sofa*
+    < With shoes
+* > I'm on the keep. With nothing on. Announce me [exposure+7]
+    < HER LADYSHIP IS IN
+    < Austria sends its regards
+* > Is it comfortable? [reputation+7]
+    < I'm not getting up again
+    < Could somebody bring me *Thursday*
+
+:: echo_kasimir {if end=blank or end=lectern or end=postage or end=void}
+~ kasimir
+< I've signed something again. I thought it was the menu
+* > What have you got now? [thrill+7]
+    < A tram
+    < It stops everywhere. How delightful
+* > Did you read it first? [reputation+7]
+    < The first line
+    < It said "*Dear Sir*". One wants to *believe* that
+* > I'm standing on the balcony, bare. Will you come past? [exposure+7]
+    < DING DING
+    < I've taken off my crown
