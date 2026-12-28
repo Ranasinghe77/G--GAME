@@ -1,0 +1,66 @@
+:: hook
+*TRAP, nightly version. Time: 03:00. Bait: you. Clothing: a sheet, slipping.*
+There's a spotlight on your bed. It's coming in through the window. There's nobody out there, it's the thirty-first floor.
+There's something humming over the bedpost. It's as big as a thumb, it's got a tiny hat on.
+"*Don't move*," it hums. "*The light's right in four seconds.*"
+? You've got one bare leg out from under the sheet. It's *glowing*. "*Or I'll tell the moon that you LIKE it.*"
+* Sheet off. Bare, stretch. Right into the light. "The moon knows that." [exposure+7]
+    It'd whistled. It'd had to sit down. On your knee.
+* "CHEEEEEEESE!" PILLOWWWW! FLUFF! [thrill+7]
+    There'd been a tiny hat lying on the rug. You've *kept* it.
+* Turn the lamp round. Shine it out. "And who's that sitting there?" [leverage+7]
+    There'd been a whole city of windows with people in. They'd blushed.
+
+:: echo_dario {if end=darkroom or end=negatives or end=canopy or end=thirtyseven}
+~ dario
+< I took a picture of my own feet
+* > Is it any good? [reputation+7]
+    < They look *caught*
+    < I've asked them. They don't mind
+* > I'm standing at the window. With nothing on. It's five to six [exposure+7]
+    < I've got no film in
+    < I'm running to the shop
+    < I've STOPPED running. I'm looking
+* > SEND THE FEET [thrill+7]
+    < There
+    < Number *37*
+
+:: echo_barrios {if end=agency or end=retouched or end=signed}
+~ barrios
+< I have solved a case. It was my own umbrella
+* > Who'd had it? [reputation+7]
+    < I had
+    < It was a shock
+* > What's the fee? [leverage+7]
+    < Nothing
+    < I'm practising
+    < *Three* spoonfuls?
+* > Did you look on the balcony? I'm standing there, bare [exposure+7]
+    < I'm looking the other way
+    < The OTHER way's a mirror
+
+:: echo_nereida {if end=signed or end=negatives or end=agency}
+~ nereida
+< You've left your pearls here. And your suit. And a shoe
+* > When? [reputation+7]
+    < A year ago
+    < I've had them *cleaned*
+* > I don't need them. I've got nothing on [exposure+7]
+    < That's what I'd thought
+    < The fish in the fountain's wearing them
+* > Read me out what I'm signing [leverage+7]
+    < "Received, one shoe"
+    < Good. You've learnt it
+
+:: echo_yariela {if end=canopy or end=retouched or end=darkroom or end=thirtyseven}
+~ yariela
+< I've got a ship here. Eighty thousand tons. It'd like to know if you're home
+* > Tell it to toot [thrill+7]
+    < TUUUUUUUUUUUT
+    < That was the *polite* one
+* > What's it carrying? [reputation+7]
+    < Bananas
+    < They'd like an autograph
+* > I'm on the roof. As usual [exposure+7]
+    < The entire bridge has saluted
+    < We've grazed a pelican. He's fine
