@@ -1,0 +1,63 @@
+:: hook
+*Test strip. Subject still asleep. Five seconds, ten seconds, fifteen.*
+There's a flash behind your eyelids. You open them. You're lying in your bed with nothing on, only there's a painted palm tree next to it, and the floor's full of semolina.
+"*Don't wake her,*" whispers somebody under a black cloth. "She's never *drooled* before!"
+There's a card on your stomach, still damp. It's of you, ten seconds ago.
+? There's a polar bear in your bathroom. He's got your robe on.
+* Turn over. "That's my better side." [exposure+7]
+    "*Lovely!*" bellows Pavlo. "Now look as if you'd *slept* in it!"
+* Ride the bear to breakfast! [thrill+7]
+    He's got castors now. Taras has seen to that.
+* Look at who's holding the lamp. [leverage+7]
+    It's Lesia. "You talk, you know," she says. "It was something about a goose."
+
+:: echo_lesia {if end=face or end=eleven or end=wife}
+~ lesia
+< HONK
+* > Honk [reputation+7]
+    < Good. You're awake
+    < I've bought *apples*. Only on one side
+* > I'm sitting in the window with nothing on. It's OPEN [exposure+7]
+    < I KNOW
+    < I'm across the street. I've got a hatbox. It's got a cake in it
+* > What's my chin doing today? [leverage+7]
+    < Its best
+    < I'd still *swap* it
+
+:: echo_zoya {if end=eleven or end=dark or end=paper}
+~ zoya
+< How long does it take you to say no? I'm timing everybody
+* > No [reputation+7]
+    < 0.8 seconds
+    < That's the house record
+* > No, but I'll come down as I am [exposure+7]
+    < 4 seconds. You *thought* about it
+    < Bring your own pins
+* > What's under your thimble now? [leverage+7]
+    < A finger
+    < It's got a bit of sun on it
+
+:: echo_taras {if end=twelve or end=face or end=wife or end=dark}
+~ taras
+< Good evening, miss. It's the twelve. We've got the windows open
+* > Who's on it? [reputation+7]
+    < Nobody
+    < That's what I'm *ringing* about
+* > I'm at the stop. As usual [exposure+7]
+    < As usual, as usual?
+    < I'm bringing the lamps down a bit. My ears are bright enough
+* > FASTER! [thrill+7]
+    < It's eleven kilometres an hour
+    < Twelve. Don't tell anyone
+
+:: echo_pavlo {if end=paper or end=eleven}
+~ pavlo
+< I'VE FOUND A PLATE. IT'S THE LAST ONE. THIS TIME IT REALLY IS
+* > You said that last week [leverage+7]
+    < WHAT? I'M A BIT DEAF
+* > What shall I wear? [exposure+7]
+    < WHAT?
+    < OH. *NOTHING*. THAT I HEARD
+* > The bear wants a part! [thrill+7]
+    < HE'S GOT NO HEAD
+    < NEITHER HAD THE LAST ONE. IT WAS LOVELY
