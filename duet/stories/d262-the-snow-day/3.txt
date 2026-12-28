@@ -1,0 +1,46 @@
+== 3 | The Afternoon | snow-day-afternoon
+
+:: the_beacon_hill
+{if middle_stand}
+You stop in the middle of no man's land, in cranberry, with your bin lid lowered, and let both sides hit you, a hundred snowballs, until both walls run out and go silent, and the mayor walks out between them in her fur hat, and takes your hand, and leads you up past the church.
+{else}
+You charge straight through the snowballs and over the top of the town's wall, in cranberry, and the top of the town, astonished, stops throwing, and cheers, and you run on past the church.
+{/if}
+Beacon Hill is behind the church. Big. Long. White. The longest slope in the county. From the beacon at the top to the river at the bottom. A mile, nearly. And nobody has sledged the whole of it in ten years. Not since the last snow day.
+And the whole town follows you up it. Hundreds. Through the snow. With their sledges. Puffing. Steaming. To the top. Where the old beacon stands. An iron basket on a pole. Black. Against the white sky.
+And from the top, you can see everything. The town. The green with its snowmen. The high street. The café. The church. The fields. The river. All white. All of it. Under the sky.
+And Lowri brings the old wooden sledge with the red runners. And puts it at the top of the run. Pointing down. At the river. A mile away.
+And the mayor, in her fur hat, comes up last. Puffing. And stands by the beacon. And looks at you. And at the town round you. And at the sledge. And takes something out of her coat. Something that glitters. Icicles. Bound together with wire. In a circle.
+? Behind the church Beacon Hill runs long and white nearly a mile from the beacon at the top to the river at the bottom, the longest slope in the county, unsledged whole since the last snow day ten years ago, and the whole town follows you up through the snow with their sledges, puffing and steaming, to the old black iron beacon basket on its pole against the white sky, from where you can see the whole white town, the snowman green, the high street, the café, the church, the fields and the river, as your friend sets the old red-runnered sledge at the top pointing down at the river a mile away and the puffing mayor arrives last by the beacon, looks at you, the town and the sledge, and takes from her coat a glittering circle of icicles bound with wire.
+* Sit on the sledge and push off down the whole of Beacon Hill. [sledged_beacon] -> run_end
+* Kneel by the beacon and let the mayor crown you first. [crowned_first] -> queen_end
+* Ask the mayor to crown you, then lead the whole town down on their sledges. [led_down] -> queen_end
+
+:: the_last_house
+You run on. Past the bottom wall. Past the top wall. In cranberry. With snowballs flying past you. Through the battle. And out the other side. And on. Up the lane behind the green. Past the last houses. The last gardens. The last people. Who stop. And stare. And wave.
+And then the last house. At the edge of the town. A cottage. With smoke coming out of its chimney. And an old woman at its gate. In a shawl. Who looks at you. Running past. In cranberry. In the snow. And says: Oh, my dear. Where are you going?
+And you stop. At the gate. And look.
+And beyond the last house, the fields. White. Smooth. Perfect. Untouched. Not a footprint. Not a mark. Going away. Over the hill. To the edge of the sky. Under the white sky. Silent.
+And behind you, the town. The battle. The noise. The snowmen. The café. Warm.
+And the old woman follows your eyes. And says: Ten years since anybody walked out there on a snow day. Last one was me.
+? You run on past both walls in cranberry through the flying snowballs and out of the battle up the lane behind the green past the last houses, gardens and people who stop, stare and wave, to the last house at the edge of town, a cottage with smoke from its chimney and an old woman in a shawl at the gate who asks where you're going, and stopping there you see beyond it white, smooth, perfect untouched fields without a footprint going over the hill to the edge of the silent white sky while the town's battle, noise, snowmen and warm café lie behind you, and the old woman follows your eyes and says it's ten years since anybody walked out there on a snow day, and the last one was her.
+* Walk out into the white fields alone. [walked_out] -> fields_end
+* Ask the old woman to walk out with you a little way. [with_woman] -> fields_end
+* Turn back and run to the café, warm at last. [back_cafe] -> the_cafe_window
+
+:: the_cafe_window
+{if to_cafe}
+You drop your bin lid in the snow and run back down the high street, in cranberry, blue, shaking, with snowballs bursting on your back from both sides, to the café door.
+{elif back_cafe}
+You turn back from the white fields, and run, in cranberry, down the lane and the high street, blue with cold, to the café door.
+{/if}
+And Reuben opens it. And pulls you in. Into the warmth. Like a bath. Like a fire. Like the sun. And the café is full. Steaming. Every table. Every chair. People in coats and scarves eating soup and drinking tea. And they all look up. At you. In cranberry. Blue. Shaking. Covered in melting snow.
+And Reuben puts a blanket round you. And sits you down. In the window seat. By the big front window. All steamed up. And puts a bowl of soup in front of you. Hot. Thick. And a mug of tea. And says: Forty years. Every snow day. Somebody comes in like this. Never in a swimsuit.
+And the whole café laughs. And raises its mugs. To you.
+And you drink the tea. And the warmth comes back. Into your hands. Your arms. Your face. Your feet. Slowly. Painfully. Wonderfully.
+And outside, through the steamed window, the snow day goes on. The battle. The sledges. The snowmen. The people. Shrieking. Throwing. Laughing. In the white.
+And you wipe a circle in the steam on the window. With your hand. And look out.
+? The café owner opens the door and pulls you into warmth like a bath, a fire, the sun, the café full and steaming at every table with people in coats and scarves eating soup and drinking tea who all look up at you blue, shaking and melting with snow in cranberry, and he wraps you in a blanket, sits you in the window seat by the big steamed front window with hot thick soup and a mug of tea and says that every snow day for forty years someone has come in like this, never in a swimsuit, as the café laughs and raises its mugs to you, and the warmth comes back slowly, painfully and wonderfully into your hands, arms, face and feet while through the steamed window the snow day goes on with its battle, sledges, snowmen and shrieking laughing people, until you wipe a circle in the steam with your hand and look out.
+* Stay in the window seat and watch the snow day go on outside. [stayed_window] -> window_end
+* Finish the soup and go back out for one last time. [last_time] -> window_end
+* Ask Reuben to sit with you in the window. [reuben_sat] -> window_end
