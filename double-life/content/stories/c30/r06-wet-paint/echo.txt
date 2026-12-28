@@ -1,0 +1,61 @@
+:: hook
+~ wet
+< Good morning Miss STOP You have been put up during the night STOP 22 metres STOP Nothing on
+~ wet
+< I have proof of 11 envelopes, {name}. Go and stand next to it. They don't believe it's you
+* > Who ARE you? Who painted that? And how did he know about the birthmark? [leverage+7]
+    < One question at a time STOP
+    < He has got good hands STOP
+* > Is it any good? [exposure+7]
+    < The hill gives it 9 out of 10
+    < You look happy. Nobody recognised you
+* > DON'T TOUCH IT! I'M ON MY WAY! [thrill+7]
+    < Don't touch it yourself
+    < It's WET
+
+:: echo_coat {if end=coat or end=board}
+~ nahuel
+< she's drying at the left foot. noelia says it's the wind. i say she wants attention
+* > Who does? [exposure+7]
+    < both of you. ten o'clock. i've got peaches
+* > Did you shut the window? [leverage+7]
+    < i've left it open
+    < come and shut it. i'll be standing in front of it
+* > I'M NOT WEARING ANYTHING ANYWAY! [thrill+7]
+    < the hill's just put down its forks
+
+:: echo_hill {if end=hill or end=rain}
+~ eulalia
+< Six o'clock STOP Went down to the cellar STOP Crack: nought point nought STOP
+* > Señora Riquelme. You're supposed to sleep. [reputation+7]
+    < I've slept. For five hours. I didn't know what to do with it
+* > Are you writing in telegrams again? [leverage+7]
+    < I've got used to it STOP
+    < It gives one such a nice little pause STOP
+* > I'LL COME AND LEAN ON IT! [thrill+7]
+    < The baker's there already
+    < Bring a cushion
+
+:: echo_white {if end=white}
+~ noelia
+< Tuesday, 5 litres. I've got something to tell you. It wasn't the last drop. I've found the lid. "Thinking of him". There's a crust on it
+* > Can you get it off? [leverage+7]
+    < With white spirit
+    < There are forty people asking for that again
+* > Is he still mopping there? [exposure+7]
+    < Every night. He's asked for the north wall
+* > PUT IT ALL IN! THE WHOLE LID! [thrill+7]
+    < It'll show
+    < Oh. That's what you want
+
+:: echo_step {if end=step}
+~ eulalia
+< She's been at my jam. There are plum fingers all over the sugar bowl. And she's left the light on
+* > Was she lonely? [reputation+7]
+    < She wanted to know what "Tuesday" is
+* > Is she back on the wall? [leverage+7]
+    < Nearly. She's lying the other way round
+    < The commission's coming at nine
+* > TELL HER TO COME OVER TO MY PLACE NEXT TIME! [thrill+7]
+    < She has
+    < Look behind you

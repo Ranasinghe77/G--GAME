@@ -2,8 +2,8 @@
 
 Written by `tools/finish.sh` after every story. A new session can resume from here.
 
-- Finished stories: **229** (goal 1,000)
-- Words in finished stories: **4,859,628** (counted by `tools/validate.ts`, player-visible text only)
+- Finished stories: **230** (goal 1,000)
+- Words in finished stories: **4,889,718** (counted by `tools/validate.ts`, player-visible text only)
 - Shortest story: 12,098 words. Longest: 31,084 words.
 
 ## Where things stand (kept by hand in docs/NOTES.md)
@@ -61,7 +61,7 @@ Written by `tools/finish.sh` after every story. A new session can resume from he
 | 27 | "I know what you did" | blackmail | 6 | 127,613 | 01 02 03 04 05 06 |
 | 28 | Someone saw her | blackmail | 6 | 125,012 | 01 02 03 04 05 06 |
 | 29 | The lost phone | blackmail | 6 | 127,309 | 01 02 03 04 05 06 |
-| 30 | Her secret persona discovered | blackmail | 5 | 101,768 | 01 02 03 04 05 |
+| 30 | Her secret persona discovered | blackmail | 6 | 131,858 | 01 02 03 04 05 06 |
 | 31 | A blackmailer she trusts | blackmail | 5 | 102,242 | 01 02 03 04 05 |
 | 32 | A blackmailer she wants | blackmail | 5 | 102,736 | 01 02 03 04 05 |
 | 33 | A rival with a secret | blackmail | 5 | 109,222 | 01 02 03 04 05 |
