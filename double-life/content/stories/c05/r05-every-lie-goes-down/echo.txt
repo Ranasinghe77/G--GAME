@@ -1,0 +1,61 @@
+:: hook
+*Ding.*
+Your bed's dropped by a floor.
+You're lying quite still. There's your ceiling, it's a bit further away than usual. There are shoes going past the window.
+"I do apologise," says the pillow. "You'd thought, 'I'm wide awake.'"
+"I AM wide awake," you say.
+*Ding.* That's the neighbours' kitchen. They're having toast. They look up. You've got a very short blanket.
+? "Floor, please?" says the pillow. The whole breakfast table's staring at your bare knees, there's somebody with jam on his nose.
+* "Up, please. I'm still asleep and I've got cold feet." [reputation+7]
+    *Ding.* It goes up at the end. "Thank you," the pillow says, touched. "Nobody ever mentions the feet."
+* "I'm the KITCHEN inspector." Get out. Have a piece of toast. [thrill+7]
+    *DING-DING.* You've gone through the floor with the toast in your mouth. It's the butcher's down there. He's nodded. "Inspector," he says.
+* Refuse. Take the stairs. In the blanket. [leverage+7]
+    It's got nine hundred steps, your bedroom. At each landing there's somebody who's sitting there and has forgotten his key.
+
+:: echo_azlan {if end=same or end=under or end=between or end=operator or end=wheel}
+~ azlan
+< Quick question about the technical side. What's your temperature?
+* > 38.2 [exposure+8]
+    < You haven't even measured
+    < 38.6 here
+* > Say something true first [reputation+7]
+    < I've been sitting here with the phone since six
+    < I'd typed "hello" and then I got stuck
+* > Ding [thrill+7]
+    < I haven't even said anything yet!
+    < All right. Yes. That's true
+
+:: echo_suraya {if end=trolley or end=lobby or end=between}
+~ suraya
+< There's post for you, {name}. I'm not opening it
+* > What does it look like? [reputation+7]
+    < Handwritten. A bit greasy. It smells of satay
+* > Open it for me [leverage+7]
+    < No
+    < I'll stand next to you. That I'll do
+* > Send it back [thrill+7]
+    < I did. Three times. It keeps coming
+
+:: echo_vikram {if end=lobby or end=operator or end=trolley or end=wheel}
+~ vikram
+< I'm on a course. "Speaking without percentages." I'm doing well. Eighty per
+< Forget that. I'm doing well
+* > How well? [thrill+7]
+    < Quite
+    < That was HARD
+* > Do you need anything? [reputation+7]
+    < A towel. I sweat so much when I'm honest
+* > What does Kamal say? [leverage+7]
+    < He's teaching it
+
+:: echo_farah {if end=operator or end=same or end=under}
+~ farah
+< They've taken my card away. I'm to just say what I see. I've been sitting here for ten minutes with the microphone on
+* > What do you see? [reputation+7]
+    < A man who's looking for his glasses. They're on his head
+    < I SAID it. He WAVED
+* > And your throat? [exposure+7]
+    < Like a bell
+* > Announce me [thrill+7]
+    < "She's coming in. She's red. She's laughing already"
