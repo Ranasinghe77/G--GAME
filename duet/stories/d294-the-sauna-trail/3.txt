@@ -1,0 +1,32 @@
+== 3 | The Finish | sauna-finish
+
+:: the_jetty_sauna
+{if to_jetty_m}
+You run down through the trees from the meadow, in mulberry, still white with snow, slipping and laughing, and burst out onto the lake shore at the far end, by the jetty, and the lake crowd sees you come down out of the forest and screams.
+{/if}
+The jetty sauna. At the end of the lake. The last on the lake path. On a wooden jetty. Out over the ice. A hut. Red. Glowing. With smoke. And every window lit. And the jetty. Lined with torches. Both sides. And the crowd. On the shore. Packed. Thousands now. Because the finish is here. Beside the jetty. Another ice hole. And Saara. On her box. With her stopwatch. And her bell. And her red pen.
+And you run. Along the jetty. Through the torches. In mulberry. And throw open the door. And in.
+And the heat. Wet. Thick. Steaming. Fierce. And windows. On every side. Big. And faces. At every window. Pressed. From the jetty. Watching. And you sit. On the top bench. In the steam. In mulberry. Gasping. And beat yourself with the whisk. And the faces cheer. Through the glass.
+And through the far window, out over the lake, the ice. White. Endless. Dark. Under the stars. Going away. Silent. Beyond the torches. Beyond everyone.
+And Saara's voice. Outside. Through the wall. Calling. Time. Time. Get out. Get in the hole. You're on red.
+? The last sauna on the lake path is a red glowing smoking hut with every window lit on a wooden jetty out over the ice, the jetty lined with torches both sides and thousands packed on the shore because the finish is here beside another ice hole where the timekeeper waits on her box with her stopwatch, bell and red pen, and you run along the jetty through the torches in mulberry and throw open the door into wet thick steaming fierce heat with big windows on every side and a face pressed to every one from the jetty, sitting gasping on the top bench in the steam beating yourself with the whisk to cheers through the glass, while through the far window the white endless dark ice runs away silent under the stars beyond the torches and everyone, and her voice calls through the wall time, time, get out and get in the hole, you're on red.
+* Burst out of the door, run the jetty and jump into the finish hole. [finished_hole] -> bell_end
+* Slip out of the back door onto the ice, away from the torches. [back_door] -> lake_end
+* Burst out, raise both arms to the shore, then jump into the finish hole. [arms_finish] -> bell_end
+
+:: the_fire_tower
+{if snow_angel}
+You make a snow angel in the middle of the meadow first, in mulberry, flat on your back in the snow, arms and legs sweeping, and the crowd cheers it, and then you climb on, white with snow, up the dark path.
+{/if}
+The forest path. Up. The last of it. Steep. Dark. Long. The torches far apart now. Very far. And between them, black. Pines. And snow. Deep. And the cold. In mulberry. In your boots. Climbing. Panting. Steaming at first. Then not. The steam going. The heat going. The cold coming. Into you. Deep.
+And the crowd. Gone. Almost. A few. At the torches. Shouting. Go on. Go on. Nearly there.
+And then nobody. Just the dark. And the snow. And the climb. And the cold. And your breath. And your heart.
+And the cold. Getting in. Deeper. Your hands. Your feet. Your face. Going numb. And slow. And your legs. Heavy. In the snow.
+And then, above you, through the trees, the tower. Old. Wooden. Tall. A fire tower. With stairs. Going up the outside. And at the top, a room. With windows. Lit. Orange. Glowing. And smoke. From a chimney. And the warmth. You can almost feel it. From here.
+And at the bottom of the stairs, Henning. In his sheepskin. With a lantern. Waiting. Alone. Looking down the path. At you. Coming up. Out of the dark.
+And he says, quietly, not shouting, as if he's been waiting forty years to say it: There you are.
+And the stairs. Going up. Forty steps. Icy. To the heat.
+? The last of the forest path climbs steep, dark and long with the torches very far apart and black pines and deep snow between them, and you climb panting in mulberry and boots, steaming at first and then not as the heat goes and the cold comes deep into you, the crowd gone but for a few at the torches shouting go on, nearly there, then nobody, just the dark, snow, climb, cold, your breath and your heart as your hands, feet and face go numb and slow and your legs grow heavy in the snow, until above you through the trees stands the old tall wooden fire tower with stairs up its outside to a lit orange glowing room with smoking chimney at the top whose warmth you can almost feel from here, and at the bottom of the stairs the old keeper in his sheepskin waits alone with a lantern looking down the path at you coming up out of the dark to say quietly, as if he's waited forty years, there you are, with forty icy steps going up to the heat.
+* Climb all forty icy steps to the tower sauna. [climbed_tower] -> key_end
+* Let Henning wrap his sheepskin round you at the bottom of the stairs. [took_sheepskin] -> cold_end
+* Take Henning's arm and climb the forty steps with him. [climbed_with] -> key_end

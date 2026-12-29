@@ -1,0 +1,59 @@
+== 2 | The Paths | sauna-paths
+
+:: the_smoke_sauna
+The smoke sauna. On the lake path. The first. Old. Black. Low. Log walls. Turf roof. Covered in snow. With smoke leaking from every crack. Because it has no chimney. It's fired for hours. And then the smoke is let out. And what's left is heat. Black. Soft. Deep.
+And you run to it. Down the path. Along the shore. Through the torches. The crowd either side. Cheering. And the cold. Burning. And the snow. Squeaking under your boots. And you throw open the door. And dive in.
+And the heat. Hits you. Like a hand. All over. Thick. Smoky. Dark. And you sit. On the black bench. Gasping. In mulberry. In the dark. With the smell of tar and smoke and birch. And other runners. On the benches. Steaming. And outside the door, faces. The crowd. Looking in. At the steaming runners.
+And you beat yourself. With the whisk. Shoulders. Arms. Legs. And the leaves crackle. In the heat. And smell of summer. And the faces at the door cheer.
+And then it's too hot. And you burst out. Steaming. Into the snow. And the crowd roars.
+And there, at the shore, two ways on. The lake path. On. Along the shore. To the ice hole. Or a little path. Cutting up. Through the trees. Across. To the forest. To the snow meadow.
+? The first sauna on the lake path is the old black low smoke sauna of log walls and snow-covered turf roof with smoke leaking from every crack because it has no chimney and is fired for hours before the smoke is let out leaving black soft deep heat, and you run to it along the shore through the cheering torchlit crowd with the cold burning and snow squeaking under your boots, throw open the door and dive in so the thick smoky heat hits you like a hand all over and you sit gasping in mulberry on the black bench in the dark smelling of tar, smoke and birch among steaming runners while the crowd's faces look in at the door, and beat your shoulders, arms and legs with the crackling summer-smelling whisk to cheers from the door until it's too hot and you burst out steaming into the snow to a roar, and at the shore see two ways on, the lake path along the shore to the ice hole, or a little path cutting up through the trees across to the forest and the snow meadow.
+* Stay on the lake path to the ice hole. [stay_lake] -> the_ice_hole
+* Cut across through the trees to the snow meadow. [cut_forest] -> the_snow_meadow
+* Wave to the faces at the door and run on to the ice hole. [waved_door] -> the_ice_hole
+
+:: the_barrel_sauna
+The barrel sauna. On the forest path. The first. Up the hill. In the pines. A barrel. Huge. Wooden. On its side. With a door in one end. And a chimney. Smoking. And a window in the other. Glowing. Orange. And the snow on top. Melting. Steaming.
+And you run to it. Up the path. Into the trees. Through the torches. Fewer here. Further apart. And the crowd. Thinner. But louder. Shouting. Because the forest runners are the brave ones. And the dark between the torches. And the cold. And the pines. Black. Tall. Silent. Dripping snow.
+{if pulled_ilse}
+And Ilse is behind you, running, holding your hand, laughing and frightened at once, saying seven winters, seven winters, and never once up here.
+{/if}
+And you throw open the door. And crawl in. And the heat. Dry. Clean. Pine. Fierce. And the barrel. Curved. Round you. Wooden. Bright. With a lamp. And a little stove. Glowing. With stones on it. And a bucket. And a ladle.
+And you throw water on the stones. And the steam. Explodes. Up. Round. Over you. Scalding. And you shriek. In mulberry. And laugh. And beat yourself with the whisk. And the window at the end. Faces. Pressed to it. From outside. Watching. Cheering.
+And then you crawl out. Steaming. Into the snow. Into the forest. And there, two ways on. The forest path. On. Up. To the snow meadow. Or a little path. Cutting down. Through the trees. Across. To the lake. To the ice hole.
+? The first sauna on the forest path up the hill in the pines is a huge wooden barrel on its side with a door in one end, a smoking chimney and a glowing orange window in the other with the snow on top melting and steaming, and you run to it up into the trees past fewer torches further apart with a thinner but louder crowd shouting because the forest runners are the brave ones, through the dark between torches and the cold under black tall silent pines dripping snow, then throw open the door and crawl into dry clean fierce pine heat inside the bright curved wooden barrel with a lamp, a glowing little stove with stones, a bucket and a ladle, throw water on the stones so the scalding steam explodes round you and you shriek and laugh in mulberry beating yourself with the whisk while faces press to the window at the end cheering, until you crawl out steaming into the snowy forest to two ways on, the forest path on up to the snow meadow, or a little path cutting down through the trees across to the lake and the ice hole.
+* Keep climbing the forest path to the snow meadow. [stay_forest] -> the_snow_meadow
+* Cut down through the trees to the ice hole on the lake. [cut_lake] -> the_ice_hole
+* Press your face to the window from outside and laugh at the runners inside, then climb on. [face_window] -> the_snow_meadow
+
+:: the_ice_hole
+{if cut_lake}
+You cut down through the trees, in mulberry, steaming, slipping on the snow, and burst out of the forest onto the shore of the lake, and the lake crowd sees you come out of the trees and roars, because nobody cuts across.
+{/if}
+The ice hole. Out on the lake. Ten yards from the shore. Cut in the ice. Square. Black. Steaming. Because the water is warmer than the air. And round it, torches. Stuck in the ice. And a ladder. Wooden. Going down. Into the black. And a crowd. On the ice. Round the hole. In a ring. Close. Hundreds. With their torches. And their flasks. Waiting.
+And you walk out. Onto the ice. In mulberry. In your boots. Slowly. Because it's slippery. And it creaks. And the crowd parts. For you. And closes behind. And you're at the edge. Of the hole. Looking down. At the black water.
+And you kick off your boots. Barefoot. On the ice. Burning. And the crowd counts. Three. Two. One.
+And you jump.
+And the cold. It isn't cold. It's something else. It's everything. It's white. It's a scream with no sound. Over your head. All of you. In mulberry. In the black.
+And you come up. Gasping. Screaming. Laughing. And grab the ladder. And climb. And the crowd is screaming with you. And someone puts your boots on your feet. And you're out. On the ice. Steaming. Alive. More alive than you've ever been.
+And two ways on. The lake path. On. Along the shore. To the jetty sauna. Lit. At the end of the lake. Or a path. Up. From the shore. Into the forest. To the tower.
+? Ten yards out on the lake the square black ice hole cut in the ice steams because the water is warmer than the air, ringed by torches stuck in the ice with a wooden ladder going down into the black and hundreds standing close round it with torches and flasks, and you walk slowly out onto the slippery creaking ice in mulberry and boots as the crowd parts for you and closes behind until you stand at the edge looking down at the black water, kick off your boots to stand barefoot on the burning ice as the crowd counts three, two, one, and jump into a cold that is everything, white, a scream with no sound over your head in the black, then come up gasping, screaming and laughing to grab the ladder and climb out with the crowd screaming with you and someone putting your boots back on so you stand steaming on the ice more alive than ever, before two ways on, the lake path along the shore to the lit jetty sauna at the end of the lake, or a path up from the shore into the forest to the tower.
+* Run on along the shore to the jetty sauna. [to_jetty] -> the_jetty_sauna
+* Climb up from the shore into the forest to the tower. [to_tower] -> the_fire_tower
+* Stand dripping on the ice and let the crowd cheer a moment before running to the jetty. [stood_ice] -> the_jetty_sauna
+
+:: the_snow_meadow
+{if cut_forest}
+You cut across through the trees from the lake, in mulberry, steaming, up the little path in the dark, and come out into the meadow, and the forest crowd sees you come out of the trees and roars, because nobody cuts across.
+{/if}
+The snow meadow. In the forest. A clearing. Wide. White. Untouched. Deep. Fresh. Knee deep. Glittering. In the torchlight. Ringed by pines. And by torches. And by the crowd. Standing at the edge. Round the meadow. In a ring. Hundreds. Waiting.
+And the rule. Henning's rule. Every forest runner. Rolls. In the snow. Across the meadow. From one side to the other. Before the tower.
+And you stand. At the edge. In mulberry. Steaming. From the barrel. And look at the snow. And the crowd. And the crowd looks at you. And waits.
+And you take off your boots. And throw yourself in.
+And roll. In the snow. In mulberry. Over and over. Across the meadow. Deep. Soft. Burning. Cold. In your mouth. Your ears. Down your neck. And you shriek. And laugh. And roll. And the crowd round the meadow screams. And laughs. And stamps. And the snow flies up. Glittering. In the torchlight. Over you.
+And you come up. On the far side. White. Covered. Head to foot. In snow. Like a snowman. In mulberry. And stand. And shake it off. And the crowd roars.
+And two ways on. The forest path. On. Up. To the tower. At the top. Or a path. Down. Through the trees. To the lake. To the jetty.
+? The snow meadow is a wide white untouched clearing in the forest of knee-deep fresh glittering snow ringed by pines, torches and hundreds of watchers waiting at its edge, and by the old keeper's rule every forest runner rolls across it from one side to the other before the tower, so you stand steaming at its edge in mulberry from the barrel looking at the snow while the crowd looks at you and waits, then take off your boots and throw yourself in to roll over and over across the meadow through deep soft burning cold snow in your mouth, ears and down your neck, shrieking and laughing while the ring of watchers screams, laughs and stamps and the snow flies up glittering in the torchlight over you, until you come up on the far side white head to foot like a snowman in mulberry and stand to shake it off to a roar, before two ways on, the forest path up to the tower at the top, or a path down through the trees to the lake and the jetty.
+* Climb on to the fire tower at the top of the forest. [to_tower_m] -> the_fire_tower
+* Run down through the trees to the jetty sauna on the lake. [to_jetty_m] -> the_jetty_sauna
+* Make a snow angel in the middle of the meadow first, then climb to the tower. [snow_angel] -> the_fire_tower
