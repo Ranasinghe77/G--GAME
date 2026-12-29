@@ -1,0 +1,86 @@
+== 3 | The Pier | walk-pier
+
+:: the_backstage_left
+{if took_panama}
+You come in through the side door backstage still wearing the old man's panama, in bronze, and Bryher sees it and laughs so hard she drops her pins.
+{/if}
+Backstage. At the land end of the pier. A tent. White. Canvas. Crowded. Rails of swimsuits. Mirrors. Lights. And the noise of the crowd outside. Through the canvas. Loud. Waiting.
+And Bryher. With her pins. Checking every seam. Of your bronze. Tugging. Smoothing. And Margot. On a chair. In the corner. Watching. With her hands in her lap.
+And the compere. Leopold. Sixty-three. Big. Smooth. In a white dinner jacket. With a red carnation. And a microphone. Comes in. Through the flap. And looks at you. And says: Thirty years I've compered on this pier. Every show. Every contest. And I've never once seen Margot cry before a show.
+And he looks at Margot. And she looks at the floor.
+leopold: Ninety seconds, he says. The catwalk starts here. At this end. And goes all the way. To the pier head. Three hundred yards. Past every chair. And at the end, the sunset. And the boats. And the sea.
+And he lifts the flap. And the light comes in. Gold. And the noise.
+And Margot, in the corner, stands up. And comes to you. And puts her hand on your arm. And says: Wait.
+? Backstage at the land end of the pier is a crowded white canvas tent of swimsuit rails, mirrors and lights with the waiting crowd loud through the canvas, where your friend checks, tugs and smooths every seam of your bronze while the old maker sits watching in the corner with her hands in her lap, until the big smooth sixty-three-year-old compere in a white dinner jacket with a red carnation and a microphone comes through the flap to say that in thirty years compering every show and contest on this pier he's never once seen the maker cry before a show, looking at her as she looks at the floor, then saying ninety seconds, the catwalk starts at this end and runs three hundred yards past every chair to the pier head with the sunset, boats and sea at its end, lifting the flap on gold light and noise, as the maker stands up, comes to you, puts her hand on your arm and says wait.
+* Wait for Margot and let her look at you one last time. [waited_margot] -> the_announcement
+* Walk out through the flap before she can say anything. [walked_out] -> the_announcement
+* Take Margot's hand and ask her to walk out with you. [with_margot] -> label_end
+
+:: the_backstage_right
+{if caught_hat}
+You come up onto the pier head still in the sailor's cap, in bronze, and the compere sees it and says it's the best hat he's ever seen on a catwalk.
+{/if}
+The pier head. The end. Where the catwalk finishes. A little stage. Round. With a rail. And the sea all round. Gold. And the boats. And the sunset. Starting. Behind you.
+And you're at the wrong end. The finish. Not the start. Because you came by water. Or by train. And the show starts at the other end. Three hundred yards away. At the land.
+And Leopold. In his white dinner jacket. On the little stage. With his microphone. Sees you. And looks at the catwalk. Long. White. Empty. Stretching away. To the land. And the chairs either side. Full. All facing the other way. Towards the start.
+And he grins. Wide. Smooth.
+leopold: Thirty years, he says. And every show has started at the land end. Every one. And he looks at you. In bronze. At the pier head. Why don't we start this one backwards.
+And he lifts his microphone. And says, to the whole pier: Ladies and gentlemen. Turn round.
+And the whole pier turns round. In their chairs. Hundreds. All at once. To face the sea. And you.
+? The pier head at the end where the catwalk finishes is a little round railed stage with the gold sea, the boats and the beginning sunset all round behind you, and you're at the wrong end because you came by water or train while the show starts three hundred yards away at the land, so the compere in his white dinner jacket on the little stage with his microphone sees you, looks down the long white empty catwalk to the land with the full chairs either side all facing the other way, grins wide and smooth that in thirty years every show has started at the land end so why don't they start this one backwards, and lifts his microphone to tell the whole pier ladies and gentlemen, turn round, and hundreds turn in their chairs all at once to face the sea and you.
+* Walk the catwalk backwards, from the sea to the land. [walked_backwards] -> the_announcement
+* Step up onto the pier head rail with the sunset behind you before you start. [rail_sunset] -> the_announcement
+* Wave to the chairs from the pier head, then go down the catwalk slowly. [waved_chairs] -> the_announcement
+
+:: the_announcement
+And Leopold steps out. Onto the catwalk. Into the light. In his white dinner jacket. With his red carnation. And his microphone. And the pier goes quiet. Hundreds of people. Settling. Shushing. Leaning forward.
+leopold: Ladies and gentlemen, he says. His voice. Huge. Smooth. Over the speakers. Down the whole pier. Over the beach. Over the boats. Forty years. Forty years of swimsuits. From the little workshop on the front. And tonight, the very last one. Made by Margot Sandford. Finished ten minutes ago. And worn, he says, and pauses, and grins, by a lady who walked in off the street an hour ago and said yes.
+And the pier laughs. And cheers. And whistles.
+leopold: She has never walked a catwalk, he says. She has never modelled anything. She has never done this before in her life. And he looks towards you. Ladies and gentlemen. The last swimsuit.
+And the music starts. Slow. Brass. Old. A tune from forty years ago. The one Margot asked for.
+And the pier waits. Every face. Turned. Towards you.
+And Bryher squeezes your hand. And lets go.
+? The compere steps out into the light on the catwalk in his white dinner jacket and red carnation with his microphone as the pier quietens, settling, shushing and leaning forward, and announces in a huge smooth voice over the speakers down the whole pier, the beach and the boats forty years of swimsuits from the little workshop on the front and tonight the very last one, made by the old maker and finished ten minutes ago, worn by a lady who walked in off the street an hour ago and said yes, to laughter, cheers and whistles, adding that she's never walked a catwalk, never modelled anything, never done this in her life, and introducing the last swimsuit as the slow old brass tune from forty years ago that the maker asked for begins, every face on the pier turns towards you, and your friend squeezes your hand and lets go.
+* Step into the light and stand still a moment before you walk. [stood_light]
+    You step into the light. And stand still. A moment. Before you walk. In bronze. At the top of the catwalk. And let them look. All of them. And the pier holds its breath. And you can hear the sea. Under the boards.
+* Wink at Leopold as you step out. [winked_leopold]
+    You wink. At Leopold. As you step out. In bronze. And he sees it. And laughs. Into the microphone. And the whole pier hears him laugh. And laughs too. And the nerves go. Yours and theirs.
+* Blow a kiss back to Margot before you step out. [kiss_margot]
+    You blow a kiss back. To Margot. Before you step out. In bronze. And she catches it. In the corner. With both hands. And holds it. To her chest. And Bryher has to turn away.
+-> the_front_row
+
+:: the_front_row
+And the first steps. Onto the white boards. And past the front row. The first chairs. Close. Right at the edge of the catwalk. So close they could touch you. And they don't. They stare. Up. At you. In bronze. Passing. A foot away.
+And the front row is the town. The mayor. In his chain. The vicar. The woman from the bakery. The lifeboat coxswain. In his jumper. The old men from the bench on the front. Who've sat there every day for years. And never been to a show.
+And they look up at you. As you pass. And their faces. Open. Delighted. Astonished. The mayor's mouth open. The vicar crossing himself. And grinning. The baker clapping her floury hands. The coxswain standing up. To salute.
+And you look at them. Each one. As you pass. And smile. At each one. In bronze.
+And the old men from the bench. All five of them. In a row. In their caps. Stand up. Together. As you pass. And take off their caps. All five. At once.
+And then sit down. And put them back on. And nudge each other.
+? The first steps onto the white boards take you past the front row of chairs right at the catwalk's edge so close they could touch you and don't, staring up at you in bronze passing a foot away, and the front row is the town, the mayor in his chain, the vicar, the woman from the bakery, the lifeboat coxswain in his jumper and the old men from the bench on the front who've sat there every day for years and never been to a show, their faces open, delighted and astonished as you pass, the mayor open-mouthed, the vicar crossing himself and grinning, the baker clapping her floury hands, the coxswain standing to salute, while you look at and smile at each one in bronze, until all five old men from the bench in a row in their caps stand together as you pass, take off their caps at once, sit down, put them back on and nudge each other.
+* Stop and bow to the five old men. [bowed_men]
+    You stop. And bow. To the five old men. In bronze. On the catwalk. Low. And they stand up again. All five. And bow back. Creaking. And the pier roars. And you walk on.
+* Hold out your hand to the coxswain for a moment as you pass. [hand_coxswain]
+    You hold out your hand. To the coxswain. For a moment. As you pass. In bronze. And he takes it. Gently. In his big rough hand. And lets go. And sits down. Red. And the lifeboat crew behind him howl.
+* Keep walking, but slower, so the whole front row gets to look. [slower_row]
+    You keep walking. But slower. So the whole front row gets to look. In bronze. One step. Pause. Another. And the front row leans in. As you pass. Each one. And sighs. As you go.
+-> the_long_walk
+
+:: the_long_walk
+{if waited_margot}
+Margot looks at you one last time, in her bronze swimsuit, and reaches out and straightens one seam at your shoulder, a millimetre, and nods, and lets you go.
+{elif walked_backwards}
+You walk the catwalk backwards, from the sea to the land, with the sunset behind you lighting the bronze, and every chair turned to face you.
+{elif rail_sunset}
+You step up onto the pier head rail, in bronze, with the sunset behind you, and the whole pier sees you against the red sky, and roars, and you step down and begin.
+{/if}
+The catwalk. White boards. Long. Straight. Three hundred yards. Down the middle of the pier. With the chairs either side. Full. Hundreds. And the people standing behind the chairs. And leaning over the rails. And on the beach below. Looking up through the gaps. And in the boats round the pier. Looking up from the water.
+And you walk. In bronze. Barefoot. On the white boards. Slowly. One foot in front of the other. Like Bryher showed you. Chin up. Shoulders back. Glinting. In the last gold light.
+And the pier is silent. All of it. Hundreds of people. Not a word. Just the music. Soft. And the sea. Under the boards. And your feet. On the wood.
+And every face. On both sides. Turning. As you pass. Following you. Down the pier. Like a wave.
+And halfway, the light changes. The sun touches the sea. And everything goes red. Gold. The pier. The boards. The faces. The bronze. You. Lit up. Like a flame. Walking.
+And somebody, somewhere, starts to clap. Slowly.
+? The catwalk runs three hundred straight yards of white boards down the middle of the pier between hundreds in full chairs with more standing behind, leaning over the rails, looking up through the gaps from the beach below and from the boats round the pier, and you walk barefoot in bronze slowly one foot in front of the other as your friend showed you, chin up, shoulders back, glinting in the last gold light, while the whole pier stays silent with only the soft music, the sea under the boards and your feet on the wood and every face on both sides turning to follow you like a wave, until halfway the sun touches the sea and everything goes red and gold, the pier, the boards, the faces and you in bronze lit like a walking flame, and somebody somewhere starts to clap slowly.
+* Walk on to the end and stand in the last of the sun. [walked_end] -> pier_head_end
+* At the end, climb the rail and dive into the sunset sea. [dived_sunset] -> swim_end
+* Stop in the middle, turn slowly all the way round for everyone, then walk on. [turned_middle] -> pier_head_end
+* Walk on, and at the end hand the swimsuit's sash back to Margot in the front row. [sash_margot] -> seam_end
