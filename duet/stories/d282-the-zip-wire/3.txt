@@ -1,0 +1,79 @@
+== 3 | The Wire | zip-wire
+
+:: the_ride
+{if go_now}
+You clip in now, in kingfisher blue, before he closes it, and Kit checks every strap with his hands, fast, and says go, before the next gust.
+{elif next_lull}
+You ask Kit to clip you in and wait for the lull, and he does, and you stand at the edge, in kingfisher blue, clipped in, waiting, with the wind dropping and dropping, and then still.
+{elif to_platform}
+You walk on along the top to the wire platform, in kingfisher blue, out of the wind, and Kit sees you coming along the cliff, and laughs, and says: The long way. Nobody comes the long way.
+{elif ledge_wave}
+You stand on the ledge, in kingfisher blue, and wave to the beach, and they go mad, and you climb back up, and go on to the wire, and Kit says: I thought you'd jumped.
+{/if}
+And Kit clips you in. The carabiners. Click. Click. To the trolley. To your harness. And checks. Tugs. Nods.
+kit: Sit back, he says. Let it take you. Don't hold anything. And when I shout drop, open the clip. That one. And let go.
+And you stand. At the edge. In kingfisher blue. Clipped to the wire. With the lake below. Blue. Huge. And the beach. Tiny. Silent. All of it. Hundreds of faces. Turned up.
+And Kit says: Go.
+And you step off.
+And the wire takes you. And you fly. Out. Over the edge. Over the drop. Over the lake. Fast. Faster. The wind in your face. Roaring. The water below. Blue. Rushing. And the beach. Coming. And the buoy. Red. Coming. And Winnie. On her tower. Standing. In her red hat. Waving.
+And you don't scream. You laugh.
+And Kit's voice. Far behind. On the wind. DROP!
+? The operator clips you in with two clicking carabiners to the trolley and your harness, checks, tugs and nods, telling you to sit back and let it take you holding nothing and when he shouts drop to open that clip and let go, and you stand at the edge in kingfisher blue clipped to the wire above the huge blue lake with hundreds of silent faces on the tiny beach turned up, until he says go and you step off and the wire takes you flying out over the edge, the drop and the lake, faster and faster with the wind roaring in your face and the blue water rushing below as the beach, the red buoy and the lifeguard standing waving in her red hat on her tower come towards you, and you don't scream but laugh, until his voice far behind on the wind shouts drop.
+* Open the clip and drop feet first beside the buoy. [dropped_buoy] -> buoy_end
+* Hold on past the buoy and ride the wire all the way to the far pole. [rode_through] -> harness_end
+* Open the clip and drop with your arms out wide like a bird. [arms_wide] -> buoy_end
+
+:: buoy_end
+You fly the whole wire out over the lake and drop clean beside the buoy, and the whole shore roars as you come up out of the blue water.
+You open the clip. And let go. And drop.
+{if arms_wide}
+With your arms out wide. Like a bird. In kingfisher blue. Falling. Through the air. Over the lake. And the beach sees the shape of you. Arms out. Against the sky. And screams.
+{else}
+Feet first. Toes pointed. Arms in. Like Winnie said. In kingfisher blue. Straight down. Through the air. Over the lake.
+{/if}
+And the water.
+Cold. Blue. Everything. Rushing. Up. Round. Over. And you're under. Deep. In the blue. Silent. Bubbles. Light. Above you. Far. Shimmering.
+And you kick. Up. And up. And break the surface. Beside the buoy. Gasping. Laughing. In kingfisher blue. In the sun.
+And the beach roars.
+All of it. At once. Hundreds of people. On their feet. On the shingle. In the water. On the chairs. Screaming. Clapping. Cheering. And the sound comes across the lake. Off the cliffs. All round you. Echoing. Like the whole quarry is cheering.
+And the red hat. Right there. Winnie. In her boat. Already. Reaching down. Before you've finished laughing. And she pulls you up. Into the boat. Dripping. And holds your arm up. In the air. Like a boxer.
+winnie: Twenty years, she says. And that's the first one who came up laughing instead of screaming. And she rows you to the beach with your arm still in the air, and the beach comes down to the water's edge to meet you, and Marnie, who screamed four years running, runs into the lake up to her waist and throws her towel over you, and the whole quarry claps you up the shingle.
+!end the_buoy_drop
+
+:: harness_end
+The operator hands you the harnesses at the top of the cliff and asks you to clip in the riders and run the wire every lake day from now on.
+You don't let go. You hold on. Past the buoy. Past Winnie. Who stands up on her tower. And shouts something. And waves her hat. And you fly on. Over the rest of the lake. In kingfisher blue. Slower. Slower. Down to the far shore. To the pole. And the brake. And stop. Swinging. Above the empty far shore. On the rocks.
+And the beach, across the lake, behind you, roars. Because nobody's ever done that. Nobody's ever not dropped.
+And you unclip. And climb down the far pole. And walk back. Round the lake. Along the far shore. And up the path. All the way back to the top. To the platform. To Kit.
+And he's waiting. With his arms folded. And a harness in each hand.
+kit: A thousand times, he says. I've ridden it. And I've never once gone all the way to the far pole. I always drop. Everyone drops. That's what it's for. And he looks at you. And you didn't. Because you wanted to see where it went.
+And he holds out the harnesses. Both of them. To you.
+kit: Clip them in, he says. The next one. And the next. All afternoon. And next lake day. And the one after. And I'll ride it. For once. Instead of sending it.
+And you take the harnesses. In kingfisher blue. On the cliff top. In the wind. And turn. To the queue. Coming up the tower. In their shorts. White-faced. And say: Sit back. Let it take you.
+And the next summer, on lake day, at the top of the quarry cliff, a woman in a kingfisher blue swimsuit with a carabiner in each hand clips the riders onto the wire one by one, and tells each of them they're allowed to scream, and watches them fly, and somewhere out over the lake, a lean brown man in a helmet is riding it all the way to the far pole, laughing.
+!end the_harness_hand
+
+:: shore_end
+You dive off the low ledge into the lake on your own and swim away from the crowd to the empty far shore of the quarry.
+You step down. Onto the ledge. In kingfisher blue. And stand. At the edge. Twenty feet. Over the lake. Blue. Clear. Deep. And you take off the harness. And leave it. On the rock.
+And the beach sees you. Far off. On the ledge. Without the harness. And goes quiet. Because they don't understand.
+And you dive.
+Head first. Arms out. Then in. Into the blue. And it's cold. Clean. Silent. Deep. And you go down. And down. And come up. In the middle of the lake. Far from the wire. Far from the buoy. Far from the beach.
+And you swim. Away. In kingfisher blue. Across the lake. Slowly. To the far shore. Where nobody is. And the beach behind you. Watching. Then cheering. Faint. Then not. Then just the sound of the water. And your breathing.
+And the far shore. Rocks. Warm. Flat. In the sun. And trees. Leaning over the water. And a little beach. Of grey stones. Tiny. Empty.
+And you climb out. And lie on the warm rocks. In kingfisher blue. Dripping. In the sun. With the cliff above you. And the wire. Far off. Shining. And the riders. Tiny. Flying. Screaming. Dropping.
+And it's the freest you have ever felt.
+And you lie on the far shore all afternoon in the sun, and swim when you're hot, and lie down again when you're cold, and nobody comes, and the riders keep flying across the sky above you, and when the sun goes behind the cliff and lake day is over, you swim back across the whole empty lake in the evening, alone, to where Marnie is sitting on the shingle with your towel, laughing.
+!end the_far_shore
+
+:: wind_end
+The wind gets up, the wire is closed for the day before your turn, and you climb back down the tower past the waiting crowd.
+You wait. At the top. In kingfisher blue. In your harness. With Kit. And the wind. Getting up. Stronger. And the flag on the pole. Straight out. Snapping. And the wire. Swinging. Out over the lake. Further. And further.
+And Kit looks at it. And at the sky. And at you. And shakes his head.
+kit: Sorry, he says. She's closed. For today. Too much wind. And he unclips the trolley. And hangs it up. On its hook.
+And it's a little sad. All that way. All that climbing. And no ride.
+And it's lovely, too. The top of the cliff. The wind. Warm. Strong. On your skin. The whole quarry below. Blue. Grey. Gold. In the afternoon. The beach. Tiny. Waving at you anyway.
+And Kit sits down. On the edge of the platform. With his legs over. And you sit beside him. In kingfisher blue. With your legs over too. Over the drop. In the wind. And he gives you a drink from his water bottle. And you watch the lake.
+And then you climb down. The tower. Rung by rung. Past the queue, who are coming down too. Disappointed. Laughing. And they let you go first.
+And when you get to the bottom, the whole beach, who has watched you climb all the way up and all the way down again without flying, gives you a cheer anyway, the biggest of the day, and Winnie rows in from her tower in her red hat and says next year she'll keep the buoy warm for you, and Marnie gives you her towel, and you go into the lake from the shingle, the ordinary way, and float on your back under the empty wire, swinging in the wind high above you.
+!end the_wind_rising
