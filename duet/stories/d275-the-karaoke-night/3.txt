@@ -1,0 +1,55 @@
+== 3 | The Interval | karaoke-interval
+
+:: the_interval
+{if slow}
+You come down off the crates after the slow song to a terrace that is still quiet, and then isn't.
+{elif loud}
+You come down off the crates after the loud song with your voice gone and the whole terrace still singing the chorus without you.
+{elif duet}
+You come down off the crates after the duet with Hilda, hand in hand, and she sits you down at her table, and nobody has ever sat at her table.
+{/if}
+And then the interval. Rafferty plays a record. Quiet. And the terrace goes to the bar. And comes back. And everybody, everybody, stops at you. On their way. In cobalt. At a table. To say something. Lovely. Brave. Mad. Do it again.
+And it's hot. Still. The heat of the day coming up off the terrace stones. And off the sand. And the sea below. Black. Warm. Glittering. With the moon on it.
+And Rafferty comes out of his booth. For the first time all night. And sits down. At your table. Big. Sweating. In his Hawaiian shirt. And says: Final round. After the interval. Three singers. You. Hilda. And whoever's brave enough. The terrace votes. With their noise.
+And he looks at you. And says: Or. You could come in the booth with me. And see how it's done. I'm getting old for this.
+And at the edge of the terrace, the steps. Down to the beach. Stone. Old. And the sea. Right there. Warm. Calling.
+? Then comes the interval with the host playing a quiet record while the terrace goes to the bar and comes back and everybody stops at you on their way in cobalt to say lovely, brave, mad, do it again, in the still heat coming up off the terrace stones and the sand above the black warm glittering moonlit sea, until the host comes out of his booth for the first time all night and sits sweating at your table in his Hawaiian shirt to say the final round after the interval is three singers, you, the champion and whoever's brave enough, voted for by the terrace's noise, or you could come into the booth with him and see how it's done because he's getting old for this, while at the edge of the terrace the old stone steps go down to the beach and the warm sea is right there calling.
+* Sing in the final round against Hilda. [final_round] -> the_final_round
+* Go into the booth with Rafferty. [to_booth] -> the_booth
+* Go down the steps to the beach while the terrace watches. [to_steps] -> the_beach_steps
+
+:: the_final_round
+The final round. And the terrace is fuller than before. People have come from along the seafront. From the other pubs. Standing on the wall. On the steps. On the sand below. Hundreds. Packed.
+And three singers. A man in a suit, from an office party, who sings first, and is terrible, and gets a huge cheer for being terrible. And then Hilda. In her crown. Who sings her song. And the terrace goes silent. And then roars. Because it's Hilda. Twenty years.
+And then you. In cobalt. On the crates. Last.
+And Rafferty says: Your choice. Any song in the book. And you choose. And the music starts. And you sing. In cobalt. Under the lights. With everything. Everything you've got. To the terrace. And the beach. And the sea.
+And when you finish, the terrace is silent. For a second. And then Rafferty says: Right. Noise for the suit. And they cheer. Loud. And laugh. Noise for Hilda. And they roar. Huge. Long. Noise for the swimsuit.
+And the terrace stands up.
+? The final round fills the terrace fuller than before with people from along the seafront and the other pubs standing on the wall, the steps and the sand below in their hundreds, as three singers go up: a man in a suit from an office party who sings first and terribly to a huge cheer for it, then the champion in her crown singing her song to silence and then a roar because it's her after twenty years, and then you last in cobalt on the crates choosing any song in the book and singing with everything you've got to the terrace, the beach and the sea, until after a second's silence the host calls for noise for the suit to loud laughing cheers, noise for the champion to a huge long roar, and noise for the swimsuit, and the terrace stands up.
+* Stand on the crates and take the noise with your arms open. [took_noise] -> crown_end
+* Turn and point at Hilda while they cheer you. [pointed_hilda] -> crown_end
+* Bow low to the whole terrace and the beach, and wait. [bowed_all] -> crown_end
+
+:: the_booth
+The booth. Under the umbrella. At the side of the terrace. Small. Hot. Crammed. With the machine. And the screen. And the speakers. And the book. And a stool. And a fan, which doesn't work. And a bottle of water. And Rafferty, squeezing in beside you. In his Hawaiian shirt.
+And from in here, you can see everything. The whole terrace. The stage. The beach. Every face. And they can see you. In cobalt. In the booth. With the host.
+And Rafferty shows you. The machine. How to find a song. How to put it on. How to turn up the singer when they're quiet. And down when they're terrible. How to cut them off. Gently. When they won't stop.
+And he hands you the microphone. The host's one. With the switch.
+rafferty: Go on, he says. Call the next one. And he points at the sign-up sheet. At the next name. The man in the suit. From the office party.
+And you switch on the microphone. And the whole terrace hears your voice. Not singing. Talking. Calling the next singer. And turns. And sees you. In the booth. In cobalt. And cheers.
+? The booth under the umbrella at the side of the terrace is small, hot and crammed with the machine, the screen, the speakers, the book, a stool, a broken fan, a bottle of water and the host squeezing in beside you in his Hawaiian shirt, and from in here you can see every face on the terrace, the stage and the beach as they can see you in cobalt with the host, while he shows you how to find and put on a song, turn up the quiet singers and down the terrible ones and cut off gently the ones who won't stop, then hands you the host's microphone with the switch and tells you to call the next one, the man in the suit from the office party, so you switch it on and the whole terrace hears you calling the next singer, turns to see you in cobalt in the booth, and cheers.
+* Call the whole final round yourself, singer by singer. [called_round] -> booth_end
+* Call Hilda up and play her song before she's even asked. [called_hilda] -> booth_end
+* Call Delilah up first, for her fourth try at beating the champion. [called_delilah] -> booth_end
+
+:: the_beach_steps
+You go down the steps. In cobalt. Off the terrace. Old stone. Warm. Under your sandals. Down. To the beach. And the terrace sees you go. And goes quiet. And watches. Over the wall. All of it.
+And the beach is warm. The sand. Still holding the heat. And dark. With people on blankets. Who look up. And see you. Walking. Down from the terrace. In cobalt. Towards the sea.
+And the sea. Black. Warm. Glittering. With the moon on it. Shushing on the sand. Little waves. Silver at the edges.
+And behind you, up on the terrace, Rafferty. In his booth. Watching. And he puts on a song. Quietly. A slow one. About the sea. And the speakers carry it. Down. Over the wall. Over the sand. To you.
+And the terrace starts to sing it. Softly. All of it. Leaning on the wall. Singing it down to you. As you walk.
+And the sea is right there. At your feet. Warm. And behind you, the singing. And the coloured lights. And the pub. And the last of the night. Going on without you. Or waiting for you to come back.
+? You go down the old warm stone steps in cobalt off the terrace to the beach as the terrace goes quiet and watches over the wall, onto sand still holding the heat where people on blankets in the dark look up to see you walking towards the sea, black, warm and glittering with the moon on it, shushing on the sand in little silver-edged waves, while behind you up in his booth the host quietly puts on a slow song about the sea that the speakers carry down over the wall to you and the whole terrace leans on the wall and sings it softly down to you as you walk, until the warm sea is right at your feet with the singing, the coloured lights, the pub and the last of the night going on behind you or waiting for you to come back.
+* Walk into the sea and swim out while they sing. [swam_out] -> swim_end
+* Turn back, climb the steps, and sing the last song of the night. [sang_last] -> orders_end
+* Sit at the water's edge and sing along with the terrace, then go back up for last orders. [sat_edge] -> orders_end
