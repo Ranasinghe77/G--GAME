@@ -1,0 +1,46 @@
+== 3 | Midnight | advent-midnight
+
+:: the_church_steps
+{if looked_pool}
+You wave the procession on, and stand a moment at the top of the lane, looking at the steam rising from the empty pool into the snow, and then run, in pine green, through the snow, to catch them up, and they cheer when you come back.
+{/if}
+The church. On the hill. At the top of the town. Old. Stone. Huge. With its door open. Gold inside. Candles. Hundreds. And the steps. Wide. Stone. Snowy. Going up. To the door.
+And the procession fills the churchyard. And the lane. And the road. All the way down the hill. Thousands. With their lanterns. In the snow. Singing. Quietly now.
+And Gwendoline stops. At the bottom of the steps. And turns to you. And says: The last window goes up first. That's tradition. Up the steps. And stands at the top. In the doorway. And the town sings the last carol to it. At midnight. When the bells go.
+And you look up. At the steps. Snowy. Lit. And the door. Gold.
+And the clock. In the tower. Five to midnight.
+And Sylvester. Who has walked all the way up the hill behind you. Slowly. With his stick. Arriving. Out of breath. At the bottom of the steps. Beside you. Looking up at the door.
+? The great old stone church on the hill at the top of the town stands with its door open on gold candlelight, hundreds of candles, above wide snowy stone steps, and the procession fills the churchyard, the lane and the road all the way down the hill, thousands with lanterns in the snow singing quietly now, until the choir leader stops at the bottom of the steps and turns to tell you that by tradition the last window goes up first to stand at the top in the doorway while the town sings the last carol to it at midnight when the bells go, so you look up at the snowy lit steps and the gold door with the tower clock at five to midnight, as the carpenter who has walked slowly all the way up the hill behind you with his stick arrives out of breath at the bottom of the steps beside you looking up at the door.
+* Climb the steps alone and stand in the doorway for the last carol. [climbed_alone] -> carol_end
+* Take Sylvester's arm and climb the steps together. [with_sylvester] -> key_end
+* Drop the coat on the bottom step and climb in your swimsuit, so the whole hill sees. [dropped_coat] -> carol_end
+
+:: the_window_night
+You stay. In the window. All night. Lit. Gold. In pine green. In the warm room. With the shutters open. And the snow falling outside.
+And the town goes. With the procession. With the choir. Away. Through the streets. Singing. Fading. And the square empties. Mostly. But not completely.
+Because people keep coming. All night. In ones. In twos. Walking through the square. In the snow. On the way home from the pub. From the church. From their neighbours. From wherever. And they look up. At the window. And see you. Still there. In the gold. In the warm. In pine green. And stop.
+And wave. And you wave back. And some of them stay. A while. Standing in the snow. Looking up. And then go. And more come.
+And at eleven, a couple. Old. Arm in arm. Who stand in the snow. Below the window. And dance. Slowly. To no music. Looking up at you.
+And at half past, a man. Alone. With a guitar. Who sits on the steps of the fountain. In the snow. And plays. Up at you. Quietly.
+And Sylvester. In the corner. On a stool. By the stove. Watching. Not sleeping.
+? You stay lit in the window all night in pine green in the warm gold room with the shutters open on the falling snow as the town leaves with the procession and the choir singing away through the streets and the square mostly empties, though people keep coming all night in ones and twos through the snowy square on the way home from the pub, the church or their neighbours to look up and see you still there in the gold and stop to wave so you wave back, some staying a while in the snow before going as more come, an old couple arm in arm at eleven dancing slowly to no music below the window looking up at you, a lone man with a guitar at half past sitting on the steps of the fountain in the snow playing quietly up at you, while the carpenter sits on a stool by the stove in the corner watching, not sleeping.
+* Dance in the window for the old couple below. [danced_window]
+    You dance. In the window. For the old couple below. In pine green. Slowly. On the red carpet. In the gold. Matching them. Step for step. And they see. And smile. And keep dancing. Together. Three of you. One in the window. Two in the snow.
+* Sing along to the man with the guitar from the window ledge. [sang_guitar]
+    You sing along. To the man with the guitar. From the window ledge. In pine green. Softly. Into the snow. And he hears. And looks up. And plays it again. Slower. For you. And the square, what's left of it, stops to listen.
+* Sit at the edge of the window with your feet in the snow on the ledge and watch them all. [watched_all]
+    You sit. At the edge of the window. With your feet in the snow on the ledge. In pine green. Cold. And watch them all. Coming. Going. Waving. Dancing. Playing. And the snow piles up. Round your feet. And you don't move them.
+-> the_midnight_bell
+
+:: the_midnight_bell
+Midnight. And the bells. From the church. On the hill. Ringing. All of them. Loud. Wild. Over the town. Over the snow. Christmas.
+And the square. Below the window. Fills. Suddenly. Because the procession is coming back. Down the hill. From the church. Thousands. Singing. With their lanterns. Pouring into the square. To the town hall. To the window. To you.
+And they stand. Below. In the snow. Thousands. Looking up. At the window. Still lit. Still open. With you still in it. Hours later. In pine green.
+And they cheer. Not loud. Warm. Long. And then go quiet.
+And Sylvester gets up. From his stool. By the stove. Slowly. Seventy-four. And comes to stand beside you. In the window. For the first time. Where the town can see him. The old carpenter. In his apron. Beside the woman in the swimsuit. In the last window.
+And the town sees him. And understands. And cheers him. Louder than you.
+And the bells stop. And it's Christmas. And the snow falls. And the clock in the tower will strike again in the morning. When the window closes.
+? At midnight all the church bells on the hill ring loud and wild over the snowy town for Christmas and the square below the window suddenly fills as the procession comes singing back down the hill with lanterns, thousands pouring into the square to stand below in the snow looking up at the window still lit and open with you still in it hours later in pine green, cheering warmly and long and then going quiet, until the carpenter rises slowly from his stool by the stove at seventy-four and comes to stand beside you in the window for the first time where the town can see him, the old carpenter in his apron beside the woman in the swimsuit in the last window, and the town understands and cheers him louder than you, as the bells stop, it's Christmas, the snow falls and the tower clock will strike again in the morning when the window closes.
+* Take Sylvester's hand and bow with him to the town. [bowed_together] -> key_end
+* Stay in the window until the clock strikes on Christmas morning. [stayed_morning] -> window_end
+* Lean out into the snow and wish the whole square a happy Christmas. [wished_square] -> window_end
