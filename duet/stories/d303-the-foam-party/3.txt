@@ -1,0 +1,43 @@
+== 3 | The Podium | foam-podium
+
+:: the_podium
+{if lifted_podium}
+You let the crowd lift you, in neon green, a dozen foamy hands under you, up out of the white and onto the podium, and they set you down on your feet in the light, and the tent screams.
+{else}
+You climb up onto the podium, in neon green, out of the foam, dripping white, glittering, up the slippery edge, and stand, in the light, and the tent screams.
+{/if}
+And the podium. Round. White. Lit from below. Glowing. Through your feet. Through you. Up. Into the lasers. And all round it, the foam. White. Rolling. And in the foam, two thousand. Faces. Turned. Up. At you. Arms. Up. At you. Glowsticks. Up. At you.
+And you're above it all. The only one. Standing. Out of the foam. On the island. In the light. In neon green. Glittering. Foam sliding off you. In clumps. And the lasers. Finding you. All of them. At once. Green. Blue. Pink. White.
+And the screen. Behind the DJ. Huge. You. On the podium. Glowing.
+And the drop.
+The music. Falls. Off a cliff. And slams. Back. Huge. Everything. At once. And the tent. Explodes. Jumping. Screaming. Foam. Flying. Everywhere.
+And you dance. On the podium. In neon green. In the light. For all of them. Every one.
+And a woman. Coming through the crowd. Through the foam. Towards the podium. Sixty-four. Grey. Tall. In a black jacket. Soaked. With a notebook. In a plastic bag. Bronwen. The promoter.
+? Whether the crowd lifted you or you climbed the slippery edge dripping white, you stand on the round white podium lit from below glowing through your feet and up into the lasers with two thousand faces, arms and glowsticks turned up at you from the rolling white foam all round, the only one standing out of the foam on the island in the light in neon green glittering with foam sliding off you in clumps as every laser finds you at once green, blue, pink and white and the huge screen behind the DJ shows you glowing on the podium, until the drop, when the music falls off a cliff and slams back huge with everything at once and the tent explodes jumping, screaming and flinging foam, and you dance on the podium in the light for every one of them, as a tall grey sixty-four-year-old promoter in a soaked black jacket with a notebook in a plastic bag comes through the foam towards the podium.
+* Keep dancing and wave Bronwen up onto the podium. [waved_bronwen] -> podium_end
+* Climb down off the podium towards the DJ booth and the foam cannon. [to_booth] -> the_foam_cannon
+* Point at the DJ to hand you the foam cannon. [pointed_cannon] -> the_foam_cannon
+
+:: the_foam_cannon
+The booth. Up the steps. At the side. Metal. Slippery. And in. Behind the decks. Into the gold light. And the DJ. Fifty-two. Bald. Bearded. Sweating. In headphones. Laughing. Making room. For you. In neon green. Dripping foam. On his decks.
+And beside the decks, on a stand, the cannon. Big. Silver. Fat. Like a fire hose. Pointed. Out. Over the whole tent. With a handle. And a trigger.
+cosimo: Fifteen summers, he shouts. In your ear. I've played this. And never fired it. It's a two-hand job. And I need both mine. And he grins. And nods at it. Go on. At the next drop. All of them.
+And you take the handle. Both hands. Cold. Heavy. In neon green. And aim. Out. Over the tent. Over two thousand. Over the foam. Over the podium. Over the screen. Over everything.
+And the music. Climbing. Again. Building. The last drop. The biggest. And the tent. Knowing. Waiting. Looking up. At the booth. At you. With the cannon.
+And Cosimo. Counting. On his fingers. Four. Three. Two.
+? Up the slippery metal steps at the side you go into the booth behind the decks into the gold light where the sweating bald bearded fifty-two-year-old DJ in headphones laughs and makes room for you dripping foam in neon green on his decks, beside which a big fat silver cannon like a fire hose on a stand points out over the whole tent with a handle and a trigger, as he shouts in your ear that in fifteen summers playing this he's never fired it because it's a two-hand job and he needs both of his, grinning and nodding at it to tell you to go on at the next drop, all of them, so you take the cold heavy handle in both hands and aim out over two thousand, the foam, the podium, the screen and everything while the music climbs again to the last and biggest drop and the knowing tent waits looking up at you with the cannon, and he counts on his fingers, four, three, two.
+* Fire the cannon on the drop. [fired] -> cannon_end
+* Fire it, then sweep it slowly across the whole tent. [swept] -> cannon_end
+* Fire it straight up into the lasers so it falls like snow. [fired_up] -> cannon_end
+
+:: the_foam_pit
+The pit. At the back. Lower. Darker. Away from the booth. Away from the lasers. Mostly. And the foam. Over your head. Completely. White. Dense. Soft. Silent. A cloud. You wade into it. In neon green. Down the slope. Into the pit. And it closes over you.
+And inside the foam, a world. White. Glowing. From the lasers above. Faintly. Green. Pink. Through the bubbles. And sound. Muffled. The bass. Far away. Like underwater. And people. Shapes. Moving. In the white. Laughing. Bumping. Gone.
+And you dance. In the foam. Inside it. In neon green. Where nobody can see you. Not the screen. Not the booth. Not the tent. Just the white. And the shapes. And you.
+And then the music. Stops.
+Not the drop. Stops. Dead. And the lights. Come up. White. Harsh. All of them. And a voice. On the speakers. Not the DJ. A man. Official. Tired. Saying: Curfew. That's it. Sorry, everyone. Council's orders. Music off.
+And the tent. Booing. Two thousand. In the foam. And then the flap. At the back. Behind you. Open. To the night. Cold. Dark. Quiet. With the river. Somewhere. Down the hill. Under the stars.
+? At the back the pit lies lower and darker away from the booth and mostly from the lasers, its foam over your head, white, dense, soft and silent like a cloud, and you wade down the slope into it in neon green until it closes over you into a white world glowing faintly green and pink from the lasers above through the bubbles with the bass muffled far away like underwater and shapes moving, laughing and bumping and gone in the white, where you dance inside the foam where nobody can see you, not the screen, booth or tent, until the music stops dead, not the drop, and harsh white lights come up as a tired official voice on the speakers says curfew, that's it, sorry everyone, council's orders, music off, and the two thousand in the foam boo, while behind you the flap at the back stands open to the cold dark quiet night with the river somewhere down the hill under the stars.
+* Stay in the tent as the foam melts. [stayed_tent] -> curfew_end
+* Walk out through the back flap into the night, covered in foam. [walked_out] -> river_end
+* Start the whole tent singing without the music. [sang_tent] -> curfew_end
