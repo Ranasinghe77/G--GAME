@@ -1,0 +1,31 @@
+== 2 | The Slip | pottery-slip
+
+:: the_slip_trough
+The lane. Narrow. Steep. Cobbled. Down. Between houses. With pots. On every step. And at the bottom of the first bend, the trough. Long. Wooden. Old. Stained. White. On a trestle. Waist high. Full. Of slip. White. Thick. Smooth. Shining. Like cream. Like paint. Like milk. And cold. You can feel it. From here.
+And round it, potters. Dipping. Pots. Bowls. Jugs. Holding them by the foot. And plunging them in. And lifting them out. White. Dripping. And setting them on boards. To dry. In rows. Ghosts. Of pots.
+And people. Visitors. Dipping their hands. Squealing. At the cold. Holding them up. White. Like gloves.
+And the sign. Chalked. Dip your hand. Dip your pot. Dip yourself.
+And they see you. Coming down the lane. In claret. Grey. Printed. And they stop. Dipping. And look. At you. And at the sign. And at the trough. Long enough. Wide enough. For a person. To lie in. Almost.
+And a potter. Old. A woman. In a headscarf. Holding up a ladle. Huge. Wooden. Full of slip. Dripping. And raising her eyebrows. At you.
+And behind you, up the lane, the smoke from the chimney. Thicker now. And a horn. Somewhere. On the hill. Sounding. Once. The kiln. Getting ready.
+? Down the narrow steep cobbled lane between houses with pots on every step, at the first bend, stands a long old white-stained wooden trough on a waist-high trestle full of thick smooth shining white slip like cream, paint or milk that you can feel is cold from here, where potters plunge pots, bowls and jugs held by the foot and lift them out white and dripping to dry on boards in rows like ghosts of pots and visitors dip their hands squealing at the cold to hold them up white like gloves beside the chalked sign saying dip your hand, dip your pot, dip yourself, and they all stop dipping to look at you coming down in claret, grey and printed, and from you to the sign to the trough that is long and wide enough almost for a person to lie in, as an old potter in a headscarf raises a huge dripping wooden ladle of slip and her eyebrows at you, while behind you up the lane the smoke from the chimney thickens and a horn sounds once on the hill as the kiln gets ready.
+* Let the old potter pour the ladle of slip over your shoulders. [poured_ladle] -> the_drying_racks
+* Climb into the trough and sit down in the slip up to your waist. [sat_trough] -> the_drying_racks
+* Dip only your hands, then run up the hill to the kiln before it opens. [ran_to_kiln] -> the_kiln_opening
+
+:: the_drying_racks
+{if poured_ladle}
+The old potter pours the ladle over your shoulders, slowly, and the slip runs down you, cold, thick, white, over the claret, over the prints, down your back, down your arms, to your fingers, and drips off them onto the cobbles, and the lane gasps, and she fills the ladle again, and again, until you're white from the neck down, and then she stands back and says: There. Glazed.
+{elif sat_trough}
+You climb into the trough, in claret, and sit down in the slip, up to your waist, and it's so cold you shout, and the lane shouts with you, and you lie back, and dip your arms, and your shoulders, and sit up white, dripping, laughing, and three potters help you out, and you stand on the cobbles like a pot fresh from the dip.
+{/if}
+White. All over. The swimsuit. The claret. Gone. Under it. White. Matte. Smooth. Drying. Already. In the sun. From the edges in. Paler. Chalky. Tight. And under it, faint, through it, the red. Like a blush. In a pot. And the handprints. Showing. Through. Grey. Like a pattern. Like a glaze.
+And you walk. Down the lane. White. Barefoot. Dripping still. A little. At the fingers. To the drying racks. Long. Wooden. Shelves. Along the lane. Both sides. Full of pots. White. Drying. Rows. And rows. And people. Walking. Between them. Looking. At the pots.
+And then at you.
+Walking. Between the racks. White. Like the pots. Like one of them. Walked off the shelf. And the people. Stop. And stare. And laugh. And follow. A procession. Behind you. Down the lane. Getting longer. And someone shouts: She's a pot! She's a living pot! And the lane picks it up. Living pot! Living pot!
+And at the bottom of the lane, the river. Wide. Shallow. Fast. Cold. Green. Clear. Between willows. And nobody on it. Nobody at all. And the sound of it. Like the slip. Pouring.
+And behind you, up the lanes, in the square, a bell. Ida's bell. Judging. Five minutes. And the procession. Waiting. To see which way you go.
+? Whether the old potter poured ladle after ladle down your shoulders and back until you were white from the neck down and glazed, or you climbed into the trough to sit up to your waist in slip so cold you shouted and lay back to dip your arms and shoulders before three potters helped you out like a pot fresh from the dip, you are white all over now, the claret gone under matte smooth slip drying chalky and tight from the edges in with the red showing faint through it like a blush in a pot and the grey handprints through it like a glaze, and you walk barefoot down the lane dripping a little at the fingers to long wooden drying racks full of rows of white drying pots on both sides where people walking between them look from the pots to you walking between the racks like one of them off the shelf, and they stop, stare, laugh and follow in a lengthening procession as someone shouts she's a pot, a living pot, and the lane picks it up, while at the bottom of the lane a wide shallow fast cold clear green river runs empty between willows sounding like slip pouring, and up in the square the bell rings five minutes to judging as the procession waits to see which way you go.
+* Lead the procession back up the lanes to the judging in the square. [led_procession] -> pot_end
+* Stand on an empty rack among the pots and let the lane look before you go up. [stood_rack] -> pot_end
+* Slip away from the procession down to the river. [to_river] -> river_end
