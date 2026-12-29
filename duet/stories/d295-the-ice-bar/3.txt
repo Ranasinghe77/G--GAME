@@ -1,0 +1,48 @@
+== 3 | The Floor | ice-floor
+
+:: the_ice_floor
+{if bertil_arm}
+You take Bertil's arm, in ivory, and he walks you down the hall like a host, slow and proud, showing you his ice, the arches, the pillars, the carved wolves and bears on the walls, and the guests part for you both.
+{/if}
+The dance floor. In the middle of the hall. Ice. Polished. Like glass. Clear. So clear you can see down into it. Bubbles. Frozen. Leaves. From the river. Caught. And lit from below. Blue. Gold. Glowing up through the ice. And round it, the guests. In furs. Dancing. Sliding. In their boots. Holding each other up. Laughing. Falling.
+And a band. On a platform. Carved. From ice. Playing. Fiddles. An accordion. A drum. Fast. Wild. Old tunes.
+And you step out. Onto the ice. In ivory. In your boots. And slide. And the guests see you. Out from behind the bar. On the floor. And make room. And a circle opens. Round you. On the glowing ice.
+And they clap. In time. And wait. For you to dance.
+And the band sees. And plays faster.
+? The dance floor in the middle of the hall is ice polished like glass so clear you can see frozen bubbles and river leaves caught in it, lit blue and gold from below glowing up through it, with guests in furs dancing and sliding round it in their boots holding each other up, laughing and falling to a band on a carved ice platform playing fast wild old tunes on fiddles, accordion and drum, and when you step out onto the ice in ivory and boots and slide, the guests see you out from behind the bar and make room so a circle opens round you on the glowing ice, clapping in time and waiting for you to dance as the band sees and plays faster.
+* Dance alone in the circle on the glowing ice. [danced_alone] -> the_ice_throne
+* Pull the guests into the circle to dance with you. [pulled_guests] -> the_ice_throne
+* Slide off the edge of the floor towards the quiet igloo room round the side. [slid_igloo] -> the_igloo
+
+:: the_igloo
+The igloo room. Round the side. Off the hall. Through a low tunnel. Ice. Blue. Dim. And you crawl. In ivory. On your hands and knees. Through the tunnel. Away from the music. The noise. The guests. And come out. Into the igloo.
+Round. Domed. Small. Silent. Made of ice blocks. Carved. Fitted. Glowing faintly. And in the middle, a bed. Ice. Low. Covered in furs. Reindeer. White. Grey. Thick. And above it, in the top of the dome, a hole. Round. Open. To the sky.
+And through the hole, the stars. Thousands. Sharp. White. Cold. Over the mountain.
+And nobody. Nobody at all. The music. Muffled. Far. Through the ice.
+And you stand. In the middle. In ivory. In the silence. Looking up. Through the hole. At the stars.
+And the cold. Here. Different. Still. Clean. Quiet. Not biting. Holding.
+? Round the side off the hall a low blue dim ice tunnel leads away, and you crawl through it on hands and knees in ivory away from the music, noise and guests into the igloo room, a small round silent domed room of carved fitted ice blocks glowing faintly with a low ice bed in the middle covered in thick white and grey reindeer furs and a round open hole in the top of the dome through which thousands of sharp white cold stars shine over the mountain, with nobody at all and the music muffled far off through the ice, as you stand in the middle in ivory in the silence looking up through the hole at the stars, in a cold that is still, clean and quiet, not biting but holding.
+* Lie down on the furs under the skylight. [lay_furs] -> star_end
+* Sit on the edge of the ice bed with your knees up and look at the stars. [sat_bed] -> star_end
+* Stand under the hole and let the cold air fall on you from the sky. [stood_hole] -> star_end
+
+:: the_ice_throne
+{if to_throne}
+You leave the bell with Agathe, and walk out from behind the bar, in ivory, down the whole length of the hall, through the dancers, who stop dancing and step back, and the band, which stops playing, to the throne.
+{elif rang_walked}
+You ring the bell, once, loud, and the hall turns, and you hand it to Agathe, and walk out from behind the bar, in ivory, down the whole length of the hall, to the throne, and the hall follows you with their eyes.
+{elif pulled_guests}
+You pull the guests into the circle, one by one, in their furs, and dance with all of them, in ivory, on the glowing ice, until the whole floor is dancing, and then you dance them down the hall, a long line, to the throne.
+{else}
+You dance alone, in ivory, in the circle, on the glowing ice, fast, wild, to the fiddles, sliding, spinning, and the hall claps and roars, and when the tune ends you are at the far end of the floor, and in front of you is the throne.
+{/if}
+The throne. At the end of the hall. Ice. Huge. Carved. Twelve feet high. With a high back. Like a mountain. Carved with stars. And wolves. And the river. And arms. Like branches. And a seat. Bare. Clear. Glittering. Ice. Cold. Empty.
+And Esmond. Beside it. In his wolf coat. Leaning on his cane. Looking at you.
+And Bertil. On the other side. With his chisel. In his pocket. Looking at his throne. And at you.
+And the hall. Behind you. Silent. Every guest on the mountain. Watching.
+esmond: Fifteen winters, he says. That's sat here. Empty. Too cold. A photograph. Then up. Off. And he looks at the throne. And at you. In ivory. And at the hall.
+esmond: Sit, he says. If you want. As long as you can.
+? Whether you leave the bell, ring it and walk, or dance down the hall, you come to the throne at the end of the hall, twelve feet of huge carved ice with a mountainous high back carved with stars, wolves and the river, branch-like arms and a bare clear glittering cold empty seat, with the old owner beside it in his wolf coat leaning on his cane looking at you and the carver on its other side with the chisel in his pocket looking from his throne to you, while behind you every guest on the mountain watches in silence and the owner says it has sat empty fifteen winters because it's too cold, a photograph and then up and off, looking from the throne to you in ivory to the hall to tell you to sit if you want, as long as you can.
+* Sit on the ice throne and stay. [sat_throne] -> throne_end
+* Sit on the throne and ask Esmond why this is his last night. [asked_last] -> melt_end
+* Sit, and hold out your hand to Esmond to stand beside you. [held_out] -> throne_end
