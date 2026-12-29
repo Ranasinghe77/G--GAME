@@ -1,0 +1,50 @@
+== 3 | The Evening | weather-evening
+
+:: the_heat_record
+{if rooftop}
+You come down from the rooftop car park with the crowd following you down ten floors of stairs.
+{elif harbour}
+You come back along the harbour wall dripping, with a hundred wet people following you to the van.
+{/if}
+And the forecast is over. Two minutes. And the red light goes off. And you're not live. And the crowd round you cheers. And cheers. And won't stop.
+And Talulla's voice, in your ear. Quiet. Shaking. Saying: The phones. The phones. Every line in the building is ringing. Every one.
+And in the van, on the monitor, the numbers. The ratings. Coming in. Live. Climbing. Higher than the news. Higher than the football. Higher than anything the station has ever shown.
+And Ellis. In the van. With his collar open. Or his tie still on. Watching the monitor. And laughing. Quietly.
+And Gwendolyn. On the phone. To Talulla. From her office. In the glass tower. With her shoes off. Saying: Do it again. At ten. Live. Same place. Same swimsuit. And this time we'll tell people it's coming.
+And the crowd round you hears that. Somehow. And cheers again. And says they're staying. Till ten. And more are coming.
+And the sun is going down. Red. Over the city. Hot.
+? The two-minute forecast ends and the red light goes off with the crowd round you cheering and not stopping, your friend's voice shaking quietly in your ear that every phone line in the building is ringing, the van monitor showing the live ratings climbing higher than the news, the football and anything the station has ever shown, the old weatherman watching it with his collar open or his tie still on and laughing quietly, and the head of the station phoning from her glass tower office with her shoes off to say do it again at ten live in the same place and swimsuit and this time they'll tell people it's coming, which the crowd somehow hears and cheers and says they're staying till ten with more coming, as the sun goes down red and hot over the city.
+* Do the ten o'clock forecast in front of the biggest crowd yet. [ten_oclock] -> region_end
+* Go back to the studio with Ellis and Gwendolyn for the late forecast. [to_studio] -> the_last_live
+* Ask the crowd to pick where the ten o'clock forecast goes out from. [crowd_picks] -> region_end
+
+:: the_storm_coming
+{if lido}
+You come out of the lido still dripping, with the whole pool waving you out through the gate.
+{elif lake}
+You pedal back to the bank, and step out of the swan onto the grass, with the flock of swans following you in.
+{/if}
+And the forecast is over. And the red light goes off. And the crowd cheers. And then goes quiet. And looks up.
+Because the cloud is coming. Over the hills. Over the edge of the city. Huge. Purple. Black. Tall as a mountain. With the sun going down behind it. Red. Gold. Lighting it up from inside.
+And the air changes. Suddenly. A wind. Warm. Then cooler. Coming across the park. Moving the trees. The first wind for a week. And everyone feels it. On their skin. And sighs. All of them. At once.
+And thunder. Far off. Low. Rolling.
+And Talulla's voice. In your ear. Fast. The ratings are through the roof. Gwendolyn wants you on at ten. In the studio. With Ellis. For the storm. And you look at the cloud. And the park. And the warm wind. And the first fat drop of rain lands on your shoulder. Warm. Heavy.
+And the crowd is starting to run. For the trees. For the gates. Laughing. Or standing still. With their faces up. Waiting for it.
+? The forecast ends, the red light goes off and the crowd cheers then goes quiet and looks up because the huge purple-black mountain-tall cloud is coming over the hills to the city's edge, lit red and gold from inside by the sun going down behind it, and the air suddenly changes with a warm then cooler wind across the park moving the trees for the first time in a week so everyone sighs at once, thunder rolling low and far off, while your friend says fast in your ear that the ratings are through the roof and the head of the station wants you in the studio at ten with the old weatherman for the storm, and as you look at the cloud, the park and the warm wind, the first fat warm heavy drop of rain lands on your shoulder and the crowd starts running laughing for the trees and gates or stands still with faces up waiting for it.
+* Take off the earpiece and walk out alone across the park into the storm. [walked_storm] -> storm_end
+* Go back to the studio for the storm forecast with Ellis. [studio_storm] -> the_last_live
+* Stand with the crowd, faces up, and wait for the rain. [faces_up] -> storm_end
+
+:: the_last_live
+The studio. In the glass tower. Twenty floors up. Cool. Dark. With the lights. And the cameras. And the map. A screen. Huge. The whole region. Red. And the windows behind it. Glass. Floor to ceiling. With the city outside. Dark now. And the storm coming. Lightning. Over the hills.
+And Ellis. In his suit. With his tie. Or without it. Standing by the map. With his old pointer. Wood. Brass tip. Forty years old. That he's used for every forecast.
+And Gwendolyn. In the gallery. Behind the glass. With her shoes off. Watching.
+And you. In sky blue. Barefoot. On the studio floor. In front of the map. Under the lights. Where Ellis has stood for forty years. And the studio crew round you. Quiet. Looking.
+And the clock. Thirty seconds.
+And Ellis comes over. And stands beside you. And looks at the map. And at the storm. In the windows. And says: Forty years. And I never once did one without the pointer. And he holds it. And looks at it. And then at you.
+And outside, the rain starts. On the glass. Hard. Sudden. Drumming. And the heat breaks. You can feel it. Even in here.
+And the red light comes on.
+? The cool dark studio twenty floors up in the glass tower has lights, cameras and a huge screen map of the red region before floor-to-ceiling windows on the dark city with lightning over the hills as the storm comes, the old weatherman in his suit, with or without his tie, standing by the map with his forty-year-old wooden brass-tipped pointer, the head of the station watching shoeless from the gallery behind the glass, and you barefoot in sky blue under the lights where he has stood for forty years with the quiet crew round you, until with thirty seconds on the clock he comes to stand beside you, looks at the map and the storm in the windows, says in forty years he never once did one without the pointer, holds it and looks from it to you, as the rain starts hard and sudden drumming on the glass and the heat breaks so you feel it even in here, and the red light comes on.
+* Take the pointer when Ellis holds it out, and do the forecast. [took_pointer] -> chair_end
+* Do the last hot forecast beside Ellis, and give him the last word. [beside_ellis] -> last_night_end
+* Turn your back on the camera and point at the storm in the window, like Ellis said. [pointed_window] -> chair_end
