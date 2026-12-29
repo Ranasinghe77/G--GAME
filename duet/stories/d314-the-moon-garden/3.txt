@@ -1,0 +1,38 @@
+== 3 | The Lawn | moon-lawn
+
+:: the_sundial_lawn
+{if carried_rose}
+You come out of the rose walk onto the lawn in moonstone with a single white rose in your hand, and the visitors on the lawn see it, and you, and part to let you through.
+{elif went_back}
+You come back up the mossy steps and along the dark yew path, and out through the low arch, blinking, into the moonlight and the lanterns, and nobody knows where you've been, and you don't tell them.
+{/if}
+The lawn. Round. Silver. In the middle of the garden. Mown. Smooth. Wet. With dew. Cold. Under your bare feet. And in the middle, the sundial. Stone. Old. On a plinth. Round. Wide. Low. Like a little stage. With the gnomon. Bronze. Pointing up. And its shadow. Not from the sun. From the moon. Falling. Faint. Across the numbers.
+And round the lawn, the visitors. All of them. Hundreds. Gathering. From every path. With their lanterns. In a ring. Round the edge. Waiting. For midnight. Because something happens. At midnight. They've heard.
+And beside the sundial, the telescope. Brass. Long. On a tripod. And a woman. Sixty-three. Round. Small. Grey curls. In a waxed jacket. With a red torch. And a notebook. Philomel. The astronomer.
+And she sees you. Coming. Across the lawn. In moonstone. Pale. In the silver. And she stops. Mid-sentence. To the person at the eyepiece. And stares.
+philomel: Well, she says. I came to show people the moon. And she laughs. Softly. Come here. Look through this. And then she says, looking at you, and the moon, and you: Or don't. You look like you've already been.
+And on the wall, above the lawn, a terrace. High. Narrow. Old. With steps. Up to it. And on it, a figure. In a long coat. And a hat. Ainsley. Looking down. At the lawn. At the sundial. At you.
+And his watch. Glinting. In his hand. Two minutes.
+? Whether you came out of the rose walk with a single white rose, back from the dark yew path blinking with nobody knowing where you'd been, or along the border, the round silver lawn in the middle of the garden is mown smooth and wet with cold dew under your bare feet, with an old round wide low stone sundial on a plinth like a little stage in its middle whose bronze gnomon casts a faint shadow across the numbers from the moon instead of the sun, while hundreds of visitors gather from every path with their lanterns in a ring round the edge waiting for midnight because they've heard something happens then, and beside the sundial a small round grey-curled sixty-three-year-old astronomer in a waxed jacket with a red torch and a notebook stands at a long brass telescope on a tripod, sees you coming pale across the lawn in moonstone and stops mid-sentence to stare and say she came to show people the moon, laughing softly to come and look through this, or don't, you look like you've already been, while on the high narrow old terrace on the wall above the lawn the old gardener in his long coat and hat looks down at the lawn, the sundial and you with his watch glinting in his hand, two minutes.
+* Look through Philomel's telescope at the moon. [looked_scope] -> the_midnight
+* Climb the steps up to Ainsley on the high terrace. [to_terrace] -> plan_end
+* Step up onto the sundial in the middle of the lawn. [on_sundial] -> the_midnight
+
+:: the_midnight
+{if looked_scope}
+You bend to the eyepiece, in moonstone, and the moon leaps into your eye, huge, white, cratered, mountains and seas and shadows, so close you could fall into it, and you gasp, and Philomel laughs, and says now you've been properly, and you straighten up, and step onto the sundial.
+{else}
+You step up onto the sundial, in moonstone, onto the low round stone, barefoot, beside the bronze gnomon, in the middle of the lawn, and stand.
+{/if}
+And the lawn. Silent. Hundreds. In a ring. With their lanterns. Gold. Round you. And you. In the middle. On the sundial. Pale. Silver. In the moonlight.
+And the church. Far off. Beyond the wall. In the village. Starting. To strike. Midnight.
+And Celandine. At the edge of the lawn. Calling. Softly. Clear. To everyone. Now.
+And the visitors. Knowing. Because they were told. At the gate. And lifting their lanterns. And opening them. All at once. Hundreds.
+And blowing them out.
+And the gold. Gone. All at once. Every lantern. Out. Every one. And the garden. Dark. Except for one light.
+The moon.
+And a cloud. Small. Grey. Edged with silver. Coming. From the west. Over the wall. Towards the moon. Slowly.
+? Whether you looked through the telescope at the huge white cratered moon close enough to fall into before stepping onto the sundial or stepped straight up onto it, you stand barefoot in moonstone on the low round stone beside the bronze gnomon in the middle of the silent lawn with hundreds round you in a ring of gold lanterns and you pale and silver in the middle in the moonlight, as the far church in the village beyond the wall starts to strike midnight and your friend at the edge of the lawn calls softly and clearly to everyone now, and the visitors who were told at the gate lift their lanterns, open them all at once and blow them out, every gold light gone at once so the garden is dark except for the moon, while a small grey silver-edged cloud comes slowly from the west over the wall towards it.
+* Raise your arms to the moon before the cloud reaches it. [arms_moon] -> lawn_end
+* Stand perfectly still and let the cloud come. [let_cloud] -> cloud_end
+* Turn slowly on the sundial so every side of the ring sees you by the moon. [turned_ring] -> lawn_end
