@@ -1,0 +1,54 @@
+== 3 | The Record | arcade-record
+
+:: the_horse
+The first ball. And it's good. Bumpers. Ramps. Lights. The score going up. And up. And the crowd cheering every bang. And then it drains. And the score is good. Not enough. Not close.
+And the second ball. Better. The mermaid lights up. The ship's bell rings. The score climbs. Past halfway. And the crowd is screaming. And then it drains.
+And between the second ball and the third, Laszlo touches your arm. And says: Break. Thirty seconds. That's the rule. Twenty years.
+And he nods. At the horse. The mechanical horse. In the corner. Old. Painted. Gold. With a red saddle. On a stand. That rocks. And bucks. For a penny. And the tradition, Bettany says, in your ear, is that you ride it. Between the second and third ball. For luck. Everybody does.
+And the horse is right there. By the door. By the open front. By the sea wall.
+And the crowd parts. To let you to it. And watches.
+And beyond the horse, the open front. And the promenade. And the sea wall. Low. Stone. And the dark beach below it. Empty. Cool. Quiet. And the sea.
+? The first ball goes well through bumpers, ramps and lights as the score climbs with cheers at every bang but drains short of the record, the second better as the mermaid lights up, the ship's bell rings and the score climbs past halfway with the crowd screaming until it too drains, and between the second and third balls the champion touches your arm for the thirty-second break that's been the rule for twenty years, nodding at the old painted gold mechanical horse with a red saddle in the corner that rocks and bucks for a penny, which your friend says in your ear everyone traditionally rides between the second and third ball for luck, and the crowd parts to let you to it by the open front, beyond which the promenade and the low stone sea wall look down on the empty, cool, quiet dark beach and the sea.
+* Ride the horse with your arms in the air for the crowd. [rode_horse] -> the_last_ball
+* Walk past the horse, out of the open front, to the sea wall. [walked_past] -> the_sea_wall
+* Put Laszlo on the horse instead. [laszlo_horse] -> the_last_ball
+
+:: the_last_ball
+{if rode_horse}
+You climb onto the horse, in lemon yellow, and put a penny in, and it bucks, and you ride it with your arms in the air, and the crowd roars, and you climb off laughing, and go back to the table.
+{elif laszlo_horse}
+You take Laszlo by the arm and put him on the horse, and he protests, and the crowd roars, and he rides it, grey and thin and furious and laughing, and climbs off and says nobody's made him do that in twenty years.
+{/if}
+The third ball. The last ball. And the score on the glass. And the score on the board. Over the door. Gold. Twenty years. And the gap between them. Big. Too big. Unless.
+And you pull the plunger. In lemon yellow. And let go.
+And the ball flies.
+And it's the best ball you've ever played. In your life. The bumpers. The ramps. The ship's bell. The mermaid. Lit up. Again. And again. Multiball. Three balls. Five. On the table at once. Silver. Everywhere. And your wrists. Like he said. Flick. Flick. Flick.
+And the score climbing. And climbing. And the crowd. Not cheering now. Screaming. One long scream. And counting. The numbers. As they go up. And up.
+And the gap closing. Closing.
+And Laszlo, beside you, has unfolded his arms. And is leaning over the glass. With his hands on the table. Shouting.
+And the score on the glass. And the score on the board. The same. Nearly. Nearly.
+And there's one ball left on the table. Silver. Coming down. Towards the flippers. Fast.
+? The third and last ball comes with the gap between the score on the glass and the twenty-year gold score on the board over the door too big unless, and you pull the plunger in lemon yellow and let go into the best ball you've ever played in your life, bumpers, ramps, the ship's bell and the mermaid lit again and again into multiball, three balls, five, silver everywhere on the table as your wrists flick as he said and the score climbs and climbs while the crowd, screaming now in one long scream, counts the numbers up and the gap closes, the champion unfolded and leaning over the glass with his hands on the table shouting, until the two scores are nearly the same and one last silver ball comes fast down towards the flippers.
+* Flick it with everything you've got. [flicked] -> door_end
+* Let the champion take the last flick beside you. [laszlo_flick] -> booth_end
+* Let it go, and turn round to the crowd. [let_go] -> door_end
+
+:: the_sea_wall
+{if to_wall}
+You leave the pennies where they lie, round your feet, in lemon yellow, and walk out of the open front, and the crowd round the penny falls watches you go, and then dives for the pennies.
+{elif slipped_wall}
+You step off the dance floor before the end of the song, in lemon yellow, and slip through the crowd, and out of the open front, and the song finishes without you, and the crowd cheers the empty floor.
+{elif walked_past}
+You walk past the horse, in lemon yellow, and out of the open front, and the crowd watches you go, and Laszlo, by the table, nods once, as if he understands.
+{/if}
+The sea wall. Low. Stone. Warm. Still. From the day. Along the promenade. With the arcade behind you. Roaring. Flashing. And the beach in front of you. Below the wall. Dark. Sand. Cool. Quiet. And the sea. Black. Silver. Lapping. Under the moon.
+And you sit. On the wall. In lemon yellow. With your bare feet hanging over. Above the sand.
+And the noise of the arcade. Behind you. Like another world. Bells. Buzzers. Music. Voices. And in front of you, nothing. The sea. The moon. The dark.
+And people passing. On the promenade. Look at you. Sitting on the wall. In lemon yellow. In the light from the arcade. And smile. And walk on.
+And Bettany comes out. After you. And sits beside you. On the wall. And doesn't say anything. And hands you a stick of rock. Pink. And you eat it. Both of you. Looking at the sea.
+And the beach. Right there. Below you. Dark. Empty. Going away. To the edge of the town. And the cliffs. And the night.
+And behind you, the arcade. Lucky Night. Going on. Until dawn.
+? The low warm stone sea wall runs along the promenade with the arcade roaring and flashing behind you and the dark cool quiet sand below in front down to the black and silver sea lapping under the moon, and you sit on it in lemon yellow with your bare feet hanging over above the sand while the arcade's bells, buzzers, music and voices sound behind you like another world, people passing on the promenade smiling at you in the light from the arcade and walking on, until your friend comes out to sit beside you without a word and hands you a pink stick of rock to eat together looking at the sea, with the empty dark beach going away below you to the edge of town, the cliffs and the night, and Lucky Night going on behind you until dawn.
+* Drop down onto the sand and walk away along the dark beach. [beach_walk] -> beach_end
+* Stay on the wall with Bettany until Lucky Night is over. [stayed_wall] -> lights_end
+* Paddle at the water's edge, then come back to the wall to watch the dawn. [paddled] -> lights_end
