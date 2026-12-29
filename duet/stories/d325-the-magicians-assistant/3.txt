@@ -1,0 +1,59 @@
+== 3 | Under and Over | magic-under
+
+:: the_trap_room
+{if slipped_trap}
+You slip down through the open panel in the box, in sapphire, out of the bottom while the saw is still going, and drop onto a mattress in the dark under the stage, and above you the house screams as Lucius pulls the halves apart and finds them empty, and Effie grabs your hand and whispers: You weren't supposed to do that. Brilliant.
+{elif down_trap}
+You go down through the cabinet floor into the trap, in sapphire, dropping into the dark onto a mattress, and above you the doors open on an empty cabinet and eight hundred people gasp at once.
+{/if}
+The trap room. Under the stage. Low. Dark. Dusty. Beams. Close. Over your head. And the stage. Above. Boards. Creaking. With Lucius walking. And the light. Coming down. Through the cracks. In lines. Gold. And the sound. Of the house. Through the boards. Muffled. Huge. Roaring.
+And machinery. Old. Iron. Lifts. Platforms. Ropes. Wheels. For the traps. And an old sofa. Burst. And a kettle. And tea. Cold. In a cup. And a rail. Of costumes. Moth-eaten. Feathers. Spangles. Fifty years of them.
+And Effie. In the dark. Beside you. Breathing hard. And pointing. Two ways.
+Up. A ladder. In the corner. To a trap. In the floor. Of the aisle. At the back of the stalls. Under the seats. You come up there. In the middle of them. Out of the floor. And walk down the aisle. To him. That's the finale.
+And the other way. A door. At the back. Small. Old. Iron. With a bar. And beyond it, the sea. You can hear it. Smell it. Through the cracks. Cold. Salt. The stage door. To the pier. Under the theatre. Down the steps. To the water.
+And above you, through the boards, Lucius. Calling. In his stage voice. Where is she? Where has she gone? And the house. Laughing. Shouting. Calling. Where is she?
+? Whether you slipped down out of the box onto a mattress in the dark while the saw was still going so the halves were found empty and your friend called it brilliant, or dropped through the cabinet floor so the doors opened on emptiness and eight hundred people gasped, the trap room under the stage is low, dark and dusty with close beams overhead below creaking boards where the old magician walks and gold lines of light coming down through the cracks with the muffled huge roar of the house, full of old iron lifts, platforms, ropes and trap wheels, a burst old sofa, a kettle, a cup of cold tea and a rail of fifty years of moth-eaten feathered spangled costumes, as your friend breathing hard beside you points two ways, up a corner ladder to a trap in the floor of the aisle at the back of the stalls under the seats where you come up in the middle of them and walk down the aisle to him for the finale, or through a small old barred iron door at the back to the cold salt sea you can hear and smell through the cracks, the lower stage door to the pier steps down to the water, while above through the boards the magician calls in his stage voice where is she, where has she gone, and the house laughs and shouts it too.
+* Climb the ladder and come up through the floor of the aisle. [up_aisle] -> the_finale
+* Lift the bar on the iron door and go out to the sea. [out_door] -> stage_door_end
+* Grab a feathered headdress from the costume rail, then climb up into the aisle. [feathers] -> the_finale
+
+:: the_fly_gallery
+{if to_gallery}
+You open your eyes as he lowers you onto the couch, in sapphire, and slip into the wings and climb the long iron ladder in your bare feet, carrying your heels, up into the dark above the stage.
+{elif stopped_gallery}
+You climb the rope up through the roof of the cabinet, in sapphire, hand over hand in the dark, and come out onto the narrow fly gallery high above the stage, and stop.
+{/if}
+The fly gallery. High. Above the stage. Fifty feet. Narrow. Iron. A walkway. With a rail. And ropes. Hundreds. Hanging. Down. Into the dark. Tied off. On pins. In rows. And counterweights. Iron. Huge. In frames. And a man. Old. In a cap. Sweating. Holding a rope. Thick. The one that floated you. And nodding at you.
+And below. Through the ropes. The stage. Tiny. Lit. Gold. And Lucius. On it. In his tailcoat. Looking up. Into the lights. For you. And beyond him, the house. Eight hundred. Faces. Up. Looking. Everywhere. For you.
+And beside you. On the gallery. The main rope. The curtain. The great red one. Its rope. Thick. Heavy. Tied off. To a pin. Iron. And the pin. Old. Rusted. Loose. Wobbling. In its hole. As the weight. Pulls.
+And the old man. In the cap. Seeing it too. And going white. And saying: Oh no. Oh no. Not tonight.
+And the curtain. Above the stage. Swaying. Slightly. Ready. To fall.
+And at the end of the gallery, a door. And a passage. Behind the dome. To Dulcie's box. Lit. Gold. Over the house.
+? Whether you opened your eyes as you were lowered and slipped into the wings to climb the long iron ladder barefoot carrying your heels, or climbed the rope hand over hand up through the cabinet roof, you come out onto the narrow railed iron fly gallery fifty feet above the stage among hundreds of ropes hanging into the dark tied off on rows of pins beside huge framed iron counterweights, where an old sweating man in a cap holds the thick rope that floated you and nods at you, while far below through the ropes the stage is tiny and lit gold with the old magician in his tailcoat looking up into the lights for you and eight hundred faces beyond him looking everywhere, and beside you the great red curtain's thick heavy rope strains against an old rusted iron pin wobbling loose in its hole under the weight, so that the old man sees it, goes white and says oh no, not tonight, as the curtain above the stage sways slightly, ready to fall, and at the end of the gallery a door opens onto a passage behind the dome to the owner's lit gold box over the house.
+* Grab the curtain rope and hold it while the old man fixes the pin. [held_rope] -> the_finale
+* Run along the gallery to the door and the passage to Dulcie's box. [ran_passage] -> the_finale
+* Call down to Lucius to warn him as the pin starts to go. [warned_lucius] -> curtain_end
+
+:: the_finale
+{if up_rope}
+You climb the rope up through the roof of the cabinet, in sapphire, hand over hand, past the fly gallery, along the passage behind the dome, and out through a little door into the gold-lit box beside Dulcie.
+{elif up_aisle}
+You climb the ladder in the dark and push up the trap in the floor of the aisle at the back of the stalls, in sapphire, and come up out of the floor between the seats, and the people round you scream.
+{elif feathers}
+You put on a huge feathered headdress from the rail, white and silver, and climb the ladder and push up the trap in the floor of the aisle at the back of the stalls, in sapphire and feathers, and come up out of the floor between the seats, and the people round you scream.
+{elif held_rope}
+You grab the curtain rope, in sapphire, with both hands, and hold it, all of you, with the weight pulling, while the old man in the cap hammers the pin back in, and when it holds he hugs you, and sends you along the passage behind the dome to the box.
+{elif ran_passage}
+You run along the fly gallery, in sapphire, and through the door and the dark passage behind the dome, and out through a little door into the gold-lit box beside Dulcie.
+{/if}
+And the house. Seeing you. Turning. All of it. Eight hundred. Twisting. In their seats. To look. Where you are. And roaring. Screaming. Standing. Pointing. There. There she is. How. How.
+And Lucius. On the stage. In the spotlight. Turning. To you. And holding out his hand. Across the whole house. And calling. In his stage voice. Come back to me.
+And you. Coming. Through the house. In sapphire. Down. Through the light. Through the faces. Through the hands. Reaching out. Touching you. As you pass. To check. That you're real. And up. The steps. At the side of the stage. Onto the boards. Into the light. To him.
+And he takes your hand. And turns you. To the house. And bows. And you bow. Together.
+And the band. Fanfare. And the house. On its feet. Every one. Eight hundred. Roaring.
+And Dulcie. In her box. Standing. Too. In her pearls. Clapping.
+And Lucius. Beside you. In the light. Holding your hand. And looking at his other hand. With the wand. In it. And then at you. And saying. Quietly. Under the noise. Just to you. Fifty years. That's the best they've ever been.
+? Whether you climbed the rope up past the fly gallery and along the passage behind the dome into the owner's gold-lit box, came up out of the floor of the aisle at the back of the stalls in sapphire or in a huge white and silver feathered headdress to screams, held the great curtain rope with all your weight while the old man hammered the pin back in before sending you along the passage, or simply ran along the gallery and the passage to the box, eight hundred people twist in their seats to look where you are and roar, scream, stand and point, how, how, while the old magician in the spotlight on the stage holds out his hand across the whole house calling come back to me, and you come down through the light and the faces and the hands reaching out to touch you as you pass to check you're real, up the side steps onto the boards into the light to him, and he takes your hand and turns you to the house to bow together to a fanfare as all eight hundred rise to their feet roaring, the owner standing in her box in her pearls clapping, while he looks from the wand in his other hand to you and says quietly under the noise just to you that in fifty years that's the best they've ever been.
+* Turn to the house and lead the bow again, and again, as they keep cheering. [led_bows] -> ovation_end
+* Ask Lucius quietly whether he'd teach you the tricks. [asked_teach] -> wand_end
+* Hand Lucius his wand back, and hug him in front of everyone. [hugged_him] -> wand_end
