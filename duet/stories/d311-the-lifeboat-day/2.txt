@@ -1,0 +1,70 @@
+== 2 | The Bay | lifeboat-bay
+
+:: the_open_bay
+And out. Through the harbour mouth. Between the walls. Packed. Cheering. Close enough to touch. Almost. And out. Into the bay. Open. Wide. Blue. Glittering. With the swell. Lifting the boat. Long. Slow. And the engines. Roaring. And the spray. Over the bow. Over you. In red. Cold. Salty. And the wind.
+And behind you, the town. On the harbour walls. On the cliffs. On the beach. On the headland. Thousands. Small now. But watching. With binoculars. With telescopes. With their eyes. All of them. On the orange boat. And the red dot. On its bow.
+And across the bay, a sea stack. Tall. Grey. Alone. A pillar of rock. Standing. Out of the sea. With birds. On the top. And at its foot, a beach. Tiny. Golden. Hidden. From the town. By the stack itself.
+And the boat. Slowing. In the middle of the bay. Where the town can see it best. And Demelza. Coming out. Of the wheelhouse. And looking at you.
+demelza: Here, she says. This is where you go in. In front of all of them. And she looks at the stack. And then at you. Or. If you'd rather. We could leave you over there. On the beach. And pretend we lost you. And she almost smiles again. The town would talk about that for years.
+? Out through the harbour mouth between the packed cheering walls almost close enough to touch, the boat goes out into the wide open glittering blue bay where the long slow swell lifts it and the engines roar and cold salty spray comes over the bow over you in red in the wind, while behind you thousands of the town on the harbour walls, cliffs, beach and headland, small now, watch the orange boat and the red dot on its bow with binoculars, telescopes and eyes, and across the bay a tall lone grey sea stack stands out of the sea with birds on its top and a tiny hidden golden beach at its foot that the stack hides from the town, as the boat slows in the middle of the bay where the town can see it best and the coxswain comes out of the wheelhouse to say this is where you go in in front of all of them, or, looking at the stack, they could leave you on that beach and pretend they lost you, almost smiling that the town would talk about that for years.
+* Go over the side here, in front of the whole town. [over_side] -> the_man_overboard
+* Ask them to leave you on the little beach under the sea stack. [to_stack] -> stack_end
+* Stand on the bow rail and wave to the town before going over. [rail_wave] -> the_man_overboard
+
+:: the_man_overboard
+{if rail_wave}
+You stand up on the bow, in signal red and orange, holding the rail, and wave to the town, both arms, across the whole bay, and far away on the walls and cliffs and beach you see the waving come back, tiny, like grass in the wind.
+{/if}
+And the crew. Unstrapping you. And standing you. At the rail. On the side. In signal red. With the lifejacket. And the sea. Below. Dark. Green. Moving. Deep. Cold.
+And the boat. Stopped. Rocking. In the swell. And the town. Silent. Across the bay. You can feel it. Thousands. Holding their breath.
+And Talwyn. Beside you. At the rail. Saying: Just go. We'll come round. Count to thirty. And you'll be back on board.
+And you go.
+Over the rail. In signal red. Feet first. Into the sea.
+And the cold. Everything. At once. Through you. Over your head. Green. Dark. Silent. And the lifejacket. Pulling you up. Up. Fast. And you burst. Out. Gasping. Screaming. In the swell. In the middle of the bay.
+And the boat. Pulling away. On purpose. Turning. Wide. To come round. And leaving you. Alone. In the sea. A red dot. In a bright orange jacket. Bobbing. In the swell. In front of the whole town.
+And across the water, faint, from the walls, the cliffs, the beach. A sound. The whole town. Gasping.
+? Whether or not you stood on the bow waving both arms across the bay first, the crew unstrap you and stand you at the side rail in signal red with the lifejacket above the dark green moving deep cold sea as the boat stops rocking in the swell and across the bay you can feel thousands holding their breath in silence, while your friend at the rail beside you says just go, they'll come round, count to thirty and you'll be back on board, and you go over the rail feet first into the sea, everything at once through you and over your head, green, dark and silent, until the lifejacket pulls you up fast and you burst out gasping and screaming in the swell in the middle of the bay, and the boat pulls deliberately away turning wide to come round and leaves you alone in the sea, a red dot in a bright orange jacket bobbing in the swell in front of the whole town, and across the water from the walls, cliffs and beach comes the faint sound of the whole town gasping.
+* Wave both arms to the town from the water. [waved_water]
+    You wave. Both arms. To the town. From the water. In signal red. In the swell. Bobbing. And the town sees. And the gasp. Turns. To a cheer. Faint. Across the bay. And then louder. As the boat comes round.
+* Float on your back in the lifejacket and look up at the sky while you wait. [floated_sky]
+    You float. On your back. In the lifejacket. In signal red. And look up. At the sky. Blue. Huge. With gulls. Wheeling. And the swell. Lifting you. Gently. Dropping you. And the engines. Coming round. And you count. Twenty-eight. Twenty-nine.
+* Blow the whistle on the lifejacket, three long blasts, like a real casualty. [blew_whistle]
+    You blow the whistle. On the lifejacket. Three long blasts. In signal red. Like a real casualty. Shrill. Across the water. And the town hears it. Faint. And cheers. And the boat's horn answers. Three blasts. And comes round.
+-> the_recovery
+
+:: the_harbour_wall
+{if picked_other}
+You ask Demelza which one she'd do, and she says the boat, of course, and you grin and pick the wall, and she shakes her head and almost laughs.
+{/if}
+The harbour wall. Long. Stone. Wide. Old. Curving. Out. Into the sea. To the harbour mouth. And packed. Along the top. Both sides. With the town. Leaning. Sitting. Standing. On the wall. On the steps. On the bollards. In deckchairs. With flags.
+And you walk. Along it. In signal red. With the lifejacket. Orange. On. Barefoot. On the warm stone. Through the middle of them. And they part. For you. And stare. And cheer. And reach out. To pat your shoulder. Your arm. And say: Good luck, love. And: Mind the cold. And: Rather you than me.
+And the wall. Going on. Out. Into the sea. With the water. Either side. The harbour. Calm. Green. On one side. The open sea. Grey. Rolling. On the other. And the people. Getting thicker. As you go. Towards the end.
+And behind you, the slipway. And the boat. Launching. Down it. With a roar. And a splash. You hear it. And turn. And see it. Orange. Hitting the water. And coming. Round. Out. Towards the harbour mouth. Towards the end of the wall. For you.
+And the end of the wall. Ahead. A round platform. Stone. With a light. Small. Green. On a post. And steps. Down. To the sea. And the crowd. Packed. Round it. Waiting.
+? The long wide old stone harbour wall curves out into the sea to the harbour mouth packed along its top both sides by the town leaning, sitting and standing on the wall, steps and bollards in deckchairs with flags, and you walk barefoot along it on the warm stone in signal red with the orange lifejacket on through the middle of them as they part, stare, cheer and reach out to pat your shoulder and arm saying good luck love, mind the cold and rather you than me, the calm green harbour on one side and the rolling grey open sea on the other as the people grow thicker towards the end, until behind you the boat launches down the slipway with a roar and a splash you turn to see, orange hitting the water and coming round out towards the harbour mouth and the end of the wall for you, while ahead the end of the wall is a round stone platform with a small green light on a post and steps down to the sea, packed round by a waiting crowd.
+* Stop halfway and let a stranger tie a lucky ribbon round your wrist. [lucky_ribbon]
+    You stop. Halfway. In signal red. And let a stranger. An old fisherman. In a cap. Tie a ribbon. Round your wrist. Red. Lucky. For the water. And he pats your hand. And says: My old skipper did that. Every launch. And the wall cheers.
+* Walk the last stretch along the very edge of the wall. [edge_walk]
+    You walk the last stretch. Along the very edge of the wall. In signal red. On the outer edge. Over the open sea. With the drop. On your left. Grey. Rolling. And the crowd. On your right. Silent. Watching. Every step.
+* Wave the boat in from the wall as it comes round. [waved_boat]
+    You wave the boat in. From the wall. In signal red. As it comes round. Big. Slow. Arms. Over your head. Like a marshal. On a runway. And the boat sees. And sounds its horn. And the wall laughs. And cheers.
+-> the_wall_jump
+
+:: the_wall_jump
+The end of the wall. The platform. Round. Stone. And you stand. On the edge. At the top of the steps. In signal red. With the lifejacket. And the sea. Below. Fifteen feet. At high tide. Deep. Green. Moving. Slapping. On the stone.
+And the crowd. Round you. Packed. Silent. Close. So close. You can hear them breathing. And the whole wall. Behind them. Silent. And the harbour. And the town.
+And the lifeboat. Out there. In the harbour mouth. Waiting. Engines low. Rumbling. Orange. With the crew. At the rail. Watching. And Talwyn. Waving. Come on.
+And you look down. At the sea. And at the crowd. And at the boat.
+And somebody, in the crowd, an old woman, says, quite loudly: Go on, then.
+And you jump.
+Off the end of the wall. In signal red. Into the air. Feet first. Fifteen feet. Falling. And the crowd. Screaming. And the sea. Hitting you. Cold. Green. Everything. Over your head.
+And up. Fast. The lifejacket. Pulling. And out. Gasping. Screaming. In the harbour mouth. Right under the wall. Right under the crowd. Looking down at you. Close. Hundreds of faces. Over the edge. Screaming. Cheering.
+And the boat. Coming. Slowly. Towards you. Orange. Huge. Close.
+? At the end of the wall you stand on the edge of the round stone platform at the top of the steps in signal red with the lifejacket over deep green sea fifteen feet below at high tide slapping on the stone, the crowd packed round you so close and silent you can hear them breathing and the whole wall, harbour and town silent behind them, while out in the harbour mouth the orange lifeboat waits rumbling with its engines low and the crew at the rail watching and your friend waving come on, and you look down at the sea, at the crowd and at the boat until an old woman in the crowd says quite loudly go on then, and you jump off the end of the wall feet first fifteen feet through the air as the crowd screams and the cold green sea hits you over your head, then up fast with the lifejacket pulling and out gasping and screaming in the harbour mouth right under the wall and hundreds of screaming cheering faces looking down close over the edge, as the huge orange boat comes slowly towards you.
+* Wave up at the faces on the wall while the boat comes. [waved_faces]
+    You wave up. At the faces on the wall. In signal red. In the water. While the boat comes. And they wave back. Hundreds. Hands. Hats. Flags. Over the edge. And the old woman. Who said go on then. Waving hardest. With her stick.
+* Swim a few strokes towards the boat to meet it. [swam_meet]
+    You swim. A few strokes. Towards the boat. To meet it. In signal red. In the lifejacket. Clumsy. Splashing. And the crew laugh. At the rail. And shout: Stay there. You're the casualty. Let us do it. And the wall laughs.
+* Lie back in the lifejacket and let the swell carry you while you wait. [lay_swell]
+    You lie back. In the lifejacket. In signal red. And let the swell carry you. Gently. Against the wall. And away. While you wait. And look up. At the faces. Upside down. Over the edge. Smiling. And at the green light. On its post.
+-> the_recovery
