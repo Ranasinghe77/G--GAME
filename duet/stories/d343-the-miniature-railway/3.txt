@@ -1,0 +1,77 @@
+== 3 | The Branch | mini-branch
+
+:: the_signal_box
+{if blew_whistle}
+You lean into the cab and pull the whistle for the boats, in racing green, long and shrill, and the whole lake cheers, and the train moves off the bridge.
+{elif stayed_on}
+You stay on the tender, in racing green, and wave to every boat as the train moves off the bridge, and every boat waves back.
+{/if}
+The signal box. On stilts. Wooden. Tiny. Red. With windows. All round. And levers. Inside. And a man. In it. Old. In a cap. Leaning. Out. With a flag.
+And the train. Stopping. Beside it. For water. A tank. On legs. And a pipe. Swinging. Over. Into the engine. And steam. Everywhere.
+And Ezra. There. Somehow. Beside the box. With his watch. Out. Having walked. Across the park. Faster than the train. And looking. At the engine. Listening. With his head. On one side. And frowning.
+ezra: She's labouring, he says. Hear that? And he points. At the rods. Something's binding. On the left side. She'll make it round. Maybe. Or. And he looks at Marigold. You could take her into the shed. On the branch. And I'll look.
+And the crowd. At the fence. Here. Pressing. Close. Seeing you. On the tender. In racing green. Sooty. Or wet. Or both. And calling. To you. Over the fence. Where next? Where next?
+? The tiny red wooden signal box stands on stilts with windows all round and levers inside, an old man in a cap leaning out of it with a flag, and the train stops beside it for water from a tank on legs whose pipe swings over into the engine amid steam everywhere, while the old engineer is somehow there beside the box with his watch out having walked across the park faster than the train, listening to the engine with his head on one side and frowning to say she's labouring, hear that, pointing at the rods, something binding on the left side, she'll make it round, maybe, or, looking at your friend, you could take her into the shed on the branch for him to look, while the crowd at the fence here presses close seeing you on the tender in racing green and calls to you over the fence where next, where next.
+* Call back to the crowd that you're going all the way round. [all_way]
+    You call back. To the crowd. That you're going all the way round. In racing green. And the crowd. Roars. And starts. Running. Along the fence. To the next bend. To see you. Again.
+* Help swing the water pipe back off the engine. [swung_pipe]
+    You help. Swing. The water pipe. Back. Off the engine. In racing green. Heavy. Wet. Dripping. On you. And the man. In the signal box. Laughs. And pulls. A lever. Clunk. And the signal. Drops.
+* Ask Ezra what's binding, and listen with him. [listened]
+    You ask Ezra. What's binding. And listen. With him. Your head. On one side. In racing green. And you hear it. A click. Every turn. Small. Like a clock. And he nods. And says: Good ears.
+-> the_points
+
+:: the_points
+And the junction. Ahead. Points. Again. A lever. Beside the track. Tall. Red. And Marigold. Stopping. The engine. Before it. And looking. At you. And at Ezra. Beside the fence. And at the branch.
+The main line. Right. Round the park. Past the bandstand. Past the biggest crowd. Every fence. Full. To the terminus. And the record. Every gala. They count. The passengers. All day. And this year. If she makes it round. Every time. The record.
+The branch line. Left. Into the woods. Under the trees. Through a second tunnel. Small. And to the shed. Brick. Old. Where Ezra built her. Where he can look. At the binding.
+And Marigold. Saying: Your call. You pull the lever. Main line. Or branch.
+And the lever. Tall. Red. Waiting. And your hand. On it. And the crowd. At the fence. Watching. Your hand.
+? The junction ahead has points again with a tall red lever beside the track, and your friend stops the engine before it to look at you, at the old engineer by the fence and at the branch, the main line going right round the park past the bandstand and the biggest crowd with every fence full to the terminus and the record they count all day every gala, which she'll break if she makes it round every time, the branch going left into the woods under the trees through a second small tunnel to the old brick shed where he built her and can look at the binding, as she says it's your call, you pull the lever, main line or branch, and your hand is on the tall red waiting lever while the crowd at the fence watches it.
+* Leave the lever and ride the main line round the park. [main_line] -> the_main_line
+* Pull the lever for the branch and the shed. [branch] -> the_shed_stop
+* Pull the lever, then push it back, and laugh, and ride the main line. [teased_lever] -> the_main_line
+
+:: the_main_line
+The main line. Round. The park. The long way. Past the rose garden. Red. Pink. Smelling. Past the tennis courts. The players. Stopping. Mid-rally. To look. Past the café. Its terrace. Standing. Up. Past the putting green. Past the duck pond. Past the fountains. And everywhere. The fence. Lined. Three deep. Five deep. Cheering. Waving. As you pass. On the tender. Standing. In racing green.
+And the engine. Labouring. Clicking. Every turn. Ezra's click. But going. Going. Chuff. Chuff. Click.
+And you. On the tender. Leaning. Forward. Over Marigold. Into the wind. In the steam. Like a figurehead. And the crowd. Seeing it. And roaring.
+And a man. At the fence. Holding out. A flag. Little. Chequered. And you. Leaning out. And taking it. As you pass. And holding it up. And waving it.
+And ahead. Through the trees. The bandstand. And the terminus. Beside it. A platform. Longer. And the crowd. There. The biggest. Thousands. On the grass. Round the bandstand. Waiting. And the band. On it. Brass. Playing.
+And beside the platform. Agatha. Fifty-nine. Tall. In a park uniform. Green. With a clipboard. And a clicker. Counting. And Ezra. Beside her. Somehow. Again.
+? The main line goes the long way round the park past the red and pink scented rose garden, the tennis courts whose players stop mid-rally to look, the café terrace standing up, the putting green, the duck pond and the fountains, with the fence everywhere lined three and five deep cheering and waving as you pass standing on the tender in racing green while the engine labours and clicks every turn with the old engineer's click but keeps going, chuff, chuff, click, and you lean forward over your friend into the wind in the steam like a figurehead to a roar from the crowd, leaning out to take a little chequered flag a man holds out at the fence and waving it, until ahead through the trees stand the bandstand and the longer terminus platform beside it with the biggest crowd of thousands on the grass round the bandstand where a brass band plays, the tall fifty-nine-year-old park manager in a green park uniform with a clipboard and a clicker counting beside the platform and the old man somehow beside her again.
+* Stand up tall on the tender and wave the chequered flag into the terminus. [flag_in]
+    You stand. Up. Tall. On the tender. In racing green. And wave. The chequered flag. Over your head. Into the terminus. And the band. Stops. Mid-tune. And plays. A fanfare. And the crowd. Roars.
+* Jump down onto the platform as the train stops and bow to the crowd. [jumped_down]
+    You jump. Down. Onto the platform. As the train stops. In racing green. And bow. To the crowd. Low. Flag. Out. And the crowd. Bows. Back. Thousands. On the grass. Laughing.
+* Climb into the cab beside Marigold and pull the whistle as you come in. [whistled_in]
+    You climb. Into the cab. Beside Marigold. In racing green. And pull. The whistle. As you come in. Long. Shrill. Over the band. Over the crowd. And the crowd. Screams.
+-> the_terminus
+
+:: the_shed_stop
+The branch. Into the woods. Cool. Green. Shady. Under trees. Old. Oak. Beech. And quiet. No fence. No crowd. Just. The chuffing. And the click. And birds. And then. A tunnel. Small. Brick. Short. Dark. A puff. And out.
+And the shed. Brick. Old. Red. Long. With doors. Wooden. Open. And inside. Dim. Cool. Smelling. Of oil. Coal. Steam. Sixty years. And tools. On the walls. And a pit. Between the rails. For underneath. And benches. And drawings. Pinned. Yellow. Old. Of the engine.
+And the engine. Stopping. Over the pit. Hissing. And Ezra. Arriving. Puffing. Through the woods. On foot. Faster. Somehow. And climbing. Down. Into the pit. Slowly. With a lamp. And looking. Up. At her. From underneath.
+And then. His voice. From the pit. Oh. Oh dear. That's not binding. That's cracked.
+And Marigold. Going. Still.
+And Ezra. Climbing. Out. Slowly. And looking. At her. And saying: I can fix it. Tonight. Not today. Unless. And he looks at you. In racing green. Sooty. You could fit. In the pit. I'll talk you through it. A pin. On the left side. Out. And a spare. In. Twenty minutes. And she'll run.
+? The branch goes into the cool green shady quiet of old oak and beech woods with no fence or crowd, only the chuffing, the click and birds, through a short dark brick tunnel and out to the long old red brick shed with open wooden doors onto a dim cool interior smelling of sixty years of oil, coal and steam, with tools on the walls, a pit between the rails for underneath, benches and old yellow drawings of the engine pinned up, and the engine stops hissing over the pit as the old engineer arrives puffing on foot through the woods somehow faster and climbs slowly down into the pit with a lamp to look up at her from underneath, until his voice comes from the pit, oh, oh dear, that's not binding, that's cracked, and your friend goes still while he climbs slowly out to look at her and say he can fix it tonight, not today, unless, looking at you in racing green and sooty, you could fit in the pit, he'll talk you through it, a pin on the left side out and a spare in, twenty minutes and she'll run.
+* Climb down into the pit and change the pin with Ezra talking you through it. [changed_pin] -> the_terminus
+* Sit down on the footplate with Ezra and let her rest. [let_rest] -> fire_end
+* Ask Ezra to show you, then do it yourself while he holds the lamp. [held_lamp] -> the_terminus
+
+:: the_terminus
+{if changed_pin}
+You climb down into the pit with Ezra's lamp and his voice above you, in racing green, oily now as well as sooty, and knock out the cracked pin and push in the spare, and he says there, there, and Marigold drives her out of the shed and round by the branch to the terminus with you back on the tender.
+{elif held_lamp}
+Ezra shows you once, and you do it yourself in the pit while he holds the lamp, in racing green, oily now as well as sooty, knocking out the cracked pin and pushing in the spare, and Marigold drives her out of the shed and round by the branch to the terminus with you back on the tender.
+{/if}
+The terminus. The platform. Long. And the crowd. Round it. On the grass. Round the bandstand. Thousands. Roaring. And the band. Playing. And the engine. Stopping. Hissing. Steam. Everywhere. White. Over the platform. Over you.
+And Agatha. On the platform. With her clicker. Clicking. And clicking. As the carriages empty. Passengers. Climbing. Out. Laughing. Sooty. Waving at you. And Agatha. Looking. At her clicker. And at her clipboard. And at the clock.
+agatha: One more circuit, she says. One more. And it's the record. Every gala. Since the railway opened. One more.
+And the crowd. Hearing. And chanting. One more. One more.
+And Ezra. On the platform. Standing. By the engine. With his hand. On her boiler. Warm. And looking. At you. On the tender. And at his pocket. Where something. Jingles. Keys.
+And Marigold. In the cab. Grinning. Sooty. And saying: Last one. Standing up. All the way round. Ready?
+? Whether you climbed down into the pit to knock out the cracked pin and push in the spare with the old engineer talking you through it or holding the lamp while your friend drove her out by the branch with you back on the tender, or rode the main line round, the long terminus platform is ringed by thousands roaring on the grass round the bandstand while the band plays and the engine stops hissing with white steam over the platform and over you, as the park manager clicks and clicks her clicker while the carriages empty of laughing sooty passengers waving at you, looking at her clicker, her clipboard and the clock to say one more circuit, one more and it's the record, every gala since the railway opened, and the crowd hears and chants one more, one more, while the old man stands on the platform by the engine with his hand on her warm boiler looking at you on the tender and at his pocket where keys jingle, and your friend grins sooty in the cab to ask last one, standing up all the way round, ready.
+* Stand up on the tender for the last circuit, all the way round. [last_circuit] -> circle_end
+* Ask Ezra what's jingling in his pocket. [asked_keys] -> shedkey_end
+* Climb onto the tender and hold the chequered flag up for the last circuit. [flag_last] -> circle_end
