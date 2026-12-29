@@ -1,0 +1,37 @@
+== 3 | September to December | calendar-autumn
+
+:: the_lighthouse
+{if jumped_pier}
+You jump off the pier end, in cherry red, twenty feet, into the green, and Marnie shoots you in the air with your arms and legs out like a star, and the pier screams, and you swim back to the steps and climb out streaming, and the whole procession follows you along the coast to the point.
+{elif posed_railing}
+You climb onto the pier railing and pose for August, in cherry red, one arm round a lamp post, leaning out over the sea, and then you walk the whole procession along the coast to the point.
+{/if}
+September. And October. And November. The point. The lighthouse. White. Tall. Round. On the rocks. Black. Wet. With weed. And the sea. Round them. Bigger. Here. Rougher. Waves. Breaking. White. On the rocks. Spray. Flying. And the wind. Strong. Salty. Off the open sea.
+And the light. Going. Evening. Gold. Then orange. Then red. Over the sea. Behind the lighthouse. And the lighthouse. Turning. Its lamp. On. Sweeping. Across the sky.
+And you. On the rocks. In cherry red. At the foot of the lighthouse. And Marnie. Shooting. Fast. Losing the light. September. On the rocks. With the waves. October. Against the white wall. With the spray. November. In the doorway. With the lamp. Above. Turning.
+And the crowd. On the path. Above the rocks. Behind a rope. Hundreds. Silent. Now. Watching. Because it's beautiful. Because the light. And the sea. And the red. On the white.
+And Marnie. Changing a card. Quickly. In the camera. And putting the full one. In her bag. On the rocks. Beside her. With all the others. The whole day. Every month. Eleven of them. In the bag.
+And a wave. Bigger. Than the rest. Coming. Far off. Building. You can see it.
+And Ned. On the path. Behind the rope. Shouting. Marnie. The bag. Get the bag.
+? Whether you jumped twenty feet off the pier end for August so your friend shot you in the air like a star and swam back to lead the procession along the coast, or posed on the railing with an arm round a lamp post and walked them all to the point, September, October and November are the tall round white lighthouse on wet black weedy rocks where bigger rougher waves break white and spray flies in a strong salt wind off the open sea, as the evening light goes gold, orange and red behind it and the lighthouse turns its lamp on sweeping the sky, while you stand on the rocks in cherry red and your friend shoots fast to beat the fading light, September on the rocks with the waves, October against the white wall in the spray, November in the doorway under the turning lamp, before a silent crowd of hundreds behind a rope on the path above watching because the light, the sea and the red on the white are beautiful, until she quickly changes a card and puts the full one in the bag on the rocks beside her with all the others, eleven months, the whole day, as a wave bigger than the rest builds far off where you can see it and the old swimmer behind the rope shouts to get the bag.
+* Grab the bag and scramble up the rocks with it, away from the wave. [grabbed_bag] -> the_launch
+* Stand in front of Marnie and the bag and take the wave yourself. [took_wave] -> the_launch
+* Turn to watch the wave come in, too late. [watched_wave] -> lost_end
+
+:: the_launch
+{if grabbed_bag}
+You grab the bag, in cherry red, and scramble up the rocks with it held over your head, and the wave hits the rocks below you and soaks you to the shoulders, and the bag stays dry, and the crowd on the path screams and then cheers.
+{elif took_wave}
+You stand in front of Marnie and the bag, in cherry red, arms out, and take the wave yourself, full in the chest, and it knocks you onto the rocks, and soaks you, and stops, and behind you Marnie and the bag are dry, and the crowd on the path cheers you up off the rocks.
+{/if}
+December. A week later. Evening. The square. Dark. Cold. Frost. On the cobbles. And lights. Strung. Over it. Hundreds. Gold. And a tree. At the top. By the town hall. Huge. Lit. And the town hall steps. Lit. With a table. And on it, boxes. Stacked. Calendars. Hundreds. Wrapped. And a banner. Sea swimming club. Calendar launch. New clubhouse fund.
+And the square. Packed. The whole town. Everyone. In coats. In hats. In scarves. With mulled wine. Steaming. Waiting.
+And you. On the steps. In cherry red. In the cold. Barefoot. On the frosty stone. Because December. Because Marnie said. The cover. The last shot. Live. In front of them.
+And Marnie. With the camera. And the old swimmers. Behind you. On the steps. Ned. In his orange cap. In the frost. And Agatha. At the table. Sixty. Tall. Strong. Grey. In a woolly hat. And a club towel. Round her neck. Like a stole. With a box. Open. And a calendar. In her hand. The first one. Wrapped.
+And she unwraps it. And holds it up. To the square. And the front. The cover. You. On the slipway. At dawn. In red. In the mist. January.
+And the square. Seeing it. And roaring.
+And Agatha. Looking at the calendar. And at you. In the frost. And at the boxes. And at the old swimmers. Behind you. And at her hands.
+? Whether you grabbed the bag and scrambled up the rocks holding it over your head while the wave soaked you to the shoulders and the bag stayed dry, or stood in front of your friend and the bag to take the wave full in the chest, December comes a week later on a dark cold frosty evening in the square strung with hundreds of gold lights and a huge lit tree at the top by the town hall, whose lit steps hold a table stacked with hundreds of wrapped calendars under a banner for the sea swimming club's calendar launch and new clubhouse fund before the whole town packed in coats, hats and scarves with steaming mulled wine, waiting, while you stand barefoot on the frosty stone steps in cherry red in the cold for December's live cover shot in front of them with the old swimmers behind you, the oldest in his orange cap in the frost, and the club's chair, a tall strong grey sixty-year-old in a woolly hat with a club towel round her neck like a stole, unwraps the first calendar from an open box and holds it up to the square showing on its cover you on the slipway at dawn in red in the mist, January, to a roar, as she looks from the calendar to you in the frost to the boxes to the old swimmers behind you to her hands.
+* Turn to the square and hold your arms out for the December shot. [arms_december] -> sell_end
+* Help Agatha hand out the first calendars down the steps. [helped_agatha] -> chair_end
+* Ask Agatha what the club needs most, after the clubhouse. [asked_needs] -> chair_end
