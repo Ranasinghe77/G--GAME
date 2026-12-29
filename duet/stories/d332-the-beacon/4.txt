@@ -1,0 +1,67 @@
+== 4 | The Chain | beacon-chain
+
+:: fire_end
+You light the great beacon on the summit, and as the whole village cheers round you the next hill answers with its fire, and then the next, all the way across the county.
+And you thrust it. The torch. Into the side. Of the basket. In ember red. Where the wind will take it. Into the tar. Into the wood.
+And it catches.
+A lick. Small. Blue. Then yellow. Then. Whoomph. The wind. Taking it. Through the basket. All at once. Roaring. Up. Out. Of the iron. Into the night. A fire. Huge. Twenty feet. Over your head. Orange. Gold. White. Sparks. Pouring. Up. Into the stars. And the heat. On your face. Your arms. On the red. And the light. Flooding. The whole summit. Every face. Below. Gold.
+And the village. Roaring.
+And you. Climbing. Down. Fast. Laughing. In ember red. Off the ladder. Into the ring. Into Nerys's arms. And the lanterns. Round you. Cheering. Singing. Stamping.
+And then. Silence. All of a sudden. Everyone. Turning. West. To the next hill. Dark. Far. Watching.
+And on it. A spark. Tiny. Then bigger. Then. A fire. Answering.
+And the summit. Erupting. Again.
+And beyond it, the next. And the next. And the next. One by one. Across the county. Hill after hill. A chain of fire. Lit. In the dark. Answering. All the way. To the edge of the sky.
+And Amos. In his buggy. In his blanket. Crying. Openly. Clapping. Slowly.
+And you stand on the summit of the highest hill in your ember red swimsuit beside the roaring beacon with the whole village round you, watching the chain of fires light hill by hill across the dark county, nineteen of them, all the way to the sea, and Amos counts every one out loud from the buggy, and when he gets to nineteen he says that's the first time in fifty years they've all been lit, and the first time in fifty years he's watched it start.
+!end the_first_fire
+
+:: keeper_end
+The old beacon keeper gives you his iron fire key at the summit and asks you to keep the beacon and light the first fire of the chain every midsummer from now on.
+{if amos_lights}
+You call Amos to the foot of the ladder, and the farmer helps him out of the buggy and across the grass, and he puts his old hand on the ladder below you, and holds it, and you thrust the torch into the side of the basket with his hand on the ladder, and it catches, and roars.
+{elif amos_word}
+You ask Amos to call the moment, and the summit goes silent, and he looks at the sky and the wind and the next hill for a long time, and then calls now, his old voice cracking, and you thrust the torch into the side of the basket, and it catches, and roars.
+{/if}
+And the beacon. Roaring. Over you. Gold. Huge. Sparks. Into the stars. And the next hill. Answering. And the next. And the village. Cheering.
+And you. Climbing. Down. Into the ring. In ember red. Gold. Lit. And going. To Amos. By the ladder. In his blanket. And he's holding something. Out. In his rough old hand. A key. Iron. Long. Old. Black. Worn. Smooth. On a loop. Of leather.
+amos: The beacon box, he says. Under the basket. Where the tar is. And the torches. Fifty years. In my pocket. Then Nerys. And she gave it back to me. Last week. Said she's moving. Away. In the autumn. And there's nobody. Nobody to light it after her. And he looks up. At the fire. Roaring. And at you. You walked it. You didn't run. They followed the fire. They followed you. Keep it, he says. Light it. Every midsummer. After us.
+And Nerys. Beside him. Nodding. Crying. And saying: I was going to ask. I was going to ask you tomorrow.
+And Winnie. With her brass lantern. Hearing. And holding it up. High. Over the ring. And calling. To the village. The beacon has a keeper.
+And the village. Roaring. Again.
+And the next midsummer you carry the torch up from the village green in your ember red swimsuit with the iron key round your neck on its leather loop and the whole village behind you, and Amos rides up in the farm buggy again with his blanket, and Nerys comes back for the night, all the way from the city, and at the summit you light the first fire of the chain, and nineteen hills answer.
+!end the_beacon_keeper
+
+:: ridge_end
+You hand the torch on at the earthworks and walk away alone along the dark ridge under the stars, watching the beacons light one by one across the county from the grass.
+{if planted_torch}
+You plant the torch upright in the bank of the inner ring, in ember red, burning, for Nerys to take, and slip away while the lanterns gather round it.
+{elif gave_bearer}
+You give the torch to the first lantern bearer behind you, an old man with a paper lantern who stares at it and at you, and then holds it up, proud, and you slip away while the ring cheers him.
+{else}
+You hand the torch to Nerys, in ember red, and she looks at you and grins and nods, and takes it on towards the top with the lanterns, and you turn away.
+{/if}
+And off. Over the outer bank. And the last ditch. And onto the ridge. In ember red. Barefoot. On the grass. Short. Cool. Wet. With dew. And the dark. Total. After the fire. And the stars. Coming. Out. More. And more. As your eyes open. Thousands. Then. More than you've ever seen.
+And the ridge. Long. Bare. Running. West. Under you. Like a spine. And the county. Both sides. Below. Dark. With villages. Tiny. Lit. And the wind. Cool. Clean. In your face.
+And behind you, the summit. The lanterns. Glowing. Round the top. And the singing. Faint. Fainter. And then. A roar. And the beacon. Lit. Behind you. Gold. Huge. On the top of the hill. Sparks. Into the stars.
+And ahead. West. The next hill. Answering. A spark. Then a fire. And the next. And the next. Across the county. One by one. A chain of fire. And you. On the dark ridge. Between them. Alone. Watching them light.
+And it's the freest you have ever felt.
+And you lie down in the cool wet grass on the dark ridge in your ember red swimsuit between the beacons, with the fire on your hill behind you and the fire on the next hill ahead, and count them as they light across the county, nineteen, all the way to the sea, with nobody beside you, and the whole chain burning on every hilltop under the stars, and none of them, not one, needing you.
+!end the_dark_ridge
+
+:: doused_end
+A midsummer squall puts out the torch in the old quarry, and the first fire is late, and you sit with the village in the dark as the next hill lights without you.
+{if let_go_out}
+You lift the torch up into the rain, in ember red, in the open, and let it go, and the flame spits and hisses and shrinks to a glow and goes out, and the smoke blows away sideways in the wind.
+{elif ran_summit}
+You wrap yourself round the torch and run for the summit with it, in ember red, through the rain, bent double, and halfway there it hisses and goes out against you, and you stop, and stand, with smoke coming off it in the wind.
+{else}
+You kneel in the middle of the huddle with the torch under everyone's coats, in ember red, in the dark, and they hold the coats over it like a tent, but the rain gets in anyway, and the flame hisses, and goes out.
+{/if}
+And the dark. Total. On the rim. In the rain. In the wind. Every lantern. Out. Every flame. Out. And the village. Round you. Wet. In the dark. Silent.
+And the squall. Passing. As fast as it came. Over the hill. East. And the rain. Stopping. And the stars. Coming back. In the gaps. And the wind. Dropping.
+And then. West. Far. On the next hill. A light. A fire. The next beacon. Lit. Without the first. Because they waited. And waited. And then. Didn't.
+And then the next. And the next. Across the county. The chain. Burning. Hill after hill. All of them. Except yours. Dark. On the highest hill. The first. Unlit.
+And it's sad. It is. Fifty years. The first fire. And it's the only one. Dark.
+And it's lovely. Because somebody. In the dark. Lights a match. Under their coat. And it catches. And they light their lantern. From it. And the person next to them lights theirs. From that. And the next. And the next. In the dark. On the rim. Lantern. After lantern. Until the whole village. Is lit again. A ring of lanterns. On the dark hill. And somebody. Holds a lantern. To your torch. And it catches. Again. Damp. Smoking. Small. But burning.
+And you walk up to the summit with the relit torch in your ember red swimsuit at the head of the village and the ring of lanterns, half an hour late, and light the great beacon anyway, last of all the chain instead of first, and on every hill across the county they see it and cheer, and the farmer in the buggy at the top says Amos watched the whole thing from the bench through his binoculars, and laughed until he cried.
+!end the_doused_flame
