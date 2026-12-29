@@ -1,0 +1,62 @@
+== 2 | Up | balloon-up
+
+:: the_basket
+{if last_second}
+You grab the edge of the basket as it lifts and Clem hauls you in over the wicker, in poppy red, legs kicking, and you land in a heap on the floor of it with the crew cheering and the slopes roaring.
+{else}
+You take Clem's hand and climb over the wicker into the basket, in poppy red, and the crew let go.
+{/if}
+And the basket. Lifting. Off the grass. Softly. No jolt. No sound. Just. The ground. Going. Away. Below you. The meadow. Dropping. The crew. Getting smaller. Waving. And the grass. Wet. Shining. And the other balloons. Below you. Still. Waiting.
+And the slopes. Seeing. The Old Sun. Rise. First. And the roar. Coming up. From thousands. All at once. Like a wave. Breaking. Under you.
+And Gillian. On the edge. Waving. The green flag. And below. All at once. A hundred balloons. Letting go. Rising. Behind you. After you. Following.
+And you. In the basket. Wicker. Creaking. At the edge. Holding. The rim. Padded. Leather. In poppy red. And the burner. Over your head. Roaring. Then silent. Then roaring. And in the silence. You hear them. The slopes. Shouting. Up. To you.
+And Clem. Beside you. Grinning. And saying: Low or high? I can take her low over the slopes. Right over their heads. Or straight up. Or down to the chase truck. If you've had enough already.
+? Whether you grabbed the basket's edge as it lifted for your friend to haul you in over the wicker with your legs kicking to land in a heap on its floor, or took her hand and climbed in for the crew to let go, the basket lifts softly off the grass with no jolt or sound as the meadow drops away below with the crew getting smaller and waving over the wet shining grass and the other balloons still waiting, until the slopes see the Old Sun rise first and a roar comes up from thousands at once like a wave breaking under you, the manager waves the green flag on the edge and a hundred balloons let go at once to rise after you, while you hold the creaking basket's padded leather rim in poppy red under the burner roaring and falling silent and roaring again over your head, hearing the slopes shout up to you in the silences, as your friend grins beside you to ask low or high, she can take her low right over the heads on the slopes, or straight up, or down to the chase truck if you've had enough already.
+* Ask Clem to take her low and climb. [low_climb] -> the_climb
+* Ask to be put down to the chase truck. [down_truck] -> the_chase_truck
+* Ask for straight up, and hold the rim tight. [straight_up] -> the_climb
+
+:: the_crew
+The chase truck. Old. Green. Rattling. Bouncing. Over the meadow. To the gate. And you. In the back. On the trailer. In poppy red. Holding. A rope. Standing. Up. And Alwyn. Driving. With his cap. And the window. Down. And his arm. Out. Waving.
+And above you. The Old Sun. Lifting. Off the meadow. First. Gold. Glowing. And the slopes. Roaring. And the green flag. Waving. And a hundred balloons. Lifting. After her. Rising. Round you. Over you. Filling the sky.
+And the crowd. On the slopes. Seeing. The chase truck. Going. Under the balloons. With a figure. Standing. On the trailer. In red. Waving. Up at them. And cheering. Her too.
+And you. Looking. Up. At the sky. Filling. Balloons. Fifty. Eighty. A hundred. All colours. All shapes. A pig. A house. A teapot. And the Old Sun. At the front. Climbing. Into the dawn. Gold. Pink. Light. Coming. Over the hills.
+And Alwyn. Shouting. Back. Through the window. We follow her. Wherever the wind goes. Hold on. And the truck. Turning. Out. Of the gate. Onto the lane.
+And Clem's voice. On the radio. Crackling. On the dashboard. She'll come down for you. If you want to go up. Or stay with Alwyn. He knows the best views. From the ground.
+? The old green chase truck rattles and bounces over the meadow to the gate with you standing up on the trailer in poppy red holding a rope while the old balloon maker drives with his cap on, his window down and his arm out waving, as above you the Old Sun lifts off first, gold and glowing, the slopes roar, the green flag waves and a hundred balloons lift after her to rise round and over you filling the sky, while the crowd on the slopes sees the chase truck going under the balloons with a figure in red standing on the trailer waving up at them and cheers her too, and you look up at the sky filling with fifty, eighty, a hundred balloons of every colour and shape, a pig, a house, a teapot, with the Old Sun at the front climbing into the gold and pink dawn coming over the hills, until he shouts back through the window that they follow her wherever the wind goes, hold on, and turns the truck out of the gate onto the lane, as your friend's voice crackles on the dashboard radio that she'll come down for you if you want to go up, or stay with him, he knows the best views from the ground.
+* Radio Clem to come down for you so you can go up. [called_down] -> the_climb
+* Stay on the trailer and follow the Old Sun with Alwyn. [stayed_truck] -> the_chase_truck
+* Stand on the trailer and wave to every balloon that passes over you. [waved_balloons] -> the_chase_truck
+
+:: the_climb
+{if called_down}
+Clem brings the Old Sun down on the lane in front of the truck, the basket bumping on the tarmac, and you climb in over the wicker from the trailer, in poppy red, and Alwyn waves you off, and you're up.
+{elif low_climb}
+Clem takes her low, in a long slow swoop over the slopes, the basket just above the heads, hands reaching up, and you lean over the rim in poppy red and touch them, dozens, as you pass, and the slopes scream, and then she climbs.
+{/if}
+Up. And up. The burner. Roaring. Long. And the basket. Climbing. Fast. Now. And the meadow. Shrinking. And the slopes. Becoming. Dots. And the river. A line. Silver. Winding. Away. And the town. Below. Roofs. Red. Grey. Tiny. And chimneys. And a church. And gardens. And people. In them. Looking up.
+And the lake. Beside the meadow. Below you. Round. Still. Silver. Like a mirror. And in it. Upside down. The balloons. A hundred. Reflected. And you. In it. Somewhere. In the gold one. At the front.
+And Clem. Looking. At the lake. And grinning. A splash and dash? she says. Down to the water. Touch the basket. On the surface. And up again. Everyone does it. Nobody does it in a swimsuit.
+And the wind. Here. Up high. Different. Stronger. Pushing. Them. All. Faster. Towards the hills.
+? Whether your friend brought the Old Sun down on the lane for you to climb in from the trailer and the old balloon maker waved you off, or took her in a long slow low swoop over the slopes so you leaned over the rim to touch dozens of reaching hands before she climbed, the burner roars long and the basket climbs fast as the meadow shrinks, the slopes become dots, the river winds away as a silver line and the town below becomes tiny red and grey roofs, chimneys, a church and gardens with people looking up, while beside the meadow the round still silver lake below reflects a hundred balloons upside down with you somewhere in the gold one at the front, until she looks at the lake and grins to suggest a splash and dash down to touch the basket on the water and up again, everyone does it, nobody does it in a swimsuit, as the stronger wind up high pushes them all faster towards the hills.
+* Say yes to the splash and dash. [splash]
+    You say yes. To the splash and dash. In poppy red. And Clem. Lets her fall. Down. Down. Fast. To the lake. And the basket. Skimming. The water. Silver. And you. Leaning. Over. Your hands. In it. Cold. Spray. Everywhere. And the slopes. On the shore. Screaming. And up. Again. Dripping.
+* Lean out and wave down to the people in the gardens of the town. [waved_town]
+    You lean out. And wave. Down. To the people. In the gardens. Of the town. In poppy red. And they wave. Back. From their lawns. Their balconies. Their roofs. In dressing gowns. With tea. And shout. Up. Good morning. And you. Shout back.
+* Ask Clem to take her higher than all the others. [higher]
+    You ask Clem. To take her higher. Than all the others. In poppy red. And she roars. The burner. Long. And the Old Sun. Climbing. Above them. All. A hundred balloons. Below you now. Like sweets. Scattered. On the sky.
+-> the_high_air
+
+:: the_chase_truck
+{if down_truck}
+Clem brings the Old Sun down onto the lane beside the chase truck, gently, and you climb out over the wicker onto the trailer, in poppy red, and Alwyn waves her off again.
+{/if}
+The lane. Narrow. Winding. Hedges. High. Green. Wet. And the truck. Rattling. Along it. And you. On the trailer. In poppy red. Standing. Holding. The rope. And the hedges. Brushing. Past. Wet. Spraying you. And above. Always. The Old Sun. Gold. Drifting. And the others. Behind her. Across the sky.
+And through villages. Tiny. Stone. And people. Coming out. Of their doors. To see the balloons. And seeing you. Too. On the trailer. In red. Waving. And waving back. And laughing. And one. Old woman. Running. Out. With a slice of toast. And handing it up. To you. As the truck passes.
+And Alwyn. In the cab. Laughing. Through the window.
+And then. The lane. Going. Down. To the river. And a gate. Open. And beyond it. A meadow. Long. Empty. Green. By the water. And the river. Wide. Slow. Clear. Cool. Brown. Gold. In the dawn. And nobody. Nobody at all.
+And Alwyn. Stopping. At the gate. To check. The map. And the radio. Crackling. Clem's voice. Wind's getting up. Gillian's calling them all down. Early. I'll be down in twenty minutes. Where are you?
+? Whether your friend brought the Old Sun gently down onto the lane beside the chase truck for you to climb out onto the trailer before the old balloon maker waved her off again, or you stayed with him, the truck rattles along the narrow winding lane between high wet green hedges that brush and spray you as you stand holding the rope on the trailer in poppy red with the gold Old Sun always drifting above and the others behind her across the sky, through tiny stone villages where people come out of their doors to see the balloons and see you too on the trailer in red waving and wave back laughing, one old woman running out to hand you up a slice of toast as the truck passes while he laughs in the cab, until the lane goes down to the river and an open gate onto a long empty green meadow by a wide slow clear cool brown and gold river at dawn with nobody at all, where he stops at the gate to check the map as your friend's voice crackles on the radio that the wind is getting up and the organiser is calling them all down early, she'll be down in twenty minutes, where are you.
+* Climb off the trailer and slip away down the river meadow to the water. [to_river] -> river_end
+* Stay on the trailer and tell Clem where you are. [told_clem] -> the_wind_rising
+* Help Alwyn read the map to find where she'll land. [read_map] -> the_wind_rising
