@@ -1,0 +1,40 @@
+== 3 | The Wall | wall-wall
+
+:: the_handlebars
+{if to_wheel}
+You come down off the big wheel, in fuchsia, still feeling the top, and walk back through the fair to the drum with half the big wheel's queue following you.
+{elif went_again}
+You climb the helter skelter again and spiral down again, in fuchsia, screaming, and roll off the mats and run, dizzy, back through the fair to the drum.
+{elif stars_stopped}
+You lie on the coconut mats until the stars stop spinning, in fuchsia, and then get up and walk back through the fair to the drum.
+{/if}
+The drum. Again. Packed. The rim. Rammed. Three deep. Leaning. Over. Every face. Looking down. Shouting. Banging. And the stairs. Outside. Full. Queuing. Up them. To get a place.
+And Rhiannon. On her bike. In the middle. Revving. And holding out a hand. To you.
+And you. On the bars. Again. In fuchsia. Facing out. Holding her wrists. And the engine. And the roar. And up. Onto the ramp. And up. Onto the wall. Faster. Than the practice. Much faster. Higher. To the white line. And round. And round. And round.
+And the rim. Inches. Above you. Faces. Hands. Reaching. Down. Over the cable. And the noise. Of them. Screaming. Into your ears. And the boards. Rushing. Under you. Black. Smooth. Roaring. And the speed. Holding you. Pressed. Like a hand. And you. Leaning in. Into the wall. In fuchsia. A pink streak. Round the drum.
+And Rhiannon. Behind you. Shouting. In your ear. Let go of one wrist. Wave. One hand.
+And you do. And the rim. Roars. So loud. The boards. Shake.
+And down. Onto the ramp. Onto the floor. Stopping. And the drum. Raining. Coins. Notes. From the rim. Falling. Round you. Onto the boards. Like confetti.
+And Hal. At his door. On his stool. Taking the peppermint. Out of his mouth. And looking at you. And saying: Midnight. The last show. Last ever, maybe. Gwyneth's deciding.
+? Whether you came down off the big wheel still feeling the top with half its queue behind you or spiralled down the helter skelter again or lay on the mats until the stars stopped spinning before coming back, the drum is packed with the rim rammed three deep leaning over with every face looking down, shouting and banging and the stairs outside full of people queuing for a place, and your friend revs in the middle holding out her hand, so you sit on the bars again in fuchsia facing out holding her wrists as the engine roars and she goes up the ramp onto the wall much faster and higher than the practice to the white line, round and round with the rim inches above you, faces and hands reaching down over the cable screaming into your ears and the black boards rushing roaring under you while the speed presses you like a hand and you lean in, a pink streak round the drum, until she shouts in your ear to let go of one wrist and wave one hand, and you do, and the rim roars so loud the boards shake, and she comes down onto the ramp and the floor and stops while the drum rains coins and notes from the rim like confetti onto the boards round you, and the old rider on his stool by his door takes the peppermint out of his mouth and says midnight is the last show, the last ever maybe, because the fair's owner is deciding.
+* Gather the coins off the floor and pour them into Hal's cap. [filled_cap]
+    You gather. The coins. Off the floor. In fuchsia. Kneeling. On the boards. Handful. After handful. And pour them. Into Hal's cap. On his knee. Until it's heavy. And spilling. And he looks at it. And at you. And says nothing. And puts it back on. Coins and all.
+* Climb the outside stairs to the rim and look down into the drum yourself. [looked_down]
+    You climb. The outside stairs. To the rim. In fuchsia. And the crowd. Parts. For you. And you lean over. And look down. Into the drum. Straight down. At the floor. At Rhiannon. Tiny. On her bike. And it's terrifying. From up here. And you laugh.
+* Ask Rhiannon if you can stand next time, not sit. [asked_stand]
+    You ask Rhiannon. If you can stand. Next time. Not sit. In fuchsia. On the floor. And she stares at you. And looks at Hal. And Hal. Grins. Round his peppermint. And says: I did. Fifty years ago. On that one. And points at the trailer.
+-> the_last_show
+
+:: the_last_show
+{if covered_boards}
+You run through the mist to the drum, in fuchsia, and grab one corner of a huge tarpaulin with the crew and Hal and Rhiannon, and drag it over the top of the drum, over the rim, in the wet, and tie it down, and the mist stays outside, and the boards stay dry, and the crowd under the tarpaulin cheers.
+{/if}
+Midnight. The last show. And the drum. Fuller. Than it's ever been. The rim. Five deep. People. On shoulders. On the stairs. On the trailer roof. On the generator. Everyone. The whole fair. Every ride. Stopped. Every rider. Every stallholder. Come to see.
+And a woman. On the rim. At the front. Sixty-four. Big. Round. Red-cheeked. In a fur coat. Fake. Leopard. And gold. Rings. On every finger. With a clipboard. Gwyneth. Who owns the fair. Watching. Deciding.
+And in the middle of the floor, two bikes. Rhiannon's. Red. Revving. And Hal's. The old one. Black. Gold lines. Wheeled. Out. Of the trailer. For the first time. In years. And Hal. Beside it. In his cracked jacket. With his hand. On its seat.
+hal: She's got one more in her, he says. One more run. And looks at you. In fuchsia. And at the seat. Brown. Leather. Shaped. To him. And at the footrests. And at Rhiannon. And says: Rhiannon rides. You stand. On my seat. On my bike. Round my wall. And then. He stops. And looks at Gwyneth. At the rim. And back at you.
+And the rim. Silent. Five deep. Waiting.
+? Whether you ran through the mist to drag a huge tarpaulin over the drum with the crew, the old rider and your friend so the boards stayed dry to cheers from under it, or came straight on, the last show at midnight packs the drum fuller than it has ever been with the rim five deep and people on shoulders, the stairs, the trailer roof and the generator, the whole fair with every ride stopped and every rider and stallholder come to see, including at the front of the rim a big round red-cheeked sixty-four-year-old in a fake leopard fur coat with gold rings on every finger and a clipboard, the fair's owner, watching and deciding, while two bikes stand on the floor, your friend's revving red one and the old rider's black and gold-lined one wheeled out of the trailer for the first time in years with his hand on its seat as he says she's got one more run in her, looking from you in fuchsia to its shaped brown leather seat and footrests to your friend, saying she rides and you stand on his seat on his bike round his wall, and then he stops to look at the owner on the rim and back at you, as the five-deep rim waits in silence.
+* Climb onto the old bike's seat and stand up as Rhiannon takes it up the wall. [stood_seat] -> standing_end
+* Ask Hal to ride it himself, one last time, with you on the bars. [hal_rides] -> bike_end
+* Ask Hal to teach you to ride the old bike yourself, there and then. [asked_ride] -> bike_end
