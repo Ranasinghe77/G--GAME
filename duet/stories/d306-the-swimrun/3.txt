@@ -1,0 +1,44 @@
+== 3 | The Skerries | swimrun-skerries
+
+:: the_outer_skerry
+The outer skerries. Bare. Grey. Small. Low. Like stones. Scattered. In the open water. Going out. To the edge. And nothing on them. No trees. No cottages. No jetties. No people. Just rock. And birds. Gulls. Terns. Eider ducks. Watching.
+And the swims. Long. Cold. Deep. Dark. Between them. And the swell. Bigger. From the open sea. And the wind. Coming off it. Clean. Salty. Cold.
+And you swim. In mustard. Out. Away from the islands. Away from the crowds. Into the wild. And Tove. Beside you. For the first time. On the outer. Five midsummers. Never dared. And now here. Gasping. Laughing. Frightened. Thrilled.
+And behind you, the red ferry. Gunvor. Following. Slowly. A hundred yards back. Watching.
+And you climb out. On the first skerry. Bare. Grey. Warm. From the sun. And stand. Dripping. In mustard. In the wind. And there's nobody. No crowd. No village. No flags. Just the sea. All round. And the islands. Far behind. And the birds. Rising. Screaming. Round you.
+And the ferry. Gunvor. On the bridge. Through the window. Raising one hand. And the horn. One short blast. For you.
+? The outer skerries are bare small low grey rocks scattered like stones in the open water going out to the edge with no trees, cottages, jetties or people, only gulls, terns and eider ducks watching, and the long cold deep dark swims between them carry a bigger swell from the open sea and a clean salty cold wind off it, as you swim out in mustard away from the islands and the crowds into the wild with your friend beside you on the outer for the first time in five midsummers, gasping, laughing, frightened and thrilled, and the red ferry following slowly a hundred yards behind, until you climb out on the first warm bare grey skerry and stand dripping in the wind with nobody, no crowd, village or flags, just the sea all round, the islands far behind and the birds rising and screaming round you, and the skipper on the ferry's bridge raises one hand through the window and sounds one short blast of the horn for you.
+* Stand on the top of the skerry with your arms out in the wind. [arms_wind] -> the_last_skerry
+* Wave both arms to Gunvor on the ferry. [waved_ferry] -> the_last_skerry
+* Turn back towards the islands and swim the middle way in. [turned_back] -> the_last_island
+
+:: the_last_skerry
+And on. Out. Skerry by skerry. Swim. Climb. Run. Swim. In mustard. Through the wild. With the birds. And the swell. And the wind. And Tove. And Gunvor. Behind.
+And then the last one.
+Before the open sea. A skerry. Bigger than the others. Flat. Smooth. Gold. In the sun. Warm. Like a table. With a pool on top. Rainwater. Still. Clear. Warm. And beyond it, nothing. The open sea. Blue. Endless. To the horizon. Glittering.
+And the race. Turns here. Back. To the last island. To the finish. To the bell. A long swim. Across the widest water. The last.
+And you climb out. On the last skerry. In mustard. Dripping. And stand. On the warm gold rock. In the sun. At the very edge of everything. Islands behind you. Open sea in front. And nobody. Nobody at all. Except the birds. And the ferry. Far back now. And Tove. Behind you. Climbing out. Gasping.
+And the warm rock. Under your feet. And the warm pool. On top. And the sun. On you.
+And the last island. Far. Back. With its jetty. And its bell. And its crowd. Tiny. Waiting.
+? On you go skerry by skerry, swim, climb, run, swim in mustard through the wild with the birds, the swell, the wind, your friend and the ferry behind, until the last skerry before the open sea, bigger than the others, flat, smooth and gold in the sun, warm like a table with a still clear warm rainwater pool on top, beyond which there's nothing but the endless blue glittering open sea to the horizon, and the race turns here back across the widest water to the last island, the finish and the bell, as you climb out in mustard dripping to stand on the warm gold rock in the sun at the very edge of everything with the islands behind and the open sea in front and nobody but the birds, the ferry far back now and your friend climbing out gasping behind you, the warm rock under your feet, the warm pool on top and the sun on you, while far back the last island waits with its jetty, its bell and its tiny crowd.
+* Lie down in the warm rock pool on top of the skerry and stay. [lay_pool] -> skerry_end
+* Swim back across the widest water to the last island and the bell. [swam_back] -> the_last_island
+* Sit on the edge of the skerry with Tove and let the race go on without you. [sat_tove] -> skerry_end
+
+:: the_last_island
+{if turned_back}
+You turn back from the outer skerries, in mustard, and swim the long way in, past the lighthouse, into the middle channel, and across, and the islanders who'd given you up on the outer cheer you back in.
+{elif swam_back}
+You swim back from the last skerry, in mustard, across the widest water, the longest swim of the race, alone almost, with the ferry beside you now and Tove a stroke behind, towards the last island.
+{/if}
+The last island. Big. Pink. Granite. With a jetty. Long. Wooden. And at the end of it, on a post, a bell. Brass. Old. Green. Ship's bell. With a rope. And round it. On the jetty. On the rocks. On the boats. Tied up. Everywhere. The crowd. Hundreds. The whole archipelago. Come by boat. To see the finish.
+And you swim. The last stretch. In mustard. Towards the jetty. And the crowd. Seeing you. Coming. And roaring.
+And at the end of the jetty, beside the bell, Arvid. Huge. White-bearded. In his jumper. Holding the flag. Blue. Yellow. Furled again. And the old woman. With the bun. Wrapped. In her scarf. Waving it.
+And then the fog.
+From the sea. Behind you. Low. White. Grey. Rolling. Fast. Over the water. Over the skerries. Over the channel. Swallowing the lighthouse. Coming. Towards the last island.
+And Gunvor. On the ferry. Sounding the horn. Long. Three times. And the crowd. Turning. To look. At the fog.
+And the jetty. Fifty yards. Ahead. And the bell.
+? Whether you turned back from the skerries into the middle channel, swam back alone across the widest water or came on from the meeting island, the last island is a big pink granite one with a long wooden jetty and at its end on a post an old green brass ship's bell with a rope, surrounded on the jetty, the rocks and the boats tied up everywhere by hundreds, the whole archipelago come by boat to see the finish, who see you swimming the last stretch in mustard towards the jetty and roar, while at the jetty's end beside the bell the old islander holds his furled blue and yellow flag and the old woman waves the bun wrapped in her scarf, until a low white-grey fog rolls fast from the sea behind you over the water, the skerries and the channel, swallowing the lighthouse and coming towards the last island, as the skipper sounds the ferry horn three long times and the crowd turns to look at the fog, with the jetty and the bell fifty yards ahead.
+* Swim flat out for the bell before the fog arrives. [sprinted_bell] -> bell_end
+* Stop, tread water and let the fog come, waving to the crowd. [let_fog] -> fog_end
+* Swim to the jetty steps where Arvid is holding the flag. [to_arvid] -> flag_end
