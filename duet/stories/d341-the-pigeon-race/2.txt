@@ -1,0 +1,52 @@
+== 2 | The Town | pigeon-town
+
+:: the_crowded_streets
+{if ran_canal}
+You jump off the cart and run with Wynne for the canal, in slate blue, but the crowd swallows you both at the edge of the square and you lose her, and keep running.
+{else}
+You jump off the cart and run, in slate blue, straight into the crowd.
+{/if}
+The crowd. Parting. For you. Thousands. Laughing. Cheering. Clapping. Run. Run. And you. Running. Through them. Barefoot. On the cobbles. In slate blue. Feathers. Still. On you. Falling. Off. As you go.
+And out. Of the square. Into the streets. Narrow. Old. Cobbled. Winding. And the crowd. Following. Behind you. Running too. Dozens. Then hundreds. Laughing. Shouting. Go on. Go on.
+And the streets. Lined. People. In doorways. In windows. Shopkeepers. Out. On the step. Waving. Cheering. A butcher. In his apron. Holding up. A sausage. A florist. Throwing. Petals. Over you. As you pass.
+And above. Over the rooftops. The pigeons. Still. Passing. High. Grey. Flickering. In twos. In tens. Going east. Home. Faster than you.
+And then. A fork. In the street. Left. Uphill. To the church. Its tower. Close. Above. And a door. Open. At its foot. To the bell stairs. And a sign. Tower open today. Best view in town.
+And right. Downhill. Steps. Steep. To the canal. Green. Glinting. Below. And the towpath. Running. East.
+? The crowd parts for you, thousands laughing, cheering and clapping run, run, as you run through them barefoot on the cobbles in slate blue with feathers still falling off you, out of the square into narrow old winding cobbled streets with the crowd following behind by dozens and then hundreds shouting go on, past people in doorways and windows and shopkeepers out on their steps waving and cheering, a butcher in his apron holding up a sausage, a florist throwing petals over you as you pass, while above the rooftops the pigeons still pass high and grey in flickering twos and tens going east home faster than you, until the street forks, left uphill to the church whose tower is close above with an open door at its foot to the bell stairs and a sign saying tower open today, best view in town, and right downhill by steep steps to the green glinting canal and its towpath running east.
+* Run uphill and into the church tower to see where Duchess is. [to_tower] -> the_tower_climb
+* Run down the steps to the canal towpath. [to_towpath] -> the_towpath
+* Ask the crowd behind you which way is quickest, and go with the cheer. [asked_crowd] -> the_towpath
+
+:: the_rooftops
+The bakery. Its fire escape. Iron. Black. Hot. Up. The back. And you. Climbing. In slate blue. Barefoot. And out. Onto the roof. Flat. Lead. Warm. Smelling. Of bread. From the vents. And beyond it. More roofs. Flat. Sloping. Red. Tiled. Joined. By ladders. Planks. Walkways. Old. A whole road. Across the town. Up in the sky. Where nobody goes.
+And you. Running. Along it. In slate blue. Over the town. Roof. To roof. Plank. To roof. And below you. The streets. Packed. And the crowd. Seeing you. Up there. Running. Along the rooftops. In blue. And screaming. And pointing. And running. Along the streets. Below. Following.
+And the pigeons. Passing. Close. Now. Level. With you. Grey. Fast. Over your head. Beside you. Wings. Whirring. And one. Landing. On a chimney. Beside you. Resting. And looking. At you. Running.
+And then. The roofs. Ending. At the church. Its tower. Huge. Close. Beside the last roof. And a window. In it. Open. Low. Level. With the roof. Into the bell stairs. And below. On the other side. A drop. Steps. To the canal. Green.
+? The bakery's hot black iron fire escape takes you up the back barefoot in slate blue and out onto its warm flat lead roof smelling of bread from the vents, beyond which more flat, sloping and red-tiled roofs join by ladders, planks and old walkways into a whole road across the town in the sky where nobody goes, so you run along it in slate blue over the town from roof to roof and plank to roof while the packed streets below see you running along the rooftops in blue and scream, point and run along the streets following, as the pigeons pass close now level with you, grey and fast over your head and beside you with whirring wings, one landing on a chimney beside you to rest and look at you running, until the roofs end at the church with its huge tower close beside the last roof and a low open window in it level with the roof into the bell stairs, and on the other side a drop of steps down to the green canal.
+* Climb in through the tower window to the bell stairs. [tower_window] -> the_tower_climb
+* Climb down the steps on the far side to the canal. [down_canal] -> the_towpath
+* Wave to the crowd in the street below, then climb into the tower. [waved_street] -> the_tower_climb
+
+:: the_tower_climb
+The stairs. Stone. Spiral. Narrow. Cold. Worn. In the middle. By feet. Centuries. And you. Climbing. In slate blue. Round. And round. Up. Past. The bells. Huge. Bronze. Hanging. Still. In their frames. And up. A ladder. Wooden. To a hatch. And out.
+The top. The tower roof. Lead. Flat. With a wall. Low. Battlements. And the weathercock. Above. Gold. Creaking. And the whole town. Below. Red roofs. The square. The crowd. Tiny. The canal. A green line. And east. The allotments. Green. Squares. Sheds. And one. Tall. White. A loft.
+And the pigeons. All round. Passing. Over. Below. Going east. A river. Of them.
+And on the battlement. Right beside you. A bird. White. With grey. On her wings. Small. Sleek. Old. Sitting. Calm. Looking. Out. Over the town. Duchess.
+And she looks. At you. And blinks. And doesn't move.
+And below. On the square. Far down. Cedric. In his wheelchair. Tiny. Looking. Up. At the tower. Through binoculars. And seeing. And waving. His cap.
+? The narrow cold stone spiral stairs are worn in the middle by centuries of feet as you climb in slate blue round and round past the huge still bronze bells hanging in their frames and up a wooden ladder through a hatch onto the flat lead tower roof with low battlements and the creaking gold weathercock above, the whole town below with its red roofs, the square and the tiny crowd, the canal a green line and to the east the allotments' green squares and sheds with one tall white loft, while the pigeons pass all round over and below going east in a river of birds, and on the battlement right beside you sits a small sleek old bird, white with grey on her wings, calm and looking out over the town, Duchess, who looks at you, blinks and doesn't move, as far below on the square the old fancier in his wheelchair looks up at the tower through binoculars, sees and waves his cap.
+* Leave Duchess resting and run back down and on to the loft. [left_duchess] -> the_allotment_gate
+* Sit down on the tower roof beside Duchess and keep her company. [sat_duchess] -> tower_end
+* Wave your arms at Duchess to send her on home, then run. [shooed_on] -> the_allotment_gate
+
+:: the_towpath
+The towpath. Along the canal. Narrow. Grass. Soft. Under your bare feet. And the canal. Green. Still. Deep. Beside you. And narrowboats. Moored. Painted. Red. Green. Roses. Castles. And people. On their roofs. With tea. Seeing you. Run. Past. In slate blue. And cheering. And one. Ringing. A bell.
+And the crowd. Behind you. On the towpath. Following. Running. In a line. Dozens. Laughing.
+And above. The pigeons. Passing. Over the canal. Going east. Following it. Like a road. In the sky.
+And then. The willows. Huge. Old. Leaning. Over the water. Their branches. Hanging. Down. Into it. Green. Gold. A curtain. And under them. The canal. Shaded. Dark. Cool. Still. And a gap. In the bank. Grassy. Sloping. Into the water. Hidden. By the branches. Nobody. There.
+And ahead. Past the willows. A bridge. Stone. Humped. And a gate. And beyond. The allotments. And the white loft. Close now.
+And behind you. The crowd. Getting closer. And ahead. In the sky. A white bird. With grey wings. Passing. Fast. Over you. East.
+? The towpath runs narrow and soft with grass under your bare feet beside the deep still green canal where painted red and green narrowboats with roses and castles are moored and people on their roofs with tea see you run past in slate blue and cheer, one ringing a bell, while the crowd follows behind on the towpath running in a laughing line of dozens and the pigeons pass east over the canal following it like a road in the sky, until huge old willows lean over the water hanging their green and gold branches down into it like a curtain over a shaded dark cool still stretch with a hidden grassy gap in the bank sloping into the water where nobody is, and ahead past the willows a humped stone bridge and a gate lead to the allotments and the white loft, close now, while behind you the crowd gets closer and ahead in the sky a white bird with grey wings passes fast over you going east.
+* Sprint past the willows and over the bridge after Duchess. [sprinted] -> the_allotment_gate
+* Slip through the willow curtain into the hidden canal. [to_willows] -> canal_end
+* Shout to the narrowboats to ring their bells for Duchess, and run on. [rang_bells] -> the_allotment_gate
