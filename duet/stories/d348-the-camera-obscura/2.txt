@@ -1,0 +1,58 @@
+== 2 | The Picture | obscura-picture
+
+:: the_dark_room
+{if raced_queue}
+You race the queue up the zigzag steps, in peach, and they race you back, laughing, and you win, just, and they let you in first.
+{/if}
+The dark room. Round. Black. Warm. Curtained. And in the middle. The table. White. Round. Huge. Like a dish. Hollow. And on it. Moving. Alive. The town. In colour. Soft. Glowing. The promenade. The people. Walking. Tiny. The boats. Bobbing. The sea. Glittering. The gulls. Flying. Across the white. All of it. Silent.
+And round the table. In the dark. Visitors. Twenty. Leaning. Over. Faces. Lit. From below. By the town. Gasping. Pointing. And seeing you. Come in. Through the curtain. In peach. And going. Oh. It's her. It's her. She was on the table.
+And Ambrosine. At the side. Her hand. On a handle. Wooden. Going. Up. Into the ceiling. Turning it. Slowly. And the picture. Turning. Across the table. The town. Swinging. Round.
+And above. In the ceiling. A hole. Small. Round. And light. Coming. Down. Through it. From the lens. And the mirror. Above.
+And a ladder. Iron. Narrow. Going. Up. Beside it. To a hatch. And the lens room.
+And Ambrosine. Saying. To the visitors: Now. Watch. She'll go back out. And you'll see her again. Won't you. And grinning. At you.
+? The round black warm curtained dark room has the huge white hollow dish-like table in the middle with the whole town alive and moving on it in soft glowing colour, the promenade with tiny people walking, bobbing boats, the glittering sea and gulls flying across the white, all silent, while twenty visitors round the table in the dark lean over it with faces lit from below by the town, gasping and pointing, and see you come in through the curtain in peach, going oh, it's her, she was on the table, as your friend at the side turns a wooden handle going up into the ceiling so the picture swings slowly round across the table, light coming down from the lens and mirror above through a small round hole in the ceiling with a narrow iron ladder beside it up to a hatch and the lens room, while she tells the visitors to watch, you'll go back out and they'll see you again, won't you, grinning at you.
+* Climb the iron ladder up to the lens room above. [to_lens_room] -> the_lens_room
+* Go back out and down to the harbour wall for them to watch. [to_harbour] -> the_harbour_wall
+* Lean over the table and look at the town in it with the visitors first. [leaned_table] -> the_lens_room
+
+:: the_sands
+The beach. Sand. Hot. Gold. Under your bare feet. And deckchairs. Striped. In rows. And windbreaks. And people. On towels. Sitting up. As you pass. In peach. Along the sand. Towards the harbour. And looking. Up. At the tower. Because. Word. Has gone. Down the beach. She's on the table.
+And the sand. Wet. Near the sea. Firm. Shining. Reflecting. You. And the sky. And the tower. On the cliff. Its lens. Glinting. Turning. Following.
+And the harbour. Ahead. Its wall. Stone. Long. Grey. Out. Into the sea. And the steps. Up. Onto it. From the sand.
+And to the right. The headland. Rocks. Black. Wet. With pools. And a way. Round. At low tide. Just. Over the rocks. To the cove. White. Empty. Out of sight. Of everything.
+And the tide. Out. Now. The rocks. Dry. Enough.
+? The beach's hot gold sand runs under your bare feet past rows of striped deckchairs, windbreaks and people on towels sitting up as you pass in peach along the sand towards the harbour and looking up at the tower because word has gone down the beach that you're on the table, until near the sea the sand turns wet, firm and shining, reflecting you, the sky and the tower on the cliff with its lens glinting and turning to follow, while ahead the long grey stone harbour wall runs out into the sea with steps up onto it from the sand, and to the right the headland's wet black rocks and pools offer a way round at low tide, just, over the rocks to the white empty cove out of sight of everything, with the tide out now and the rocks dry enough.
+* Climb the steps up onto the harbour wall. [up_wall] -> the_harbour_wall
+* Climb round the headland rocks to the hidden cove. [to_cove] -> cove_end
+* Write a message in the wet sand for the table to read, then go up onto the harbour wall. [sand_message] -> the_harbour_wall
+
+:: the_lens_room
+The lens room. Small. Round. Bright. After the dark. And in the middle. The lens. Huge. Glass. In brass. On a column. And above it. The mirror. Tilted. Angled. In a frame. Brass. Turning. On gears. And through the windows. All round. The whole town. And the sea. Real. Bright. Blue.
+And an old man. On a stool. By the lens. Eighty-seven. Thin. Pale. Neat. In a cardigan. With a cloth. Soft. Yellow. Polishing. The lens. Slowly. In circles. Septimus.
+And he looks. Up. At you. In peach. Coming. Through the hatch. And smiles.
+septimus: Sixty years, he says. I turned her. From up here. Every day. And nobody. Ever came up. Only down. To the table. And he holds up. The cloth. I ground this glass. Again. Forty years ago. By hand. After a storm. It took a year. And he puts the cloth down. And looks at the mirror. And at you. Would you like to see. What it's like. From the roof. Above the lens. Where the light comes in.
+And a door. Small. In the wall. Up. A few steps. To the roof.
+? After the dark the small round bright lens room holds the huge brass-bound glass lens on a column with the tilted brass-framed mirror above it turning on gears, and the whole real town and bright blue sea through the windows all round, while a thin pale neat eighty-seven-year-old in a cardigan on a stool by the lens slowly polishes it in circles with a soft yellow cloth and looks up at you coming through the hatch in peach, smiling to say he turned her from up here every day for sixty years and nobody ever came up, only down to the table, holding up the cloth to say he ground this glass again by hand forty years ago after a storm and it took a year, then putting it down to look at the mirror and at you to ask whether you'd like to see what it's like from the roof above the lens where the light comes in, beside a small door in the wall up a few steps to the roof.
+* Ask Septimus to show you how he ground the lens. [asked_lens]
+    You ask Septimus. To show you. How he ground. The lens. And he does. With his hands. In the air. Round. And round. A year. Of it. And shows you. A ring. Faint. On the edge. Of the glass. Where he started. And you touch it. And he says: Gently.
+* Look down through the lens at the table far below. [looked_down]
+    You look. Down. Through the lens. At the table. Far below. In peach. And see. The visitors. Tiny. Round it. In the dark. Looking. Down. At the town. And one. Looking. Up. At the hole. At you. And waving.
+* Help him polish the lens with the yellow cloth. [polished_lens]
+    You help him. Polish. The lens. With the yellow cloth. In peach. In circles. Slow. Soft. And the light. Through it. Brightening. And below. On the table. The visitors. Gasping. At the town. Suddenly. Sharper.
+-> the_roof
+
+:: the_harbour_wall
+{if sand_message}
+You write in the wet sand with your toe, in peach, huge letters, hello table, and climb the steps up onto the harbour wall, and far up on the cliff you swear you hear the dark room scream.
+{elif to_harbour}
+You go back out through the curtain and down the zigzag steps and along the sand to the harbour, in peach, while the table watches you all the way, and climb up onto the wall.
+{/if}
+The wall. Stone. Wide. Long. Warm. Out. Into the sea. And the sea. On both sides. Green. Clear. Deep. Lapping. And the fishermen. On it. With rods. Turning. To look. And the divers. At the end. By the red light. Men. Thirty. Forty. Fifty. Laughing. Diving. In. Climbing. Out. On the steps. Seeing you. Coming. In peach. Along the wall.
+And the tower. Behind. On the cliff. Its lens. Following. You. Out. Along the wall. Out. To sea.
+And at the end. The red light. On its post. And the divers. Standing. Back. And one. Saying: Go on. Off the end. Everyone does. The table. Will love it.
+And then. Out at sea. On the horizon. White. A line. Soft. Low. Coming. Slowly. Towards the town. A mist. Sea mist. And the fishermen. Seeing it. And starting. To pack up.
+And beside you. On the end of the wall. Somehow. An old man. In a cardigan. On a folding stool. Breathing hard. Septimus. Come down. At last. From his tower. And looking. At the mist.
+? Whether you wrote hello table in huge letters in the wet sand with your toe and swore you heard the dark room scream from the cliff, came down from the dark room with the table watching all the way, or came along the sand, the wide long warm stone wall runs out into the sea with clear deep green water lapping on both sides, fishermen with rods turning to look and men of thirty, forty and fifty laughing, diving in and climbing out on the steps by the red light at the end seeing you come in peach along the wall while the tower's lens follows you out to sea, until at the end by the red light on its post the divers stand back and one says go on, off the end, everyone does, the table will love it, as out at sea on the horizon a soft low white line of sea mist comes slowly towards the town and the fishermen see it and start to pack up, while beside you at the end of the wall an old man in a cardigan sits somehow on a folding stool breathing hard, the old keeper come down at last from his tower, looking at the mist.
+* Dive off the end of the wall for the table before the mist comes, then run back up to the tower. [dived_wall] -> the_roof
+* Sit down on the end of the wall beside Septimus and watch the mist come. [watched_mist] -> mist_end
+* Take Septimus's arm and walk him back to the tower before the mist. [walked_back] -> the_roof
