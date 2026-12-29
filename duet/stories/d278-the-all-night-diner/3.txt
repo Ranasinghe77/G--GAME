@@ -1,0 +1,80 @@
+== 3 | Dawn | diner-dawn
+
+:: the_four_am
+{if slow_alone}
+You pick the slowest song in the jukebox, and dance it alone, in mint green, on skates, in the corner, slowly, round and round, in the coloured light, and the whole diner goes quiet and watches, and nobody gets up, because it's yours.
+{elif danced_ramona}
+You pull Ramona off her stool, and she says she hasn't danced since nineteen eighty-six, and then dances, in her pink uniform, with you, by the jukebox, and the whole diner stands up.
+{elif rang_hatch}
+You ring the hatch bell yourself, in mint green, as loud as Cyrus, ORDER UP, and the whole diner jumps, and then cheers, and Cyrus says that's the loudest anyone's ever rung it.
+{elif through_hatch}
+You climb through the hatch, in mint green, with a plate in each hand, out of the kitchen and onto the counter, and slide down off it, and deliver them, and the counter loses its mind.
+{elif cooked_alone}
+You make Cyrus sit down on an upturned crate, and you cook the next six orders alone, in mint green, at the grill, and get every one out, and Cyrus watches you with his mouth open.
+{/if}
+Four in the morning. And the heat hasn't broken. And the diner has emptied. A little. The late crowd gone. The early crowd not here yet. The booths half full. The counter quiet. A few stools. The taxi driver. The old woman with the cat. Asleep. With the cat. Asleep.
+And the neon buzzing. And the fans turning. And the jukebox quiet. And outside, the boulevard. Empty. Grey. Waiting for the dawn.
+And Ramona. On her end stool. Looking at you. In mint green. Tired. Sweating. Glowing.
+And Fenella. Behind the counter. With her skates off. Her feet in a bucket of ice. Laughing.
+And Ramona taps the counter. With one finger. And says: Come here.
+? Four in the morning and the heat hasn't broken, though the diner has emptied a little with the late crowd gone and the early one not yet here, the booths half full and the counter quiet but for the taxi driver and the old woman asleep with her sleeping cat, the neon buzzing, the fans turning, the jukebox quiet and the empty grey boulevard outside waiting for dawn, while the owner on her end stool looks at you in mint green tired, sweating and glowing, your friend behind the counter has her skates off and her feet laughing in a bucket of ice, and the owner taps the counter with one finger and says come here.
+* Go to Ramona at her end stool. [to_ramona] -> end_stool_end
+* Pour the last coffees and wait for the morning shift. [last_coffees] -> morning_end
+* Wake the old woman and her cat with a fresh milkshake. [woke_woman] -> morning_end
+
+:: full_counter_end
+The diner has the busiest night in its history, and the whole counter stands on its stools at dawn to cheer you round one last lap.
+{if conga}
+You pick the fastest song in the jukebox, and lead a conga line round the booths, in mint green, on skates, with the whole diner holding on behind you, out of the door, round the car park, and back in again.
+{/if}
+And the night goes on. And on. And never stops. The counter. The booths. The car park. The jukebox. The hatch. And you on skates. In mint green. Everywhere. All of it. All night.
+And at five, the dawn rush. The early shift from the hospital. The market porters. The bus drivers. Pouring in. Hungry. And the diner is full again. Fuller than midnight. Fuller than ever. People eating standing up. Eating on the pavement outside. Eating in their cars.
+And at six, Ramona looks at the till. And at the receipts. And says, out loud, to the whole diner: Forty years. And that's the most we've ever done. In one night. Ever.
+And the diner roars.
+And the band, who never went home, start drumming on the counter. And everyone on the stools stands up. On their stools. All fourteen. And the booths stand up. On their seats.
+And you skate one last lap. In mint green. Round the diner. Slowly. Past every booth. Every stool. And they cheer you round. All of them. Standing. Reaching down to touch your hand as you pass.
+And when you get back to the counter, Cyrus is in the hatch ringing the bell without stopping, and Fenella is crying, and the band has written a second verse, and Ramona, on her end stool, takes off her glasses, and wipes them, and puts them back on, and says to nobody in particular that she might close for a day, just one, and the whole diner says no.
+!end the_full_counter
+
+:: boulevard_end
+You skate out of the diner's door at four in the morning and away down the empty boulevard, alone, under the streetlights.
+{if headlight_lap}
+You skate one lap of the car park, in mint green, with every car's headlights turning on as you pass, following you round, until the whole car park is lit up, and then you skate straight through the gap in the wall.
+{elif back_tips}
+You skate back in with the empty tray and an armful of tips, and put them in the jar on the jukebox, and then, without stopping, skate straight out again through the side door, and through the car park, and keep going.
+{/if}
+And you're out. On the boulevard. In mint green. On skates. With your apron. And the road. Wide. Empty. Smooth. Grey. Going away. Straight. Under the streetlights. Orange. One after another. To the edge of the city.
+And you skate. Down the middle of it. Fast. Then faster. With the hot air going past you. Like wind. For the first time all night. Cool. On your arms. Your face.
+And the diner behind you. Small. Pink. Blue. Neon. Getting smaller. And the noise. Gone.
+And the city. All round you. Asleep. Dark windows. Closed shops. Parked cars. And you. In the middle of the boulevard. Alone. On wheels. In mint green. Under the streetlights.
+And a night bus comes the other way. Empty. Lit up. And the driver sees you. And sounds his horn. Twice. And waves. And you wave back.
+And a fox crosses the road. In front of you. And stops. And looks at you. And goes.
+And it's the freest you have ever felt.
+And you skate until the streetlights go out, all at once, at dawn, and the sky over the end of the boulevard goes pink, and you stop, in the middle of the road, and turn round, and look back, and very far away, at the other end of the boulevard, the diner's neon is still on, pink and blue, the only light in the city.
+!end the_empty_boulevard
+
+:: end_stool_end
+The owner gives you her end stool at the counter at dawn, and asks you to run the night shift on the hottest night every summer from now on.
+You skate to Ramona. At the end of the counter. In mint green. And stop. In front of her stool.
+And she gets off it. Slowly. Sixty-six. Stiff. After sitting all night. And stands. Beside it. And puts her hand on it. The red seat. Worn. Cracked. Taped. Forty years of her.
+ramona: Forty years, she says. I've sat here. Every night. Never closed. Never had a night off. Except the once. And I'm tired, love. And she pats the stool. And I've been waiting for somebody to give this to. And it was never going to be someone who stood still.
+And she steps back. From the stool. And looks at you. And at it.
+ramona: Sit down, she says.
+And you sit. On her stool. In mint green. On skates. At the end of the counter. And the whole diner, what's left of it, at four in the morning, goes quiet. And watches.
+ramona: The night shift, she says. The hottest night. Every summer. It's yours. You run it. You pick who skates. You pick the songs. And I'll come in. And sit in a booth. And have a milkshake. And somebody else can worry for once.
+And Cyrus, in the hatch, rings the bell. Once. Softly. And Fenella, with her feet in the ice, claps.
+And the next summer, on the hottest night, the air conditioning is broken again, on purpose, and at midnight a woman in a mint green swimsuit and roller skates sits on the end stool of the counter with her glasses on a chain, watching the new night shift lace up, while an old woman in a pink uniform sits in the corner booth with a milkshake, and says nothing at all.
+!end the_end_stool
+
+:: morning_end
+The sun comes up, the morning shift comes in, and you sit at the counter with your skates off and the hottest night over.
+{if woke_woman}
+You make a fresh milkshake, in mint green, and slide it in front of the old woman asleep with her cat, and she wakes up, and looks at it, and at you, and says she still didn't order it, and drinks it, and the cat has the cherry.
+{/if}
+And you pour the last coffees. In mint green. Slowly. Down the counter. To the few left. The taxi driver. The old woman. The band, asleep in a booth. And the sky outside the windows. Going grey. Then pink.
+And at six, the morning shift comes in. Through the back door. In their uniforms. Proper ones. Fresh. Cool. Yawning. With coffee. And they look at you. In mint green. On skates. Covered in milkshake. And ketchup. And sweat. And they stare. And laugh.
+And it's a little sad. The night over. The neon switched off. The jukebox unplugged. The car park empty. The heat going, at last, in the first cool air of the morning, coming in through the open doors.
+And it's lovely. The quiet. The pink light. The smell of the first fresh coffee of the day. Your feet, aching.
+And you take your skates off. And sit down. At the counter. On a stool. Barefoot. In mint green. With your apron. And the morning shift pours you a coffee. And slides it across. To you. For the first time all night.
+And Fenella sits on the stool beside you with her feet still in the bucket, and Cyrus comes out of the kitchen in a clean vest with three plates of pancakes, and sits on your other side, and Ramona, on her end stool, raises her cup to the three of you, and the sun comes up over the boulevard, and the diner, for the first time in a week, is cool.
+!end the_morning_shift
