@@ -1,0 +1,81 @@
+== 3 | The Second Round | auction-round
+
+:: the_second_round
+{if pick_fountain}
+You come back into the corn exchange dripping from the fountain, in aquamarine, leaving wet footprints up the aisle to the stage, and the hall pours back in behind you, soaked in the front rows.
+{elif pick_bus}
+You come back into the corn exchange from the bus roof, windblown, in aquamarine, with a biscuit in your hand from somebody's window, and the hall pours back in behind you, out of breath from running.
+{elif pick_tower}
+You come back down the hill from the clock tower and into the corn exchange, in aquamarine, with your hands still humming from the bell rope, and the hall pours back in behind you, puffing.
+{/if}
+And the board. Behind Prudence. Fifteen hundred. And the target. Above it. Five thousand. Painted. In red.
+And Juno. On the stage. With the gavel. And a second card. Reading. Round two. Two dares. Bigger. Bid.
+juno: The bridge. Over the river. She walks the parapet. The whole length. Stone. A foot wide. With the river underneath. And then the weir. Bid.
+And the paddles. Up. Fast. Three hundred. Five hundred. Eight hundred.
+juno: The bus again. The night run. Over the river. To the far village. And back. On the roof. Sitting on the very front. With her legs over. Bid.
+And the paddles. Up. Six hundred. Nine hundred.
+And Juno. Banging the gavel. Two thousand. Between them. And looking at you. Pick.
+And Prudence. Writing. Three thousand five hundred. On the board. And looking. At the target. And at you.
+And beside the stage, the side door. Small. Open. Onto the lane. Dark. Quiet. Leading. Down. Between the houses. To the river. You can hear it. The weir. Through the door. Rushing. In the dark. And nobody. In the lane.
+? Whether you came back dripping from the fountain leaving wet footprints up the aisle with the front rows soaked, windblown from the bus roof with a biscuit from somebody's window, or down the hill from the clock tower with your hands still humming from the bell rope, you return to the corn exchange in aquamarine with the hall pouring back in behind you, where the board behind the fundraiser shows fifteen hundred under a red painted target of five thousand, and your friend reads round two off a second card, two bigger dares to bid on, walking the whole length of the foot-wide stone parapet of the river bridge with the river underneath and then the weir, as paddles go up fast to three hundred, five hundred and eight hundred, or the night run on the bus again over the river to the far village and back sitting on the very front of the roof with your legs over, to six hundred and nine hundred, until she bangs the gavel at two thousand between them and tells you to pick while the fundraiser writes three thousand five hundred on the board and looks from the target to you, as beside the stage a small open side door leads into a dark quiet empty lane down between the houses to the river, where you can hear the weir rushing in the dark.
+* Pick the bridge and the weir. [pick_bridge] -> the_river_bridge
+* Pick the night bus over the river. [pick_night_bus] -> the_night_bus
+* Slip out of the side door into the dark lane before anyone sees. [slipped_door] -> slipped_end
+
+:: the_river_bridge
+And the bridge. Old. Stone. Five arches. Over the river. Wide. Dark. Fast. Running. Black. Silver. Under the moon. And the parapet. Along its side. Stone. Flat. A foot wide. Waist high. Worn. Smooth. Warm. Still. From the day.
+And the crowd. On the bridge. Behind you. In front of you. Lining the road. And on the banks. Below. Both sides. Hundreds. Faces. Up. In the dark. And Cedric. At the far end. With his bell. Waiting. For you. Ringing. Softly. To guide you.
+And you climb up. Onto the parapet. In aquamarine. Barefoot. On the stone. And stand. Up. And the river. Below you. On one side. Twenty feet. Dark. Rushing. And the road. On the other. And the crowd. And you. Walking. Arms out. Slowly. Along the top. Foot. In front of foot. In the moonlight. In aquamarine. Glowing. Pale. Blue-green. Against the dark.
+And the crowd. Silent. Holding its breath. All of it. Hundreds. Not a sound. Just the river. And the bell. Ahead. Soft. And your feet. On the stone.
+And the middle. The highest arch. And the river. Loudest. Under you. And you stop. There. For a second. And look down. At the water. Black. Moving. And up. At the moon.
+? The old five-arched stone bridge spans the wide dark fast river running black and silver under the moon, with a flat foot-wide waist-high worn smooth parapet along its side still warm from the day, and the crowd lines the road behind and before you and the banks below on both sides in hundreds of upturned faces in the dark while the town crier waits at the far end ringing his bell softly to guide you, as you climb up onto the parapet barefoot in aquamarine and stand with the river rushing twenty feet below on one side and the road and the crowd on the other, walking slowly along the top foot in front of foot with your arms out, pale blue-green and glowing against the dark in the moonlight, while the whole crowd holds its breath in silence with only the river, the soft bell ahead and your feet on the stone, until at the middle over the highest arch where the river is loudest under you, you stop for a second to look down at the black moving water and up at the moon.
+* Walk the rest of the parapet without looking down again. [walked_on]
+    You walk. The rest of the parapet. In aquamarine. Without looking down. Again. Eyes on the bell. Ahead. Foot. In front of foot. And Cedric. Ringing. Softer. Then louder. As you come. And you step down. Into his arms. And the bridge. Erupts.
+* Do a slow turn on the spot in the middle of the parapet. [turned_parapet]
+    You turn. Slowly. On the spot. In the middle. Of the parapet. In aquamarine. A full circle. Over the river. Arms out. In the moon. And the crowd. Can't breathe. And then. You're facing forward. Again. And they scream. And you walk on. Laughing.
+* Sit down on the parapet with your legs over the river and wave to the banks. [sat_parapet]
+    You sit. Down. On the parapet. In aquamarine. With your legs. Over the river. Dangling. And wave. To the banks. Both of them. Below. And they wave back. With torches. Phones. Lights. All along the river. Like stars. And you get up. And finish.
+-> the_weir_steps
+
+:: the_weir_steps
+And beyond the bridge, the weir. Wide. Across the river. A step. Stone. Long. Low. With the water. Pouring. Over it. Smooth. Glassy. Black. Then white. Foaming. Roaring. Below. And along the top of the weir, a walkway. Narrow. Concrete. With a rail. On one side. Wet. Slippery. With the water. Running. Over it. Ankle deep. Fast.
+And the crowd. On the banks. Both sides. With lights. Pointing. At the weir. At you. Lit. White. In the dark.
+And you. Stepping. Onto the walkway. In aquamarine. And the water. Over your feet. Cold. Fast. Pulling. At your ankles. And the roar. Of the weir. Huge. Beside you. Below you. And the spray. Rising. Off the white water. Over you. Glittering. In the lights.
+And you walk. Across. Holding the rail. Slowly. In the spray. In the roar. In the lights. To the far side. Halfway. Three quarters. And the crowd. On the far bank. Reaching out. Hands. To bring you in.
+And you step off. Onto the far bank. Into the crowd. And they carry you. Back. Over the bridge. To the town. To the square. To the market cross. For the last lot.
+? Beyond the bridge the wide weir crosses the river in a long low stone step with water pouring smooth, glassy and black over it and foaming white and roaring below, with a narrow wet slippery railed concrete walkway along the top where the water runs fast and ankle deep over it, and the crowd on both banks points their lights at the weir and at you lit white in the dark as you step onto the walkway in aquamarine with the cold fast water pulling at your ankles, the huge roar of the weir beside and below you and spray rising off the white water glittering over you in the lights, and you walk across holding the rail slowly in the spray, the roar and the lights, halfway, three quarters, towards hands reaching out from the crowd on the far bank to bring you in, until you step off into the crowd and they carry you back over the bridge to the town, the square and the market cross for the last lot.
+* Let the crowd carry you back to the square on their shoulders. [carried_square]
+    You let the crowd. Carry you. Back to the square. On their shoulders. In aquamarine. Dripping. High. Over the heads. Over the bridge. Through the streets. With Cedric. In front. Ringing. And the whole town. Singing. Behind.
+* Walk back to the square at the head of the crowd beside Cedric, sharing his bell. [shared_bell]
+    You walk back. To the square. At the head of the crowd. Beside Cedric. In aquamarine. Sharing his bell. Taking turns. Ringing. Him. Then you. Then him. Crying. Oyez. Together. Through the streets. And the crowd. Shouting it back.
+* Run back to the square ahead of everyone and wait on the market cross steps. [ran_ahead]
+    You run back. To the square. Ahead of everyone. In aquamarine. Dripping. Barefoot. On the cobbles. Alone. For a moment. In the empty square. And sit. On the market cross steps. And wait. And they come. Pouring in. All of them. To you.
+-> the_market_cross
+
+:: the_night_bus
+And the bus. Again. Red. Cream. Open-topped. Outside the bank. And the driver. Grinning. And you. Up. The stairs. To the top. And the front. And climbing. Over the front rail. And sitting. On the very front. Of the roof. Above the windscreen. With your legs over. Dangling. In front of the bus. In aquamarine.
+And the bus. Moving. Down the high street. Slowly. And the crowd. Running. Beside. Behind. Cheering. And then. Over the bridge. Out of the town. Into the dark. The lane. The hedges. The night. And the crowd. Following. In cars. Behind. Headlights. Horns. Bikes. A procession. Of lights. Through the dark. Behind a bus. With a woman in blue on its front.
+And the far village. Lit. Waiting. Its pub. Emptying. Cheering. As the bus comes in. And round the green. And out. And back. Towards the bridge. In the dark. With the wind. On your face. On your legs. And the stars. Above. Huge. Out here.
+And the bus. Coughing. On the hill. Before the bridge. Slowing. Coughing. Again. And the driver. Below you. Swearing. Softly. And patting the dashboard. Come on, old thing. Come on.
+And the bridge. Ahead. Down the hill. And the town. Beyond it. Lit. Waiting.
+? The red and cream open-topped bus waits again outside the bank with its grinning driver, and you climb to the top, over the front rail, and sit on the very front of the roof above the windscreen with your legs dangling over the front of the bus in aquamarine as it moves slowly down the high street with the crowd running beside and behind cheering, then over the bridge out of the town into the dark lanes between the hedges with a procession of cars, headlights, horns and bikes following through the night behind a bus with a woman in blue on its front, to the lit far village whose pub empties cheering as the bus comes in round the green and out and back towards the bridge in the dark with the wind on your face and legs and the huge stars above out here, until the bus coughs on the hill before the bridge, slows and coughs again as the driver below you swears softly and pats the dashboard, come on, old thing, with the bridge ahead down the hill and the town lit and waiting beyond it.
+* Stand up on the roof and cheer the old bus on down the hill. [cheered_bus] -> the_market_cross
+* Climb down and help the driver nurse her over the brow. [helped_driver] -> the_market_cross
+* Stay sitting on the front and hope she makes it. [hoped_bus] -> bus_end
+
+:: the_market_cross
+{if cheered_bus}
+You stand up on the roof of the coughing bus, in aquamarine, arms up, and cheer the old bus on, and the procession of cars behind hoots its horns, and the bus coughs, catches, and rolls down the hill over the bridge into the town, and the square roars it in.
+{elif helped_driver}
+You climb down and help the driver nurse her over the brow, in aquamarine, sitting beside him with your hand on the gear stick while he coaxes her, and she makes it, rolling down over the bridge into the town, and the square roars you both in.
+{/if}
+The square. Midnight. Nearly. Packed. Every inch. More people. Than at the start. The whole town. And the next. And the market cross. In the middle. Old. Stone. Steps. Round. Eight. Up. To a column. With a cross. On top. Worn. And lit. From below. By lanterns.
+And Juno. On the steps. With her gavel. And a lectern. Carried out. From the hall. And Prudence. Beside her. With the ledger. And the board. Propped. Against the cross. Four thousand eight hundred. And the target. Above it. Five thousand. Two hundred short.
+And Cedric. On the top step. In his red coat. With his bell. Tired. Old. Out of breath. From the bridge. Or the bus. Leaning. On the column.
+And Juno. Banging the gavel. On the lectern. And the square. Silent. And saying: The last lot. Of the night. Lot forty-one. One more dare. And you choose it. And they bid what they like.
+And looking at you. On the steps. In aquamarine. Dripping. Windblown. Tired. Shining.
+And the square. Waiting.
+? Whether the coughing old bus caught and rolled down over the bridge into the town because you stood on its roof cheering it on with the horns behind you or because you sat beside the driver with your hand on the gear stick while he coaxed her over the brow, or you came back from the weir, the square at nearly midnight is packed every inch with more people than at the start, the whole town and the next, round the old stone market cross with eight round steps up to a worn column topped by a cross and lit from below by lanterns, where your friend stands on the steps with her gavel at a lectern carried out from the hall beside the fundraiser with her ledger and the board propped against the cross showing four thousand eight hundred under the five thousand target, two hundred short, while the old town crier in his red coat leans tired and out of breath on the column at the top step with his bell, and your friend bangs the gavel for silence and announces the last lot of the night, lot forty-one, one more dare that you choose and they bid what they like, looking at you on the steps in aquamarine, dripping, windblown, tired and shining, as the square waits.
+* Climb to the top of the market cross and dare yourself to stand on its column base for the whole bidding. [stood_column] -> record_end
+* Dare yourself to cry the total from the top step in Cedric's coat and hat. [cried_total] -> crier_end
+* Ask Cedric what dare he'd choose for you. [asked_cedric] -> crier_end
