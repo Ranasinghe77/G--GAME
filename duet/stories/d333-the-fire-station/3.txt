@@ -1,0 +1,48 @@
+== 3 | The Parade | fire-parade
+
+:: the_parade
+{if to_hoses}
+You come round from the hose yard dripping, in fire engine red, as the old brass engine rolls out of the last bay, and Stanley reaches down from the top seat and pulls you up beside him.
+{/if}
+The parade. The old engine. Rolling. Out. Of the last bay. Onto the forecourt. Slowly. Towed. By the modern one. Gently. On a rope. And its wheels. Wooden. Turning. On the concrete. Creaking. And the brass. Blazing. In the sun. And the bell. Ringing. Clang. Clang. Clang. Rung by you. On the top seat. In fire engine red. Beside Stanley.
+And out. Through the gates. Onto the high street. And the high street. Packed. Both sides. People. Out of the shops. The pubs. The cafés. Waving. Cheering. Everyone. Running. Alongside. Phones. Up. And the old engine. A hundred years. On the high street. For the first time in years. And you. On top. Ringing the bell.
+And the modern engines. Behind. Sirens. Lights. Flashing. Blue. And the firefighters. Hanging. Off them. Waving. And a band. Somewhere. Behind them. Brass.
+And down. The high street. Slowly. To the bottom. Where it turns. By the bridge. And the river. Below. Steps. Stone. Down to it. Under the bridge. And nobody. On them. Just the water. Green. Cool. Running.
+And the parade. Turning. At the bottom. To come back up. Slowly. On the corner.
+? Whether you came dripping from the hose yard so the old fire officer pulled you up onto the top seat beside him as the engine rolled out or were already up there, the old brass engine is towed gently on a rope by the modern one out of the last bay onto the forecourt with its wooden wheels creaking and its brass blazing in the sun as you ring its bell from the top seat in fire engine red beside him, clang, clang, out through the gates onto the high street packed on both sides with people out of the shops, pubs and cafés waving, cheering and running alongside with phones up at the hundred-year-old engine on the high street for the first time in years with you on top ringing the bell, followed by the modern engines with flashing blue lights and sirens and firefighters hanging off them waving and a brass band somewhere behind, down the high street slowly to the bottom where it turns by the bridge above the river, with stone steps down to it under the bridge where nobody is, just the cool green running water, as the parade slowly turns on the corner to come back up.
+* Keep ringing the bell all the way back up the high street. [rang_up] -> the_engine_return
+* Climb down off the back of the engine on the corner and take the river steps. [took_steps] -> steps_end
+* Swap places with Stanley so he can ring the bell, and wave from the running board. [swapped_stanley] -> the_engine_return
+
+:: the_engine_return
+And back. Up the high street. Slowly. The old engine. Creaking. Shining. And the crowd. Bigger. Now. Following. Behind. All the way. Up. A river of people. Filling the street. From wall to wall. Behind the engines. Behind the band. Singing.
+And you. In fire engine red. On the old engine. Ringing. Or waving. From the running board. With the brass rail. Hot. Under your hand. And the people. Reaching up. Touching. The engine. The wheels. The brass. Your hand. As you pass.
+And Stanley. Beside you. Not polishing. For once. Just. Sitting. On his top seat. Looking. At the high street. Full. And crying. A little. Into his moustache.
+And through the gates. Onto the forecourt. And the forecourt. Packed. The whole town. And the turntable ladder. In the yard. Up. Already. Waiting. Its cage. At the top. By the tower.
+And Bernadette. On the forecourt. With a megaphone. And the boat fund. A board. Painted. A thermometer. Red. Almost. To the top. Not quite. And calling. Through the megaphone. One more demo. The rescue. Our volunteer. And looking. At you. On the engine.
+? Back up the high street the old engine creaks slowly and shines with a bigger crowd following all the way up in a river of people filling the street from wall to wall behind the engines and the band, singing, while you ring the bell or wave from the running board in fire engine red with the hot brass rail under your hand and people reach up to touch the engine, the wheels, the brass and your hand as you pass, and the old fire officer beside you for once doesn't polish but just sits on his top seat looking at the full high street and crying a little into his moustache, until through the gates onto the forecourt packed with the whole town the turntable ladder already stands up in the yard with its cage at the top by the tower, and the station manager on the forecourt with a megaphone beside the painted red thermometer of the boat fund, almost to the top but not quite, calls through the megaphone one more demo, the rescue, our volunteer, looking at you on the engine.
+* Jump down from the engine and run for the ladder's cage. [ran_cage]
+    You jump. Down. From the engine. In fire engine red. And run. Across the forecourt. Through the crowd. Parting. Cheering. To the yard. To the ladder. And the cage. Comes down. For you. And you climb in.
+* Help Stanley down from the top seat first, then go to the ladder. [helped_stanley]
+    You help Stanley. Down. From the top seat. In fire engine red. Slowly. Step by step. And he stands. On the forecourt. And the crowd. Cheers him. And he takes your hand. And says: Go on. And you go. To the ladder.
+* Ring the old bell one last time over the forecourt, then go. [rang_last]
+    You ring. The old bell. One last time. Over the forecourt. In fire engine red. Clang. Clang. Clang. And the whole forecourt. Cheers. And the modern engines. Answer. With their horns. And then you go. To the ladder.
+-> the_rescue
+
+:: the_rescue
+{if waved_gemma}
+You wave to Gemma on the tower to come out onto the ladder to you, and she climbs out of the top window onto the end of the ladder, and you reach out and grab her hand, and pull her into the cage, a hundred feet up, and the crowd below screams.
+{elif finished_rescue}
+You tell him to finish the rescue fast, and he swings the cage to the top window of the tower, and Gemma climbs in beside you, and he brings you down fast as the other crews race out of the bays below to the real call, sirens going.
+{else}
+You climb into the cage and it rises a hundred feet to the top of the tower, where Gemma waits at the top window, and she climbs out onto the end of the ladder and into the cage beside you, and the whole forecourt screams.
+{/if}
+And down. The cage. Swinging. Round. Over the yard. Over the forecourt. Over the crowd. Slowly. With you. In it. In fire engine red. And Gemma. Beside you. In her kit. Rescued. Laughing. And both of you. Waving. Down. To the whole town. Below.
+And the crowd. Packed. Round. Cheering. Faces. Up. Hundreds. Thousands. And the board. The thermometer. On the forecourt. And people. Pushing. Forward. To it. With money. Notes. Coins. Firefighters' helmets. Upside down. Being passed. Round the crowd. Filling. Overflowing.
+And the cage. Coming down. Onto the forecourt. Gently. And the crowd. Pressing. Round it. And Bernadette. With her megaphone. And her paintbrush. At the thermometer. Painting. The last. Of the red. To the top. And past it.
+And Stanley. At the old engine. Ringing the bell. On his own. Clang. Clang. Clang.
+And the cage gate. Opening.
+? Whether you waved your friend out of the tower window onto the end of the ladder and pulled her into the cage a hundred feet up to screams, had the cage swung fast to the window so she climbed in while the other crews raced out of the bays to the real call with sirens going, or rose to the top of the tower to take her in, the cage swings slowly round and down over the yard, the forecourt and the crowd with you in fire engine red and your rescued laughing friend in her kit waving to the whole town below, while the packed cheering crowd pushes forward to the painted thermometer with notes and coins and upside-down firefighters' helmets are passed round the crowd filling and overflowing, until the cage comes down gently onto the forecourt into the pressing crowd as the station manager paints the last of the red to the top of the thermometer and past it and the old fire officer rings the old engine's bell on his own, and the cage gate opens.
+* Step out and lift your helmet high to the whole forecourt. [lifted_helmet] -> rescue_end
+* Step out and go straight to Stanley at the old engine. [to_stanley] -> engine_end
+* Step out and ring the old engine's bell with Stanley, together. [rang_together] -> engine_end
