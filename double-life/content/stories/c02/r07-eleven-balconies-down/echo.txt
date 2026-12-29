@@ -1,0 +1,79 @@
+:: hook
+~ letter
+< Good morning, {name}. I'm still lying awake because of the hollow of your knee. Have you done what I wrote yesterday
+~ letter
+< You don't need to say anything. Hang something out. I'll see it when it goes past
+* > I overslept. [leverage+7]
+    < Then I'll write it out more clearly
+    < With a drawing
+* > It's on the line. It's still warm. [exposure+7]
+    < I've hit my thumb
+    < With the hammer. I mean, the pencil
+* > THEN COME AND GET IT YOURSELF! [thrill+7]
+    < I live such a long way down
+    < Eleven balconies. You'd have to come to ME
+
+:: echo_basket {if end=basket}
+~ letter
+< I'm in the kitchen and you're in the bath, {name}. I've sent this by basket all the same. Item one, the soap's on the left. Item two, may I come in
+* > Item three, bring the towel. Without wearing it. [exposure+7]
+    < The basket's not big enough for my answer
+    < I'll be there in eleven minutes
+* > You've spelt "soap" wrong. [reputation+7]
+    < I know
+    < You always keep those
+* > ITEM FOUR! RUN! [thrill+7]
+    < Tonka says that somebody's running
+    < Tonka says finally
+
+:: echo_tonka {if end=stairs or end=landlady}
+~ tonka
+< It's washing day, dear. There's a tie on the line that nobody claims, and a red slip that everybody claims. Who came home by the balconies last night
+* > Me. The stairs were occupied. [reputation+7]
+    < They always are. People sit on their own names
+    < I'll hang yours next to the pants
+* > The slip's mine. I'll come down and get it as I am. [exposure+7]
+    < Then I'll tell the eighth
+    < They'd be offended otherwise
+* > ALL OF US! [thrill+7]
+    < I thought so
+    < I've starched accordingly
+
+:: echo_pigeon {if end=pigeon}
+~ letter
+< They've let me up on the dome. It hums if the wind's from the east. I said something out loud up there. It ran round the whole inside and came back to me from behind
+* > What did you say? [reputation+7]
+    < Sixty-four
+    < A gentleman from the office asked, sixty-four what
+* > Say it again. I'm standing on the balcony with nothing on. [exposure+7]
+    < I can see that from here
+    < It's 400 miles. I can see it
+* > LOUDER! SO THAT I CAN HEAR IT! [thrill+7]
+    < The pigeons have all taken off
+    < One of them's coming to you
+
+:: echo_brochure {if end=brochure}
+~ silvio
+< There was a complaint. Row C says that you smiled on the ninth balcony. At a peg. That's not in the choreography, it's practically a breach
+* > It won't happen again. [reputation+7]
+    < Good
+    < You could practically do it asleep by now
+* > What was the peg doing there? [leverage+7]
+    < I've had it removed
+    < There are forty-three others. Who keeps on hanging those up
+* > SATURDAY! [thrill+7]
+    < We're closed on Saturday. For maintenance
+    < Why. What's on Saturday
+
+:: echo_emperor {if end=emperor}
+~ letter
+< There was wax in the basket again, {name}. It takes me an hour with the dictionary. He says that the figs were good. And he's asking whether the lady in the blue costume dances on Tuesdays as well
+* > Ask him whether he'd like a seat by the fountain. [reputation+7]
+    < He says he's got the best seat
+    < He's had it since 305
+* > Tell him good night from me. From the rail. In silk. [exposure+7]
+    < The lamp down there's just flared up
+    < I think that means thank you
+* > UP WITH HIM! WE'RE DANCING! [thrill+7]
+    < The line's moving
+    < {name}. I'm not holding it
