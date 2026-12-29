@@ -1,0 +1,39 @@
+== 3 | The Dome | comet-dome
+
+:: the_observatory
+{if back_ladder}
+You climb the back ladder, in indigo, up the white wall, onto the iron roof walk, and come round the dome, slowly, until you step out over the front, and the summit crowd below looks up and sees you there, and goes silent.
+{elif asked_wind}
+Thaddeus shows you how he winds the dome, the brass handle in the gears, and you wind it, in indigo, and the whole dome creaks round over your head, and the crowd outside sees the slot move and cheers.
+{elif let_look}
+You stand at the door, in indigo, and let the summit crowd look at you, slowly, a long time, before you go in, and they do, every one of them, and then you turn and go in.
+{elif sat_grass}
+You sit in the long grass behind the observatory, in indigo, and watch the comet alone a while, with nobody at all, and then you get up, and go round.
+{/if}
+Inside the observatory, the telescope. Huge. Brass. Old. Pointing up. Through the slot in the dome. At the comet. And Perpetua beside it. In her long coat. Sixty-seven. With her hand on the brass.
+perpetua: Forty years, she says. I've waited for a comet like this one. Forty years. And it comes once. And goes. And it won't come back for two thousand years. And none of us will see it again. And she looks up. Through the slot. And then at you. In indigo. In her observatory.
+perpetua: And tonight the whole town came up the hill. And they've looked at it. Through my telescope. All night. One by one. And then they all turned round. And looked at you.
+And she laughs. Softly.
+perpetua: So I think, she says, you'd better go up. On the roof. Where they can see you both. You and the comet. Together.
+And Thaddeus, at the gears, with his handle, nods. And says: Fifty years I've turned this dome. Never for anything but a star. And there's an iron ladder. Inside. Going up. To a hatch. To the roof walk.
+? Inside the observatory the huge old brass telescope points up through the slot in the dome at the comet with the astronomer in her long coat beside it, her hand on the brass, saying she's waited forty years for a comet like this one that comes once and goes and won't return for two thousand years so none of them will see it again, looking up through the slot and then at you in indigo in her observatory to say that tonight the whole town came up the hill and looked at it through her telescope all night one by one and then all turned round and looked at you, laughing softly that you'd better go up on the roof where they can see you both together, while the old caretaker at the gears with his handle nods that in fifty years he's never turned this dome for anything but a star, beside an inside iron ladder going up to a hatch onto the roof walk.
+* Climb up onto the roof walk under the comet. [roof_walk] -> the_roof
+* Look through the telescope at the comet first, for a long time. [looked_telescope] -> the_roof
+* Ask Perpetua to come up onto the roof with you. [perpetua_up] -> the_roof
+
+:: the_roof
+{if looked_telescope}
+You look through the telescope at the comet first, in indigo, bent over the brass, for a long time, until the comet is all there is, and then you straighten up, and climb.
+{elif perpetua_up}
+You ask Perpetua to come up with you, and she says nobody's asked her that in forty years, and takes off her long coat, and climbs the ladder behind you.
+{/if}
+The roof walk. Iron. Narrow. With a rail. Round the base of the dome. On the very top of the down. The highest place for miles. And you step out onto it. In indigo. Barefoot. On the cool iron. And stand. At the rail. Facing the town.
+And the comet. Above you. Behind you. Huge. White. Its tail across the sky. And you. Under it. In indigo. Against it. Lit red from below. By the slot in the dome. A dark shape. Against the white.
+And the hill. Below you. All of it. The whole town. On the summit. On the slope. At the stones. Down to the reservoir. Every blanket. Every face. Turned up. To the roof. To you. Silent.
+And then the red torches. All of them. Rising. Slowly. Pointing up. At the roof. Hundreds. All over the hill. Like a field of red stars. Under the white one.
+And Thaddeus, below, winds the dome. And it turns. Slowly. Creaking. Round behind you. So the slot faces the comet. And the red light falls on you.
+And the comet sets lower. Slowly. Towards the far hills.
+? The narrow railed iron roof walk runs round the base of the dome on the very top of the down, the highest place for miles, and you step out barefoot on the cool iron in indigo to stand at the rail facing the town with the huge white comet and its tail across the sky above and behind you, a dark shape against the white lit red from below by the slot in the dome, while the whole town on the summit, the slope, the stones and down to the reservoir turns every face up to you in silence, until all the red torches rise slowly to point at the roof in hundreds all over the hill like a field of red stars under the white one, and below the caretaker winds the dome creaking slowly round behind you so the slot faces the comet and its red light falls on you, as the comet slowly sets lower towards the far hills.
+* Raise your arms to the comet on the roof, for the whole hill. [raised_roof] -> bearer_end
+* Turn to Perpetua and Thaddeus when the dome stops. [turned_keepers] -> key_end
+* Stay at the rail and watch the comet go down behind the hills. [watched_go] -> goes_end
