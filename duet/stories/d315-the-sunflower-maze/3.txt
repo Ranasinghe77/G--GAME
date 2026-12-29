@@ -1,0 +1,35 @@
+== 3 | The Heart | sunflower-heart
+
+:: the_last_row
+The last row. Before the heart. A path. Narrow. Straight. Between the tallest flowers of all. Twelve feet. Their heads. Meeting. Over the top. Like a tunnel. Gold. Dim. Humming. And at the end of it, light. Bright. The clearing.
+And the tower. Silent. Behind you. Far. Because they can't see you. In the tunnel. And they know where it goes. Everyone knows. The last row.
+And Gilly. On the megaphone. Faint. Through the flowers. She's in the last row. Ladies and gentlemen. She's in the last row.
+And the tower. Starting to stamp. Slowly. On the planks. Boom. Boom. Boom. You can hear it. Over the field. Like a drum. Getting faster.
+? The last row before the heart is a narrow straight path between the tallest flowers of all, twelve feet with their heads meeting over the top like a dim gold humming tunnel with bright light from the clearing at its end, while the tower behind falls silent because it can't see you in the tunnel and everyone knows where the last row goes, and your friend's faint voice on the megaphone through the flowers says she's in the last row, ladies and gentlemen, and the tower starts stamping slowly on the planks, boom, boom, boom, like a drum over the field getting faster.
+* Walk the last row slowly, in time with the stamping. [slow_stamp]
+    You walk. The last row. Slowly. In sunflower yellow. In time. With the stamping. Boom. Step. Boom. Step. And the tower. Hears your pace. Somehow. And matches it. And slows. And you come out. Into the light. On the last boom.
+* Run the last row as fast as you can. [ran_row]
+    You run. The last row. As fast as you can. In sunflower yellow. Through the tunnel. Of gold. Dust. Flying. Bees. Scattering. And the stamping. Faster. Faster. Trying to keep up. And you burst out. Into the light.
+* Stop halfway down the last row and listen to the tower drum. [listened_drum]
+    You stop. Halfway down the last row. In sunflower yellow. In the gold dim. And listen. To the tower. Drumming. Boom. Boom. Boom. For you. Hundreds of feet. On old planks. And you smile. And walk on. Into the light.
+-> the_heart_clearing
+
+:: the_heart_clearing
+{if lay_hammock}
+You lie in the hammock anyway, in sunflower yellow, swinging, in the shade, with the gold heads nodding over you and the bees humming, for a long minute, and then climb out, and the rope has left a pattern on your back, and you laugh, and go on to the heart.
+{elif waved_leaf}
+You wave a huge sunflower leaf above the flowers, and the tower sees it, and roars, and Gilly calls left, left, then right, and you follow her voice out of the dead end to the heart.
+{elif ran_bell}
+You run for the bell, in sunflower yellow, out of the dark flowers into the clearing, with the thunder rolling behind you over the hills.
+{elif dusty_straight}
+You go straight on from the bench, in sunflower yellow, dusty, the path narrowing, the flowers closing in, until it opens into the heart.
+{/if}
+The heart. A clearing. Round. Gold. Bright. Open. To the sky. With the flowers. All round. A wall. Tall. Gold. Facing in. As if they're watching you. And in the middle, a scarecrow. Old. Straw. In a straw hat. And a waistcoat. With a sunflower. In its buttonhole. And beside it, a post. Wooden. With a bell. Brass. Old. Hanging. With a rope.
+And the tower. Behind you. Far. Over the flowers. Seeing you. At last. In the clearing. In yellow. Bright. Clear. In the open. And roaring. Because you made it.
+And at the edge of the clearing, on a stool, an old man. Ezekiel. Who came another way. A secret way. The farmer's way. Sitting. With his stick. And a roll of paper. Under his arm. Waiting.
+And he smiles. And says: Forty years. I've rung that bell. For everyone who gets here. And he looks at you. And then at the bell. And then at the paper. Under his arm. Or I could show you something.
+And the sky. Over the hills. Still. Clear. For now.
+? Whether you lay in the hammock for a long minute so the rope left a pattern on your back, waved a sunflower leaf for the tower to guide you out of the dead end, ran out of the dark flowers with thunder behind you, or came straight on from the bench, you reach the heart, a round bright gold clearing open to the sky with a tall wall of gold flowers all round facing in as if watching you, and in the middle an old straw scarecrow in a straw hat and a waistcoat with a sunflower in its buttonhole beside a wooden post hung with an old brass bell on a rope, while the far tower sees you at last bright and clear in the open in yellow and roars because you made it, and on a stool at the edge of the clearing the old farmer who came another way, the farmer's secret way, sits waiting with his stick and a roll of paper under his arm, smiling to say that for forty years he's rung that bell for everyone who gets here, looking from you to the bell to the paper, or he could show you something, as the sky over the hills stays clear for now.
+* Ring the bell yourself, loud, for the tower. [rang_bell] -> bell_end
+* Ask Ezekiel to show you what's on the paper. [asked_paper] -> plan_end
+* Stand beside the scarecrow and let the tower look, then ring the bell. [scarecrow_bell] -> bell_end
