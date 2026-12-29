@@ -1,0 +1,94 @@
+== 2 | The Routes | dash-routes
+
+:: the_coast_road
+The coast road. Along the cliffs. High. Open. With the sea below. Blue. Glittering. Far down. And the wind. Strong. Off the sea. Pushing. Against you. Against the tandem. And you lean into it. In teal. And steer. Straight.
+And the road is lined. Not packed. But lined. People on the grass verges. On the cliff top. Picnicking. With deckchairs. With flags. And they see you. Coming along the cliffs. In teal. On the front of a green tandem. With the sea behind you. And stand up. And cheer. As you pass.
+And the other tandems. Four of them. Behind you. And one ahead. The vicars. Pedalling furiously. With their cassocks flapping.
+And you overtake them. On the straight. With Pippa pedalling behind you. Screaming. And the vicars shout something. Unholy. And laugh.
+And then the top of the hill. And the road drops. Away. Steep. Winding. Down to the harbour. Far below. And the town. And the harbour wall. Grey. At the bottom. Where the tandems end up.
+And halfway down, on the right, a lane. Narrow. Sandy. Going off. Through the dunes. To a beach. Empty. White. With the sea on it.
+? The coast road runs high and open along the cliffs above the far glittering blue sea in a strong wind off the water pushing against you and the tandem as you lean into it in teal steering straight, the road lined not packed with people on the grass verges and cliff top picnicking with deckchairs and flags who stand up cheering to see you pass on the front of a green tandem with the sea behind you, four tandems behind and the vicars pedalling furiously ahead with cassocks flapping until you overtake them on the straight with your friend screaming behind and they shout something unholy and laugh, until at the top of the hill the road drops away steep and winding to the far harbour, the town and the grey harbour wall at the bottom where tandems end up, with a narrow sandy lane going off on the right halfway down through the dunes to an empty white beach with the sea on it.
+* Keep it straight down the hill to the harbour. [straight_hill] -> the_lighthouse_bend
+* Turn off down the sandy lane to the empty beach. [beach_lane] -> beach_end
+* Brake hard at the top, wave the vicars past, and then go down. [waved_vicars] -> the_lighthouse_bend
+
+:: the_lighthouse_bend
+{if waved_vicars}
+You brake hard at the top, in teal, and wave the vicars past, and they go down ahead of you, cassocks flying, and then you go.
+{/if}
+Halfway down the hill, the lighthouse bend. A sharp turn. Round the old white lighthouse. Standing on its rock. Above the sea. And the crowd here is the thickest on the coast road. Packed. On the lighthouse steps. On the wall. On the rocks below. Because this is where the tandems wobble.
+And the lighthouse keeper. Old. In a jumper. On the gallery at the top. With a loudhailer. Calling out each tandem as it comes. Number twelve! The chickens! Number fifteen! The vicars!
+And he sees you coming. Down the hill. In teal. On the front. And his voice changes. Goes up. Number nine! Number nine! Look at number nine!
+And the whole bend turns. And looks. At number nine. At you.
+And the bend. Sharp. Round. With the wall on one side. And the drop to the rocks on the other. Low. And the sea. Splashing.
+And you lean. Into it. In teal. And the tandem leans with you. And Pippa leans. And you go round. Fast. Low. Close to the wall. So close the crowd on it reaches out. And touches your shoulder. As you pass.
+? Halfway down the hill comes the sharp lighthouse bend round the old white lighthouse on its rock above the sea where the crowd is thickest on the coast road, packed on the lighthouse steps, the wall and the rocks below because this is where tandems wobble, while the old lighthouse keeper in a jumper calls each tandem through a loudhailer from the gallery at the top, number twelve the chickens, number fifteen the vicars, until he sees you coming down in teal on the front and his voice goes up shouting to look at number nine, so the whole bend turns to look at you, and you lean into the sharp turn between the wall and the low drop to the splashing rocks with the tandem and your friend leaning with you, going round fast, low and so close to the wall that the crowd on it reaches out to touch your shoulder as you pass.
+* Wave up at the lighthouse keeper as you go round. [waved_keeper]
+    You wave up. At the lighthouse keeper. As you go round. In teal. One hand. And the tandem wobbles. And holds. And he waves his loudhailer. And shouts: Number nine waves! Number nine waves! And the whole bend cheers.
+* Lean so low your shoulder brushes the hands on the wall. [brushed_hands]
+    You lean so low your shoulder brushes the hands on the wall. In teal. All of them. A row of hands. One after another. Touching. As you fly past. And the wall screams. And somebody's hat comes off. And blows away. Over the sea.
+* Ring your bell all the way round the bend. [rang_bend]
+    You ring your bell. All the way round the bend. In teal. Ding ding ding ding. And the crowd on the wall rings back. With their own bells. Their keys. Their spoons on their mugs. And the whole bend rings. Round the lighthouse.
+-> the_harbour_corner
+
+:: the_harbour_corner
+And down. The hill. Fast. Faster. Too fast. The tandem rattling. The wind roaring. The brakes squealing. Pippa screaming behind you. In joy. Or terror. Both. And the crowd on the hill. Lining it. Both sides. Screaming too. Leaning in. As you fly past. In teal. Steering. Straight. Like Dolores said. Straight. Straight. Straight.
+And the harbour wall. At the bottom. Coming. Grey. Huge. With the crowd on it. Packed. Waiting. For the crash.
+And you brake. Both brakes. And lean. Left. Hard. And the tandem pulls. Left. Like Dolores said. Always. And you go with it. And round the corner. At the bottom. Past the harbour wall. With an inch to spare. And the harbour crowd screams. And cheers. And bangs on the wall.
+And then a bang. Of a different kind. Under you. The front tyre. Gone. Flat. Flapping. And the tandem wobbles. And slows. And you stop. On the harbour front. With the crowd round you. And Dolores's van. Parked. Right there.
+And the finish. Up the hill. Through the town. Far. And the other tandems coming down the hill behind you.
+? Down the hill you go fast, faster, too fast with the tandem rattling, the wind roaring, the brakes squealing and your friend screaming behind in joy or terror or both while the crowds lining both sides of the hill scream and lean in as you fly past in teal steering straight, straight, straight as the mechanic said, until the grey harbour wall at the bottom comes up huge with its crowd packed waiting for the crash and you brake both brakes and lean hard left so the tandem pulls left as it always does and you go with it round the corner past the wall with an inch to spare to screams, cheers and banging on the wall, until a different bang under you as the front tyre goes flat and flapping, and the tandem wobbles and stops on the harbour front among the crowd with the mechanic's van parked right there, the finish far up the hill through the town and the other tandems coming down behind you.
+* Shout for Dolores and get the tyre changed fast, then race for the square. [changed_tyre] -> the_finish_square
+* Get off and walk the tandem home on the flat tyre. [walked_home] -> walk_end
+* Let the crowd help push the tandem up the hill on the flat. [crowd_push] -> the_finish_square
+
+:: the_market_street
+{if followed_bride}
+You follow the bride and groom, in teal, and they go for the town, so you do too, right behind them, with the bride's veil blowing back in your face all the way out of the square.
+{/if}
+The town. The market street. Narrow. Cobbled. Packed. With stalls. Both sides. Fruit. Fish. Flowers. Cheese. And people. Shopping. Stopping. Turning. As the tandems come through. Bells ringing.
+And you come through. In teal. On the front. Slowly. Bumping. On the cobbles. Between the stalls. And the market stops. Every stall. Every shopper. And looks. And cheers. And reaches out.
+And the stallholders hold things out to you. As you pass. A strawberry. An apple. A flower. A slice of melon. And you take them. One hand. Steering with the other. And eat them. As you ride. And the market cheers every one.
+And a florist throws a garland. Over your head. As you pass. Flowers. Yellow. White. Round your neck. Over your teal. And the market roars.
+And at the end of the market, the high street. Going up. Steep. Long. Lined. Packed. Hundreds. Waiting.
+? The market street in town is narrow, cobbled and packed with fruit, fish, flower and cheese stalls on both sides and shoppers stopping and turning as the tandems come through ringing their bells, and when you bump slowly through in teal on the front between the stalls the whole market stops to look, cheer and reach out, stallholders holding out a strawberry, an apple, a flower and a slice of melon as you pass for you to take one-handed while steering with the other and eat as you ride to a cheer for each, until a florist throws a garland of yellow and white flowers over your head round your neck over your teal and the market roars, and at its end the steep long high street goes up lined and packed with hundreds waiting.
+* Stand on the pedals and climb the high street without stopping. [climbed_high]
+    You stand on the pedals. And climb the high street. Without stopping. In teal. Up. Up. Steep. With Pippa pushing behind. Gasping. And the crowd on both sides. Screaming. Pushing you. Hands on your back. Your shoulders. Up. All the way. To the top. And collapse over the handlebars. Laughing.
+* Throw your garland's flowers to the crowd on the climb. [threw_flowers]
+    You throw your garland's flowers. To the crowd. On the climb. In teal. One by one. Yellow. White. Into the hands. And they catch them. And cheer. And by the top of the high street you have no garland. And everyone else has a flower.
+* Get off and push the tandem up the high street with the crowd cheering. [pushed_up]
+    You get off. And push the tandem. Up the high street. In teal. Walking. With Pippa. And the crowd cheering you up. Every step. And somebody brings you water. And somebody else pushes the back. And by the top, there are ten people pushing.
+-> the_bandstand
+
+:: the_bandstand
+At the top of the high street, before the parade, the bandstand. In the little park. Green. Round. With a brass band in it. Playing. And a crowd round it. On deckchairs. On the grass. Old people. With flasks. Who don't stand up for anything.
+And the tandems have to go round it. Once. That's the route. Round the bandstand. And on.
+And you ride round it. In teal. On the front. Slowly. On the path. And the old people in their deckchairs look up. At you. And lower their flasks. And look at each other.
+And the band, in the bandstand, sees you. And stops. Mid-tune. All of them. And the conductor turns round. With his baton in the air. And looks at you. Riding round his bandstand. In a swimsuit.
+And then he turns back. To his band. And raises his baton. And they play. Something different. Something fast. Something to ride to.
+And the old people in the deckchairs. One by one. Stand up. And clap. In time.
+? At the top of the high street before the parade the route goes once round the green round bandstand in the little park where a brass band plays to a crowd of old people on deckchairs and the grass with flasks who don't stand up for anything, and as you ride slowly round it in teal on the front they look up, lower their flasks and look at each other, while the band stops mid-tune and the conductor turns with his baton raised to look at you riding round his bandstand in a swimsuit, then turns back and raises his baton for something fast to ride to, and one by one the old people in the deckchairs stand up and clap in time.
+* Ride round the bandstand a second time for the old people. [second_lap]
+    You ride round the bandstand. A second time. For the old people. In teal. And they cheer. Properly. Standing. And one of them, an old man in a flat cap, throws his cap in the air. And catches it. And puts it on Pippa's head.
+* Salute the conductor as you pass. [saluted_conductor]
+    You salute the conductor. As you pass. In teal. And he salutes back. With his baton. Without missing a beat. And the band plays louder. And the old people laugh.
+* Stop, take a sip from an old woman's flask, and ride on. [sipped_flask]
+    You stop. And take a sip. From an old woman's flask. Held out. Tea. Strong. Hot. With something in it. And she winks. And you ride on. In teal. Coughing. And the deckchairs roar with laughter.
+-> the_carnival_parade
+
+:: the_carnival_parade
+And at the top of the high street, the parade. Coming the other way. Down the main road. The carnival. Floats. Lorries. Decorated. With dancers on them. A band. Drums. Stilt walkers. People in feathers. In sequins. A dragon. Twenty people under it. And the whole town lining the road. Ten deep.
+And the tandems have to go through it. That's the route. Right through the middle. Between the floats. Against the flow.
+And you ride in. In teal. On the front. Into the parade. Between a float of dancers and a steel band. And the parade sees you. And cheers. And the dancers on the float lean down. And wave. And one throws a feather boa. Pink. And it lands round your neck. And stays.
+And the stilt walkers bend down. Over you. As you pass under them. And the dragon opens its mouth. And roars. And you ring your bell at it. And it stops. And bows.
+And the crowd. Ten deep. On both sides. Screaming. For the woman in teal on a tandem in a pink feather boa riding the wrong way through the carnival.
+And Pippa, behind you, is laughing so hard she's stopped pedalling.
+And ahead, through the floats, the square. The finish. And the bell. And Gilbert. On the steps.
+? At the top of the high street the carnival parade comes the other way down the main road with decorated lorry floats of dancers, a drum band, stilt walkers, people in feathers and sequins and a dragon with twenty people under it as the whole town lines the road ten deep, and the route takes the tandems right through the middle between the floats against the flow, so you ride in teal into the parade between a float of dancers and a steel band to cheers as the dancers lean down waving and one throws a pink feather boa that lands round your neck and stays, the stilt walkers bend over you as you pass under them and the dragon opens its mouth to roar until you ring your bell and it stops and bows, while the crowd ten deep on both sides screams for the woman in teal on a tandem in a pink feather boa riding the wrong way through the carnival and your friend behind you laughs so hard she's stopped pedalling, with the square, the finish, the bell and the organiser on the steps ahead through the floats.
+* Ride on through the floats to the finish. [rode_through]
+    You ride on. Through the floats. To the finish. In teal. In your pink boa. Weaving. Between the lorries. Ringing your bell. And the parade parts for you. And waves you through. And the dancers cheer you on. And you come out. The other side. Into the square.
+* Ride round the dragon once before you go on. [round_dragon]
+    You ride round the dragon. Once. In teal. In your boa. A full circle. And the dragon turns with you. Following. Its head. Its twenty pairs of legs. And the crowd screams. And you ride on. With the dragon chasing you to the end of the parade.
+* Wave the boa over your head and lead the steel band into the square. [led_band]
+    You wave the boa. Over your head. In teal. And the steel band sees. And follows you. Playing. Out of the parade. Behind your tandem. Into the square. And the whole square hears it coming. And turns. And there you are. With a band behind you.
+-> the_finish_square
