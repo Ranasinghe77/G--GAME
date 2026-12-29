@@ -1,0 +1,56 @@
+== 3 | The Bay | whale-bay
+
+:: the_seal_rocks
+{if pointed_left}
+You point at a dark shape far off to the left, from the pulpit, in dove grey, and the forty swing their binoculars, and Ewan, in the wheelhouse, swings the wheel, and the boat turns towards it.
+{elif to_rocks}
+You point the boat at the shapes on the rocks, from the top deck, in dove grey, and Ewan nods and goes to the wheel, and the boat turns towards them.
+{elif in_water}
+You slip off the platform into the water to the waist, in dove grey, holding the ladder, the cold taking your breath, and listen, and hear barking, not breathing, from the rocks, and Rhona calls up to Ewan, and the boat turns towards them.
+{/if}
+The seal rocks. Low. Dark. Wet. Flat. A scatter of them. In the bay. And on them, seals. Dozens. Grey. Spotted. Fat. Lying. Basking. In the sun. Barking. Calling. Rolling. Sliding. Into the water. And out. And in the water, heads. Round. Dark. Wet. Eyes. Big. Watching the boat.
+And a cove. Behind the rocks. Tiny. A beach. White. Shell sand. In a ring of rock. Sheltered. Still. Empty. With the seals lying round it. Like guards.
+And the boat. Stopping. Close. Engine off. And the seals. Looking. At the boat. At the forty. At you. In grey. The same grey as them. And one of them. Swimming. Close. To the boat. Right up. And looking at you. And barking. Once.
+And the forty. Laughing. Delighted. Cameras. Clicking. Seals. Not whales. But seals.
+And Rhona. Saying: We can drop you there. If you like. On the cove. And pick you up on the way back. She looks at you. In your grey. You'd fit right in.
+? Whether you pointed at a dark shape from the pulpit, sent the boat to the shapes on the rocks from the top deck or heard barking instead of breathing from the water by the platform, the boat turns towards the seal rocks, a low dark wet flat scatter in the bay where dozens of fat grey spotted seals lie basking, barking and calling, rolling and sliding in and out of the water with round dark wet heads and big eyes watching the boat, behind them a tiny white shell-sand beach in a ring of sheltering rock, still and empty with the seals lying round it like guards, and the boat stops close with its engine off as the seals look at the boat, the forty and you in grey the same grey as them, one swimming right up to look at you and bark once, while the forty laugh delighted and click cameras at seals, not whales, and your friend says they can drop you on the cove if you like and pick you up on the way back, because in your grey you'd fit right in.
+* Let them drop you on the cove with the seals. [dropped_cove] -> cove_end
+* Bark back at the seal and stay on the boat. [barked_back] -> cove_end
+* Ask Rhona to row you over in the dinghy and leave you there. [rowed_over] -> cove_end
+
+:: the_whale_breach
+{if called_sound}
+You point the way the sound came from, in dove grey, from the platform, and call up to the deck, and the forty swing round, and Ewan swings the wheel, and the boat turns, slowly, towards the sound, and you go forward, fast, to the bow, to the pulpit.
+{elif kept_quiet}
+You stay very quiet, in dove grey, on the platform, and listen, and the sound comes again, closer, and the boat drifts towards it on the swell, and Rhona looks at you, and you nod, and go forward, quietly, to the bow, to the pulpit.
+{/if}
+And the pulpit. And you. Out on it. In dove grey. At the front of everything. Holding the rail. Watching the water. Straight ahead.
+And the water. Ahead. Changing. Darkening. A shadow. Under the surface. Huge. Long. Moving. Coming. Towards the boat. Under it. Under you.
+And the forty. Silent. Not breathing. Binoculars down. Just eyes.
+And then the spout. Right in front of the pulpit. Twenty yards. A column. White. Huge. Roaring. Up. Into the air. And the breath. You can hear it. Feel it. Hot. Fishy. On the wind. On your face. And the spray. Falling. On you. In the pulpit.
+And then nothing. The shadow. Gone. Down. Deep.
+And the forty. Gasping. All at once. And Oriel. Behind you. In her red coat. Holding the rail. Whispering: That's not it. That's not the breach. Wait.
+And the water. Ahead. Going still. Flat. A circle. Smooth. Like glass. Spreading.
+And Ewan. In the wheelhouse. Saying, on the radio, very quietly: She's coming up.
+? Whether you called up the direction of the sound and ran forward or kept quiet until the sound came closer and went forward quietly, you stand out on the pulpit in dove grey at the front of everything holding the rail and watching the water straight ahead as it darkens with a huge long shadow moving under the surface towards the boat and under you, the forty silent and not breathing with binoculars down, until a huge white roaring spout goes up twenty yards in front of the pulpit so you hear and feel its hot fishy breath on the wind on your face and its spray falls on you, and then the shadow is gone down deep and the forty gasp all at once, as the old woman behind you in her red coat holds the rail and whispers that's not it, that's not the breach, wait, while the water ahead goes still and flat in a smooth spreading glassy circle and the skipper says very quietly on the radio she's coming up.
+* Raise both arms on the pulpit. [arms_raised] -> breach_end
+* Reach back and take Oriel's hand. [took_oriel] -> breach_end
+* Stay perfectly still and hold your breath with everyone. [held_breath] -> breach_end
+
+:: the_glassy_calm
+{if to_slick}
+You point the boat towards the slick in the flat water, from the top deck, in dove grey, and Ewan nods, and goes to the wheel, and the boat turns, and creeps towards it, slowly, engine low.
+{elif called_slick}
+You hand back the binoculars and call down to the deck to look at the slick, in dove grey, from the top, and forty pairs of binoculars swing at once, and Ewan goes to the wheel, and the boat creeps towards it.
+{/if}
+The slick. Flat. Glassy. A pool of calm. In the middle of the ripples. And the boat. Creeping. Into it. Engine low. Then off. And drifting. Into the calm.
+And the calm. Spreading. Slowly. The wind. Dropping. Dropping. Gone. And the whole bay. Going flat. Glass. Mirror. Silver. With the sky in it. And the cliffs. Upside down. And the boat. Upside down. And you. On the top deck. In dove grey. Upside down. In the water.
+And the silence. Total.
+And you wait. All of you. The forty. Ewan. Rhona. Oriel. You. On the top deck. In grey. In the stillness. Waiting.
+And nothing comes.
+And the morning. Going. Into afternoon. And the sun. Moving. And the calm. Holding. And the forty. Quiet. Patient. Some of them. Asleep. On the benches. In their coats. And Oriel. Awake. At the bow. In her red coat. Watching the water. Still.
+And Ewan. Beside you. On the top deck. Sitting. On the wheelhouse roof. With his pipe. Unlit. And his logbook. On his knee. Old. Leather. Fat. Open.
+? Whether you pointed the boat at the slick from the top deck or called the deck to look at it, the boat creeps engine low into the flat glassy pool of calm amid the ripples and then drifts engine off into it as the calm spreads slowly and the wind drops and dies until the whole bay goes flat, glass, mirror and silver with the sky, the cliffs, the boat and you in dove grey on the top deck all upside down in the water, in total silence, and all of you wait, the forty, the skipper, your friend, the old woman and you in grey in the stillness, and nothing comes, the morning going into afternoon as the sun moves and the calm holds and the forty grow quiet and patient, some asleep on the benches in their coats, while the old woman stays awake at the bow in her red coat watching the still water, and the skipper sits beside you on the wheelhouse roof with his unlit pipe and an old fat leather logbook open on his knee.
+* Ask Ewan to show you his logbook. [asked_log] -> logbook_end
+* Go down to the bow and sit with Oriel, watching. [sat_oriel_bow] -> empty_end
+* Lie on the warm wheelhouse roof in the sun and wait with your eyes closed. [lay_roof] -> empty_end
