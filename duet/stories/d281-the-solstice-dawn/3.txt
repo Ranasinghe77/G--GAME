@@ -1,0 +1,51 @@
+== 3 | The Sun | dawn-sun
+
+:: the_beacon
+{if lit_beacon}
+You strike a match, in heather purple, and hold it to the wood, and it catches, slowly, then fast, and roars up, into the iron basket, and the fire stands on the west rampart like a second sun.
+{elif helped_rhoswen}
+Rhoswen comes along the rampart with her staff and sees you waiting, and hands you the matches without a word, and you light it together, and it roars up.
+{/if}
+And the beacon burns. On the west rampart. Huge. Orange. Against the dark west sky. And the whole fort turns round. From the east. From the stone. To look. At the fire on the wrong side. And at you. Beside it. In heather purple. Lit orange.
+And then, far away, on the next hill. West. A spark. A little orange spark. Another beacon. Answering. And then another. Further. And another. A chain of them. Across the hills. Into the dark. Lit. One after another. Answering yours.
+And the whole fort sees it. And gasps.
+And Rhoswen, beside you, says: Thirty years. I've lit it. And they've answered. Every year. But never this fast. They saw you. Somebody saw you. And lit theirs.
+And behind you, east, the sun is coming. The gold line burning. And the fort is torn. Between the beacons and the sun.
+And the figure by the stone. In the long coat. Across the ring. Is looking at you. And raising a horn. Old. Curved. To his lips. And waiting.
+? The beacon burns huge and orange on the west rampart against the dark west sky so the whole fort turns from the east and the stone to look at the fire on the wrong side and at you beside it lit orange in heather purple, until on the next hill to the west a little orange spark answers, then another further off, a chain of them lit one after another across the hills into the dark answering yours, and the whole fort gasps as the warden beside you says in thirty years of lighting it they've always answered but never this fast, someone saw you and lit theirs, while behind you to the east the gold line of the coming sun burns and the fort is torn between the beacons and the sun, and the figure in the long coat by the stone across the ring looks at you and raises an old curved horn to his lips, waiting.
+* Run across the ring to Osric and the stone before the sun comes. [ran_stone] -> the_stone
+* Stay by the beacon with Rhoswen and watch the sun come up behind the crowd. [stayed_beacon] -> night_end
+* Wave to the answering hills from the rampart, then go to the stone. [waved_hills] -> the_stone
+
+:: the_stone
+{if ran_stone}
+You run across the ring, in heather purple, past the fire, through the people, up the east rampart, with the beacons burning behind you and the sun coming in front, and arrive at the stone breathless.
+{elif waved_hills}
+You wave to the answering hills from the west rampart, in heather purple, with both arms, and then turn and cross the ring to the stone.
+{elif to_stone}
+You break from the dancers and run up the east rampart, in heather purple, through the standing people, to the stone.
+{else}
+You come up from the dew meadow to the stone, in heather purple, soaked and silver, with the dew-washed people behind you.
+{/if}
+The stone. Tall. Black. Rough. Twice your height. On the very top of the east rampart. And beside it, the dawn caller. Seventy-six. Thin. Tall. In a long dark coat. And a wide hat. With a horn. Old. Curved. Cow's horn. Bound with silver. Osric. Who has called the sun up from this stone for fifty years.
+And he looks at you. In heather purple. Soaked. Glowing. At his stone.
+osric: Fifty years, he says. His voice old. Rough. Quiet. I've stood here. Every midsummer. And called it up. And it's always come. And I'm tired, he says. And my breath's going. And this year, I don't think I can call it loud enough.
+And the sky behind the stone is gold. White gold. Burning. And the edge of the hill on the horizon is on fire. Nearly.
+And the whole fort is watching. Every rampart. Every face. Facing east. Facing the stone. Facing you.
+And Osric holds out the horn.
+? The tall rough black stone stands twice your height on the very top of the east rampart beside the thin tall seventy-six-year-old dawn caller in a long dark coat and wide hat holding an old curved cow's horn bound with silver, who looks at you soaked and glowing in heather purple at his stone and says in an old rough quiet voice that for fifty years he's stood here every midsummer and called it up and it's always come, but he's tired, his breath's going, and this year he doesn't think he can call it loud enough, while the sky behind the stone burns white gold, the edge of the hill on the horizon is nearly on fire, the whole fort on every rampart faces east towards the stone and you, and he holds out the horn.
+* Take the horn and call up the sun. [took_horn] -> call_end
+* Put your hand on the horn with his, and call it up together. [called_together] -> call_end
+* Step back and let him call it one last time, standing beside him. [let_him] -> night_end
+
+:: the_barrow
+The ditch. Down. Into the mist. White. Cold. Thick. Like walking into a cloud. Up to your shoulders. In heather purple. Barefoot. In the wet grass at the bottom. And you can't see the fort. Or the fire. Or anyone. Just white.
+And then up. The other side. Out of the mist. Onto the open hill. Outside the fort. And there's the barrow. Long. Low. A ridge of grass. Old. Older than everything. And nobody on it. Nobody near it. Nobody at all.
+And you climb it. In heather purple. Onto the top. Along the spine of it. Grass. Wet. And stand. At the east end. Facing the sun.
+And behind you, the fort. Black. With its ramparts. And its fire. And its crowd. All facing east too. But a long way off. You can hear them. Faint. A murmur. Like bees.
+And in front of you, nothing. Fields. Woods. Hedges. Mist in the valleys. White. And the hills. Far. And the sky over them. Gold. Burning. White.
+And the edge of the sun. Just. A point. Of fire. On the horizon.
+? You go down into the thick cold white mist of the ditch like walking into a cloud up to your shoulders barefoot in heather purple on the wet grass at the bottom, unable to see the fort, the fire or anyone, then up the other side out of the mist onto the open hill outside the fort to the long low grass ridge of the barrow, older than everything, with nobody on it or near it, and you climb onto its wet grassy spine to stand at the east end facing the sun with the black fort, its fire and its crowd all facing east too a long way off behind you murmuring faintly like bees, and in front of you nothing but fields, woods, hedges, white mist in the valleys and far hills under a gold, burning, white sky, with the first point of the sun's fire just on the horizon.
+* Stand on the barrow and greet the sun alone. [alone_sun] -> barrow_end
+* Sit down on the barrow and watch the sun come up in silence. [sat_barrow] -> barrow_end
+* Lie on the top of the barrow and let the first light reach you there. [lay_barrow] -> barrow_end

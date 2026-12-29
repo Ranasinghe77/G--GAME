@@ -1,0 +1,51 @@
+== 2 | The Ring | dawn-ring
+
+:: the_east_rampart
+The east rampart. Packed. People sitting on the grass. Shoulder to shoulder. On blankets. On coats. Wrapped up. Facing the stone. And the gold line in the sky behind it. Growing.
+And you walk along the top of it. In heather purple. Barefoot. In the dew. Between them. And they see you. And go quiet. As you pass. And then turn. And watch you go. Along the rampart. Towards the stone. Against the gold.
+And the sky behind you is still dark. And the sky in front is gold. And you're between. Lit from the front. By the coming sun. In heather purple.
+And the people on the rampart start to stand. As you pass. One by one. Not cheering. Just standing. To see.
+And halfway along, two ways. Down. Into the ring. Into the warmth. To the bonfire. Where the musicians are. Where the dancing is starting. Where everyone will see you in the firelight.
+Or on. Down the other side. Outside the rampart. Into the meadow. The dew meadow. Below the stone. Soaked. Silver. Where the old custom is to wash your face in the midsummer dew. And nobody does any more.
+? The east rampart is packed with people shoulder to shoulder on blankets and coats wrapped up facing the stone and the growing gold line behind it, and you walk along its top barefoot in the dew in heather purple between them as they go quiet when you pass and turn to watch you go towards the stone against the gold, the sky dark behind you and gold in front with you lit between by the coming sun, while one by one people stand as you pass, not cheering, just standing to see, until halfway along two ways open: down into the warm ring to the bonfire where the musicians are and the dancing is starting and everyone will see you in the firelight, or on down the outside of the rampart into the silver soaked dew meadow below the stone where the old custom is to wash your face in the midsummer dew, which nobody does any more.
+* Go down into the ring to the bonfire and the music. [to_bonfire] -> the_bonfire
+* Go down the outside into the dew meadow. [to_meadow] -> the_dew_meadow
+* Stand still on the rampart until everyone near you is standing, then go down to the fire. [made_stand] -> the_bonfire
+
+:: the_west_ditch
+The west side. And it's dark still. The night hanging on. Cold. The dew heavier. And quiet. A few people. Walkers. A couple asleep on a blanket. A dog. And the ditch. Outside the rampart. Deep. Steep. Full of long grass. And mist. Lying in it. White. Like milk.
+And you walk along the top of the rampart. In heather purple. Alone. Almost. In the dark. With the fire behind you. And the noise. Faint. And the stars still out. Over here. A few.
+And then the beacon. On the top of the west rampart. A great iron basket. On a pole. Full of wood. Unlit. And beside it, a box. With matches. And a sign. Rhoswen's writing. Lit once a year. At sunrise. Answered by the hills.
+And from here, you can see the other hills. Far away. West. Dark. And on them, other beacons. Waiting. Unlit. For this one.
+And below, in the ditch, in the mist, the other way on. Down. Into the white. And out the far side of the fort. To the long barrow. A mound. Long. Grass. Old. Older than the fort. Where the dead were. Where nobody goes on midsummer. Where the sun comes up, Tegan says, over nothing but fields.
+? The west side is still dark with the night hanging on, cold with heavier dew and quiet, only a few walkers, a couple asleep on a blanket and a dog, the deep steep ditch outside the rampart full of long grass and white milk-like mist, as you walk the rampart top almost alone in heather purple in the dark with the fire and its faint noise behind you and a few stars still out, until you reach the beacon, a great iron basket of unlit wood on a pole with a box of matches and a sign in the warden's writing saying it's lit once a year at sunrise and answered by the hills, and from here you see the dark far western hills with their own unlit beacons waiting for this one, while below in the misty ditch the other way goes down into the white and out the far side of the fort to the long grass mound of the barrow older than the fort, where nobody goes on midsummer and the sun comes up over nothing but fields.
+* Strike a match and light the beacon. [lit_beacon] -> the_beacon
+* Go down into the misty ditch and out to the long barrow. [to_barrow] -> the_barrow
+* Wait by the beacon for Rhoswen to come and light it, and help her. [helped_rhoswen] -> the_beacon
+
+:: the_bonfire
+{if made_stand}
+You stand still on the rampart, in heather purple, until everyone near you is standing, the whole stretch of it, silent, and then you go down into the ring.
+{/if}
+The bonfire. Inside the ring. Roaring. Orange. Gold. Huge. Sparks going up. Into the paling sky. And round it, the music. A fiddle. A drum. A pipe. Old tunes. Fast. And people dancing. In their coats. In their wellies. Round the fire. In a ring. Holding hands.
+And you come down. Off the rampart. Into the firelight. In heather purple. Barefoot. Glowing. And the ring of dancers sees you. And opens. A gap. Two hands. Held out. For you.
+And you take them. And dance. Round the fire. In heather purple. In the heat. The sparks. The music. Faster. And faster. The whole ring of dancers. Spinning. And you in it. And the people on the ramparts above. Watching. Clapping. In time. Stamping.
+And the heat of the fire on your front. And the cold of the dawn on your back. As you spin. Hot. Cold. Hot. Cold.
+And the sky. Behind the stone. Gold. Bright. Brighter. Nearly.
+And the music stops. Suddenly. All at once. And the fiddler points. East. At the stone. And everyone turns.
+? Inside the ring the huge roaring orange and gold bonfire sends sparks up into the paling sky with a fiddle, a drum and a pipe playing old fast tunes as people in coats and wellies dance round it in a ring holding hands, and when you come down off the rampart barefoot and glowing in heather purple into the firelight the dancers open a gap with two hands held out, so you take them and dance round the fire in the heat, sparks and music, faster and faster as the whole ring spins with you in it and the people on the ramparts above clap and stamp in time, the fire hot on your front and the dawn cold on your back as you spin, until with the sky behind the stone gold and brighter, nearly there, the music suddenly stops all at once, the fiddler points east at the stone, and everyone turns.
+* Climb onto a log by the fire to greet the sun over everyone's heads. [on_log] -> sun_end
+* Break from the dancers and run up the east rampart to the stone. [to_stone] -> the_stone
+* Stay in the ring of dancers, hands held, facing the sun together. [held_hands] -> sun_end
+
+:: the_dew_meadow
+The meadow. Below the east rampart. Outside the fort. Long grass. Flowers. White. Yellow. Purple. And all of it soaked. Silver. Every blade. Every petal. Heavy with dew. Shining. In the coming light.
+And you walk into it. In heather purple. Barefoot. And it's cold. Wet. To your knees. Your thighs. Your waist. Soaking you. Silver. And you gasp. And laugh.
+And above you, on the rampart, the people. Looking down. Over the edge. At you. In the meadow. Wading through the dew. In a swimsuit. In the grey light.
+And the old custom. Tegan told you. You kneel. In the dew. And wash your face. With it. With your hands. And it brings you luck for a year. That's what they say. And nobody does it any more. Because it's cold. And silly. And everyone would see.
+And you kneel. In the long wet grass. In heather purple. And put your hands in the dew. Cold. Silver. And lift them. And wash your face. Your neck. Your arms.
+And the rampart above you goes quiet. And then someone climbs down. Into the meadow. An old man. And kneels. And washes his face. And then a woman. And then more. Climbing down. Into the dew. Kneeling. Washing. All round you.
+? The meadow below the east rampart outside the fort is long grass and white, yellow and purple flowers all soaked silver with dew heavy on every blade and petal shining in the coming light, and when you walk into it barefoot in heather purple it soaks you cold and wet to the knees, thighs and waist so you gasp and laugh while people on the rampart look down over the edge at you wading in the grey light, and you kneel for the old custom your friend told you of, washing your face in the midsummer dew for a year of luck, which nobody does any more because it's cold, silly and everyone would see, lifting cold silver dew in your hands to wash your face, neck and arms, until the rampart above goes quiet and an old man climbs down to kneel and wash his face, then a woman, then more, kneeling and washing all round you.
+* Stand up in the dew and walk up to the stone with them following. [walked_stone] -> the_stone
+* Stay kneeling in the dew with them as the sun comes. [stayed_kneeling] -> the_stone
+* Lie back in the wet grass and look up at the gold sky. [lay_back] -> the_stone
