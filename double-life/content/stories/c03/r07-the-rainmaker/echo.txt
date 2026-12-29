@@ -1,0 +1,66 @@
+:: hook
+~ weather
+< Good morning, {name}. The weather. Dry. One lady on the north hill's running her third bath, with the window open
+~ weather
+< I can see your foot on the edge. A hundred and sixty thousand people can see your foot. They've got one cup each
+* > Whoever you are, this is a private bathroom. [leverage+7]
+    < It's got a view
+    < A view works in both directions
+* > Then I'll put up the other one as well. [exposure+7]
+    < Local excitement
+    < Somebody's dropped a cup
+* > THEN COME AND GET IN! [thrill+7]
+    < All of us?
+    < Don't say that. It's a very dry crowd
+
+:: echo_rosaura {if end=rain or end=gates}
+~ weather
+< Ninety-eight point four, {name}. The green pot's a semitone flat since Tuesday. And I've been told to tell you that somebody hung your overalls on the lighthouse, I mean on the water tower
+* > Leave them there. That's a flag. [reputation+7]
+    < I thought so
+    < It's saluting
+* > I know. I took them off up there. [exposure+7]
+    < That's what I'd forecast
+    < I only had the time wrong
+* > AGAIN TONIGHT! EVERYBODY UP! [thrill+7]
+    < Is it going to be dry
+    < No. That's the lovely part
+
+:: echo_nieves {if end=truck or end=forecast}
+~ nieves
+< I'm standing in front of the house with an empty truck. It wouldn't start, I had to sing. Now the whole street's singing. Could you please come to the window so that they stop
+* > What do you deliver when it's empty? [reputation+7]
+    < Me
+    < You've got to sign for it
+* > I'm at the window. With one foot on the edge. [exposure+7]
+    < They haven't stopped
+    < They've started the second verse
+* > SING LOUDER! [thrill+7]
+    < The engine's running
+    < It's driving off. {name}. It's driving off WITHOUT me
+
+:: echo_umbrella {if end=umbrella}
+~ nieves
+< There was a cloud this morning. Fat, with a bit missing at the left. It stayed over the bakery for exactly one minute. I didn't open the umbrella
+* > It took a day longer than I thought. [reputation+7]
+    < It's all right
+    < I was at the window anyway
+* > I had nothing on when I sent it off. [exposure+7]
+    < One could tell
+    < It was quite pink underneath
+* > THERE ARE MORE COMING! [thrill+7]
+    < I've put out all the pots
+    < I've put out a chair
+
+:: echo_bottled {if end=bottled}
+~ prado
+< The front rows are complaining that you looked up too early yesterday. As if there were something up there. There's a lamp up there, {name}. Kindly keep to the count
+* > I thought that it had got dark. [reputation+7]
+    < That's the ceiling
+    < It's always dark
+* > There was something. It smelled of rain. [leverage+7]
+    < Statistically impossible
+    < I've had the vents closed
+* > OPEN THE ROOF! [thrill+7]
+    < It doesn't open
+    < Why does everybody keep asking that
