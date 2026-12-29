@@ -1,0 +1,91 @@
+== 3 | The Bay | sail-bay
+
+:: the_high_point
+{if higher}
+You ask Dougal on the radio to take you higher, out over the boat, and he does, letting out all the rope, until the beach is a ribbon behind you, and the boat is a dot, and you are higher than you've ever been without a floor.
+{/if}
+And then the highest point. The end of the rope. All of it. Out. And you're up. As high as the chute goes. Over the bay. Over the middle. With nothing round you. Nothing at all. Sky. Sea. Wind.
+And it's quiet. Up here. The beach too far to hear. The boat too far. Just the wind. In the chute. Humming. And the gulls. Below you. Below you. Flying under your feet.
+And you can see everything. The whole bay. The whole beach. The town. The hills behind it. The pier. The headland. And behind the headland, the cove. Small. Round. Blue. Empty. With white sand. That you can't see from the beach. That nobody can see from the beach.
+And the sun. Lower now. Getting gold. Over the sea.
+And the radio on your harness crackles. And it's Dougal. Small. Far.
+dougal: Where to? he says. Back along the beach? Or round the headland, over the cove? I can do either. Or I can bring you down. Slowly. Whatever you want.
+? Then comes the highest point at the end of all the rope, as high as the chute goes over the middle of the bay with nothing round you but sky, sea and wind, quiet up here with the beach and the boat too far to hear, just the humming chute and gulls flying under your feet, and you can see everything, the whole bay and beach, the town and the hills behind it, the pier, the headland and behind it a small round blue empty cove of white sand that nobody can see from the beach, as the sun lowers and turns gold over the sea and the radio on your harness crackles with the skipper's small far voice asking where to, back along the beach or round the headland over the cove, he can do either, or bring you down slowly, whatever you want.
+* Ask him to fly you round the headland over the empty cove. [over_cove] -> the_long_flight
+* Ask him to fly you back along the beach one more time. [back_beach] -> the_long_flight
+* Ask him to keep you up here until the sun goes down. [till_sunset] -> the_long_flight
+
+:: the_long_flight
+{if over_cove}
+Dougal swings the boat out, wide, and tows you round the headland, and the beach behind you goes quiet as you disappear behind the rocks, and then the cove opens below you.
+{elif back_beach}
+Dougal swings the boat round, and tows you back along the beach, and they're ready this time, all of them standing, and the wave goes along under you again, bigger, and then he turns you out to sea.
+{elif till_sunset}
+Dougal keeps you up, circling the bay slowly, while the sun gets lower and redder and the beach begins to empty, and you hang there over the water as the afternoon turns to evening.
+{/if}
+And the flight goes on. Long. Slow. The longest flight Dougal says he's ever given anyone. Up and down. Round and round. Over the bay. In papaya. Under the stripes. In the gold light.
+And you stop looking at the beach. And look at the sea. And the sky. And your own feet. Dangling. Over nothing.
+And then the radio crackles again. And it's Dougal. And his voice is different. Quiet.
+dougal: Two choices, he says. I've got two ways to finish this. And then he tells you.
+The cove, he says. I take you round. Over it. And hold you there. Over the empty cove. As long as you like. Nobody sees. Just you. And the gulls.
+Or, he says, the last flight. I'm closing after you. For the summer. You're the last one. I'll bring you down slowly. In front of the beach. At sunset. And fold her up.
+And the chute hums above you. And the sea glitters below.
+? The flight goes on long and slow, the longest the skipper says he's ever given anyone, up and down and round and round the bay in papaya under the stripes in the gold light, until you stop looking at the beach and look at the sea, the sky and your own feet dangling over nothing, and the radio crackles again with his voice quiet and different to say he has two ways to finish this: round over the empty cove and hold you there as long as you like where nobody sees you but the gulls, or the last flight because he's closing for the summer after you, you're the last one and he'll bring you down slowly in front of the beach at sunset and fold her up, as the chute hums above you and the sea glitters below.
+* Ask for the cove. [chose_cove] -> cove_end
+* Ask for the last flight, down in front of the beach. [chose_last] -> last_end
+* Ask for the cove first, and then the last flight down. [cove_then_last] -> last_end
+
+:: sail_beach_end
+You fly the length of the packed beach under the striped parachute, and every person on the sand stands up to wave to you at once.
+{if kicked_legs}
+You kick your legs like you're still running, in papaya, in the air, over the crowd, and the beach roars with laughter, and you laugh too.
+{else}
+You wave to the whole beach with both hands as you rise, in papaya, and the beach waves back, all of it.
+{/if}
+And Dougal tows you. Along the beach. The whole length of it. Close in. Low. Just over the water. From the headland to the pier. And the beach stands up.
+All of it. Every towel. Every deckchair. Every umbrella. Every person. Standing. As you come. And waving. Both arms. Thousands. In one long wave. From one end to the other. Following you. Like the sea following the wind.
+And the noise. Coming up to you. Huge. Warm. A roar. A cheer. A sound like nothing. The whole beach. At once. For you. In papaya. Under the stripes.
+And the pier. Packed. Every rail. Cheering. And the cafe on the front. People on the roof. Waving towels. And the lifeboat station. The crew on the slipway. Waving.
+And you fly over it all. Waving back. With both hands. Laughing. In the sky.
+And when Dougal finally winches you down, slowly, onto the water in front of the beach, the beach runs into the sea to meet you, hundreds of people up to their waists, and lifts you out of the water on their shoulders, chute and all, and carries you up the sand to the deckchair hut, where Agnes is standing on her counter in her sun hat, clapping, and takes your pink ticket, and gives you the best deckchair on the beach.
+!end the_whole_beach
+
+:: winch_end
+The skipper hands you the winch on the boat, and asks you to fly the riders up and down the bay every summer from now on.
+{if winched_dougal}
+You winch Dougal himself up, for once, in papaya, at the winch, and he goes up under the stripes, short and wide and bearded, waving his arms and shouting, and the whole beach cheers him, and you bring him down soft.
+{elif up_last}
+You hand the winch back as the sun gets low and go up yourself last of all, and Dougal winches you up into the gold light, and holds you there, and brings you down, and then gives you the handle back.
+{else}
+You keep winching the riders all afternoon, in papaya, one after another, up and down, feeling every one through the rope.
+{/if}
+And at the end of the day, with the beach emptying, and the sun going down, and the chute folded on the deck, Dougal sits down. Beside you. On the back of the boat. And looks at the winch. And at you.
+dougal: Twenty years, he says. I've run this winch. Every rider. Every summer. And never lost one. And my hands are going. And my back. And he holds up his hands. Brown. Thick. Shaking a little. And I've been looking for someone who can feel them. Through the rope. And you can. I watched you. You felt every one.
+And he takes the whistle off his neck. On its string. And puts it round yours. Over your papaya swimsuit.
+dougal: Next summer, he says. You run the winch. You fly them. You bring them down. And I'll sit in the front. And steer. And blow nothing.
+And the next summer, on the busiest day of the season, the little white boat goes out into the bay with a striped parachute flying high behind it, and in the back, at the winch, with a whistle round her neck, sits a woman in a papaya swimsuit, with her hands on the rope, feeling every rider wave.
+!end the_winch_seat
+
+:: cove_end
+The skipper flies you out round the headland over the empty cove, where nobody can see you but the gulls, and you hang there alone over the blue.
+And Dougal takes you round. The headland. Slowly. And the beach behind you disappears. Behind the rocks. And the noise. And the people. All gone.
+And the cove. Below you. Round. Small. Blue. So blue. Clear. With white sand. And rocks. And nobody. Nobody at all. Not a towel. Not a footprint. Just the sea. Coming in. Going out. White. Slow.
+And Dougal holds you there. Over it. Circling. Slowly. Round and round. Above the empty cove.
+And you hang. In papaya. Under the stripes. In the gold light. With your feet dangling over the blue. And the gulls. Below you. And round you. Curious. Close. Looking at you. With their yellow eyes.
+And nobody else. Not one person. In the whole world. Looking at you. After all day. After the whole beach. Just the gulls. And the sky.
+And it's the freest you have ever felt.
+And you hang over the empty cove until the sun touches the sea, red, and Dougal's voice comes softly on the radio to say he'll have to bring you in soon, and you say not yet, and he says alright, not yet, and keeps you circling there over the blue until the first star comes out above the headland, and nobody on the beach ever finds out where you went.
+!end the_empty_cove
+
+:: last_end
+You fly the very last flight of the summer at sunset as the beach empties, and the striped parachute is folded away for the year.
+{if cove_then_last}
+Dougal takes you round over the empty cove first, and holds you there a while, alone over the blue, and then brings you back round the headland for the last flight down, in front of the beach.
+{/if}
+And Dougal brings you down. Slowly. Slowly. In front of the beach. In the sunset. Red. Gold. On the sea. On the sand. On the stripes. On you. In papaya.
+And the beach is emptying. People packing up. Folding towels. Shaking sand out. Walking up. To the promenade. To the town. Home. And some of them stop. On the steps. And turn. And watch. The last flight. Coming down.
+And it's a little sad. The last flight of the summer. The beach going home. The chute coming down. For the year.
+And it's lovely. The red sea. The slow fall. The warm wind. The quiet. And the few people on the steps. Watching. Waving. Small.
+And your feet touch the water. Warm. And then your legs. And you sit down. In the sea. Gently. Under the chute. Which comes down behind you. Slowly. Folding. Onto the water. Red. Yellow. Blue. Like a flower closing.
+And Dougal brings the boat round, and pulls you in, and the two of you fold the parachute together on the deck as the sun goes down, and motor slowly back into the empty beach, where Agnes is folding the last of her deckchairs, and she unfolds one more, and puts it at the water's edge, and you sit in it, in your papaya swimsuit, with your pink ticket, and watch the last of the light go off the bay.
+!end the_last_flight
