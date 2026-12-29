@@ -1,0 +1,64 @@
+== 3 | The Fire | fire-fire
+
+:: the_torches_lit
+And he takes your torch. And lights a club from it. And another. And another. And another. Four. Burning. And holds them. And looks at you.
+cosmo: Here's what I've never done, he says. I throw. You stand. And on the last throw, I throw the last club to you. And you catch it. By the handle. Not the fire. And throw it back. One throw. That's all.
+And the crowd hears that. Somehow. And passes it back. She's going to catch one. She's going to catch one. All along the quay.
+And outside the ring, Ida picks up her bucket. And holds it. Ready.
+And Linnea is standing again. On her tiptoes.
+And beyond the crowd, beyond the quay, the pier. Long. Dark. Going out into the sea. To the lighthouse. White. With its light going round. Slow. Sweeping the harbour. And a gate at the end of the quay. Open. Onto the pier. With nobody on it. Everyone's here.
+And the drum starts. Fast.
+? He takes your torch, lights four clubs from it, holds them and tells you what he's never done: he throws while you stand, and on the last throw he throws the last club to you to catch by the handle not the fire and throw back, one throw and that's all, which the crowd somehow hears and passes back along the quay that you're going to catch one, while outside the ring the harbour master picks up her bucket and holds it ready and your friend is up on her tiptoes, and beyond the crowd and the quay the long dark pier runs out into the sea to the white lighthouse sweeping its slow light round the harbour, with the gate onto the empty pier open at the end of the quay because everyone's here, as the drum starts fast.
+* Stand in the middle and wait for the four clubs and the last throw. [stayed_four] -> the_four_clubs
+* Step back over the line of torches and slip away to the empty pier. [to_pier] -> the_pier
+* Tell him to throw all four at once round you instead of the catch. [all_four] -> the_four_clubs
+
+:: the_pier
+You step back. Over the line of torches. In scarlet. Out of the ring. And it's over. Just like Ida said. And she nods. And puts down her bucket. And Cosmo looks at you. And bows. Low. With the four clubs burning. And the crowd claps. And turns back to the ring. Because Cosmo is throwing again. For them. Alone.
+And you slip through the crowd. In scarlet. Between the people. Who touch your arm as you pass. And say: Well done. Brave. And let you through. To the edge of the quay. To the gate. Open. Onto the pier.
+And the pier is dark. And long. Old stone. Going out. Into the sea. With the water on both sides. Black. Slapping. Quiet. And the noise of the quay behind you. Fading. The drum. The roar. The crowd.
+And you walk. Out along the pier. In scarlet. In your sandals. Alone. With the warm wind off the sea. And the lighthouse at the end. White. Tall. Its light going round. Over you. Over the harbour. Over the sea.
+And at the bottom of the lighthouse, a door. Open. With iron stairs inside. Going up. And a little sign. Gallery. Open tonight for the festival.
+And behind you, far back, on the quay, the ring of fire. Small now. Gold. With the clubs going up. Tiny. Spinning.
+? You step back over the line of torches out of the ring and it's over just as the harbour master said, so she nods and puts down her bucket and the juggler bows low with his four burning clubs as the crowd claps and turns back to watch him throw alone, while you slip through people touching your arm saying well done and brave to the open gate at the edge of the quay and out along the long dark old stone pier between black slapping water as the drum, roar and crowd fade behind you, walking alone in scarlet in the warm sea wind towards the tall white lighthouse sweeping its light over you, the harbour and the sea, to find its door open at the bottom on iron stairs going up with a little sign saying the gallery is open tonight for the festival, while far back on the quay the ring of fire is small and gold with tiny clubs spinning up.
+* Climb the iron stairs to the lighthouse gallery. [climbed_lighthouse] -> lighthouse_end
+* Sit on the end of the pier with your feet over the water and watch the fire from there. [sat_pier] -> the_last_throw
+* Walk back along the pier to the ring for the finale. [walked_back] -> the_last_throw
+
+:: the_four_clubs
+{if all_four}
+You tell him to throw all four at once, round you, instead of the catch, and he stares at you, and then laughs, and says nobody's ever asked for that either, and tells you to close your eyes.
+{/if}
+And he throws. Four. Up. Into the dark. Spinning. Burning. And round you. Over you. Behind you. Four wheels of fire. Faster than before. Closer than before. So close you can hear them. Feel them. Every pass. A breath of heat. On your shoulder. Your hip. The back of your neck. Your cheek. Gone. Back. Gone.
+And you stand. In scarlet. In the middle. Still. Feet apart. And the fire is everywhere. All round. And you can't see the crowd. Only fire. And gold. And dark. And his face. Through the flames. Calm. Watching you.
+And the drum. Faster. Faster.
+And the crowd. Silent. Silent. Silent.
+And one club goes higher than the others. Much higher. Up. Over the torches. Over the ring. Into the night. Spinning. Slow. Coming down. Towards you.
+And he shouts: Now!
+? He throws four up into the dark spinning and burning round, over and behind you, four wheels of fire faster and closer than before so you hear and feel each pass as a breath of heat on your shoulder, hip, neck and cheek, while you stand still in scarlet in the middle with feet apart and fire everywhere so you can't see the crowd, only fire, gold, dark and his calm face watching you through the flames, as the drum goes faster and the crowd stays silent, until one club goes much higher than the others up over the torches and the ring into the night and comes spinning slowly down towards you, and he shouts now.
+* Catch the falling club by the handle and throw it back to him. [caught_club] -> the_last_throw
+* Stand completely still and let it fall past you into his hand. [stood_still] -> the_last_throw
+* Catch it and keep it, holding it up burning over your head. [kept_club] -> the_last_throw
+
+:: the_last_throw
+{if caught_club}
+You catch it. By the handle. In scarlet. With the fire roaring a hand's width from your fingers. And throw it back. And he catches it. And the four go up again. And the crowd screams like nothing you've ever heard.
+{elif stood_still}
+You don't move. Not an inch. In scarlet. And the club falls past you, a breath of fire past your face, into his hand behind you, and the crowd breathes out in one great sound.
+{elif kept_club}
+You catch it. And keep it. And hold it up over your head, burning, in scarlet, in the middle of the ring, and the crowd goes mad, and Cosmo stands there with three clubs, laughing, and bows to you.
+{elif sat_pier}
+You sit on the end of the pier, in scarlet, with your feet over the dark water, and watch the ring of fire far back on the quay, the clubs spinning up, tiny and gold, and then you get up and walk back for the end.
+{elif walked_back}
+You walk back along the pier, in scarlet, and through the gate, and through the crowd, which parts for you, to the edge of the ring, for the end.
+{/if}
+And then the finale. The drum. Pounding. And Cosmo lights everything. Every club. Every torch. And a hoop. Big. Iron. Wrapped in rags. And sets it alight. A circle of fire. As tall as a person. And holds it up. In the middle of the ring.
+And looks at you. In scarlet. And at the hoop. And at you.
+And the crowd sees what he means. And goes quiet. Completely. Waiting.
+And Ida, at the edge, with her bucket, doesn't move.
+And Cosmo says: Last one. Walk through it. Slowly. Or don't. Either way, it's the end.
+And the hoop roars. In the middle of the ring. Gold. Huge. And beyond it, through the circle of fire, the dark harbour. The boats. The lights. The sea.
+? Then comes the finale with the drum pounding as he lights every club, every torch and a big iron hoop wrapped in rags into a person-tall circle of fire that he holds up in the middle of the ring, looking from you in scarlet to the hoop and back so that the crowd sees what he means and goes completely quiet waiting while the harbour master at the edge with her bucket doesn't move, and he says last one, walk through it slowly or don't, either way it's the end, as the hoop roars huge and gold in the middle of the ring with the dark harbour, its boats, lights and sea, beyond it through the circle of fire.
+* Walk slowly through the burning hoop. [through_hoop] -> ring_end
+* Take a burning club from him and stand beside him at the hoop. [beside_cosmo] -> partner_end
+* Stand still in the ring and watch the torches go out one by one. [watched_out] -> torches_end
