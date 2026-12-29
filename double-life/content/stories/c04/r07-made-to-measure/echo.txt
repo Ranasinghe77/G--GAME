@@ -1,0 +1,66 @@
+:: hook
+~ tailor
+< First impression, {name}: cool, closed, chalk on the nose. I'd like to make you a dress. It's going to be made of glass. It breaks if you get warm
+~ tailor
+< There are a hundred bubbles on it. I give you about four minutes
+* > I never get warm. Ask anybody. [leverage+7]
+    < I did ask
+    < They all said it very quickly
+* > And what does one wear under it? [exposure+7]
+    < That's exactly the question
+    < Number one's just burst, and it's still in the box
+* > MAKE IT TWO HUNDRED! [thrill+7]
+    < Oh
+    < Open a window
+
+:: echo_clothilde {if end=corks or end=nose}
+~ tailor
+< It's Marchand, with an H, {name}. I walked through your office at noon, you weren't there. It still smelled of you in the curtains. Fig. Has something happened that I ought to know about?
+* > I put the heating on. [reputation+7]
+    < So that's what it was
+    < I thought it was June
+* > I'd been sitting at the window. With nothing on. [exposure+7]
+    < South side
+    < One can taste the sun in it
+* > COME AND SMELL FOR YOURSELF! [thrill+7]
+    < I'm sixty-six
+    < I'm on the stairs
+
+:: echo_ilan {if end=breath or end=hundredth}
+~ ilan
+< The one over the bed rang just now. Nobody's home. I'm at work, you're at work. Who was that
+* > I was thinking about you. In a meeting. [reputation+7]
+    < At ten past three
+    < I burnt myself at ten past three
+* > I had to open two buttons. In front of everybody. [exposure+7]
+    < That's why it was such a high note
+    < They heard it across the canal
+* > RING IT BACK! [thrill+7]
+    < With what
+    < Oh. Yes. One moment, I'll just close the workshop
+
+:: echo_vintage {if end=vintage}
+~ ilan
+< The old man says I hold my breath too long. I told him I'm saving it for somebody. He's given me the day off
+* > I turned it today. It's still fizzing. [reputation+7]
+    < Good
+    < So am I
+* > I go down there without a lamp. Without anything. [exposure+7]
+    < I dropped one just now
+    < It was a good one, too
+* > FOUR DOWN, SIX TO GO! [thrill+7]
+    < I've got it chalked up on my arm
+    < I don't wash that arm
+
+:: echo_glass {if end=glass}
+~ octave
+< The technician reports a fault, {name}. Last night at eleven the dial went up by half a degree. Was there anything?
+* > No. Nothing at all. [reputation+7]
+    < Splendid
+    < Then I'll have the dial replaced
+* > I was thinking of something. [exposure+7]
+    < With the greatest respect
+    < Kindly don't
+* > TURN THE COOLING OFF! [thrill+7]
+    < One would hear it then
+    < All hundred of them
