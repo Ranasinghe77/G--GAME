@@ -1,0 +1,86 @@
+== 4 | The Leap | haha-leap
+
+:: the_keepers_lodge
+{if waited_bench}
+You sit on the bench in the lodge garden in rose, drying in the sun among the hollyhocks, until Lysander comes slowly along the bank with his stick and his pole, and smiles to see you there.
+{/if}
+The lodge. Inside. Cool. Dark. Smelling. Of woodsmoke. And leather. And dog. And on the walls. Poles. Old. Ash. Dark. Each one. Labelled. With a year. And between them. Photographs. Brown. Faded. Of the ha-ha. Of the lawn. Packed. In other hats. Other years. And of people. Vaulting. Mid-air. At the top. Of poles. Over the ditch.
+And one. Bigger. In the middle. A man. Thirty. Lean. At the top. Of a pole. Over the widest stretch. By the oak. Laughing. Lysander.
+And beside it. Another. Smaller. Newer. Faded. Less. A woman. In an apron. At the top. Of a pole. Mid-vault. Grinning. Wild. And under it. In pencil. E. F. Every summer. Shh.
+And Lysander. In the doorway. Seeing. What you're looking at. And laughing. Softly.
+lysander: Edwina, he says. The gardener. Thirty years. She vaulted it. Every summer. At dawn. Before the lawn. Was mown. Thinks nobody knew.
+And he takes. His own pole. Off his shoulder. Dark. Polished. Fifty years. Of hands.
+? Inside, the cool dark lodge smells of woodsmoke, leather and dog, its walls hung with old dark ash poles each labelled with a year between brown faded photographs of the ha-ha and the packed lawn in other hats and other years with people caught mid-air at the tops of poles over the ditch, the biggest in the middle showing a lean laughing thirty-year-old at the top of a pole over the widest stretch by the oak, the old keeper, and beside it a smaller, less faded one of a woman in an apron grinning wildly mid-vault with E. F., every summer, shh written under it in pencil, as the old keeper in the doorway sees what you're looking at and laughs softly to say the gardener vaulted it every summer at dawn for thirty years before the lawn was mown and thinks nobody knew, then takes his own dark pole polished by fifty years of hands off his shoulder.
+* Take the pole from him with both hands. [took_pole] -> pole_end
+* Ask him to teach you to vault the widest stretch next year. [asked_teach] -> pole_end
+* Promise to keep Edwina's secret, then take the pole. [kept_secret] -> pole_end
+
+:: the_last_leap
+And you. Staying. With Lysander. On the park side. In rose. On the grass. By the beginners' stretch. Watching. The vaulters. All afternoon. One. By one. Running. Planting. Rising. Stopping. Wobbling. And going. Over. Or. In. Mostly. In. And the lawn. Above. Roaring. Each one. Over. Or in.
+And you. Vaulting. Too. Again. And again. In rose. Better. Each time. Over. Over. In. Over. And the lawn. Knowing you. Now. Chanting. As you run. And Lysander. Beside you. On a shooting stick. Calling. Advice. And grinning.
+And the clouds. Coming. Grey. Over the house. And the light. Going. And the first drops. Of rain. Big. Warm. And the lawn. Starting. To pack. Rugs. Umbrellas. Up.
+And Lysander. Getting up. And taking. His own pole. Off his shoulder. Dark. Polished. Fifty years.
+lysander: One more, he says. Mine. Last of the day. Last for me. And he hands it. To you.
+? You stay with the old keeper on the park side in rose on the grass by the beginners' stretch all afternoon watching the vaulters one by one run, plant, rise, stop, wobble and go over or, mostly, in, the lawn above roaring each one, and you vault too, again and again, better each time, over, over, in, over, until the lawn knows you and chants as you run while the old keeper calls advice from a shooting stick, grinning, and then grey clouds come over the house, the light goes and the first big warm drops of rain fall as the lawn starts packing up rugs and putting up umbrellas, and the old keeper gets up, takes his own dark pole polished by fifty years off his shoulder, says one more, his, last of the day and last for him, and hands it to you.
+* Run at the ditch in the rain with the old keeper's pole. [ran_rain] -> broken_end
+* Wait for the lawn's chant before you run with his pole. [waited_chant] -> broken_end
+* Let Lysander set your hands on his pole one last time, then run. [set_hands] -> broken_end
+
+:: widest_end
+You vault the widest stretch of the ha-ha with the old ash pole and land on the far bank, and the whole great lawn rises roaring off its rugs.
+{if let_go}
+You kick once, hard, in rose, and let go of the pole at the top, and fly the last of the ditch with nothing in your hands.
+{elif climbed_top}
+You climb the last foot of the pole, in rose, and lean right out over the bank, and the pole tips under you like a falling tree.
+{else}
+You throw your weight forward, in rose, and the pole tips slowly, then faster, towards the park.
+{/if}
+And the bank. Coming. Up. And you. Landing. On it. Feet. First. Then. Hands. Then. Rolling. Over. On the grass. In rose. On the far side. Of the widest stretch. Dry. Except. Your feet. Over.
+And the pole. Falling. Behind you. Splash. Into the ditch. And the lawn. Above. Going. Silent. For one second. And then.
+Exploding. Hundreds. All along. The edge. On their feet. Off their rugs. Roaring. Stamping. Throwing. Hats. Into the air. Off the edge. Of the lawn. Into the ditch. Hats. Floating. Everywhere. And the band. On the terrace. Far. Up. Starting. To play. Something. Triumphant. Badly.
+And the deer. Scattering. And coming. Back. Curious.
+And Lysander. On the bank. Beside the old stone. Laughing. Tears. Running. And holding. Out. His hand. And you. Taking it. And standing up. In rose. Grass. On you. Mud. On you. And him. Saying: Fifty years. Fifty years.
+And Tansy. Above. On the lawn's edge. Screaming. And Edwina. Beside her. In her apron. Clapping. Quietly. And smiling. Like someone. Who knows.
+And that autumn a second stone is set in the bank by the oak beside the first, with the date and your initials carved in it, and every open day after that the great lawn crowds down to the widest stretch in the afternoon to watch you vault it in your rose madder swimsuit, and the trustees keep the estate open.
+!end the_widest_leap
+
+:: pole_end
+The old deer keeper puts his own ash leaping pole in your hands and asks you to run the ha-ha leap every open day from now on.
+{if kept_secret}
+You promise Lysander you will never tell a soul about the gardener's dawn vaults, in rose, and he laughs and says that is the first rule of the ha-ha.
+{elif asked_teach}
+You ask Lysander to teach you to vault the widest stretch, in rose, and he says he will, every morning before the lawn is mown, like someone else he knows.
+{/if}
+And the pole. In your hands. Dark. Smooth. Heavy. Warm. From his shoulder. Fifty years. And Lysander. Letting go.
+lysander: Fifty years, he says. I've run the leap. Every open day. The rack. The poles. The lawn. Shouting. And I'm done. My knees. He laughs. And you. Came in. Rose. And went. Over. And in. And over again. And laughed. Every time. That's the whole thing. That's all it is.
+And he takes. Down. From the wall. A rope. Old. And a whistle. And a book. Small. Black. Of names. Fifty years. Of vaulters. Over. And in. And hands it all. To you.
+lysander: Run it, he says. Every open day. Teach them. Run hard. Plant early. Climb fast. And laugh. When you go in.
+And Tansy. At the door. Out of breath. Hearing. And laughing. And crying. And saying: I'll put it on the posters.
+And every open day after that you run the ha-ha leap in your rose madder swimsuit with Lysander's old dark pole and his book of names, standing on the park bank calling the vaulters in, and Lysander sits on a chair at the top of the lawn's edge with Edwina beside him, and the two of them argue all afternoon about who vaulted it better.
+!end the_keepers_pole
+
+:: lake_end
+You swim the ditch to its far end where it opens into the estate lake, and float alone among the lilies while open day goes on far up the lawn.
+And you. Slipping. Into the ditch. In rose. Cool. Green. And swimming. Past the lodge. Under the beeches. And the ditch. Widening. Round you. And the banks. Falling. Away. And the light. Opening. And you. Out. Into the lake.
+Wide. Flat. Green. Gold. Warm. On top. Cold. Below. And lilies. Everywhere. Round you. Pads. Big. Flat. Green. And flowers. White. Pink. Open. In the sun. And dragonflies. Blue. Hanging. Over them. And you. Swimming. Slowly. Among them. In rose. Like one of them.
+And floating. On your back. Among the lilies. Arms. Out. And the sky. Above. Blue. With clouds. Building. Far. In the west. And the noise. Of open day. Far. Behind. Through the trees. Cheers. Faint. Thin. For a vault. You'll never see. And a brass band. Very. Far.
+And nobody. Here. Nobody at all. A whole county. On a lawn. And you. On a lake. Among the lilies. At the end of the ha-ha. Alone.
+And it's the freest you have ever felt.
+And you float alone among the lilies of the estate lake in your rose madder swimsuit all afternoon while open day roars on up the great lawn, and when the first drops of rain come you swim back up the ha-ha under the beeches to the lodge, where Lysander is sitting on his bench with a towel over his arm, as if he knew exactly where you'd gone.
+!end the_lake_end
+
+:: broken_end
+The old keeper's ash pole snaps on the last leap of the day, and you sit on the ha-ha wall with him holding the two halves as the lawn goes home.
+{if waited_chant}
+You wait in the rain until the lawn starts chanting your run, in rose, and then you go.
+{elif set_hands}
+Lysander sets your hands on his pole, in rose, one high and one low, the way he held it at thirty, and then you go.
+{else}
+You run at the ditch in the rain, in rose, with the old keeper's pole.
+{/if}
+And the plant. And the pole. Going. Up. And you. Climbing. And at the top. Over the middle. A sound. A crack. Loud. Sharp. Like a shot. And the pole. Breaking. In your hands. In half. And you. Falling. Straight. Down. Into the ditch. With both halves. Splash.
+And coming. Up. Laughing. Spluttering. Holding. The halves. Up. And the lawn. Above. In the rain. Gasping. And then. Roaring. With laughter. And applauding. And then. Seeing. Lysander's face. And going. Quiet.
+And it's sad. It is. His pole. Fifty years. Broken. On its last leap. His last leap. In the rain. And the lawn. Packing up. And going. Home. Up the slope. Under umbrellas. In a long line.
+And it's lovely. Because Lysander. Laughing. Suddenly. And sitting. Down. On the ha-ha wall. In the rain. His legs. Over the ditch. And holding. Out. His hands. For the halves. And you. Climbing. Out. And sitting. Beside him. In rose. Wet. And him. Holding. One half. And you. The other. And him. Saying: Fifty years. And it waited. For you. To break it. Not me. And Edwina. Coming. Down. The lawn. In the rain. In her apron. With an umbrella. And sitting. On his other side. And all three. Of you. Laughing.
+And you sit on the old ha-ha wall in the rain in your rose madder swimsuit beside the old keeper and the gardener, holding half of his broken pole each, as the open day goes home up the lawn, and that winter the two halves are hung crossed on the lodge wall above the photographs, with the date and both your names written under them in pencil.
+!end the_broken_pole

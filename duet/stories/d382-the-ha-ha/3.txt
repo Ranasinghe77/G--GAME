@@ -1,0 +1,54 @@
+== 3 | The Park | haha-park
+
+:: the_park_side
+{if vault_first}
+You come up the far bank of the ha-ha into the deer park in rose, wet to the waist from your vault, with the pole over your shoulder.
+{else}
+You come off the plank into the deer park in rose, dripping from the ditch, with half the lawn following you over.
+{/if}
+The park. Wide. Rolling. Green. With oaks. Huge. Old. Alone. Here. And there. And the deer. Everywhere. Grazing. Lying. In the shade. And looking. Up. At you. In rose. Among them. And not. Moving. Away. Tame. Curious. One. Coming. Close. And sniffing. Your hand.
+And behind you. The ha-ha. And above it. The lawn. Its edge. Lined. All. Along. With faces. Hundreds. And from here. From the park. You can see. The trick. The lawn. Stopping. In the air. At the top. Of the wall. And them. All. Standing. On the edge. Of it. Looking. Down. Into the park. At you.
+And Lysander. Coming. Over the plank. With his stick. Slowly. And Tansy. Behind him. And they. Pointing. Three ways.
+lysander: The widest stretch, he says. Down there. By the oak. Where I cleared it. Fifty years ago. Nobody since.
+And Tansy. Pointing. Along the ditch. The other way. Into the trees. Where it runs. To the lake. And the keeper's lodge. Among the trees.
+And Lysander's own pole. Old. Dark. Ash. Polished. By hands. On his shoulder. And the afternoon. Going. Gold. And clouds. In the west. Grey. Building.
+? Whether you vaulted over or crossed the plank, you come up into the wide rolling green deer park in rose among huge lone old oaks and deer grazing and lying in the shade who look up at you and don't move away, tame and curious, one coming close to sniff your hand, and looking back you see the trick of the ha-ha from the park side, the lawn stopping in the air at the top of the wall with hundreds standing along its edge looking down into the park at you, while the old keeper comes slowly over the plank with his stick and your friend behind him, both pointing three ways, the widest stretch down by the oak where he cleared it fifty years ago and nobody since, along the ditch the other way into the trees where it runs to the lake past the keeper's lodge, or nowhere at all, with his own old dark polished ash pole on his shoulder, the afternoon going gold and grey clouds building in the west.
+* Go down to the widest stretch by the oak. [to_widest] -> the_widest_stretch
+* Walk along the ditch into the trees towards the lake and the lodge. [to_trees] -> the_far_park
+* Stay with Lysander and watch the others vault until the clouds come. [stayed] -> the_last_leap
+
+:: the_widest_stretch
+The oak. Huge. Hollow. Ancient. Its branches. Wide. As a house. And under it. The ditch. Wider. Here. Much. Wider. Twice. The beginners' stretch. More. And deeper. Darker. And the wall. On the lawn side. Higher. And the lawn's edge. Above it. Packed. Tighter. Than anywhere. Everyone. Who heard. Coming. Down. To this end. To see. Hundreds. Leaning. Over.
+And on the park side. A run-up. Grass. Flat. Worn. By fifty years. Of runs. And a mark. Old. On the bank. A stone. Set. In the grass. With a date. Carved. And initials. L. T.
+And Lysander. Beside you. Looking. At the stone. And at you. In rose. And at the ditch.
+lysander: Run hard, he says. Plant early. Climb fast. And don't. Look down.
+And he hands you. Not a rack pole. His own. Dark. Polished. Longer. Heavier.
+And the lawn. Above. Going. Silent. And the deer. Under the oak. Watching. And the clouds. Behind. Grey. Closer.
+? The huge hollow ancient oak spreads branches wide as a house over a stretch of ditch far wider than the beginners' stretch, twice as wide and more, deeper and darker, with the wall on the lawn side higher and its edge packed tighter than anywhere as hundreds who heard come down to this end to lean over and watch, while on the park side a flat run-up of grass worn by fifty years of runs ends at an old stone set in the bank carved with a date and the initials L. T., and the old keeper looks at the stone, at you in rose and at the ditch to say run hard, plant early, climb fast and don't look down, handing you not a rack pole but his own, dark, polished, longer and heavier, as the lawn above goes silent, the deer under the oak watch and the grey clouds come closer behind.
+* Run as hard as you can and plant the pole early. [ran_hard]
+    You run. As hard. As you can. And plant. The pole. Early. In rose. Into the dark water. Deep. And jump.
+* Take a long slow breath, look up at the lawn, then run. [breathed]
+    You take. A long. Slow. Breath. And look. Up. At the lawn. In rose. Hundreds. Silent. Looking. Back. And then. You run.
+* Touch the old stone for luck before you run. [touched_stone]
+    You touch. The old stone. For luck. Before you run. In rose. The carved letters. Cold. And Lysander. Watching. And then. You run.
+-> the_widest_vault
+
+:: the_widest_vault
+And the pole. Up. With you. Climbing. In rose. Hand. Over hand. As it rises. Slow. Heavy. Into the air. Over the wide dark water. Higher. Than the lawn's edge. And the lawn. Level. With you. Faces. Close. Mouths. Open. And the pole. Upright. And stopping. Wobbling. In the middle. Over the widest stretch. Of the ha-ha. And you. At the top. Clinging.
+And the whole lawn. Holding. Its breath. Hundreds. And the deer. And the oak. And the clouds.
+And you. Kicking. Leaning. Towards the park. With everything.
+? The pole rises with you climbing hand over hand in rose as it swings slowly and heavily up into the air over the wide dark water, higher than the lawn's edge, so that the lawn is level with you, faces close and mouths open, until the pole stands upright and stops, wobbling in the middle over the widest stretch of the ha-ha with you clinging at the top while the whole lawn, hundreds of them, the deer, the oak and the clouds hold their breath, and you kick and lean towards the park with everything you have.
+* Throw your weight forward and ride the pole down to the far bank. [threw_weight] -> widest_end
+* Climb the last foot of the pole and lean right out over the bank. [climbed_top] -> widest_end
+* Kick once, hard, and let go at the top to leap for the bank. [let_go] -> widest_end
+
+:: the_far_park
+The trees. Along the ditch. Beech. Tall. Grey. Smooth. And shade. Green. Cool. After the lawn. And the ditch. Beside you. Running. On. Into the wood. Green. Still. And the noise. Of open day. Behind. Fading. Cheers. Music. A brass band. Somewhere. On the terrace. Far.
+And you. Walking. Along the bank. In rose. Barefoot. On beech leaves. Old. Soft. Brown. And a few people. Following. And then. Fewer. And then. Only Tansy. And then. Not even her. She's gone back. Laughing. For the vaulting.
+And ahead. Through the trees. Two things.
+The keeper's lodge. Small. Stone. Thatched. With a garden. And a bench. And a door. Open. And inside. On the wall. Poles. Old. Dark. And photographs. Framed.
+And beyond it. The ditch. Widening. Opening. Into light. Into water. Wide. Flat. Green. With lilies. The lake. The estate lake. Where the ha-ha. Ends. And nobody. There. Not a boat. Not a soul. Lilies. White. Pink. And dragonflies. And light.
+? The trees along the ditch are tall smooth grey beeches casting green cool shade after the lawn while the ditch runs on beside you still and green into the wood and the noise of open day fades behind you, cheers and a brass band somewhere far off on the terrace, and you walk along the bank in rose barefoot on old soft brown beech leaves with a few people following, then fewer, then only your friend, then not even her as she goes back laughing for the vaulting, until ahead through the trees you see two things, the small thatched stone keeper's lodge with a garden, a bench and an open door showing old dark poles and framed photographs on the wall, and beyond it the ditch widening into light and water, the wide flat green estate lake where the ha-ha ends, with white and pink lilies, dragonflies and light and not a boat or a soul.
+* Slip into the ditch and swim out into the lake among the lilies. [to_lake] -> lake_end
+* Go into the keeper's lodge and look at the photographs. [to_lodge] -> the_keepers_lodge
+* Sit on the lodge bench until Lysander comes along the bank. [waited_bench] -> the_keepers_lodge
