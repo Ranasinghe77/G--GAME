@@ -1,0 +1,19 @@
+== 3 | The Eighteenth | golf-eighteen
+
+:: the_eighteenth
+{if ball_sea}
+You hit the ball into the sea on purpose, in apricot, and the beach below cheers as it plops in, and you putt a new one along the wall to the hole, and then go on round to the eighteenth.
+{elif touched_up}
+You pick up a brush and touch up a castle tower on your way, in apricot, a quick grey stroke, and Ivor watches you from the shed door and nods, and you run to the eighteenth with grey on your fingers.
+{elif putted_wall}
+You putt the long narrow green along the wall, in apricot, the beach below holding its breath, and the ball creeps along the edge and drops in, and you go on round to the eighteenth.
+{/if}
+The eighteenth. The last hole. Back. At the front. By the gate. And the railings. Round it. Packed. Packed. Five deep. Ten. The whole promenade. Stopped. And the course. Behind. Full. People. Who've played. Standing. On every hole. To watch.
+And the hole. A whale. Huge. Painted. Blue. With its mouth. Open. And the ball. Has to go. In its mouth. Up a ramp. One shot. And if it goes in. A bell. Rings. In its tail. And it spouts. Water. Out of its blowhole. And you win. A free game. For life.
+And Dulcie. Beside it. Sixty-three. Round. Rosy. In a sun hat. With the charity tin. Huge. Rattling. And the scorecards. And saying: Nobody's rung the bell. Today. Not once. Not all day.
+And Peony. On the gate. Grinning. Biting her nails.
+And Ivor. Coming. Slowly. Round the course. From the back. With his trowel. In his pocket. And standing. By the whale. And looking. At you.
+? Whether you hit a ball into the sea on purpose to cheers from the beach before putting a new one along the wall, touched up a castle tower with a quick grey stroke while the old plasterer nodded from his shed door, or putted the long narrow green with the beach holding its breath until the ball crept along the edge and dropped in, the last hole waits back at the front by the gate with the railings packed five and ten deep and the whole promenade stopped, the course behind full of people who've played standing on every hole to watch, and the eighteenth is a huge painted blue whale with its mouth open where the ball has to go up a ramp in one shot, so a bell rings in its tail, water spouts from its blowhole and you win a free game for life, while the round rosy sixty-three-year-old charity organiser in a sun hat beside it rattles a huge charity tin with the scorecards to say nobody has rung the bell today, not once, not all day, your friend on the gate grins biting her nails and the old plasterer comes slowly round the course from the back with his trowel in his pocket to stand by the whale and look at you.
+* Line up the putt slowly and hit it with everything. [everything] -> hole_end
+* Close your eyes and putt. [eyes_closed] -> hole_end
+* Look at Ivor beside the whale before you putt. [looked_ivor] -> trowel_end
