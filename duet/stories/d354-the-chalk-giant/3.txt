@@ -1,0 +1,29 @@
+== 3 | The Summit | chalk-summit
+
+:: the_summit
+{if up_summit}
+You push the barrow on up to the summit, in primrose yellow, and then all afternoon you carry chalk up and down between the summit and the giant until his last lines are done below, and the sun is low.
+{/if}
+The summit. The top. Of the hill. Flat. Small. Grass. Short. Warm. And the stone. Grey. Old. Alone. Standing. Leaning. And the view. Everything. The valley. Both ways. Green. Gold. In the low sun. The river. The villages. The road. Packed. And below you. On the slope. The giant. White. Shining. All of him. Done. Except.
+The line. Above his head. Old. Faint. Green. Grassed. A curve. Like a crown. Or a halo. Or a hat. And nobody. Knows which. Silas says.
+And the volunteers. Coming. Up. Fifty. Now. Sixty. With the last buckets. The last chalk. And kneeling. Along the line. In a row. And you. In the middle. In primrose yellow. White. With chalk. Scrubbing. The grass. Off. The old line. And under it. Chalk. Old. Older. Than anything.
+And the sun. Going. Down. Gold. Behind the hill. Behind you. And the giant. Below. Glowing. In it. Gold. White.
+And Silas. At the stone. Leaning. On his crook. Watching. You. And the line. And the valley. And his hand. On the stone. And something. In his face.
+? Whether you pushed the barrow on up and carried chalk up and down all afternoon until the giant's last lines were done below and the sun was low, or came up from his feet, the small flat summit at the top of the hill has short warm grass and the old grey leaning stone alone, with the view of everything, the valley both ways green and gold in the low sun, the river, the villages and the packed road, and below you on the slope the whole giant white and shining and done except the old faint green grassed line above his head, a curve like a crown, a halo or a hat that nobody knows, the old shepherd says, while sixty volunteers come up with the last buckets and chalk to kneel in a row along it with you in the middle in primrose yellow white with chalk scrubbing the grass off the old line down to chalk older than anything, as the sun goes down gold behind the hill behind you and the giant below glows gold and white in it, and he leans on his crook at the stone watching you, the line and the valley with his hand on the stone and something in his face.
+* Pack the very last lump of chalk into the line and ram it home. [last_lump] -> giant_end
+* Go to Silas at the stone and ask him what the line is. [asked_line] -> crook_end
+* Stand on the summit and wave down to the whole valley before the last lump. [waved_summit] -> giant_end
+
+:: the_spring
+{if both}
+You push the barrow up to the giant and come back down the track to the hollow, in primrose yellow, white with chalk, as the cloud in the west grows.
+{/if}
+The hollow. Deep. Green. Cool. After the hill. Trees. Beech. Over it. And ferns. And at the bottom. The spring. Coming. Out. Of the chalk. Clear. Bubbling. Cold. Into a pool. Round. Small. Stone. Edged. Old. And the water. Clear. So clear. You see. Every pebble. White. On the bottom. And nobody. Nobody at all. And quiet. After the hill. And the valley. Out of sight.
+And the chalk. On you. White. All over. And the pool. Cold. Clear. Waiting.
+And then. Silas. Coming. Down. Into the hollow. Slowly. With his crook. And his face. Grey. Looking. Up. At the sky. Through the trees. The cloud. Black. Now. Over the hill. And the first. Drop. On a leaf.
+silas: Rain, he says. On fresh chalk. And he sits. Down. On a stone. By the spring. Heavily. It'll wash. Half of it. Off him. Before it sets.
+And the thunder. Far off. Rolling.
+? Whether you pushed the barrow up and came back down the track white with chalk as the cloud grew, or came straight down, the deep green cool hollow under beech trees and ferns holds the spring coming clear, bubbling and cold out of the chalk at the bottom into a small round old stone-edged pool so clear you see every white pebble on its bottom, with nobody at all and quiet after the hill and the valley out of sight, the chalk white all over you and the cold clear pool waiting, until the old shepherd comes slowly down into the hollow with his crook and a grey face looking up through the trees at the cloud now black over the hill as the first drop hits a leaf, saying rain on fresh chalk, sitting down heavily on a stone by the spring to say it will wash half of it off him before it sets, while thunder rolls far off.
+* Slip into the cold clear spring pool and wash the chalk off. [into_spring] -> spring_end
+* Sit down beside Silas by the spring and wait for the rain with him. [sat_silas] -> rain_end
+* Run back up to the giant to cover the fresh lines with the others. [ran_cover] -> rain_end
