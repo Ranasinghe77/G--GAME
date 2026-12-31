@@ -1,0 +1,42 @@
+== 3 | The Auction | fish-auction
+
+:: the_auction_ring
+{if herring_high}
+You come back into the hall with your one perfect herring held high, in silver blue, glittering with scales, and the town clears a path for you to the ring.
+{elif slid_box}
+You follow your box to the auction table across the wet floor, in silver blue, and the town clears a path for you to the ring.
+{else}
+You come to the auction ring, in silver blue, with the town packed round it.
+{/if}
+The ring. In the middle. Of the hall. A space. Cleared. On the wet floor. And the boxes. In rows. Round it. Silver. On ice. And the buyers. In white coats. Caps. With notebooks. Standing. Round the boxes. Hard. Faces. Quick. Eyes. And round them. The town. Hundreds. Packed. To the walls. Standing. On crates. On the gutting benches. Silent.
+And the table. Wooden. Raised. Old. Scrubbed. White. And Murdo. On it. Climbing. Slowly. With help. And standing. In his white coat. With his bell. And the hall. Silent.
+And he rings. And opens. His mouth. And the chant. Coming. Out. Fast. Rolling. Like water. Over stones. And the buyers. Nodding. Lifting. Fingers. And the boxes. Selling. One. After another. Bang. Bang. And the hall. Cheering. Every sale. And Murdo. Chanting. On. And on. And his voice. Going. Thinner. And thinner. And cracking. And stopping. And him. Coughing. Hard. And sitting. Down. On the table. And the hall. Silent.
+And Annag. Looking. At you. And at the table. And at the gutting sheds. Out the back. And the harbour. Beyond.
+? Whether you came back with your herring held high, followed your box across the floor or simply came to the ring, the auction ring is a cleared space on the wet floor in the middle of the hall with rows of silver boxes on ice round it and hard-faced quick-eyed buyers in white coats and caps with notebooks standing round them, hundreds of the town packed silent to the walls behind on crates and gutting benches, and the old auctioneer climbs slowly with help onto the raised old scrubbed white wooden table and stands in his white coat with his bell in the silent hall, rings and opens his mouth so the chant comes out fast and rolling like water over stones as the buyers nod and lift fingers and box after box sells, bang, bang, the hall cheering every sale while he chants on and on with his voice going thinner and thinner until it cracks and stops and he coughs hard and sits down on the table in the silent hall, and your friend looks at you, at the table, at the gutting sheds out the back and the harbour beyond.
+* Climb up onto the auction table beside Murdo. [up_table] -> the_top_table
+* Go out the back through the gutting sheds towards the harbour. [to_sheds] -> the_gutting_shed
+* Help Murdo down off the table, then climb up yourself. [helped_murdo] -> the_top_table
+
+:: the_gutting_shed
+The shed. Long. Steel. Benches. Wet. Running. Water. Everywhere. Cold. And the gutters. Women. And men. In aprons. Rubber. Long. And gloves. And knives. Small. Quick. Flashing. And the herring. On the benches. Silver. And the gutters. Talking. Laughing. Singing. Not looking. At their hands. And their hands. Flying.
+And they see you. In silver blue. Come in. Scales. On you. Frost. On you. And they stop. And laugh. And one. Old. Tiny. Fierce. Holding up. Her knife. And saying: Come on. Show us. And everyone. Laughing.
+And she shows you. Slowly. On one herring. Quick. Quick. Done. And you. Trying. Slowly. Badly. And the shed. Howling. And her. Taking. Your hand. And guiding it. And again. Better. And the shed. Clapping. Wet. Gloves. Slapping.
+And through the shed's back door. The harbour. Quiet. On this side. The far quay. And the steps. Stone. Going. Down. Into the water. Green. And a boat. Coming. In. Last. Slowly. Alone. High. In the water. Too high. Empty.
+? The long shed has wet steel benches with cold running water everywhere and gutters, women and men in long rubber aprons and gloves with small quick flashing knives working the silver herring on the benches, talking, laughing and singing without looking at their flying hands, until they see you come in in silver blue covered in scales and frost and stop and laugh, and a tiny fierce old woman holds up her knife to say come on, show us, as everyone laughs, showing you slowly on one herring, quick, quick, done, while you try slowly and badly and the shed howls until she takes your hand and guides it again, better, and the shed claps with wet gloves slapping, and through the shed's back door the far quay of the harbour lies quiet on this side with stone steps going down into green water, and a last boat comes in slowly and alone, riding too high in the water, empty.
+* Thank the old gutter and walk out to the harbour steps. [to_steps]
+    You thank. The old gutter. And walk. Out. To the harbour steps. In silver blue. And she nods. And says: Come back. I'll make you. Quick. And the shed. Cheering. You out.
+* Gut one more herring by yourself, fast, for the shed. [gutted_fast]
+    You gut. One more herring. By yourself. Fast. For the shed. In silver blue. Quick. Quick. Done. And the shed. Silent. And then. Roaring. And the old woman. Slapping. The bench. Proud.
+* Ask the old gutter whose boat is coming in so high. [asked_boat]
+    You ask. The old gutter. Whose boat. Is coming in. So high. In silver blue. And she looks. Out. And her face. And she says: Old Tam's. The last of the old boats. And she puts down. Her knife.
+-> the_harbour_steps
+
+:: the_harbour_steps
+The steps. Stone. Old. Green. Going. Down. Into the harbour. And the water. Green. Clear. Cold. Lapping. And moored boats. Round. Bobbing. Quiet. This side. Nobody here. The town. All. In the hall. Behind. And its noise. Muffled. Through the wall.
+And the last boat. Coming. In. To this quay. Slowly. Blue. Old. Wooden. Its name. Painted. Faded. On the bow. And high. In the water. Too high. Its hold. Open. And empty. And an old man. At the wheel. Old Tam. Grey. Tired. And his face.
+And behind you. In the shed door. Murdo. Somehow. Here. On Annag's arm. Looking. At the boat. Coming. In. Empty. And his face. Too.
+And the water. At the bottom. Of the steps. Green. Cold. Calling. And out. Past the boats. The harbour mouth. And the sea. Open. Grey. Silver.
+? The old green stone steps go down into the cold clear green harbour water lapping among quiet bobbing moored boats on this side with nobody here, the town all in the hall behind with its noise muffled through the wall, as the last boat comes slowly in to this quay, old blue wood with its faded name painted on the bow, riding too high with its hold open and empty and old Tam at the wheel, grey and tired, while behind you in the shed door the old auctioneer is somehow here on your friend's arm looking at the empty boat coming in with his face changing too, and the cold green water at the bottom of the steps calls, with the harbour mouth and the open grey and silver sea out past the boats.
+* Walk down the steps into the cold green harbour and swim away. [swam_harbour] -> water_end
+* Go to the quay with Murdo to meet the empty boat. [met_boat] -> boat_end
+* Catch the empty boat's rope and tie it up for Tam, then sit with Murdo. [tied_boat] -> boat_end
