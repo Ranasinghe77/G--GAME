@@ -1,0 +1,50 @@
+== 3 | The Top | wheel-top
+
+:: the_top
+And midnight. Close. And the wheel. Turning. And you. In the gold car. Coming. Up. Over. The top. And the whole seafront. Below. Waiting. For the fireworks. Thousands. Looking. Up. At the wheel. And at the harbour. Both.
+And Saffi. Below. At the gate. With a radio. Shouting. Up. Midnight. Two minutes. Ezekiel can stop you. At the top. For the fireworks. If you want. Right at the top. Under the sky.
+And the old man. In the hut. His hand. On the lever. Looking. Up. At you. And then. At the engine. Thumping. And frowning. Listening.
+And beside the wheel. On the promenade. A woman. Sixty-two. Small. Silver. Elegant. In a coat. Velvet. Dark. Standing. Alone. By the rail. Looking. Up. At the wheel. At the gold car. Not at you. At the car. And her hand. At her throat.
+And the engine. In the hut. Coughing. Once. Twice. And the wheel. Jerking. A little. And swinging.
+? At almost midnight the wheel turns you up over the top in the gold car with the whole seafront waiting below for the fireworks, thousands looking up at both the wheel and the harbour, while your friend at the gate below shouts up on a radio that it's two minutes to midnight and the old operator can stop you at the top for the fireworks if you want, right at the top under the sky, as the old man in the hut with his hand on the lever looks up at you and then at the thumping engine, frowning and listening, and beside the wheel on the promenade a small silver elegant sixty-two-year-old in a dark velvet coat stands alone by the rail looking up not at you but at the gold car with her hand at her throat, until the engine in the hut coughs once, twice and the wheel jerks a little and swings.
+* Shout down yes, stop me at the top for the fireworks. [stop_top] -> the_fireworks
+* Shout down to Saffi to bring you down to the engine hut. [to_hut] -> the_engine_house
+* Hold the bar and wait to see what the engine does. [waited_engine] -> the_stuck
+
+:: the_fireworks
+And the engine. Settling. And the wheel. Turning. Smooth. Again. And you. Rising. Rising. To the very top. And stopping. There. Gently. The gold car. Swinging. A little. Then. Still. At the top. Of the wheel. Over everything.
+And below. The seafront. Silent. Thousands. Counting. Down. From the promenade. Ten. Nine. And you. Hearing it. Coming. Up. To you. Eight. Seven. And joining in. From the top. In seafoam green. Six. Five. Your voice. Over all of them. Four. Three. And the crowd. Hearing. You. Up there. Two. One.
+? The engine settles and the wheel turns smooth again as you rise to the very top and stop there gently with the gold car swinging a little and then still at the top of the wheel over everything, while below the silent seafront counts down in thousands from the promenade, ten, nine, the sound coming up to you, eight, seven, and you join in from the top in seafoam green, six, five, your voice over all of them, four, three, the crowd hearing you up there, two, one.
+* Stand up in the gold car, holding the bar, for the first firework. [stood_firework] -> wheel_end
+* Throw your arms up into the sky as the first firework goes. [arms_firework] -> wheel_end
+* Hold the bar tight and look straight out at the harbour. [looked_harbour] -> wheel_end
+
+:: the_engine_house
+{if waited_engine}
+The wheel jerks again and stops with you halfway down, and then, slowly, with the engine coughing, it brings you down, and you climb out of the gold car and run to the hut.
+{elif shouted_fix}
+You shout down to Ezekiel to fix it, and in a minute the wheel jerks and brings you slowly down past the woman on the ladder, who laughs and climbs back down after you, and you climb out of the gold car in seafoam green and run to the hut.
+{else}
+Saffi brings you down, slowly, the engine coughing, and you climb out of the gold car in seafoam green and run to the engine hut.
+{/if}
+The hut. Hot. Brick. Loud. The engine. Huge. Green. Iron. Thumping. Shaking. The floor. And steam. Oil. Hot. And the smell. And Ezekiel. Beside it. With his hand. On the lever. Long. Iron. And his other hand. On the engine. Flat. Feeling it. Like a doctor. Listening. Head. On one side.
+And him. Seeing you. In the doorway. In seafoam green. And not stopping. Not looking away. From the engine. Just saying: Come here. Put your hand. Here. Feel that.
+And you. Putting your hand. On the engine. Hot. Shaking. And feeling it. A thump. And then. A miss. A gap. Where a thump should be. And then. Thump. Thump. Miss.
+ezekiel: Fifty years, he says. She's never missed. Not once. It's the governor. Sticking. And he looks at you. I need two hands. On the lever. And two on the governor. And I've only got two.
+And he takes. His hand. Off the lever. And looks at you. And at the lever. Long. Iron. Brass. Worn. Shining. Where his hand. Has been. Fifty years.
+And outside. The crowd. Counting. Down. Ten. Nine.
+? Whether the wheel jerked and stopped halfway before bringing you slowly down with the engine coughing, or your friend brought you down, you climb out of the gold car in seafoam green and run to the hot loud brick hut where the huge green iron engine thumps and shakes the floor with steam and hot oil, the old operator beside it with one hand on the long iron lever and the other flat on the engine feeling it like a doctor with his head on one side, and seeing you in the doorway without looking away from the engine he tells you to come here and put your hand here and feel that, so you put your hand on the hot shaking engine and feel a thump and then a miss, a gap where a thump should be, thump, thump, miss, while he says in fifty years she has never missed once, it's the governor sticking, looking at you to say he needs two hands on the lever and two on the governor and he's only got two, taking his hand off the lever to look at you and at the long iron and brass lever worn shining where his hand has been for fifty years, as outside the crowd counts down, ten, nine.
+* Put both hands on the lever where his were. [hands_lever] -> lever_end
+* Put your hands on the governor and let him take the lever. [hands_governor] -> lever_end
+* Ask him which one to hold, quickly, and hold it. [asked_which] -> lever_end
+
+:: the_stuck
+And the wheel. Jerking. Again. And stopping. Dead. With you. At the very top. In the gold car. Swinging. Hard. Then. Gently. Then. Still. And the engine. Below. In the hut. Silent.
+And the bulbs. On the wheel. Still. On. Blazing. And you. At the top. Of a wheel. That isn't turning. Over the whole seafront. In seafoam green. In an open gold car. And nothing. Round you. But the night.
+And the crowd. Below. Gasping. And then. Laughing. And then. Not sure.
+And Saffi's voice. On the radio. Coming. Up. Somehow. From a speaker. On the spoke. Crackling. It's stopped. Ezekiel's on it. Sit tight. And then. Another voice. Behind hers. Older. A woman's. Saying: Let me go up. Let me go up to her.
+And then. Below. On the wheel. The maintenance ladder. Iron. Up. The spoke. And someone. Climbing it. Slowly. In a dark velvet coat.
+? The wheel jerks again and stops dead with you at the very top in the gold car swinging hard, then gently, then still while the engine in the hut below goes silent, the bulbs on the wheel still blazing on you at the top of a wheel that isn't turning over the whole seafront in seafoam green in an open gold car with nothing round you but the night, as the crowd below gasps, laughs and then isn't sure, and your friend's voice crackles somehow up from a speaker on the spoke that it's stopped, the old operator is on it, sit tight, until another older woman's voice behind hers says let me go up, let me go up to her, and below on the wheel someone in a dark velvet coat starts slowly climbing the iron maintenance ladder up the spoke.
+* Lean over the bar and call down to the woman on the ladder to be careful. [called_careful] -> stuck_end
+* Wait at the top and hold out your hand to her as she reaches the car. [held_hand] -> stuck_end
+* Shout down to Ezekiel to fix it, then wait for the woman on the ladder. [shouted_fix] -> the_engine_house
