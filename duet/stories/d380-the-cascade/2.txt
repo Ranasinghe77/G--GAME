@@ -1,0 +1,60 @@
+== 2 | The Steps | cascade-steps
+
+:: the_cascade_steps
+{if kicked_spray}
+You kick a long silver spray off the top step at the nearest terrace, in blue, and the front row shrieks and laughs and holds up its parasols, and then you start down.
+{/if}
+The steps. Broad. Shallow. Stone. Each one. A little fall. And the water. Over them. Fast. Shin deep. Cold. Pushing. At your legs. And you. Stepping. Down. One. In blue. Careful. And the stone. Under. Smooth. Old. Worn. Into hollows. By three hundred years. Of water. And slippery. And you. Arms. Out. Laughing. And stepping. Down. Another.
+And the terraces. Both sides. Close. Right. At the edge. Of the cascade. Leaning. Over. The low walls. Watching you. Come. Down. Step. By step. In the water. In blue. And cheering. Each step. And counting. Ten. Eleven. Twelve.
+And spray. Rising. Round you. And the sun. In it. And rainbows. Small. Everywhere. Round your feet.
+And at the fortieth step. The cascade. Splitting. The two channels. Parting. Round a stone island. Long. Carved. With shells. And beyond it. The left channel. Steeper. Narrower. Faster. Deeper. Roaring. And the right channel. Wider. Gentler. Shallower. Running. Past. The terraces. Closest. To the crowd.
+? The broad shallow stone steps are each a little fall with the cold water running shin-deep and fast over them, pushing at your legs as you step down one at a time in blue, careful on the smooth old stone worn into hollows and slippery from three hundred years of water, arms out and laughing, while the terraces on both sides lean close over the low walls at the cascade's edge to watch you come down step by step, cheering and counting each one, ten, eleven, twelve, the spray rising round you with the sun in it and small rainbows everywhere round your feet, until at the fortieth step the two channels part round a long carved shell-covered stone island, the left channel steeper, narrower, faster, deeper and roaring, the right channel wider, gentler and shallower running past the terraces closest to the crowd.
+* Take the steep fast left channel. [left_channel] -> the_left_channel
+* Take the wide right channel past the crowd. [right_channel] -> the_right_channel
+* Climb onto the shell island and wave to both terraces, then take the right channel. [on_island] -> the_right_channel
+
+:: the_left_channel
+The left channel. Narrow. Steep. Walled. In stone. High. To your shoulders. And the water. In it. Fast. Deep. To your knees. To your thighs. Roaring. Loud. So loud. And the steps. Steeper. Each. A real fall. And you. Going. Down. In blue. Holding. The walls. Both sides. Leaning. Back. Against the push. And the water. Over you. Spray. In your face. Cold. White. And you. Gasping. Laughing. Shouting. And not hearing. Yourself.
+And the terraces. Above. Over the walls. Faces. Looking. Down. Into the channel. At you. In blue. In the white water. And their mouths. Open. Shouting. But you. Hearing. Nothing. Only the water.
+And a step. Deeper. And your foot. Slipping. And you. Sitting. Down. Hard. In the flow. And it. Taking you. Down. One step. Two. On your seat. And you. Stopping. Laughing. Soaked. And the faces. Above. Laughing too. Silent. In the roar.
+And halfway. A ledge. In the wall. Where a carved face. Stone. A river god. Bearded. Spouts. Water. From his mouth. Over the channel. In an arch.
+? The narrow steep left channel is walled in stone to your shoulders with fast deep water roaring to your knees and then your thighs, each step a real fall as you go down in blue holding both walls and leaning back against the push with cold white spray in your face, gasping, laughing and shouting without hearing yourself, while the faces of the terraces look down over the walls into the channel with their mouths open shouting things you can't hear over the water, until your foot slips on a deeper step and you sit down hard and the flow takes you down a step or two on your seat before you stop, laughing and soaked, with the faces above laughing silently in the roar, and halfway down a carved stone river god on a ledge in the wall spouts an arch of water over the channel from his mouth.
+* Stand under the river god's arch of water with your arms up. [under_god]
+    You stand. Under. The river god's arch. Of water. With your arms. Up. In blue. And it. Pouring. Down. On you. Cold. Heavy. On your head. Your shoulders. And the faces. Above. Clapping. Silently. In the roar.
+* Sit in the deepest step and let the water pour round you. [sat_deep]
+    You sit. In the deepest step. And let the water. Pour. Round you. In blue. To your chest. Cold. White. Roaring. And you. Laughing. With your head. Back. And the faces. Above. Leaning. Further. Over.
+* Wave up at the faces looking over the wall. [waved_faces]
+    You wave. Up. At the faces. Looking. Over the wall. In blue. Both arms. And they wave. Back. All. Along. The wall. Down. The whole channel.
+-> the_bottom_basin
+
+:: the_right_channel
+{if on_island}
+You climb up onto the carved shell island in the middle of the cascade, in blue, dripping, and wave to both terraces at once, and both sides of the hill roar back at you before you slide down into the right channel.
+{/if}
+The right channel. Wide. Shallow. Bright. The water. Ankle deep. Spreading. Over the broad steps. Like glass. Shining. And the terrace. Right. Beside it. No wall. Only a low kerb. And the crowd. On the grass. Right. At the edge. Close. So close. Picnics. Blankets. Faces. An arm's length. From you.
+And you. Walking. Down. In blue. In the shining water. Slowly. Past them. Like a parade. And them. Watching. Close. And cheering. And holding up. Glasses. And sandwiches. And a man. Offering you. A strawberry. On the end. Of a fork. And you. Taking it. With your teeth. And the terrace. Howling.
+And a group. Of women. In big hats. Calling you. Over. And handing you. A hat. Wide. Straw. With flowers. And you. Putting it. On. In blue. In the water. And walking. On. In it. And the terrace. Screaming.
+And further down. A pool. In the channel. Wide. Round. Shallow. Like a step. Of its own. Where the water. Pauses. And spreads. Before the next steps. And people. Sitting. On its kerb. With their feet. In it.
+? The wide shallow bright right channel spreads ankle-deep water like shining glass over the broad steps beside a terrace with no wall but a low kerb, the crowd on the grass at the very edge an arm's length away with picnics, blankets and faces so close as you walk down slowly past them in blue in the shining water like a parade while they cheer and hold up glasses and sandwiches, a man offering a strawberry on the end of a fork that you take with your teeth to a howl from the terrace, and a group of women in big hats calling you over to hand you a wide flowered straw hat that you put on and wear on down the water to screams, until further down a wide round shallow pool in the channel lets the water pause and spread before the next steps, with people sitting on its kerb with their feet in it.
+* Lie back in the round pool in the straw hat and wave to the terrace. [lay_pool]
+    You lie. Back. In the round pool. In the straw hat. And wave. To the terrace. In blue. The water. Round you. Shallow. Cold. Shining. And the people. On the kerb. Splashing. Their feet. At you. Laughing. And the terrace. Cheering.
+* Give the straw hat back to the women with a bow. [returned_hat]
+    You give. The straw hat. Back. To the women. With a bow. In blue. Dripping. And they curtsey. In their big hats. And the terrace. Applauding. All of you.
+* Splash along the kerb of the round pool soaking everyone's feet. [splashed_kerb]
+    You splash. Along. The kerb. Of the round pool. Soaking. Everyone's feet. In blue. And shrieks. And laughter. And feet. Splashing. Back. At you. And the terrace. Roaring.
+-> the_bottom_basin
+
+:: the_terraces
+The terraces. Grass. Wide. Stepped. Down. The hill. Beside the cascade. And packed. Blankets. Edge. To edge. And you. Walking. Down. Them. In blue. Barefoot. On the cool grass. Wet. From the top step. Through the picnics. Stepping. Between. Blankets. And plates. And people. Looking. Up. At you. Passing. In a swimsuit. Among them. In their summer clothes. And grinning. And moving. Plates. Out. Of your way.
+And Margery. Ahead. With her flag. Leading. A line. Of visitors. Down. And looking. Back. At you. And laughing. And calling: Keep up, the one in blue.
+And beside you. The whole time. The cascade. White. Roaring. Down. Its steps. And the spray. Drifting. Over the terraces. Cold. Fine. On everyone. And people. Lifting. Their faces. To it. And shrieking.
+And a terrace. Lower. Where the grass. Is cut. Short. And a game. Going on. Bowls. Old. Wooden. And the players. Stopping. To look. At you. In blue. And one. Holding out. A ball. To you. Your go.
+And beyond. The terraces. Steps. Stone. Down. To a lower garden. And a fountain. Big. Round. Spouting. High.
+? The wide grass terraces step down the hill beside the cascade packed blanket to blanket, and you walk down them in blue barefoot on the cool grass still wet from the top step, picking your way between picnics, plates and people looking up grinning at you passing in a swimsuit among their summer clothes and moving plates out of your way, while the guide ahead with her flag leads a line of visitors down and looks back laughing to call keep up, the one in blue, and the white cascade roars down its steps beside you the whole time with cold fine spray drifting over the terraces onto everyone who lifts their face to it and shrieks, until on a lower terrace of short-cut grass an old game of wooden bowls stops so the players can look at you in blue and one holds out a ball to you, your go, and beyond the terraces stone steps lead down to a lower garden and a big round fountain spouting high.
+* Take the ball and bowl it in your swimsuit to the players' cheers. [bowled]
+    You take. The ball. And bowl it. In your swimsuit. To the players' cheers. In blue. Crouching. Rolling. Long. Slow. Curving. And it. Stopping. Right. Next to the jack. And the players. Throwing up. Their hands. And the terrace. Roaring.
+* Walk the line of a terrace wall above the crowd like a tightrope. [walked_wall]
+    You walk. The line. Of a terrace wall. Above the crowd. Like a tightrope. In blue. Arms. Out. Barefoot. On the narrow stone. And the crowd. Below. Gasping. And cheering. Each step. And Margery. Waving. Her flag. Ahead of you.
+* Stand in the drifting spray and lift your face to it like everyone else. [in_spray]
+    You stand. In the drifting spray. And lift your face. To it. Like everyone else. In blue. Cold. Fine. On you. And the people. Round you. Doing it too. Together. Laughing.
+-> the_sea_horse_fountain
