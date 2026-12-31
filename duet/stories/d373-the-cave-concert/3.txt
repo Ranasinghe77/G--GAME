@@ -1,0 +1,51 @@
+== 3 | The Deep | cave-deep
+
+:: the_underground_river
+{if waved_spire}
+You stand by the spire and wave to the shore, in ember orange, and the shore waves its lamps back at you, and then the boat takes you round behind the island.
+{/if}
+The passage. Behind the island. Low. Dark. The roof. Coming. Down. Close. Over the boat. And the lights. Of the chamber. Fading. Behind. And just. Your lamp. And the guide's. And the water. Moving. Now. Faster. Pulling. The boat. Gently. Towards a gap. In the rock. Where the river. Leaves. The lake. And runs. Away. Into the hill.
+And the old guide. Stopping. The boat. With his pole. Against the rock. At a ledge. Flat. Stone. By the gap. And the river. Running. Past it. Clear. Black. Fast. Quiet. Into the dark. Under the rock. Out of sight.
+And the sound. Of the choir. Behind. Far. Echoing. Through the passage. Faint. Like singing. In another room. Of a house.
+And the old guide. Saying. Quietly: It comes out. Half a mile. Under the hill. In a pool. In the woods. On the other side. Some swim it. In summer. If they're brave. And he grins. And taps. The ledge. With his pole.
+And the boat. Waiting. To go. Back. To the chamber. For the concert. Starting.
+? Behind the island the low dark passage brings the roof down close over the boat as the chamber's lights fade behind until only your lamp and the guide's remain, the water moving faster now and pulling the boat gently towards a gap in the rock where the river leaves the lake and runs away into the hill, until the old guide stops the boat with his pole against a flat stone ledge by the gap where the clear black river runs fast and quiet past into the dark under the rock out of sight, the choir behind sounding far and faint through the passage like singing in another room of a house, as he says quietly that it comes out half a mile under the hill in a pool in the woods on the other side and some swim it in summer if they're brave, grinning and tapping the ledge with his pole, while the boat waits to go back to the chamber for the concert starting.
+* Step down off the ledge into the river and let it carry you into the dark. [into_river] -> river_end
+* Go back in the boat to the chamber for the concert. [back_concert] -> the_concert
+* Dip your lamp in the river's edge to light it, then go back to the concert. [lit_river] -> the_concert
+
+:: the_bat_chamber
+{if to_bats}
+The boat takes you across the black lake from the island, in ember orange, to the crack in the far wall, and you step through.
+{else}
+You come to the end of the gallery where it drops down to a crack in the wall, in ember orange, and step through.
+{/if}
+The chamber. Small. Round. Close. Warm. Warmer. Than the cave. And the smell. Strong. Earthy. Sweet. And the roof. Low. Covered. In bats. Hundreds. Small. Brown. Hanging. Folded. Like little leather purses. Twitching. Squeaking. Softly. Waking. For the night.
+And you. In the middle. In ember orange. With your lamp. Low. Shaded. And the bats. Above. Moving. Unfolding. And then. One. Dropping. And flying. Past you. Soft. And another. And another. All round you. Silent. Swirling. Like leaves. In wind. And out. Through the crack. Into the great chamber.
+And from the great chamber. Through the crack. A gasp. Hundreds. As the bats. Pour out. Over the lake. Over the chairs. Swirling. In the coloured lights. And the choir. Singing. Under them.
+And Ignacio. At the crack. Behind you. With his lamp. Old. Unlit. And watching. The bats. Go. And saying: They do this. Every night. Nobody watches. Tonight. Everybody.
+And then. The lights. In the great chamber. Flickering. All of them. Once. Twice. And a hum. Wrong. From the old wire. On the wall. And the chairs. Murmuring.
+And Ignacio. Looking. At the wire. And at his lamp. And at you.
+? Whether the boat brought you across the lake or you came down the end of the gallery, the small round close chamber is warmer than the cave with a strong earthy sweet smell and a low roof covered in hundreds of small brown bats hanging folded like little leather purses, twitching and squeaking softly as they wake for the night, and you stand in the middle in ember orange with your lamp low and shaded as they unfold and one drops and flies softly past you, then another and another all round you, silent and swirling like leaves in the wind and out through the crack into the great chamber, from which comes a gasp of hundreds as the bats pour out over the lake and the chairs swirling in the coloured lights with the choir singing under them, while the old guide at the crack behind you with his unlit lamp watches them go to say they do this every night and nobody watches, tonight everybody, until all the lights in the great chamber flicker once, twice, with a wrong hum from the old wire on the wall as the chairs murmur, and he looks at the wire, at his lamp and at you.
+* Go out to the concert with Ignacio and trust the lights to hold. [trusted_lights] -> the_concert
+* Stay with Ignacio and help him light the old oil lamp before the lights fail. [lit_old_lamp] -> dark_end
+* Shade your lamp and step out among the swirling bats into the chamber for the concert. [among_bats] -> the_concert
+
+:: the_concert
+{if lit_river}
+You dip your lamp to the river's edge so its light runs off into the dark under the hill, in ember orange, and then the boat takes you back to the chamber.
+{elif among_bats}
+You step out of the crack among the last of the swirling bats, in ember orange, and the chairs below gasp at you as much as at them.
+{elif back_concert}
+The boat takes you back through the passage into the light of the great chamber, in ember orange.
+{else}
+You come back out into the great chamber with Ignacio, in ember orange, as the lights steady.
+{/if}
+And the concert. The choir. On the rock stage. Forty. In black. And Marta. With her baton. And the chamber. Silent. Hundreds. On the chairs. And the lights. Low. Blue. And the first note. Rising. Out. Of the choir. And the cave. Taking it. And holding it. And giving it back. Forever. Every note. Lasting. Like the cave. Is singing. Too.
+And the songs. Old. Slow. Soaring. One. After another. And the stalactites. Above. Humming. Faintly. With the voices. And the lake. Trembling. Faintly. Mirroring. Everything.
+And then. The last song. And Marta. Turning. Looking. Across the lake. At the island. At the spire. In the middle. Dark. Now. And at you. And at the one spotlight. On the wall. Pointing. At the spire. Waiting. And nodding. At it.
+And Ignacio. Beside you. With his old lamp. In his hands. Looking. At you too.
+? Whether you lit the river's edge, stepped out among the bats or came back by boat or with the old guide, the concert begins with forty of the choir in black on the rock stage and the conductor with her baton, hundreds silent on the chairs under low blue lights as the first note rises out of the choir and the cave takes it, holds it and gives it back forever so every note lasts as if the cave were singing too, old slow soaring songs one after another with the stalactites faintly humming with the voices above and the lake faintly trembling and mirroring everything, until at the last song the conductor turns to look across the lake at the dark spire on the island, at you and at the one spotlight on the wall pointing at the spire and waiting, and nods at it, while the old guide beside you holds his old lamp in his hands and looks at you too.
+* Take the boat out to the spire and stand in the spotlight for the last song. [to_spire] -> spire_end
+* Stay beside Ignacio and his lamp for the last song. [stayed_ignacio] -> lamp_end
+* Swim out across the cold black lake to the spire with your lamp held high for the last song. [swam_spire] -> spire_end
