@@ -1,0 +1,43 @@
+== 2 | The Gardens | pump-gardens
+
+:: the_pumpers_counter
+The small door. And the pump room. Again. But empty. Almost. The trio. Gone. Out. To the gardens. Their chairs. Empty. On the dais. And the chandeliers. Still. Glittering. And the light. From the tall windows. Long. Gold. Lying. Across the floor. And the fountain. Steaming. Quietly. And the sound. Of the festival. Outside. Muffled. Through the glass.
+And Horatio. At his counter. Alone. Polishing. A glass. Slowly. Round. And round. And looking. At the clock. On the wall. Old. Gilt. Ticking. Loud. In the empty room.
+And you. Coming. In. In blue. Barefoot. Across. The long gold light. On the floor. And him. Looking up. And seeing you. And stopping. Polishing.
+horatio: Sixty years, he says. Today. To the day. I poured. My first. On festival day. Long ago. And today. At five. I pour. My last. He puts. The glass. Down. On the counter. And nobody. To take. The ladle.
+And the clock. Ticking.
+And through the windows. The town. In the gardens. In the sun. And music. Faint.
+And Horatio. Picking up. The ladle. And looking. At it. In his white glove. And at you.
+? Through the small door the pump room is almost empty again, the trio's chairs empty on the dais now that they've gone out to the gardens, the chandeliers still glittering above long gold light from the tall windows lying across the floor and the fountain steaming quietly while the sound of the festival comes muffled through the glass, and the old pumper stands alone at his counter slowly polishing a glass round and round and looking at the old gilt clock ticking loudly on the wall, until you come in blue barefoot across the long gold light and he looks up and stops polishing to say sixty years today, to the day, he poured his first on festival day long ago and today at five he pours his last, setting the glass down on the counter with nobody to take the ladle, while the clock ticks, the town in the sunny gardens beyond the windows is faint with music, and he picks up the ladle and looks at it in his white glove and at you.
+* Stay with Horatio at his counter until five o'clock. [stayed_five] -> glass_end
+* Ask Horatio to tell you about his first glass. [asked_first] -> glass_end
+* Fetch Belinda and the trio back in for his last pour. [fetched_trio] -> glass_end
+
+:: the_bath_gardens
+The gardens. Green. Bright. With beds. Of flowers. Red. Orange. Yellow. Blazing. And lawns. Striped. And paths. Gravel. White. Winding. And the stream. Through it all. Narrow. Stone-edged. Clear. Steaming. Warm. Gurgling. Under little bridges. Iron. Painted. And people. On the bridges. Leaning. Looking. Down. At the steam.
+And the town. Everywhere. On the lawns. In deckchairs. Striped. With parasols. And ices. And at the bandstand. A crowd. On the grass. Round it. Sitting. Listening. Politely. And the orchestra. In it. Playing. A waltz. Well. Politely. To polite. Applause.
+And you. Walking. Down. Through the gardens. In blue. Barefoot. On the white gravel. And the deckchairs. Turning. As you pass. And people. Standing. Up. To see. And following. Down the paths. Behind you. Towards the bandstand.
+And Verity. On the bandstand. Forty-nine. Small. Sharp. Dark. In a white blazer. With a baton. Seeing you. Coming. In blue. And her eyes. Widening. And her baton. Stopping. And the orchestra. Stopping. Raggedly. And the crowd. Turning. To see why.
+verity: Do you dance, she calls. Across the lawn.
+And beyond the bandstand. The stream. Running. Up. Into the trees. On the hill. Steaming. Through the woods.
+And at the gardens' gate. Behind you. On the colonnade. A crowd. Gathering. With banners. And a band. Forming. For the festival promenade.
+? The bright green gardens blaze with red, orange and yellow flower beds round striped lawns and winding white gravel paths, the narrow stone-edged clear warm stream running steaming and gurgling through it all under little painted iron bridges where people lean to look down at the steam, while the town sits everywhere in striped deckchairs with parasols and ices and a crowd on the grass round the bandstand listens politely as the orchestra plays a waltz well and politely to polite applause, and you walk down through the gardens in blue barefoot on the white gravel as deckchairs turn, people stand to see and follow you down the paths, until the small sharp dark forty-nine-year-old in a white blazer on the bandstand sees you coming, her eyes widening and her baton stopping so the orchestra stops raggedly and the crowd turns to see why, and she calls across the lawn do you dance, while beyond the bandstand the stream runs steaming up into the trees on the hill and behind you at the gardens' gate on the colonnade a crowd with banners gathers round a band forming up for the festival promenade.
+* Call back that you do, and go up onto the bandstand. [to_bandstand] -> the_bandstand_dance
+* Turn back and join the promenade forming at the gardens' gate. [to_promenade] -> the_promenade_gathering
+* Dance across the lawn to the bandstand to answer her. [danced_answer] -> the_bandstand_dance
+
+:: the_bandstand_dance
+{if danced_answer}
+You dance across the lawn to the bandstand to answer her, in blue, barefoot on the grass, a waltz with nobody, and the crowd on the grass gasps and laughs and the orchestra picks up the tune behind you.
+{/if}
+The bandstand. Iron. Green. Domed. Round. Raised. On steps. And you. Up them. In blue. Onto the boards. Among the orchestra. In their blazers. And their music stands. And their instruments. Gleaming. And Verity. Grinning. Raising. Her baton.
+And the crowd. On the lawn. Round. Hundreds. More. Coming. From everywhere. In the gardens. Deckchairs. Abandoned. People. Running. Across the grass.
+And Verity. Bringing. The baton. Down. And the orchestra. Not. Waltzing. Something. Else. Fast. Loud. Brass. Blaring. Drums. And you. Dancing. On the bandstand. In blue. Barefoot. Spinning. Kicking. Round. And round. The orchestra. Between. The stands. And the players. Laughing. And playing. Louder.
+And the crowd. On the lawn. On their feet. Clapping. In time. And then. Dancing too. On the grass. In tea dresses. In linen suits. Hats. Falling. Off. Hundreds. Dancing. The whole lawn.
+And Verity. Conducting. With everything. She has. Laughing. Tears. On her face.
+And the music. Stopping. And the lawn. Roaring. Louder. Than the music. And Verity. Turning. To you. Breathless. And looking. At her baton. And at you.
+And behind the bandstand. The stream. Steaming. Running. Up. Into the trees. Quiet. Green. Away.
+? You go up the steps of the round raised green iron domed bandstand in blue onto the boards among the orchestra in blazers with their music stands and gleaming instruments while their leader grins and raises her baton, and as hundreds more come running across the grass from all over the gardens leaving their deckchairs she brings it down and the orchestra plays not a waltz but something fast and loud with brass blaring and drums, and you dance on the bandstand in blue barefoot, spinning, kicking, round and round the orchestra between the stands with the players laughing and playing louder, until the crowd on the lawn is on its feet clapping in time and then dancing too, hundreds in tea dresses and linen suits with hats falling off, the whole lawn dancing while she conducts with everything she has, laughing with tears on her face, and when the music stops the lawn roars louder than the music and she turns breathless to look at her baton and at you, while behind the bandstand the stream runs steaming up into the quiet green trees.
+* Take the baton when Verity holds it out. [took_baton] -> baton_end
+* Slip off the back of the bandstand and follow the warm stream up into the woods. [to_spring] -> spring_end
+* Bow to the orchestra, then let Verity hand you the baton. [bowed_orchestra] -> baton_end
