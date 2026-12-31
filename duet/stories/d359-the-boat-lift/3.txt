@@ -1,0 +1,63 @@
+== 3 | The Gate Rail | lift-rail
+
+:: the_gate_rail
+{if waved_bridge}
+You wave to the crowd on the bridge, in kingfisher blue, and they wave back, and you step onto the gate rail.
+{elif stepped_rail}
+You step from the towpath onto the narrow gate rail, in kingfisher blue.
+{else}
+The tank settles into the lower basin with a sigh, the boat glides out, a new one glides in, and you step from the ledge onto the narrow gate rail at the end, in kingfisher blue.
+{/if}
+The rail. Iron. Narrow. A foot wide. Across the top. Of the tank's gate. At the end. Over the drop. And you. On it. Barefoot. In kingfisher blue. Arms. Out. For balance. And the water. Of the tank. On one side. Behind the gate. And on the other. Nothing. Air. And the basin. Below.
+And the hiss. And the gurgle. And the tank. Rising. Slowly. And the towpath. Dropping. Away. Below you. And the basin. Spreading. Out. Wider. And the bridge. And its crowds. Going. Down. Below. And their faces. Turning. Up. At you. On the rail. On the end. Of a rising tank. In kingfisher blue. Against the sky.
+And the noise. From them. Rising. With you.
+And at the top. The tank. Settling. Level. With the upper canal. And the frame. Two ways. Up. A ladder. To the top deck. Along the girders. Over everything. Or. Down. A hatch. Iron. In the frame. To the machine room. Where Hesketh's voice. Is coming from. Raised.
+? Whether you stepped on from the towpath, waved to the bridge first or came off the ledge as the boats changed, the narrow foot-wide iron rail runs across the top of the tank's gate at the end over the drop, with the tank's water behind the gate on one side and nothing but air and the basin below on the other, and you stand on it barefoot in kingfisher blue with your arms out for balance as with a hiss and gurgle the tank rises slowly, the towpath dropping away below you and the basin spreading wider, the bridge and its crowds going down below with their faces turning up at you on the rail at the end of a rising tank against the sky, their noise rising with you, until at the top the tank settles level with the upper canal and the frame offers two ways, up a ladder to the top deck along the girders over everything, or down an iron hatch in the frame to the machine room where the old keeper's voice is coming from, raised.
+* Climb the ladder to the top deck over everything. [to_top_deck] -> the_top_deck
+* Go down the hatch to the machine room and Hesketh's voice. [to_machine] -> the_machine_room
+* Stand on one foot on the rail for the crowd below, then climb to the top deck. [one_foot] -> the_top_deck
+
+:: the_top_deck
+{if one_foot}
+You stand on one foot on the rail, in kingfisher blue, arms wide, fifty feet up, and the crowds below scream and then applaud, and you climb the ladder.
+{/if}
+The top deck. Iron. Grating. Along the very top. Of the frame. High. Higher. Than the aqueduct. Higher. Than everything. And the valley. All round. Green. And the river. Silver. Winding. And the town. Far. Its roofs. And the canal. Coming. From one way. On its aqueduct. And going. The other way. Down. In its basin. And the lift. Below your feet. Through the grating. Two tanks. Giant baths. Full. Shining. In the sun.
+And you. On top. Of all of it. In kingfisher blue. Against the sky. Seen. From everywhere. From the aqueduct. From the bridge. From the basin. From the river. From the town. Probably.
+And the crowds. Seeing you. Up there. And going. Wild.
+And Tommie. Below. In the cabin. Looking. Up. Through the glass. Laughing. And waving. A spanner.
+And the afternoon. Going. Gold. And the boats. Up. Down. Up. Down. Under your feet. All day.
+? The top deck is an iron grating along the very top of the frame, higher than the aqueduct and higher than everything, with the green valley all round, the silver winding river, the far roofs of the town, the canal coming one way on its aqueduct and going the other way down in its basin, and the lift below your feet through the grating, two giant shining full baths of tanks in the sun, while you stand on top of all of it in kingfisher blue against the sky, seen from the aqueduct, the bridge, the basin, the river and probably the town, so the crowds go wild and your friend below in the cabin looks up through the glass laughing and waves a spanner, as the afternoon goes gold and the boats go up and down under your feet all day.
+* Walk the whole length of the top deck from end to end. [walked_deck]
+    You walk. The whole length. Of the top deck. From end to end. In kingfisher blue. Over the tanks. Over the drop. Over everything. And the crowds. Following. You. With their cheers. From one end. Of the valley. To the other.
+* Sit on the edge of the top deck with your legs hanging over the drop. [sat_deck]
+    You sit. On the edge. Of the top deck. With your legs. Hanging. Over the drop. In kingfisher blue. Fifty feet. Of air. Under your feet. And the boats. Going. Up. And down. Below. And the crowds. Waving. Up. At your feet.
+* Stand on the top deck and wave to every boat as it passes underneath. [waved_boats]
+    You stand. On the top deck. And wave. To every boat. As it passes. Underneath. In kingfisher blue. All afternoon. And every boat. Waves. Back. Up. Through the frame. And toots. Its horn.
+-> the_last_lift
+
+:: the_machine_room
+The machine room. Iron. Low. Hot. In the frame. Under the tanks. And the pistons. Huge. Two. Rising. Out of the floor. Like the trunks. Of iron trees. Holding. The tanks. Up. On their tops. And pipes. And valves. And gauges. And water. Dripping. Everywhere. And a hiss. Wrong. Sharp. From one piston. Where it meets. The floor. A seal. And water. Spraying. In a fan. Fine. White.
+And Hesketh. On his knees. By it. With the brass key. In a valve. And his face. Grey.
+hesketh: Seal's going, he says. I told them. I told Isadora. And she's out of balance. Hear it. And you hear it. A shudder. In the iron. A knock. Wrong.
+hesketh: I need the bypass. Held. While I balance her. That wheel. There. And he points. A wheel. Iron. Big. Stiff. Can you. Turn it. And hold it. While I work. Or I stop her. Now. With a tank. Halfway. And that's the day done.
+And above you. Through the iron. The crowds. Not knowing.
+? The low hot iron machine room sits in the frame under the tanks, with two huge pistons rising out of the floor like iron tree trunks holding the tanks up on their tops among pipes, valves, gauges and water dripping everywhere, and a wrong sharp hiss comes from one piston where it meets the floor at a seal, water spraying in a fine white fan, while the old keeper kneels by it grey-faced with the brass key in a valve to say the seal's going, he told them, he told the chair, and she's out of balance, hear it, so you hear a shudder and a wrong knock in the iron, as he says he needs the bypass held while he balances her, pointing to a big stiff iron wheel to ask if you can turn it and hold it while he works, or he stops her now with a tank halfway and that's the day done, as the crowds above through the iron don't know.
+* Turn the stiff wheel with both hands and hold it while Hesketh balances her. [held_bypass] -> the_last_lift
+* Tell Hesketh to stop her now, safely. [stopped_her] -> stuck_end
+* Hold the wheel and shout up to Tommie to send the tanks slowly. [shouted_slow] -> the_last_lift
+
+:: the_last_lift
+{if held_bypass}
+You turn the stiff wheel with both hands, in kingfisher blue, and hold it against the knock while Hesketh works the brass key, until the shudder fades and the iron sounds sweet again, and he sits back on his heels and laughs.
+{elif shouted_slow}
+You hold the wheel and shout up to Tommie, in kingfisher blue, and she sends the tanks slow while Hesketh works, until the shudder fades and the iron sounds sweet again.
+{/if}
+And evening. And the last boat. Of the day. Coming. Along the upper canal. Into the tank. Slowly. Long. Black. Gold. Old. A working boat. Restored. And on it. A brass band. Five. Old men. And women. In red jackets. With instruments. Shining. Playing. Slow. Sweet. Over the water.
+And the crowds. Everywhere. The most. All day. The aqueduct. Packed. The bridge. Packed. The basin. Both towpaths. Thousands. And quiet. Listening. To the band.
+And Isadora. On the towpath. With five buckets. Full. And her face. Shining.
+And Tommie. In the cabin. Looking. At you. And at the tank. And at the gate rail. At its end.
+And Hesketh. Coming. Up. Out of the frame. Slowly. Wet. To the knees. With the brass key. On its cord. And looking. At you.
+? Whether you held the stiff wheel with both hands until the knock faded and the iron sounded sweet again or held it while your friend sent the tanks slowly, or came from the top deck, in the evening the last boat of the day comes slowly along the upper canal into the tank, a long old black and gold restored working boat carrying a brass band of five old men and women in red jackets with shining instruments playing slow and sweet over the water, while thousands of the day's biggest crowds pack the aqueduct, the bridge, the basin and both towpaths and listen quietly, and the chair stands shining-faced on the towpath with five full buckets, your friend in the cabin looks at you, the tank and the gate rail at its end, and the old keeper comes slowly up out of the frame wet to the knees with the brass key on its cord, looking at you.
+* Step out onto the gate rail and ride the last tank all the way down standing. [rode_last] -> drop_end
+* Go to Hesketh and stand beside him at the cabin for the last lift. [to_hesketh] -> key_end
+* Ride the last tank down on the gate rail with your arms wide to the band's music. [arms_music] -> drop_end
