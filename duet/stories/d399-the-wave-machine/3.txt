@@ -1,0 +1,53 @@
+== 3 | The Birthday Wave | wave-birthday
+
+:: the_birthday_wave
+{if ran_back}
+You run back from the splash pool along the tiles in orange, dripping, and wade out into the crowded wave pool as the clock ticks over.
+{elif waved_town}
+You swim out to the middle of the wave pool in orange and wave the town in round you, and they come, hundreds, swimming in to bob round you in a ring.
+{/if}
+And the clock. On the half hour. And the lights. Going. Down. All of them. The palms. Dark. The hall. Dark. Just the water. Lit. From below. Blue. Glowing. And the gallery. Above. A long. Bright. Window. Of faces. In the dark.
+And Lorraine's voice. Quiet. Over the speakers. Crackling.
+lorraine: Forty years ago tonight, she says. A woman. Rode the very first wave. In this pool. She stops. And the speakers. Crackle. I know. Because it was me. She laughs. And the gallery. Turning. To look. At her. Happy birthday. To the old pool.
+And the siren. Wailing. Long. And the orange lights. Spinning. In the dark. And the deep end. Thudding. Harder. Than before. Louder. Deeper. And the water. Pulling. Back. Hard. Off the beach. Sucking. Out. And everyone. Feeling it. And going. Quiet.
+And then. Out of the deep end. A wave. Rising. Bigger. Than any. All night. A wall. Of blue. Glowing. From below. Rising. Higher. And higher. Coming.
+And Shona. Somewhere. Shouting: Stand up. Stand. Up.
+And the gallery. On its feet. Behind the glass.
+? On the half hour every light goes down, the palms and the hall dark with only the water glowing blue from below and the gallery a long bright window of faces in the dark above, as the pool manager says quietly over crackling speakers that forty years ago tonight a woman rode the very first wave in this pool, pauses, and says she knows because it was her, laughing as the gallery turns to look at her, and wishes happy birthday to the old pool, before the siren wails long with orange lights spinning in the dark and the deep end thuds harder, louder and deeper than before, pulling the water hard off the beach so everyone feels it and goes quiet, until out of the deep end rises a wave bigger than any all night, a wall of blue glowing from below rising higher and higher and coming, while your friend somewhere shouts stand up, stand up and the gallery rises to its feet behind the glass.
+* Stand tall and face the wave with your arms out. [arms_out] -> wave_end
+* Turn your back to it and face the gallery as it lifts you. [faced_glass] -> wave_end
+* Grab the hands of the town on either side and ride it together. [held_hands] -> wave_end
+
+:: the_side_corridor
+{if took_hatch}
+You haul yourself up out of the deep end through the small steel hatch in orange, dripping, and climb down the ladder behind it into a dim concrete corridor that runs along under the hall.
+{elif asked_shona}
+You ask Shona to show you, and she glances round for the other lifeguards, grins, and leads you through the Staff Only door into the corridor in your orange swimsuit.
+{else}
+You slip through the Staff Only door past the bucket in orange, dripping, into the dim corridor.
+{/if}
+The corridor. Concrete. Grey. Dim. Lit. By old caged bulbs. Yellow. And pipes. Along the ceiling. Painted. Green. Warm. Hissing. And the noise. Of the hall. Muffled. Behind. The walls. A roar. Far. Away. And the floor. Cold. Wet. Under your bare feet. And your orange. Bright. Against the grey.
+And the corridor. Splitting. At a corner. Two ways.
+Down. A stair. Iron. Steep. Into a room. Bright. Hot. Loud. Thudding. With the sound. Of the machine. Huge. Like a ship's engine room. And Barry. Down there. In his overalls. With his spanner. And his ear defenders. Bending. Over something. Big. Green. Shaking.
+And out. A door. Wooden. Old. With a window. And through it. Outside. Night. Dark. Blue. Stars. And a pool. Small. Old. Square. Outdoor. With a chain. Across its gate. Closed. For the night. Its water. Still. Black. With the stars. In it. And steam. Rising. Off it. Gently. In the cold.
+And behind you. Through the walls. The siren. Starting. The birthday wave. And the roar. Of the town.
+? Under old caged yellow bulbs and hissing warm green-painted pipes along the ceiling the dim grey concrete corridor runs with the roar of the hall muffled far away behind its walls and the floor cold and wet under your bare feet, your orange bright against the grey, until it splits at a corner two ways, down a steep iron stair into a bright hot loud thudding room like a ship's engine room where the engineer in his overalls and ear defenders bends with his spanner over something big, green and shaking, or out through an old wooden door with a window onto the dark blue starry night where a small old square outdoor pool lies closed behind a chain across its gate, its still black water holding the stars with steam rising gently off it in the cold, while behind you through the walls the siren starts the birthday wave and the town roars.
+* Go out through the wooden door to the closed outdoor pool. [to_night] -> night_end
+* Go down the iron stair to Barry in the machine room. [to_machine] -> the_machine_room
+* Shout down to Barry and ask if he needs a hand. [offered_hand] -> the_machine_room
+
+:: the_machine_room
+{if offered_hand}
+You shout down the stair to Barry, in orange, asking if he needs a hand, and he looks up at you through the steam and beckons hard.
+{/if}
+The machine room. Hot. Bright. Huge. Loud. And the machine. In the middle. Green. Painted. Old. Massive. Like a ship's engine. Pistons. Thudding. Up. And down. Wheels. Turning. And a great paddle. Steel. Behind a grille. Pushing. The water. Of the deep end. Above you. In and out. Thud. Thud. And the whole room. Shaking. With it.
+And Barry. At a panel. Old. Brass. Dials. Switches. Big. Red. And a key. Brass. In a slot. Turned. And his hand. On a lever. And his eyes. On a dial. Shaking. The needle. In the red.
+barry: She's giving it, he shouts. Over the noise. Everything. Birthday wave. He laughs. Like the first night. And then. His face. Changing. As a sound. Comes. From the machine. A grinding. Deep. Wrong. And the thud. Missing. Once. And catching. Again.
+And above. Through the ceiling. The roar. Of the town. As the birthday wave. Goes. Down the pool.
+And Barry. Pulling. The lever. Back. Gently. And the machine. Slowing. Breathing. Thud. Thud. And then. Stopping. Hissing. Ticking. Hot. And silent.
+And Barry. Standing. Looking. At it. A long. Long. Moment. And then. At you. In orange. On the iron stair. And then. At the brass key. In the panel.
+barry: Forty years, he says. Quietly. I've turned that key. Every half hour. He takes it. Out. Of the slot. And holds it. In his oily hand. She might. Go again. Or she might not. Either way. He holds it. Out. To you. Somebody. Has to know her.
+? The huge hot bright loud machine room shakes round a massive old green-painted machine like a ship's engine with pistons thudding up and down, wheels turning and a great steel paddle behind a grille pushing the water of the deep end above you in and out, thud, thud, while the engineer stands at an old brass panel of dials and big red switches with a brass key turned in a slot and his hand on a lever, eyes on a shaking dial with its needle in the red, shouting over the noise that she's giving it everything for the birthday wave, laughing like the first night, until his face changes at a deep wrong grinding from the machine as the thud misses once and catches again, and above through the ceiling the town roars as the birthday wave goes down the pool, and he pulls the lever gently back so the machine slows, breathing thud, thud, and stops, hissing, ticking hot and silent, and he looks at it a long, long moment, then at you in orange on the iron stair and at the brass key, saying quietly that for forty years he's turned that key every half hour, taking it out of the slot into his oily hand, she might go again or she might not, either way, holding it out to you, somebody has to know her.
+* Take the brass key from Barry. [took_key] -> key_end
+* Take the key and ask him to teach you every part of her. [asked_teach] -> key_end
+* Sit down beside the silent machine with Barry. [sat_machine] -> last_end
