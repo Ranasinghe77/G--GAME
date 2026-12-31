@@ -1,0 +1,46 @@
+== 3 | The Engine House | ferry-engine
+
+:: the_engine_house
+The house. Steel. Little. Hot. Loud. Inside. And the engine. Green. Old. Chugging. Shaking. The floor. And a belt. Wide. Leather. Spinning. From it. To a shaft. And on the shaft. The wheels. Huge. Iron. Two. Either side. Grooved. And the chains. Coming. Up. Through slots. In the floor. Dripping. Black. Wrapping. Round the wheels. Once. Clank. And going. Down. Again. Through the other slots. Into the river.
+And windows. All round. Open. And through them. Both banks. And the crowd. On the deck. Looking in. At you. In river green. In the engine house. Among the iron. Lit. By the sun. Through the glass. And oil. On your arms. Already.
+And Dimity. At the controls. A lever. A wheel. A gauge. And her face. Set.
+And the chains. Clanking. Round. And round. And you. Watching them. Close. A yard. Away. Each link. Bigger. Than your hand. Rising. Out of the slot. Dripping. Wrapping. The wheel. Clank. Falling. Away.
+And all morning. Crossing. After crossing. And people. On the slipways. Leaning. In. At the windows. As the ferry lands. Waving. At you. Inside. And you. Waving. Back. Oily. Grinning.
+And Dimity. Teaching you. The lever. The gauge. The whistle. On the roof. A cord. To pull. Each landing.
+? The little steel house is hot and loud inside with an old green engine chugging and shaking the floor, a wide leather belt spinning from it to a shaft carrying two huge grooved iron wheels either side, where the black dripping chains come up through slots in the floor, wrap once round the wheels with a clank and go down again through the other slots into the river, with open windows all round showing both banks and the deck crowd looking in at you in river green among the iron lit by sun through the glass with oil on your arms already, while your friend stands set-faced at the lever, wheel and gauge and the chains clank round and round a yard away, each link bigger than your hand rising out of its slot dripping, wrapping the wheel and falling away, all morning crossing after crossing with people on the slipways leaning in at the windows as the ferry lands to wave at you inside and you waving back oily and grinning, as she teaches you the lever, the gauge and the whistle cord on the roof to pull at each landing.
+* Pull the whistle cord at every landing so both banks know it is you. [pulled_whistle]
+    You pull. The whistle cord. At every landing. In river green. Long. Loud. Two short. And both banks. Learn it. And cheer. Every time. And the north bank. Starts. Whistling. Back.
+* Take the lever for a whole crossing while Dimity watches. [took_lever]
+    You take. The lever. For a whole crossing. In river green. And Dimity. Watches. Arms. Folded. And the ferry. Crosses. Smooth. And lands. Soft. And she says: Show-off. And grins.
+* Lean out of the open window and wave to the crowd on the deck at every crossing. [waved_window]
+    You lean out. Of the open window. And wave. To the crowd. On the deck. At every crossing. In river green. Oily. And they wave. Back. And take pictures. Of the one in green. In the engine house.
+-> the_chains
+
+:: the_chains
+And the afternoon. Hot. Hotter. In the house. And Rufus. Coming. In. Slowly. With his stick. And sitting. On a box. By the wheels. Eyes. Closed. Listening.
+And then. Midriver. A sound. Different. A clank. Wrong. Off. A grind. And Rufus's eyes. Opening.
+rufus: She's riding, he says. Up. On the wheel. The left one. Look. And you look. And the chain. On the left wheel. Climbing. Up. The groove. Its links. Riding. On the rim. Not in the groove. Grinding. And slipping. Clank. Grind. Clank.
+rufus: She'll jump, he says. In a minute. If nobody. Puts her back. And Dimity. Frozen. At the lever.
+rufus: Bar, he says. There. And he points. A bar. Iron. Long. On the wall. In the groove. Lever her. Back. In. While she turns. I can't. Not now. My arms.
+And the chain. Grinding. And the wheel. Turning. And both banks. Through the windows. Not knowing.
+And Dimity. Looking. At you.
+? The afternoon in the house gets hotter and hotter as the old ferryman comes slowly in with his stick to sit on a box by the wheels with his eyes closed, listening, until midriver a different sound comes, a wrong clank and a grind, and his eyes open to say she's riding up on the left wheel, look, so you look and the chain on the left wheel is climbing the groove, its links riding the rim instead of the groove, grinding and slipping, clank, grind, clank, as he says she'll jump in a minute if nobody puts her back, while your friend freezes at the lever and he points to a long iron bar on the wall to say lever her back into the groove while she turns, he can't now, his arms, with the chain grinding, the wheel turning and both banks outside the windows not knowing, and your friend looks at you.
+* Take the iron bar and lever the chain back into its groove as the wheel turns. [levered_chain] -> the_wheelhouse_evening
+* Tell Dimity to stop the engine now before it jumps. [stopped_engine] -> chain_end
+* Shout to Dimity to slow the engine right down, then lever the chain back in. [slowed_lever] -> the_wheelhouse_evening
+
+:: the_wheelhouse_evening
+{if levered_chain}
+You take the iron bar, in river green, set it in the groove and lean, and the chain grinds, and slips, and drops back into the groove with a clank so sweet that Rufus laughs out loud.
+{elif slowed_lever}
+You shout to Dimity, in river green, and she slows the engine to a crawl, and you set the bar and lean, and the chain drops back into the groove with a clank, and Rufus claps once.
+{/if}
+And evening. And the last crossing. Of the day. The fortieth. And through the windows. The festival. Lit. Lanterns. Hundreds. Gold. Red. Along both banks. Doubled. In the river. And the bands. Both. Playing. Together.
+And both banks. Packed. To the water. Waiting.
+And Rufus. On his box. By the wheels. Listening. To the chains. True. Smiling.
+And Dimity. At the lever. Looking. At you. Oily. Green. Grinning.
+And outside. The ramp. Lit. Raised. Waiting.
+? Whether you levered the riding chain back into its groove at full turn or had your friend slow the engine first, in the evening comes the last crossing of the day, the fortieth, the festival through the windows lit by hundreds of gold and red lanterns along both banks doubled in the river with both bands playing together, both banks packed to the water waiting, the old ferryman on his box by the wheels listening to the chains riding true and smiling, your friend at the lever looking at you oily and grinning in green, and the lit raised ramp waiting outside.
+* Run out to ride the last crossing on the lit tip of the ramp. [ran_ramp] -> ramp_end
+* Stay in the engine house beside Rufus for the last crossing. [stayed_rufus] -> whistle_end
+* Pull the whistle cord one last time, then run out onto the ramp. [last_whistle] -> ramp_end
