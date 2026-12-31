@@ -1,0 +1,52 @@
+== 3 | The Start | coal-start
+
+:: the_start_line
+{if showed_street}
+You carry your sack up from the yard on your shoulders, in canary yellow and black, and the street claps you all the way to the line.
+{elif sang_hymn}
+You come out of the pub with the hymn in your head, in canary yellow, and the old racers come out behind you to line the pavement.
+{elif crashed_cymbal}
+You hand back the cymbal at the end of the march, in canary yellow, and the bandmaster bows to you.
+{else}
+You come to the start line, in canary yellow, with the street roaring.
+{/if}
+And the start. The runners. Thirty. On the line. With sacks. On their shoulders. Bent. Black. And the tape. And the hill. Above. Steep. Lined. Packed. Thousands. Silent. Waiting.
+And at the side. Of the line. By the band. The veterans. Old. Ten. In caps. Scarves. Medals. With small sacks. Half. Full. To walk it. After the race. And among them. Idris. With his sack. At his feet. And his knee. And his face. Looking. At the hill. Long.
+And Nerys. On the line. Beside you. With her sack. And looking. At you. And at Idris.
+nerys: Race, she says. Or walk. With them. Your choice. And either way. The whole street's. Watching you.
+And Rhiannon. With a pistol. Old. Starting. Raised. In the air.
+? Whether you carried your sack up from the yard, came out of the pub with the hymn in your head or handed back the cymbal, thirty runners stand bent and black on the start line with sacks on their shoulders at the tape below the steep hill lined with thousands silent and waiting, while at the side of the line by the band ten old veterans in caps, scarves and medals wait with small half-full sacks to walk it after the race, the old champion among them with his sack at his feet, his knee, and his face looking long at the hill, as your friend beside you on the line with her sack looks at you and at him to say race, or walk with them, your choice, and either way the whole street's watching you, and the organiser raises an old starting pistol in the air.
+* Get your sack on your shoulders and race when the pistol goes. [raced] -> the_bottom_bend
+* Step off the line and join Idris and the veterans for the walk. [walked_veterans] -> the_veterans_walk
+* Race, but tell Idris you will come back down for him after. [promised_idris] -> the_bottom_bend
+
+:: the_bottom_bend
+The pistol. Bang. And the street. Exploding. And the runners. Going. All at once. And you. With them. The sack. On your shoulders. Heavy. Bouncing. And the cobbles. Under your bare feet. Cold. Hard. Black. And the first. Steep. Rise. Hitting. Your legs. Like a wall.
+And the street. On both sides. Close. So close. Screaming. Banging. On the windows. Pots. Pans. Bells. Hooters. And faces. A yard away. Shouting. Go on. Go on, yellow. Go on.
+And the bottom bend. A corner. Tight. Steep. Steeper. And the runners. Bunching. And you. On the inside. Short steps. On your toes. Like the old men said. Breathing. On every step. And the sack. Settling. And the dust. Pouring. Off it. Down you. Your yellow. Going. Black. In streaks. Down your back. Your arms. Your legs. And the street. Seeing it. And roaring.
+And round the bend. And the hill. Above. Going on. Steeper. Forever. To the green. And the maypole. Tiny. White.
+And Nerys. Beside you. Gasping. Grinning. Black. And the runners. Ahead. Five. And behind. Twenty.
+? The pistol cracks and the street explodes as all the runners go at once and you go with them, the sack heavy and bouncing on your shoulders and the cold hard black cobbles under your bare feet, the first steep rise hitting your legs like a wall, while the street on both sides is so close, screaming, banging on windows with pots, pans, bells and hooters, faces a yard away shouting go on, go on, yellow, go on, until at the tight steeper bottom bend the runners bunch and you take the inside with short steps on your toes like the old men said, breathing on every step as the sack settles and its dust pours down your yellow in black streaks down your back, arms and legs while the street sees it and roars, and round the bend the hill goes on above, steeper forever, to the tiny white maypole on the green, with your friend gasping and grinning black beside you, five runners ahead and twenty behind.
+* Look at your feet and sing the hymn in your head, step after step. [sang_climb]
+    You look. At your feet. And sing. The hymn. In your head. Step. After step. In canary yellow. And black. And your feet. Going. With it. Slow. Steady. Deep. And the street. Somehow. Singing it too. On the pavements. As you pass.
+* Pass two runners on the steepest bit as the street screams. [passed_two]
+    You pass. Two runners. On the steepest bit. As the street. Screams. In canary yellow. And black. Short steps. Quick. And they shout. Go on. As you go. By. And the street. Losing. Its mind.
+* Wave to the windows with one hand while you hold the sack with the other. [waved_windows]
+    You wave. To the windows. With one hand. While you hold. The sack. With the other. In canary yellow. And black. And every window. Waving. Back. And banging. And a woman. Throwing. Confetti. Down. Onto you.
+-> the_final_climb
+
+:: the_veterans_walk
+And the race. Gone. Up the hill. Roaring. And the street. Watching it. Go. And then. Turning. Back. To the line. For the veterans. And seeing you. In yellow. Among them. And cheering. A different cheer. Warm.
+And Idris. Beside you. Lifting. His sack. Small. Half full. And his knee. Buckling. And you. Catching. The sack. And him. Looking. At you. And at the hill.
+idris: Every step, he says. I'll feel it. And the top. He shakes his head. Maybe not.
+And the veterans. Walking. Slowly. Up. The hill. Ten. Old. In caps. Medals. Clinking. With their sacks. And the street. On both sides. Clapping. Slowly. In time. With their steps. And calling. Their names. Every one. And you. In the middle. Of them. In yellow. With your sack. And Idris. Beside you. Slow.
+And halfway. A gap. In the terrace. A lane. Narrow. Between the houses. Going. Behind. And through it. A glint. Water. Dark. Still. The pit pond. Behind the houses. Where the old pit was. Flooded. Quiet. Nobody there.
+And Idris. Stopping. At a lamp post. Breathing. Leaning. And looking. Up. The hill. Still. A long way.
+? The race has gone roaring up the hill and the street watches it go, then turns back to the line for the veterans and sees you in yellow among them and cheers a warmer, different cheer, as the old champion beside you lifts his small half-full sack and his knee buckles so you catch the sack and he looks at you and the hill to say every step he'll feel it, and the top, maybe not, shaking his head, while the ten old veterans walk slowly up the hill in caps with their medals clinking and their sacks and the street on both sides claps slowly in time with their steps and calls every one of their names, you in the middle of them in yellow with your sack and him slow beside you, until halfway a narrow lane through a gap in the terrace runs behind the houses to a glint of dark still water, the flooded old pit pond, quiet with nobody there, as he stops at a lamp post, breathing and leaning, looking up the hill still a long way.
+* Take Idris's sack on top of your own and walk on beside him. [took_his_sack]
+    You take. Idris's sack. On top. Of your own. And walk on. Beside him. In canary yellow. Two sacks. Heavy. Heavy. And him. Without. Leaning. On your arm. And the street. Seeing it. And roaring. For the first time. Since the race.
+* Put both sacks down and walk beside him with your hand under his elbow. [hand_elbow]
+    You put. Both sacks. Down. Against the lamp post. And walk. Beside him. With your hand. Under his elbow. In canary yellow. And he lets it. And says: Don't tell the others. And the others. Laughing. Ahead.
+* Sit him down on a doorstep and look through the gap at the pit pond. [looked_pond]
+    You sit him. Down. On a doorstep. And look. Through the gap. At the pit pond. In canary yellow. Dark. Still. Quiet. Cool. And Idris. Following. Your look. And saying: We swam in it. After shifts. Black. In. White. Out.
+-> the_terrace_gap

@@ -1,0 +1,77 @@
+== 4 | The Top of the Hill | coal-top
+
+:: the_final_climb
+{if passed_two}
+You come out of the steepest bit two places higher, in canary yellow and black, with the street still screaming behind you.
+{elif waved_windows}
+You come up the hill with confetti stuck to the coal dust on your shoulders, in canary yellow and black.
+{else}
+You come up the hill with the hymn in your feet, in canary yellow and black.
+{/if}
+And the last stretch. The steepest. The green. Above. At the top. Close. Now. The maypole. White. Ribbons. Red. Blue. Flying. And the finish. A tape. Across. And the crowd. Round it. Thickest. Of all. Screaming.
+And the runners. Ahead. Two. Now. Only. Slowing. Bent. Done. And you. Behind. Gaining. Short steps. Toes. Breathing. Black. Yellow. Black. The sack. Like a mountain. On your neck. Your legs. Burning. Shaking. And the street. Lifting. You. With its noise. Every step.
+And Nerys. Somewhere. Behind. Screaming. Your name. Go. Go.
+And Idris. Somewhere. At the bottom. Watching. Up the hill. With the veterans.
+And Rhiannon. At the top. By the tape. With the book. Open. And a pen. Waiting.
+? Whether you came out of the steepest bit two places higher, came up with confetti stuck to the coal dust or with the hymn in your feet, the last and steepest stretch climbs to the green close above you now, the white maypole flying red and blue ribbons and the finish tape across with the thickest crowd of all round it screaming, while only two runners are ahead now, slowing, bent and done, and you gain on them behind with short steps on your toes, breathing, black, yellow, black, the sack like a mountain on your neck and your legs burning and shaking as the street lifts you with its noise every step, your friend somewhere behind screaming your name, go, go, the old champion somewhere at the bottom watching up the hill with the veterans, and the organiser at the top by the tape with the book open and a pen waiting.
+* Pass the last two runners and break the tape first. [broke_tape] -> maypole_end
+* Finish, then turn and look back down the hill for Idris. [looked_back] -> book_end
+* Pass the last two with a final sprint and the sack held high at the tape. [sack_high] -> maypole_end
+
+:: the_terrace_gap
+And the lamp post. And the gap. In the terrace. And the lane. To the pit pond. Dark. Cool. Quiet. And the hill. Above. Long. And the veterans. Ahead. Slowly. Climbing. And Idris. Here. Breathing. Looking. At you.
+idris: Go on, he says. If you want. Swim it. I'll get up. Somehow. Or. He looks. Up the hill. Or. Walk me up. Slowly. To the top. Last. Behind all of them. And everyone. Watching.
+And the street. Waiting. Watching. You. And him. At the lamp post. Quiet. Now.
+? At the lamp post by the gap in the terrace with the lane running down to the dark cool quiet pit pond, the long hill above and the veterans climbing slowly ahead, the old champion breathes and looks at you to say go on, if you want, swim it, he'll get up somehow, or, looking up the hill, walk him up slowly to the top, last behind all of them, with everyone watching, while the street waits quietly, watching you and him at the lamp post.
+* Slip down the lane to the pit pond and swim. [to_pond] -> pond_end
+* Walk Idris all the way up the hill to the top, last. [walked_him] -> carry_end
+* Wave the street to start clapping, and walk Idris up with it. [clap_walk] -> carry_end
+
+:: maypole_end
+You reach the maypole at the top of the hill with your sack on your shoulders first of all the runners, and the whole street roars you over the line.
+{if sack_high}
+You find a last sprint from somewhere, in canary yellow and black, and pass the last two, and lift the sack off your shoulders high over your head at the tape.
+{else}
+You pass the last two runners on the last steep yards, in canary yellow and black, short steps, toes, breathing, and break the tape first.
+{/if}
+And the tape. Snapping. Across your chest. And the green. Exploding. Thousands. A roar. Like the pit. Collapsing. Like thunder. Like a mountain. Coming. Down. And people. Pouring. Onto the green. Round you. And the sack. Off. Down. Thump. On the grass. And your shoulders. Light. So light. You might float.
+And you. Black. Almost. All over. The yellow. Gone. In streaks. In patches. Under the coal. And sweat. And confetti. And grinning. White. In the black. And the crowd. Lifting. Your arms. Up. In the air.
+And Rhiannon. With the book. Open. And her pen. Shaking. Writing. Your name. In the book. Under fifty years. Of names. And the time. And looking. Up. And saying: Fastest. Woman. Ever. On this hill.
+And Nerys. Arriving. Collapsing. On the grass. Screaming. Laughing. And the band. At the bottom. Playing. The hymn. And it coming. Up. The hill. To the green.
+And you win the coal race up the steep main street of the old mining village in your canary yellow swimsuit gone black with coal, with the whole valley roaring you over the line, and the miners' hall roof is mended that summer, and a photograph of a black figure with a white grin and patches of yellow, arms up under the maypole, hangs over the hall's bar.
+!end the_maypole
+
+:: book_end
+The old champion writes your name beside his in the race's record book at the end of the day and asks you to keep the race going after him.
+And you finish. In the first five. Black. Gasping. And the tape. Broken. Already. And the green. Roaring. And then. You. Turning. Round. And looking. Back. Down the hill. For Idris. And there. At the bottom. Tiny. The veterans. Starting. And him. Among them.
+And you. Going. Back. Down. The hill. Without the sack. In canary yellow. And black. Against the crowd. And the street. Seeing you. Go down. And roaring. And you. Reaching. Him. Halfway. And walking. Him. The rest. Up. Slowly. Your arm. In his. And the street. Clapping. Every step. All the way. To the top.
+And after. Evening. In the miners' hall. Packed. Warm. Singing. And Rhiannon. With the book. On the table. And Idris. Taking. The pen. From her. Shaking. And opening. The book. To his page. Eight times. His name. Down the margin. And beside it. In the space. Writing. Slowly. Your name. And the year.
+idris: There, he says. Next to mine. Where it should be. You ran. Like we used to. And then. You came back. For me. That's a miner.
+And he closes. The book. And puts. His hand. On it. And looks. At you.
+idris: It's dying, he says. Thirty runners. We had two hundred. Keep it. Bring them. Up the hill. After me.
+And Nerys. Beside you. Black. Grinning. And saying: Both of us.
+And every spring after that you and Nerys run the coal race together from the old yard, in your canary yellow swimsuit that is always black by the top, bringing more runners up the hill every year, and your name sits in the record book beside Idris's eight, where he wrote it, and he sits in the miners' hall window with the book and checks every name.
+!end the_record_book
+
+:: pond_end
+You slip behind the terrace to the old flooded pit pond and swim alone in the cool dark water while the race roars up the hill without you.
+And you put. Your sack. Down. By the lamp post. And go. Down. The lane. In canary yellow. And black. Narrow. Between walls. Stone. Damp. Ferns. In the cracks. And the noise. Of the street. Behind. Fading. And out. At the end. The pond.
+Dark. Wide. Still. Flat. Like black glass. In a hollow. Where the pit was. And round it. Reeds. And grass. And an old wheel. Iron. Rusted. Half sunk. At the edge. The pithead. Once. And now. Just. Water. And a heron. Grey. On the wheel. Watching.
+And you. Walking. In. Cool. Then cold. And soft. Silt. Under your feet. And swimming. Out. And the water. Taking. The coal. Off you. In clouds. Black. Spreading. Round you. And the yellow. Coming. Back. Bright. Under the water. Like a fish. Turning.
+And floating. On your back. In the middle. Of the pit pond. Yellow. Again. On the black water. And the sky. Above. And over the terrace. The street. Roaring. Far. Faint. For the race. For the veterans. For the green.
+And nobody. Down here. Nobody at all. A whole valley. On the hill. And you. In the pond. Where the miners swam. After shifts.
+And it's the freest you have ever felt.
+And you float alone on your back on the black water of the old pit pond in your canary yellow swimsuit, washed bright again, while the coal race roars up the hill behind the terrace, and when Nerys comes down the lane at dusk still black from the hill she finds you sitting on the old iron wheel at the water's edge, yellow as a canary, and she laughs so hard she sits down in the reeds, and then walks straight in, sack dust and all.
+!end the_pit_pond
+
+:: carry_end
+You walk the old champion's last carry up the hill beside him and finish last together, and the street cheers louder for the last two than it did for the first.
+{if clap_walk}
+You turn to the street and lift your hands, in canary yellow, and the street starts clapping, slow, in time, and you walk Idris up the hill on the beat.
+{/if}
+And up. Slowly. The hill. Idris. On your arm. And his sack. On your shoulders. On top. Of your own. Two. Heavy. Heavy. And the street. On both sides. Silent. At first. And then. Clapping. Slowly. In time. With his steps. And calling. His name. Idris. Idris. And the windows. Opening. And people. Leaning. Out. Calling it too.
+And it's sad. It is. Eight times. Champion. And now. Last. Behind all of them. On an arm. Slowly.
+And it's lovely. Because the whole street. Is with him. Every step. Every door. Every window. And the veterans. Ahead. Stopping. At the top. And turning. And waiting. And the runners. Who finished. Coming. Back. Down. To the edge. Of the green. And lining it. And the band. Coming. Up. The hill. Behind. Playing. The hymn. Slowly. In time. With his feet.
+And the top. And the green. And the tape. Put back. Across. Again. For him. And him. Stopping. A yard. Short. And looking. At you. And saying: Together.
+And you both step over the line, last of all, the old champion on your arm and two sacks of coal on your shoulders in your canary yellow swimsuit gone black, and the green roars louder for the last two than it did for the first, and Rhiannon writes both your names in the book on the same line, and every coal race after that ends with the veterans' walk, the whole street clapping them up the hill in time.
+!end the_last_carry
