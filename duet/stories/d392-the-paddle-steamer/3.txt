@@ -1,0 +1,38 @@
+== 3 | The Island | steamer-island
+
+:: the_bow
+{if polished_rail}
+You polish a brass rail in the engine room with Struan's rag, in red, until it shines like the engine, and he nods, and then you climb the ladder forward to the bow.
+{elif engine_to_bow}
+You climb the ladder forward out of the engine room's heat, in red, through a hatch onto the bow.
+{/if}
+The bow. Pointed. Wooden. High. Out. Over the water. And a rail. Round it. Brass. And the bowsprit. Short. Gilded. And the loch. Below. Rushing. Past. Under the stem. White. And the wind. Here. Strong. In your face. Cold. Clean. And you. At the very front. In red. Holding. The rail. Leaning. Out. Like a figurehead.
+And the passengers. Behind you. Crowding. The forward deck. Watching. And cheering. And the steamer. Slowing. And the paddles. Slowing. Thrash. Thrash. Slower. And the anchor chain. Rattling. Out. Huge. Loud. And the steamer. Stopping. At the anchorage. In the middle. Of the loch. For the view.
+And ahead. Below. Close. The sandbank. Gold. Bright. Shining. In the water. Long. Low. Empty. A strip. Of sand. In the middle. Of the blue. With waves. Lapping. Gently. And seals. At one end. Lying. And nobody. Nobody at all.
+And beyond it. The island. Green. And its pier. Wooden. Long. Crowded. Waiting. For the steamer.
+And the water. Below the bow. Deep. Blue. Clear. Calm. Now. And the paddles. Still.
+? The pointed high wooden bow juts out over the water with a brass rail round it and a short gilded bowsprit, the loch rushing white below under the stem and the strong cold clean wind in your face as you stand at the very front in red holding the rail and leaning out like a figurehead while passengers crowd the forward deck behind you cheering, until the paddles slow, thrash, thrash, slower, and the huge anchor chain rattles out loudly as the steamer stops at the anchorage in the middle of the loch for the view, with the long low empty gold sandbank shining close below in the blue with waves lapping gently and seals lying at one end and nobody at all, and beyond it the green island and its long crowded wooden pier waiting for the steamer, as the water below the bow lies deep, clear, calm and blue with the paddles still.
+* Dive from the bow and swim to the empty sandbank. [dove_bow] -> sandbank_end
+* Stay at the bow as she weighs anchor for the island pier. [stayed_bow] -> the_island_pier
+* Wave to the seals on the sandbank, then stay aboard for the island. [waved_seals] -> the_island_pier
+
+:: the_island_pier
+The island pier. Long. Wooden. Old. Crowded. The whole island. On it. Waving. And a band. Small. Brass. Playing. And the steamer. Coming. In. Alongside. Paddles. Thrashing. Backwards. Foam. And the ropes. Thrown. And the gangway. Down. And you. First. Off. In red. Barefoot. Onto the island pier. And the island. Roaring.
+And the island. Green. Small. With a village. White. Houses. Round a bay. And a beach. Sand. White. And the pier master. Old. Waving. You. Along. And people. Shaking. Your hand. And pressing. Things. On you. A shell. A flower. A bag. Of tablet. Sweet.
+And the beach. Below the pier. White. Empty. Almost. And the water. Turquoise. Clear. And people. From the steamer. Going. Down. To it. And you. With them. In red. Barefoot. On the white sand. And into the water. Cold. Clear. Turquoise. And swimming. Off the island beach. With the steamer. Behind. At the pier. Huge. Smoking. Red funnel. And her passengers. At the rails. Watching. And cheering. You.
+And the time. Passing. Gold. Lovely. And the steamer's whistle. Blowing. Once. Long. Twenty minutes.
+And the island. Beyond the beach. Green. Hills. And a path. Up. To a headland. With a view.
+? The long old crowded wooden island pier holds the whole island waving with a small brass band playing as the steamer comes in alongside with her paddles thrashing backwards into foam, the ropes are thrown and the gangway goes down and you go off first in red barefoot onto the pier to a roar from the island, a small green island with a village of white houses round a bay and a white sand beach, where the old pier master waves you along and people shake your hand and press things on you, a shell, a flower, a bag of sweet tablet, and you go down with the passengers to the almost empty beach below the pier and into cold clear turquoise water in red, swimming off the island beach with the huge smoking red-funnelled steamer behind you at the pier and her passengers at the rails cheering you, while the time passes gold and lovely until the steamer's whistle blows once, long, twenty minutes, and beyond the beach a path climbs the green hills to a headland with a view.
+* Swim back to the pier and climb aboard for the homeward run. [back_aboard] -> the_homeward_run
+* Climb the path to the headland for the view before she sails. [to_headland] -> missed_end
+* Thank the pier master and run back up the gangway as the whistle blows. [thanked_master] -> the_homeward_run
+
+:: the_homeward_run
+And home. Up the loch. In the evening. And the sun. Going. Down. Behind the hills. Gold. Orange. Pink. And the loch. Turning. Gold. And the steamer. Thrashing. Through it. Her paddles. Throwing. Gold. Spray. And her funnel. Smoking. Black. Against the gold. And the decks. Packed. Every passenger. Out. At the rails. Watching. The light. And singing. Somebody. Started. And everyone. Joined.
+And you. On the promenade deck. In red. Dry. Almost. Salty. Sunburnt. Happy. And the paddle box. Beside you. Huge. Curved. Gold. And its steps. Small. Iron. Going. Up. Its side. To a little platform. On top. With a rail. Where nobody. Stands.
+And ahead. The home pier. Coming. Closer. Lit. Lanterns. Strung. And crowded. Black. With people. Hundreds. Thousands. The whole town. Out. To bring her home. On her last sailing. And a pipe band. Playing. And fireworks. Small. Going up. Already.
+And Kirsty. On the bridge. Above. Looking. Down. At you. And at the bell. Beside her. And at the paddle box steps. And nodding. At both.
+? Homeward up the loch in the evening the sun goes down gold, orange and pink behind the hills and the loch turns gold as the steamer thrashes through it throwing gold spray from her paddles, her funnel smoking black against the gold and her decks packed with every passenger out at the rails watching the light and singing a song somebody started and everyone joined, while you stand on the promenade deck in red, nearly dry, salty, sunburnt and happy, beside the huge curved gold paddle box whose small iron steps climb its side to a little railed platform on top where nobody stands, with the home pier coming closer ahead, lit with strung lanterns and crowded black with thousands, the whole town out with a pipe band and small fireworks going up already to bring her home on her last sailing, and the captain on the bridge above looks down at you, at the bell beside her and at the paddle box steps, and nods at both.
+* Climb the paddle box steps and stand on top as she comes in. [climbed_box] -> box_end
+* Go up to the bridge and ring the bell as she comes in. [rang_home] -> bell_end
+* Wave the whole deck to the rail, then climb onto the paddle box. [waved_deck] -> box_end

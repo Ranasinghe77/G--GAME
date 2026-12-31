@@ -1,0 +1,46 @@
+== 2 | Below and Above | steamer-decks
+
+:: the_tea_saloon
+The saloon. Down. A stair. Brass. Railed. Into it. Long. Low. Panelled. Mahogany. Dark. Glowing. With windows. Round. Brass. Down both sides. Full. Of light. And the loch. Going. Past. In them. And tables. White. Cloths. Silver. Teapots. And cakes. On stands. And the saloon. Packed. Every table. Passengers. Having. Tea. Politely. Quietly.
+And you. Coming. Down. The brass stair. In red. Barefoot. Wet. From the spray. And the saloon. Seeing you. And going. Silent. Cups. Halfway. To mouths. And then. A waiter. Old. In a white jacket. Bowing. And showing you. To a table. By a porthole. With great ceremony. And pulling out. A chair. And the saloon. Bursting. Into applause.
+And you. Sitting. In red. At a white table. And the waiter. Pouring. Tea. And bringing. A scone. And jam. And cream. And the saloon. Watching you. Eat it. Fascinated.
+And Ailsa. Coming. Through. With her ticket machine. And laughing. And leaning. Down. To you.
+ailsa: Two ways from here, she says. Down. To the engine room gallery. Old Struan's. Or up. To the bridge. The captain. Wants to meet. The one in red.
+? Down a brass-railed stair lies the long low glowing dark mahogany-panelled saloon with round brass portholes down both sides full of light and the passing loch, white-clothed tables with silver teapots and cakes on stands all packed with passengers having tea politely and quietly, until you come down the brass stair in red barefoot and wet from the spray and the saloon goes silent with cups halfway to mouths, and then an old waiter in a white jacket bows and shows you with great ceremony to a table by a porthole, pulling out a chair as the saloon bursts into applause, and you sit in red at the white table while he pours tea and brings a scone with jam and cream and the saloon watches you eat it, fascinated, until your friend comes through with her ticket machine, laughing, and leans down to say two ways from here, down to the engine room gallery where old Struan is, or up to the bridge, where the captain wants to meet the one in red.
+* Go down to the engine room gallery. [to_engine] -> the_engine_gallery
+* Go up to the bridge to meet the captain. [to_bridge] -> the_bridge
+* Raise your teacup to the saloon, then go up to the bridge. [toasted_saloon] -> the_bridge
+
+:: the_engine_gallery
+The gallery. Narrow. Walled. With glass. Looking. Down. Into the engine room. And below. The engine. Huge. Gleaming. Steel. Brass. Copper. Polished. Shining. Moving. Cranks. Great. Rising. Falling. Turning. The shaft. Long. Round. And round. And rods. Sliding. And wheels. And the whole thing. Breathing. Thump. Thump. Hot. Oily. Beautiful. Like a heart. Of brass.
+And the gallery. Packed. Passengers. Pressed. To the glass. Watching. Fascinated. And turning. To see you. In red. Squeeze. In. Beside them. And laughing.
+And below. In the engine room. On a platform. An old man. Eighty-two. Small. Wiry. Bald. In white overalls. Spotless. With a rag. In his hand. Struan. Looking. Up. At the gallery. And seeing you. In red. Through the glass. And grinning. And beckoning. Down.
+And a door. At the end. Of the gallery. Crew Only. And a ladder. Steel. Down. Into the heat. And Struan. At the bottom. Holding. Out. His hand.
+And then. Up. From the engine room. Through a hatch. Two ladders. One. Going. Up. To the bridge. And one. Going. Forward. To the bow.
+struan: Sixty years, he says. Over the noise. I've kept her. Going. She'll get you. Wherever. You want. Up. Or forward.
+? The narrow glass-walled gallery looks down into the engine room on a huge gleaming polished engine of steel, brass and copper, great cranks rising, falling and turning the long shaft round and round with sliding rods and wheels, the whole thing breathing thump, thump, hot, oily and beautiful like a brass heart, while passengers packed against the glass turn laughing to see you squeeze in beside them in red, and below on a platform a small wiry bald eighty-two-year-old in spotless white overalls with a rag in his hand looks up and sees you through the glass, grins and beckons you down a steel ladder through a Crew Only door into the heat, holding out his hand at the bottom, and from the engine room two ladders climb through hatches, one up to the bridge and one forward to the bow, as he says over the noise that sixty years he has kept her going and she'll get you wherever you want, up or forward.
+* Climb the ladder up to the bridge. [engine_to_bridge] -> the_bridge
+* Climb the ladder forward to the bow. [engine_to_bow] -> the_bow
+* Polish a brass rail with Struan's rag, then climb to the bow. [polished_rail] -> the_bow
+
+:: the_bridge
+{if toasted_saloon}
+You raise your teacup to the whole saloon, in red, and the whole saloon raises theirs back, and then you climb the stair to the bridge.
+{elif engine_to_bridge}
+You climb the steel ladder up out of the engine room's heat, in red, oily to the elbows, through a hatch onto the bridge.
+{/if}
+The bridge. High. Wooden. Glass. Fronted. Looking. Out. Over the bow. Down the loch. And a wheel. Big. Wooden. Spoked. Brass. Hubbed. And a telegraph. Brass. Tall. With a handle. And a bell. Brass. Hanging. Polished. Gleaming. With a rope. And a woman. At the wheel. Sixty-one. Tall. Weathered. Grey. In a captain's jacket. And cap. Kirsty.
+And she looks. At you. In red. Long. Up. And down. And grins.
+kirsty: Thirty years, she says. I've had. Every kind. Of passenger. On this bridge. Admirals. Mayors. Film stars. Never one. Dressed. For swimming.
+And she steps. Back. From the wheel. And points. At it.
+kirsty: Take her, she says. Keep her. On the buoy. Out there.
+And you. At the wheel. In red. Holding. The spokes. And the steamer. Under you. Huge. Answering. Slowly. To your hands. And the decks. Below. Seeing. Who's steering. And the cheer. Coming. Up. Through the glass.
+And ahead. The loch. And the bow. Below. And the sandbank anchorage. Coming. Gold. In the water. And the island. Beyond. With its pier.
+? The high glass-fronted wooden bridge looks out over the bow down the loch with a big spoked wooden wheel hubbed in brass, a tall brass telegraph with a handle and a gleaming polished brass bell hanging with a rope, and a tall weathered grey sixty-one-year-old in a captain's jacket and cap at the wheel who looks you up and down in red a long time and grins that in thirty years she has had every kind of passenger on this bridge, admirals, mayors and film stars, never one dressed for swimming, then steps back from the wheel and points at it, take her, keep her on the buoy out there, so you stand at the wheel in red holding the spokes as the huge steamer answers slowly to your hands and a cheer comes up through the glass from the decks below as they see who's steering, with the loch and the bow below and ahead the sandbank anchorage coming up gold in the water and the island beyond with its pier.
+* Ring the ship's bell when Kirsty nods at it. [rang_bell]
+    You ring. The ship's bell. When Kirsty. Nods. At it. In red. Three times. Loud. Brass. Over the loch. And the decks. Below. Cheering. And Kirsty. Raising. An eyebrow. And saying: Nobody. Rings that. But me.
+* Sound the steamer's whistle as you steer her. [sounded_whistle]
+    You sound. The steamer's whistle. As you steer her. In red. Pulling. The cord. And the whistle. Huge. Deep. Over the loch. And the hills. Answering. With echoes. And the decks. Roaring.
+* Steer her round the buoy perfectly under Kirsty's eye. [steered_buoy]
+    You steer her. Round. The buoy. Perfectly. Under Kirsty's eye. In red. Slowly. Turning. The wheel. Spoke. By spoke. And the steamer. Swinging. Round. Gracefully. And Kirsty. Nodding. Once. And the decks. Applauding.
+-> the_bow
