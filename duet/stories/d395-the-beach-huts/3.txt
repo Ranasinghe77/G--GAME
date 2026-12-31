@@ -1,0 +1,36 @@
+== 3 | The High Tide | huts-tide
+
+:: the_swim_start
+{if kettle_head}
+You pour the last of a kettle over your own head, in yellow, cold, and the row roars, and you run down the steps to the beach dripping tea.
+{elif curtsey_warden}
+You step out of the doorway and curtsey to Barnabas, in yellow, and he lifts his peaked cap to you very slightly, and you run down to the swim.
+{/if}
+The beach. And the high-tide post. And the sea. Round it. Up. To your waist. Blue. Green. Cold. And swimmers. In it. Forty. Fifty. In caps. And goggles. And wetsuits. Some. And swimsuits. Most. Bobbing. Waiting. And the row. Above. The whole mile. Of huts. Every door. Full. Every doorway. Packed. Every deckchair. Turned. To the sea. And bunting. And flags. And teacups. Raised.
+And you. Wading. In. In yellow. Cold. Cold. To your waist. And gasping. And the huts. Above. Hearing. And laughing. All the way. Along.
+And Barnabas. On the promenade. Above. With his megaphone. And a starting pistol. Old. Cap. And the swimmers. At the post. Ready.
+barnabas: One mile, he booms. Along the row. To the far post. Every hut. Cheering. Every hut. Counting.
+And the pistol. Bang.
+And off. Swimming. Fifty. In a mass. Splashing. And you. In yellow. Among them. And the huts. Above. Erupting. And the cheer. Coming. Along the row. With the swimmers. Hut. By hut. A wave. Of noise. Rolling. Along the promenade. Above you. As you swim.
+? Whether you curtseyed to the warden, poured a kettle over your head or ran straight down, the sea at the high-tide post is up to your waist, cold and blue-green, with forty or fifty swimmers bobbing and waiting in caps and goggles, some in wetsuits and most in swimsuits, under the whole mile of huts above with every door and doorway packed, every deckchair turned to the sea and bunting, flags and teacups raised, and you wade in in yellow, cold, to your waist, gasping as the huts laugh all the way along, until the warden on the promenade above with his megaphone and an old cap pistol booms one mile along the row to the far post, every hut cheering and every hut counting, and the pistol bangs and fifty swimmers set off splashing in a mass with you among them in yellow as the huts above erupt and the cheer rolls along the row with the swimmers hut by hut, a wave of noise along the promenade above you as you swim.
+* Swim hard for the front and stay there. [swam_front] -> swim_end
+* Swim on your back past the huts, waving to every door. [backstroke_huts] -> swim_end
+* Swim steadily in the middle and save your sprint for the last hundred huts. [saved_sprint] -> swim_end
+
+:: the_oldest_hut
+{if relay_to_hut_one}
+You walk back along the row in yellow, still damp with tea from the relay, past two hundred huts to the very start, and every doorway you pass cheers you all over again.
+{else}
+You walk back along the row to the very start in yellow, past two hundred huts, and every doorway you pass cheers you all over again.
+{/if}
+Hut number one. Small. Smaller. Than the rest. Older. White. Faded. To grey. With a door. Green. And a brass number. One. Polished. And a deckchair. In front. Striped. Faded. Ancient. And in it. A woman. Ninety. Tiny. Bright-eyed. Brown. Wrinkled. In a sun hat. Straw. Huge. And a cardigan. And a walking stick. Across her knees. Dorcas.
+And she looks. At you. In yellow. Up. And down. Slowly. And grins. Toothily.
+dorcas: Seventy years, she says. I've sat. In this doorway. Every summer. Watching. The row. And the sea. And the swimmers. She pats. The hut's. Doorframe. Beside her. I won. The swim. Once. In a yellow costume. Like that. She laughs. Nobody. Remembers.
+And inside. The hut. Dim. Tidy. A shelf. Of cups. Old. China. And photographs. Pinned. Faded. Of the row. Of the swim. Of a woman. In a yellow costume. On the sand. Laughing.
+And Dorcas. Holding. Out. Her hand. For yours. And you. Giving it. And her. Holding it. Tight.
+dorcas: I'm selling it, she says. Quietly. Nobody knows. Nobody. To leave it to.
+And below. On the beach. A pistol. Bang. The swim. Starting. Without you. And the row. Roaring. Along. And Dorcas. Watching it. And not. Letting go. Of your hand.
+? Hut number one is small, smaller than the rest and older, white faded to grey with a green door and a polished brass number one, and in an ancient faded striped deckchair in front of it sits a tiny bright-eyed brown wrinkled ninety-year-old in a huge straw sun hat and a cardigan with a walking stick across her knees, who looks you slowly up and down in yellow and grins toothily that seventy years she has sat in this doorway every summer watching the row, the sea and the swimmers, patting the doorframe beside her, and she won the swim once in a yellow costume like that, laughing that nobody remembers, while inside the dim tidy hut a shelf of old china cups sits beside pinned faded photographs of the row, the swim and a woman in a yellow costume laughing on the sand, and she holds out her hand for yours and holds it tight when you give it, saying quietly that she is selling it, nobody knows, and there is nobody to leave it to, as a pistol bangs on the beach below and the swim starts without you, the row roaring along, and she watches it without letting go of your hand.
+* Sit down in the doorway beside Dorcas and watch the swim with her. [sat_dorcas] -> key_end
+* Ask Dorcas to tell you about the year she won the swim. [asked_swim] -> key_end
+* Make Dorcas a cup of tea in hut number one. [made_tea] -> key_end
