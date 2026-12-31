@@ -1,0 +1,47 @@
+== 3 | The Wall | pool-wall
+
+:: the_seaward_wall
+{if took_arm}
+You hold Orrin's arm through the last of the set in blue, and when the lull comes he lets go, and pats your shoulder, and says the rest is yours.
+{elif sluice_way}
+You and Orrin stand together on the wall's middle in the lull in blue, both soaked, and he leans on his broom and nods along the wall towards the far end.
+{/if}
+And the wall. Going. On. Along. Ahead. Grey. Wet. Long. And the far end. Where it meets. The rocks. Coming. Closer. Slowly. And walking. In blue. In the lulls. And leaning. In the sets. Wave. After wave. Over. Round your knees. White. Cold. Roaring. And holding. And walking. On.
+And the sea. Bigger. Now. At the very top. Of the tide. Every wave. Higher. Up your legs. Your thighs. Pulling. Harder. Towards the pool. And you. Leaning. Harder. And the spray. Flying. Over you. Drenching. Into your face. Salt. And laughing. And spitting. And walking. On.
+And the terraces. Above. All of them. On their feet. Every table. Every face. Leaning. Over. The railings. Roaring. Every wave. You hold. And gasping. Every wave. That comes.
+And Keziah. On her chair. Standing. Whistle. At her lips. Not blowing. Watching. The sea. And you. And the sea.
+And Petra. In the pool. Below. The wall. Swimming. Along. Beside you. In the green. Calling. Up. Keep going. Keep going. You're past. Where I stopped.
+And Orrin. Behind you. On the wall. Somewhere. Or at the pool's edge. Leaning. On his broom. Watching. And then. Calling. Something. And holding. Up. His broom.
+And the far end. Twenty metres. And the last set. Building. Out there. Big. The biggest. Of the day. Green. Grey. Rising.
+? The wall goes on ahead, long, grey and wet, its far end where it meets the rocks coming slowly closer as you walk in blue in the lulls and lean in the sets, wave after wave pouring over round your knees white, cold and roaring as you hold and walk on, the sea bigger now at the very top of the tide with every wave higher up your legs and thighs and pulling harder towards the pool so you lean harder as spray flies over you drenching your face with salt and you laugh, spit and walk on, every table and face on the terraces above leaning over the railings to roar each wave you hold and gasp each one that comes, while the lifeguard stands on her chair with the whistle at her lips, not blowing, watching the sea, you and the sea, your friend swims along beside you in the green pool below the wall calling up keep going, you're past where she stopped, and the old keeper somewhere behind calls something and holds up his broom, as the far end comes within twenty metres and the last set builds out there, the biggest of the day, green-grey and rising.
+* Lean into the last set and walk on to the far end. [walked_end] -> wall_end
+* Wait for the lull and run the last twenty metres. [ran_end] -> wall_end
+* Turn back to Orrin and his raised broom. [to_broom] -> broom_end
+
+:: the_rocks_beyond
+The rocks. Beyond the pool. Black. Wet. Weed. Barnacles. And going. Out. Along them. In blue. Barefoot. Carefully. Ledge. To ledge. Over gullies. Where the sea. Surges. In. And out. Green. White. And the pool. Behind. Getting. Further. And the stage. Its back. To you. And the terraces. Above. Behind the cliff's. Shoulder. Now. Going. Out of sight. One. By one. And their noise. Fading. Behind. The rock.
+And quiet. Here. Just. The sea. Booming. On the rocks. Below. And the gulls. Crying. And the wind. Cold. On you. Wet. In blue. And your bare feet. On the rough rock. Finding. Their way.
+And round. The headland's. Corner. And the cliff. Behind. Rising. Sheer. Empty. No terraces. No faces. No cafés. Just rock. And thrift. And birds. And ahead. Along the rocks. A ledge. Wide. Flat. Above the sea. And in it. Something. Bright. Blue. Green. Still. Glinting.
+And behind you. Far. Round the corner. Faint. A whistle. Keziah's. One. Short. Sharp. Echoing. Off the cliff. And the sea. Out there. Rising. Bigger. Grey.
+? Beyond the pool you go out along the black wet weedy barnacled rocks in blue, barefoot and careful from ledge to ledge over gullies where the green-white sea surges in and out, the pool and the diving stage's back getting further behind as the terraces above go out of sight one by one behind the cliff's shoulder and their noise fades behind the rock, leaving quiet but for the sea booming on the rocks below, crying gulls and a cold wind on you wet in blue as your bare feet find their way on the rough rock, until round the headland's corner the cliff rises sheer and empty behind you with no terraces, faces or cafés, only rock, thrift and birds, and ahead along the rocks a wide flat ledge above the sea holds something bright, blue-green, still and glinting, while far behind round the corner a single short sharp whistle from the lifeguard echoes off the cliff as the sea out there rises bigger and grey.
+* Go on along the rocks to the bright ledge. [on_ledge]
+    You go. On. Along the rocks. To the bright ledge. In blue. Quickly. And it opens. In front of you. A pool. In the rock. Natural. Round. Deep. Clear.
+* Stop and listen to the whistle behind you. [listened_whistle]
+    You stop. And listen. To the whistle. Behind you. In blue. One. Short. And the sea. Out there. Grey. Bigger. Building. And you. Looking. Ahead. And back.
+* Look back at the sea building out there. [looked_sea]
+    You look. Back. At the sea. Building. Out there. In blue. Grey. Long. Swells. Bigger. Than all day. Rising. And the rocks. Below you. Booming. Louder.
+-> the_ledge_pool_edge
+
+:: the_ledge_pool_edge
+The ledge. Wide. Flat. High. Above the sea. Well. Above. Where the waves. Reach. And in it. The pool. Natural. Round. Deep. A bowl. In the rock. Full. Of clear water. Blue. Green. Still. Left. By the winter storms. Warm. From the sun. On the rock. And round its edge. Thrift. Pink. And weed. Gold. Swaying. In it. And anemones. Red. On its walls. And the sky. In it. Blue.
+And the sea. Below. Booming. On the rocks. White. Bigger. But. Below. The ledge. Far. Below. The spray. Not. Reaching.
+And nobody. Here. Nobody. The cliff. Behind. Empty. The terraces. Round the corner. Out of sight. The pool. Behind. Out of sight. Just. You. And the ledge. And its pool.
+And then. Behind you. The whistle. Again. Keziah's. Faint. Round the corner. Two. Now. Long. And a voice. Petra's. Faint. On the wind. Calling. Your name. Not. Worried. Asking.
+And the sea. Out there. Grey. The swell. Arriving. Long. Huge. Lines. Of it. And the wall. Behind. Round the corner. You can hear it. The waves. Pouring. Over it. Booming. Bigger. Than all day. Roaring.
+And two things. Here.
+To slip. Into the ledge pool. High. Safe. Above it all. Alone. And call. Back. To Petra. That you're fine.
+Or. To turn. And go back. Round the corner. Along the rocks. To the pool. And Keziah. And the whistle.
+? The wide flat ledge lies high above the sea, well above where the waves reach, holding a natural round deep bowl of rock full of clear still blue-green water left by the winter storms and warmed by the sun on the rock, pink thrift round its edge, gold weed swaying in it, red anemones on its walls and the blue sky in it, while the sea booms white on the rocks far below, bigger but not reaching the ledge with its spray, and nobody is here with the empty cliff behind and the terraces and the pool round the corner out of sight, only you, the ledge and its pool, until behind you the lifeguard's whistle comes again faintly round the corner, two long now, and your friend's faint voice on the wind calls your name, not worried, asking, as the grey swell arrives out at sea in long huge lines and round the corner you hear the waves pour over the wall booming and roaring bigger than all day, and there are two things here, to slip into the high safe ledge pool above it all alone and call back to your friend that you're fine, or to turn and go back round the corner along the rocks to the pool, the lifeguard and the whistle.
+* Call back to Petra that you're safe, and slip into the ledge pool. [slipped_ledge] -> ledge_end
+* Shout to Petra, then float in the ledge pool listening to the sea. [floated_ledge] -> ledge_end
+* Turn and go back round the corner to the pool and Keziah. [went_back] -> swell_end
