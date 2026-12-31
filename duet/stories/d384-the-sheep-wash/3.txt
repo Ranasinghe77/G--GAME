@@ -1,0 +1,48 @@
+== 3 | The Field | wash-field
+
+:: the_gorge
+{if slid_again}
+You climb the bank and ride the weir slide a second time, in blue, faster, and the bank cheers louder, and then you let the river take you on into the gorge.
+{/if}
+The gorge. Rocks. Grey. Close. Steep. Either side. High. Higher. With ferns. And rowan trees. Clinging. And the river. Between them. Narrow. Fast. Green. Clear. And you. In it. In blue. Carried. Turning. Round rocks. Smooth. Round. And the noise. Of the wash. The bridge. The crowd. Gone. Behind. Swallowed. By the rock. And only. The river. Loud. Close. Echoing.
+And the light. Green. Gold. Through the rowans. Above. In patches. On the water. Moving.
+And you. Swimming. And floating. And steering. With your hands. Past. The rocks. Down. Round. A bend. And another. And the gorge. Deeper. Darker. Quieter. And ahead. A sound. Rushing. Louder. A fall.
+And the river. Slowing. Widening. Before it. And a ledge. Flat. Rock. At the edge. And below. A drop. Small. White. Into a pool. Round. Deep. Green. Still. At the bottom. Of the gorge. With sunlight. Falling. Into it. From a gap. In the trees.
+And nobody. There. Nobody at all.
+? Whether you rode the weir slide again or not, the gorge rises grey, close and steep on both sides, higher and higher with ferns and clinging rowan trees, the narrow fast clear green river carrying you between them in blue, turning round smooth round rocks while the noise of the wash, the bridge and the crowd is swallowed by the rock behind until there is only the loud close echoing river and patches of green-gold light through the rowans moving on the water, and you swim, float and steer with your hands past the rocks, round a bend and another as the gorge goes deeper, darker and quieter, until a rushing sound ahead grows louder and the river slows and widens before a flat rock ledge at the edge of a small white drop into a round deep still green pool at the bottom of the gorge with sunlight falling into it from a gap in the trees, and nobody there at all.
+* Jump from the ledge into the green pool. [jumped_pool] -> gorge_end
+* Let the river carry you over the little fall into the pool. [rode_fall] -> gorge_end
+* Sit on the ledge in the sun a while, then slip down into the pool. [sat_ledge] -> gorge_end
+
+:: the_drying_field
+{if to_field}
+You climb out of the river below the weir onto the drying field in blue, dripping and blue with cold, and the people on the field cheer you up the bank.
+{elif to_pool}
+You climb out of the wash pool at last in blue, numb to the waist and covered in wool, and walk down the bank to the drying field to cheers.
+{else}
+You lead the flock up from the ford onto the drying field in blue, wet to the knees, and the people on the field cheer you and the sheep in.
+{/if}
+The field. Green. Flat. By the river. And full. Of sheep. Washed. White. Whiter. Than they've ever been. Drying. In the sun. Steaming. Gently. And grazing. And the people. Among them. Hundreds. Come. Down. From the bridge. Walking. Among the sheep. And picnicking. And the sun. Out. Warm. Now. And you. Among them. In blue. Wet. And the sun. On you. Warm. At last. And people. Handing you. Tea. And cake. And a blanket. And you. Taking. The tea. And the cake. And not. The blanket. And the field. Cheering. That.
+And at the top. Of the field. The awning. White. And under it. A table. Long. With rosettes. On it. Red. Blue. Yellow. And an old one. Gold. Faded. In the middle. And judges. Three. In tweed. With clipboards. And Elliot. Beside them. Leaning. On his crook.
+And the sky. Behind. In the west. Over the hills. Grey. Dark. Building. And the river. Beside. Louder. Than this morning. Browner.
+And Ishbel. Coming. Up. From the pool. In her waders. And looking. At the river. And at the sky. And her face.
+? Whether you washed in the pool, drove the flock through the ford or came out of the river below the weir, the flat green field by the river is full of washed sheep whiter than they've ever been, drying and steaming gently in the sun as they graze among hundreds come down from the bridge to walk and picnic among them, and you stand in blue, wet, with the warm sun on you at last as people hand you tea, cake and a blanket and you take the tea and the cake and not the blanket to a cheer, while at the top of the field under a white awning a long table holds red, blue and yellow rosettes round an old faded gold one with three judges in tweed with clipboards and the old shepherd leaning on his crook beside them, and behind them dark grey clouds build over the western hills as the river runs louder and browner than this morning and the head washer comes up from the pool in her waders to look at the river and the sky with a changed face.
+* Walk among the drying sheep looking for the one you'd pick for the rosette. [picked_sheep]
+    You walk. Among the drying sheep. Looking. For the one. You'd pick. For the rosette. In blue. Barefoot. In the grass. And the field. Following you. And pointing. At sheep. And arguing. And you. Choosing one. White. Fat. Placid. And the field. Cheering. Your choice.
+* Climb onto a hay bale and toast the whole field with your tea. [toasted_field]
+    You climb. Onto a hay bale. And toast. The whole field. With your tea. In blue. Dripping. And the field. Raising. Their cups. Back. Hundreds. And cheering.
+* Go and stand beside Elliot at the judging table. [stood_elliot]
+    You go. And stand. Beside Elliot. At the judging table. In blue. And he says nothing. And then. Says: Fifty years. I've brought them down. And you. Standing. With him.
+-> the_judging
+
+:: the_judging
+The judging. And the field. Crowding. Round. The awning. Hundreds. And the sheep. Brought. Up. One. By one. By their washers. The best. Of each pen. And the judges. Feeling. The fleece. Parting it. Looking. Close. And muttering. And writing.
+And a sheep. Yours. Brought. Up. By Catriona. Placid. Fat. White. Whiter. Than the rest. And the judges. Looking. And looking. Again. And at you. In blue. And at the sheep. And nodding. Slowly.
+And Elliot. Beside the table. Watching. His own sheep. Going. Past. His last flock. And his face. And his crook. In his hands. Old. Hazel. Fifty years.
+And the river. Below. Loud. Louder. Brown. Rising. Over the ford. Over the first steps. Of the ramp. And Ishbel. At the bottom. Of the field. Calling. Up. And her voice. Sharp. Over the crowd.
+ishbel: She's coming up, she shouts. The river. We'll have to stop.
+And the judges. Looking up. And the field. Turning. And the first drops. Of rain.
+? At the judging the field crowds hundreds deep round the awning as the best sheep of each pen are brought up one by one by their washers, the judges feeling and parting the fleece, looking close, muttering and writing, until your placid fat white sheep, whiter than the rest, is brought up by your friend and the judges look and look again, at you in blue and at the sheep, and slowly nod, while the old shepherd beside the table watches his own sheep go past, his last flock, with his old hazel crook of fifty years in his hands, and below the river runs louder, browner and rising over the ford and the first steps of the ramp until the head washer at the bottom of the field calls up sharply over the crowd that the river is coming up and they will have to stop, and the judges look up, the field turns and the first drops of rain fall.
+* Stay at the table for the judges' verdict on your sheep. [stayed_verdict] -> fleece_end
+* Go to Elliot and help him gather his flock before the rain. [helped_elliot] -> crook_end
+* Run down to the river with Ishbel to help clear the pool. [ran_river] -> river_end
