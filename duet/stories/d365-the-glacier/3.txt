@@ -1,0 +1,37 @@
+== 3 | The Opening Night | glacier-night
+
+:: the_grotto_evening
+{if on_berg}
+You climb onto the little flat berg for one moment, in glacier blue, standing on floating ice in the middle of the lake as the moraine gasps far off, and then you step back into the boat and row hard for the shore.
+{else}
+You row back to the shore fast, in glacier blue, and run round the stones to the grotto's mouth.
+{/if}
+And the people. Out. All. Safe. On the moraine. And the cliff. Still. Standing. Rumbling. Now and then. But standing. And Lorenz. At the grotto's mouth. Listening. And then. Nodding. Slowly.
+lorenz: Not tonight, he says. Tomorrow. Maybe. She's holding. For tonight. And the moraine. Breathing. Out.
+And evening. And the grotto. Lit. Lanterns. Inside. Hundreds. Candles. In the ice. Along the walls. In little niches. Carved. And the whole tunnel. Glowing. Gold. On blue. From inside. Through the ice. So the glacier's side. Glows. Too. Seen. From the moraine. A line. Of gold. In the blue. Like a vein.
+And the valley. Packed. On the moraine. Thousands. Now. Waiting. For the opening. The proper one. At dusk.
+And Rosmarie. At the mouth. With a ribbon. Red. Across it. And scissors. Looking. For someone.
+And the stream. Below the mouth. Meltwater. Grey. Rushing. Loud. And over it. Between the grotto. And the moraine. An arch. Of ice. Old. Thin. Blue. Curving. Over the water. The ice bridge. And nobody. On it.
+And Lorenz. Turning. To you.
+? Whether you stood on the floating berg for a moment or simply rowed hard for the shore, everyone is out safe on the moraine and the cliff still stands, rumbling now and then, as the old guide at the grotto's mouth listens and slowly nods to say not tonight, tomorrow maybe, she's holding for tonight, and the moraine breathes out, until in the evening the grotto is lit with hundreds of candles in little carved niches along the ice walls so the whole tunnel glows gold on blue from inside and the glacier's side glows too, a vein of gold in the blue seen from the moraine where thousands of the valley now wait for the proper opening at dusk, the hotel keeper waiting at the mouth with a red ribbon across it and scissors looking for someone, while below the mouth the grey meltwater stream rushes loudly under an old thin blue arch of ice curving over the water between the grotto and the moraine, the ice bridge, with nobody on it, as the old guide turns to you.
+* Walk out across the old ice bridge over the stream for the whole moraine. [crossed_bridge] -> bridge_end
+* Go to Lorenz and stand beside him at the grotto's mouth. [to_lorenz] -> axe_end
+* Cut Rosmarie's ribbon, then walk out across the ice bridge. [cut_ribbon] -> bridge_end
+
+:: the_lakeshore_evening
+{if lit_way}
+You take a lamp and light the way out through the blue tunnel, in glacier blue, everyone following quietly behind you into the daylight, and then you run on down to the lake shore.
+{else}
+You help Lorenz bring everyone out of the grotto quietly, in glacier blue, and then go round to the lake shore.
+{/if}
+And the cliff. Still. Standing. Rumbling. Now and then. But standing. And Lorenz. On the shore. Listening. And then. Nodding.
+lorenz: Not tonight, he says. Tomorrow. Maybe. She's holding.
+And evening. And the beach. Stones. Grey. And a fire. Huge. Driftwood. Old. Roaring. Orange. On the shore. And the valley. Round it. Hundreds. Warming. Their hands. And singing. And the lake. Black. Now. And the icebergs. On it. Lit. By the fire. Orange. On one side. Blue. On the other. Turning. Slowly. Like lanterns.
+And the cliff. Above. Blue. Dark. Huge. And along its side. The grotto. Lit. From inside. Candles. Hundreds. A line. Of gold. In the ice.
+And you. By the fire. In glacier blue. Warm. On your front. Cold. On your back. And the valley. Round you. Seeing you. In the firelight. Blue. Orange. And making room. And handing you. Soup. Bread. A blanket. Which you. Don't take.
+And up. Above the beach. The stream. Rushing. From the grotto. Under an arch. Of ice. Old. Thin. Blue. The ice bridge. Over the water. And nobody. On it.
+And Lorenz. Beside the fire. Looking. At you.
+? Whether you lit the way out with a lamp or helped bring everyone out quietly, the cliff still stands, rumbling now and then, as the old guide on the shore listens and nods to say not tonight, tomorrow maybe, she's holding, and in the evening a huge roaring orange fire of old driftwood burns on the grey stone beach with hundreds of the valley round it warming their hands and singing, the lake black now with its icebergs lit orange on one side and blue on the other turning slowly like lanterns, and the dark huge blue cliff above with the grotto's line of hundreds of candles glowing gold inside the ice, while you stand by the fire in glacier blue, warm on your front and cold on your back, and the valley sees you in the firelight blue and orange and makes room and hands you soup, bread and a blanket you don't take, and above the beach the stream rushes from the grotto under the old thin blue arch of the ice bridge with nobody on it, as the old guide beside the fire looks at you.
+* Climb up and walk out across the ice bridge above the fire. [crossed_from_fire] -> bridge_end
+* Sit down beside Lorenz at the fire. [sat_fire] -> axe_end
+* Throw a log on the fire for the valley, then climb up to the ice bridge. [log_fire] -> bridge_end
