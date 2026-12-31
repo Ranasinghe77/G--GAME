@@ -1,0 +1,48 @@
+== 3 | The Top | board-top
+
+:: the_top_stair
+{if asked_walk}
+You drink your tea and ask Ulrich to walk you up to the ten, and he looks at you for a long time and puts his cup down, and climbs the spiral stair beside you slowly, step by step, all the way to the top for the first time in thirty years.
+{elif up_for_ten}
+You climb straight back up the tower in blue, round and round past every door, up the last narrow steep flight to the top.
+{/if}
+The top. The ten. And the stair. Ending. At a door. Small. Iron. And out. Onto the platform. Concrete. Square. High. So high. And the board. Beyond it. Long. Narrow. Out. Over nothing. And the wind. Here. Strong. Steady. Warm. Off the sea. And the sky. All round. Blue. Huge. And the whole town. Below. Its roofs. Its streets. And the sea. Beyond. Blue. Flat. Forever. And below. Far. Below. The pit. A square. Of blue. Small. Like a stamp. And the terraces. All round it. A ring. Of faces. Thousands. Tiny. Looking. Up.
+And silence. Coming. Up. From them. Total.
+And you. Walking. Out. Onto the board. In blue. Barefoot. On the warm concrete. Slowly. The wind. Pushing. Your arms. Out. For balance. And the end. And your toes. Over. Ten metres.
+And Rosalie's. Voice. On a loudhailer. Below. Small. Clear. Wind. Steady. Clear. Go. When ready.
+And Ulrich. Behind you. On the platform. Or below. On the poolside. Watching.
+? Whether you climbed alone or with the old coach, the stair ends at a small iron door onto the high square concrete platform of the ten with the long narrow board beyond it reaching out over nothing in a strong steady warm sea wind under a huge blue sky over the whole town, its roofs and streets, and the flat blue sea forever beyond, while far below the pit is a small square of blue like a stamp ringed by the terraces with thousands of tiny faces looking up and a total silence coming up from them, and you walk slowly out onto the board in blue barefoot on the warm concrete with the wind pushing your arms out for balance to the end with your toes over ten metres, as the pool manager's voice on a loudhailer comes up small and clear, wind steady, clear, go when ready, and the old coach watches.
+* Look at the horizon, breathe, and step off feet first. [stepped_off] -> ten_end
+* Raise your arms to the whole town first, then jump. [arms_town] -> ten_end
+* Turn and wave to Ulrich, then jump. [waved_coach] -> ten_end
+
+:: the_wind_rising
+{if waited_seven}
+You climb back up to the seven in blue and sit on the end of the board with your feet over the drop, waiting for word on the ten, with the wind getting up round you.
+{else}
+You stand on the poolside in blue watching the pool manager and the flag on the tower top, dripping, as the wind gets up.
+{/if}
+And the flag. At the top. Snapping. Harder. Straight. Out. And the wind. Rising. Gusting. Across the pool. Rippling. The pit. And the sun hats. On the terraces. Lifting. And people. Grabbing them. And the clouds. Coming. Over. From the sea. White. Fast.
+And Rosalie. On her radio. Listening. And looking. Up. At the ten. Long. And her face. And then. Lifting. Her loudhailer. And her voice. Small. Clear. Sorry.
+rosalie: The ten, she says. Is closed. For the day. The wind.
+And the terraces. Sighing. Thousands. A long. Huge. Sound. And then. Silent.
+And Ulrich. Coming. Up. The stair. Slowly. Step. By step. To the seven. And out. Onto it. Beside you. Or. Coming. To you. On the poolside. And looking. Up. At the ten. Above. Empty. In the wind.
+ulrich: The wind, he says. Always. The wind. Thirty years ago. The last day. Before they closed it. Same. He laughs. Short. The ten. Waits.
+? Whether you waited on the seven or watched from the poolside, the flag at the top snaps harder and straight out as the wind rises and gusts across the pool, rippling the pit and lifting sun hats on the terraces as people grab them and fast white clouds come over from the sea, while the pool manager listens on her radio, looks long up at the ten with her face changing and lifts her loudhailer to say small and clear sorry, the ten is closed for the day, the wind, and the terraces sigh in a long huge sound from thousands and fall silent, as the old coach comes slowly to you step by step and looks up at the empty ten above in the wind, saying the wind, always the wind, thirty years ago on the last day before they closed it the same, laughing shortly, the ten waits.
+* Sit with Ulrich and look up at the empty ten together. [sat_ulrich] -> seventh_end
+* Go off the seven once more in the wind for the terraces. [seven_again] -> seventh_end
+* Find Rosalie and thank her for checking. [thanked_rosalie] -> seventh_end
+
+:: the_behind_tower
+{if stayed_hut}
+You stay in the hut with your tea while Ulrich tells you about the names on the board, every one, the ones who were brave and the ones who were foolish and the ones who were both, and the cheering from the terraces comes faintly through the wooden walls.
+{/if}
+Behind the tower. And the plunge pool. Old. Square. Concrete. Small. Deep. Hidden. By the tower's back. And a wall. And bushes. Elder. Flowering. White. And the water. Clear. Cold. Still. Green. At the edges. And steps. Going. Down. Into it. Old. Mossy. And nobody. The terraces. Can't see it. From anywhere. And their noise. Coming. Round. The tower. Muffled.
+And Ulrich. In the hut's doorway. Behind you. Watching. And holding. His lanyard. In his hand. Off his neck. Faded. Old. With the whistle. On it. Turning it. Over.
+ulrich: Forty years, he says. I wore this. Every morning. Before the ten. And every lesson. After. He looks. At it. And at you. In blue. Nobody. To give it. To. When they closed. And now. They open. And I'm. Eighty-four.
+And the plunge pool. Clear. Cold. Waiting. Behind you.
+And Ulrich. Holding out. The lanyard.
+? Behind the tower the small old square deep concrete plunge pool lies hidden by the tower's back, a wall and white-flowering elder bushes, its water clear, cold, still and green at the edges with old mossy steps going down into it and nobody near, the terraces unable to see it from anywhere and their noise coming round the tower muffled, while the old coach in the hut's doorway behind you holds his faded old lanyard with its whistle off his neck in his hand, turning it over, and says forty years he wore it every morning before the ten and every lesson after, looking at it and at you in blue, with nobody to give it to when they closed and now they open and he is eighty-four, as the clear cold plunge pool waits behind you and he holds out the lanyard.
+* Take Ulrich's lanyard. [took_lanyard] -> lanyard_end
+* Slip down the mossy steps into the hidden plunge pool. [into_plunge] -> plunge_end
+* Take the lanyard and promise to coach the tower with him. [promised_coach] -> lanyard_end
