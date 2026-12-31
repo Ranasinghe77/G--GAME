@@ -1,0 +1,40 @@
+== 2 | The Route | waiter-route
+
+:: the_alley
+The bell. And go. And the runners. All. Away. Up. The lane. In a crowd. Black. White. Trays. Bobbing. And the square. Roaring. And you. The other way. Round the back. Of the cafe. Alone. Into the alley.
+Narrow. Stone. Shaded. Cool. Washing. Hanging. Over. Between the walls. Sheets. Shirts. Flapping. And windows. Close. Low. And people. In them. Leaning. Out. Surprised. Seeing you. Come. Running. Through. Under their washing. In gingham red. Barefoot. Tray. High. And shrieking. And cheering. Close. A yard away. And one. Old woman. Holding out. A bell. Small. From her window. And ringing it. For you. The first bell.
+And down. Steps. Stone. Steep. Old. Worn. Wet. Slippery. Down. Towards the river. And you. Careful. Tray. Floating. Under. Your shoulder. Loose. Like he said. And the glass. Trembling. And not. Spilling.
+And the bottom. The quay. The river. Wide. Green. Slow. And the old bridge. Stone. Arches. And steps. Going. Down. From the quay. Into the water. Cool. Clear. Shaded. Under the bridge. Nobody. Here. At all.
+And up. The other way. Steps. Back up. To the square. Short. And the fountain. Close. And nobody. Ahead of you.
+? The bell rings and all the runners go away up the lane in a black and white crowd with trays bobbing as the square roars, while you go the other way round the back of the cafe alone into the narrow cool shaded stone alley under washing hung between the walls, sheets and shirts flapping, with low windows close where people lean out surprised to see you running through under their washing in gingham red barefoot with the tray high, shrieking and cheering a yard away, an old woman holding out a small bell from her window and ringing it for you, the first bell, until steep old worn wet slippery stone steps go down towards the river and you take them carefully with the tray floating loose under your shoulder as he said and the glass trembling and not spilling, out onto the quay by the wide slow green river and the old stone arched bridge with steps going down from the quay into cool clear shaded water under the bridge and nobody here at all, and the other way short steps back up to the square with the fountain close and nobody ahead of you.
+* Set the tray down at the top of the river steps and walk down into the water. [set_tray] -> steps_end
+* Climb the short steps back up to the square and run for the fountain. [up_to_square] -> the_fountain
+* Ring the old woman's bell back at her, then run up to the fountain. [rang_back] -> the_fountain
+
+:: the_market_lane
+{if lane_high}
+You lift the tray high over your head on your fingertips, in gingham red, and run with it up there, and the square screams as you go.
+{/if}
+The lane. Steep. Up. Narrow. Packed. Stalls. Both sides. Fruit. Cheese. Flowers. Fish. On ice. And the stallholders. Shouting. And the crowd. Squeezed. Between them. And the runners. Pushing. Up. Through. Trays. High. Dodging. Shoppers. Dogs. Bicycles. And you. With them. In gingham red. Barefoot. On the cobbles. Tray. Floating.
+And the stallholders. Seeing you. And cheering. And throwing. Things. On your tray. A cherry. A flower. A grape. Laughing. And you. Not spilling. And the tray. Filling. With gifts. And the glass. Still. Full.
+And halfway. The second bell. On a stall. A fishmonger. Ringing it. With a fish. And laughing. And you. Passing it.
+And the lane. Splitting. Ahead. The arcade. To the left. Long. Glass. Roof. Shops. Echoing. Where the runners go. Or. To the right. A door. Open. A bakery. Hot. Through its kitchen. To the far side. Shorter. Through the ovens. And the bakers.
+And a baker. In the door. Floury. Grinning. Beckoning.
+? The steep narrow lane is packed with stalls on both sides, fruit, cheese, flowers and fish on ice, stallholders shouting and the crowd squeezed between them as the runners push up through with trays high dodging shoppers, dogs and bicycles, and you go with them in gingham red barefoot on the cobbles with the tray floating as the stallholders see you and cheer and toss things onto your tray, a cherry, a flower, a grape, laughing as you don't spill and the tray fills with gifts while the glass stays full, until halfway a fishmonger rings the second bell on his stall with a fish, laughing as you pass it, and ahead the lane splits, left into the long glass-roofed echoing arcade of shops where the runners go, or right through an open door into a hot bakery and through its kitchen to the far side, shorter, past the ovens and the bakers, where a floury baker grins and beckons in the doorway.
+* Run on with the others through the glass arcade. [to_arcade] -> the_arcade
+* Duck through the bakery past the ovens. [to_bakery] -> the_bakery
+* Throw the cherry from your tray to the baker, then run on into the arcade. [threw_cherry] -> the_arcade
+
+:: the_arcade
+The arcade. Long. Glass. Roof. Iron. Lace. And the light. Pouring. Down. Through it. Bright. And shops. Both sides. Windows. Gold. Lettered. Hats. Gloves. Chocolates. Clocks. And the floor. Marble. Cool. Smooth. Under your bare feet. And the noise. Echoing. Huge. The runners. Running. The crowd. Cheering. All of it. Doubled. Under the glass.
+And the shoppers. In the arcade. Pressed. To the windows. To let the runners. Pass. And the shopkeepers. In their doorways. And seeing you. In gingham red. In the little apron. Tray. High. Floating. And clapping. And a hatter. Putting. A hat. Straw. On your head. As you pass. And you. Wearing it. Running.
+And ahead. Runners. Five. Black. White. And you. Passing. One. Two. On the smooth marble. Barefoot. Gripping. And them. Slipping. In their shoes. And the arcade. Roaring.
+And at the end. The arcade. Opening. Into the bridge street. Bright. And the crowd. Thicker. And the third bell. Somewhere. Ahead.
+? The long arcade has a glass roof on iron lace with bright light pouring down through it onto gold-lettered shop windows of hats, gloves, chocolates and clocks and a cool smooth marble floor under your bare feet, its noise echoing huge as the runners run and the crowd cheers, all doubled under the glass, while shoppers press to the windows to let the runners pass and shopkeepers in their doorways see you in gingham red in the little apron with the tray high and floating and clap, a hatter putting a straw hat on your head as you pass so you wear it running, as you pass one, two of the five runners ahead in black and white on the smooth marble, barefoot and gripping while they slip in their shoes, and the arcade roars until it opens at the end into the bright bridge street with a thicker crowd and the third bell somewhere ahead.
+* Tip the straw hat to the hatter as you run on. [tipped_hat]
+    You tip. The straw hat. To the hatter. As you run on. In gingham red. And he bows. In his doorway. And the arcade. Laughing.
+* Pass the third runner on the marble with the tray spun once round you. [spun_past]
+    You pass. The third runner. On the marble. With the tray. Spun. Once. Round you. In gingham red. Over his head. And down. And not. A drop. And the arcade. Howling.
+* Slow to a walk in the middle of the arcade and let the shoppers see the tray. [slowed_arcade]
+    You slow. To a walk. In the middle. Of the arcade. And let. The shoppers. See the tray. In gingham red. Full. Gifts. And the glass. Perfect. And them. Applauding. And then. You. Running. Again.
+-> the_bridge_street
