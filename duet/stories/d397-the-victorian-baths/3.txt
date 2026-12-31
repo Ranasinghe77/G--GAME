@@ -1,0 +1,47 @@
+== 3 | Upstairs | baths-upstairs
+
+:: the_spiral_stair
+The stair. Iron. Spiral. Narrow. Cold. Under your feet. And up. Round. And round. And the noise. Of the pool. Below. Dropping. Away. Muffled. And the walls. Tiled. Green. And a landing. And a corridor. Long. Quiet. Dim. Tiled. With doors. Wooden. Numbered. A row. Of them. And a sign. Enamel. Slipper Baths. Hot. Sixpence. Cold. Threepence. Towels. Extra.
+And a door. Open. And inside. A room. Small. Tiled. White. And a bath. Huge. Deep. White. Enamel. On claw feet. With taps. Brass. Big. As your fist. Marked. Hot. Cold. In black letters. And a window. High. Frosted. And light. Coming. Through it. Soft. White. And a hook. And a towel. Folded. And a key. In the door. Old. Iron.
+And beyond. The corridor. At its end. Another door. Open. And noise. Pouring. Through it. And light. The balcony. And the back row. Of the crowd. And beyond them. The diving stage. Iron. High. Over the deep end. Reached. By a little bridge. From the balcony.
+And you. In the corridor. In green. Between them.
+? The narrow cold iron spiral stair winds up round and round as the noise of the pool drops away muffled below to a green-tiled landing and a long quiet dim tiled corridor of numbered wooden doors under an enamel sign reading Slipper Baths, Hot Sixpence, Cold Threepence, Towels Extra, where one door stands open on a small white-tiled room with a huge deep white enamel bath on claw feet with brass taps big as your fist marked Hot and Cold in black letters, a high frosted window letting in soft white light, a folded towel on a hook and an old iron key in the door, while at the far end of the corridor another open door pours noise and light from the balcony with the back row of the crowd and beyond them the high iron diving stage over the deep end reached by a little bridge from the balcony, and you stand in the corridor in green between them.
+* Go into the slipper bath, turn the key and run the hot tap. [into_bath] -> slipper_end
+* Go out onto the balcony and across to the diving stage. [to_stage] -> the_diving_stage
+* Turn the brass taps on just to hear them, then go out to the diving stage. [turned_taps] -> the_diving_stage
+
+:: the_diving_stage
+{if turned_taps}
+You turn the great brass taps on in the slipper bath just to hear them roar and gush, in green, and turn them off again laughing, and go out to the balcony.
+{/if}
+The balcony. And the crowd. On it. Turning. In the back row. Seeing you. Come. Out. In green. Among them. Barefoot. On the boards. And parting. And cheering. And patting. The rail. As you pass. And the front row. Leaning. Back. To see.
+And the little bridge. Iron. Railed. From the balcony. Out. Over the deep end. To the diving stage. A platform. Iron. Square. High. Five metres. Over the water. With a rail. On three sides. And the fourth. Open. To the drop.
+And you. Walking. Out. Across the bridge. In green. And onto the stage. And standing. On it. High. Under the glass roof. Close. The light. Pouring. Round you. And the whole balcony. Round. All four sides. Level. With you. Faces. Close. And the pool. Below. Far. Blue. Green. Deep. And the poolside. Below. Packed. Looking. Up.
+And Ken. Below. With his whistle. Looking. Up. At you. And at the water. And nodding. Clear.
+And the whole hall. Going. Silent. Hundreds. The echo. Gone.
+And you. At the edge. In green. Toes. Over. Five metres.
+? On the balcony the back row turns to see you come out in green among them barefoot on the boards, parting, cheering and patting the rail as you pass while the front row leans back to see, and a little railed iron bridge runs from the balcony out over the deep end to the diving stage, a square iron platform five metres over the water with a rail on three sides and the fourth open to the drop, and you walk out across the bridge in green onto the stage and stand on it high under the glass roof with the light pouring round you, the whole balcony round all four sides level with you and faces close, the deep blue-green pool far below and the packed poolside looking up, as the superintendent below with his whistle looks up at you and at the water and nods, clear, and the whole hall goes silent, hundreds, the echo gone, while you stand at the edge in green with your toes over five metres.
+* Jump feet first and straight. [jumped_stage]
+    You jump. Feet first. And straight. In green. Arms. In. And fall. Long. And the light. And the glass. And the water. Rushing. And in. Deep. And up. And the hall. Exploding.
+* Dive, clean, the way the old Victorians did. [dived_stage]
+    You dive. Clean. The way. The old Victorians did. In green. Arms. Out. Then. Together. And down. Into the blue. Cutting. In. With hardly. A splash. And up. And the hall. Silent. One second. And then. Roaring.
+* Wave to all four sides of the balcony, then jump. [waved_then_jumped]
+    You wave. To all four sides. Of the balcony. In green. Turning. Slowly. On the stage. And each side. Roaring. As you face it. And then. You. Jump. And the whole hall. Roaring. At once.
+-> the_plunge_final
+
+:: the_plunge_final
+{if washed_lap}
+You come out of your lap clean, or nearly, in green, and walk to the deep end for the plunge final with the balcony clapping you all the way.
+{elif dived_stage}
+You swim from under the diving stage to the deep end edge in green for the plunge final, and the balcony is still roaring the dive.
+{/if}
+The final. The deep end. And three. On the edge. The best. Of the heats. And you. In green. And the hall. Packed. Every inch. Of the balcony. And the poolside. And the cubicles. Curtains. Open. People. Standing. On the benches. Inside. To see.
+And Nancy. In her chair. By the deep end. Under the board. Her name. In gold. At the top. N. Holroyd. And the distance. And her. Leaning. Forward. On her stick. And looking. At you.
+nancy: Sixty years, she says. Quietly. As you pass. Breathe out. Slow. Point your toes. And don't. Think. About the wall.
+And the first. Plunging. And gliding. And stopping. Short. Of the mark. And the second. Further. And short. And the balcony. Cheering. Both.
+And Ken. Laying. A rope. Along the pool's edge. To Nancy's mark. Red. A line. Of tape. On the tiles. At her distance. Far. Further. Than you think.
+And you. Last. On the edge. In green. Toes. Curled. Over. And the hall. Silent. Completely. And the light. Through the glass roof. On the water. And Nancy. Watching. And you. Breathing. In. Long. Slow.
+? Whether you came from your lap, the diving stage or the greasy pole, the plunge final at the deep end has three of the best from the heats on the edge, you among them in green, the hall packed to every inch of the balcony, the poolside and the cubicles where people stand on the benches inside with their curtains open to see, while the old champion sits leaning forward on her stick under the board with her name in gold at the top, N. Holroyd, and her distance, and says quietly as you pass sixty years, breathe out slow, point your toes and don't think about the wall, as the first swimmer plunges and glides and stops short of the mark and the second goes further and short to cheers for both, and the superintendent lays a red line of tape along the pool's edge at her distance, far, further than you think, until you stand last on the edge in green with your toes curled over in complete silence with the light through the glass roof on the water and her watching, and breathe in, long and slow.
+* Plunge with everything and glide for her mark. [glided_mark] -> record_end
+* Breathe out slow and point your toes as she told you. [as_told] -> medal_end
+* Plunge, and come up the moment your breath runs out. [came_up] -> painted_end
