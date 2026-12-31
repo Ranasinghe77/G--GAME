@@ -1,0 +1,41 @@
+== 3 | Midnight | count-midnight
+
+:: the_quarter_to
+{if shadow_face}
+You stand behind the great lit clock face, in champagne gold, and the whole square sees a shadow against the white beside the hands, arms up, and roars, and then you run down the tower stairs and across to the crane.
+{elif back_crane}
+You thank Horatio and run back down the tower stairs, in champagne gold, and across the square to the crane.
+{/if}
+Quarter to. And the crane. And Indira. At the foot. Clipping. Your harness. On. To the platform. Click. Click. And you. Stepping. On. In champagne gold. Small. Round. With a rail. And the ball. Above you. Huge. Turning. Its mirrors. Hot. From the lights.
+And the crane. Lifting. You. Up. Slowly. Up. Off the stage. Over the stage. Over the crowd. Up. And up. Into the dark. With the ball. Over you. Until. You're hanging. High. Over the whole square. Over a hundred thousand. Under the ball. In the spotlights. Every one. On you.
+And the square. Below. Seeing you. Rise. And roaring. A sound. Like nothing. Like the sea. Coming. Up.
+And the clock. Across the square. On the tower. Ten to.
+And Indira. On your radio. Saying: Ten minutes. And then. At midnight. We bring you down. With the ball. All the way. And the fireworks. And then. Her voice. Changing. Wait. Something's. The lights. Are flickering. On my board.
+And the old man. In the clock tower. Across the square. Leaning. Out. Of a little window. Waving. At you. Something. In his hand. Glinting.
+? Whether you stood behind the great lit clock face so the square saw your shadow with arms up beside the hands before running down to the crane, or came back by the stage or the quay, at quarter to your friend clips your harness onto the platform at the crane's foot, click, click, and you step onto the small round railed platform in champagne gold under the huge turning ball with its mirrors hot from the lights as the crane lifts you slowly up off and over the stage, over the crowd and up into the dark until you hang high over the whole square and a hundred thousand people under the ball with every spotlight on you while the square below sees you rise and roars like the sea coming up, until the town hall clock says ten to and your friend says on your radio ten minutes, then at midnight they bring you down with the ball all the way with the fireworks, and then her voice changes, wait, the lights are flickering on her board, as the old clockmaker in the tower across the square leans out of a little window waving at you with something glinting in his hand.
+* Hold the rail and wait for midnight under the ball. [waited_midnight] -> drop_end
+* Radio Indira to bring you down so you can go to Horatio. [to_horatio] -> the_clock_face
+* Hold the rail and watch the lights flicker on the square below. [watched_flicker] -> the_blackout
+
+:: the_clock_face
+And the crane. Bringing you. Down. Fast. And you. Unclipping. And running. Across the square. In champagne gold. Through the crowd. Parting. Cheering. Confused. And into the town hall. And up. The stairs. Two at a time. Past the weights. And the ticking. To the room. Behind the face.
+And Horatio. There. By the works. And the clock. Ticking. Wrong. Fast. A little. You can hear it. Tock. Tock. Tocktock.
+horatio: She's gaining, he says. Fast. Thirty seconds. In the last hour. The heat. And if she strikes. Thirty seconds early. The whole city. Counts down. Wrong.
+And he holds out. The thing. Glinting. A key. Brass. Long. Old. With a handle. Like a little crank.
+horatio: My hands, he says. Shaking. Tonight. Hold her. Here. And he shows you. A wheel. Small. Brass. In the works. And I'll set her back. With the key. Thirty seconds. And she'll strike. True.
+And the clock. Ticking. Five to.
+? The crane brings you down fast and you unclip and run in champagne gold across the square through the parting, cheering, confused crowd into the town hall and up the stairs two at a time past the weights and the ticking to the room behind the face, where the old clockmaker stands by the works and the clock ticks wrong, a little fast so you can hear it, tock, tock, tocktock, as he says she's gaining, thirty seconds fast in the last hour from the heat, and if she strikes thirty seconds early the whole city counts down wrong, holding out the glinting thing, a long old brass key with a handle like a little crank, saying his hands are shaking tonight, so hold her here, showing you a small brass wheel in the works, and he'll set her back thirty seconds with the key so she'll strike true, as the clock ticks to five to.
+* Hold the little brass wheel steady while he sets her back. [held_wheel] -> clock_end
+* Take the key and set her back yourself while he holds the wheel. [took_key] -> clock_end
+* Ask him what to do, step by step, and do it. [step_by_step] -> clock_end
+
+:: the_blackout
+And the lights. On the square. Flickering. Again. And then. Going. Out. All of them. At once. The spotlights. The stage. The screens. The bulbs. On the bandstand. The ball. Dark. And the square. Dark. A hundred thousand. In the dark. And the noise. Stopping. A gasp. Huge. And then. Silence.
+And you. Hanging. In the dark. On the platform. Under the dark ball. High. Over the square. And below you. Nothing. Black. And then. Lights. One. Then ten. Then thousands. Phones. Torches. Glow sticks. Coming on. All over the square. Little. White. Pink. Green. Like stars. Below you.
+And Indira. On your radio. Shouting. The generator. The whole square's down. I can't bring you down. Not yet. Sit tight.
+And the crane. Bringing you. Down. Slowly. On its own power. A little. Not to the stage. To a balcony. On the town hall. Beside the clock. And stopping. And you. Unclipping. And stepping. Off. Onto it. And a woman. There. Waiting. In a council lanyard. With a torch. Bernadette.
+And the clock. On the tower. Above you. Still. Lit. On its own. The only light. In the square. Two minutes to.
+? The lights on the square flicker again and then all go out at once, spotlights, stage, screens, the bandstand bulbs and the ball, so a hundred thousand people stand in the dark and the noise stops in a huge gasp and then silence, while you hang in the dark on the platform under the dark ball high over a black square, until one light, then ten, then thousands come on below, phones, torches and glow sticks in little white, pink and green points like stars beneath you, as your friend shouts on your radio that the generator and the whole square are down and she can't bring you down yet, sit tight, until the crane brings you slowly down on its own power not to the stage but to a balcony on the town hall beside the clock and stops so you unclip and step off onto it, where a woman with a council lanyard and a torch is waiting, the events officer, while above you the tower clock still glows on its own, the only light in the square, at two minutes to.
+* Stand at the balcony rail beside Bernadette and look out over the dark square. [stood_rail] -> dark_end
+* Shout down to the square to count down with the clock anyway. [shouted_count] -> dark_end
+* Hold up your phone light with the crowd from the balcony. [phone_up] -> dark_end
