@@ -1,0 +1,40 @@
+== 3 | The Count | worm-count
+
+:: the_count
+And the whistle. Half an hour. Over. And the green. Stopping. And the ropes. Silent. And the judges. Coming. Round. With a board. And a pencil. Plot. By plot. Counting. The tins.
+And plot thirteen. Tabitha's tin. Full. Wriggling. And the judges. Counting. Slowly. Out loud. And the ropes. Counting. With them. Thirty. Forty. Fifty. And the ropes. Getting. Louder. Sixty. Seventy. And screaming. Eighty-one.
+And the judges. Looking. At each other. And at the board. And the record. Chalked. On it. From years ago. Josiah's. Ninety-four.
+And Josiah. Getting. Up. From his chair. Slowly. With his fork. And walking. Across the green. To plot thirteen. And the ropes. Parting. Silent. And him. Standing. At the strings. And looking. At you. In green. Muddy. Grassy. Breathless. And at the tin.
+josiah: Eighty-one, he says. Not bad. Not bad at all. And he holds out. The fork. Over the string. To you. Handle. First.
+josiah: Ten minutes, he says. Extra. For the champion's go. If you want it. With the fork. Or not.
+And Agatha. On the megaphone. Laughing. And saying: Allowed. Allowed.
+And Tabitha. Staring. At the fork. In his hand.
+? The whistle ends the half hour and the green stops with the ropes silent as the judges come round plot by plot with a board and pencil counting the tins, and plot thirteen's tin is full and wriggling as they count slowly out loud with the ropes counting with them, thirty, forty, fifty, louder, sixty, seventy, screaming at eighty-one, while the judges look at each other and at the old record chalked on the board, the champion's ninety-four, and the old champion gets up slowly from his chair with his fork and walks across the green to plot thirteen as the ropes part silently, standing at the strings looking at you in green, muddy, grassy and breathless, and at the tin to say eighty-one, not bad at all, holding the fork out handle first over the string to say ten minutes extra for the champion's go with the fork, if you want it, or not, as the bandmaster laughs on the megaphone that it's allowed, and your friend stares at the fork in his hand.
+* Take the fork and charm the plot for the ten extra minutes. [took_fork_go] -> cup_end
+* Hand the fork back to Josiah and ask him to charm it with you. [with_josiah] -> fork_end
+* Take the fork, tap it three times in the plot, and dance the extra minutes. [tapped_danced] -> cup_end
+
+:: the_judges_round
+And the whistle. Half an hour. Over. And the band. Stopping. Mid-note. And the green. Silent. And the judges. Coming. Round. Counting. And every plot. Fuller. Than any year. Because of the march. Fifty. Sixty. Seventy. In plots. That never had ten. And the ropes. Roaring. Every count.
+And Josiah. Standing. By the judges' table. With his fork. Looking. At the green. At the plots. All full. All wriggling. And at you. In green. Barefoot. With the baton. And his face. Doing something. Strange.
+And then. Thunder. Far. Over the hills. And the sky. Purple. Black. Coming. Fast. And the first drop. Fat. Cold. On your shoulder. And Agatha. Looking. Up. And at her clipboard. And at the plots. Half counted.
+agatha: If it pours, she says. To you. Quickly. They'll all come up. Everywhere. Every plot. Thousands. And there's no contest. No count. Void.
+And Josiah. Turning. To you. And holding. The fork. And saying: Or. And looking. At the pavilion. And at you.
+? The whistle ends the half hour and the band stops mid-note as the green falls silent and the judges come round counting, every plot fuller than any year because of the march, fifty, sixty, seventy in plots that never had ten, the ropes roaring every count, while the old champion stands by the judges' table with his fork looking at the full wriggling plots and at you in green barefoot with the baton, his face doing something strange, until thunder comes far over the hills and the purple-black sky comes fast with a fat cold first drop on your shoulder, and the bandmaster looks up, at her clipboard and at the half-counted plots to say quickly that if it pours they'll all come up everywhere in every plot, thousands, and there's no contest, no count, void, as the old champion turns to you holding the fork and says or, looking at the pavilion and at you.
+* Go with Josiah to the pavilion and hear what his or means. [josiah_or] -> fork_end
+* Stay out on the green with the band and let the storm come. [let_it_pour] -> pour_end
+* Shout to the band to strike up one more march, then go with Josiah. [one_more_march] -> fork_end
+
+:: the_water_run
+{if blew_cornet}
+You blow one note on a cornet, in fern green, a loud squawk that makes the whole band laugh, and grab the cans.
+{/if}
+The cans. Two. Tin. Green. Heavy. Even empty. And you. Running. Down. The green. In fern green. Barefoot. Past the plots. Past the ropes. And the ropes. Cheering. A runner. With cans. And down. The slope. To the willows. And through them. Green. Cool. To the river.
+And the river. Wide. Slow. Brown. Gold. Clear. At the edge. And a bank. Shallow. Pebbles. And you. Filling. The cans. Kneeling. In the water. Cold. And back. Up. The slope. Heavy. Full. Sloshing. Over your feet. And across. The green. And pouring. Into plot. After plot. And the teams. Cheering. And the worms. Coming. Up. To the water. Like rain.
+And again. Down. And up. And again. Six times. Ten. And the ropes. Learning. You. Shouting. Here she comes. Water. Water. And pointing. At dry plots. And you. Running. To them. And pouring.
+And the plots. Wet. Full. Wriggling. And the judges. Counting. Faster.
+And on the last run. Down. To the river. The willows. Quiet. Green. And the water. Cool. Inviting. And nobody. Down here. And the sky. Over the hills. Darker. Purple. And thunder. Far.
+? The two heavy green tin cans weigh even empty as you run down the green in fern green barefoot past the plots and the cheering ropes, down the slope through the cool green willows to the wide slow brown-gold river, clear at a shallow pebbled edge where you kneel in the cold water to fill the cans and haul them back up the slope full and sloshing over your feet to pour into plot after plot as the teams cheer and the worms come up to the water like rain, again and again, six times, ten, the ropes learning you and shouting here she comes, water, water, pointing at dry plots for you to run to, the plots wet, full and wriggling and the judges counting faster, until on the last run down to the river the willows are quiet and green, the water cool and inviting with nobody down here, and the sky over the hills is darker purple with far thunder.
+* Fill the cans one last time and carry them back up for the count. [last_cans] -> the_riverbank
+* Set the cans down on the bank and sit under the willows to watch the storm come. [sat_willows] -> the_riverbank
+* Pour the last can over your own head and laugh, then go to the riverbank's edge. [poured_head] -> the_riverbank

@@ -1,0 +1,75 @@
+== 4 | The Cup | worm-cup
+
+:: the_riverbank
+{if last_cans}
+You fill the cans one last time, in fern green, and stop at the top of the bank with them dripping, because the green behind you has gone strange and quiet.
+{elif poured_head}
+You pour the last can over your own head, in fern green, gasping and laughing, and stand dripping at the river's edge.
+{else}
+You set the cans down on the bank and sit under the willows, in fern green, with your feet in the river.
+{/if}
+And the thunder. Closer. And the sky. Black. Over the green. And up there. On the green. The whistle. And the count. Starting. And then. Stopping. As the first drops. Fall. Fat. Heavy. And the ropes. Looking. Up.
+And down here. Under the willows. The river. Wide. Slow. Its surface. Starting. To dance. With the drops. Rings. Spreading. Everywhere. Silver. And the willows. Hissing. In the rain. And the smell. Of it. Earth. Wet. Sudden.
+And up the slope. Tabitha. Shouting. Faint. Through the rain. The pavilion. Everyone. Into the pavilion. And the crowd. Running. Screaming. Laughing. For shelter.
+And the river. Here. Warm. Warmer. Than the rain. And nobody. Down here. Nobody at all.
+? Whether you stopped at the top of the bank with full cans, poured the last over your head or sat under the willows with your feet in the river, the thunder comes closer and the sky turns black over the green where the whistle blows and the count starts and then stops as fat heavy first drops fall and the ropes look up, while down here under the willows the wide slow river's surface starts dancing with drops in silver rings spreading everywhere, the willows hiss in the rain with a sudden smell of wet earth, and up the slope your friend shouts faintly through the rain for everyone into the pavilion as the crowd runs screaming and laughing for shelter, the river here warmer than the rain and nobody down here at all.
+* Walk into the warm river and swim in the rain under the willows. [swam_rain] -> willows_end
+* Run back up through the rain to the pavilion and the others. [ran_pavilion] -> pour_end
+* Stand in the rain on the bank with your arms up, then run up to the pavilion. [arms_rain] -> pour_end
+
+:: cup_end
+You charm more worms out of plot thirteen than any plot has given in years, and the whole green roars as the judges hand you the silver cup.
+{if tapped_danced}
+You take the old fork and tap it three times in the plot, in fern green, and then dance round it, barefoot and muddy, for the ten extra minutes.
+{else}
+You take the old fork from Josiah, in fern green, and push it into the plot and rock it gently, the way he did, talking to them through the handle, for the ten extra minutes.
+{/if}
+And the ground. Shivering. Under the fork. Under your feet. And the ropes. Silent. Hundreds. Watching. Plot thirteen. And then. Worms. Coming. Up. Round the fork. Round your feet. More. Than before. Faster. Tabitha. Screaming. Counting. Eighty-five. Ninety. And the ropes. Screaming. Counting. Ninety-four.
+And the judges. Leaning. In. And Josiah. At the strings. Leaning. In. His hat. Off. In his hands. Ninety-five.
+And the green. Exploding. Ninety-five. Ninety-six. And the whistle. And Agatha. On the megaphone. Shrieking: Ninety-seven. A record. A new record.
+And the ropes. Coming. Over. The ropes. Onto the green. Hundreds. Round plot thirteen. Cheering. And helping. You. Up. Onto the judges' table. Muddy. Grassy. In fern green. With the fork. And the cup. Silver. Old. Shining. Being put. In your other hand. By Agatha. Crying. Laughing.
+And Josiah. Beside the table. Looking. Up. At you. With the fork. And grinning. And saying. Loud: Ninety-seven. You talked. To them. Better. Than me.
+And you stand on the judges' table on the village green in your muddy fern green swimsuit with the silver cup in one hand and Josiah's fork in the other while the whole valley cheers the new record of ninety-seven, and the rain holds off until you have climbed down, and the cup sits on Tabitha's mantelpiece all year with plot thirteen's name engraved on it at last.
+!end the_silver_cup
+
+:: fork_end
+The old champion gives you his garden fork at the end of the day and asks you to run the worm charming after him.
+{if with_josiah}
+You hand the fork back to Josiah and ask him to charm it with you, in fern green, and he laughs and steps over the string, and the two of you work the plot together for the ten minutes, his hands on the fork and your feet dancing, and the green goes wild.
+{elif one_more_march}
+You shout to the band to strike up one more march, in fern green, and they play it in the first of the rain, and then you go with Josiah.
+{/if}
+And later. In the pavilion. The rain. Drumming. On the roof. And the whole valley. Packed. Inside. Wet. Steaming. Laughing. Drinking tea. And the band. In the corner. Playing. Quietly. And Josiah. On a bench. By the window. With his fork. And you. Beside him. In fern green. Wet. Muddy. Grinning.
+And he looks. At the fork. In his hands. Old. Dark. Smooth. Bright. Worn. Nine cups. Sixty years.
+josiah: Sixty years, he says. I charmed that green. And today. I watched you. Bring up. The whole green. Every plot. Not just yours. He shakes. His head. Slowly. That's not a champion. That's something. Better. That's someone. Who'll keep it going.
+And he puts. The fork. In your hands. Handle. First.
+josiah: It's dying, he says. Thirty plots. Used to be. Ninety. Bring them back. Talk to them. The worms. And the people. Run it. After me.
+And Tabitha. Hearing. And Agatha. And the whole pavilion. Going quiet. And then. Cheering.
+And every summer after that you and Tabitha run the worm charming on the village green, in your fern green swimsuit with Josiah's fork planted upright at the judges' table, and the plots go from thirty to fifty to ninety, and Josiah walks the strings every year before the whistle, tapping his old fork on the ground in each plot, telling them to come up.
+!end the_old_fork
+
+:: willows_end
+You slip down the bank at the bottom of the green and swim alone in the river under the willows while the band plays on above.
+And you walk. In. In fern green. Into the river. Warm. Soft. Brown. Gold. And the rain. Falling. On it. On you. Cold. Fat. Silver. And the river. Warm. Under. And you. Swimming. Out. Slowly. Into the middle. And the surface. All round you. Dancing. Rings. Everywhere. Silver. Bouncing. And the sound. Of it. Huge. Hissing. Roaring. Soft. Like applause. Like a crowd. That's only. For you.
+And floating. On your back. In the rain. In the warm river. Your face. Up. The drops. On your face. On your eyes. Cold. And the willows. Over you. Hissing. Green. And the sky. Black. Grey. Lit. Once. Far. Over the hills. And the thunder. Rolling. Long. Slow.
+And up the slope. Faint. The pavilion. And from it. Through the rain. The band. Playing. Inside. Something. Slow. Old. And the valley. Singing. With it. Faint. Far.
+And nobody. Down here. Nobody at all. A whole valley. In a pavilion. And you. In the river. In the rain. Alone.
+And it's the freest you have ever felt.
+And you float alone on your back in the warm river under the hissing willows in your fern green swimsuit while the rain dances all round you and the band plays on in the pavilion above, and when Tabitha comes down the slope under an umbrella after the storm she finds you sitting on the pebbles at the river's edge, soaked and grinning, and she sits beside you under the umbrella, and says the whole green came up with worms in the rain, thousands of them, and nobody won, and nobody minded.
+!end the_river_willows
+
+:: pour_end
+A downpour floods the green and brings the worms up in every plot at once, and the contest is called off as you shelter in the pavilion with the old champion.
+{if arms_rain}
+You stand in the rain on the bank with your arms up, in fern green, soaked in a moment, and then run laughing up the slope to the pavilion.
+{elif ran_pavilion}
+You run back up the slope through the rain, in fern green, and into the pavilion with the last of the crowd.
+{else}
+You stay out on the green with the band, in fern green, as the storm comes down, and you all play and march in the first of it until it is too much, and you run for the pavilion together.
+{/if}
+And the rain. Hammering. On the pavilion roof. And the green. Outside. Flooded. Grey. Shining. And the worms. Coming. Up. Everywhere. In every plot. Between the plots. On the paths. Thousands. Pink. Shining. Wriggling. Like the whole green. Is alive. And the crowd. At the windows. Shrieking. Laughing.
+And it's sad. It is. The count. Void. No cup. No champion. This year. Plot thirteen. Uncounted. And the tin. Somewhere. In the flood.
+And it's lovely. Because nobody. Grumbles. The pavilion. Packed. Steaming. The band. In the corner. Playing. And the tea. And the cake. And Josiah. On a bench. By the window. Watching. The green. Alive. With worms. And laughing. And laughing. And saying: Sixty years. And the best charmer. Of all of us. Was the rain.
+And you. Beside him. In fern green. Soaked. And he tells you. About the year. Of the great storm. Forty years ago. When it rained. Like this. And they counted. Anyway. Every worm. On the green. All night. By lamplight. And he holds up. His fork. And says: Shall we.
+And you sit beside the old champion at the pavilion window in your soaked fern green swimsuit watching the green come alive with worms in the downpour while the band plays and the valley drinks tea, and when the rain stops at dusk the whole valley goes out with lamps and counts every worm on the green together, and the number is chalked on the board in the pavilion where it still is, under the words everybody won.
+!end the_downpour
