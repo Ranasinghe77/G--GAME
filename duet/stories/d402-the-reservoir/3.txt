@@ -1,0 +1,69 @@
+== 3 | The Deep | reservoir-deep
+
+:: the_first_buoy
+And swimming. Out. From the slipway. Along. The buoys. Cold. So cold. Hill water. Clear. Gold. Brown. And then. Under you. The bottom. Dropping. Away. Sudden. Into black. Blue. Nothing. Deep. And your stomach. Turning. Over. At it. And swimming. On.
+And the first buoy. Orange. Big. Bobbing. And your hand. On it. Slapping it. And the next. And the next. And the club. Round you. Red hats. Strung. Out. Splashing. Puffing. Laughing. And the boat. Somewhere. Ahead. Green.
+And the dam. Behind. Huge. Grey. Gold. Its top. Lined. Faces. And the hillsides. Each side. Close. Now. Steep. Green. People. On them. Sitting. Standing. Calling. Down. Across the water. To the swimmers. And to you. In grey. Your arms. Flashing. Each stroke.
+And the cold. Getting. In. Deeper. Your hands. Numb. Your feet. And breathing. Short. And then. Steadier. And steadier. And warm. Somehow. Inside. Working.
+And Zara. Beside you. In her red hat. Grinning. Through. Chattering. Teeth. Puffing: This is. Where I. Turned back. Last year. Not today.
+And ahead. The raft. Square. Wooden. Bobbing. And the green boat. Beside it. And the tower. Beyond. Bigger. Now. Real. Stone. Rough. Rising. Out. Of the water. Its copper roof. Shining. Green. Against the sky. And the far ridge. Behind it. Dark. Darker.
+? You swim out from the slipway along the buoys through cold clear gold-brown hill water until the bottom drops suddenly away beneath you into blue-black nothing and your stomach turns over at it, swimming on to slap the big bobbing orange first buoy and the next and the next among the club's strung-out red hats splashing, puffing and laughing with the green boat somewhere ahead, the huge lined grey-gold dam behind and the steep green hillsides close each side with people sitting, standing and calling down across the water to the swimmers and to you, your arms flashing in grey each stroke, as the cold gets in deeper, numbing your hands and feet and shortening your breath until it steadies and something inside warms with the work, your friend in her red hat beside you grinning through chattering teeth that this is where she turned back last year, not today, and ahead the square wooden raft bobs beside the green boat with the tower beyond bigger and real now, rough stone rising out of the water with its copper roof shining green against the sky and the far ridge behind it darker still.
+* Race Zara to the raft. [raced_zara]
+    You race. Zara. To the raft. In grey. Arms. Windmilling. And her. Beside you. Shrieking. And the hillsides. Seeing. And cheering. The race. Both sides.
+* Swim on steadily beside Zara and keep her going. [kept_zara]
+    You swim. On. Steadily. Beside Zara. And keep her. Going. In grey. Stroke. For stroke. Counting. Out loud. Together. And her. Laughing. And counting. Back.
+* Roll onto your back and wave to both hillsides. [waved_hills]
+    You roll. Onto your back. And wave. To both hillsides. In grey. One arm. Each way. And both. Waving. Back. And a cheer. Coming. From each. Like stereo.
+-> the_halfway_raft
+
+:: the_halfway_raft
+{if raced_zara}
+You reach the raft a hand ahead of Zara in grey and both of you hang on its edge gasping and laughing, and she says she let you win, and you both know she didn't.
+{elif dived_bow}
+You come up from the dive by the raft in grey with the cold thumping in your chest and pull yourself onto its wet boards.
+{/if}
+The raft. Wooden. Square. Wet. Warm. Planks. In the sun. Bobbing. Gently. On its chains. In the middle. Of the lake. Halfway. And climbing. Up. On it. In grey. Dripping. Shaking. And standing. Up. On it.
+And everything. Round you. The lake. Shining. All round. The dam. Behind. Grey. Gold. Lined. The hillsides. Both sides. Green. Dotted. And the tower. Ahead. Close. Now. A hundred metres. Stone. Huge. Its ladder. Iron. Black. Down its side.
+And everyone. Seeing. You. Stand. Up. On the raft. In grey. Alone. In the middle. Of it all. And a roar. Coming. From everywhere. At once. The dam. The hillsides. The boat. The swimmers. Round you.
+And the green boat. Beside the raft. Linnet. At the oars. Looking. At the ridge. And Wilf. In the stern. With his bundle. Looking. At the tower.
+And away. To the side. Off the line. Of the buoys. A bay. Small. Hidden. Under the far woods. Where the hill. Comes down. Steep. Into the lake. And reeds. Green. Gold. Standing. In the water. Thick. And lilies. White. And the water. There. Still. Glassy. Nobody. In it. Out of sight. Of the dam. Behind a shoulder. Of the hill.
+And Zara. Beside you. On the raft. Pointing. At it. Whispering: Reed bay. Nobody goes. Too far. Off the line. Linnet hates it.
+And Linnet. Hearing. And looking. At the reeds. And at you. And shrugging. Your swim.
+? The square wooden raft's wet planks are warm in the sun as it bobs gently on its chains halfway across the middle of the lake, and you climb up on it dripping and shaking in grey and stand with everything round you, the shining lake all round, the lined grey-gold dam behind, the dotted green hillsides both sides and the tower close ahead now, a hundred metres off, huge stone with its black iron ladder down its side, as everyone sees you standing alone in the middle of it all and a roar comes from everywhere at once, the dam, the hillsides, the boat and the swimmers round you, while beside the raft the safety officer at the oars watches the ridge and the old engineer in the stern with his bundle watches the tower, and away to the side off the line of buoys a small hidden bay lies under the far woods where the hill comes steep into the lake, thick with green-gold standing reeds and white lilies in still glassy water with nobody in it, out of sight of the dam behind a shoulder of the hill, as your friend beside you points and whispers reed bay, nobody goes, too far off the line, the safety officer hates it, and the safety officer hears, looks at the reeds and at you and shrugs that it's your swim.
+* Dive off the raft and swim on towards the tower. [on_tower] -> the_tower_shadow
+* Stand on the raft and raise both arms to the whole valley first. [arms_valley] -> the_tower_shadow
+* Slip off the far side of the raft and swim for the reed bay. [to_reeds] -> reeds_end
+
+:: the_tower_shadow
+{if dived_platform}
+You climb onto the old keepers' platform over the lake in grey with the whole dam top falling silent behind you, look down ten metres into the deep blue-black water, and dive, long and straight, into the cold, and come up a long way out near the tower to a roar from the dam that you feel in the water.
+{elif arms_valley}
+You stand on the raft and raise both arms to the whole valley in grey, the dam and both hillsides, and the roar that comes back shakes the raft's chains, and then you dive.
+{else}
+You dive off the raft in grey and swim on along the last buoys towards the tower.
+{/if}
+And the tower. Close. Closer. Huge. Now. Stone. Rough. Grey. Green. With weed. At the waterline. Rising. Straight. Up. Out. Of the black water. And its shadow. On the lake. Long. Cold. And swimming. Into it. Out of the sun. And the water. Colder. Darker. Deep. So deep. Fifty metres. Wilf said. Under the tower. To the old valley floor. The sunken road. The sunken fields.
+And a sound. From the tower. Deep. Hollow. A breathing. The water. In its shaft. Rising. And falling. Like a bell. Humming.
+And looking. Up. At it. From the water. Its stones. Huge. Its arched windows. Dark. High. And the copper roof. At the top. Green. Pointed. Against the sky. And the ladder. Iron. Black. Rusty. Rung. After rung. Going. Up. Its side. From the water. To a door. And a parapet. At the top. Under the roof.
+And behind you. Far. The dam. Silent. Now. Watching. The whole valley. Watching. You. In the tower's shadow. In grey. Small. At its foot.
+And the boat. Coming. Round. The tower. Behind you. Linnet. Rowing. And Wilf. In the stern. Looking. Up. At his tower. And his face.
+And above. Over the far ridge. The sky. Dark. Purple. Grey. And a rumble. Very far. Very low.
+? The tower comes closer, huge now, rough grey stone green with weed at the waterline rising straight out of the black water and laying its long cold shadow on the lake, and you swim into it out of the sun into colder, darker water that the old engineer said is fifty metres deep under the tower down to the old valley floor, the sunken road and fields, while a deep hollow breathing comes from the tower as the water in its shaft rises and falls humming like a bell, and from the water you look up at its huge stones, dark high arched windows and green pointed copper roof against the sky, the black rusty iron ladder going up rung after rung from the water to a door and a parapet under the roof, with the far dam silent now behind you and the whole valley watching you small in grey at its foot in the tower's shadow, as the boat rows round the tower behind you with the old engineer in the stern looking up at his tower and his face changing, and over the far ridge the sky turns dark purple-grey with a very far, very low rumble.
+* Swim straight to the foot of the ladder. [to_ladder] -> the_tower_ladder
+* Put your hand flat on the tower's stone and listen to it breathe. [listened_tower] -> the_tower_ladder
+* Look back at the dam and wave once before the ladder. [waved_dam] -> the_tower_ladder
+
+:: the_tower_ladder
+{if listened_tower}
+You put your hand flat on the tower's cold wet stone in grey and feel it hum, the water breathing deep inside it like something asleep, and the old engineer in the boat sees you do it and takes his cap off.
+{/if}
+And the ladder. Its foot. In the water. Iron. Black. Cold. Rough. With rust. And weed. On the lowest rungs. Slippery. And your hands. On it. And hanging. There. In grey. In the black water. At the tower's foot. Breathing.
+And the boat. Coming. Alongside. And Linnet. Shipping. Her oars. And holding. The boat. Off the stone. With a hand. And Wilf. In the stern. Standing. Slowly. Carefully. And unwrapping. The brown paper. On his knees.
+And inside. A flag. Folded. Old. Blue. Faded. Silk. With a gold fringe. Frayed. And a crest. Embroidered. A tower. And waves. And he unfolds it. A little. And the wind. Catching it. Lifting. Its corner.
+wilf: Every morning, he says. Forty years. I climbed. That ladder. And raised her. On the roof. He looks. Up. At the copper roof. And the empty pole. On it. Fifty years. She's been. In my wardrobe. He looks. At the ladder. And his knees. Can't climb it. Now. He holds. The flag. Out. To you. Over the water. You could. Take her up. Today. Or. You could. Just climb. For yourself. You've earned. The top. Either way.
+And Linnet. Beside him. Looking. Not. At the flag. At the ridge. Behind. The dark. Moving. Closer. Over the lake. And the rumble. Again. Louder. And her hand. Going. To the whistle. On her chest. And stopping. There. Waiting.
+And the ladder. Above you. Rung. After rung. To the top.
+? At the ladder's foot in the water the black iron rungs are cold and rough with rust and slippery with weed, and you hang on them in grey in the black water at the tower's foot breathing as the boat comes alongside, the safety officer shipping her oars to hold it off the stone with a hand while the old engineer stands slowly and carefully in the stern and unwraps the brown paper on his knees to show a folded old faded blue silk flag with a frayed gold fringe and an embroidered crest of a tower and waves, unfolding it a little so the wind lifts its corner, and says every morning for forty years he climbed that ladder and raised it on the roof, looking up at the empty pole on the copper roof, and for fifty years it's been in his wardrobe, looking at the ladder and his knees, he can't climb it now, and holds the flag out to you over the water, you could take it up today, or just climb for yourself, you've earned the top either way, while the safety officer beside him watches the dark moving closer over the lake from the ridge as the rumble comes again louder and her hand goes to the whistle on her chest and stops there, waiting, with the ladder above you rung after rung to the top.
+* Climb the ladder for yourself, fast. [climbed_self] -> tower_end
+* Take Wilf's flag from his hands. [took_flag] -> flag_end
+* Look at Linnet's hand on the whistle and wait for her call. [waited_call] -> still_end
