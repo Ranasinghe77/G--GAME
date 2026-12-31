@@ -1,0 +1,67 @@
+== 3 | The Water | cardboard-water
+
+:: the_halfway_buoy
+The halfway buoy. Big. Orange. Bobbing. And you. Reaching it. And going. Round it. Slowly. In red. And the boat. Lower. Now. The water. Inside. Round your ankles. Cold. Brown. And the cardboard. Under you. Soft. Like bread. And the tape. Holding. Mostly.
+And the race. Round you. Only. Four boats. Left. Afloat. Out of twenty. And yours. One. And a castle. Ahead. Listing. And a canoe. Cardboard. Behind. Sinking. Slowly. And a raft. Of boxes. Spinning.
+And the banks. All. The way. Round. On their feet. Now. Roaring. For the four. And Clement. Booming. Four. Left. Four. Left.
+And three ways. From the buoy. Straight. On. To the finish. The bunting. Far. Long. And the boat. Might. Last. Or not. Or. Slow. Easy. Paddling. Gently. And letting it. Go. Down. As it wants. In front. Of everyone. Or. Left. Into the reeds. Quiet. Close. Away. From it all.
+And Pippa. Behind you. Up to her shins. In water. Laughing. And saying: Your call.
+And the boat. Sighing. Again.
+? You reach the big bobbing orange halfway buoy and go slowly round it in red with the boat lower now, cold brown water inside round your ankles and the cardboard under you soft as bread though the tape mostly holds, only four boats left afloat out of twenty, yours, a listing castle ahead, a slowly sinking cardboard canoe behind and a spinning raft of boxes, while the banks all the way round are on their feet roaring for the four as the announcer booms four left, four left, and three ways lead from the buoy, straight on for the far finish under the bunting in a boat that might last or might not, slow and easy, paddling gently and letting it go down as it wants in front of everyone, or left into the quiet close reeds away from it all, as your friend behind you, up to her shins in water, laughs your call, and the boat sighs again.
+* Sprint straight for the finish while the boat still floats. [to_sprint] -> the_sprint
+* Paddle slowly and let the boat sink as it likes in front of everyone. [to_slow] -> the_slow_sinking
+* Turn left into the quiet reeds. [to_reeds] -> the_quiet_reeds
+
+:: the_sprint
+And paddling. With everything. Hands. Paddles. Feet. Over the back. Kicking. In red. And Pippa. Behind. Bailing. With a cup. Somebody. Threw. From the bank. And the boat. Lurching. Forward. Low. Lower. Ploughing. Through the water. Like a barge. And the castle. Ahead. Listing. More. And its turret. Falling. Off. Splash. And you. Passing it. And the castle team. Cheering you. As they sink.
+And the bunting. Closer. And the landing stage. Wooden. Packed. With people. Leaning. Out. Screaming. And the banks. Both sides. Roaring. Thousands. And Clement. Booming. Unintelligibly. Over it all.
+And the boat. Under you. Folding. Slowly. At the middle. The front. Rising. The back. Sinking. And Pippa. Behind. Going. Down. With the back. Slowly. To her waist. Still. Bailing. Laughing. Shouting. Go. Go.
+And you. At the front. Rising. In red. Paddling. With both hands. And the bunting. Ten yards. Five.
+? You paddle with everything, hands, paddles and feet kicking over the back in red, while your friend bails behind you with a cup someone threw from the bank and the boat lurches forward low and lower, ploughing through the water like a barge past the listing castle as its turret falls off, splash, and the castle team cheers you as they sink, the bunting and the packed wooden landing stage coming closer with people leaning out screaming, both banks roaring in their thousands and the announcer booming unintelligibly over it all, until the boat folds slowly at the middle under you, its front rising as its back sinks so your friend goes down with the back to her waist, still bailing, laughing and shouting go, go, and you rise at the front in red paddling with both hands as the bunting comes ten yards away, then five.
+* Throw yourself forward over the bow at the bunting. [threw_forward] -> dry_end
+* Keep paddling with both hands right to the landing stage. [kept_paddling] -> dry_end
+* Turn back and pull Pippa up out of the water to finish with you. [pulled_pippa] -> the_prize_giving
+
+:: the_slow_sinking
+And slowing. Down. Easy. And paddling. Gently. Grandly. In red. Like a gondola. And sitting. Up. Straight. On the box. And waving. Slowly. To the banks. Like royalty. And the banks. Understanding. And laughing. And waving. Back. Slowly. Grandly. Thousands.
+And the boat. Under you. Settling. Slowly. Lower. The water. Your ankles. Your shins. Your knees. And you. Still. Sitting. On the box. Still. Waving. Still. Paddling. Gently. Towards the finish. Far.
+And Pippa. Behind. Sitting. In the water. That used to be. The back. Up to her waist. Waving too. And singing. Something. Mournful. And the banks. Joining. In. Mournfully. And laughing.
+And the boat. Going. Down. Slowly. Slowly. Your waist. Your chest. And you. On the box. Under the water. Still. Sitting. Still. Waving. Your head. And your arm. Above the water. Only. And the banks. Roaring.
+And the finish. Still. Far. And the boat. Nearly. Gone. And Hepzibah. On the bank. With her ruler. Watching. Writing. Something. On her clipboard. Carefully.
+? You slow down and paddle gently and grandly in red like a gondola, sitting up straight on the box seat and waving slowly to the banks like royalty, and the banks understand and laugh and wave back slowly and grandly in their thousands, while the boat settles slowly under you, the water at your ankles, your shins, your knees, and you keep sitting on the box, waving and paddling gently towards the far finish as your friend sits waist-deep behind you in what used to be the back, waving too and singing something mournful that the banks join mournfully and laughing, until the boat goes down slowly, slowly, to your waist, your chest, and you sit on the box under the water still waving with only your head and your arm above it to a roar from the banks, the finish still far, the boat nearly gone and the ship designer on the bank with her ruler watching and writing something carefully on her clipboard.
+* Keep sinking gracefully until only your waving hand is above the water. [sank_hand] -> the_prize_giving
+* Abandon the remains and swim the last of the course towing them. [towed_remains] -> soggy_end
+* Stand up in the shallows on the wreck and take a bow. [bowed_wreck] -> the_prize_giving
+
+:: the_quiet_reeds
+And left. Away. From the buoys. And the race. And the boat. Turning. Slowly. Lurching. Soft. Towards the reeds. Tall. Green. And the banks. Seeing. And laughing. And shouting. Wrong way. And you. Waving. Back. In red. Knowing.
+And the reeds. Closer. And then. Round you. Tall. Rustling. Green. Brown. And the noise. Of the race. The banks. Clement. Behind. Muffled. And the water. Here. Still. Clear. Shallow. And lilies. Floating. And a moorhen. Darting. Away. Into the reeds. Indignant.
+And Pippa. Behind you. Quiet. For once. Looking. Round. And grinning. And saying. Softly: Oh. This is nice.
+And the boat. Under you. Sighing. Lower. And lower. Slowly. Gently. The water. Coming. In. Warm. Here. Shallow. And sun. On it.
+And through the reeds. A gap. And a little pool. Round. Hidden. Still. Clear. Gold. In the sun. With nobody.
+And back. Behind. Through the reeds. Faint. The banks. Roaring. For someone. At the finish. And Clement. Booming. The prize giving. In ten minutes.
+? You turn left away from the buoys and the race, the soft boat lurching slowly towards the tall green reeds while the banks see you and laugh and shout wrong way and you wave back in red knowing exactly, until the tall rustling green and brown reeds close round you, the noise of the race, the banks and the announcer muffled behind, the water here still, clear and shallow with floating lilies and a moorhen darting indignantly into the reeds, and your friend behind you quiet for once looks round grinning and says softly oh, this is nice, as the boat sighs lower and lower slowly and gently with warm shallow sunny water coming in, and through a gap in the reeds a small round hidden still clear pool lies gold in the sun with nobody there, while back behind you through the reeds the banks faintly roar for someone at the finish and the announcer booms the prize giving in ten minutes.
+* Paddle through the gap into the hidden pool and let the boat sink there. [into_pool] -> reeds_end
+* Pole back out of the reeds for the prize giving. [back_out] -> the_prize_giving
+* Let Pippa have the hidden pool and wade back out for the prize giving. [gave_pippa] -> the_prize_giving
+
+:: the_prize_giving
+{if pulled_pippa}
+You turn back and pull Pippa up out of the water onto what is left of the front, in red, and the two of you paddle in together a yard behind the cardboard canoe, laughing, half sunk, still afloat, and the banks roar for the two of you as much as for the winner.
+{elif back_out}
+You pole back out of the reeds with your hands and the remains of the boat, in red, and come in last of all, soaked and laughing, to the biggest cheer of the afternoon.
+{elif gave_pippa}
+You leave Pippa floating happily in the hidden pool and wade back out of the reeds in red with the soggy remains of the boat, and come in last of all to a huge cheer.
+{else}
+You come in to the landing stage in red with what is left of the boat, soaked, and the banks cheer you in as if you had won.
+{/if}
+The prize giving. On the grass. By the judges' table. And the teams. All. Wet. Soggy. Laughing. With bits. Of cardboard. Stuck. To them. And the banks. Crowding. Round. And Clement. On a chair. With the loudhailer. And the prizes. On the table. Cups. Small. Tin. And a big one. Cardboard. Painted. Gold. The Titanic Award. For the best sinking.
+And Hepzibah. Beside the table. In her blazer. And her bowler. With her clipboard. Wet. At the edges. And Clement. Reading. The winners. The fastest. A canoe. The best. Design. The swan. And then. Looking. At Hepzibah.
+clement: The Titanic Award, he booms. For the finest. Sinking. Of the day. The judge. Will choose.
+And Hepzibah. Looking. At her clipboard. Long. And then. Looking. Up. At you. In red. Soggy. With tape. Still. On you. And her mouth. Twitching.
+hepzibah: Forty years, she says. I designed ships. That did not. Sink. Today. I watched. The finest. Sinking. I have ever seen.
+And the banks. Roaring. And Clement. Booming. Your name. And the team in red.
+? Whether you pulled your friend up for the finish, came out of the reeds or simply came in, the prize giving on the grass by the judges' table gathers all the wet, soggy, laughing teams with bits of cardboard stuck to them as the banks crowd round and the announcer on a chair with the loudhailer reads out the small tin cups, fastest to a canoe and best design to the swan, before the big gold-painted cardboard Titanic Award for the best sinking, which the judge will choose, and the ship designer beside the table in her blazer and bowler with her clipboard wet at the edges looks at it a long time and then up at you in red, soggy and still taped, her mouth twitching, and says forty years she designed ships that did not sink and today she watched the finest sinking she has ever seen, as the banks roar and the announcer booms your name and the team in red.
+* Go up and accept the Titanic Award with Pippa. [accepted_award] -> bowler_end
+* Hand the Titanic Award straight to Hepzibah to wear. [gave_award] -> bowler_end
+* Hold the gold cardboard trophy up to the banks until it bends. [held_trophy] -> bowler_end
