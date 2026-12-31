@@ -1,0 +1,81 @@
+== 4 | The Bath House | weed-baths
+
+:: the_last_climb
+The slipway. Steep. Wet. Stone. And you. On it. In bronze. With the basket. Heaped. Gold. On your shoulder. Heavy. And the weed. Dripping. Down. Your back. And the promenade. Above. Both sides. Leaning. Over. Packed. And roaring. Louder. With every step. As they see. The size. Of the basket.
+? The steep wet stone slipway climbs under you in bronze with the heaped gold basket heavy on your shoulder and the weed dripping down your back, while the packed promenade leans over both sides above you and roars louder with every step as they see the size of the basket.
+* Carry it all the way up and set it down at the bath house door. [set_down] -> basket_end
+* Lift the basket over your head for the last steps. [lifted_basket] -> basket_end
+* Walk the last steps slowly so the whole promenade can see it. [slow_steps] -> basket_end
+
+:: the_old_hands
+And you. Going. To Padraig. On his rock. In bronze. With the basket. And setting it. Down. Beside him. Full. Gold. And him. Looking. At it. Long. And reaching. Out. His hands. Old. Brown. Knotted. Into the weed. Feeling it. And his face.
+And the sea. Coming. Behind. Up. The shore. And the bell. And Grainne. At the top. Calling.
+? You go to the old gatherer on his rock in bronze and set the full gold basket down beside him, and he looks at it a long time and reaches his old brown knotted hands into the weed to feel it, his face changing, while the sea comes up the shore behind you, the bell rings and your friend calls from the top.
+* Kneel beside Padraig and let him look through the whole basket. [knelt_padraig] -> knife_end
+* Give Padraig the gold ribbon of weed from his own rock. [gave_ribbon] -> knife_end
+* Help Padraig up and carry the basket up the slipway beside him. [helped_up] -> knife_end
+
+:: the_last_wait
+And you. Staying. On the slipway. With Eithne. At the bell. In bronze. And counting. The gatherers. In. One. By one. And the sea. Coming. Faster. And faster. And one. Old woman. The one. Who warned you. Last. Far. Out. Still. Slow. With a full basket. And the sea. Behind her. Close.
+And Eithne. Ringing. Harder. And looking. At you.
+? You stay on the slipway with the organiser at the bell in bronze counting the gatherers in one by one as the sea comes faster and faster, until the last, the old woman who warned you about the green weed, is still far out and slow with a full basket and the sea close behind her, and the organiser rings harder and looks at you.
+* Run down and help the old woman in with her basket. [helped_woman] -> tide_end
+* Wade out to meet her as the sea comes over the rocks. [waded_out] -> tide_end
+* Shout to the gatherers on the slipway to make a chain down to her. [made_chain] -> tide_end
+
+:: basket_end
+You carry the biggest basket of the harvest up the slipway at the turn of the tide, and the whole promenade roars as you set it down at the bath house door.
+{if lifted_basket}
+You lift the heaped basket over your head for the last steps, in bronze, gold weed hanging down round you like a fringe, and the promenade screams.
+{elif slow_steps}
+You walk the last steps slowly, in bronze, the heaped basket on your shoulder, so every face on the railings can see it pass.
+{/if}
+And the top. And the bath house door. And the basket. Down. Thump. On the step. Heaped. Gold. Spilling. And Eithne. Coming. With her scales. Old. Brass. Hanging. And weighing it. And the promenade. Leaning. Over. Silent. And Eithne. Reading it. And shouting it. Out. The biggest. Of the day. Of the year. Of any year. She can remember.
+And the promenade. Exploding. Hundreds. Along the railings. Round the bay. Roaring. Banging. The railings. And the gatherers. On the slipway. Cheering. And the old woman. Who warned you. Clapping. Her wet gloves.
+And Grainne. In the doorway. In the steam. Grabbing you. And the basket. And pulling. Both. Inside. And the bath house. Tiled. White. Steaming. And the tubs. Copper. Huge. Full. Of hot seawater. And she tips. Your weed. Into the first one. Gold. Swirling. And points. At it.
+And you. Climbing. In. In bronze. Into the hot water. And the weed. Round you. Soft. Silky. Gold. And the steam. And the warmth. After the cold. And the windows. Of the bath house. Full. Of faces. From the promenade. Pressed. To the glass. Cheering. As you sink in.
+And you carry the biggest seaweed basket of the year up the slipway in your bronze swimsuit at the turn of the lowest tide, and the bath house is full from that afternoon until midnight with the whole town wanting a bath in your weed, and Grainne paints a line on the bath house wall at the height of your basket, and nobody beats it for years.
+!end the_full_basket
+
+:: knife_end
+The old gatherer gives you his seaweed knife at the end of the harvest and asks you to lead the gatherers to the tide line every year from now on.
+{if gave_ribbon}
+You lay the long gold ribbon from his own rock across Padraig's knees, in bronze, and he holds it in both hands and says nothing for a long time.
+{elif helped_up}
+You help Padraig up off his rock, in bronze, and carry the basket up the slipway beside him with his hand on your arm, and the promenade cheers him every step.
+{else}
+You kneel beside Padraig on the rock, in bronze, and let him go through the whole basket, frond by frond, nodding.
+{/if}
+And later. In the bath house. In the steam. Padraig. On a bench. By the tubs. Wrapped. In a towel. Grinning. And you. Beside him. In bronze. Wet. Warm. Gold. With weed. And he takes. From his oilskin. The knife. Short. Curved. Old. Its blade. Thin. Worn. From seventy years. Of sharpening. Its handle. Black. Smooth.
+padraig: Seventy years, he says. Every lowest tide. I went. To the line. To the dog. And today. You went. For me. And came back. With the best weed. In the town. From my rock. He shakes. His head. Slowly. Nobody. Goes to the line. Any more. They're afraid. Of the sea.
+And he puts. The knife. In your hand.
+padraig: Go every year, he says. To the line. Lead them. Out there. The gatherers. Show them. The dog. And when to come back. After me.
+And Grainne. Hearing. And laughing. And crying. And saying: And bring the weed to me.
+And every year on the lowest tide you lead the gatherers out over the half mile of shining rocks to the tide line in your bronze swimsuit with Padraig's old curved knife, and cut the best gold weed from the rock shaped like a sleeping dog, and Padraig sits on the slipway with the bell and tells Eithne exactly when to ring it.
+!end the_gatherers_knife
+
+:: pool_end
+You slip into the deep sea pool cut into the rocks and swim alone in the cold clear water while the harvest goes on far out on the shore.
+And you set. The basket. Down. On the rock. And walk. Down. The cut steps. In bronze. Into the sea pool. Cold. Cold. Clear. Like glass. Like ice. And you. Gasping. And going. Under. And coming. Up. Laughing. Alone.
+And swimming. Down. Into it. Deep. Green. Blue. Clear. The walls. Cut. Square. Rock. With weed. On them. Waving. Slowly. And anemones. Red. And fish. Small. Silver. Turning. Round you. Curious. And the sand. At the bottom. White. Far. And you. Touching it. And coming. Up. Into the light.
+And floating. On your back. In the square. Of water. In the rocks. And the sky. Above. Blue. And gulls. And the sound. Of the sea. Far. Out. And the gatherers. Far. Out. Cutting. And the promenade. Far. Back. Its noise. A murmur. Like the sea. And none of them. Looking. Here.
+And nobody. Nobody at all. A whole town. On a railing. And the gatherers. On the line. And you. In the pool. Between them. Alone.
+And it's the freest you have ever felt.
+And you float alone on your back in the deep clear sea pool cut into the rocks in your bronze swimsuit while the harvest goes on far out at the tide line and the promenade watches the gatherers, and when the bell rings and the sea comes in over the rocks it fills the pool round you, and you swim out of it on the rising tide and ride the incoming water all the way back to the slipway, where Grainne is waiting with a towel, laughing at you for arriving by sea.
+!end the_sea_pool
+
+:: tide_end
+The tide turns early and the gatherers are called back with half the harvest still on the rocks, and you sit on the slipway with the old gatherer as the sea comes in over it.
+{if made_chain}
+You shout to the gatherers on the slipway to make a chain, in bronze, and they do, a line of them hand to hand down over the rocks to the old woman, and her basket comes up the chain like a bucket at a fire.
+{elif waded_out}
+You wade out to meet the old woman as the sea comes over the rocks, in bronze, knee-deep and then thigh-deep, and take her basket and her arm, and bring her in.
+{else}
+You run down over the rocks to the old woman, in bronze, and take her basket, and bring her in on your arm.
+{/if}
+And the sea. Coming. In. Over the rocks. Over the pools. Over the weed. All of it. Fast. Silver. And the far rocks. Gone. Under. And the dog. Gone. And half the harvest. Still. On the rocks. In piles. Cut. And left. Floating. Now. Lifting. Drifting.
+And it's sad. It is. The lowest tide. Of the year. And half. The weed. Gone. Back. To the sea. Before it could be carried.
+And it's lovely. Because everyone. Came in. Everyone. And the old woman. On the slipway. Wrapped. In a towel. Laughing. And Padraig. On his rock. At the bottom. Of the slipway. As the sea. Comes. Up. Round it. And you. Sitting. Beside him. On the slipway. In bronze. Wet. With the sea. At your feet. Rising. And he starts. Talking. About the year. The tide. Turned. Early. Like this. Fifty years ago. And they lost. The lot. And the town. Came down. Anyway. And bathed. In the sea itself. Instead.
+And the promenade. Hearing. Somehow. And laughing. And then. Coming. Down. The slipway. All of them. In their coats. To the water's edge. And wading. In. Laughing. Shrieking.
+And you sit on the slipway in your bronze swimsuit beside the old gatherer with the sea rising round your feet and half the harvest drifting away on it, while the whole town comes down off the promenade to wade into the sea in their coats, and every harvest after that ends with the town walking into the incoming tide together, whatever is left on the rocks.
+!end the_turning_tide

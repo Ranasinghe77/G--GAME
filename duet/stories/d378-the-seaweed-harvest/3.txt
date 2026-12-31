@@ -1,0 +1,39 @@
+== 3 | The Tide Line | weed-line
+
+:: the_tide_line
+{if dipped_pool}
+You sit on the sea pool's cut steps and dip your feet in, in bronze, and the cold of it runs up through you like a bell, and then you go on out to the line.
+{/if}
+The line. The edge. Of the sea. Where the rocks. Stop. And the water. Starts. Grey. Silver. Lapping. Breathing. In. Out. At your feet. And the weed. Here. The best. Gold. Long. Thick. Heavy. Waving. In the edge. Of the water. And Padraig's rock. Black. Shaped. Like a dog. Asleep. With the gold weed. Over its back. Like a blanket.
+And you. At it. In bronze. Kneeling. On its back. And cutting. The gold weed. Long. Heavy. Into the basket. And the sea. At your knees. Cold. Lapping. And the basket. Full. Heaped. Gold. Dripping. Heavy. So heavy.
+And behind you. Far. The whole shore. Half a mile. Of rocks. And the gatherers. Dotted. And the promenade. A line. Far. Of faces. And the town. Above it. White. Small. And all of it. Looking. Out. At the line. At you. Kneeling. On the old man's rock. At the edge. Of the sea. In bronze.
+And then. The sea. At your knees. Not lapping. Pushing. Coming. In. Once. Further. And again. Further. The turn. Starting.
+And far. Back. Faint. The bell. Ringing.
+? Whether you dipped your feet in the sea pool or not, the line is the edge of the sea where the rocks stop and grey-silver water laps and breathes at your feet, the best gold weed long, thick and heavy waving in the water's edge, and the old gatherer's black rock lies shaped like a sleeping dog with gold weed over its back like a blanket, and you kneel on its back in bronze cutting the long heavy gold weed into the basket with the cold sea lapping at your knees until it is full, heaped, gold, dripping and so heavy, while behind you the whole half mile of shore with its dotted gatherers and the far line of faces on the promenade below the small white town all look out at the line and at you kneeling on the old man's rock at the edge of the sea in bronze, until the sea at your knees stops lapping and pushes, coming in once further, and again further, the turn starting, and far back the bell faintly rings.
+* Heave the full basket onto your shoulder and start back over the rocks. [heaved_basket]
+    You heave. The full basket. Onto your shoulder. And start. Back. Over the rocks. In bronze. Heavy. Dripping. Down. Your back. Cold. And the gatherers. Turning. Too. And seeing you. With the biggest basket. On the shore. And cheering.
+* Stand up on the old man's rock and wave the knife to the promenade before you go. [waved_line]
+    You stand. Up. On the old man's rock. And wave. The sickle. To the promenade. Before you go. In bronze. At the edge. Of the sea. And far. Away. The promenade. Seeing. And a roar. Thin. Coming. Out. Over the water. And you. Grinning.
+* Cut one last long ribbon of gold weed for Padraig and carry it separately. [ribbon_padraig]
+    You cut. One last long ribbon. Of gold weed. For Padraig. And carry it. Separately. Over your arm. In bronze. Gold. Dripping. And the sea. At your ankles. Now. Hurrying you.
+-> the_turn_of_the_tide
+
+:: the_turn_of_the_tide
+{if heaved_basket}
+You carry the heaped gold basket back over the rocks on your shoulder, in bronze, slipping and catching, with the sea coming in behind you.
+{elif ribbon_padraig}
+You carry the full basket and the long gold ribbon for Padraig back over the rocks, in bronze, with the sea at your heels.
+{elif waved_line}
+You climb down off the old man's rock and come back over the shore with the full basket, in bronze, with the promenade's roar still in your ears.
+{else}
+You hear the bell ringing far off over the shore, in bronze, and carry your basket back towards the slipway.
+{/if}
+And the bell. Ringing. Ringing. On the slipway. And Eithne. At it. Pulling. The rope. And the gatherers. All. Coming. In. Over the rocks. Baskets. On backs. On shoulders. On heads. A line. Of them. Coming. Back. Across the shore. And the sea. Behind them. Coming. In. Fast. Over the far rocks. Silver. Covering them. One. By one.
+And the promenade. Cheering. Every gatherer. As they reach. The slipway. And climb. Up. With their baskets.
+And at the bottom. Of the slipway. Padraig. On his rock. Watching. The sea. Come. And the gatherers. Come. And you. Come. And his face.
+And at the top. Of the slipway. The bath house. Doors. Open. Steam. Pouring. Out. White. And Grainne. In the doorway. Waving. In.
+And the sea. Behind. And the bell. And the whole shore. Emptying.
+? Whether you carried the heaped basket on your shoulder, brought the gold ribbon for the old gatherer, waved from the line or simply heard the far bell, the bell on the slipway rings and rings as the organiser pulls its rope and all the gatherers come in over the rocks with baskets on backs, shoulders and heads in a line across the shore while the sea comes in fast behind them over the far rocks, covering them silver one by one, the promenade cheering every gatherer who reaches the slipway and climbs up with a basket, while the old gatherer on his rock at the bottom of the slipway watches the sea come, the gatherers come and you come with his face changing, and at the top the bath house doors stand open pouring white steam with your friend in the doorway waving you in, the sea behind, the bell ringing and the whole shore emptying.
+* Carry your basket straight up the slipway to the bath house door. [up_slipway] -> the_last_climb
+* Go to Padraig on his rock at the foot of the slipway. [to_padraig] -> the_old_hands
+* Stay on the slipway with Eithne and wait for the last gatherers to come in. [waited_slipway] -> the_last_wait
