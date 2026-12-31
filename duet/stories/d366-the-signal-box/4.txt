@@ -1,0 +1,79 @@
+== 4 | The Last Train | signal-last
+
+:: the_last_train_due
+{if fixed_wire}
+You walk the wire with Wilfred down the line, in semaphore red, and kneel at the adjuster in the cinders and turn it while he listens to the wire sing, until he says there, and the distant signal drops clean, and he laughs out loud.
+{elif ran_wire}
+You run the wire alone down the line, in semaphore red, and turn the adjuster while Wilfred shouts the turns from the box window, two more, one more, there, and the distant signal drops clean.
+{elif pulled_all}
+The afternoon goes by in clunks and bells, in semaphore red, and you pull every train through on time.
+{else}
+The afternoon goes by in clunks, bells and waving carriages, in semaphore red.
+{/if}
+And evening. And the light. Gold. On the rails. And the platform. Packed. Fuller. Than all day. Lamps. Lit. Oil. Along the canopy. And the bunting. Gold. And people. On the footbridge. On the fence. On the bank. Everywhere. Waiting. For the last train. Of the gala. The big one. Double-headed. Two engines.
+And Elspeth. On the platform. With her flag. And her whistle. And her face. Shining. And a tin. Full. Heavy. At her feet. For the viaduct.
+And the box. Lit. Inside. Gold. Its windows. Glowing. Over the junction. Like a lantern. And Ida. In it. At the frame. And Wilfred. Beside her. On a stool. And the levers. Gleaming.
+And far off. Down the line. A whistle. Two. Together. Coming.
+? Whether you tightened the wire with the old signalman or ran it alone while he called the turns, or worked the frame all afternoon, in the gold evening the rails shine, the platform is packed fuller than all day under lit oil lamps along the canopy and gold bunting with people on the footbridge, the fence, the bank and everywhere waiting for the gala's last train, the big double-headed one with two engines, while the station master stands shining-faced on the platform with her flag and whistle and a heavy full tin for the viaduct at her feet, the box glows gold from inside over the junction like a lantern with your friend at the frame and the old signalman beside her on a stool by the gleaming levers, and far down the line two whistles sound together, coming.
+* Climb up into the box for the last train. [up_for_last]
+    You climb. Up. Into the box. For the last train. In semaphore red. And the box. Warm. Gold. And Ida. Grinning. And Wilfred. Nodding. And the crowd. Below. Seeing you. Arrive. In the window. And cheering.
+* Stand on the walkway outside the lit windows for the whole platform to see. [walkway_last]
+    You stand. On the walkway. Outside. The lit windows. For the whole platform. To see. In semaphore red. Gold. Behind you. And the platform. Roaring. And the old men. With notebooks. Underlining.
+* Ring the box's bell for the last train from the open window. [rang_last]
+    You ring. The box's bell. For the last train. From the open window. In semaphore red. Ding ding. Ding ding. And the platform. Hearing. And cheering. And down the line. The next box. Ringing. Back.
+-> the_last_train
+
+:: the_last_train
+And the bell. Answering. And Ida. Turning. To you. And holding out. The cloth. Yellow. And nodding. At the frame. Four. Seven. Nine.
+And Wilfred. On his stool. Not watching. The frame. Watching. You.
+And the two engines. Coming. Into sight. Far. Black. Gold. In the evening. Their steam. White. Rising. Two plumes. And the whistle. Again. Louder.
+And the platform. Below. Silent. Waiting.
+? The bell answers and your friend turns to you holding out the yellow cloth, nodding at the frame, four, seven, nine, while the old signalman on his stool watches not the frame but you, as the two black and gold engines come into sight far off in the evening with two white plumes of steam rising and the whistle sounding again louder, and the platform below goes silent, waiting.
+* Take the cloth and pull four, seven and nine for the last train in the open window. [pulled_last] -> offsignal_end
+* Hand the cloth to Wilfred and pull nine with him, his good hand over yours. [with_wilfred] -> duster_end
+* Pull the levers with the window wide open and your other arm out to the platform. [arm_out] -> offsignal_end
+
+:: offsignal_end
+You pull the signal off for the last train of the gala in the open window of the box, and every carriage cheers as it thunders past beneath you.
+{if arm_out}
+You throw the window wide open, in semaphore red, with your other arm out to the platform like a signal of your own.
+{/if}
+And four. Clunk. A signal. Dropping. Off. Outside. And seven. Clunk. The points. Clack. And nine. Feet. Wide. Back. Straight. Pull. From the back. Like rowing. Heavy. Heavy. And over. Clunk. And far down. The line. In the gold. The distant. Dropping. Clean. Off.
+And the platform. Seeing it. Drop. And roaring.
+And the two engines. Coming. Under the box. Roaring. Thundering. Steam. Rushing. Up. Round the box. White. Gold. In the light. Round the windows. And you. In the window. In red. In the cloud. And out. Again. And the engines. Below. Their drivers. Leaning. Out. Looking up. Saluting. And the whistles. Both. Screaming. At once.
+And the carriages. Under you. Every window. Open. Faces. Arms. Out. Up. At the box. At you. Cheering. Every carriage. One. After another. Twelve. A wall. Of cheering. Passing. Under the window.
+And the guard's van. Last. And the old guard. On the veranda. Raising. His cap. To the box.
+And the platform. Roaring. And Elspeth. Blowing. Her whistle. And waving. Her flag. And the tin. Full.
+And you pull the off signal for the last train of the gala in the open window of the lit signal box in your semaphore red swimsuit, and twelve carriages of cheering faces thunder past beneath you in the steam, and the gala raises enough to mend the viaduct before winter, and every gala after that ends with the same last train, and the old men with notebooks writing down the same thing.
+!end the_off_signal
+
+:: duster_end
+The old signalman gives you his lever cloth at the end of the gala and asks you to learn the frame and work the box beside Ida from now on.
+And you hand. The cloth. To Wilfred. In semaphore red. And he stands. Slowly. From the stool. And comes. To the frame. To nine. And puts. Your hands. On the handle. And his good hand. Over yours. And says: Together.
+And four. And seven. And nine. His hand. Over yours. Your back. Pulling. His hand. Guiding. And it goes. Over. Clunk. Sweeter. Than all day. And the distant. Drops. And the last train. Roars. Through. Under you. And the platform. Roars.
+And after. The box. Quiet. The lamps. Low. And Wilfred. Takes. A cloth. Out. Of his own pocket. Old. Not yellow. Grey. Worn. Thin. Soft. Folded. Neat. And holds it. Out.
+wilfred: Forty years, he says. This cloth. Every lever. You don't touch the steel. With your hand. You use the cloth. So the shine stays. He puts it. In your hand. And you pulled nine. Today. Right. Every time. From the back. Nobody pulls nine right. The first day. Ida didn't.
+And Ida. Laughing. Behind him. I didn't.
+wilfred: She needs two, he says. On gala days. The box. Learn her. Every lever. Every bell. Every wire. And work her. With Ida. After me.
+And every gala after that you and Ida work the junction box together, one at the frame and one at the bells, in your semaphore red swimsuit with Wilfred's worn grey cloth over your shoulder, and Wilfred sits on his stool by the window with a mug of tea, and says nothing at all, except when nine is pulled wrong, which it never is.
+!end the_signalmans_duster
+
+:: river_end
+You slip down the path from the viaduct to the river and swim alone under the great stone arches while the trains rumble overhead.
+And you go. Down. The path. In semaphore red. Steep. Earth. Roots. Ferns. Under the trees. Cool. Green. Dark. After the sun. And the noise. Of the line. Fading. Above. And the river. Coming. Its noise. Soft. Water. On stones. And out. Onto a beach. Pebbles. Under the first arch.
+And the arch. Huge. Above you. Stone. Grey. Curving. Up. And up. Into the shadow. And the river. Under it. Green. Clear. Slow. Deep. Cool. And you. Walking. In. And swimming. Out. Under the arch. Into the shade. And out. Into the sun. And under the next. And the next. Twelve. Like swimming. Through a cathedral. Of stone.
+And a train. Coming. Over. Above. Far. Up. And the whole viaduct. Rumbling. And the water. Trembling. Round you. And the sound. Huge. Echoing. Under the arches. Like thunder. In a church. And then. Gone. And quiet. And a heron. Lifting. Off a stone. Slowly.
+And nobody. Down here. Nobody at all. The hillside. Of cameras. Pointed. Up. At the viaduct. At the trains. And not one. At the river.
+And it's the freest you have ever felt.
+And you swim alone under the great stone arches of the viaduct in your semaphore red swimsuit while the gala's trains rumble far over your head and the cameras on the hillside point only up, and when Ida comes down the path at dusk after the last train she finds you sitting on a warm pebble beach under the first arch, and sits beside you, and says she has signalled trains over that viaduct for a year and never once looked under it.
+!end the_river_arch
+
+:: broken_end
+A signal wire snaps and the last train waits at the signal in the dusk, and you sit on the box's steps with the old signalman while the passengers wait.
+And you tell Wilfred. Leave it. In semaphore red. Safely. And he nods. Slowly. And the wire. Slack. And then. Snaps. Down the line. With a twang. And the distant. Stuck. At caution. And the last train. Coming. And stopping. At it. Far. Down. The line. In the dusk. Waiting. Its two engines. Hissing. Its steam. Rising. Gold. Then grey.
+And it's sad. It is. The last train. Of the gala. Stopped. At a signal. A mile out. And the platform. Packed. Waiting. And the night. Coming.
+And it's lovely. Because nobody. Goes. And then. Down the line. From the stopped train. Lanterns. Coming. Walking. Along. The cinders. Passengers. Climbing. Down. Laughing. Walking. The last mile. In. With the guard. And his lamp. A line. Of lights. Along the track. In the dusk.
+And you. On the steps. Of the box. In red. Beside Wilfred. Sitting. Watching them. Come. And he starts. Talking. Quietly. About the winter. Of the great snow. When the wire. Froze. And snapped. And a whole express. Walked. Into the station. In the dark. Behind him. And his lamp.
+And the platform. Listening. And then. Cheering. As the first lanterns. Arrive.
+And you sit on the wooden steps of the signal box in your semaphore red swimsuit beside the old signalman while the passengers of the gala's last train walk the last mile in along the line by lantern light, and the wire is mended by morning, and every gala after that ends with a lantern walk along the line, by choice, with Wilfred at the front.
+!end the_broken_wire
