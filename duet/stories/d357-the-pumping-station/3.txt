@@ -1,0 +1,21 @@
+== 3 | Full Steam | pump-full
+
+:: the_full_run
+{if held_wheel}
+You grip the brass wheel with both gloved hands and hold it shut, in verdigris, leaning back against her with all your weight while the steam screams past your arm and Gilbert packs the gland with his shaking hands, and then the scream stops, and the beat comes back, sigh, thud, sigh, thud, true.
+{elif eased_engine}
+You hold the wheel and shout down to Effie to ease her, in verdigris, and Effie eases the engine down to a slow breath while Gilbert packs the gland, and then she opens up again, and the beat comes back, sigh, thud, true.
+{elif called_echo}
+You call out once into the vaults, in verdigris, and your voice goes away into the dark under the arches and comes back to you a hundred times, and then you climb back up into the light and the noise.
+{elif back_hall}
+You go back up the stone stairs, in verdigris, into the light and the noise of the hall.
+{/if}
+And afternoon. And Effie. On the beam floor. Opening her. Up. Full. And the engine. Faster. Bigger. Sigh. Thud. Sigh. Thud. The beam. Rocking. Higher. Faster. The flywheel. Spinning. A blur. Red. Steel. And the whole hall. Shaking. With it. The tiles. Humming. The columns. Humming. The glass. In the roof. Rattling.
+And the hall. Packed. Packed. Every inch. And the galleries. And the doors. People. Outside. In the yard. Looking in. Because the noise. Has carried. Down the street. Into the town.
+And you. Back. Up. On the balcony. Beside the beam. In verdigris. And the beam. Rocking. Past you. Close. Fast. Huge. And the wind. Of it. In your face.
+And Cordelia. Below. Sixty-one. Small. Neat. In a tweed suit. With a collecting bucket. Full. Overflowing. Coins. Notes. And another. And another. Waving. Up. At you.
+And Gilbert. On the beam floor. Below you. Looking. Up. At you. And at his oilcan. In his hand.
+? Whether you held the brass wheel shut with all your weight while the steam screamed past your arm until the old engineer packed the gland and the beat came back true, had your friend ease the engine while he worked, called into the echoing vaults before climbing back up, or simply came back to the hall, in the afternoon your friend opens her up full so the engine runs faster and bigger, sigh, thud, sigh, thud, the beam rocking higher and faster, the flywheel spinning in a red and steel blur and the whole hall shaking with it, tiles and columns humming and the roof glass rattling, packed in every inch, the galleries and the doors with people out in the yard looking in because the noise has carried down the street into the town, while you stand back up on the balcony beside the beam in verdigris with it rocking past you close, fast and huge and its wind in your face, and the small neat sixty-one-year-old trust chair in a tweed suit below waves up at you with collecting bucket after collecting bucket overflowing with coins and notes, as he looks up at you from the beam floor below and at the oilcan in his hand.
+* Stand at the balcony rail with your arms wide as the beam rocks past at full steam. [arms_wide] -> steam_end
+* Climb down to Gilbert on the beam floor and see what he wants. [down_gilbert] -> oilcan_end
+* Ride the balcony rail with both hands as the hall roars, then climb down to Effie. [rode_rail] -> steam_end

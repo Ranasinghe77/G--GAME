@@ -1,0 +1,83 @@
+== 2 | Steam | pump-steam
+
+:: the_beam_floor
+{if halfway_wave}
+You climb halfway up the iron stairs and stop to wave down at the hall, in verdigris, and hundreds wave back up at you, and then you climb on.
+{/if}
+The beam floor. Iron. Grated. A platform. Round the top. Of the engine. High. Over the hall. And under your bare feet. Through the grating. The hall. Below. Far. The tiles. The crowd. Faces. Up. And round you. The engine. Close. Huge. The cylinder. Iron. Tall. Lagged. Hot. And valves. Brass. Wheels. Levers. Gauges. Glass. Ticking. And pipes. Copper. Hissing.
+And Effie. At the levers. And Gilbert. Beside her. Oiling. Everything. Slowly. With the long spout. Drip. Drip.
+And the hall. Below. Seeing you. Up there. On the grating. In verdigris. Against the iron. And pointing. And their voices. Coming. Up. Through the grating. Around your feet.
+And Effie. Saying: Now. Watch. And pulling. A lever. Slowly. And the hiss. Becoming. A breath. Huge. And the engine. Sighing. And moving. And above you. The beam. Starting. To rock. Slowly. Up. One end. Down. The other. Up. Down. Huge. Slow. Silent. Like a giant. Breathing. And the hall. Gasping. All at once.
+? The beam floor is an iron grating platform round the top of the engine high over the hall, the far tiles and the crowd's upturned faces showing below through the grating under your bare feet, with the huge hot lagged iron cylinder close round you, brass valves, wheels, levers and ticking glass gauges and hissing copper pipes, while your friend works the levers and the old engineer beside her slowly oils everything with the long spout, drip, drip, and the hall below sees you up on the grating in verdigris against the iron and points so their voices come up through the grating around your feet, until your friend says now, watch, and slowly pulls a lever so the hiss becomes a huge breath and the engine sighs and moves, and above you the beam starts to rock slowly, one end up and the other down, up, down, huge, slow and silent like a giant breathing, and the hall gasps all at once.
+* Climb the last ladder up to the iron balcony beside the beam. [to_balcony] -> the_beam_balcony
+* Go down the stone stairs under the engine to see where the water goes. [to_cistern] -> the_cistern_stairs
+* Stand at the grating's edge and wave down to the hall as the beam starts, then climb to the balcony. [waved_start] -> the_beam_balcony
+
+:: the_boiler_house
+The boiler house. Hot. Hot. Hot. Brick. Black. Long. And the boilers. Three. Huge. Round. Iron. Lying. On their sides. Like whales. And their doors. Open. And inside. Fire. Orange. White. Roaring. And the stokers. Two. In vests. Black. With coal. Shovelling. Swing. Throw. Swing. Throw. Into the fire. And the heat. Hitting you. In the face. In verdigris. Like a wall.
+And the visitors. In here. Fewer. At the rail. Behind. Watching. The fires. And you. In front of them. Lit. Orange. By the fire. And sweating. Instantly.
+And a stoker. Grinning. White teeth. In the black. Holding out. A shovel. And saying: Go on. One shovel. For luck.
+And you. Taking it. Heavy. And digging. Into the coal. And swinging. And throwing. Into the fire. And the fire. Roaring. Up. And the visitors. Cheering.
+And through the wall. A sound. Huge. Slow. A sigh. And a thud. And another. The engine. Starting.
+? The boiler house is hot, hot, hot, long and black-bricked with three huge round iron boilers lying on their sides like whales with their doors open on roaring orange and white fire inside, two stokers in vests black with coal shovelling, swing, throw, swing, throw, into the fire while the heat hits you in the face in verdigris like a wall, and fewer visitors in here at the rail behind watch the fires and you lit orange by the fire in front of them, sweating instantly, until a stoker grins white teeth in the black and holds out a shovel to say go on, one shovel for luck, so you take the heavy shovel, dig into the coal and swing and throw it into the fire, which roars up as the visitors cheer, while through the wall a huge slow sigh and a thud and another come as the engine starts.
+* Throw two more shovels of coal into the fire for the engine. [shovelled]
+    You throw. Two more shovels. Of coal. Into the fire. For the engine. In verdigris. Black. Now. Dusted. Sweating. And the stokers. Cheering. And the fire. Roaring. And the gauge. Above. Jumping.
+* Wipe your face with your glove and leave a black stripe, grinning at the visitors. [black_stripe]
+    You wipe. Your face. With your glove. And leave. A black stripe. Grinning. At the visitors. In verdigris. And they laugh. And the stokers. Laugh. And give you. A cap. Black. To wear.
+* Hand the shovel back and run through to see the beam move. [ran_through]
+    You hand. The shovel. Back. And run. Through. To see. The beam move. In verdigris. Sooty. And the visitors. In the boiler house. Running. With you. To see too.
+-> the_beam_balcony
+
+:: the_beam_balcony
+{if ran_through}
+You run through from the boiler house, in verdigris, sooty, and up the iron stairs and the last ladder to the balcony.
+{elif to_balcony}
+You climb the last ladder, iron, steep, in verdigris, up to the balcony.
+{elif waved_start}
+You stand at the grating's edge and wave down to the hall as the beam begins, in verdigris, and they wave up, and then you climb the last ladder to the balcony.
+{/if}
+The balcony. Iron. Narrow. A walkway. High. Up. At the level. Of the beam. Right beside it. And the beam. Rocking. Past you. Huge. Iron. Black. Gleaming. With oil. Up. And down. Up. And down. One end. Rising. Past your face. Close. Then falling. Away. Below. And the air. Moving. With it. Pushed. Warm. Smelling. Of oil.
+And below. The whole hall. Hundreds. All. Looking. Up. At the beam. And at you. Beside it. On the balcony. In verdigris. Small. Against the giant. And roaring.
+And the rhythm. Of it. Slow. Huge. Sigh. Thud. Sigh. Thud. Through the iron. Through the balcony. Through your feet. Like a heart. A giant's heart.
+And Gilbert. On the beam floor. Below. Looking. Up. At you. And at a valve. On the gallery. Across the hall. And frowning. A little.
+And at the end of the balcony. Two ways. On. Along. To the flywheel. Huge. Turning. At the far end. Or. Across. A walkway. Narrow. To the valve gallery. Where Gilbert's looking.
+? Whether you ran through sooty from the boiler house or climbed the steep iron ladder from the beam floor, waving down first, the narrow iron balcony walkway runs high up level with the beam right beside it as the huge gleaming oily black iron beam rocks past you up and down, one end rising past your face close then falling away below while the warm air moves with it smelling of oil, and the whole hall below looks up in hundreds at the beam and at you beside it on the balcony in verdigris, small against the giant, and roars, the slow huge rhythm of it, sigh, thud, sigh, thud, coming through the iron, the balcony and your feet like a giant's heart, while the old engineer on the beam floor below looks up at you and at a valve on the gallery across the hall, frowning a little, and at the end of the balcony the way goes two ways, on along to the huge turning flywheel at the far end, or across a narrow walkway to the valve gallery where he's looking.
+* Walk on along the balcony to the giant flywheel. [to_flywheel] -> the_flywheel
+* Cross the narrow walkway to the valve gallery. [to_valves] -> the_valve_gallery
+* Reach out as the beam rises past and touch its warm iron, then go on to the flywheel. [touched_beam] -> the_flywheel
+
+:: the_flywheel
+The flywheel. Huge. Taller. Than a house. Iron. Spokes. Painted. Red. Its rim. Polished. Steel. Turning. Slowly. Smoothly. Endlessly. Round. And round. And the air. From it. Moving. Past you. In a slow wind. And the sound. A whisper. Huge. Like the sea.
+And you. On the balcony. Beside it. In verdigris. The rim. Passing. Close. Shining. Your face. In it. Passing. Distorted. Over and over.
+And the hall. Below. Seeing. You. Beside the flywheel. And the wheel. Turning. Beside you. Like a clock. And you. In front of it. Like a hand.
+And the visitors. Below. Counting. The turns. Out loud. Someone. Started it. And everyone. Joined. Eleven. Twelve. Thirteen.
+? The huge flywheel stands taller than a house with red-painted iron spokes and a polished steel rim turning slowly, smoothly and endlessly round and round, its air moving past you in a slow wind with a huge whisper like the sea, while you stand on the balcony beside it in verdigris with the rim passing close and shining so your distorted face passes in it over and over, and the hall below sees you beside the turning wheel like a hand in front of a clock and starts counting the turns out loud, someone starting it and everyone joining, eleven, twelve, thirteen.
+* Count the turns with the hall, conducting them with both arms. [conducted]
+    You count. The turns. With the hall. Conducting them. With both arms. In verdigris. Fourteen. Fifteen. And the hall. Following. Your arms. Like a choir. Sixteen. Seventeen. And Effie. Below. Laughing.
+* Stand very still in front of the wheel like a figure on a clock. [still_figure]
+    You stand. Very still. In front of the wheel. Like a figure. On a clock. In verdigris. Arms. Out. Not moving. And the wheel. Turning. Behind you. And the hall. Hushing. And then. Applauding. Softly.
+* Wave down to the hall every time the wheel comes round. [waved_turns]
+    You wave. Down. To the hall. Every time. The wheel. Comes round. In verdigris. Wave. Turn. Wave. Turn. And the hall. Waving. Back. Every turn. Hundreds. In time.
+-> the_full_run
+
+:: the_cistern_stairs
+The stairs. Stone. Under the engine. Going. Down. Cool. Then cold. Then dark. Lit. By little lamps. On the wall. And the noise. Of the engine. Above. Fading. Into a thud. Far. Slow. Through the stone. And down. And down. And out.
+The cistern. Underground. Huge. A hall. Bigger. Than the one above. Brick. Vaulted. Arches. Rows. Of them. Columns. Brick. Going. Away. Into the dark. Forever. And the floor. Water. All of it. Black. Still. Clear. Like glass. Reflecting. The arches. The lamps. Upside down. And the cold. And the quiet. And the drip. Somewhere. Echoing.
+And nobody. Nobody at all. The visitors. Above. With the engine. And the steps. Going. Down. Into the water. Stone. And the water. On them. Clear. Cold. Still.
+And above. The thud. The engine. Far. Like a heart. Over everything.
+And the stairs. Behind you. Going. Back. Up. To the light. And the noise. And the hall.
+? The stone stairs under the engine go down cool, then cold, then dark, lit by little lamps on the wall as the engine's noise above fades into a far slow thud through the stone, until at the bottom you come out into the underground cistern, a huge brick-vaulted hall bigger than the one above with rows of arches and brick columns going away into the dark forever and a floor of black, still, clear water like glass reflecting the arches and lamps upside down in the cold and quiet with a drip echoing somewhere, and nobody at all, the visitors above with the engine, while stone steps go down into the clear cold still water and above the engine's far thud beats like a heart over everything, with the stairs behind you going back up to the light, the noise and the hall.
+* Walk down the steps into the still cold water of the cistern. [into_cistern] -> cistern_end
+* Go back up the stairs to the hall and the engine. [back_hall] -> the_full_run
+* Call out once into the vaults to hear the echo, then go back up. [called_echo] -> the_full_run
+
+:: the_valve_gallery
+The gallery. Narrow. Iron. Along the wall. And on it. Valves. Brass. Wheels. Big. Small. Dozens. And pipes. Copper. Thick. Going. Everywhere. And gauges. Glass. And one valve. Big. Old. Hissing. Spitting. Steam. White. From its gland. In a jet. Thin. Sharp. Loud.
+And Gilbert. Arriving. Behind you. Slowly. Along the gallery. With his oilcan. And his face. Grey. Looking. At it.
+gilbert: The main stop, he says. It's going. The gland. Forty years. It's never. And the jet. Louder. And the engine. Below. Missing. A beat. Sigh. Thud. Sigh. Sigh. Thud.
+gilbert: I need it held, he says. Closed. While I pack it. And my hands. And he holds them up. Shaking. Can you. Hold the wheel. Shut. Hard. Against her. While I do it. Or. We stop her. Now. Before it goes. And that's the day done.
+And the hall. Below. Hearing. The missed beat. And going. Quiet.
+? The narrow iron gallery along the wall holds dozens of big and small brass valve wheels, thick copper pipes going everywhere and glass gauges, and one big old valve hisses and spits a thin sharp loud jet of white steam from its gland, until the old engineer arrives slowly behind you along the gallery with his oilcan and a grey face to say it's the main stop going at the gland, forty years and it's never, as the jet grows louder and the engine below misses a beat, sigh, thud, sigh, sigh, thud, saying he needs it held shut while he packs it, holding up his shaking hands to ask if you can hold the wheel shut hard against her while he does it, or they stop her now before it goes and that's the day done, as the hall below hears the missed beat and goes quiet.
+* Grip the wheel with both gloved hands and hold it shut while Gilbert packs it. [held_wheel] -> the_full_run
+* Tell Gilbert to stop her now, safely. [stop_her] -> cold_end
+* Hold the wheel and shout down to Effie to ease the engine while he works. [eased_engine] -> the_full_run
