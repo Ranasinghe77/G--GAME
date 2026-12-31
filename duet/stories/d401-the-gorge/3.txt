@@ -1,0 +1,54 @@
+== 3 | The Top | gorge-top
+
+:: the_second_bridge
+{if bowed_bridge}
+You stand up on the ledge under the second bridge and bow to it in violet, low, and the whole bridge roars and bangs on its iron rail.
+{elif slapped_hands}
+You slap every hand along the second bridge's rail in violet, one after another, all the way along, and the bridge cheers every one.
+{else}
+You crouch on the ledge under the second bridge in violet and get your breath back while Huw coils his rope, and the bridge above waits quietly for you.
+{/if}
+And on. Above. The second bridge. Where. Huw says. Most. Get out. And the gorge. Changing. Wilder. Narrower. Darker. The walls. Almost. Touching. Overhead. Just. A crack. Of sky. And the light. Green. Dim. Underwater. Light. And the river. Fast. Cold. Colder. Coming. From the moor. And the boulders. Bigger. And pool. After pool. Deep. Black. And chute. After chute.
+And swimming. And climbing. And sliding. Back. And climbing. In violet. And the rope. And Huw. Always. Ahead. Or behind. Steady. And your arms. And your legs. And the cold. Deep. In you. Now. Shaking.
+And the rim. Above. Following. The walkers. Moving. Along it. With you. Up the gorge. A crowd. Walking. Both sides. Looking. Down. Into the crack. Calling. Down. Every time. You come. Into view. In violet. In a pool. On a rock. Cheering. Every pitch.
+And then. The noise. Ahead. Changing. Huge. A thunder. And the walls. Opening. Suddenly. And light. Pouring. In. And the third bridge. High. Stone. Arched. Old. Over the top. Of the gorge. Packed. And under it. The top fall. Tall. White. Thundering. Out of the moor. Into the slot. Into a pool. Huge. Black. Churning.
+And Huw. Stopping. On a rock. At its foot. Looking. Up. At it. And his knees. And his face.
+? Above the second bridge where the guide says most get out the gorge turns wilder, narrower and darker with the walls almost touching overhead in a crack of sky and the light a dim green underwater light, the river faster and colder off the moor through bigger boulders and pool after deep black pool and chute after chute, and you swim, climb, slide back and climb in violet with the rope and the guide always steady ahead or behind, your arms and legs heavy and the cold deep in you now, shaking, while the walkers on the rim move up the gorge with you as a crowd on both sides looking down into the crack and cheering every pitch each time you come into view, until the noise ahead turns to huge thunder and the walls open suddenly to pouring light under the high old arched stone third bridge, packed, over the top of the gorge, with the tall white top fall thundering out of the moor into the slot and a huge black churning pool, as the old guide stops on a rock at its foot looking up at it, at his knees, and his face changes.
+* Swim out into the black pool under the top fall. [swam_pool] -> the_top_pitch
+* Sit on the rock beside Huw and look up at the fall with him. [sat_beside] -> the_top_pitch
+* Wave up at the packed third bridge. [waved_third] -> the_top_pitch
+
+:: the_hanging_bridge
+The hanging bridge. Rope. Old. Two ropes. For hands. One. For feet. And slats. Wooden. Tied. Between. Some. Missing. Swaying. Across. The slot. From the ledge's end. To the far wall. And below it. The river. Fifteen metres. Down. White. Roaring. In the crack. And above it. Just. Above. The rim. Both sides. Lined. Walkers. Leaning. Over. Looking. Down. At it. And at you. At its end.
+And Huw. Clipping. The rope. To the hand line. And then. To you. Asking. With a look. And you. Nodding.
+huw: One at a time, he says. Slow. It swings. Let it.
+And stepping. Out. In violet. Onto the first slat. And the bridge. Dipping. Swinging. And your hands. On the ropes. Tight. And the river. Below. Through the slats. White. Far. And the rim. Above. Gasping. Both sides. And stepping. Again. And swinging. And again.
+And halfway. In the middle. Of the slot. Hanging. Over the river. In violet. And the rim. Both sides. So close. Above. Faces. Everywhere. Looking. Down. And cheering. And clapping. And the bridge. Swinging. With it.
+And then. A sound. Three blasts. A whistle. Sharp. Loud. Echoing. Up. And down. The gorge. Ruth's.
+And looking. Down. And the river. Below. Changing. Colour. Brown. Darker. Faster. Louder. Rising. Foam. On it. Yellow. And a branch. Racing. Past. And the noise. Of the gorge. Deeper.
+And Huw. Behind you. On the ledge. Looking. At the water. And then. At you. And then. Up. At the far wall. Where. A path. Goes. Up. To the rim. Short. Steep. Safe. And. Further. On. From the far wall. Past it. The top fall. Thundering. Still. Not far.
+huw: Your call, he says. Quickly. Up to the rim. Or. The top fall. Fast. Before it comes. He looks. At the brown water. I'd go up.
+? The old hanging bridge of two rope hand lines and one foot rope with tied wooden slats, some missing, sways across the slot from the ledge's end to the far wall fifteen metres above the white water roaring in the crack and just below the rims lined both sides with walkers leaning over to look at it and at you, and when the guide clips the rope to the hand line and then to you, asking with a look until you nod, he tells you one at a time, slow, it swings, let it, so you step out in violet onto the first slat as the bridge dips and swings with your hands tight on the ropes and the river white and far through the slats, stepping and swinging again as the rims gasp, until halfway you hang over the river in violet with faces everywhere close above cheering and clapping as the bridge swings, and then three sharp loud blasts of the ranger's whistle echo up and down the gorge as the river below turns darker brown, faster, louder and rising with yellow foam and a branch racing past while the gorge's noise deepens, and the guide behind you on the ledge looks at the water, at you and up at the far wall where a short steep safe path climbs to the rim, with the top fall still thundering not far on past it, saying quickly it's your call, up to the rim or the top fall fast before it comes, looking at the brown water, and he'd go up.
+* Cross fast and race on to the top fall before the water comes. [raced_fall] -> the_top_pitch
+* Cross and climb the short path up to the rim with Huw. [up_rim] -> brown_end
+* Cross and wait on the far ledge with Huw for the water to pass. [waited_ledge] -> brown_end
+
+:: the_top_pitch
+{if raced_fall}
+You cross the hanging bridge fast in violet with it swinging wild and scramble along the far wall and up the last boulders with Huw behind you shouting, and reach the top fall's foot as the first brown water comes through the slot behind you, and Ruth's whistle stops, and her voice on the radio says: It's peaked. It's a pulse. You're fine. Go.
+{elif swam_pool}
+You swim out into the huge black pool under the top fall in violet, the spray beating on your helmet, and the third bridge above roars.
+{elif waved_third}
+You wave up at the packed third bridge in violet, both arms, and it waves back, hundreds, and its roar comes down into the slot louder than the fall.
+{else}
+You sit on the rock beside Huw in violet and look up at the top fall with him, and he says nothing for a long time.
+{/if}
+The top fall. Tall. White. Thundering. Out. Of the moor. Over a lip. Of rock. Black. And down. Into the pool. And spray. Blowing. Out. Everywhere. Cold. And the third bridge. Above it. Stone. Arched. Packed. Faces. Leaning. Over. All along. Looking. Down. At the fall. And at you. At its foot.
+And the way. Up it. Beside the water. Steps. Rock. Black. Wet. Natural. Climbing. Up. Through the spray. And the edge. Of the fall. Pouring. Over them. And at the top. The lip. And the moor. And the sky. Open. And the walkers. Up there. Too. At the gorge's top. Waiting.
+And Huw. On the rock. At the foot. Looking. Up. At it. His hand. On his knee. Rubbing it. And then. Uncoiling. His rope. All of it. Blue. Faded. Old. Fifty years. Of it. And looking. At it. And then. At you.
+huw: I can't, he says. Not this one. Not any more. He laughs. Short. The knees. He holds. The rope. Up. Fifty years. Of people. On this. He looks. At you. In violet. Shaking. At the foot. Of his fall. You could. Go up. Alone. You've earned it. Or. He holds. The rope. Out. Further. Or. You could. Take this. And bring them. Up. Every year. Instead. Of me.
+And the fall. Thundering. And the third bridge. Above. Waiting. Silent.
+? The tall white top fall thunders out of the moor over a black rock lip into the pool blowing cold spray everywhere under the packed arched stone third bridge with faces leaning over all along looking down at the fall and at you at its foot, and the way up it climbs beside the water as natural black wet rock steps through the spray with the fall's edge pouring over them to the lip, the moor, the open sky and walkers waiting at the gorge's top, while the old guide on the rock at the foot looks up at it rubbing his knee, uncoils all of his faded old blue rope, fifty years of it, and looks at it and then at you, saying he can't, not this one, not any more, laughing shortly, the knees, holding the rope up, fifty years of people on this, and looking at you shaking in violet at the foot of his fall says you could go up alone, you've earned it, or, holding the rope out further, you could take this and bring them up every year instead of him, as the fall thunders and the third bridge above waits in silence.
+* Climb the top fall alone. [climbed_alone] -> top_end
+* Take Huw's rope. [took_rope] -> line_end
+* Take the rope and ask him to teach you every pitch of the gorge. [asked_teach] -> line_end
