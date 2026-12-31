@@ -1,0 +1,81 @@
+== 2 | The Rings | maze-rings
+
+:: the_outer_ring
+{if eyes_turn}
+You close your eyes and turn round once, in clover pink, and open them facing the outer way, and the village laughs and cheers the choice.
+{/if}
+The outer ring. Round. The edge. Of the maze. Close. To the village. So close. You could touch them. Their rugs. Their feet. Their cake. And you. Walking. Slowly. In clover pink. Past them. Every one. A face. A foot away. Smiling. Whispering. Holding out. A sandwich. A flower. A hand. To high-five. Without. Stepping in.
+And the path. Going. Round. And round. The whole outer ring. Past the pub benches. Past the tea tent. Past the band. Past the cricket pavilion. Past the stalls. All of them. Seeing you. Close. And turning. To follow.
+And then. Another fork. Small. The path. Splitting. Again. Left. Down. Into a ring. Lower. Along the bottom. Of the green. Where the trench. Is wet. Near the stream. Or right. A long turn. Back. Into the middle. Slowly.
+? The outer ring runs round the edge of the maze so close to the village that you could touch their rugs, feet and cake as you walk slowly in clover pink past every face a foot away smiling, whispering and holding out a sandwich, a flower or a hand to high-five without stepping in, the path going round the whole outer ring past the pub benches, the tea tent, the band, the cricket pavilion and the stalls with all of them seeing you close and turning to follow, until another small fork splits the path again, left down into a lower ring along the bottom of the green where the trench is wet near the stream, or right in a long slow turn back into the middle.
+* Take the lower ring near the stream. [lower_ring] -> the_ditch_ring
+* Take the long turn back into the middle. [long_turn] -> the_long_turn
+* High-five every hand down the outer ring, then take the long turn. [high_fived] -> the_long_turn
+
+:: the_inner_ring
+{if inner}
+You take the inner way, in clover pink, and the path draws you away from the village and into the maze's older rings.
+{/if}
+The inner ring. Away. From the edge. Deeper. In. And the yew. Coming. Over you. Its shade. Cool. Dark. Green. And the path. Here. Different. Older. Narrower. The trench. Deeper. Mossy. And the grass. Softer. Longer. Thick. Under your feet.
+And the village. Further. Now. Watching. From across the rings. Quieter. Leaning. To see you. In the shade. In clover pink. Under the yew. Like a flower. Under a tree.
+And the path. Splitting. Again. Two. Right. A crossing turn. Where the path. Doubles. Back. On itself. Tight. Twisting. Out. Into the sun. Again. Towards the centre. Or left. Deeper. Under the yew. To its trunk. Huge. Red. Old. Where the path. Disappears. Into its roots. And the grass. Long.
+And Jethro. On his bench. Calling. Faint: The yew turn. Is the oldest. I haven't. Cut it. In years. My knees.
+? The inner ring takes you away from the edge and deeper in as the yew comes over you in cool dark green shade, the path older and narrower here with a deeper mossy trench and softer, longer thick grass under your feet, the village further now watching quietly from across the rings and leaning to see you in clover pink in the shade under the yew like a flower under a tree, until the path splits again, right into a tight twisting crossing turn where the path doubles back on itself out into the sun again towards the centre, or left deeper under the yew to its huge old red trunk where the path disappears into its roots and the long grass, while the old groundsman calls faintly from his bench that the yew turn is the oldest and he hasn't cut it in years, his knees.
+* Take the crossing turn out into the sun. [crossing] -> the_crossing_turn
+* Take the old yew turn under the tree. [yew_turn] -> the_old_yew
+* Stand in the yew's shade and wave across the rings to the village, then take the crossing turn. [waved_shade] -> the_crossing_turn
+
+:: the_ditch_ring
+The lower ring. Along the bottom. Of the green. And the trench. Here. Wet. Muddy. Soft. And the path. Grass. Damp. Cool. Under your feet. And beyond the edge. Of the maze. The green. Sloping. Down. To the stream. Narrow. Clear. Shining. With a ford. Stones. Flat. Across it. And willows. Over it. And cows. In the field. Beyond. And nobody. Down there. Nobody at all.
+And the village. Behind you. Up the green. Watching. From their rugs. You. Down here. On the bottom ring. In clover pink. Small. By the stream.
+And the mud. In the trench. On your feet. Now. Brown. To the ankle. And the path. Turning. Back. Up. Into the maze. Towards the middle.
+And the stream. Glinting. Cool. Ten steps. Away. Over the edge.
+? The lower ring runs along the bottom of the green where the trench is wet, muddy and soft and the grass path damp and cool under your feet, and beyond the maze's edge the green slopes down to a narrow clear shining stream with a ford of flat stones across it under willows and cows in the field beyond, with nobody down there at all, while the village behind you up the green watches from their rugs as you walk the bottom ring small in clover pink by the stream with brown mud to the ankle on your feet, until the path turns back up into the maze towards the middle with the cool glinting stream ten steps away over the edge.
+* Follow the path back up into the maze towards the middle. [back_up] -> the_centre
+* Step out of the maze and walk down to the ford. [to_ford] -> ford_end
+* Wipe the mud off your feet on the grass and follow the path up, waving to the village. [wiped_mud] -> the_centre
+
+:: the_long_turn
+{if high_fived}
+You high-five every hand down the outer ring, in clover pink, slap, slap, slap, the whole edge of the maze laughing, and then take the long turn back in.
+{/if}
+The long turn. Slow. Curving. Round. And round. Back. Into the middle. Then out. Then in. Again. The longest. Stretch. Of the maze. And you. Walking it. In clover pink. Slowly. Like Jethro said. Every turn. And the sun. Hot. On your shoulders. And the grass. Warm. And the bees. In the clover. On the path. Humming.
+And the village. Round. Quiet. Now. Watching. Not talking. Not eating. Just. Watching. You. Go round. And round. Slowly. Like a clock. Like the sun. Like something. Very old.
+And someone. On a rug. Starting. To hum. Low. And someone else. And the band. On the pavilion steps. Very quietly. Playing. Something. Slow. In time. With your steps.
+And the stone. In the centre. Coming. Closer. Each turn. Grey. Flat. Warm. Waiting.
+? The long turn curves slowly round and round back into the middle, then out, then in again, the longest stretch of the maze, and you walk it slowly in clover pink every turn as the old groundsman said with the hot sun on your shoulders, warm grass and bees humming in the clover on the path, while the village round goes quiet, not talking or eating but just watching you go round and round slowly like a clock, like the sun, like something very old, until someone on a rug starts humming low and someone else joins, and the band on the pavilion steps plays something slow very quietly in time with your steps, as the grey flat warm stone in the centre waits closer each turn.
+* Walk in time with the band's slow music. [in_time]
+    You walk. In time. With the band's slow music. In clover pink. Step. Step. Turn. And the band. Slowing. To match you. And the village. Humming. And swaying. On their rugs. All round.
+* Pick a clover flower from the path and carry it to the centre. [picked_clover]
+    You pick. A clover flower. From the path. Pink. Like you. And carry it. To the centre. In clover pink. In your hand. Held. Up. And the village. Sees. And sighs.
+* Hum the tune with the village as you walk. [hummed]
+    You hum. The tune. With the village. As you walk. In clover pink. Low. Soft. And the whole green. Humming. Together. Round the maze. And you. In the middle of it.
+-> the_centre
+
+:: the_crossing_turn
+{if waved_shade}
+You stand in the yew's cool shade and wave across the rings to the village, in clover pink, and they wave back across the grass, and then you take the crossing turn out into the sun.
+{/if}
+The crossing turn. Tight. Twisting. The path. Doubling. Back. On itself. Left. Right. Left. In a knot. And you. Turning. And turning. In clover pink. Dizzy. Laughing. And the village. Laughing. Watching you. Twist. And turn. And nearly. Step over. And not.
+And out. Of the knot. Into the sun. Again. Bright. Hot. And the path. Straightening. Running. In. Towards the centre. Fast. Now. Close.
+And a man. On the edge. Of the maze. Old. Calling out: Left. Left. Don't step over. And the whole village. Shouting. Left. And you. Going. Left. And it's right. And the village. Cheering.
+And the stone. Ahead. Close. Grey. Flat. Three turns. Away.
+? The crossing turn twists tightly with the path doubling back on itself, left, right, left in a knot as you turn and turn in clover pink dizzy and laughing while the village laughs watching you twist and turn and nearly step over and not, until you come out of the knot into the bright hot sun again where the path straightens and runs in fast and close towards the centre, and an old man on the edge of the maze calls out left, left, don't step over, so the whole village shouts left and you go left and it's right and the village cheers, with the grey flat stone ahead three turns away.
+* Run the last three turns to the stone. [ran_last]
+    You run. The last three turns. To the stone. In clover pink. Round. Round. Round. And the village. Counting. The turns. Out loud. One. Two. Three.
+* Walk the last three turns very slowly to make the village wait. [made_wait]
+    You walk. The last three turns. Very slowly. To make the village wait. In clover pink. Step. By step. And the village. Laughing. Begging. Hurry up. And you. Slower.
+* Thank the old man on the edge and walk on. [thanked_man]
+    You thank. The old man. On the edge. And walk on. In clover pink. And he takes off. His hat. And bows. And the village. Laughs. And claps him.
+-> the_centre
+
+:: the_old_yew
+The yew. Its trunk. Huge. Red. Twisted. Hollow. Old. Older. Than the church. Than the village. And its roots. Everywhere. Over the ground. And the path. Going. Into them. And the grass. Long. Thick. Over the trench. Over the path. And you. Kneeling. In clover pink. In the shade. Feeling. With your hands. For the path. Under the grass. And finding it. A bit. And losing it.
+And the village. Across the rings. Quiet. Leaning. To see you. In the dark shade. Kneeling.
+And Jethro. Coming. Slowly. Off his bench. With his spade. Along the edge. Of the maze. Outside it. Not stepping in. To the yew. And kneeling. On the outside. Of the trench. Across from you. And looking. At the long grass. And shaking his head.
+jethro: It's gone, he says. Here. Under her. I couldn't cut it. These last years. And the grass. Has taken it. And without it. Nobody knows. Which way. On.
+And the afternoon. Going. Late. And the shade. Longer.
+? The yew's huge red twisted hollow trunk is older than the church and the village with roots everywhere over the ground and the path going into them under long thick grass over the trench and the path, so you kneel in clover pink in the shade feeling with your hands for the path under the grass, finding a bit of it and losing it, while the village across the rings goes quiet leaning to see you kneeling in the dark shade, until the old groundsman comes slowly off his bench with his spade along the outside edge of the maze, not stepping in, to the yew and kneels outside the trench across from you to look at the long grass and shake his head, saying it's gone here under her, he couldn't cut it these last years and the grass has taken it, and without it nobody knows which way on, as the afternoon goes late and the shade lengthens.
+* Keep feeling for the path until you find the way on to the centre. [found_way] -> the_centre
+* Sit down under the yew beside Jethro and stop looking. [sat_yew] -> lost_end
+* Ask Jethro to tell you the way from memory. [asked_memory] -> the_centre

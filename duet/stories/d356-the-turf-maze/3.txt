@@ -1,0 +1,22 @@
+== 3 | The Centre | maze-centre
+
+:: the_centre
+{if found_way}
+You keep feeling for the path under the long grass, in clover pink, on your hands and knees, and find it, a thin line of shorter grass, and follow it out of the yew's roots into the sun, and the village sees you come out and roars.
+{elif asked_memory}
+You ask Jethro to tell you the way from memory, in clover pink, and he shuts his eyes and tells you, left at the root, two steps, right, under the low branch, and you follow his voice out of the yew's roots into the sun, and the village roars.
+{elif wiped_mud}
+You wipe the mud off your feet on the grass, in clover pink, and follow the path up out of the bottom ring, waving to the village, and it curls you in towards the middle.
+{elif back_up}
+You follow the path back up from the bottom ring, in clover pink, muddy to the ankle, and it curls you in towards the middle.
+{/if}
+The last turn. The innermost. A ring. Small. Tight. Round the stone. And you. Walking it. Slowly. In clover pink. Round. Once. And the stone. In the middle. Flat. Grey. Old. Worn. Warm. From the sun. All day. Waiting.
+And the village. All round. Silent. On their rugs. On the benches. Standing. Now. Some. Holding. Their breath. A hundred. Two hundred. Watching. The last turn.
+And Winsome. At the mouth. Her hands. Over her mouth.
+And Adela. By the tea tent. Sixty-one. Tall. Neat. In a summer dress. And a straw hat. With a clipboard. Lowered. Watching.
+And Jethro. On his bench. Or. At the edge. His cap. In his hands. His spade. Beside him. Looking. At you. And at the stone. And at his spade.
+And the end. Of the turn. And the stone. One step. Away.
+? Whether you felt for the path under the yew's long grass until you found it, followed the old groundsman's remembered directions out of the roots into the sun, or came up from the bottom ring, the innermost last turn is a small tight ring round the stone and you walk it slowly once round in clover pink with the flat grey old worn stone warm from the sun all day waiting in the middle, while the whole village round goes silent on rugs and benches, some standing now holding their breath, a hundred, two hundred, watching the last turn, your friend at the mouth with her hands over her mouth, the tall neat sixty-one-year-old parish clerk by the tea tent in a summer dress and straw hat with her clipboard lowered watching, and the old groundsman with his cap in his hands and his spade beside him looking at you, at the stone and at his spade, until the turn ends and the stone is one step away.
+* Step up onto the centre stone and lift your arms. [stepped_stone] -> stone_end
+* Look across at Jethro and his spade before you step onto the stone. [looked_jethro] -> spade_end
+* Step onto the stone and sit down cross-legged in the middle of the maze. [sat_stone] -> stone_end
