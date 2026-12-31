@@ -1,0 +1,48 @@
+== 3 | The Lighthouse | jump-lighthouse
+
+:: the_wall_end
+{if jumped_again}
+You jump the high wall a second time in green, cleaner, and the harbour goes up again, and you climb the rungs and walk on.
+{/if}
+The end. Of the wall. And the wall. Widening. Into a round. Platform. Stone. And on it. The lighthouse. Little. White. Round. Tall. Taller. Close. Than it looked. With a door. Green. And a gallery. At the top. Railed. And halfway. Up. A ledge. Stone. Narrow. Running. Round. Under a window. And steps. Iron. Set. Into its side. Going. Up. To the ledge.
+And the people. Here. At the end. Of the wall. Fewer. Braver. Sitting. Round the lighthouse's foot. And looking. Up. At the ledge. And at you. In green. And going. Quiet.
+And on the harbour side. Below. The harbour mouth. Deep. Green. Wide. Where the rib. Idles. And the lifeguards. On their boards. Waiting. And on the sea side. Below. Rocks. And beyond them. Round. The back. Of the lighthouse. A cove. Small. Hidden. Rocky. With a beach. Tiny. And nobody.
+And Declan. Arriving. Behind you. Slowly. And sitting. On the lighthouse step. And taking out. His pipe. And not. Lighting it. And looking. Up. At the ledge.
+? At the end of the wall it widens into a round stone platform carrying the little white round lighthouse, taller close up than it looked, with a green door, a railed gallery at the top and halfway up a narrow stone ledge running round under a window with iron steps set into its side going up to it, where the fewer, braver people sitting round its foot look up at the ledge and at you in green and go quiet, with the wide deep green harbour mouth below on the harbour side where the rib idles and lifeguards wait on their boards, and rocks below on the sea side with a small hidden rocky cove round the back of the lighthouse with a tiny beach and nobody there, as the old harbour master arrives slowly behind you, sits on the lighthouse step, takes out his pipe without lighting it and looks up at the ledge.
+* Sit beside Declan on the step for a moment. [sat_declan]
+    You sit. Beside Declan. On the step. For a moment. In green. Dripping. And he says nothing. And you. Say nothing. And the people. Round. Watching. And then. He says: The fool. Was me. And grins.
+* Wave across the harbour to the whole quay from the lighthouse. [waved_quay]
+    You wave. Across. The harbour. To the whole quay. From the lighthouse. In green. Both arms. And the quay. Far. Across. Waving. Back. Hundreds. And their cheer. Coming. Over the water. A moment. Late.
+* Touch the iron steps up the lighthouse side. [touched_steps]
+    You touch. The iron steps. Up the lighthouse side. In green. Cold. Rough. Rusty. And look. Up. At the ledge. And the people. Round. Going. Quieter.
+-> the_lighthouse_foot
+
+:: the_lighthouse_foot
+{if swam_across}
+You swim across the harbour to the foot of the lighthouse in green and climb out onto its warm round platform, and the few people there make room, cheering.
+{elif shook_fisherman}
+You swim across the harbour from the blue boat in green and climb out onto the lighthouse's warm round platform.
+{elif floated_middle}
+You swim across from the middle of the harbour in green and climb out onto the lighthouse's warm round platform, and the people there cheer you up.
+{/if}
+And the lighthouse. Above you. White. And the ledge. Halfway. Up. And Oonagh. In the rib. Now. At the harbour mouth. Below. Standing. With binoculars. Looking. At the water. Under the ledge. And at the sea. Outside. And the swell. Beyond the wall. Moving. Rising. A little.
+oonagh: Wait, she calls. Up. To you. Through a loudhailer. Let me watch. The swell.
+And the whole harbour. Hearing. And going. Silent. Waiting. The quay. The boats. The wall. All. Turned. To the lighthouse. And you. At its foot. In green.
+And round. The back. Of the lighthouse. Below. On the sea side. The cove. Hidden. Quiet. Its little beach. Gold. In the sun. Its rocks. Warm. And the water. In it. Calm. Turquoise. Sheltered. By the lighthouse. And the wall. From everything. And nobody. In it. And nobody. Watching it. Everyone. Watching. The ledge.
+And Declan. On the step. Watching you.
+? Whether you came by the wall or across the harbour, the white lighthouse rises above you with its ledge halfway up while the lifeguard captain stands in the rib at the harbour mouth below with binoculars watching the water under the ledge and the swell moving and rising a little beyond the wall, and calls up through a loudhailer to wait and let her watch the swell, so the whole harbour hears and goes silent, quay, boats and wall all turned to the lighthouse and you at its foot in green, while round the back of the lighthouse below on the sea side the hidden cove lies quiet, its little gold beach in the sun, its rocks warm and its turquoise water calm and sheltered from everything by the lighthouse and the wall, with nobody in it and nobody watching it because everyone is watching the ledge, and the old harbour master on the step watches you.
+* Slip round the back of the lighthouse and swim into the hidden cove. [to_cove] -> cove_end
+* Climb the iron steps to the ledge and wait for Oonagh's word. [to_ledge] -> the_ledge
+* Sit with Declan until Oonagh calls, then climb to the ledge. [waited_declan] -> the_ledge
+
+:: the_ledge
+And up. The iron steps. Cold. Rusty. Narrow. Set. In the white wall. And you. Climbing. In green. Barefoot. Rung. By rung. And the platform. Dropping. Below. And the people. On it. Looking. Up. And the ledge. Arriving. Stone. Narrow. A foot. Wide. And you. Onto it. Standing. With your back. To the white wall. Of the lighthouse. And the window. Beside you.
+And below. The drop. Long. Longer. Than the wall. Ten metres. To the green. Of the harbour mouth. Deep. Dark. Moving. Slowly. With the swell. Up. And down. And the rib. Below. And the boards. Round. Small.
+And the whole harbour. Turned. Up. To you. Silent. Thousands. On the quay. The boats. The wall. The pub. And the sky. Above. And the gulls. Below you.
+And Oonagh. In the rib. Looking. At the swell. Long. Through the binoculars. And at you. Up. On the ledge. In green.
+And Declan. On the platform. Below. Standing. Now. With his cap. In his hand.
+And the swell. Under you. Rising. And falling.
+? Up the cold rusty narrow iron steps set in the white wall you climb in green barefoot rung by rung as the platform drops below with its people looking up, until the foot-wide stone ledge arrives and you stand on it with your back to the white wall of the lighthouse beside the window, the drop below longer than the wall, ten metres to the deep dark green water of the harbour mouth moving slowly up and down with the swell around the small rib and boards, the whole harbour of thousands on the quay, the boats, the wall and the pub turned up to you in silence with the sky above and the gulls below you, while the lifeguard captain in the rib looks long at the swell through her binoculars and up at you on the ledge in green, the old harbour master on the platform below stands now with his cap in his hand, and the swell under you rises and falls.
+* Wait for Oonagh's go and jump clean, feet first. [jumped_clean] -> leap_end
+* Climb down when Oonagh shakes her head at the swell. [climbed_down] -> turned_end
+* Call down to Declan to come and stand at the foot with Oonagh, then wait for her go. [called_declan] -> cap_end
