@@ -1,0 +1,96 @@
+== 4 | Over the Top | pass-top
+
+:: the_riders_coming
+{if dipped_feet}
+You dip your feet into the lake for one burning cold moment, in gentian blue, and climb back up to the road with them aching and red.
+{elif ran_back}
+You take one cold breath of the lake air and run back up the rocky path to the road, in gentian blue.
+{elif painted_heart}
+The heart you painted shines white across the summit line as the race comes near.
+{elif one_hand_tray}
+You take off the apron, in gentian blue, as the radio says the race is near, and the terrace cheers you out of the hut.
+{/if}
+And noon. Past. And the noise. Changing. From below. From the bends. A roar. Rising. Coming. Up. The mountain. Bend. By bend. Like a wave. Climbing. The leaders. On the bends. Below. Coming.
+And helicopters. Three. Now. Over the bends. Following. Something. Small. Moving. Up the road. Through the crowds. A rider. Alone. In front. And behind. Further down. A group.
+And the summit. Going. Mad. Bells. Horns. Flags. Screaming.
+And Edeltraud. On the road. Orange. Waving. People. Back. Behind the tape. And her radio. Crackling. And her face. Looking. Not at the riders. At the sky. Behind. Over the far peaks. Where the clouds. Are building. Black. Now. Tall. Fast. And a flicker. In them. Far.
+And the last hairpin. Below the summit. Steep. The crowd. On its outside. Thickest. On the whole mountain. A barrier. Metal. Along it. And a verge. Grass. Narrow. Behind the barrier. Where people. Run. Beside the riders.
+? Whether you came back up from the lake or were already on the road or terrace, past noon the noise changes as a roar rises from the bends below, climbing the mountain bend by bend like a wave as the leaders come, three helicopters now following something small moving up through the crowds, a lone rider in front and a group further down behind, while the summit goes mad with bells, horns, flags and screaming and the marshal in orange waves people back behind the tape with her radio crackling, her face turned not to the riders but to the sky over the far peaks where tall black clouds build fast with a far flicker in them, and the last hairpin below the summit runs steep with the thickest crowd on the whole mountain on its outside behind a metal barrier and a narrow grass verge behind it where people run beside the riders.
+* Go down to the last hairpin and get on the verge behind the barrier. [to_last_bend] -> the_last_bend
+* Go to Edeltraud and look at the clouds with her. [to_clouds] -> the_storm_cloud
+* Ring your cowbell at the coming wave, then go down to the last hairpin. [rang_wave] -> the_last_bend
+
+:: the_storm_cloud
+Edeltraud. On the road. Orange. Square. Her radio. To her ear. And her eyes. On the clouds. And she sees you. Come. In gentian blue. And doesn't look away. From the sky.
+edeltraud: Lightning, she says. Quietly. Twenty kilometres. Coming. Fast. And thousands of people. On a bare rock. And they won't move. Not with the race. Two minutes away.
+And the clouds. Black. Taller. Rolling. Over the far peaks. And the wind. Changing. Cold. Suddenly. And the flags. On the summit. Turning. All at once. To face it.
+And Anselm. Beside you. Somehow. With his brush. Looking. Too. And saying: She's right. And Wendy. On the terrace. Above. Seeing. The sky. And her face.
+edeltraud: I can stop it, she says. The race. Close the top. Now. Get everyone. Down. Off the rock. Into the hut. The cars. The gondolas. And the riders. Turned back. At the last bend. And nobody. Sees them. Come over. Or. I wait. Two minutes. For the leader. And then. We run.
+And she looks. At you. As if you. Can tell her.
+? The square orange marshal stands on the road with her radio to her ear and her eyes on the clouds, seeing you come in gentian blue without looking away from the sky to say quietly lightning, twenty kilometres, coming fast, and thousands of people on a bare rock who won't move with the race two minutes away, as the black clouds roll taller over the far peaks, the wind turns suddenly cold and every flag on the summit turns at once to face it, the old painter somehow beside you with his brush saying she's right and your friend on the terrace above seeing the sky with her face changing, while the marshal says she can stop the race now, close the top, get everyone down off the rock into the hut, the cars and the gondolas and turn the riders back at the last bend so nobody sees them come over, or she waits two minutes for the leader and then they run, looking at you as if you can tell her.
+* Tell her to wait the two minutes, and run to the last hairpin to see the leader through. [two_minutes] -> the_last_bend
+* Tell her to close it now and help her get everyone into the hut. [closed_now] -> storm_end
+* Tell her to wait for the leader, and start moving the crowd behind you down towards the hut. [moved_crowd] -> the_last_bend
+
+:: the_last_bend
+{if two_minutes}
+You tell Edeltraud two minutes, in gentian blue, and run down to the last hairpin with the cold wind at your back.
+{elif moved_crowd}
+You tell Edeltraud to wait for the leader, in gentian blue, and start the summit crowd shuffling down towards the hut behind you, and then run down to the last hairpin.
+{elif rang_wave}
+You ring your cowbell at the coming wave, in gentian blue, and the whole summit rings with you, and you run down to the last hairpin.
+{else}
+You run down to the last hairpin, in gentian blue, and squeeze onto the verge behind the barrier.
+{/if}
+The verge. Grass. Narrow. Steep. Behind the barrier. Packed. People. Pressing. Leaning. Over. Screaming. And the bend. Below. And the road. Coming. Up. Into it. And the roar. Coming. Up. The road. Louder. Louder.
+And then. Round the bend below. Motorbikes. Two. With cameras. And a car. And then. Him. Alone. The leader. On his bike. Standing. On the pedals. Rocking. Side. To side. Climbing. Slowly. So slowly. Up the steepest bend. On the mountain. His face. Grey. Wet. Twisted. And the crowd. Screaming. In his face. Everyone. Running. Beside him. Behind the barrier. On the verge.
+And Anselm. Somehow. Behind you. On the verge. With his brush. And looking. Not at the rider. At you.
+? Whether you came from the marshal, the wave or straight down, you squeeze onto the narrow steep grass verge behind the barrier packed with people pressing and leaning over and screaming above the bend where the road comes up into it, the roar coming up the road louder and louder, until round the bend below come two camera motorbikes, a car, and then the leader alone on his bike standing on the pedals rocking side to side climbing slowly, so slowly up the steepest bend on the mountain with his face grey, wet and twisted while the crowd screams in his face and everyone runs beside him behind the barrier on the verge, and the old painter is somehow behind you on the verge with his brush, looking not at the rider but at you.
+* Run the verge beside the leader all the way up the last hairpin, ringing your bell. [ran_leader] -> hairpin_end
+* Turn to Anselm instead and stay beside him on the verge. [to_anselm] -> brush_end
+* Run the verge beside the leader shouting his name from the painted road. [shouted_name] -> hairpin_end
+
+:: hairpin_end
+You run the last hairpin beside the barrier as the leading rider climbs it, and the whole mountain roars as the race comes over the top beneath you.
+{if shouted_name}
+You run the verge beside him in gentian blue shouting the name you painted on the road, and the whole bend takes it up and shouts it with you.
+{else}
+You run the verge beside him in gentian blue ringing your cowbell, and the whole bend rings with you.
+{/if}
+And up. The hairpin. Beside him. On the verge. Behind the barrier. In gentian blue. Barefoot. On the grass. Running. And him. On the road. A yard. Away. Climbing. Slowly. And his eyes. For a second. Turning. Seeing. A blue thing. Running. Beside him. Ringing. And something. In his face. Changing. And his legs. Pushing. Harder.
+And the top. Of the bend. And the summit. Above. And the road. Over the top. And the line. Painted. White. And the crowd. On the summit. Exploding. And him. Crossing it. Over the top. Alone. First. And sitting down. On the saddle. And going. Over. And down. The other side. Gone.
+And you. At the top. Of the verge. Stopping. Breathless. In gentian blue. And the whole mountain. Roaring. And the helicopters. Over you. And the bells. Thousands. And on a screen. Somewhere. In the valley. In a thousand houses. A blue swimsuit. Running. Beside the leader. Up the last bend.
+And then. The rain. Cold. Sudden. And Edeltraud. Shouting. And everyone. Running. Laughing. For the hut. For the cars. And the storm. Coming over. Just after.
+And you run the last hairpin of the mountain pass in your gentian blue swimsuit beside the lone leader as he climbs it, and he comes over the top first under three helicopters, and that night in a valley hotel he tells a reporter that the blue one on the last bend got him over, and the next year the last hairpin is painted blue.
+!end the_last_hairpin
+
+:: brush_end
+The old road painter gives you his long brush at the end of the day and asks you to paint the names on the pass every race day from now on.
+And you turn. To Anselm. On the verge. In gentian blue. And the leader. Going. Past. Behind you. And the roar. And the summit. Exploding. And you. Not watching. Looking. At Anselm. And him. At you.
+And later. After. The riders. All over. And the rain. Come and gone. Quickly. And the road. Wet. Shining. And the names. Painted. Running. A little. And Anselm. In the hut. By the stove. Drying. And you. Beside him. In gentian blue. Wrapped. In a blanket. Steaming.
+And he holds out. The brush. Long. Wooden. Worn. Smooth. At the handle. Where his hand. Has been. Fifty years. And white. With fifty years. Of paint.
+anselm: Your letters, he says. On the road. Today. Better than mine. Better than mine. When my hands. Were good. And you looked. At me. Not at him. On the bend. He shakes. His head. Slowly. Nobody. Looks at the painter. Not in fifty years.
+And he puts. The brush. In your hands. Over the blanket.
+anselm: Paint her, he says. Every race. Every name. At the top. And I'll sit. On the verge. And tell you. When the letters. Wobble.
+And Wendy. At the stove. Hearing. And laughing. And saying: And you'll stay. At the hut. Every race. And carry soup. In that apron.
+And every race day after that you are on your knees at the top of the mountain pass at dawn in your gentian blue swimsuit with Anselm's long brush, painting the riders' names across the summit line, while Anselm sits on a folding stool on the verge with the paint pot in his lap, telling you long, down, round, good.
+!end the_painters_brush
+
+:: tarn_end
+You slip down below the hut to the small cold summit lake and swim alone under the peaks while the race roars over the pass above you.
+And you walk. In. In gentian blue. And the cold. Hits. Like a slap. Like a shout. Like nothing. You've felt. Ever. And you gasp. And go. Under. Anyway. And come up. Screaming. Laughing. Alone. And swim. Out. Three strokes. Four. In the blue. In the clear. Over the stones. Shining. Under you. And turn. And float. On your back. For as long. As you can bear. Which is. Not long. And is. Forever.
+And above you. The peaks. White. Sharp. Round. The bowl. And the sky. Blue. And the clouds. Black. Far off. Building. And a helicopter. Crossing. Over the ridge. Not looking. Down. Not seeing.
+And over the ridge. The summit. Roaring. Suddenly. Huge. The leader. Over the top. You can hear it. Through the rock. Through the water. Thousands. Screaming. And bells. And horns. And you. Here. Floating. In the blue. Alone. Under it.
+And nobody. Nobody at all. Thousands. On the other side. Of the rock. And not one. Knowing.
+And it's the freest you have ever felt.
+And you float alone for as long as you can bear in the cold blue summit lake in your gentian blue swimsuit under the white peaks while the race roars over the pass on the other side of the rock, and when Wendy comes down the path with a blanket and a bowl of soup she finds you sitting on a warm stone by the water, shaking and grinning, and sits beside you, and says she has run that hut two years and has never once been brave enough to get in.
+!end the_summit_tarn
+
+:: storm_end
+A storm closes the pass before the riders reach it, and you sit in the crowded stone hut with the old painter as the mountain waits out the weather.
+And you tell Edeltraud. Close it. Now. In gentian blue. And she nods. Once. And speaks. Into her radio. And the race. Turned. Back. At the last bend. And the summit. Sighing. Thousands. At once. And then. Moving. Down. To the cars. The gondolas. And the hut. Packed. Full. Hundreds. In a room. For fifty. Wet. Steaming. And the storm. Hitting. Black. Lightning. On the peaks. Thunder. Shaking. The stone.
+And it's sad. It is. Fifty years. And the race. Not coming. Over. This year. Not today. The painted names. Washing. Away. In the rain. On the empty road.
+And it's lovely. Because nobody. Grumbles. In the hut. Hundreds. Squeezed. And Wendy. At the stove. Soup. For everyone. And you. In gentian blue. Carrying. Bowls. Through the crowd. And Anselm. In the corner. By the stove. On a stool. And he starts. Talking. Loud. Over the thunder. About the year. Of the great storm. Forty years ago. When the pass closed. For three days. And he painted. The names. Anyway. On the hut's walls. Inside.
+And the hut. Going quiet. Listening. And then. Someone. Asks him. Paint them. Now. And he holds up. His hand. Shaking. And looks. At you.
+And you take the brush, in your gentian blue swimsuit, and paint the riders' names on the old black wooden walls of the hut by the stove while the storm closes the pass outside and hundreds of soaked fans cheer each letter, and the race goes over the next day in sunshine, and the names you painted that afternoon are still on the hut's walls, under glass now.
+!end the_storm_hut
