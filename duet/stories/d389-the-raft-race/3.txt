@@ -1,0 +1,58 @@
+== 3 | The Weir | raft-weir
+
+:: the_weir_chute
+{if arms_weir}
+You point at the weir and stand ready on the crate with your arms out, in blue, and the bank beside the weir sees it and screams, and the team paddles for the chute with everything.
+{/if}
+The chute. Coming. Fast. The river. Speeding. Up. Pulling. Green. Smooth. Like glass. Bending. Down. And the roar. Huge. And the bank. Beside it. Packed. Screaming. And the raft. Tipping. Over. The lip. And you. On the front. In blue. Going. First. Down.
+And down. Steep. Fast. Green. Then. White. And the raft. Bucking. Slamming. Into the white. And water. Everywhere. Over you. Under you. Through you. And the barrels. Bouncing. And the ropes. Creaking. Screaming. Stretching. And a door. Coming. Loose. And a barrel. Breaking. Free. And bobbing. Away. And the team. Shrieking. And you. On the crate. Holding. The broom mast. In blue. Still. Up. Somehow.
+And out. Of the white. Into the tail water. Below. Spinning. Lopsided. One barrel. Short. Leaking. Low. But floating. And upright. And you. Still. On the crate. In blue. Arms. Out. Laughing.
+And the bank. Exploding. Hundreds. Roaring. As if. The race. Were won.
+And then. A creak. Under you. Long. Deep. And the ropes. Stretching. And the raft. Shifting. Under the crate.
+? The chute comes fast as the river speeds up, pulling green and smooth as glass and bending down into a huge roar beside a packed screaming bank, and the raft tips over the lip with you in blue on the front going first, down, steep and fast, green and then white, the raft bucking and slamming into the white with water everywhere, over, under and through you, the barrels bouncing and the ropes creaking and stretching until a door comes loose and a barrel breaks free and bobs away while the team shrieks and you hold the broom mast on the crate in blue, still up somehow, and out of the white into the tail water below you spin, lopsided, one barrel short, leaking and low but floating and upright with you still on the crate in blue with your arms out, laughing, as the bank explodes and roars as if the race were won, until a long deep creak sounds under you, the ropes stretch and the raft shifts under the crate.
+* Jump in and grab the loose barrel before it gets away. [grabbed_barrel] -> the_tail_water
+* Stay on the crate and wave to the bank as the raft comes apart. [stayed_crate] -> broken_end
+* Shout to the team to lash the loose door back on. [lashed_door] -> the_tail_water
+
+:: the_tail_water
+{if grabbed_barrel}
+You jump off the crate into the tail water in blue and swim after the loose barrel, and catch it, and kick it back to the raft as the bank cheers every kick.
+{else}
+You shout to the team to lash the loose door back on, in blue, and they do, all six of them, with rope and a belt and somebody's shoelaces, as the bank cheers every knot.
+{/if}
+And the raft. Patched. Lopsided. Leaking. But. Together. And you. Back. On the crate. In blue. Soaked. And the team. Paddling. Hard. Out. Of the tail water. Below the weir. Into the wide river. And the rafts. From the lock. Coming. Out. Of the cut. Ahead. Just. Ahead.
+And the bank. Running. Along. Beside you. The people. From the weir. Running. On the towpath. Cheering. You. Chasing. And a man. Throwing. A rope. From the bank. Asking. Want a tow? And Saffron. Shouting: No. Fair and square.
+And the bank. Roaring. At that.
+And ahead. In the middle. Of the river. The island. Wooded. Green. With its beach. And the rafts. Ahead. Going. Round it. Left. And right.
+And Ernest. On the towpath. Somehow. On a bicycle. Old. Pedalling. Alongside. In his cap. Grinning.
+ernest: You came down the chute, he shouts. On the front. Upright. We did that. In my first.
+? Whether you swam after the loose barrel or the team lashed the door back on, the raft is patched, lopsided and leaking but together as you stand back on the crate in blue, soaked, and the team paddles hard out of the tail water below the weir into the wide river just behind the rafts coming out of the lock cut ahead, while the people from the weir run along the towpath beside you cheering the chase and a man on the bank throws a rope asking if you want a tow and your friend shouts no, fair and square, to a roar, and ahead the wooded green island with its beach sits in the middle of the river with the rafts ahead going round it left and right, as the old boatbuilder somehow pedals alongside on the towpath on an old bicycle in his cap, grinning and shouting that you came down the chute on the front upright, they did that in his first.
+* Point the team at the gap between the island and the bank to cut the corner. [cut_corner]
+    You point. The team. At the gap. Between. The island. And the bank. To cut. The corner. In blue. Arm. Out. And the team. Paddling. Hard. Into it. And the towpath. Cheering. The cheek.
+* Wave back to Ernest on his bicycle. [waved_ernest]
+    You wave. Back. To Ernest. On his bicycle. In blue. And he waves. Back. And wobbles. And nearly. Goes in. The river. And the towpath. Gasping. And him. Laughing. And pedalling on.
+* Sing his figurehead's song at the top of your voice. [sang_song]
+    You sing. His figurehead's song. At the top. Of your voice. In blue. Whatever. It was. Making it up. And Ernest. Singing. Back. The real words. From his bicycle. And the towpath. Joining in.
+-> the_island_reach
+
+:: the_island_reach
+And the island. Close. Now. Wooded. Green. Willows. And alders. Leaning. Over the water. And the beach. Small. Golden. Sand. Empty. Quiet. A little bay. Calm. Green. And a heron. On the end of it. Standing. And behind it. The trees. Shady. And not. A soul.
+And the rafts. Round you. Going. Past. Both sides. Of the island. Shouting. And the banks. Both. Packed. Roaring. And downriver. Beyond the island. The long straight. And the town. Far. White. And the quay. And a line. Across. The river. Flags. The finish. And the noise. From it. Already. Faint. Huge.
+And your raft. Level. With two. Others. A banana. And a duck. And the duck. Slightly. Ahead.
+And the island. Right there. Its beach. Ten yards. Off the front. Of the raft. Below. Your crate.
+And Saffron. Behind. Shouting. Paddle. Paddle. And the team. Paddling.
+? The wooded green island is close now with willows and alders leaning over the water and a small empty golden sandy beach in a calm green little bay with a heron standing at its end and shady trees behind and not a soul, while the rafts go past you on both sides of the island shouting, both packed banks roar, and downriver beyond the island the long straight runs to the far white town and the quay with a line of flags across the river at the finish whose noise is already faint and huge, your raft level with two others, a banana and a duck, the duck slightly ahead, and the island's beach just ten yards off the front of the raft below your crate while your friend shouts paddle, paddle, and the team paddles.
+* Dive off the crate and swim to the island's empty beach. [dove_island] -> island_end
+* Stay on the crate and point the team at the finish. [to_finish] -> the_finish_straight
+* Shout encouragement to the team, then point at the finish. [shouted_team] -> the_finish_straight
+
+:: the_finish_straight
+The straight. Long. Wide. Brown. And the banks. Both. Packed. Thousands. All. The way. Down. To the quay. And the quay. Itself. Black. With people. And the line. Of flags. Across. The river. Fluttering. And a crowd. On the quay steps. With buckets. Of course.
+And the rafts. Six. Abreast. Racing. Paddling. Splashing. Shouting. And the duck. Ahead. Still. Just. And the banana. Level. And you. On the crate. In blue. Leaning. Forward. Arms. Out. Like the figurehead. On a ship. And the team. Behind. Paddling. With everything. Screaming. And Saffron. At the back. With the broom handle. Paddling. With it. Now. Too.
+And the banks. Roaring. Your raft. The one. With the figurehead. In blue. And the duck. And you. Closing. Closing. A yard. A foot. Level.
+And the flags. Ahead. Twenty yards. Ten.
+And Ernest. On the quay. Somehow. Already. By the finish. With the cannon. Small. Brass. And a taper. Lit. And looking. At you.
+? The long wide brown straight runs between both banks packed with thousands all the way down to the quay, black with people under the line of fluttering flags across the river and a crowd with buckets on the quay steps, of course, as six rafts race abreast paddling, splashing and shouting, the duck just ahead and the banana level while you lean forward on the crate in blue with your arms out like a ship's figurehead and the team behind paddles with everything, screaming, your friend at the back paddling with her broom handle now too, the banks roaring for the raft with the figurehead in blue as you close on the duck, a yard, a foot, level, with the flags twenty yards ahead and then ten, and the old boatbuilder somehow already on the quay by the finish with the small brass cannon and a lit taper, looking at you.
+* Lean right out over the front as the raft crosses the line. [leaned_out] -> first_end
+* Shout to the team for one last stroke together. [last_stroke] -> first_end
+* Wave Ernest's taper towards the cannon as you come in, and let him fire it for the finish. [cannon_wave] -> cannon_end
