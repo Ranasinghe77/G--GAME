@@ -1,0 +1,47 @@
+== 1 | The Lane | ford-lane
+
+:: the_lane
+The lane. Narrow. Sunken. Between hedges. High. Green. Flowering. And on its verge. The parade. Lined. Up. Gleaming. Puffing. Forty. Of them. Old cars. Round. Shining. Black. Green. Cream. With running boards. And tractors. Red. Blue. Grey. Chugging. And at the end. Of the line. A steam engine. Huge. Black. Green. Brass. Hissing. Smoke. Rising. From its chimney. And a smell. Of coal. And oil. And hot metal. And cut grass.
+And the lane. Dipping. Down. Ahead. Into the ford. Wide. Bright. Shallow. Rushing. Over the road. Brown. Gold. Clear. And a post. In it. White. Painted. With feet. One. Two. Three. And the water. At one.
+And beside the ford. The footbridge. Old. Narrow. Wooden. Railed. Packed. People. Leaning. Over. And both banks. Grassy. Sloping. Full. Of picnics. Rugs. Hampers. Dogs. Deckchairs. And people. Watching.
+And you. On the lane. In cowslip yellow. A swimsuit. Yellow. Warm. Bright. Like cowslips. In a meadow. Long sleeves, high neck, plain, close. Barefoot. On the warm tarmac. And nothing else.
+And the parade. Seeing you. Drivers. Leaning. Out. Of their cars. And whistling. And the tractors. Hooting. And the steam engine. At the end. Giving. A long. Low. Whistle. And the footbridge. Turning. And cheering.
+And Mercy. Beside you. Twenty-seven. Small. Round. Cheerful. In a sun hat. And wellies. With a clipboard. Grinning.
+mercy: Two ways down, she says. Over the footbridge. Through all that lot. Or round. Along the bank. Through the picnics. She laughs. Either way. They'll all. See you. Coming.
+? The narrow sunken lane runs between high green flowering hedges with the parade lined up gleaming and puffing on its verge, forty old round shining black, green and cream cars with running boards, chugging red, blue and grey tractors and at the end of the line a huge black, green and brass steam engine hissing with smoke rising from its chimney in a smell of coal, oil, hot metal and cut grass, while ahead the lane dips into the wide bright shallow ford rushing brown-gold and clear over the road past a white post painted in feet, one, two, three, with the water at one, beside the narrow old railed wooden footbridge packed with people leaning over and both grassy sloping banks full of picnics, rugs, hampers, dogs, deckchairs and watchers, as you stand on the lane in a plain close long-sleeved warm bright cowslip yellow swimsuit like cowslips in a meadow, barefoot on the warm tarmac with nothing else, and the parade sees you with drivers leaning out of their cars whistling, tractors hooting and the steam engine at the end giving a long low whistle as the footbridge turns and cheers, beside your small round cheerful twenty-seven-year-old friend in a sun hat and wellies with a clipboard, grinning that there are two ways down, over the footbridge through all that lot or round along the bank through the picnics, and either way they'll all see you coming.
+* Walk over the packed footbridge. [over_bridge] -> the_footbridge
+* Go round along the bank through the picnics. [along_bank] -> the_picnic_bank
+* Wave to the whole parade, then take the footbridge. [waved_parade] -> the_footbridge
+
+:: the_footbridge
+{if waved_parade}
+You wave to the whole parade in yellow, all along the verge, and every driver waves back and every horn sounds, the old cars honking and the tractors hooting and the steam engine whistling, and then you go onto the footbridge.
+{/if}
+The footbridge. Narrow. Wooden. Old. Bouncing. A little. Underfoot. And packed. Shoulder. To shoulder. And stepping. Onto it. In yellow. Barefoot. On the warm planks. And the crowd. Turning. And squeezing. Back. Against the rails. To let you. Through. Close. Their elbows. Their picnic bags. Their ice creams. And cheering. In your ear. And hands. Patting. Your shoulder. Asking. First. With a look. And you. Nodding. And them. Patting. For luck.
+And the middle. Of the footbridge. And stopping. And looking. Over. The rail. Down. At the ford. Right. Below. Rushing. Brown. Gold. Over the road. And the depth post. White. And the lane. Coming. Down. Into it. Both sides. And the parade. Waiting. Above. Engines. Running.
+And a man. Beside you. Old. In a flat cap. Pointing. Down. At the post. And saying: Stood there. Myself. Once. Long ago. Steam engine. Knocked me. Flat. And laughing. And everyone. Round him. Laughing.
+And the far end. Of the footbridge. And steps. Down. Stone. Into the water. At the ford's edge. And a hut. Small. Tin. Green. By them. With a flag. On a pole. Red. And an old man. In its door.
+And the footbridge. Behind you. Cheering. You. Down. The steps.
+? The narrow old wooden footbridge bounces a little underfoot and is packed shoulder to shoulder, and you step onto it in yellow barefoot on the warm planks as the crowd turns and squeezes back against the rails to let you through, close with their elbows, picnic bags and ice creams, cheering in your ear and patting your shoulder for luck after asking with a look and getting your nod, until in the middle you stop and look over the rail down at the ford rushing brown-gold right below over the road past the white depth post with the lane coming down into it both sides and the parade waiting above with engines running, an old man in a flat cap beside you pointing down at the post to say he stood there himself once long ago and the steam engine knocked him flat, laughing with everyone round him, and at the far end of the footbridge stone steps lead down into the water at the ford's edge by a small green tin hut with a red flag on a pole and an old man in its door, the footbridge behind cheering you down the steps.
+* Ask the old man in the flat cap how to stand for the steam engine. [asked_cap]
+    You ask. The old man. In the flat cap. How to stand. For the steam engine. In yellow. And he says: Sideways. Knees. Bent. Lean. In. And shut. Your mouth.
+* Lean over the rail and wave to the parade waiting above. [waved_above]
+    You lean. Over the rail. And wave. To the parade. Waiting. Above. In yellow. And the engines. Revving. And horns. Sounding. And the steam engine. Whistling. Again.
+* Walk straight on down the far steps. [straight_steps]
+    You walk. Straight. On. Down. The far steps. In yellow. Stone. Cool. Wet. And the water. At the bottom. Cold. On your toes. And the footbridge. Cheering.
+-> the_ford_edge
+
+:: the_picnic_bank
+The bank. Grassy. Sloping. Down. To the ford. And walking. Along it. In yellow. Barefoot. On the warm grass. Through the picnics. Rugs. Spread. Everywhere. Hampers. Open. Sandwiches. Pies. Strawberries. Flasks. And people. On the rugs. Sitting. Lying. Looking. Up. As you pass. Close. Right. Past their knees. In yellow. And cheering. And offering. Things. A strawberry. A sausage roll. A sip. Of cider. And you. Taking. A strawberry. And laughing. And going. On.
+And a dog. Running. Alongside you. Barking. Delighted. And being. Called. Back. And not. Coming.
+And a woman. On a rug. Old. In a big hat. Pointing. Down. At the ford. And saying: Stood there. Myself. Fifty years ago. In a costume. Knitted. It. Sagged. Down. To my knees. After the first wave. And laughing. Till she cried. And everyone. Round her. Laughing.
+And the bank. Ending. At the ford's edge. And a hut. Small. Tin. Green. With a red flag. On a pole. And an old man. In its door.
+And the water. At your feet. Cold. Rushing.
+? The grassy sloping bank runs down to the ford and you walk along it in yellow barefoot on the warm grass through picnics of spread rugs and open hampers with sandwiches, pies, strawberries and flasks and people sitting and lying on them who look up as you pass close by their knees in yellow, cheering and offering you a strawberry, a sausage roll or a sip of cider so you take a strawberry, laughing, and go on with a delighted barking dog running alongside who is called back and doesn't come, and an old woman in a big hat on a rug points down at the ford to say she stood there herself fifty years ago in a knitted costume that sagged to her knees after the first wave, laughing till she cries with everyone round her laughing, until the bank ends at the ford's edge by a small green tin hut with a red flag on a pole and an old man in its door, with the cold rushing water at your feet.
+* Thank the woman in the big hat and promise your costume won't sag. [thanked_hat]
+    You thank. The woman. In the big hat. And promise. Your costume. Won't sag. In yellow. And she laughs. And says: Good. Then. Stand. Tall.
+* Let the dog run with you all the way to the ford. [ran_dog]
+    You let. The dog. Run. With you. All the way. To the ford. In yellow. And it. Splashing. In. Ahead. Of you. Into the shallows. And barking. At the parade. And the bank. Laughing.
+* Finish your strawberry at the ford's edge. [finished_strawberry]
+    You finish. Your strawberry. At the ford's edge. In yellow. And lick. Your fingers. And the bank. Behind. Cheering. As if. It were. A feat.
+-> the_ford_edge
