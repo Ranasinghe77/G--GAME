@@ -1,0 +1,60 @@
+== 4 | The Tide | tidemill-tide
+
+:: the_turning_tide
+The walkway. Crowded. Now. The mill's crew. Volunteers. In aprons. Hilda. In her waders. Juniper. In her smock. And Tobin. In the middle. At the rail. Over the sluices. His watch. Open. In his palm. And the creek. Below. Running. Out. Faster. Now. And the pond. Behind. Full. Still. Held.
+And the gap. Between. The pond. And the creek. The drop. Growing. The pond. High. The creek. Falling. And the wheel. Waiting. For the gate.
+tobin: Tide's. Going, he says. Fast. Today. Faster. Than I thought. He shows. You. The watch. Twenty minutes. Of grinding. Maybe. Then. The pond's. Too low. To turn her. He looks. At the crowd. On the banks. Waiting. Silent. And the stones. Inside. Cold. Twenty minutes. He says. For sixty years. I'd. Have ground. Every. Minute.
+And he reaches. Into his waistcoat. His pocket. And takes. Out. A stick. Wooden. Short. Old. Dark. Smooth. With notches. Cut. Along it. Dozens. Tiny. Neat. And one. Big. At the end.
+tobin: First day, he says. Sixty years. Ago. My tally. One notch. A sack. He turns. It. In his fingers. The big one. Was. The miller. Who taught me. Cutting. His last. He looks. At you. In blue. On his walkway. Floury. Dripping. I've been. Waiting. To cut. Mine.
+And the tally. In his hand. Held. Out. A little. And the creek. Running. Below. And the pond. Falling. Behind. And the crowd. Waiting. On the banks.
+? The walkway is crowded now with the mill's crew, volunteers in aprons, the warden in her waders, your friend in her smock and the old miller in the middle at the rail over the sluices with his watch open in his palm, the creek below running out faster now and the full pond behind still held, the drop between them growing as the pond stays high and the creek falls with the wheel waiting for the gate, as he says the tide's going fast today, faster than he thought, showing you the watch, twenty minutes of grinding maybe, then the pond's too low to turn it, looking at the silent waiting crowd on the banks and the cold stones inside, twenty minutes, and for sixty years he'd have ground every minute, reaching into his waistcoat pocket to take out a short old dark smooth wooden stick with dozens of tiny neat notches cut along it and one big one at the end, saying it's his first day's tally from sixty years ago, one notch a sack, turning it in his fingers, the big one was the miller who taught him cutting his last, looking at you floury and dripping in blue on his walkway, he's been waiting to cut his, holding the tally out a little as the creek runs below, the pond falls behind and the crowd waits on the banks.
+* Take the tally stick from Tobin's hand. [took_tally] -> tally_end
+* Ask Tobin to cut his last notch, then take the tally. [asked_notch] -> tally_end
+* Stand at the rail with Tobin and watch the tide run out. [watched_tide] -> slack_end
+
+:: wheel_end
+You stand on the sluice walkway and haul the pond gate open yourself, and the great wheel turns for the first time this year, and every bank and bridge on the creek roars.
+{if hauled_together}
+You take one handle and Tobin takes the other, and you haul together, his arms and yours, and he laughs out loud with every turn of the windlass.
+{/if}
+And the handle. Iron. Cold. In your hands. In blue. And leaning. Into it. And turning. Heavy. Slow. Stiff. And the chain. Clanking. Up. Link. By link. And the gate. Below. Lifting. An inch. And the pond. Finding. The inch. And roaring. Through it. White. Onto the wheel.
+And turning. Harder. And the gate. Rising. And the pond. Pouring. Through. A wall. Of water. Silver. Then white. Thundering. Down. Onto the paddles. And the wheel. Creaking. Shuddering. And moving. Slowly. A paddle. Then another. Then. Turning. Round. Huge. Slow. Then. Faster. Dripping. Throwing. Spray. Off its rim. Over the wheel house. Over you. Cold. Silver. And the axle. Turning. And inside. The mill. The gears. Catching. Rumbling. And the stones. Beginning. To turn. The whole mill. Shaking. Under your feet. Alive.
+And the roar. From outside. The banks. The pond wall. The footbridge. All of them. On their feet. And the spray. Over the wheel house. In the sun. A rainbow. Over the mill.
+And Juniper. In the wheel house door. Looking. At the wheel. Turning. For the first time. Not. Afraid. Crying. And coming. In. And standing. Beside you. In the spray.
+And Tobin. Beside you. At the windlass. Letting go. And putting. His floury hand. On your shoulder. Asking. First. And leaving it. There. And watching. His wheel. Turn.
+And every mill day after that the banks wait for the woman in weir blue to lift the sluice gate, and the wheel turns, and the flour ground in those first twenty minutes is sold in little bags with a blue ribbon, and it is always gone by noon.
+!end the_great_wheel
+
+:: tally_end
+The old miller puts his first day's tally stick into your hand and asks you to keep the mill grinding after him.
+{if asked_notch}
+You ask him to cut his last notch first, and he takes out a small knife and cuts it, big and deep at the end of sixty years of little ones, and blows the shavings away, and only then gives it to you.
+{/if}
+And the tally. In your hand. Wooden. Old. Smooth. Warm. From his pocket. Light. And the notches. Under your thumb. Sixty years. Of them. Tiny. Neat. Each. A sack. Each. A day. And holding it. In blue. And Tobin. Letting go.
+tobin: Your first notch, he says. Today. He nods. At the wheel house. Go on. Lift. The gate. Grind. Every minute. Of it. He grins. Miller.
+And the crew. On the walkway. Silent. And then. Clapping. Slowly. And the banks. Seeing. Not. Knowing. What. And clapping. Anyway. All round. The pond.
+And going. To the windlass. In blue. With the tally. Tucked. In your sleeve. And lifting. The gate. And the pond. Roaring. Through. Onto the wheel. And the wheel. Turning. And the stones. Inside. Rumbling. And the mill. Alive. Shaking. Under your feet. And the flour. Coming. Down. The chute. On the meal floor. Warm. White. Into the first sack.
+And Tobin. On the meal floor. Beside you. Showing you. How to feel. The flour. Between. Your fingers. For the grind. And nodding. And saying: Good. And tying. The sack. And giving you. His knife. For the notch.
+And cutting. It. Your first. Small. Neat. On the new end. Of his tally. And the mill. Grinding. Round you. For twenty minutes. Every. Minute.
+And every mill day after that you keep the tide mill grinding in your weir blue swimsuit, floury to the knees, with Tobin's tally in your sleeve and a new notch cut for every sack, and Tobin sits on a sack on the meal floor with his cap over his eyes, listening to the stones and telling you when the grind is wrong.
+!end the_millers_tally
+
+:: reed_end
+You are lowered from the hoist door into the creek and swim away round the bend into the reeds, where nobody on the banks can see you.
+And sitting. In the sling. In blue. On its loop. Holding. The chain. And the volunteer. Swinging you. Out. Of the hoist door. Over. The drop. And lowering. Slowly. The chain. Rattling. Over the wheel. And you. Going. Down. The white. Gable. Past the windows. Past the stone floor. The meal floor. Turning. Slowly. On the chain. And the banks. Seeing you. Come. Down. The mill's face. In blue. And shrieking.
+And the water. Under your feet. And down. Into it. The creek. Cold. Running. Silver. And out. Of the sling. And swimming. Away. Downstream. With the tide. Running. Out. Carrying you. Gently. Easy. Away. From the mill. Past. The end. Of the banks. Past. The last. Rug. The last. Picnic. And the bend. Coming. And round it. Into the reeds.
+And the reeds. Tall. Green. Rustling. Close. On both sides. Over your head. And the creek. Narrow. Here. Slow. Warm. Brown. Clear. And the mill. Gone. Behind. The reeds. And the banks. Gone. And the roar. Gone. Only. The reeds. Whispering. And the water. Chuckling. And a bird. Somewhere. Singing.
+And a bank. Of mud. Soft. Warm. And a patch. Of grass. On it. Dry. In the sun. In the reeds. And climbing. Out. Onto it. Dripping. In blue. And lying. Back. On the grass. And the reeds. All round. And the sky. Blue. Over. And nobody. Knowing. Where you are.
+And it's the freest you have ever felt.
+And you lie alone on the little patch of grass deep in the reeds round the creek's bend in your weir blue swimsuit while the tide runs out and the mill grinds far away behind the reeds, and when you wade back at dusk along the creek bed Tobin is standing in the hoist door with the chain, and lowers a mug of tea to you on it without a word.
+!end the_reed_creek
+
+:: slack_end
+The tide turns before the wheel can grind and the mill falls still, and you sit with the old miller on the sluice walkway watching the water go.
+And standing. At the rail. With Tobin. In blue. And the crew. Round you. Talking. Arguing. Twenty minutes. Fifteen. Is it worth. It. And Tobin. Saying. Nothing. Watching. The creek. And the pond. And his watch. And the minutes. Going.
+And the creek. Below. Running. Out. Faster. And the pond. Behind. Full. Still. And then. Hilda. Looking. At the gauge. On the wall. And shaking. Her head. Too low. Now. The drop. Too short. She won't. Turn. Properly. Not today.
+And Tobin. Closing. His watch. With a click.
+And it's sad. It is. The wheel. Still. In its house. Dripping. Not. Turning. And the stones. Inside. Cold. Not. Grinding. And the crowd. On the banks. Sighing. Long. And starting. To pack up. Their rugs. And the mill. Silent. On mill day.
+And it's lovely. Because Tobin. Sat. Down. On the walkway. His legs. Over the edge. Over the sluices. And you. Sat. Beside him. In blue. And he said: Sixty years. I'd have. Opened her. Anyway. And ground. Five minutes. Of bad flour. Just. To hear. The stones. He laughed. You've got. More sense. And the two of you. Sat. And watched. The water. Go. Out. Of the creek. Slowly. Over the mud. And the birds. Coming. Down. Onto the mud. Hundreds. Waders. Curlew. Calling. And Tobin. Naming. Every one. And Hilda. Coming. And sitting. On your other side. With her bad knees. And Juniper. Bringing. Tea. In floury mugs. And the four of you. Sat. On the walkway. Over the still sluices. Till the light. Went gold. On the mud.
+And you sit on the sluice walkway beside the old miller in your weir blue swimsuit through the slack water of the afternoon, and the next spring tide, three weeks later, on a morning with nobody watching, Tobin asks you to come and lift the gate, and you grind all morning, just the two of you.
+!end the_slack_water
