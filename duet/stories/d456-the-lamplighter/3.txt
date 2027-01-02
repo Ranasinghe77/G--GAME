@@ -1,0 +1,56 @@
+== 3 | The Back Street | lamp-back
+
+:: the_back_street
+The back. Street. Narrow. So narrow. You. Could. Touch. Both. Sides. Almost. With the pole. And steep. And cobbled. And the houses. Leaning. Over. It. Nearly. Meeting. Above. And the sky. A strip. Only. Violet. Dark. And the crowd. Behind. You. Squeezing. In. Only. A few. The rest. Left. At the foot. And going. Round. To the high. Street. And the windows. Over. You. Close. Very. Close. Lit. And faces. In every. One. Near. Enough. To speak. To.
+And the lamps. Here. Fewer. Older. Bracketed. To the walls. On iron. Arms. Not. On posts. And lighting. The first. In midnight. Blue. With Silvanus. At your elbow. Telling. You. And a window. Beside. The lamp. Opening. As you. Reach. Up. And a woman. Old. Leaning. Out. In a shawl. Close. Enough. To touch. And watching. You. Light. It. And the gold. Coming. On. Between. You. And her. Laughing. And saying. I haven't. Seen. That. Lit. Since. Silvanus. Stopped.
+And Silvanus. Laughing. And lifting. His cap. To her. And her. Lifting. Her cup. To him. And to you.
+And going. On. Up. Lamp. By lamp. And the windows. Opening. One. After. Another. As you. Come. And people. Leaning. Out. And handing. Things. Down. A cup. A mince. Pie. A glove. Asking. And you. Shaking. Your head. At the glove. Laughing. And taking. The pie.
+? Up the narrow back street the houses lean so close the faces in the windows are near enough to speak to, and an old woman in a shawl leans out beside the first bracketed lamp as you light it, laughing that she hasn't seen it lit since the old lamplighter stopped, while windows open all the way up and people hand down cups and pies and a glove, asking.
+* Thank the old woman in the shawl and light the next lamp. [thanked_shawl]
+    You thank. The old. Woman. In the shawl. In midnight. Blue. And light. The next. Lamp. And her. Calling. After. You. Up. The street. Come. Back. Next. Year.
+* Share the mince pie with Silvanus. [shared_pie]
+    You share. The mince. Pie. With Silvanus. In midnight. Blue. On the cobbles. Under. A lit. Lamp. And him. Eating. His half. In one. Bite. And winking.
+* Light the next lamp and wave up at the windows. [waved_windows]
+    You light. The next. Lamp. And wave. Up. At the windows. In midnight. Blue. And the whole. Street. Of windows. Waving. Back. Down.
+-> the_wall_gate
+
+:: the_wall_gate
+The back. Street. Bending. Near. The top. And the town. Wall. There. Old. Stone. High. Running. Along. Behind. The houses. And in it. A gate. Low. Arched. Dark. Open. And through. It. A path. Narrow. Running. Along. Under. The wall. Outside. It. The dark. Walk. No. Lamps. On it. None. Ever. Just. The wall. On one. Side. And the hill. Dropping. Away. On the other. To fields. White. With frost. And the sky. Over. Them. Huge. Black. Now. And stars. Thick. Everywhere. Brighter. Than. You've. Ever. Seen.
+And standing. In the gate. In midnight. Blue. With the pole. And the flame. At its tip. The only. Light. On the dark. Walk. And the cold. Coming. Off. The fields. Sharp. Clean. And the stars. And nobody. On the path. Nobody. At all. And the lit. Street. Behind. You. Gold. Warm. Loud. With voices.
+And Silvanus. Beside. You. In the gate. Looking. Out. At the dark. Walk. Too. And saying. Softly. Never. Lit. That. Sixty. Years. Nothing. To light. He breathes. The cold. Best. Walk. In the town. On a clear. Night. He looks. At you. Nobody. Goes. On. Lamp. Night. Everyone's. On the streets.
+And from the top. Of the back. Street. Round. The bend. Lanterns. In the square. And Edith's. Voice. Calling. Down. The last. Lamps. And the cross. Waiting.
+? Near the top of the back street a low dark gate in the town wall opens onto the dark walk, a path with no lamp ever put on it running under the wall above frost-white fields and the thickest stars you've ever seen, and the old lamplighter says softly it's the best walk in town on a clear night and nobody goes on lamp night.
+* Light the last lamps of the back street and go on up to the cross. [back_to_cross] -> the_well_lamp
+* Give Silvanus the pole and go on up with him. [gave_pole_back] -> the_well_lamp
+* Slip out through the gate onto the dark walk. [to_dark] -> dark_end
+
+:: the_well_lamp
+The top. Of the back. Street. And the last. Lamp. On it. By a well. Old. Round. Stone. With an iron. Lid. And a lamp. Over it. On a bracket. Old. And lighting. It. In midnight. Blue. And the gold. Coming. On. And falling. Down. Into. The well. Through. Its grille. And shining. On water. Far. Down. Black. And the people. From the windows. Who. Followed. You. Up. Cheering. In the narrow. Street. And the old. Woman. In the shawl. Among. Them. Somehow. Having. Come. Up. Too.
+{if gave_pole_back}
+And Silvanus. Beside. You. With the pole. In his hands. Again. Shaking. And you. With your hands. Over. His. On it. After. He nods. Holding. It. Steady. Together. And lighting. The well. Lamp. Together. And him. Laughing. Out. Loud.
+{/if}
+And through. An arch. At the street's. Top. The square. And the cross. And the crowd. From the high. Street. Already. There. Filling. It. Lanterns. Everywhere. And the oldest. Lamp. Beside. The cross. Tall. Ornate. Cast. With leaves. Dark. Waiting. And Edith. By it. With her ledger. Looking. At you. Come. Through. The arch.
+? At the top of the back street you light the last lamp over an old well so its gold falls through the grille onto black water far down, and through an arch the square waits full of lanterns with the oldest lamp dark beside the cross and the town clerk by it with her ledger.
+* Walk through the arch into the square. [through_arch]
+    You walk. Through. The arch. Into. The square. In midnight. Blue. And the crowd. In it. Turning. And seeing. You. And cheering. And parting.
+* Bow to the back street before you leave it. [bowed_back]
+    You bow. To the back. Street. Before. You. Leave. It. In midnight. Blue. And the windows. All. The way. Down. Cheering. And a pan. Banging.
+* Look down the well at the lamp's reflection. [looked_well]
+    You look. Down. The well. At the lamp's. Reflection. In midnight. Blue. Gold. Small. On the black. Water. Far. Down. And your face. Over it. Tiny.
+-> the_market_cross
+
+:: the_market_cross
+{if to_back}
+You come into the square from the back street with the window people behind you, and the high street crowd turns to see you arrive from the other side.
+{else}
+You come into the square from the top of the lit steps with the high street crowd strung out behind you.
+{/if}
+The square. Full. Both. Crowds. Together. Now. Lanterns. Everywhere. Hundreds. Of small. Flames. In jars. And faces. Gold. And breath. White. Going. Up. And below. The square. Both. Streets. Going. Down. The hill. Lit. Gold. Every. Lamp. Two. Rivers. Of light. Side. By side. Down. To the foot. Of the hill. And the town. Looking. Up. From them.
+And the oldest. Lamp. Beside. The cross. Dark. Alone. Tall. Its iron. Twisted. With leaves. And its lantern. Big. Thick. Old. Green. Glass. And inside. It. The mantle. White. Small. Like. A little. Silk. Bag. And Edith. Beside it. Her ledger. Against. Her coat. Looking. At the mantle. And at you.
+edith: Gently, she says. Very. Gently. She looks. At the mantle. Through. The glass. You. See. The crack. Down. Its side. And if. It. Goes. She stops. And shakes. Her head. It's. The only. One. Left. Of her. Kind.
+And the crowd. Going. Silent. All. Of it. Both. Crowds. The whole. Square. And down. Both. Streets. Silent. As far. As. You. Can. See. And the stars. Over. It. And the cold. And standing. Under. The oldest. Lamp. In midnight. Blue. Barefoot. On the frozen. Stone. With the pole. Up. And the little. Blue. Flame. At its tip. Trembling. Just. Below. The lantern. And the little. Door. Hooked. Open. And the chain. Pulled. And the gas. Hissing. Soft.
+And the mantle. Inside. White. Cracked. Waiting.
+? Both crowds fill the square under the stars with both streets lit gold below like two rivers, and the whole town goes silent as you stand barefoot under the oldest lamp with the little blue flame trembling just below its cracked mantle, the door hooked open and the gas hissing, while the town clerk begs you to be very gentle.
+* Lift the flame to the mantle very slowly. [very_slow] -> lit_end
+* Hold your breath and touch the flame to the mantle's edge. [held_breath] -> lit_end
+* Lift it quickly before your arms start to shake. [lifted_quick] -> mantle_end
