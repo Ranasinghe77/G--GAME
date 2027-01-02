@@ -1,0 +1,55 @@
+== 3 | The Balcony | crier-balcony
+
+:: the_criers_inn
+The inn. Old. Low. Crooked. On the square's corner. The Bell. Its sign. Swinging. A bell. Painted. Gold. On black. And its yard. Behind. Through an arch. Cobbled. Small. Galleried. Wooden. Balconies. On three sides. Old. Leaning. And people. On them. Leaning. Over. And the yard. Full. Criers. Resting. Drinking. Their hats. Off. Their coats. Open. Steaming. And laughing.
+And coming. Through the arch. In bronze. And the yard. Seeing you. And standing. Up. All. Of them. Criers. Scarlet. Forty. And raising. Their bells. And ringing. Them. At once. At you. A noise. So big. The galleries. Shake. And the people. On them. Cheering.
+And the bearded crier. From the square. Coming. Over. And asking. If he may. Shake. Your hand. And shaking it. And saying. He's cried. For thirty years. And never. Heard. The butter market. Go. That quiet.
+And Oswin. In the corner. Of the yard. On a bench. Old. Wooden. Under a gallery. Sitting. Down. Slowly. Tired. His stick. Across. His knees. And beckoning. You. Over. And you. Sitting. Beside him. In bronze.
+And him. Reaching. Into his coat. His faded. Pink. Coat. Too big. And taking. Out. Something. Wrapped. In cloth. Old. Green. Baize. And unwrapping it. On his knees. Slowly.
+And a bell. Brass. Old. Small. Smaller. Than yours. Worn. Smooth. Gold. Almost. From fifty years. Of hands. Its handle. Wood. Black. Shiny. And on its rim. Engraved. Worn. Almost. Gone. The town's name.
+oswin: Fifty years, he says. This. Rang. Every. Market day. Every fair. Every lost dog. Every. Bit. Of news. This town. Ever had. He looks. At it. In his hands. And at you. In bronze. On his bench. Nobody. Rings it. Now. Town's. Got. No crier. Since. My legs. Went.
+? The old low crooked inn on the square's corner swings a sign of a gold bell painted on black over an arch into a small cobbled yard with old leaning wooden galleries on three sides where people lean over and criers rest, drink and laugh with their hats off and coats open, steaming, and when you come through the arch in bronze the yard sees you and all forty scarlet criers stand up and raise their bells and ring them at you at once, a noise so big the galleries shake while the people on them cheer, and the bearded crier from the square comes over to ask if he may shake your hand, shakes it and says he's cried thirty years and never heard the butter market go that quiet, while the old crier sits down slowly and tired on an old wooden bench under a gallery in the yard's corner with his stick across his knees and beckons you over to sit beside him in bronze, reaching into his too-big faded pink coat for something wrapped in old green baize cloth and unwrapping it slowly on his knees, a small old brass bell smaller than yours worn smooth almost gold by fifty years of hands with a shiny black wooden handle and the town's name engraved almost worn away on its rim, saying for fifty years this rang every market day, every fair, every lost dog, every bit of news this town ever had, looking at it in his hands and at you in bronze on his bench, nobody rings it now, the town's had no crier since his legs went.
+* Ask to ring Oswin's bell once, then go to the guildhall. [asked_hold] -> the_guildhall_balcony
+* Tell Oswin you'll cry the final for him, then go to the guildhall. [cry_for_him] -> the_guildhall_balcony
+* Stay on the bench with Oswin and his bell. [stayed_bench] -> bell_end
+
+:: the_guildhall_balcony
+{if back_stairs}
+The back stairs. Narrow. Steep. Stone. Then. Wood. Dark. Dusty. And the corn loft. Long. Empty. Beamed. Smelling. Of old grain. And Oswin. Behind you. Slowly. On the stairs. And a door. Small. At the loft's end. And through it. Light. And the balcony. Empty. And you. On it. First. Alone. In bronze. Hours. Before. The final. And the square. Below. Looking. Up. And seeing. You. There. And not. Believing it.
+{else}
+The guildhall. Its stairs. Wide. Stone. Grand. Inside. Up. Past. Portraits. Of mayors. In chains. Frowning. Down. At you. In bronze. Barefoot. On their marble. And a door. Tall. Open. And the balcony. Beyond it. And the finalists. Waiting. On it. Six. Criers. Scarlet. The best. Of forty. And you. The seventh.
+{/if}
+The balcony. Stone. Carved. Its balustrade. Waist high. Pillared. Over the guildhall's. Door. Over the square. And the square. Below. Full. Now. Fuller. Than ever. Every cobble. Every window. Every roof. People. On the roofs. On the chimney stacks. On the cross's steps. In the butter market's. Arches. On the corn exchange. Columns. Clinging. And all. Of them. Looking. Up. At the balcony.
+And the officials. Behind you. In robes. And chains. The mayor. Round. Red. In a chain. Gold. Huge. Looking. At you. In bronze. On his balcony. And blinking. And then. Grinning.
+And Fenella. On the balcony. Too. At its end. At a table. Small. With her book. And the old. Dented. Champion. Bell. Waiting. For the winner.
+fenella: The final, she says. Each. Crier. Cries. To the whole. Square. From here. One proclamation. Their best. She looks. At you. In bronze. You're. Last.
+And the finalists. Crying. One. By one. Stepping. To the balustrade. Ringing. Booming. Magnificent. Scarlet. Gold. Their voices. Filling. The square. And the square. Roaring. For each. Louder. And louder. And the bearded crier. Last. Before you. The best. Of them. His voice. Like a cannon. And the square. Roaring. So loud. The bunting. Shakes.
+And your turn.
+? The balcony is carved stone with a waist-high pillared balustrade over the guildhall's door and the square below fuller than ever, every cobble, window and roof, people on the chimney stacks, the cross's steps, in the butter market's arches and clinging to the corn exchange's columns, all looking up at the balcony, with the robed and chained officials behind you and a round red mayor in a huge gold chain blinking and then grinning at you in bronze on his balcony, while the head judge sits at a small table at the balcony's end with her book and the old dented champion bell waiting for the winner, saying the final is one proclamation from each crier to the whole square from here, their best, looking at you in bronze, you're last, and the scarlet and gold finalists cry one by one from the balustrade, ringing and booming magnificently so their voices fill the square and it roars louder and louder for each, the bearded crier last before you and best of them with a voice like a cannon so the square roars until the bunting shakes, and then it's your turn.
+* Step up to the balustrade with your bell. [to_balustrade]
+    You step. Up. To the balustrade. With your bell. In bronze. And the square. Seeing you. And going. Silent. All of it. At once. Thousands. Like a switch. Turned. Off.
+* Climb up and stand on the balustrade's wide top. [on_balustrade]
+    You climb. Up. And stand. On the balustrade's. Wide top. In bronze. Over the square. With nothing. In front. Of you. And the mayor. Behind you. Gasping. And the square. Screaming. Then. Silent.
+* Wait until the whole square falls silent by itself. [waited_silence]
+    You wait. Until the whole square. Falls. Silent. By itself. In bronze. At the balustrade. Not. Ringing. Just. Standing. And it does. Slowly. Then. All at once.
+-> the_balcony_cry
+
+:: the_balcony_cry
+And the silence. Over the square. Complete. Thousands. Of faces. Up. Turned. Not. A sound. A pigeon. Landing. On the cross. Loud. In it. And the bunting. Still. And you. On the balcony. In bronze. Over all of them. With the bell.
+And Oswin's words. In your head. A crier. Doesn't. Shout. Rings. And the square. Goes. Quiet. And then. The words. Fill it. Like water. In a jug.
+And lifting. The bell. And ringing it. Once. Only. Once. And the brass. Going. Out. Over the square. And the roofs. And the town. And the fields. Beyond. And fading.
+And opening. Your mouth.
+Oyez. Oyez. Oyez.
+And your voice. Not. Booming. Like a cannon. Not. Like the bearded crier. Something. Else. Clear. High. Round. Going. Out. Over the square. And filling it. Corner. To corner. Cobble. To roof. Like water. Into a jug. And the jug. Full.
+And the proclamation. About the town. That has no crier. And a woman. In bronze. With no town. And a square. That went. Quiet. For fifty years. And an old man. In a pink coat. Who used. To fill it. And a bell. In a green cloth. In his pocket. And the words. Coming. One after another. And the square. Taking. Each one. In silence. And holding it.
+And at the end. The old ending. The town's. Own. Oswin's. That the crowd. Knows. Word for word. And has not. Heard. In years. And saying it.
+And the silence. After it.
+And then.
+? The silence over the square is complete, thousands of upturned faces without a sound, a pigeon landing on the cross loud in it and the bunting still, as you stand on the balcony in bronze over all of them with the bell and the old crier's words in your head, a crier doesn't shout, rings, and the square goes quiet, and then the words fill it like water in a jug, and you lift the bell and ring it only once so the brass goes out over the square, the roofs, the town and the fields beyond and fades, then open your mouth and cry oyez, oyez, oyez in a voice not booming like a cannon like the bearded crier's but something else, clear, high and round, going out over the square to fill it corner to corner and cobble to roof like water into a jug until the jug is full, your proclamation about the town with no crier, a woman in bronze with no town, a square gone quiet for fifty years, an old man in a pink coat who used to fill it and a bell in a green cloth in his pocket, the words coming one after another as the square takes each in silence and holds it, until at the end you say the old ending, the town's own and the old crier's, that the crowd knows word for word and hasn't heard in years, and the silence after it, and then.
+* Lower the bell and wait. [lowered_bell]
+    You lower. The bell. And wait. In bronze. And the silence. Going. On. One breath. Two. Three.
+* Ring the bell once more to close the cry. [rang_close]
+    You ring. The bell. Once more. To close. The cry. In bronze. And the note. Going. Out. And fading. And the square. Still. Silent.
+* Look down at Oswin in the crowd below. [looked_oswin]
+    You look. Down. At Oswin. In the crowd. Below. In bronze. Tiny. Pink. By the cross. Looking. Up. His tricorn. Off. In his hands. Against. His chest.
+-> the_judging

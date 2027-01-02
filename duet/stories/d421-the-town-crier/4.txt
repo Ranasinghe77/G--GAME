@@ -1,0 +1,60 @@
+== 4 | The Verdict | crier-verdict
+
+:: the_judging
+And the square. Exploding.
+A roar. From everywhere. At once. The cobbles. The windows. The roofs. The chimney stacks. The cross. The arches. The columns. Thousands. On their feet. Those. Already. On their feet. Jumping. And the bells. Every crier's. Bell. In the square. Forty. Ringing. At once. Up. At the balcony. And the bells. Of the town. In the tower. Beyond. Starting. To ring. Too. Someone. Up there. Pulling. The ropes.
+And the finalists. On the balcony. Behind you. Scarlet. Six. Ringing. Their bells. At you. And the bearded crier. Taking. His tricorn. Off. And bowing. To you. Low. And the mayor. Clapping. His chain. Bouncing.
+And Fenella. At her table. Writing. And then. Stopping. And looking. At the other judges. And them. Looking. At her. And a murmur. Between them. Heads. Close. And the square. Seeing. And going. Quiet. Again. Slowly. Waiting.
+And down. In the crowd. By the cross. Oswin. His tricorn. Against his chest. And Tansy. Beside him. Holding. His arm. Both. Looking. Up.
+And the back. Of the balcony. A door. Small. To the back stairs. Open. Still. And through it. Down. The corn loft. The back lanes. Behind. The guildhall. Quiet. Empty. Going. Down. To the river. And the meadow. And nobody. There.
+And Fenella. Standing. Up. With the old. Dented. Champion. Bell. In her hand. And her book. In the other. And turning. To the balustrade. To the square. To call. The winner.
+? The square explodes in a roar from everywhere at once, the cobbles, windows, roofs, chimney stacks, cross, arches and columns, thousands on their feet and those already standing jumping, all forty criers' bells in the square ringing up at the balcony at once and the town's bells in the tower beyond starting to ring too as someone up there pulls the ropes, the six scarlet finalists behind you on the balcony ringing at you, the bearded crier taking off his tricorn to bow to you low and the mayor clapping with his chain bouncing, while the head judge at her table writes, stops and looks at the other judges who look back at her, a murmur passing between their close heads until the square sees and goes slowly quiet again, waiting, with the old crier down by the cross holding his tricorn against his chest and your friend beside him holding his arm, both looking up, and at the back of the balcony the small door to the back stairs still stands open on the way down through the corn loft to the quiet empty back lanes behind the guildhall going down to the river and the meadow where nobody is, as the head judge stands up with the old dented champion bell in one hand and her book in the other and turns to the balustrade and the square to call the winner.
+* Stand at the balustrade beside Fenella for the verdict. [stood_verdict] -> oyez_end
+* Hold up your bell to the square while Fenella calls it. [held_up_verdict] -> oyez_end
+* Slip out through the back stairs door before the verdict. [slipped_out] -> lane_end
+* Go down to the square to stand by Oswin for the verdict. [down_to_oswin] -> lastcry_end
+
+:: oyez_end
+You cry your proclamation from the guildhall balcony over the packed square in your swimsuit and win the championship, and the whole town rings its bells back at you.
+{if on_balustrade}
+You are still standing on the balustrade's top in bronze when Fenella calls your name, and the mayor holds your ankle, asking first with a look, to keep you steady while the square goes wild.
+{elif skipped_heats}
+Fenella calls your name and then adds, dryly, to the whole square, that it was done without a single heat, and the square laughs and roars at once.
+{/if}
+fenella: Champion, she calls. Over the square. Her voice. Still. After twenty years. Enormous. Volume. Clarity. She looks. At you. In bronze. And character. She holds. Out. The old. Dented. Champion. Bell. And a town. At last. For a woman. With no town. This one.
+And the bell. In your hands. Old. Dented. Heavy. Brass. And the square. Hearing. Its name. And roaring. So loud. The pigeons. Leave. The roofs. All. At once. In a cloud. Wheeling. Over the square. And the tower bells. Ringing. Louder. Wilder. And the criers. In the square. Forty. Ringing. And ringing.
+And holding. The champion bell. Up. Over your head. In bronze. On the balcony. And ringing it. Once. And the square. Ringing. Back.
+And below. By the cross. Oswin. Putting. His tricorn. Back. On. And reaching. Into his coat. And taking. Out. His bell. In its green cloth. And unwrapping it. And holding it. Up. At you. And ringing it. Once. Small. Clear. Through all. The noise. And you. Hearing it.
+And Tansy. Beside him. Jumping. And screaming. With her small voice. And nobody. Hearing it. And her. Not caring.
+And every championship day after that the town keeps its balcony for you to cry the last proclamation of the day in your bell bronze swimsuit, and the champion bell sits on the guildhall's mantelpiece with the town's name engraved on it at last, right under the date.
+!end the_oyez
+
+:: bell_end
+The old crier takes his own bell out of his coat and gives it to you, asking you to be the town's crier after him.
+And the bell. In his hands. Small. Gold. Almost. Smooth. And him. Holding it. Out. To you. In bronze. On his bench. In the inn yard. And his hands. Shaking. And the yard. Going. Quiet. The criers. Forty. Watching. Their hats. In their hands.
+oswin: Not. The championship, he says. Quietly. That's. One day. This. He puts. The bell. In your hands. Every day. Every market. Every fair. Every lost dog. He folds. Your fingers. Round. Its handle. Asking. First. With his eyes. And you. Nodding. The town's. News. In your mouth. He smiles. In a swimsuit. If you like. I wore. Pink.
+And the bell. In your hands. Warm. From his coat. Light. Smooth. And the town's name. Worn. On its rim. Under your thumb.
+And the criers. In the yard. Forty. Standing. And raising. Their bells. And ringing. Them. Once. All. Together. A welcome. And the galleries. Shaking. And the people. On them. Cheering.
+And going. Out. Through the arch. Into the square. In bronze. With Oswin's bell. And stepping. Up. Onto the cross's. Steps. And ringing it. Once. The small. Clear. Sound. Going. Over. The square. And the square. Knowing. That bell. After years. And turning. And going. Silent. And listening.
+And crying. Oyez. And the town's news. The championship. The weather. The market. On Thursday. A lost dog. Brown. Answers. To Biscuit. And the square. Laughing. And cheering. And a voice. Calling. Back. Found him.
+And every market day after that you cry the town's news from the cross in your bell bronze swimsuit with Oswin's bell, and Oswin sits on the cross's bottom step beside you in his pink coat with his stick across his knees, telling you afterwards exactly which words you could have said louder.
+!end the_criers_bell
+
+:: lane_end
+You slip off the balcony steps and away down the back lanes to the quiet river meadow behind the town, where no one from the square can find you.
+And back. Through the small door. In bronze. Quietly. While everyone. Looks. At Fenella. And down. The back stairs. Dark. Dusty. And across. The corn loft. Long. Empty. Old grain. Under your bare feet. And down. Again. And out. A door. Low. Into a lane. Behind. The guildhall.
+And the lane. Narrow. Cobbled. Quiet. Walls. High. Either side. Brick. Old. With moss. And ivy. And the roar. Of the square. Behind. The walls. Muffled. And the bells. Far. And the lane. Going. Down. Steep. Winding. Past. Back doors. And gardens. And a cat. On a wall. Watching. You. Pass. In bronze. And not. Caring.
+And down. And down. And the lane. Ending. At a gate. Wooden. Old. And beyond it. The meadow. Green. Long grass. Buttercups. And the river. At its foot. Slow. Brown. Clear. Under willows. And nobody. Nobody. At all. The whole town. In the square. Behind you. Up the hill.
+And walking. Through the grass. In bronze. Barefoot. Cool. Long. To the river. And sitting. On the bank. Under a willow. Feet. In the water. Cold. And the bell. Still. In your hand. Brass. And putting it. Down. In the grass.
+And up. The hill. The square. Roaring. For a name. Faint. Over the roofs. Maybe yours. Maybe. Not. And the tower bells. Ringing. And it not. Mattering. At all.
+And it's the freest you have ever felt.
+And you sit alone by the river under the willow in your bell bronze swimsuit until the bells stop and the town goes quiet, and at dusk Oswin comes slowly down the back lane on his stick, the way he used to come himself, he says, every championship day for fifty years, and sits on the bank beside you and tells you that you won.
+!end the_back_lane
+
+:: lastcry_end
+Another crier takes the championship, and you walk beside the old crier through the emptying town as he cries his last proclamation.
+And down. The guildhall stairs. Past. The mayors. In bronze. Fast. And out. Into the square. And through. The crowd. To the cross. To Oswin. And standing. Beside him. And Tansy. As Fenella. Calls. From the balcony. A name. And it's. The bearded crier's. Town. And the square. Cheering. Warmly. Loudly. And then. Turning. Looking. For you. And cheering. Louder.
+And it's sad. It is. The champion bell. In the bearded crier's. Hands. On the balcony. Not. Yours. And the square. Almost. Yours. And the judges. Close. Fenella. Saying. Afterwards. One point. One.
+And it's lovely. Because Oswin. Took. His bell. Out. Of his coat. In the square. As the crowd. Began. To go. Home. And unwrapped it. And rang it. Small. Clear. And the people. Going. Home. Stopped. And turned. And knew. That bell. And Oswin. Cried. Oyez. His voice. Old. Thin. Cracked. But carrying. Still. And walked. Slowly. Round. The square. On your arm. In bronze. Crying. The town's news. The championship. The winner. The weather. And the woman. In bronze. Who nearly. Won. And the people. Followed. Round. The square. Behind you both. Hundreds. Listening. To his last. Proclamation. And at the end. He gave. You. The bell. To ring. The last. Ring. And you rang it. And the square. Was quiet. And he said: Fifty years. That'll do.
+And you walk the emptying square in your bell bronze swimsuit with the old crier on your arm as he cries his last proclamation, and the next championship day the bearded crier brings the champion bell back himself and sets it down in front of you at the pump, and says he's kept it warm.
+!end the_last_cry
