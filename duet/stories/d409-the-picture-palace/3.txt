@@ -1,0 +1,79 @@
+== 3 | The Second Half | palace-second
+
+:: the_circle_stair
+The back stair. Stone. Narrow. Steep. Behind a door. Marked. Staff. And going. Up. It. In gold. Barefoot. On the cold stone. Round. And round. And the noise. Of the house. Through the walls. Muffled. And a window. Small. On the landing. Looking. Out. Over the seafront. At night. Lights. Strung. Along it. And the sea. Black. Silver.
+And a door. And the dress circle. Its back. Behind the last row. And walking. Along. Behind it. In gold. In the amber light. And the circle. Turning. Row. By row. Seeing you. Up here. Among them. Close. And cheering. And handing you. Ice creams. To hold. While they find. Their coins. And laughing.
+And above the circle. Higher. Up. The old balcony. Closed. For years. Its seats. Covered. In sheets. Dust. And along its front. Little boxes. Private. Gold. Carved. Curtained. Red. Dark. Empty. Over the whole house. And a door. To them. Beside you. Chained. But the chain. Loose. Hanging.
+And beyond. At the very back. At the very top. A stair. Tiny. Iron. Going. Up. To a door. With a window. Square. Lit. White. And the hum. Of the projector. Behind it. Maud.
+And the lights. Dimming. For the second half.
+? Behind a door marked staff the narrow steep stone back stair climbs round and round as you go up barefoot in gold on the cold stone with the house's noise muffled through the walls past a small landing window looking out over the seafront at night with lights strung along it and the sea black and silver, to a door into the back of the dress circle behind its last row, where you walk along in gold in the amber light as the circle turns row by row to see you up here among them close, cheering and handing you ice creams to hold while they find their coins, laughing, and above the circle the old balcony, closed for years with its seats covered in dusty sheets, has little gold carved private boxes along its front with dark red curtains, empty over the whole house, reached by a door beside you whose chain hangs loose, while beyond at the very back and top a tiny iron stair goes up to a door with a lit white square window and the projector's hum behind it, the projectionist, as the lights dim for the second half.
+* Slip through the loose chain up to the old balcony boxes. [to_boxes] -> box_end
+* Give back the ice creams and climb the iron stair to the projection box. [to_box] -> the_box_stair
+* Wave to the whole circle as the lights go down, then climb to Maud. [waved_dim] -> the_box_stair
+
+:: the_box_stair
+{if waved_dim}
+You wave to the whole circle in gold as the lights go down, and in the last of the amber they wave back, row after row, and then the dark comes and the screen glows.
+{/if}
+The iron stair. Tiny. Steep. Almost. A ladder. Going. Up. Behind the last row. Of the circle. Into the roof. And climbing it. In gold. In the dark. Barefoot. On the cold iron. Rungs. Rough. And behind you. Below. The screen. Lighting up. Silver. Huge. And the beam. Of the projector. Over your head. White. Full. Of dust. Dancing. Cutting. Through the dark. Over the whole house. To the screen. And the sound. Of the film. Filling. The dome.
+And the circle. Below. In the flicker. Seeing. A gold figure. Climbing. Up. Into the beam. And turning. To look. And whispering. And someone. Whistling. Softly. And being. Shushed. And laughing.
+And your hand. Going. Up. Into the beam. By accident. And its shadow. Huge. On the screen. A hand. Gold. In the film. And the whole house. Shrieking. With laughter. And cheering. And you. Snatching it. Back. Laughing. And then. Doing it. Again. On purpose. A wave. Huge. On the screen. Over the film. And the house. Roaring.
+And Maud's voice. Through the door. Above. Sharp. Laughing. Get in here. Before. You start. A shadow show.
+And the door. At the top. And its square window. White. And the hum.
+? The tiny steep iron stair, almost a ladder, goes up behind the circle's last row into the roof and you climb it in gold in the dark barefoot on the cold rough rungs as the huge silver screen lights up behind and below you and the projector's full white beam passes over your head thick with dancing dust, cutting through the dark over the whole house to the screen while the film's sound fills the dome, the circle below seeing a gold figure climb up into the beam in the flicker and turning to whisper, someone whistling softly and being shushed and laughing, until your hand goes up into the beam by accident and throws a huge gold hand shadow onto the screen in the film so the whole house shrieks with laughter and cheers and you snatch it back laughing and then do it again on purpose, a huge wave on the screen over the film as the house roars, and the projectionist's sharp laughing voice comes through the door above telling you to get in there before you start a shadow show, with the door at the top, its square white window and the hum.
+* Make one last shadow wave on the screen, then go in. [last_shadow]
+    You make. One last. Shadow wave. On the screen. In gold. Slow. Big. And the whole house. Waving. Back. At the screen. Twelve hundred hands. In the flicker. And then. You go in.
+* Duck under the beam and go straight in to Maud. [ducked_beam]
+    You duck. Under the beam. And go. Straight. In. To Maud. In gold. And the house. Below. Laughing. And clapping. The end. Of the show.
+* Sit on the top rung a moment and watch the beam. [watched_beam]
+    You sit. On the top rung. A moment. And watch. The beam. In gold. White. Alive. Full. Of dust. Like stars. Pouring. Out. Over the heads. Of twelve hundred. To the screen. And then. You go in.
+-> the_projection_room
+
+:: the_orchestra_pit
+The iron stair. Under the stage. Dark. Steep. Dusty. Smelling. Of old wood. And oil. And velvet. And going. Down. It. In gold. Into the dark. Under the boards. And the sound. Of the film. Above. Through the stage. Thudding. And the house. Laughing. Muffled. Over your head.
+And a door. And the pit. Narrow. Low. Dark. Behind its rail. And in its middle. The organ. Uncovered. Now. Huge. Gold. White. Gleaming. A console. Curved. Like a seashell. With keyboards. Four. Ivory. And stops. Rows. Of them. Coloured. Like sweets. And pedals. Wooden. And lights. Small. Amber. On its front. And under it. A platform. Iron. On a lift. In a well. Going. Down. Into the floor.
+And Cyril. On its bench. In his dinner jacket. And his gloves. Off. On the music stand. His hands. Bare. On his knees. Shaking. And him. Looking. At them.
+cyril: End of the film, he says. Quietly. She goes up. Into the spot. And I play. The fanfare. And they stand. He looks. At his hands. If I fumble. It. Sixty years. And they remember. The fumble.
+And he pats. The bench. Beside him. There's room. For two.
+And Iris's radio. On a hook. In the pit. Crackling. Maud. Sharp. Worried. Reel's fraying. On the left. Projector. I need hands. Up here. Someone. Now. The iron stair. Behind the stage. Comes. Right up. To the box.
+And the film. Above. Thudding. On.
+? The dark steep dusty iron stair under the stage smells of old wood, oil and velvet as you go down it in gold into the dark under the boards with the film thudding through the stage and the house laughing muffled over your head, to a door into the narrow low dark pit behind its rail where the huge uncovered organ console gleams gold and white in its middle, curved like a seashell with four ivory keyboards, rows of stops coloured like sweets, wooden pedals and small amber lights on its front, set on an iron platform on a lift in a well going down into the floor, and the old organist sits on its bench in his dinner jacket with his gloves off on the music stand and his bare shaking hands on his knees, looking at them as he says quietly that at the end of the film it goes up into the spot and he plays the fanfare and they stand, looking at his hands, if he fumbles it, sixty years, and they remember the fumble, then pats the bench beside him, there's room for two, as your friend's radio on a hook in the pit crackles the projectionist's sharp worried voice that the reel's fraying on the left projector and she needs hands up there now, someone, the iron stair behind the stage comes right up to the box, while the film thuds on above.
+* Sit on the bench beside Cyril. [sat_bench] -> the_organ_console
+* Take Cyril's hands in yours to steady them. [held_hands] -> the_organ_console
+* Run up the iron stair behind the stage to help Maud. [ran_maud] -> the_projection_room
+
+:: the_projection_room
+{if ran_maud}
+You run up the iron stair behind the stage in gold, round and round in the dark past the back of the screen glowing silver and the beam crossing over your head, all the way up through the building to the projection box door, and in.
+{/if}
+The box. Small. Hot. Loud. Clattering. Lit. By one bulb. Red. And the light. Of the projectors. White. Leaking. Round them. Two. Huge. Old. Iron. Green. Painted. Like engines. With reels. Big. Round. Turning. On their arms. Top. And bottom. And the film. Running. Through them. Shining. Brown. Flickering. And the beam. Going. Out. Through a window. Small. Square. Into the dark. Over the house. And below. Through it. Tiny. The screen. Silver. And the house. Twelve hundred. Watching.
+And Maud. At the left projector. In her brown coat. Glasses. On. Her hands. On the film. Guiding it. Gently. Through her fingers. And her face. Tight.
+maud: She's fraying, she says. Without looking. Round. Edge. Hold. This. And she puts. A spool. In your hand. Light. Metal. Thread her. Round. Slow. Like that. Don't pull.
+And holding it. In gold. In the red light. In the heat. And the film. Running. Past. Your fingers. Warm. Alive. And Maud. Breathing. And the reel. Turning.
+And then. Maud. Looking. At you. Over her glasses. Long.
+maud: Thirty years, she says. I've run her. Alone. Up here. Nobody. Ever. Comes up. They want. The screen. Not. The box. She looks. At the keys. On her belt. Big. Iron. Ring. I'm done. After this summer. And nobody. To hand. These. To.
+And the film. In your fingers. Shivering. Thinning. At one edge.
+? The small hot loud clattering box is lit by one red bulb and the white light leaking round two huge old green-painted iron projectors like engines with big round reels turning on their arms top and bottom, shining brown film flickering through them and the beam going out through a small square window into the dark over the house where the tiny silver screen and twelve hundred watch far below, while the projectionist at the left projector in her brown coat and glasses guides the film gently through her fingers with a tight face, saying without looking round that it's fraying at the edge and putting a light metal spool in your hand to hold and thread round slowly, like that, don't pull, so you hold it in gold in the red light and the heat with the warm living film running past your fingers as she breathes and the reel turns, until she looks at you long over her glasses and says thirty years she's run it alone up here and nobody ever comes up, they want the screen, not the box, looking at the big iron ring of keys on her belt, she's done after this summer with nobody to hand them to, as the film in your fingers shivers and thins at one edge.
+* Keep the film steady in your fingers and ask Maud for her keys. [asked_keys] -> box_keys_end
+* Keep the film steady and promise to run the box next summer. [promised_box] -> box_keys_end
+* Watch the thinning edge of the film run through your fingers. [watched_edge] -> reel_end
+
+:: the_organ_console
+{if held_hands}
+You ask Cyril with a look if you may, and when he nods you take his bare shaking hands in yours in gold, and hold them still until they stop, and he laughs softly.
+{/if}
+And sitting. On the bench. Beside Cyril. In gold. The wood. Smooth. Cool. Under you. And the organ. In front. Huge. Gold. White. Its keys. Ivory. Yellowed. Four rows. Stepping. Up. And its stops. Coloured. And its lights. Amber. And Cyril. Pulling. His gloves. Back. On. Slowly. And his hands. Steady. Now. Nearly.
+cyril: When the film ends, he says. The credits. The spot. Finds us. And she rises. And I play. He looks. At you. And you. He smiles. You wave.
+And above. Through the stage. The film. Ending. Music. Swelling. And the house. Going. Quiet. And then. The credits. Rolling. And applause. Starting.
+And Cyril. Reaching. For a lever. Brass. By his knee. And pulling it. And a shudder. Under you. And a hum. Deep. And the platform. Moving. Up.
+And rising. Slowly. Out of the pit. Out of the floor. The organ. And Cyril. And you. In gold. On the bench. Up. Past the pit's rail. Into the dark. Of the house. And then. The spotlight. Finding you. White. From the box. Far. At the back. Hitting. The organ. Gold. Blazing. And you. Beside it.
+And the house. Seeing. The organ. Rise. With a woman. In gold. On its bench. And gasping. All at once. Twelve hundred.
+And Cyril's hands. On the keys. Lifting. Over them. Shaking. Once.
+? You sit on the smooth cool wooden bench beside the old organist in gold before the huge gold and white organ with its four stepped rows of yellowed ivory keys, coloured stops and amber lights, as he pulls his gloves slowly back on with his hands nearly steady now and says when the film ends, at the credits, the spot finds you and it rises and he plays, looking and smiling at you, and you wave, while above through the stage the film ends in swelling music and the house goes quiet before the credits roll and applause begins, and he reaches for a brass lever by his knee and pulls it, a shudder and a deep hum under you as the platform moves up, rising slowly out of the pit and the floor with the organ, him and you in gold on the bench, up past the pit's rail into the dark of the house until the spotlight from the far box finds you and hits the organ blazing gold with you beside it, and the twelve hundred in the house see the organ rise with a woman in gold on its bench and gasp all at once, as the old organist's gloved hands lift over the keys and shake once.
+* Put your hand over his on the keys and nod. [hand_over]
+    You put. Your hand. Over his. On the keys. In gold. Asking. With a look. And him. Nodding. And his hand. Steadying. Under yours.
+* Stand up on the rising platform and wave both arms. [stood_wave]
+    You stand. Up. On the rising platform. And wave. Both arms. In gold. In the spot. To the whole house. And they roar. And Cyril. Laughing. Beside you.
+* Whisper to Cyril that they're all standing already. [whispered]
+    You whisper. To Cyril. That they're all. Standing. Already. In gold. And he looks. Up. Out. At the house. On its feet. And his hands. Going. Still.
+-> organ_end
