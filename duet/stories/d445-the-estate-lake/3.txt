@@ -1,0 +1,36 @@
+== 3 | The Slipway | lake-slipway
+
+:: the_slipway
+{if rowed_slipway}
+You row the sinking skiff hard for the slipway and run her up onto the stone with a grinding of her keel, and Ezekiel is there to catch her bow, and the two of you haul her out of the water before she goes down.
+{elif backed_away}
+You back away slowly from the island and the swans, and swim the long way round to the slipway, with Ezekiel's skiff following you all the way like an escort.
+{elif waved_launch}
+You wave to the launch from among the lilies and it comes for you, and Rosamund reaches down a hand, asking, and runs you down the lake to the boathouse slipway.
+{else}
+You swim to the slipway and haul yourself up onto its warm stone, and stretch the cramp out of your leg with the whole bank watching and clapping you for it.
+{/if}
+The slipway. Stone. Old. Wide. Sloping. Down. Out. Of the boathouse. Into. The lake. Green. With weed. At its foot. And warm. In the sun. At its top. And sitting. On it. In grey. Dripping. Breathing. And the lake. Below you. Shining. And the banks. Either. Side. Packed. Still. And the crowd. On the boathouse. Steps. Beside. The slipway. Close. Turning. To look. At you. And cheering. Anyway. For the try. Whatever. It was.
+And Ezekiel. Coming. Down. The slipway. To you. Slowly. On his oar. Like. A stick. And lowering. Himself. Onto. The stone. Beside you. With a grunt. And sitting. And looking. At the lake. With you.
+ezekiel: Sixty. Years, he says. Nobody. Ever. Gets. It. Right. First. Go. On this. Lake. He laughs. Deep. Rumbling. I didn't. He nods. At the water. There's. A last. Race. Still. The open. Swim. Anyone. Goes. He looks. At you. In grey. Sideways. You've. Got. One. More. In you.
+And Marigold. Coming. Down. Too. To the top. Of the slipway. And sitting. At its edge. Her feet. In the water. To the ankles. Not. Further. Grinning. At you. And handing. You. A flask. Of tea. Asking. And you. Drinking. Hot. Sweet.
+And the launch. Coming. In. To the steps. Rosamund. In its bow. Calling. Through. The megaphone. Last. Race. The open. Swim. Anyone. To the start. And swimmers. On the steps. Getting. In. The launch. Laughing. Nervous. In their caps.
+? The wide old stone slipway slopes down out of the boathouse into the lake, green with weed at its foot and warm in the sun at its top, and you sit on it in grey dripping and breathing with the shining lake below you and the packed banks either side, the crowd on the boathouse steps beside the slipway close, turning to look at you and cheering anyway for the try, whatever it was, as the old boatman comes slowly down the slipway to you leaning on his oar like a stick, lowers himself onto the stone beside you with a grunt and sits looking at the lake with you, saying sixty years and nobody ever gets it right first go on this lake, laughing deep and rumbling, he didn't, nodding at the water, there's a last race still, the open swim, anyone goes, looking sideways at you in grey, you've got one more in you, and your friend comes down to the top of the slipway too and sits at its edge with her feet in the water to the ankles and no further, grinning and handing you a flask of tea, asking, and you drink it hot and sweet, as the launch comes in to the steps with the umpire in its bow calling through the megaphone, last race, the open swim, anyone to the start, and swimmers on the steps get into the launch laughing nervously in their caps.
+* Get into the launch with the swimmers for the last race. [last_race_launch]
+    You get. Into. The launch. With the swimmers. For the last. Race. In grey. And the swimmers. Making. Room. And the bank. Cheering. As you. Climb. In.
+* Finish the tea with Ezekiel, then go for the last race. [finished_tea]
+    You finish. The tea. With Ezekiel. In grey. On the warm. Stone. And hand. Back. The flask. And get. Up. And go. For the last. Race. And him. Nodding.
+* Ask Ezekiel how he got it right on this lake, then go. [asked_ezekiel]
+    You ask. Ezekiel. How. He got. It. Right. On this. Lake. In grey. And him. Laughing. Second. Go, he says. Always. Second. Go. And you. Going.
+-> the_last_race
+
+:: the_last_race
+The start. Again. At the lake's. Far. End. By the buoy. And the swimmers. In the water. Twenty. Now. More. Anyone. Who. Wanted. In caps. And not. And you. Among. Them. In grey. Treading. Water. And the banks. Seeing. The grey. Back. At the start. And a roar. Going. Up. The whole. Lake. A mile. Of it. Because. They know. You. Now. All. Of them.
+And Rosamund. In the launch. Raising. Her flag. And looking. At you. And nodding. Once.
+And the lake. Before you. A mile. To the boathouse. The buoys. Red. Down. The middle. And the island. Of swans. To the left. Its nest. And its swans. Watching. And the bend. To the right. Under. The willows. Where. The lilies. Are. And nobody. Will. Look.
+And Ezekiel. Far. Off. At the boathouse. On the slipway. Tiny. Standing. With two. Oars. In his hands. Not. One. His own. Old. Dark. Ones. From the high. Pegs. Holding. Them. Up. Crossed. Over. His head. Like. A signal. To you. Across. The mile. Of water.
+And the flag. Dropping.
+? The start again is at the lake's far end by the buoy with twenty swimmers in the water now, more, anyone who wanted, in caps and not, and you among them in grey treading water as the banks see the grey back at the start and a roar goes up the whole mile of the lake because they know you now, all of them, and the umpire in the launch raises her flag, looks at you and nods once, the lake before you a mile to the boathouse with the red buoys down its middle, the island of swans to the left with its nest and watching swans, the bend to the right under the willows where the lilies are and nobody will look, and far off at the boathouse the old boatman tiny on the slipway standing with two oars in his hands instead of one, his own old dark ones from the high pegs, holding them up crossed over his head like a signal to you across the mile of water, as the flag drops.
+* Swim the whole mile down the buoys for the boathouse steps, flat out. [swam_mile] -> crossing_end
+* Swim straight down the lake to Ezekiel and his crossed oars on the slipway. [swam_to_oars] -> oars_end
+* Let the race go and slip off round the bend to the lilies. [slipped_bend] -> lily_end
