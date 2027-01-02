@@ -1,0 +1,44 @@
+== 3 | The Slip | slipway-slip
+
+:: the_slide_start
+The ramp. Under your feet. Stone. Soaped. Steep. Slippery. And sitting. Down. On it. In amber. At its top. By the winch house door. And the soap. Cold. Under you. Through the amber. And your hands. On the ramp's. Edges. Holding. And the slip. Below. The ramp's. End. Joining it. And the slip. Going. On. Down. From there. Steepest. Here. Then. Long. Long. To the harbour. Foaming. Shining.
+And heels. Together. And arms. In. Like a keel. And the quays. Silent. Now. Both sides. The whole harbour. Silent. Leaning. Forward. And the boats. At the foot. Silent. Their people. Standing. Up. In them. Rocking. And Winifred. At the foot. Her horn. Lowered. Watching.
+And Ezra. Beside you. In the winch house door. His hand. On his brake lever. Still. And then. Taking. His hand. Off it. And reaching. Up. To the string. Round his neck. And the key. On it. Iron. Old. And holding it. In his fingers. Looking. At it. And at you. Sitting. On his ramp. In amber.
+ezra: Sixty years, he says. Quietly. Under. The silence. My winch. My slip. My start. He turns. The key. In his fingers. Saffron. Runs. The slide. But. Somebody. Has to. Keep. The slip. Grease. The winch. Bring. The boats. Down. Every spring. He looks. At you. Somebody. Who knows. What it's. Like. To go. Down it.
+And the key. On its string. In his fingers. Held. Out. A little. Towards you. Not. Quite. Offered. Waiting.
+And the slip. Below you. Waiting. And the harbour. Waiting.
+? The soaped steep slippery stone ramp by the winch house door is under your feet and you sit down at its top in amber with the soap cold under you through the amber and your hands on the ramp's edges holding, the ramp's end joining the slip below where it is steepest and then goes on long, long, foaming and shining to the harbour, heels together and arms in like a keel, while both quays and the whole harbour go silent leaning forward and the people in the boats at the foot stand up rocking and the commentator at the foot lowers her horn to watch, and the old boatbuilder beside you in the winch house door takes his still hand off his brake lever and reaches up to the old iron key on the string round his neck, holding it in his fingers looking at it and at you sitting on his ramp in amber, saying quietly under the silence sixty years, his winch, his slip, his start, turning the key in his fingers, your friend runs the slide but somebody has to keep the slip, grease the winch and bring the boats down every spring, looking at you, somebody who knows what it's like to go down it, holding the key out a little towards you, not quite offered, waiting, as the slip below you and the harbour wait.
+* Let go of the ramp's edges and push off down the slip. [pushed_off] -> the_soap_run
+* Nod to Ezra, tell him after, and push off. [told_after] -> the_soap_run
+* Reach up and take the key from Ezra's fingers. [took_key] -> key_end
+
+:: the_paint_gallery
+The gallery. Narrow. Timber. Painted. Blue. Peeling. Running. Along. The tops. Of the sheds. With a rail. Iron. Waist high. And people. On it. Leaning. Over. Packed. And making. Room. For you. At the rail. In amber. And the whole. Slip. Below. From here. From top. To bottom. Shining. White. Foaming. A long. Glass. Road. To the sea.
+And the harbour. Beyond. And the boats. Round the slip's foot. And the quays. And the sea. Past. The harbour mouth. Blue. Glittering. And the whole. Regatta. Sails. Out. There. White. Racing. And the people. On the gallery. Round you. Close. Shoulder. To shoulder. In amber. Among them. Pointing. Out. Things. To you. That boat. That one. Ezra's. All of them.
+And looking. Down. At the slip's foot. And the water. There. Lower. Than before. The slip's. Last. Yards. Showing. Now. Wet. Weedy. Brown. Above the water. And the boats. Round it. Backing. Off. Further. Out. And Winifred. At the foot. Looking. At the water. And at her watch. And lifting. Her horn.
+winifred: Tide's. Running, she booms. Last. Few. Slides. Folks. Before. She's too. Shallow. At the foot.
+And the gallery. Has. A chute. At its end. Wooden. Old. For sails. Down. To the slip's head. And the people. On the gallery. Pointing. At it. And at you. Go on. Go on. The whole way. From the very top.
+And behind you. Across. The gallery. A window. In the shed's. Roof. And through it. Below. In the big shed. Ezra. Alone. Now. Back. At his boat. On the trestles. With his plane. Working. Slowly. Along. The bare half. Not. Watching. The slip. At all.
+? The narrow peeling blue-painted timber gallery runs along the tops of the sheds with a waist-high iron rail and people packed leaning over it who make room for you at the rail in amber, the whole slip below from here top to bottom shining white and foaming, a long glass road to the sea, and the harbour, boats and quays beyond with the glittering blue sea past the harbour mouth full of the whole regatta's white racing sails, the people round you shoulder to shoulder with you in amber pointing out boats to you, that one, that one, Ezra's, all of them, until looking down at the slip's foot you see the water lower than before, the slip's last yards showing wet, weedy and brown above it and the boats round it backing off further out, as the commentator at the foot looks at the water and her watch and booms through her horn that the tide's running, last few slides, folks, before it's too shallow at the foot, while an old wooden sail chute at the gallery's end goes down to the slip's head and the people on the gallery point at it and at you, go on, the whole way from the very top, and behind you across the gallery a window in the shed's roof shows the old boatbuilder alone in the big shed below, back at his boat on the trestles working slowly with his plane along its bare half and not watching the slip at all.
+* Ride the sail chute down to the slip's head for the whole run. [rode_chute] -> the_soap_run
+* Climb onto the rail to be cheered, then ride the chute down. [on_rail] -> the_soap_run
+* Go down into the big shed to Ezra at his boat. [to_ezra] -> shed_end
+
+:: the_soap_run
+And going. Down.
+{if rode_chute}
+Out of the chute. Onto the slip's head. At the very top. Sitting. Spinning. Once. And straightening. And going.
+{elif on_rail}
+Out of the chute. Onto the slip's head. At the very top. With the gallery. Still. Chanting. Behind you. And going.
+{else}
+Off the ramp. Onto the steepest bit. Dropping. Into it. Like a stone. And going.
+{/if}
+And the soap. Under you. And the speed. Coming. At once. Too much. Too fast. The stone. Under you. Gone. Only. Slip. Only. Foam. Only. Speed. And the slip. Rushing. Up. Past you. White. A blur. And the foam. Flying. Off. You. Either side. In wings. Spray. And the wind. In your face. Cold. Roaring. And the quays. Either side. A blur. Of colour. And noise. Screaming.
+And heels. Together. Arms. In. Keel. Not rudder. Let. The slip. Steer. And it steers. Straight. True. Down. The middle. Between. The rails. Faster. Faster. And the harbour. Coming. Up. At you. Blue. Huge. Growing.
+And the quays. Both sides. Not. Screaming. Now. Something. Else. A sound. Rising. With you. As you go. Down. A roar. Climbing. Higher. And higher. The faster. You go. Like. The whole harbour. Going. Down. The slip. With you.
+And Winifred's horn. At the foot. Blasting. And blasting. And her voice. Through it. Screaming. Something. Nobody. Can hear.
+And the bottom. Of the slip. The end. Of the stone. Coming. The water. There. And you. At the speed. Of.
+? The soap is under you and the speed comes at once, too much and too fast, the stone gone beneath you leaving only slip, foam and speed as the white slip rushes up past you in a blur with foam flying off you in wings of spray either side and the cold wind roaring in your face, the quays either side a screaming blur of colour and noise, and heels together, arms in, keel not rudder, you let the slip steer and it steers you straight and true down the middle between the rails faster and faster with the huge blue harbour growing as it comes up at you, while the quays on both sides send up not screams now but something else, a roar climbing higher and higher the faster you go as if the whole harbour were going down the slip with you, the commentator's horn at the foot blasting and blasting with her voice screaming through it something nobody can hear, as the bottom of the slip and the end of the stone come with the water there and you arriving at the speed of everything.
+* Keep your heels together and arms in to the very end. [kept_keel] -> run_end
+* Throw your arms up as you shoot off the end. [arms_up_end] -> run_end
+* Shout as loud as you can as you leave the stone. [shouted] -> run_end
