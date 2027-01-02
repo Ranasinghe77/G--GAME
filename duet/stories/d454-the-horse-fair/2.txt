@@ -1,0 +1,58 @@
+== 2 | The Fair | horse-fair
+
+:: the_horse_lines
+The lines. Up. The wall. Horses. Tethered. Nose. To tail. Along. The stone. And leading. The cob. Up. Past. Them. In heather. Barefoot. On the cobbles. Slow. And the horses. Turning. Their heads. To look. At you. As you. Pass. Blowing. And the dealers. By them. Turning. Too. Close. Here. An arm's. Length. Looking. At you. And at the cob. And at you.
+And a dealer. Old. In a coat. Patched. Stopping. You. With his stick. Held. Out. Level. Not. Touching. Asking. And you. Stopping. And him. Looking. At the cob's. Legs. Bending. Slowly. Running. His eye. Down. Them. And up. And at her. Front. Feet. One. Then. The other. And straightening. And looking. At you. In heather.
+And him. Saying. To the street. Loud. She's. A good. Cob. And his eyes. On you. Dry. Twinkling. And her. Handler's. Not. Bad. Either. And the whole. Line. Of dealers. Laughing. And hands. Slapping. Coats.
+And further. Up. The lines. The street. Opening. Where. The running. Starts. A space. Cleared. Cobbles. Wide. Wet. And the hill. Going. Up. From it. To the cross. And a man. Calling. Next. Horse. Up. And the mist. Lifting. Off. The roofs. Gold. Coming. Through. It.
+And down. Between. Two. Houses. A gap. An alley. Steep. Going. Down. Away. From the street. And at its bottom. Through. The mist. Silver. Wide. Flat. The river. And a track. Down. To it. Muddy. Hoofprinted.
+? An old dealer stops you with his stick held out level, not touching, asking, runs his eye down the cob's legs and tells the street she's a good cob and her handler's not bad either, and ahead the street clears for the running while an alley between two houses drops steeply to the river.
+* Lead the cob on up to where the running starts. [lines_to_run] -> the_running_street
+* Walk the cob a little further, then up to the start. [walked_more] -> the_running_street
+* Take the alley down towards the river. [lines_to_river] -> the_river_wash
+
+:: the_dealers_row
+The row. By the inn. Old. Black. And white. With a sign. Hanging. A horse's. Head. Painted. And benches. Outside. Long. And the dealers. On them. The big. Ones. In the best. Coats. With cups. Of tea. Steaming. And money. Rolled. In rubber. Bands. In their fists. And leading. The cob. Along. The row. In heather. Barefoot. And the benches. Seeing. You. And cups. Stopping. And money. Going. Back. Into. Pockets.
+And a dealer. Big. Bald. In a sheepskin. Standing. Up. From the bench. And walking. Round. The cob. Slowly. Looking. And round. You. Slowly. Not. Touching. Either. Just. Looking. And laughing. Deep. And holding. Out. His hand. Flat. Palm. Up. Asking. And Tegan. Behind. You. Saying. Slap. It. And you. Slapping. It. And the bench. Roaring.
+And him. Saying. What'll. You. Take. For her. And you. Saying. She's. Not. Yours. To sell. And him. Laughing. Harder. Not. The cob, he says. Not. The cob. And the bench. Roaring. Again. And Tegan. Going. Red. And saying. Neither. Of them. Is. For sale. And the big. Man. Bowing. Low. And sitting. Down. And buying. Her. A tea. Instead.
+And through. The inn's. Arch. Its yard. Cobbled. And a fire. Glowing. At its back. And a ringing. Of hammer. On iron.
+? At the dealers' row outside the inn a big bald dealer in a sheepskin walks slowly round the cob and round you without touching, holds out his palm, asking, and when you slap it asks what you'll take, and your friend goes red and says neither of you is for sale.
+* Drink the tea he buys Tegan, then go through the arch. [drank_tea]
+    You drink. The tea. He buys. Tegan. In heather. On the bench. Hot. Sweet. Strong. And the big. Man. Toasting. You. With his cup.
+* Slap his palm once more for luck. [slapped_again]
+    You slap. His palm. Once. More. For luck. In heather. And him. Roaring. And the whole. Row. Slapping. Their own. Palms. Loud.
+* Lead the cob straight through the inn's arch toward the hammering. [through_arch]
+    You lead. The cob. Straight. Through. The inn's. Arch. In heather. Toward. The hammering. And her. Ears. Going. Forward. At the sound.
+-> the_inn_yard
+
+:: the_inn_yard
+The yard. Through. The arch. Cobbled. Square. With stables. Round it. Old. Half. Doors. And horses'. Heads. Looking. Out. Over. Them. And the hammering. Louder. From the far. Side. Where. A gate. Stands. Open. And beyond. It. A fire. Red. In a forge. And smoke. Going. Up. Blue.
+And a groom. In the yard. Old. Washing. A horse. With a bucket. And a sponge. Stopping. And looking. At you. In heather. With the cob. And nodding. At the cob's. Front. Feet. And saying. Quietly. Idris. Should. Look. At that. Off. Fore. Before. She. Runs. And pointing. His sponge. At the forge. Gate.
+And from the street. Behind. The arch. A shout. Going. Up. And the clatter. Of a horse. Running. The hill. And the crowd. Cheering. It. Up. And a voice. Calling. Dapple. Cob. Next. Dapple. Cob. And Tegan. In the arch. Waving. Her cap. At you. Come. On. You're. Called.
+And the cob. Beside. You. Lifting. Her off. Fore. Foot. A little. Off. The cobbles. And putting. It. Down. Again. Careful.
+? In the inn yard an old groom washing a horse nods at the cob's off fore and says quietly the old farrier should look at it before she runs, while from the street a voice calls the dapple cob next and your friend waves her cap at you from the arch.
+* Lead the cob back out to the street to run when called. [yard_to_run] -> the_running_street
+* Answer the call at once and run for the street. [ran_to_call] -> the_running_street
+* Take the cob through the gate to the forge first. [yard_to_forge] -> the_forge_yard
+
+:: the_tack_stalls
+The lane. Down. The side. Of the street. Narrow. Steep. And along. It. Stalls. Trestle. Tables. Under. Canvas. Green. And on them. Tack. Piled. Saddles. Old. Leather. Dark. And bridles. Hanging. In bunches. And halters. Bright. Rope. And brasses. Round. Shining. Hundreds. On straps. Catching. The dawn. Light. Gold. And bells. Little. Brass. Tinkling. On a string. And the smell. Of leather. And soap. And oil.
+And leading. The cob. Down. The lane. In heather. Barefoot. And the stall. Holders. Looking. Up. From their. Tables. And a woman. At a stall. Of brasses. Holding. Up. A strap. With three. Brasses. On it. And bells. Asking. For her, she says. The cob. For the run. On her. Bridle. And you. Nodding. And her. Buckling. It. On. The cob's. Bridle. And the cob. Shaking. Her head. And the bells. Ringing. And the lane. Laughing.
+And a man. At the next. Stall. Old. With a tray. Of combs. And brushes. Holding. One. Out. Asking. For her. Mane. And you. Taking. It. And combing. The cob's. Long. Silver. Mane. In heather. In the lane. And it. Shining. Going. Smooth. And the stall. Holders. Watching. And one. Saying. Look. At that. Like. Silk.
+? Down the side lane of tack stalls a woman buckles three shining brasses and little bells onto the cob's bridle after you nod, and an old man holds out a brush, asking, so you comb her long silver mane in heather until it shines like silk.
+* Thank the stall holders and lead the cob on down the lane. [thanked_stalls]
+    You thank. The stall. Holders. In heather. And lead. The cob. On. Down. The lane. Her bells. Ringing. With every. Step. And her mane. Swinging. Silver.
+* Buy a brass for Tegan with a coin from the toll change. [bought_brass]
+    You buy. A brass. For Tegan. In heather. With a coin. And the woman. Wrapping. It. In paper. And saying. Lucky. One. That. Horseshoe. Round. The top.
+* Braid a ribbon into the cob's mane. [braided_mane]
+    You braid. A ribbon. Into. The cob's. Mane. In heather. Red. From the stall. And the cob. Standing. Still. For it. Eyes. Half. Shut.
+-> the_side_lane
+
+:: the_side_lane
+The lane's. Foot. Where. It. Splits. Two. Ways. And stopping. There. In heather. With the cob. Her bells. Quiet. Now. Her head. Down. And to the left. A wall. And a gate. And through. It. A forge. Yard. Smoke. And a fire. And hammering. And an old. Man's. Voice. Cursing. Softly. At a horse. To hold. Still.
+And to the right. The lane. Going. On. Down. Steep. Muddy. Between. Hedges. Out. Of the town. And at its bottom. Through. The thinning. Mist. The river. Silver. Wide. Flat. Shallow. Stones. Showing. And the sound. Of it. Over. Them. And nobody. Down. There. The bank. Empty.
+And behind. You. Up. The lane. The street. A cheer. And a voice. Far. Calling. Dapple. Cob. And the cob. Lifting. Her head. At the voice. And lifting. Her off. Fore. Foot. And putting. It. Down. Careful. And looking. At you. With her dark. Soft. Eyes.
+? At the lane's foot it splits two ways, left through a gate to the old farrier's smoking forge yard and right down a muddy lane between hedges to the wide shallow river with nobody on its bank, while far up the street a voice calls the dapple cob and she lifts her off fore carefully.
+* Take the cob left through the gate to the forge. [lane_to_forge] -> the_forge_yard
+* Let the old farrier see her foot first. [farrier_first] -> the_forge_yard
+* Take the cob right, down to the river. [lane_to_river] -> the_river_wash

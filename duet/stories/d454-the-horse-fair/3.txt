@@ -1,0 +1,41 @@
+== 3 | The Hill | horse-hill
+
+:: the_running_street
+The start. Of the running. The cobbles. Cleared. Wide. And the hill. Going. Up. In front. Of you. Steep. Steeper. Than. It. Looked. Shining. Wet. Black. Gold. Now. In the sun. Coming. Through. The mist. And the dealers. Lining. It. Both. Sides. All. The way. Up. Two. Deep. Three. Long. Coats. And hats. And sticks. And the windows. Over. Them. Open. Full. And the cross. At the top. On its steps. Grey. Far.
+And the caller. At the start. Old. In a bowler. Hat. Shouting. Dapple. Cob. And her. Handler. And turning. To look. At you. In heather. With the cob. And stopping. And taking. Off. His bowler. And holding. It. To his coat. And the street. Seeing. Him. Do it. And roaring. Laughing. All. The way. Up. The hill.
+And Mair. At the start. With her book. Looking. At the cob. Close. And at her off. Fore. And frowning. And looking. At you. And saying. Quietly. Watch. Her. Off. Fore. If she. Nods. Stop. And Tegan. Behind. You. Her cap. In both. Hands. Twisted.
+And gathering. The rope. Short. In heather. By the cob's. Head. Barefoot. On the wet. Cobbles. And the cob. Warm. Big. Beside. You. Blowing. And the hill. Going. Up. And the whole. Fair. Waiting. Silent. For the clatter.
+And Mair's. Hand. Going. Up.
+? At the start of the running the caller takes off his bowler to you and the whole hill roars, the toll keeper tells you quietly to watch the off fore and stop if the cob nods, and you gather the rope short by her head on the wet cobbles as the toll keeper's hand goes up.
+* Run the cob up the hill at a steady trot. [steady_trot] -> run_end
+* Run her up fast, as fast as she'll go. [ran_fast] -> lame_end
+* Watch her off fore as you start, ready to stop. [watched_fore] -> lame_end
+
+:: the_forge_yard
+{if to_row}
+You come through the gate from the inn yard with the cob behind you, and the groom's words still in your ears.
+{else}
+You come through the gate from the tack lane with the cob's bells ringing, and the old man at the fire turns at the sound.
+{/if}
+The yard. Small. Walled. Cobbled. Black. With soot. And the forge. At its back. Open. Fronted. Its fire. Red. Roaring. Under. A hood. And an anvil. Before it. And shoes. Hanging. On nails. Hundreds. Iron. Rusty. New. Every. Size. And a horse. Tied. In the yard. Big. Bay. Its foot. Up. On a stand. And an old. Man. By it. Bent. Not. Bending. Bent. Already. Eighty-five. In a leather. Apron. Burned. And a cap. And a rasp. In his hand. Long. Flat. Iron. Filing. The bay's. Hoof. Slowly. With one. Hand. Holding. His back. With the other.
+And him. Straightening. Slowly. As much. As he. Can. And looking. At you. In heather. In his yard. With the cob. And his eyes. Going. Wide. And then. Going. To the cob's. Feet. At once. And narrowing.
+idris: Idris, he says. Vaughan. He doesn't. Look. At you. Again. He looks. At the cob. Off. Fore, he says. Lift. It. For me. He puts. His hand. On his back. I can't. Bend. Under. Her. Now. Sixty. Years. I bent. Under. Every. Horse. At this. Fair. He looks. At you. At last. In heather. And grins. Gappy. Lift. It. For me. I'll. Tell. You. How.
+And you. Running. Your hand. Down. The cob's. Leg. As he. Says. Warm. Smooth. To the fetlock. And leaning. On her. Shoulder. And her. Lifting. Her foot. Into. Your hand. Heavy. And holding. It. Up. In heather. Bent. Over. In the forge. Yard. And Idris. Peering. At it. And taking. A pick. And flicking. Something. Out. A stone. Small. Sharp. Wedged. In her shoe. And holding. It. Up. To you. And laughing.
+? The old farrier can't bend under a horse any more and has you lift the cob's off fore for him, your hand down her warm leg to the fetlock as he tells you, and he flicks a small sharp stone out of her shoe and holds it up to you, laughing.
+* Ask Idris to show you how to hold the rasp. [asked_rasp] -> rasp_end
+* Ask him whether she is sound to run now. [asked_sound] -> run_end
+* Stay and help him finish the bay's hoof. [helped_bay] -> rasp_end
+
+:: the_river_wash
+{if to_lines}
+You come down the steep alley from the horse lines with the cob picking her way behind you on the wet stones.
+{else}
+You come down the muddy lane between the hedges with the cob's bells quiet and her head low behind you.
+{/if}
+The river. Below. The town. Wide. Shallow. Flat. Silver. In the sun. Coming. Through. The last. Of the mist. Running. Over. Stones. Brown. Round. Showing. And the sound. Of it. Everywhere. Soft. Rushing. And the bank. Here. Shelving. Gravel. And mud. Hoofprinted. Deep. Where. Horses. Have. Come. Down. For centuries. To be. Washed. And nobody. Here. Now. Nobody. At all. Every. Dealer. Up. On the hill. For the running.
+And the town. Up. Behind. You. On its hill. Roofs. And chimneys. Smoking. And the street. Going. Up. It. Hidden. And the cheers. From it. Faint. Over. The water. And the clatter. Of horses. Faint. And the caller's. Voice. Fainter. Calling. Something. A name. Dapple. Cob. Maybe. Once. And again.
+And the cob. Beside. You. Lifting. Her head. At the water. And blowing. And stepping. Forward. Towards. It. Pulling. Gently. At the rope. And stopping. At the edge. And lifting. Her off. Fore. And putting. It. Down. In the shallows. And leaving. It. There. In the cold. Water. And sighing. Long.
+? Below the town the wide shallow river runs silver over brown stones past a hoofprinted bank with nobody on it, the running street's cheers faint over the water and the caller's voice maybe calling the dapple cob, while the cob pulls gently to the edge and stands her off fore in the cold shallows with a long sigh.
+* Walk into the river with the cob. [into_river] -> wash_end
+* Stand her in the shallows and wash her legs. [washed_legs] -> wash_end
+* Lift her off fore out of the water to look at it. [looked_foot] -> lame_end
