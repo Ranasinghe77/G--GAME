@@ -1,0 +1,61 @@
+== 4 | The Beacon | breakwater-beacon
+
+:: the_beacon_plinth
+The plinth. At the wall's end. Stone. Round. Huge. Old. Blocks. Rising. Out of the sea. And the sea. Round it. On three sides. Open. Heaving. Bursting. On its stones. And the cage. On top. Iron. Black. Bars. Tall. And the lantern. Inside. Big. Brass. Cold. Unlit. And the ladder. Up. The plinth's side. Iron. Rungs. Wet. Rusty. Twelve feet. To the cage's door.
+And the crowd. Round you. At the wall's end. The bravest. Soaked. Steaming. Silent. Now. Looking. Up. At the cage. And at you. In grey. At the ladder's foot. And the harbour. Behind. The boats. Silent. Too. And the harbour front. A mile. Back. Silent. Watching.
+And Obadiah. Beside you. At the plinth. His hand. On its stone. Flat. And his face. Wet. With the sea. Or not.
+obadiah: Fifty years, he says. I climbed that. Every dusk. Lit her. Every night. He takes. Something. Out. Of his reefer. A key. Iron. Big. Old. On a ring. With a brass tag. Worn. Smooth. And holds it. In his hand. Looking. At it. Tomorrow. Somebody else. Lights her. He looks. At you. In grey. At his plinth. Or nobody.
+And the ladder. Over you. Going. Up. To the cage. And the sea. Bursting. Round the plinth. And the spray. Over the cage. And the whole harbour. Waiting. To see. Somebody. Up there.
+And the key. In his hand.
+? The huge round old stone plinth at the wall's end rises out of the sea that heaves and bursts round it open on three sides, its tall black barred iron cage on top round a big cold unlit brass lantern, and the wet rusty iron rungs of the ladder go twelve feet up its side to the cage's door, as the bravest of the crowd round you at the wall's end stand soaked, steaming and silent now looking up at the cage and at you in grey at the ladder's foot, the boats in the harbour behind silent too and the harbour front a mile back silent and watching, while the old warden beside you lays his hand flat on the plinth's stone with his face wet with the sea or not, saying fifty years he climbed that every dusk and lit it every night, taking an old big iron key on a ring with a worn smooth brass tag out of his reefer and holding it in his hand looking at it, tomorrow somebody else lights it, looking at you in grey at his plinth, or nobody, with the ladder going up over you to the cage, the sea bursting round the plinth, the spray over the cage, the whole harbour waiting to see somebody up there, and the key in his hand.
+* Climb the ladder into the beacon's cage. [climbed_cage] -> cage_end
+* Climb the ladder with the crowd counting the rungs aloud. [crowd_counted] -> cage_end
+* Hold out your hand for Obadiah's key. [took_key] -> key_end
+
+:: cage_end
+You climb the iron ladder into the beacon's cage at the tip of the breakwater and stand in it over the open sea, and the whole mile of wall behind you and every boat in the harbour roars.
+{if crowd_counted}
+The crowd counts every rung aloud as you climb, one, two, three, all the way to twelve, louder each time, until the last number is a roar.
+{elif down_steps}
+You come up the ladder from the boat ledge below, out of the calm water side, and the crowd on the wall above sees you rise up the plinth's side into the spray and screams.
+{/if}
+And the cage's door. Iron. Barred. Swinging. Open. And stepping. In. In grey. And standing. Inside. The bars. Round you. Black. Tall. Cold. Wet. And the lantern. Beside you. Brass. Big. And the sea. Below. All round. Open. Heaving. Bursting. On the plinth. And the spray. Coming. Up. Through the bars. Over you. White. And the wind. Roaring. Through the cage. And you. Holding. The bars. In grey. At the very end. Of everything.
+And turning. To the harbour. And your arms. Going. Up. Between. The bars.
+And the roar. From the wall's end. Below you. The bravest. Soaked. Screaming. And back. Along the wall. The whole mile. Of it. Its walkers. Strung. Out. All the way. To the hut. And beyond. Roaring. Each one. As they see you. A wave. Of sound. Coming. Back. Along the wall. To the land. And the harbour. Its boats. Every one. Sounding. Its horn. And the launch. Below. Its bell. And the harbour front. A mile. Away. Roaring. Faint. Over the water.
+And below. At the plinth's foot. Obadiah. Looking. Up. At you. In his cage. And taking. His cap. Off. And holding it. Up. To you.
+And Pet. Beside him. Blowing. Her whistle. One long. Blast. And crying. And laughing.
+And Gwendolen. Soaked. In her green hat. Shouting. At the sea. Told you.
+And the whole town talks of the woman in gull grey in the beacon's cage for the rest of the year, and the next walk day the crowd is twice as big and every one of them walks the wall top through the spray, and you lead them again, in grey, to the cage.
+!end the_beacon_cage
+
+:: key_end
+The old warden gives you the key to the beacon at the breakwater's tip and asks you to keep the wall after him.
+{if looked_oldest}
+You think of the brown faded photograph in the hut of a tall thin laughing man of thirty at the front of the walk, and here he is, at the end of it, holding out the key.
+{/if}
+And the key. In his hand. Iron. Heavy. Old. Cold. And holding out. Your hand. In grey. And him. Looking. At it. And at you. And putting. The key. In it. And closing. Your fingers. Round it. With his. Asking. First. With a look. And you. Nodding. And his hand. Shaking. And warm.
+obadiah: Every morning, he says. Walk her. Check the stones. Every dusk. Light her. He looks. Up. At the cage. And on walk day. He smiles. Lead them. Like you did.
+And the crowd. Round you. At the wall's end. Seeing. The key. In your hand. And going. Silent. And then. One. By one. Clapping. Slowly. Then. All of them. And the clapping. Going. Back. Along the wall. Without. Anyone. Knowing. Why. To the hut. And the land.
+And Obadiah. Giving you. His cap. Too. Taking it. Off. His head. Wet. Old. With its badge. Tarnished. And putting it. On yours. Asking. With his eyebrows. And you. Nodding. And the crowd. Roaring.
+And climbing. The ladder. With the key. In grey. In the cap. To the cage. And unlocking. The lantern. And lighting it. As the sky. Darkens. Out at sea. And its light. Coming. On. Warm. Then. Bright. Over the sea. And the harbour. And the wall. And Obadiah. Below. Watching it. Come. On. For the first time. Not. From up there.
+And every morning after that you walk the breakwater in your gull grey swimsuit and the old warden's cap checking the stones, and every dusk you climb to the cage and light the beacon, and every walk day you lead the whole town out along the wall top through the spray, while Obadiah sits on the bench by the middle light with a flask of tea, watching you go.
+!end the_wardens_key
+
+:: ledge_end
+You slip off the boat ledge into the calm harbour water and swim away from the breakwater alone to a little beach, where no one on the wall can see you.
+And sitting. On the ledge's edge. In grey. Your feet. In the water. Cold. Green. And sliding. Off. Into it. And under. Silent. Green. Clear. Cold. And the wall. Beside you. Huge. Grey. Going. Down. Into the dark. Weed. Waving. And up. Gasping. And swimming. Away. From the wall. Out. Into the harbour mouth. Calm. Sheltered. And the wall. Behind you. Its top. Bursting. White. And its crowd. On it. Looking. For you. Along the ledge. And not. Seeing. A head. In the water. Going. Away.
+And swimming. On. Across. The harbour mouth. Slow. Strong. In grey. And the beach. Coming. Nearer. Pale. Small. Under the cliff. Sand. And shells. And a rock. Flat. At its side. And nobody.
+And wading. Out. Onto it. Dripping. In grey. And sitting. On the flat rock. In the sun. Which has come. Out. Here. Under the cliff. Warm. And the breakwater. Across. The water. A long. Grey. Line. With its crowd. Tiny. And its spray. And its beacon. And all of them. Looking. Somewhere else.
+And nobody. Knowing. Where you are. Nobody. At all. Just. The beach. And the rock. And the sun. And a gull. Grey. Like you. Landing. On the sand. Looking. At you. And walking. Away.
+And it's the freest you have ever felt.
+And you sit alone on the little beach under the cliff in your gull grey swimsuit until the walk is long over and the crowd has gone home, and at dusk you see the beacon come on at the breakwater's tip, and know that Obadiah climbed to it one more time, and when you swim back across the harbour mouth in the last light he is sitting on the boat ledge waiting with a towel, saying only: Told you. Nobody saw.
+!end the_landing_ledge
+
+:: turned_end
+The sea rises and the walk is turned back halfway, and you walk the long wall home beside the old warden with the whole town behind you.
+And turning. At the middle light. In grey. Soaked. And facing. The crowd. Coming. Through the gap. And raising. Your arms. And calling. Back. And Pet. Blowing. Her whistle. Three times. Turn back. And the crowd. Sighing. Loud. And then. Cheering. You. Anyway. And turning.
+And walking. Back. Along the wall top. At the front. Again. Now. Leading them. Home. With Obadiah. Beside you. And the gap. Again. Bigger. Now. The waves. Over it. Every one. And Gwendolen. Below. On her walkway. Calling. The sevenths. Up. To you. And you. Leading. The crowd. Through. In the lulls. In threes. In fours. Every one. Safely.
+And it's sad. It is. The beacon. Out there. Behind you. Farther. Now. With every step. Black. Tiny. In the spray. Unreached. And Obadiah's. Last walk day. Turned. At halfway. For the first time. In fifty years.
+And it's lovely. Because Obadiah. Walked. Beside you. All the way. Back. Slowly. His stick. Tapping. And told you. About every stone. Which ones. He'd reset. Which storm. Broke. The gap. Which walk day. It snowed. And the crowd. Walked. Behind you. Close. Quiet. Listening. To him. And at the landward end. Under the bunting. The band. Was still. Playing. And the whole town. Was there. And cheered. Obadiah. For fifty years. And he took. His cap. Off. And held it. Up. And then. Turned. To you. In grey. And put it. On your head. Asking. First. With a look. And said: Next year. To the end.
+And you walk the long wall home beside the old warden in your gull grey swimsuit at the front of the whole town, and the next walk day, on a calm bright morning, you walk it all the way to the beacon with Obadiah beside you and Pet beside him, past the hut for the first time, all three of you, with the whole town behind.
+!end the_turned_walk
