@@ -1,0 +1,53 @@
+== 2 | The Ovens | bakery-ovens
+
+:: the_bakehouse
+The bakehouse. Long. Low. Vaulted. Brick. Black. With two. Hundred. Years. Of heat. And along. One. Wall. The ovens. Two. Great. Brick. Domes. Built. Into. The wall. With iron. Doors. Black. Round. And one. Open. And inside. It. Glow. Orange. White. Deep. And shelves. Of loaves. Rising. On the floor. Of it. Far. Back.
+And down. The middle. Of the room. A table. Huge. Wood. Scrubbed. White. And covered. In dough. Rows. Of it. Shaped. Round. Long. Plaited. Under. Cloths. And bakers. At it. Three. In white. Working. Fast. Slapping. Folding. Cutting. And looking. Up. As you. Come. In. In cinnamon. And their hands. Stopping. In the dough. And one. Saying. Something. Under. His breath. And all. Three. Laughing.
+And on the wall. Peels. Long. Wooden. Paddles. Flat. On poles. Ten. Feet. Long. Hanging. On hooks. Smooth. Pale. Worn. Thin. And in the corner. A ladder. Going. Up. Through. A hatch. Into. The dark. Above. And flour. Drifting. Down. Through. The hatch. Slowly. In the light. Like. Snow.
+And at the open. Oven. An old. Man. In the glow. On a stool. Eighty-six. Small. Bent. Bald. In a white. Apron. Over. A white. Shirt. With its sleeves. Rolled. And his arms. Thin. Brown. Spotted. And a peel. Across. His knees. Long. Dark. Old. Older. Than the others. And him. Turning. On his stool. And looking. At you. Through. The glow. In cinnamon. On his floor.
+? In the long vaulted bakehouse three bakers at the great dough table stop with their hands in the dough and laugh, flour drifts like snow through a hatch above a ladder in the corner, and at the glowing open oven an old man turns on his stool with a dark old peel across his knees to look at you.
+* Go to the old man at the open oven. [to_oven] -> the_oven_mouth
+* Say good morning to the bakers at the table, then go to the oven. [greeted_bakers] -> the_oven_mouth
+* Climb the ladder through the hatch into the flour loft. [to_loft] -> the_flour_loft
+
+:: the_oven_mouth
+The oven's. Mouth. Close. The heat. From it. Enormous. On your face. On your arms. On your cinnamon. Dry. Stinging. And the glow. Inside. Deep. The bricks. White. Hot. Curved. Over. The floor. Of the oven. And the loaves. On it. Far. Back. Rows. Rising. Going. Gold. And the old. Man. On his stool. Beside it. Looking. Up. At you. And his eyes. Blue. Watering. In the heat. Or something.
+walter: Walter, he says. Keast. Seventy. Years. At this. Oven. He looks. At you. In cinnamon. Well. In seventy. Years. He laughs. Dry. Wheezing. Nobody's. Ever. Come. To my. Oven. Dressed. For it. He lifts. The peel. Off. His knees. Long. Dark. Heavy. And holds. It. Towards. The oven. And his arms. Shaking. And lowers. It. Again. Back. There, he says. The first. Batch. The back. Row. I can't. Reach. Her. Now. Can't. Draw. A full. Peel. From the back. Arms. He shakes. His head. And sniffs. And frowns. At the oven. And sniffs. Again. Jenifer's. Nose, he says. Is. Right. Bless. Her.
+And Lowenna. Behind. You. Pale. Under. Her flour. And the bakers. At the table. Going. Quiet. Listening.
+And through. A door. To one. Side. Half. Open. A room. Warm. Dim. Shelves. Of dough. Rising. Under. Cloths. The proving. Room. And through. Another. Door. On the other. Side. Racks. Tall. Iron. By an open. Window. And loaves. Cooling. On them. From the night's. Bake. And the cool. Air. From the window. Coming. In.
+? At the oven's enormous mouth the old master baker says seventy years and nobody has come to his oven dressed for it, lifts his dark old peel and lowers it shaking because he can't draw a full peel from the back row now, and sniffs and admits the café owner's nose is right.
+* Take the peel from Walter, asking, and reach for the back row. [took_peel] -> the_proving_room
+* Ask Walter what you can do to save the batch. [asked_save] -> the_proving_room
+* Step back to the cool window and the cooling racks to breathe. [to_racks] -> the_cooling_racks
+
+:: the_proving_room
+{if took_peel}
+You take the long dark peel from the old master baker after he nods, and push it deep into the glow to the back row, and draw it out heavy and shaking with a row of loaves on it, dark at their tops, not yet black, and he cries out, there, there she is.
+{else}
+The old master baker tells you to fetch the second batch from the proving room, quick, so it can go in the moment the first comes out.
+{/if}
+The proving. Room. Small. Dim. Warm. Warm. Like. A summer. Afternoon. Close. Damp. And sweet. And the shelves. Round. The walls. Wooden. And on them. Dough. Rising. Under. Cloths. White. Damp. Breathing. Almost. Moving. Slowly. Swelling. And lifting. A cloth. In cinnamon. And under it. Loaves. Round. Pale. Soft. Domed. Ready. And touching. One. With your finger. Gently. And it. Springing. Back. Slowly. Like. Walter. Said. It. Should.
+And Lowenna. In the door. Behind. You. With a board. Long. For carrying. And the two. Of you. Lifting. The loaves. Onto. It. One. By one. Soft. Heavy. Warm. Cold. At once. And her. Laughing. Nervously. And flour. Going. Everywhere. On your cinnamon. On your arms. White. And her. Saying. You. Look. Like. A bun. Now. A cinnamon. Bun. With sugar.
+And carrying. The board. Between. You. Out. Of the proving. Room. Back. To the ovens. And the bakers. At the table. Clapping. As you. Come. And Walter. On his stool. Holding. Out. His hands. For the board. And the oven. Door. Open. Glowing.
+? In the small warm proving room you lift the cloths off loaves domed and ready, touch one and feel it spring slowly back as the old baker said it should, and carry them on a long board with your friend, floured white till she says you look like a cinnamon bun with sugar.
+* Slide the second batch into the oven with Walter. [slid_batch]
+    You slide. The second. Batch. Into. The oven. With Walter. In cinnamon. On the peel. One. Row. At a time. And him. Guiding. Your hands. Deep. And the door. Clanging. Shut.
+* Hand the board to Walter and let him load it. [handed_board]
+    You hand. The board. To Walter. In cinnamon. And him. Loading. It. Slowly. Shaking. One. Loaf. At a time. And not. Dropping. One.
+* Dust the flour off yourself over the table. [dusted_flour]
+    You dust. The flour. Off. Yourself. Over. The table. In cinnamon. And a white. Cloud. Going. Up. And the bakers. Coughing. And laughing.
+-> the_first_batch
+
+:: the_cooling_racks
+The racks. By the window. Tall. Iron. Shelves. And on them. Loaves. Of the night. Cooling. Brown. Gold. Crackling. As they. Cool. Tiny. Sounds. Like. Rain. On a roof. And the window. Open. Wide. And the air. Coming. In. Cool. Soft. Midsummer. Night. Air. Onto. You. In cinnamon. After. The heat. And leaning. On the sill. Breathing.
+And through. The window. The square. Below. The market. Square. Dark. Blue. Cobbled. And in the middle. The fountain. Stone. Old. Its water. Running. Silver. And round it. The queue. People. Forty. In blankets. In coats. On folding. Chairs. With flasks. Talking. Low. Laughing. Waiting. And Jenifer. Among. Them. With her tray. Of cups. And the windows. Round. The square. Lit. More. Now. Faces. In some.
+And somebody. In the queue. Looking. Up. At the bakery. Window. Lit. And seeing. You. In it. In cinnamon. And pointing. And the queue. Turning. Round. Forty. Faces. Up. At you. In the window. And a cheer. Going. Up. Small. In the dark. And a flask. Raised.
+And behind. You. In the bakehouse. Walter. Shouting. Now. Draw. Her. Now. And the clang. Of the oven. Door. And a cloud. Of smoke. Coming. Out. Of it. Grey. And the smell. Of burning. Sharp. And the bakers. Running.
+? At the cool open window by the racks of crackling loaves you lean on the sill above the square, where forty people in blankets wait round the fountain, and the queue turns and raises a flask to you in the window as behind you the old baker shouts to draw her now and grey smoke comes out of the oven.
+* Run back to help at the smoking oven. [ran_oven]
+    You run. Back. To help. At the smoking. Oven. In cinnamon. And Walter. Shouting. Peel. Peel. And a baker. Pushing. One. Into. Your hands.
+* Wave to the queue, then run back to the oven. [waved_queue]
+    You wave. To the queue. In cinnamon. Once. Fast. And run. Back. To the oven. And the queue. Cheering. Behind. You. At the empty. Window.
+* Take a cooling loaf off the rack to carry out in case. [took_loaf]
+    You take. A cooling. Loaf. Off. The rack. In cinnamon. In case. Warm. Crackling. In your hands. And run. Back. With it. To the oven.
+-> the_first_batch
