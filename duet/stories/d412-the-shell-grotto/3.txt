@@ -1,0 +1,47 @@
+== 3 | The Heart of the Hill | grotto-heart
+
+:: the_dome_chamber
+{if nodded_each}
+You nod to every visitor you pass on the way in, in blue, one by one, and every one nods back, and some bow, and one old man takes off his hat.
+{/if}
+The dome. Round. High. Every inch. Shells. Rising. In rings. Up. And up. To the skylight. Round. Glass. At the top. Open. To the night. Deep. Blue. And one star. In it. And round the skylight. Rays. Of shells. Pink. Gold. White. A sun. And in the middle. Of its ring. Tiny. A cowrie. Pale. Glinting. Osgood's.
+And below. In the floor. The pool. Round. Clear. Still. Deep. Cold. Shell-edged. Fed. By a trickle. From the wall. And lit. From above. By the skylight. Blue. And from round. Its edge. By candles. In shells. Dozens. Gold. On the water. And the water. Glowing. Blue. Gold. Shimmering. On the shells. All round. The dome. Moving. Like the sea.
+And the visitors. Coming. In. From the tunnels. Slowly. One. By one. With their candles. In a line. Round the pool's edge. And out. Again. By another tunnel. A slow. Round. Procession. Round the pool. Three hundred.
+And steps. Shell. Going. Down. Into the pool. And a seat. In it. Carved. Stone. Under the water. Where the guest. Sits.
+And Honor. At the tunnel mouth. With her clicker. Nodding. At you. And the steps.
+honor: Whenever you're ready, she says. Softly. They'll come. Round. All night.
+? The high round dome is shells every inch, rising in rings up to a round glass skylight open to the deep blue night with one star in it, ringed by pink, gold and white shell rays like a sun with a tiny pale glinting cowrie in the middle of its ring, the old shell keeper's, and below in the floor the round clear still deep cold shell-edged pool is fed by a trickle from the wall and lit blue from the skylight and gold by dozens of candles in shells round its edge so the water glows blue-gold and shimmers on the shells all round the dome like the sea, as visitors come slowly in one by one from the tunnels with their candles in a line round the pool's edge and out again by another tunnel, a slow round procession of three hundred, with shell steps going down into the pool to a carved stone seat under the water where the guest sits, and the steward at the tunnel mouth with her clicker nods at you and the steps, saying softly whenever you're ready, they'll come round all night.
+* Walk down the shell steps and sit in the pool's stone seat. [sat_pool] -> pool_end
+* Look up at the skylight until you find Osgood's cowrie, then go in. [found_cowrie] -> pool_end
+* Walk once round the pool with the procession, then go in. [walked_round] -> pool_end
+
+:: the_spring_source
+{if mirror_eyes}
+You look at yourself in the serpent's old mirror eyes in blue, twice, shimmering in the candlelight among the shells, and then go on down to the spring.
+{elif to_spring}
+You duck through the low arch off the bat passage in blue, away from the procession, towards the trickle and the muttering.
+{/if}
+The spring. A chamber. Small. Round. Low. And the water. Coming. Out. Of the rock. Clear. Cold. Bright. In a thread. Into a basin. Of shells. Round. Scallops. Big. Overlapping. Like petals. And the water. In it. Clear. To the bottom. And spilling. Over. Into a channel. Running. Away. Under the shells. To the dome. To the pool.
+And Osgood. On a stool. By the basin. With his lamp. And a tray. Of shells. On his knees. And his knife. And a slab. Of lime. On the wall. Where some shells. Have fallen. A gap. Pale. In the pattern. And him. Peering. At it. Through his glasses. And his magnifier. And not. Seeing.
+osgood: Fell. This morning, he says. Without looking round. Three. Tiny. Pink. Periwinkles. He holds. Up. The knife. With one. On it. And his hand. Shaking. A little. Fifty years. And now. I can't. See them. To put them. Back.
+And he turns. And looks. At you. In blue. In his chamber. And holds. Out. The knife. With the shell. On it. And his other hand. Open. For yours.
+osgood: Hands, he says. Steady. Eyes. Sharp. You could. Keep her.
+And from the dome. Through the channel. The murmur. Of the procession. And from outside. Faint. Through the hill. A rumble. Thunder. Far. And Honor's voice. On a radio. Somewhere. Crackling. Storm's coming. Faster.
+And the lamp's flame. Shivering.
+? The spring comes out of the rock of a small low round chamber in a clear cold bright thread into a basin of big overlapping scallop shells like petals, clear to the bottom and spilling over into a channel running away under the shells to the dome and the pool, and the old shell keeper sits on a stool by the basin with his lamp, a tray of shells on his knees, his knife and a slab of lime by a pale gap in the pattern on the wall where some shells have fallen, peering at it through his glasses and magnifier and not seeing, saying without looking round that three tiny pink periwinkles fell this morning, holding up the knife with one on it in a slightly shaking hand, fifty years and now he can't see them to put them back, then turns to look at you in blue in his chamber and holds out the knife with the shell on it and his other hand open for yours, saying steady hands, sharp eyes, you could keep it, while the procession murmurs from the dome through the channel and faint thunder rumbles far off through the hill as the steward's voice crackles on a radio somewhere that the storm is coming faster and the lamp's flame shivers.
+* Take the knife and set the pink shell into the gap. [took_knife] -> knife_end
+* Take the knife and ask Osgood to teach you every pattern. [asked_teach] -> knife_end
+* Watch the lamp flame shiver as the thunder comes. [watched_flame] -> candles_end
+
+:: the_skylight_shaft
+{if up_crack}
+You climb the bare crack beside the serpent's head in blue, footholds cold and worn, up out of the candlelight into the dark towards the star.
+{/if}
+The shaft. Narrow. Round. Rock. Then. Brick. Old. Damp. Mossy. Going. Up. And the footholds. Cut. Worn. And climbing. In blue. Hand. And foot. Up. And the air. Colder. Fresher. Wetter. And the sound. Of leaves. Above. Moving. In the wind. And the owl. Closer. And the star. Bigger.
+And a side. Opening. In the shaft. A window. Round. Small. Barred. And through it. Below. The dome. The skylight. From above. And through the skylight's glass. Down. The pool. Glowing. Blue. Gold. And the procession. Tiny. Round its edge. Candles. Moving. Slowly. Round. And round. Waiting. For the guest. And the guest. Not there. Up here. Looking. Down. At them. Through two windows.
+And on. Up. And the top. Of the shaft. A grating. Iron. Old. Rusted. Lifted. Easily. And out. Into the night. Into a wood. On the hilltop. Dark. Trees. Beech. Huge. Silver. Trunks. And leaves. Rushing. Over you. In the wind. And the sky. Through them. Deep. Blue. Stars. And a flash. Far. Lightning. Silent. Over the hills.
+And in the wood. A little way. A seat. Stone. Carved. In a niche. Of rock. With a roof. Of shells. Old. Half fallen. Moss. Growing. Over it. The hermit's seat. Facing. Out. Through the trees. Over the valley. Dark.
+? The narrow round shaft climbs from rock to old damp mossy brick with worn cut footholds, and you climb in blue hand and foot into colder, fresher, wetter air with leaves moving in the wind above, the owl closer and the star bigger, past a small round barred window in the side of the shaft through which you see below the dome's skylight from above and down through its glass the pool glowing blue and gold with the tiny procession of candles moving slowly round its edge, waiting for the guest who isn't there but up here looking down at them through two windows, and on up to the top where an old rusted iron grating lifts easily and you come out into the night in a wood of huge silver-trunked beeches on the hilltop with leaves rushing over you in the wind and deep blue starry sky through them, a far silent flash of lightning over the hills, and a little way into the wood an old carved stone seat in a niche of rock under a half-fallen mossy roof of shells, the hermit's seat, facing out through the trees over the dark valley.
+* Sit in the hermit's seat and look out over the valley. [sat_seat] -> hermit_end
+* Look back down through the grating at the procession below. [looked_grating] -> hermit_end
+* Lie back on the moss by the seat and watch the stars. [lay_moss] -> hermit_end
