@@ -1,0 +1,47 @@
+== 2 | The Pitch | quoits-pitch
+
+:: the_pitch_side
+The pitch. Side. On the grass. By the near. Square. Of clay. And close. To. The clay. Grey. Wet. Smooth. Like. Butter. And the pin. Iron. Black. In it. And quoits. Lying. Round it. Half. Sunk. In the clay. Rings. Iron. Dark. Heavy. Each. One. Bigger. Than your. Hand. Spread. And a man. Stooping. To pull. Them. Out. With a sucking. Sound. And wiping. Them. On a rag.
+And the teams. On benches. Along. The pitch. Blue. Shirts. Ours. Green. Shirts. Theirs. Men. And women. Old. Middle. Aged. With clay. On their hands. And cider. At their feet. And all. Of them. Looking. At you. In damson. At the pitch. Side. And the green. Shirts. Nudging. Each other. And a big. Man. In green. Their. Captain. Shaking. His head. Slowly. And laughing.
+And it's. Half. Time. Almost. Fourteen. All. And Letty. Beside. You. Pointing. Round. With her clay. Hands.
+letty: Three. Things. Before. You. Throw, she says. She points. Over. The wall. At the fire. In the open. Door. The forge. Enoch. Made. Every. Quoit. Here. He'll. Tell. You. Which. Ones. Fly. She points. Down. The pitch. At the far. Square. Of clay. Or. Go. And feel. The clay. That's. What. Morwenna's. Worried. About. She points. Down. The garden. Past. The river. Or. Go. Down. The river. Path. And get. Your. Nerve. Nobody. Goes. Down. There. During. The match.
+? Both teams on the benches along the pitch are staring at you in damson, the visiting captain is shaking his head and laughing, and your friend points you three ways before you throw: the forge, the far square of clay or the river path.
+* Go over the wall to the forge and the old smith. [to_forge] -> the_forge
+* Walk down the pitch to the far square of clay. [to_clay] -> the_clay_bed
+* Slip down the river path for a moment alone. [to_river] -> the_river_path
+
+:: the_forge
+The forge. Through. A gate. In the wall. Dark. Inside. Low. Black. Beamed. Hot. And the fire. In the hearth. Orange. White. At its core. Roaring. Under. A hood. Of brick. And an anvil. Before it. Black. Huge. Shining. On top. Where. Sixty. Years. Of hammers. Have. Struck. And on the walls. Tongs. Hammers. Rings. Of iron. Hanging. Quoits. Rows. Of them. New. Black. And old. Rusty. Brown.
+And an old. Man. At the anvil. Eighty-six. Short. Wide. Bald. In a leather. Apron. Burned. And holes. In it. And his arms. Thick. Still. Bare. To the shoulder. Scarred. With burns. Old. White. And a ring. Of iron. Red. Hot. In his tongs. On the anvil. And a hammer. In his other. Hand. Raised. Halfway. And stopping. And lowering. It. And breathing. And looking. Up. At you. In damson. In his doorway.
+enoch: Enoch, he says. Carew. He looks. At you. In the fire's. Light. Well, he says. Well. Well. He looks. At the ring. On the anvil. Cooling. Going. Dark. And at his hammer. Arm. Can't. Get. Her. Up. High. Enough. Now, he says. To shape. Her. Proper. He puts. The hammer. Down. And takes. A quoit. Off. The wall. Old. Black. Smooth. Worn. And hands. It. To you. Asking. This. One. Made. Her. Forty. Years. Ago. Best. I ever. Made. Flies. Like. A bird. Throw. Her. Last.
+And taking. The quoit. In damson. Heavy. Cold. Smooth. Perfect. In your hand.
+? In his forge the old smith lowers his hammer because his arm can't lift it high enough to shape the iron now, and hands you an old black quoit he made forty years ago, the best he ever made, to throw last.
+* Thank Enoch and promise to throw his quoit last. [promised_quoit]
+    You thank. Enoch. And promise. To throw. His quoit. Last. In damson. And him. Nodding. And picking. Up. His hammer. Again. And not. Lifting it.
+* Ask Enoch to let you lift his hammer, just once. [lifted_hammer]
+    You ask. Enoch. To let. You. Lift. His hammer. Just. Once. In damson. And him. Handing. It. Over. And you. Lifting. It. Heavy. Huge. And bringing. It. Down. On the ring. Clang. And the sparks. Going. Up. Round you.
+* Hold the quoit up to the firelight to look at it. [held_quoit]
+    You hold. The quoit. Up. To the firelight. In damson. And the iron. Glowing. At its edges. Smooth. As glass. And his mark. On it. Small. A letter. Stamped. Forty. Years. Ago.
+-> the_first_leg
+
+:: the_clay_bed
+The far. Square. Walking. Down. The pitch. To it. In damson. Barefoot. Eleven. Yards. Between. The benches. And both. Teams. Watching. You. Walk. The whole. Way. And kneeling. By the square. On the grass. And the clay. Here. Not. Wet. Like. The near. One. Grey. Pale. Cracking. At its edges. In the heat. Hard. And the pin. In it. Black. And quoits. Lying. On the clay. Not. In it. Bouncing. Off. It. Leaning. On the pin.
+And laying. Your hand. On the clay. Flat. In damson. Warm. Hard. Like. A pot. Left. In the sun. And pressing. And it. Not. Giving. At all. And both. Teams. Watching. You. Kneel. There. And laughing. And the green. Captain. Calling. Down. The pitch. It's. Not. Going. To bite.
+And Morwenna. At the window. Seeing. You. Kneel. And calling. To a man. At the bar. And him. Coming. Out. With a bucket. Water. And a watering. Can. Tin. Old. And handing. It. To you. Asking. And Morwenna. Calling. From the window. Wet. It. For us. Go. On. Half. Time. Rules.
+? You kneel in damson at the far square of clay and find it dry and hard as a pot left in the sun, while the visiting captain calls down the pitch that it won't bite, and the landlady sends out a watering can, asking, to wet it at half time.
+* Water the clay square slowly and evenly. [watered_clay]
+    You water. The clay. Square. Slowly. Evenly. In damson. And it. Darkening. Under. The water. And softening. And the garden. Cheering. Every. Pass. Of the can.
+* Tread the water into the clay with your bare feet. [trod_clay]
+    You tread. The water. Into. The clay. With your bare. Feet. In damson. Slowly. Round. The pin. And it. Softening. Squelching. Cool. Under. You. And both. Villages. Roaring. With laughter.
+* Pour the whole can on at once and stand back. [poured_can]
+    You pour. The whole. Can. On. At once. In damson. And stand. Back. And the clay. Drinking. It. Down. And going. Dark. And the green. Captain. Slapping. His forehead.
+-> the_first_leg
+
+:: the_river_path
+The path. Down. Past. The garden's. End. Through. A gap. In the hedge. And the river. There. Brown. Slow. Warm. And the path. Along it. Narrow. Dusty. Under. Alders. And the noise. Of the garden. Going. Quiet. Behind. You. Fast. And walking. Along. In damson. Barefoot. On the warm. Dust. And the river. Beside. You. Moving. Slow. And a fish. Rising. Somewhere. And the rings. Going. Out.
+And round. A bend. The mill. Old. Stone. Empty. Its wheel. Gone. Just. The axle. Rusted. In the wall. And beside it. The mill. Race. A channel. Of stone. Wide. Smooth. Old. Where. The water. Once. Ran. Down. To the wheel. Dry. Now. Mostly. A trickle. Only. At the bottom. Clear. Over. The stone. And the stone. Warm. Gold. In the evening. Sun. And nobody. Here. Nobody. At all.
+And standing. On the edge. Of the race. In damson. And the garden. Far. Behind. A cheer. Faint. Through. The alders. And a voice. Calling. Half. Time. Faint. And somewhere. Under. It. A clang. Of iron. From the forge.
+? Round a bend in the river path the old mill stands empty with its wheel gone, and its stone race lies dry and warm and gold in the evening sun with nobody there at all, while a faint cheer calls half time far behind.
+* Go back to the garden before the second half starts. [back_second] -> the_second_leg
+* Stand a moment longer on the warm stone, then run back. [stood_longer] -> the_second_leg
+* Climb down into the mill race and stay. [into_race] -> mill_end

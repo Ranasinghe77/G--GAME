@@ -1,0 +1,68 @@
+== 3 | The Legs | quoits-legs
+
+:: the_first_leg
+{if to_forge}
+You come back over the wall from the forge with the old smith's forty-year-old quoit heavy in your hand, and the garden sees what you're carrying and goes quiet.
+{else}
+You come back up the pitch from the far square with clay on your feet to your ankles, grey to the ankle on damson, and the garden whistles.
+{/if}
+Half. Time. Over. And Morwenna. Out. Of the bar. Now. On the pitch. With a quoit. And the teams. On their benches. And the score. Chalked. On a board. On an apple. Tree. Fourteen. All. And the first. Leg. Of the second. Half. Starting. And you. On the bench. With Letty. In blue. Shirts. In damson. Among. Them. Barefoot.
+And the throws. Going. Up. And down. The pitch. Each. Thrower. In turn. Stepping. To the clay. And swinging. And the quoit. Spinning. Flat. Dark. Through. The air. And landing. Thunk. And the clay. Splashing. And a man. With a string. Measuring. To the pin. And calling. And the chalk. Squeaking. On the board. Fifteen. Fourteen. Fifteen. All. Sixteen. Fifteen.
+And Letty. Throwing. Her hands. Shaking. And her quoit. Landing. Wide. And her. Sitting. Down. Hard. Beside. You. And swearing. Softly. And laughing. And leaning. Her head. On your shoulder. For a moment.
+And over. The wall. The forge. Fire. Still. Glowing. And the hammer. Ringing. Once. And stopping. And Enoch. In his doorway. Leaning. Watching. The pitch. Over. The wall. His arms. Folded. And looking. At you.
+? The second half starts at fourteen all, the throws go up and down the pitch and the chalk squeaks on the board, your friend's shaking throw lands wide, and the old smith leans in his forge doorway over the wall, watching you.
+* Stay on the bench with Letty and wait for your throws. [stayed_bench] -> the_second_leg
+* Cheer every village throw from the pitch side. [cheered_throws] -> the_second_leg
+* Slip back over the wall to Enoch at the forge. [back_to_forge] -> smith_end
+
+:: the_second_leg
+{if to_river}
+You come back up the river path at a run in damson with dust to your ankles, and slide onto the bench beside Letty just as the second leg begins, and she grabs your arm.
+{/if}
+The second. Leg. And the light. Going. Gold. Now. Low. Through. The apple. Trees. And the pitch. Striped. With shadow. And the score. On the board. Eighteen. Seventeen. To them. And the green. Shirts. Loud. Singing. And ours. Quiet. And Morwenna. Throwing. Big. Slow. Underarm. And her. Quoit. Going. Up. High. And turning. And dropping. Thunk. Against. The pin. Leaning. And the garden. Roaring. Close. Measured. Eighteen. All.
+And then. Theirs. And ours. And theirs. Twenty. To them. And us. One. Point. Behind. And the green. Captain. Standing. On his bench. Arms. Up. One. More. He shouts. One. More.
+And Morwenna. Turning. On the pitch. And looking. At you. In damson. On the bench. And crooking. One. Finger. And the garden. Seeing. Her. Do it. And going. Silent. Bench. By bench. From the pitch. Out. To the gate. And the bar. Windows. Silent. Full. Of faces. Pressed.
+morwenna: Three, she says. Throws. Yours. She holds. Out. Three. Quoits. To you. Asking. One. Point. Behind. You. Need. Two. To win. One. To draw. She looks. Down. At the far. Square. And she. Laughs. Big. And quietly. Go. On. Then. In that.
+{if to_clay}
+The far square lies dark and soft in the lamplight where you watered it, and the landlady nods at it and at you.
+{else}
+The far square lies pale and hard in the lamplight, cracking at its edges, and the landlady frowns at it.
+{/if}
+? One point behind, the landlady turns and crooks one finger at you in damson, the whole garden goes silent to the gate, and she holds out three quoits, asking: you need two to win, one to draw.
+* Take the three quoits from Morwenna. [took_quoits]
+    You take. The three. Quoits. From Morwenna. In damson. Heavy. Cold. One. On top. Of the other. And the garden. Breathing. In.
+* Stand up slowly so the whole garden watches you rise. [stood_slow]
+    You stand. Up. Slowly. In damson. From the bench. And the whole. Garden. Watching. You. Rise. And a whistle. From the bar. And a shush. After it. Loud.
+* Ask Letty to walk you to the clay. [walked_letty]
+    You ask. Letty. To walk. You. To the clay. In damson. And her. Getting. Up. Shaking. And taking. Your arm. And walking. You. There. Like. A champion. To the ring.
+-> the_lamps
+
+:: the_lamps
+And as. You. Step. To the clay. In damson. Barefoot. At the near. Square. With three. Quoits. The lamps. Come. On. In the apple. Trees. All. At once. Somebody. In the bar. Throwing. A switch. And the strings. Of them. Lighting. Gold. Over. The garden. Over. The pitch. Over. You. And the garden. Gasping. And laughing. And clapping. And the light. On your damson. Gold.
+And standing. At the clay's. Edge. And the far. Square. Eleven. Yards. Off. Down. The pitch. In the lamp. Light. Grey. And its pin. Black. Tiny. And both. Teams. Either. Side. Of the pitch. Standing. Now. Off. Their benches. And nobody. Drinking. Nobody. Talking.
+And throwing. The first. Quoit. Underarm. In damson. Spinning. Flat. Gold. In the lamps. And it. Landing. Thunk. In the clay. A hand. From the pin. And the man. With the string. Measuring. And calling. Closest. And the garden. Roaring. Twenty. All. And the green. Captain. Sitting. Down. Hard.
+And the second. Quoit. And it. Landing. Wide. And sliding. Off. The clay. Into. The grass. And the garden. Sighing. Long. And the green. Captain. Up. Again. On his bench.
+And one. Left. In your hand. Heavy. Cold. And the score. Twenty. All. And one. Throw. To win. It. Or lose. It. Or. If it. Leans.
+And over. The wall. In the forge. Door. Enoch. Standing. Watching. His hammer. In his hand. And down. The garden. Past. The hedge. The river. Dark. Now. Under. The alders. And the mill. Race. Down. There. Warm. Still. From the day.
+? The lamps come on gold in the apple trees as you step to the clay, your first quoit is closest and levels it at twenty all, your second slides wide into the grass, and one quoit is left in your hand to win it, lose it or leave it leaning.
+* Wipe the last quoit clean on your damson. [wiped_quoit]
+    You wipe. The last. Quoit. Clean. On your damson. Slowly. Both. Sides. And the garden. Watching. You. Do it. Silent.
+* Look over the wall at Enoch in his doorway. [looked_enoch]
+    You look. Over. The wall. At Enoch. In his doorway. In damson. And him. Nodding. Once. Slowly.
+* Look down the pitch at the far pin and nothing else. [looked_pin]
+    You look. Down. The pitch. At the far. Pin. In damson. And nothing. Else. Black. Tiny. In the lamp. Light. And the garden. Going. Away. Round. It.
+-> the_deciding_throw
+
+:: the_deciding_throw
+{if to_forge}
+The last quoit in your hand is the old smith's, black and smooth as glass, forty years old, with his letter stamped on it.
+{/if}
+Twenty. All. And the last. Quoit. And the garden. Under. The lamps. Silent. Both. Villages. Standing. And the bar. Windows. Silent. And the river. Silent. And the forge. Fire. Over. The wall. Glowing. And nothing. Moving. But. The moths. Round. The lamps.
+And standing. At the clay's. Edge. In damson. Barefoot. In the gold. Light. The quoit. In your hand. Heavy. And swinging. It. Back. Once. To feel. It. And forward. And not. Letting. Go. And the garden. Breathing. In. And out.
+And Morwenna. Behind. You. Saying. Softly. High, she says. Drop. Her. On. And the green. Captain. Across. The pitch. Arms. Folded. Grinning. And Letty. Beside. Him. Somehow. Her hands. Over. Her mouth. And Enoch. In his. Door. Over. The wall. His hammer. Down. Now. His arms. Open. Slightly. As if. To catch. Something.
+And the path. Past. The hedge. To the river. Dark. Open. Nobody. On it. And the whole. Garden. Facing. The pitch. Facing. You. Not. One. Of them. Facing. The hedge.
+? At twenty all the whole garden stands silent under the lamps while you swing the last quoit back once to feel it, the landlady says softly to throw it high and drop it on, the old smith waits in his forge door with his arms a little open, and the dark river path behind the hedge has nobody on it.
+* Throw it high and slow, to drop it over the pin. [dropped_on] -> ringer_end
+* Walk off the pitch with the quoit in your hand and over the wall to Enoch. [quoit_to_enoch] -> smith_end
+* Lay the quoit down on the clay and slip away through the hedge to the river. [left_quoit] -> mill_end
+* Throw it flat and hard, straight at the pin. [threw_flat] -> leaning_end
